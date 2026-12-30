@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u73_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国在亚洲。",
+        targetPinyin = "Zhōngguó zài Yàzhōu.",
+        targetTranslation = "Tiongkok berada di Asia.",
+        dialogueSpeakerText = "这个小伙子很热情。",
+        dialogueSpeakerPinyin = "Zhège xiǎohuǒzi hěn rèqíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("亚洲。:Yàzhōu.", "中国:Zhōngguó", "在:zài"),
+        correctAnswer = "中国,在,亚洲。",
+        audioToSpeak = "中国在亚洲。"
+    ),
+    Exercise(
+        id = "u73_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个小伙子很热情。",
+        targetPinyin = "Zhège xiǎohuǒzi hěn rèqíng.",
+        targetTranslation = "Pemuda ini sangat ramah.",
+        dialogueSpeakerText = "中国在亚洲。",
+        dialogueSpeakerPinyin = "Zhōngguó zài Yàzhōu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "小伙子:xiǎohuǒzi", "热情。:rèqíng.", "很:hěn"),
+        correctAnswer = "这个,小伙子,很,热情。",
+        audioToSpeak = "这个小伙子很热情。"
+    ),
+    Exercise(
+        id = "u73_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国在亚洲。",
+        targetPinyin = "Zhōngguó zài Yàzhōu.",
+        targetTranslation = "Tiongkok berada di Asia.",
+        sentenceWithBlank = "____ 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "亚洲。:Yàzhōu.", "在:zài", "这个:Zhège"),
+        correctAnswer = "中国,亚洲。",
+        audioToSpeak = "中国在亚洲。"
+    ),
+    Exercise(
+        id = "u73_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个小伙子很热情。",
+        targetPinyin = "Zhège xiǎohuǒzi hěn rèqíng.",
+        targetTranslation = "Pemuda ini sangat ramah.",
+        sentenceWithBlank = "____ 小伙子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "热情。:rèqíng.", "小伙子:xiǎohuǒzi", "很:hěn"),
+        correctAnswer = "这个,热情。",
+        audioToSpeak = "这个小伙子很热情。"
+    ),
+    Exercise(
         id = "u73_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

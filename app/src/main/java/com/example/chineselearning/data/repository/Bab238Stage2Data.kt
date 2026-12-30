@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u238_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "月底财务部门通常非常忙碌",
+        targetPinyin = "Yuèdǐ cáiwù bùmén tōngcháng fēicháng mánglù",
+        targetTranslation = "Di akhir bulan, departemen keuangan biasanya sangat sibuk.",
+        dialogueSpeakerText = "年轻人早点学习理财很有必要",
+        dialogueSpeakerPinyin = "Niánqīngrén zǎodiǎn xuéxí lǐcái hěnyǒu bìyào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "部门:bùmén", "通常:tōngcháng", "忙碌:mánglù", "财务:cáiwù", "月底:Yuèdǐ"),
+        correctAnswer = "月底,财务,部门,通常,非常,忙碌",
+        audioToSpeak = "月底财务部门通常非常忙碌。"
+    ),
+    Exercise(
+        id = "u238_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年轻人早点学习理财很有必要",
+        targetPinyin = "Niánqīngrén zǎodiǎn xuéxí lǐcái hěnyǒu bìyào",
+        targetTranslation = "Anak muda sangat perlu belajar mengelola keuangan sejak dini.",
+        dialogueSpeakerText = "月底财务部门通常非常忙碌",
+        dialogueSpeakerPinyin = "Yuèdǐ cáiwù bùmén tōngcháng fēicháng mánglù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("理财:lǐcái", "必要:bìyào", "学习:xuéxí", "年轻人:Niánqīngrén", "早点:zǎodiǎn", "很有:hěnyǒu"),
+        correctAnswer = "年轻人,早点,学习,理财,很有,必要",
+        audioToSpeak = "年轻人早点学习理财很有必要。"
+    ),
+    Exercise(
+        id = "u238_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "月底财务部门通常非常忙碌",
+        targetPinyin = "Yuèdǐ cáiwù bùmén tōngcháng fēicháng mánglù",
+        targetTranslation = "Di akhir bulan, departemen keuangan biasanya sangat sibuk.",
+        sentenceWithBlank = "____ 财务 部门 通常 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("月底:Yuèdǐ", "忙碌:mánglù", "非常:fēicháng", "部门:bùmén"),
+        correctAnswer = "月底,忙碌",
+        audioToSpeak = "月底财务部门通常非常忙碌。"
+    ),
+    Exercise(
+        id = "u238_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年轻人早点学习理财很有必要",
+        targetPinyin = "Niánqīngrén zǎodiǎn xuéxí lǐcái hěnyǒu bìyào",
+        targetTranslation = "Anak muda sangat perlu belajar mengelola keuangan sejak dini.",
+        sentenceWithBlank = "____ 早点 学习 理财 很有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年轻人:Niánqīngrén", "必要:bìyào", "理财:lǐcái", "学习:xuéxí"),
+        correctAnswer = "年轻人,必要",
+        audioToSpeak = "年轻人早点学习理财很有必要。"
+    ),
+    Exercise(
         id = "u238_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

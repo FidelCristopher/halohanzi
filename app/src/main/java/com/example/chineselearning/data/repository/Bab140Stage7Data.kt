@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u140_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥努力挣钱。",
+        targetPinyin = "Gēge nǔlì zhèng qián.",
+        targetTranslation = "Kakak laki-laki berusaha keras mencari uang.",
+        dialogueSpeakerText = "我们改天再聊。",
+        dialogueSpeakerPinyin = "Wǒmen gǎitiān zài liáo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("哥哥:Gēge", "挣:zhèng", "钱。:qián.", "努力:nǔlì"),
+        correctAnswer = "哥哥,努力,挣,钱。",
+        audioToSpeak = "哥哥努力挣钱。"
+    ),
+    Exercise(
+        id = "u140_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们改天再聊。",
+        targetPinyin = "Wǒmen gǎitiān zài liáo.",
+        targetTranslation = "Kita mengobrol lagi lain kali.",
+        dialogueSpeakerText = "哥哥努力挣钱。",
+        dialogueSpeakerPinyin = "Gēge nǔlì zhèng qián.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("聊。:liáo.", "改天:gǎitiān", "再:zài", "我们:Wǒmen"),
+        correctAnswer = "我们,改天,再,聊。",
+        audioToSpeak = "我们改天再聊。"
+    ),
+    Exercise(
+        id = "u140_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥努力挣钱。",
+        targetPinyin = "Gēge nǔlì zhèng qián.",
+        targetTranslation = "Kakak laki-laki berusaha keras mencari uang.",
+        sentenceWithBlank = "____ 努力 挣 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "钱。:qián.", "挣:zhèng", "努力:nǔlì"),
+        correctAnswer = "哥哥,钱。",
+        audioToSpeak = "哥哥努力挣钱。"
+    ),
+    Exercise(
+        id = "u140_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们改天再聊。",
+        targetPinyin = "Wǒmen gǎitiān zài liáo.",
+        targetTranslation = "Kita mengobrol lagi lain kali.",
+        sentenceWithBlank = "____ 改天 再 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "聊。:liáo.", "改天:gǎitiān", "再:zài"),
+        correctAnswer = "我们,聊。",
+        audioToSpeak = "我们改天再聊。"
+    ),
+    Exercise(
         id = "u140_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

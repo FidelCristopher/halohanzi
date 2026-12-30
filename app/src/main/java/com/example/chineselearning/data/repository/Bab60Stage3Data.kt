@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u60_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你解释一下。",
+        targetPinyin = "Qǐng nǐ jiěshì yíxià.",
+        targetTranslation = "Tolong jelaskan sebentar.",
+        dialogueSpeakerText = "我表示感谢。",
+        dialogueSpeakerPinyin = "Wǒ biǎoshì gǎnxiè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "一下。:yíxià.", "解释:jiěshì", "请:Qǐng"),
+        correctAnswer = "请,你,解释,一下。",
+        audioToSpeak = "请你解释一下。"
+    ),
+    Exercise(
+        id = "u60_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我表示感谢。",
+        targetPinyin = "Wǒ biǎoshì gǎnxiè.",
+        targetTranslation = "Saya menyatakan terima kasih.",
+        dialogueSpeakerText = "请你解释一下。",
+        dialogueSpeakerPinyin = "Qǐng nǐ jiěshì yíxià.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "表示:biǎoshì", "感谢。:gǎnxiè."),
+        correctAnswer = "我,表示,感谢。",
+        audioToSpeak = "我表示感谢。"
+    ),
+    Exercise(
+        id = "u60_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你解释一下。",
+        targetPinyin = "Qǐng nǐ jiěshì yíxià.",
+        targetTranslation = "Tolong jelaskan sebentar.",
+        sentenceWithBlank = "____ 你 解释 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下。:yíxià.", "你:nǐ", "解释:jiěshì"),
+        correctAnswer = "请,一下。",
+        audioToSpeak = "请你解释一下。"
+    ),
+    Exercise(
+        id = "u60_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我表示感谢。",
+        targetPinyin = "Wǒ biǎoshì gǎnxiè.",
+        targetTranslation = "Saya menyatakan terima kasih.",
+        sentenceWithBlank = "____ 表示 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "感谢。:gǎnxiè.", "表示:biǎoshì", "你:nǐ"),
+        correctAnswer = "我,感谢。",
+        audioToSpeak = "我表示感谢。"
+    ),
+    Exercise(
         id = "u60_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

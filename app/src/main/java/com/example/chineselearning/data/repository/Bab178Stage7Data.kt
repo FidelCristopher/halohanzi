@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u178_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌曲很好听。",
+        targetPinyin = "Zhè shǒu gēqǔ hěn hǎotīng.",
+        targetTranslation = "Lagu ini sangat enak didengar.",
+        dialogueSpeakerText = "哥哥很喜欢摄影。",
+        dialogueSpeakerPinyin = "Gēge hěn xǐhuan shèyǐng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "这:Zhè", "歌曲:gēqǔ", "好听。:hǎotīng.", "首:shǒu"),
+        correctAnswer = "这,首,歌曲,很,好听。",
+        audioToSpeak = "这首歌曲很好听。"
+    ),
+    Exercise(
+        id = "u178_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥很喜欢摄影。",
+        targetPinyin = "Gēge hěn xǐhuan shèyǐng.",
+        targetTranslation = "Kakak laki-laki sangat suka fotografi.",
+        dialogueSpeakerText = "这首歌曲很好听。",
+        dialogueSpeakerPinyin = "Zhè shǒu gēqǔ hěn hǎotīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "摄影。:shèyǐng.", "哥哥:Gēge", "很:hěn"),
+        correctAnswer = "哥哥,很,喜欢,摄影。",
+        audioToSpeak = "哥哥很喜欢摄影。"
+    ),
+    Exercise(
+        id = "u178_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌曲很好听。",
+        targetPinyin = "Zhè shǒu gēqǔ hěn hǎotīng.",
+        targetTranslation = "Lagu ini sangat enak didengar.",
+        sentenceWithBlank = "____ 首 歌曲 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好听。:hǎotīng.", "很:hěn", "歌曲:gēqǔ"),
+        correctAnswer = "这,好听。",
+        audioToSpeak = "这首歌曲很好听。"
+    ),
+    Exercise(
+        id = "u178_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥很喜欢摄影。",
+        targetPinyin = "Gēge hěn xǐhuan shèyǐng.",
+        targetTranslation = "Kakak laki-laki sangat suka fotografi.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "摄影。:shèyǐng.", "喜欢:xǐhuan", "很:hěn"),
+        correctAnswer = "哥哥,摄影。",
+        audioToSpeak = "哥哥很喜欢摄影。"
+    ),
+    Exercise(
         id = "u178_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

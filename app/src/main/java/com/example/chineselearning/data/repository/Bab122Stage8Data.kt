@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u122_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国有很多省份。",
+        targetPinyin = "Zhōngguó yǒu hěnduō shěngfèn.",
+        targetTranslation = "Tiongkok memiliki banyak provinsi.",
+        dialogueSpeakerText = "闹钟早上六点响。",
+        dialogueSpeakerPinyin = "Nàozhōng zǎoshang liùdiǎn xiǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很多:hěnduō", "省份。:shěngfèn.", "中国:Zhōngguó", "有:yǒu"),
+        correctAnswer = "中国,有,很多,省份。",
+        audioToSpeak = "中国有很多省份。"
+    ),
+    Exercise(
+        id = "u122_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "闹钟早上六点响。",
+        targetPinyin = "Nàozhōng zǎoshang liùdiǎn xiǎng.",
+        targetTranslation = "Jam alarm berbunyi pukul enam pagi.",
+        dialogueSpeakerText = "中国有很多省份。",
+        dialogueSpeakerPinyin = "Zhōngguó yǒu hěnduō shěngfèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早上:zǎoshang", "闹钟:Nàozhōng", "六点:liùdiǎn", "响。:xiǎng."),
+        correctAnswer = "闹钟,早上,六点,响。",
+        audioToSpeak = "闹钟早上六点响。"
+    ),
+    Exercise(
+        id = "u122_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国有很多省份。",
+        targetPinyin = "Zhōngguó yǒu hěnduō shěngfèn.",
+        targetTranslation = "Tiongkok memiliki banyak provinsi.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "省份。:shěngfèn.", "很多:hěnduō", "有:yǒu"),
+        correctAnswer = "中国,省份。",
+        audioToSpeak = "中国有很多省份。"
+    ),
+    Exercise(
+        id = "u122_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "闹钟早上六点响。",
+        targetPinyin = "Nàozhōng zǎoshang liùdiǎn xiǎng.",
+        targetTranslation = "Jam alarm berbunyi pukul enam pagi.",
+        sentenceWithBlank = "____ 早上 六点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("闹钟:Nàozhōng", "响。:xiǎng.", "早上:zǎoshang", "六点:liùdiǎn"),
+        correctAnswer = "闹钟,响。",
+        audioToSpeak = "闹钟早上六点响。"
+    ),
+    Exercise(
         id = "u122_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

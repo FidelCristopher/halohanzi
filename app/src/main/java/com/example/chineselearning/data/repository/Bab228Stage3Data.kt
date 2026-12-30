@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u228_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请扫描屏幕上的二维码完成签到",
+        targetPinyin = "Qǐng sǎomiáo píngmù shàng de èrwéimǎ wánchéng qiāndào",
+        targetTranslation = "Silakan pindai kode QR di layar untuk menyelesaikan presensi.",
+        dialogueSpeakerText = "如果网页打不开可以换一个浏览器试试",
+        dialogueSpeakerPinyin = "Rúguǒ wǎngyè dǎbùkāi kěyǐ huàn yígè liúlǎnqì shìshi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上:shàng", "扫描:sǎomiáo", "完成:wánchéng", "请:Qǐng", "屏幕:píngmù", "签到:qiāndào", "的:de", "二维码:èrwéimǎ"),
+        correctAnswer = "请,扫描,屏幕,上,的,二维码,完成,签到",
+        audioToSpeak = "请扫描屏幕上的二维码完成签到"
+    ),
+    Exercise(
+        id = "u228_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "如果网页打不开可以换一个浏览器试试",
+        targetPinyin = "Rúguǒ wǎngyè dǎbùkāi kěyǐ huàn yígè liúlǎnqì shìshi",
+        targetTranslation = "Jika halaman web tidak terbuka coba ganti peramban lain.",
+        dialogueSpeakerText = "请扫描屏幕上的二维码完成签到",
+        dialogueSpeakerPinyin = "Qǐng sǎomiáo píngmù shàng de èrwéimǎ wánchéng qiāndào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("如果:Rúguǒ", "换:huàn", "可以:kěyǐ", "一个:yígè", "网页:wǎngyè", "浏览器:liúlǎnqì", "打不开:dǎbùkāi", "试试:shìshi"),
+        correctAnswer = "如果,网页,打不开,可以,换,一个,浏览器,试试",
+        audioToSpeak = "如果网页打不开可以换一个浏览器试试"
+    ),
+    Exercise(
+        id = "u228_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请扫描屏幕上的二维码完成签到",
+        targetPinyin = "Qǐng sǎomiáo píngmù shàng de èrwéimǎ wánchéng qiāndào",
+        targetTranslation = "Silakan pindai kode QR di layar untuk menyelesaikan presensi.",
+        sentenceWithBlank = "____ 扫描 屏幕 上 的 二维码 完成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "签到:qiāndào", "上:shàng", "扫描:sǎomiáo"),
+        correctAnswer = "请,签到",
+        audioToSpeak = "请扫描屏幕上的二维码完成签到"
+    ),
+    Exercise(
+        id = "u228_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "如果网页打不开可以换一个浏览器试试",
+        targetPinyin = "Rúguǒ wǎngyè dǎbùkāi kěyǐ huàn yígè liúlǎnqì shìshi",
+        targetTranslation = "Jika halaman web tidak terbuka coba ganti peramban lain.",
+        sentenceWithBlank = "____ 网页 打不开 可以 换 一个 浏览器 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("如果:Rúguǒ", "试试:shìshi", "换:huàn", "可以:kěyǐ"),
+        correctAnswer = "如果,试试",
+        audioToSpeak = "如果网页打不开可以换一个浏览器试试"
+    ),
+    Exercise(
         id = "u228_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

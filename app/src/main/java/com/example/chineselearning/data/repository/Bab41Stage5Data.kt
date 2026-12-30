@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u41_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我完全明白你的意思",
+        targetPinyin = "Wǒ wánquán míngbai nǐde yìsi",
+        targetTranslation = "Saya sepenuhnya paham maksud kamu.",
+        dialogueSpeakerText = "多听多说能提高口语",
+        dialogueSpeakerPinyin = "Duōtīng duōshuō néng tígāo kǒuyǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("完全:wánquán", "我:Wǒ", "你的:nǐde", "明白:míngbai", "意思:yìsi"),
+        correctAnswer = "我,完全,明白,你的,意思",
+        audioToSpeak = "我完全明白你的意思。"
+    ),
+    Exercise(
+        id = "u41_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多听多说能提高口语",
+        targetPinyin = "Duōtīng duōshuō néng tígāo kǒuyǔ",
+        targetTranslation = "Banyak mendengar dan berbicara dapat meningkatkan lisan.",
+        dialogueSpeakerText = "我完全明白你的意思",
+        dialogueSpeakerPinyin = "Wǒ wánquán míngbai nǐde yìsi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提高:tígāo", "多听:Duōtīng", "口语:kǒuyǔ", "能:néng", "多说:duōshuō"),
+        correctAnswer = "多听,多说,能,提高,口语",
+        audioToSpeak = "多听多说能提高口语。"
+    ),
+    Exercise(
+        id = "u41_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我完全明白你的意思",
+        targetPinyin = "Wǒ wánquán míngbai nǐde yìsi",
+        targetTranslation = "Saya sepenuhnya paham maksud kamu.",
+        sentenceWithBlank = "____ 完全 明白 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "意思:yìsi", "完全:wánquán", "你的:nǐde"),
+        correctAnswer = "我,意思",
+        audioToSpeak = "我完全明白你的意思。"
+    ),
+    Exercise(
+        id = "u41_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多听多说能提高口语",
+        targetPinyin = "Duōtīng duōshuō néng tígāo kǒuyǔ",
+        targetTranslation = "Banyak mendengar dan berbicara dapat meningkatkan lisan.",
+        sentenceWithBlank = "____ 多说 能 提高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多听:Duōtīng", "口语:kǒuyǔ", "提高:tígāo", "能:néng"),
+        correctAnswer = "多听,口语",
+        audioToSpeak = "多听多说能提高口语。"
+    ),
+    Exercise(
         id = "u41_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u271_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天公园里举办了盛大的菊花展览",
+        targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
+        targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+        dialogueSpeakerText = "哇今晚的星空真是太璀璨迷人了",
+        dialogueSpeakerPinyin = "Wājīnwǎn de xīngkōng zhēnshì tài cuǐcàn mírén le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("盛大的:shèngdàde", "举办:jǔbàn", "里:lǐ", "秋天:Qiūtiān", "菊花:júhuā", "展览:zhǎnlǎn", "了:le", "公园:gōngyuán"),
+        correctAnswer = "秋天,公园,里,举办,了,盛大的,菊花,展览",
+        audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哇今晚的星空真是太璀璨迷人了",
+        targetPinyin = "Wājīnwǎn de xīngkōng zhēnshì tài cuǐcàn mírén le",
+        targetTranslation = "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
+        dialogueSpeakerText = "秋天公园里举办了盛大的菊花展览",
+        dialogueSpeakerPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("璀璨:cuǐcàn", "星空:xīngkōng", "的:de", "真是:zhēnshì", "了:le", "哇今晚:Wājīnwǎn", "太:tài", "迷人:mírén"),
+        correctAnswer = "哇今晚,的,星空,真是,太,璀璨,迷人,了",
+        audioToSpeak = "哇今晚的星空真是太璀璨迷人了。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天公园里举办了盛大的菊花展览",
+        targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
+        targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
+        sentenceWithBlank = "____ 公园 里 举办 了 盛大的 菊花 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "展览:zhǎnlǎn", "盛大的:shèngdàde", "举办:jǔbàn"),
+        correctAnswer = "秋天,展览",
+        audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
+    ),
+    Exercise(
+        id = "u271_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哇今晚的星空真是太璀璨迷人了",
+        targetPinyin = "Wājīnwǎn de xīngkōng zhēnshì tài cuǐcàn mírén le",
+        targetTranslation = "Wah, langit berbintang malam ini sungguh sangat indah berkilauan!",
+        sentenceWithBlank = "____ 的 星空 真是 太 璀璨 迷人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哇今晚:Wājīnwǎn", "了:le", "璀璨:cuǐcàn", "星空:xīngkōng"),
+        correctAnswer = "哇今晚,了",
+        audioToSpeak = "哇今晚的星空真是太璀璨迷人了。"
+    ),
+    Exercise(
         id = "u271_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

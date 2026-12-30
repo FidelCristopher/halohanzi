@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u95_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要注意卫生。",
+        targetPinyin = "Wǒmen yào zhùyì wèishēng.",
+        targetTranslation = "Kita harus memperhatikan kebersihan.",
+        dialogueSpeakerText = "弟弟躺在床上。",
+        dialogueSpeakerPinyin = "Dìdi tǎng zài chuángshang.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("卫生。:wèishēng.", "我们:Wǒmen", "要:yào", "注意:zhùyì"),
+        correctAnswer = "我们,要,注意,卫生。",
+        audioToSpeak = "我们要注意卫生。"
+    ),
+    Exercise(
+        id = "u95_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟躺在床上。",
+        targetPinyin = "Dìdi tǎng zài chuángshang.",
+        targetTranslation = "Adik laki-laki berbaring di atas tempat tidur.",
+        dialogueSpeakerText = "我们要注意卫生。",
+        dialogueSpeakerPinyin = "Wǒmen yào zhùyì wèishēng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("床上。:chuángshang.", "在:zài", "弟弟:Dìdi", "躺:tǎng"),
+        correctAnswer = "弟弟,躺,在,床上。",
+        audioToSpeak = "弟弟躺在床上。"
+    ),
+    Exercise(
+        id = "u95_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要注意卫生。",
+        targetPinyin = "Wǒmen yào zhùyì wèishēng.",
+        targetTranslation = "Kita harus memperhatikan kebersihan.",
+        sentenceWithBlank = "____ 要 注意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "卫生。:wèishēng.", "要:yào", "注意:zhùyì"),
+        correctAnswer = "我们,卫生。",
+        audioToSpeak = "我们要注意卫生。"
+    ),
+    Exercise(
+        id = "u95_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟躺在床上。",
+        targetPinyin = "Dìdi tǎng zài chuángshang.",
+        targetTranslation = "Adik laki-laki berbaring di atas tempat tidur.",
+        sentenceWithBlank = "____ 躺 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "床上。:chuángshang.", "在:zài", "躺:tǎng"),
+        correctAnswer = "弟弟,床上。",
+        audioToSpeak = "弟弟躺在床上。"
+    ),
+    Exercise(
         id = "u95_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

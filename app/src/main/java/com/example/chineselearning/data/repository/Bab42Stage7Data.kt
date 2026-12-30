@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u42_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个难题终于解决了",
+        targetPinyin = "Zhègè nántí zhōngyú jiějué le",
+        targetTranslation = "Masalah sulit ini akhirnya terselesaikan.",
+        dialogueSpeakerText = "服务员微笑着迎了上来",
+        dialogueSpeakerPinyin = "Fúwù yuán wēixiàozhe yíngle shànglái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("解决:jiějué", "这个:Zhègè", "了:le", "终于:zhōngyú", "难题:nántí"),
+        correctAnswer = "这个,难题,终于,解决,了",
+        audioToSpeak = "这个难题终于解决了。"
+    ),
+    Exercise(
+        id = "u42_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "服务员微笑着迎了上来",
+        targetPinyin = "Fúwù yuán wēixiàozhe yíngle shànglái",
+        targetTranslation = "Pelayan tersenyum menyambut kedatangan kami.",
+        dialogueSpeakerText = "这个难题终于解决了",
+        dialogueSpeakerPinyin = "Zhègè nántí zhōngyú jiějué le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上来:shànglái", "迎了:yíngle", "微笑着:wēixiàozhe", "服务:Fúwù", "员:yuán"),
+        correctAnswer = "服务,员,微笑着,迎了,上来",
+        audioToSpeak = "服务员微笑着迎了上来。"
+    ),
+    Exercise(
+        id = "u42_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个难题终于解决了",
+        targetPinyin = "Zhègè nántí zhōngyú jiějué le",
+        targetTranslation = "Masalah sulit ini akhirnya terselesaikan.",
+        sentenceWithBlank = "____ 难题 终于 解决 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "了:le", "解决:jiějué", "终于:zhōngyú"),
+        correctAnswer = "这个,了",
+        audioToSpeak = "这个难题终于解决了。"
+    ),
+    Exercise(
+        id = "u42_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "服务员微笑着迎了上来",
+        targetPinyin = "Fúwù yuán wēixiàozhe yíngle shànglái",
+        targetTranslation = "Pelayan tersenyum menyambut kedatangan kami.",
+        sentenceWithBlank = "____ 员 微笑着 迎了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("服务:Fúwù", "上来:shànglái", "迎了:yíngle", "微笑着:wēixiàozhe"),
+        correctAnswer = "服务,上来",
+        audioToSpeak = "服务员微笑着迎了上来。"
+    ),
+    Exercise(
         id = "u42_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

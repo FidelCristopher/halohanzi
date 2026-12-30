@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u101_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请按时吃药。",
+        targetPinyin = "Qǐng ànshí chī yào.",
+        targetTranslation = "Tolong minum obat tepat waktu.",
+        dialogueSpeakerText = "火车准时到了。",
+        dialogueSpeakerPinyin = "Huǒchē zhǔnshí dào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("按时:ànshí", "药。:yào.", "吃:chī", "请:Qǐng"),
+        correctAnswer = "请,按时,吃,药。",
+        audioToSpeak = "请按时吃药。"
+    ),
+    Exercise(
+        id = "u101_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "火车准时到了。",
+        targetPinyin = "Huǒchē zhǔnshí dào le.",
+        targetTranslation = "Kereta tiba tepat waktu.",
+        dialogueSpeakerText = "请按时吃药。",
+        dialogueSpeakerPinyin = "Qǐng ànshí chī yào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "火车:Huǒchē", "到:dào", "准时:zhǔnshí"),
+        correctAnswer = "火车,准时,到,了。",
+        audioToSpeak = "火车准时到了。"
+    ),
+    Exercise(
+        id = "u101_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请按时吃药。",
+        targetPinyin = "Qǐng ànshí chī yào.",
+        targetTranslation = "Tolong minum obat tepat waktu.",
+        sentenceWithBlank = "____ 按时 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "药。:yào.", "按时:ànshí", "吃:chī"),
+        correctAnswer = "请,药。",
+        audioToSpeak = "请按时吃药。"
+    ),
+    Exercise(
+        id = "u101_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "火车准时到了。",
+        targetPinyin = "Huǒchē zhǔnshí dào le.",
+        targetTranslation = "Kereta tiba tepat waktu.",
+        sentenceWithBlank = "____ 准时 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("火车:Huǒchē", "了。:le.", "到:dào", "准时:zhǔnshí"),
+        correctAnswer = "火车,了。",
+        audioToSpeak = "火车准时到了。"
+    ),
+    Exercise(
         id = "u101_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

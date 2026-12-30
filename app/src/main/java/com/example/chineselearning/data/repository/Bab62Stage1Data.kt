@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab62Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u62_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去教室自习。",
+        targetPinyin = "Wǒ qù jiàoshì zìxí.",
+        targetTranslation = "Saya pergi ke kelas untuk belajar mandiri.",
+        dialogueSpeakerText = "请先预习新课。",
+        dialogueSpeakerPinyin = "Qǐng xiān yùxí xīn kè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "自习。:zìxí.", "去:qù", "教室:jiàoshì"),
+        correctAnswer = "我,去,教室,自习。",
+        audioToSpeak = "我去教室自习。"
+    ),
+    Exercise(
+        id = "u62_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请先预习新课。",
+        targetPinyin = "Qǐng xiān yùxí xīn kè.",
+        targetTranslation = "Tolong pelajari dulu pelajaran baru.",
+        dialogueSpeakerText = "我去教室自习。",
+        dialogueSpeakerPinyin = "Wǒ qù jiàoshì zìxí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("预习:yùxí", "请:Qǐng", "课。:kè.", "先:xiān", "新:xīn"),
+        correctAnswer = "请,先,预习,新,课。",
+        audioToSpeak = "请先预习新课。"
+    ),
+    Exercise(
+        id = "u62_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去教室自习。",
+        targetPinyin = "Wǒ qù jiàoshì zìxí.",
+        targetTranslation = "Saya pergi ke kelas untuk belajar mandiri.",
+        sentenceWithBlank = "____ 去 教室 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "自习。:zìxí.", "去:qù", "教室:jiàoshì"),
+        correctAnswer = "我,自习。",
+        audioToSpeak = "我去教室自习。"
+    ),
+    Exercise(
+        id = "u62_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请先预习新课。",
+        targetPinyin = "Qǐng xiān yùxí xīn kè.",
+        targetTranslation = "Tolong pelajari dulu pelajaran baru.",
+        sentenceWithBlank = "____ 先 预习 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "课。:kè.", "预习:yùxí", "先:xiān"),
+        correctAnswer = "请,课。",
+        audioToSpeak = "请先预习新课。"
+    ),
+    Exercise(
         id = "u62_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

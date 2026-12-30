@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u68_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "书分为三部分。",
+        targetPinyin = "Shū fēnwéi sān bùfen.",
+        targetTranslation = "Buku ini dibagi menjadi tiga bagian.",
+        dialogueSpeakerText = "时间定好了。",
+        dialogueSpeakerPinyin = "Shíjiān dìng hǎo le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("部分。:bùfen.", "书:Shū", "分为:fēnwéi", "三:sān"),
+        correctAnswer = "书,分为,三,部分。",
+        audioToSpeak = "书分为三部分。"
+    ),
+    Exercise(
+        id = "u68_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间定好了。",
+        targetPinyin = "Shíjiān dìng hǎo le.",
+        targetTranslation = "Waktunya sudah ditetapkan.",
+        dialogueSpeakerText = "书分为三部分。",
+        dialogueSpeakerPinyin = "Shū fēnwéi sān bùfen.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "了。:le.", "定:dìng", "时间:Shíjiān"),
+        correctAnswer = "时间,定,好,了。",
+        audioToSpeak = "时间定好了。"
+    ),
+    Exercise(
+        id = "u68_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "书分为三部分。",
+        targetPinyin = "Shū fēnwéi sān bùfen.",
+        targetTranslation = "Buku ini dibagi menjadi tiga bagian.",
+        sentenceWithBlank = "____ 分为 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("书:Shū", "部分。:bùfen.", "分为:fēnwéi", "三:sān"),
+        correctAnswer = "书,部分。",
+        audioToSpeak = "书分为三部分。"
+    ),
+    Exercise(
+        id = "u68_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间定好了。",
+        targetPinyin = "Shíjiān dìng hǎo le.",
+        targetTranslation = "Waktunya sudah ditetapkan.",
+        sentenceWithBlank = "____ 定 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了。:le.", "好:hǎo", "定:dìng"),
+        correctAnswer = "时间,了。",
+        audioToSpeak = "时间定好了。"
+    ),
+    Exercise(
         id = "u68_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

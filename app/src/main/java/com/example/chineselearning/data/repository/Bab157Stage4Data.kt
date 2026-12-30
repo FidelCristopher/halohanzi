@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u157_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把书合上。",
+        targetPinyin = "Qǐng bǎ shū hé shàng.",
+        targetTranslation = "Tolong tutup bukunya.",
+        dialogueSpeakerText = "这个组合很好看。",
+        dialogueSpeakerPinyin = "Zhège zǔhé hěn hǎokàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "书:shū", "把:bǎ", "合:hé", "上。:shàng."),
+        correctAnswer = "请,把,书,合,上。",
+        audioToSpeak = "请把书合上。"
+    ),
+    Exercise(
+        id = "u157_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个组合很好看。",
+        targetPinyin = "Zhège zǔhé hěn hǎokàn.",
+        targetTranslation = "Kombinasi ini sangat bagus dilihat.",
+        dialogueSpeakerText = "请把书合上。",
+        dialogueSpeakerPinyin = "Qǐng bǎ shū hé shàng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好看。:hǎokàn.", "这个:Zhège", "很:hěn", "组合:zǔhé"),
+        correctAnswer = "这个,组合,很,好看。",
+        audioToSpeak = "这个组合很好看。"
+    ),
+    Exercise(
+        id = "u157_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把书合上。",
+        targetPinyin = "Qǐng bǎ shū hé shàng.",
+        targetTranslation = "Tolong tutup bukunya.",
+        sentenceWithBlank = "____ 把 书 合 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "上。:shàng.", "书:shū", "把:bǎ"),
+        correctAnswer = "请,上。",
+        audioToSpeak = "请把书合上。"
+    ),
+    Exercise(
+        id = "u157_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个组合很好看。",
+        targetPinyin = "Zhège zǔhé hěn hǎokàn.",
+        targetTranslation = "Kombinasi ini sangat bagus dilihat.",
+        sentenceWithBlank = "____ 组合 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好看。:hǎokàn.", "很:hěn", "组合:zǔhé"),
+        correctAnswer = "这个,好看。",
+        audioToSpeak = "这个组合很好看。"
+    ),
+    Exercise(
         id = "u157_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

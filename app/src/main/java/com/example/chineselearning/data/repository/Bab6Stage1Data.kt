@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u6_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爸爸是医生",
+        targetPinyin = "Wǒ bàba shì yīshēng",
+        targetTranslation = "Ayah saya adalah dokter.",
+        dialogueSpeakerText = "妈妈做饭很好吃",
+        dialogueSpeakerPinyin = "Māma zuòfàn hěn hǎochī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爸爸:bàba", "是:shì", "我:Wǒ", "医生:yīshēng"),
+        correctAnswer = "我,爸爸,是,医生",
+        audioToSpeak = "我爸爸是医生。"
+    ),
+    Exercise(
+        id = "u6_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈做饭很好吃",
+        targetPinyin = "Māma zuòfàn hěn hǎochī",
+        targetTranslation = "Masakan ibu sangat enak.",
+        dialogueSpeakerText = "我爸爸是医生",
+        dialogueSpeakerPinyin = "Wǒ bàba shì yīshēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "做饭:zuòfàn", "好吃:hǎochī", "妈妈:Māma"),
+        correctAnswer = "妈妈,做饭,很,好吃",
+        audioToSpeak = "妈妈做饭很好吃。"
+    ),
+    Exercise(
+        id = "u6_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爸爸是医生",
+        targetPinyin = "Wǒ bàba shì yīshēng",
+        targetTranslation = "Ayah saya adalah dokter.",
+        sentenceWithBlank = "____ 爸爸 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "医生:yīshēng", "爸爸:bàba", "是:shì"),
+        correctAnswer = "我,医生",
+        audioToSpeak = "我爸爸是医生。"
+    ),
+    Exercise(
+        id = "u6_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈做饭很好吃",
+        targetPinyin = "Māma zuòfàn hěn hǎochī",
+        targetTranslation = "Masakan ibu sangat enak.",
+        sentenceWithBlank = "____ 做饭 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "好吃:hǎochī", "很:hěn", "做饭:zuòfàn"),
+        correctAnswer = "妈妈,好吃",
+        audioToSpeak = "妈妈做饭很好吃。"
+    ),
+    Exercise(
         id = "u6_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

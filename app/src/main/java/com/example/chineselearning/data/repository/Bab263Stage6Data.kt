@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u263_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请保持公共楼道畅通不要堆放杂物",
+        targetPinyin = "Qǐng bǎochí gōnggòng lóudào chàngtōng búyào duīfàng záwù",
+        targetTranslation = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang.",
+        dialogueSpeakerText = "人多拥挤时请看管好随身贵重财物",
+        dialogueSpeakerPinyin = "Rénduō yōngjǐ shí qǐng kānguǎnhǎo suíshēn guìzhòng cáiwù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("楼道:lóudào", "保持:bǎochí", "不要:búyào", "杂物:záwù", "公共:gōnggòng", "堆放:duīfàng", "畅通:chàngtōng", "请:Qǐng"),
+        correctAnswer = "请,保持,公共,楼道,畅通,不要,堆放,杂物",
+        audioToSpeak = "请保持公共楼道畅通不要堆放杂物。"
+    ),
+    Exercise(
+        id = "u263_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人多拥挤时请看管好随身贵重财物",
+        targetPinyin = "Rénduō yōngjǐ shí qǐng kānguǎnhǎo suíshēn guìzhòng cáiwù",
+        targetTranslation = "Saat berada di keramaian, jaga baik-baik barang berharga Anda.",
+        dialogueSpeakerText = "请保持公共楼道畅通不要堆放杂物",
+        dialogueSpeakerPinyin = "Qǐng bǎochí gōnggòng lóudào chàngtōng búyào duīfàng záwù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("拥挤:yōngjǐ", "随身:suíshēn", "财物:cáiwù", "人多:Rénduō", "时:shí", "贵重:guìzhòng", "看管好:kānguǎnhǎo", "请:qǐng"),
+        correctAnswer = "人多,拥挤,时,请,看管好,随身,贵重,财物",
+        audioToSpeak = "人多拥挤时请看管好随身贵重财物。"
+    ),
+    Exercise(
+        id = "u263_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请保持公共楼道畅通不要堆放杂物",
+        targetPinyin = "Qǐng bǎochí gōnggòng lóudào chàngtōng búyào duīfàng záwù",
+        targetTranslation = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang.",
+        sentenceWithBlank = "____ 保持 公共 楼道 畅通 不要 堆放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "杂物:záwù", "楼道:lóudào", "保持:bǎochí"),
+        correctAnswer = "请,杂物",
+        audioToSpeak = "请保持公共楼道畅通不要堆放杂物。"
+    ),
+    Exercise(
+        id = "u263_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人多拥挤时请看管好随身贵重财物",
+        targetPinyin = "Rénduō yōngjǐ shí qǐng kānguǎnhǎo suíshēn guìzhòng cáiwù",
+        targetTranslation = "Saat berada di keramaian, jaga baik-baik barang berharga Anda.",
+        sentenceWithBlank = "____ 拥挤 时 请 看管好 随身 贵重 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人多:Rénduō", "财物:cáiwù", "拥挤:yōngjǐ", "随身:suíshēn"),
+        correctAnswer = "人多,财物",
+        audioToSpeak = "人多拥挤时请看管好随身贵重财物。"
+    ),
+    Exercise(
         id = "u263_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

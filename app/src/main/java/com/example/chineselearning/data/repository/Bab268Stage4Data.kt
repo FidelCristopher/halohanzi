@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u268_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要把自己局限在舒适圈里多去尝试",
+        targetPinyin = "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì",
+        targetTranslation = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.",
+        dialogueSpeakerText = "这笔借款的还款期限是三年",
+        dialogueSpeakerPinyin = "Zhèbǐ jièkuǎn de huánkuǎn qīxiàn shì sān nián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "局限:júxiàn", "多去:duōqù", "不要把:Búyàobǎ", "里:lǐ", "自己:zìjǐ", "舒适圈:shūshìquān", "尝试:chángshì"),
+        correctAnswer = "不要把,自己,局限,在,舒适圈,里,多去,尝试",
+        audioToSpeak = "不要把自己局限在舒适圈里多去尝试。"
+    ),
+    Exercise(
+        id = "u268_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这笔借款的还款期限是三年",
+        targetPinyin = "Zhèbǐ jièkuǎn de huánkuǎn qīxiàn shì sān nián",
+        targetTranslation = "Batas waktu pelunasan pinjaman ini adalah tiga tahun.",
+        dialogueSpeakerText = "不要把自己局限在舒适圈里多去尝试",
+        dialogueSpeakerPinyin = "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("年:nián", "这笔:Zhèbǐ", "期限:qīxiàn", "的:de", "三:sān", "借款:jièkuǎn", "是:shì", "还款:huánkuǎn"),
+        correctAnswer = "这笔,借款,的,还款,期限,是,三,年",
+        audioToSpeak = "这笔借款的还款期限是三年。"
+    ),
+    Exercise(
+        id = "u268_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要把自己局限在舒适圈里多去尝试",
+        targetPinyin = "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì",
+        targetTranslation = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.",
+        sentenceWithBlank = "____ 自己 局限 在 舒适圈 里 多去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要把:Búyàobǎ", "尝试:chángshì", "在:zài", "局限:júxiàn"),
+        correctAnswer = "不要把,尝试",
+        audioToSpeak = "不要把自己局限在舒适圈里多去尝试。"
+    ),
+    Exercise(
+        id = "u268_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这笔借款的还款期限是三年",
+        targetPinyin = "Zhèbǐ jièkuǎn de huánkuǎn qīxiàn shì sān nián",
+        targetTranslation = "Batas waktu pelunasan pinjaman ini adalah tiga tahun.",
+        sentenceWithBlank = "____ 借款 的 还款 期限 是 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这笔:Zhèbǐ", "年:nián", "期限:qīxiàn", "的:de"),
+        correctAnswer = "这笔,年",
+        audioToSpeak = "这笔借款的还款期限是三年。"
+    ),
+    Exercise(
         id = "u268_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

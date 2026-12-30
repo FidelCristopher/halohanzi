@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u163_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是很强的对手。",
+        targetPinyin = "Tā shì hěn qiángde duìshǒu.",
+        targetTranslation = "Dia adalah lawan yang sangat kuat.",
+        dialogueSpeakerText = "我们有很多优势。",
+        dialogueSpeakerPinyin = "Wǒmen yǒu hěn duō yōushì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("强的:qiángde", "是:shì", "对手。:duìshǒu.", "他:Tā", "很:hěn"),
+        correctAnswer = "他,是,很,强的,对手。",
+        audioToSpeak = "他是很强的对手。"
+    ),
+    Exercise(
+        id = "u163_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们有很多优势。",
+        targetPinyin = "Wǒmen yǒu hěn duō yōushì.",
+        targetTranslation = "Kami memiliki banyak keunggulan.",
+        dialogueSpeakerText = "他是很强的对手。",
+        dialogueSpeakerPinyin = "Tā shì hěn qiángde duìshǒu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "优势。:yōushì.", "多:duō", "我们:Wǒmen", "很:hěn"),
+        correctAnswer = "我们,有,很,多,优势。",
+        audioToSpeak = "我们有很多优势。"
+    ),
+    Exercise(
+        id = "u163_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是很强的对手。",
+        targetPinyin = "Tā shì hěn qiángde duìshǒu.",
+        targetTranslation = "Dia adalah lawan yang sangat kuat.",
+        sentenceWithBlank = "____ 是 很 强的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "对手。:duìshǒu.", "强的:qiángde", "是:shì"),
+        correctAnswer = "他,对手。",
+        audioToSpeak = "他是很强的对手。"
+    ),
+    Exercise(
+        id = "u163_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们有很多优势。",
+        targetPinyin = "Wǒmen yǒu hěn duō yōushì.",
+        targetTranslation = "Kami memiliki banyak keunggulan.",
+        sentenceWithBlank = "____ 有 很 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "优势。:yōushì.", "有:yǒu", "多:duō"),
+        correctAnswer = "我们,优势。",
+        audioToSpeak = "我们有很多优势。"
+    ),
+    Exercise(
         id = "u163_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u185_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很想姥姥。",
+        targetPinyin = "Wǒ hěn xiǎng lǎolao.",
+        targetTranslation = "Saya sangat rindu nenek.",
+        dialogueSpeakerText = "周末我去看姥姥。",
+        dialogueSpeakerPinyin = "Zhōumò wǒ qù kàn lǎolao.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "想:xiǎng", "姥姥。:lǎolao.", "很:hěn"),
+        correctAnswer = "我,很,想,姥姥。",
+        audioToSpeak = "我很想姥姥。"
+    ),
+    Exercise(
+        id = "u185_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我去看姥姥。",
+        targetPinyin = "Zhōumò wǒ qù kàn lǎolao.",
+        targetTranslation = "Akhir pekan saya pergi mengunjungi nenek.",
+        dialogueSpeakerText = "我很想姥姥。",
+        dialogueSpeakerPinyin = "Wǒ hěn xiǎng lǎolao.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "周末:Zhōumò", "看:kàn", "姥姥。:lǎolao.", "我:wǒ"),
+        correctAnswer = "周末,我,去,看,姥姥。",
+        audioToSpeak = "周末我去看姥姥。"
+    ),
+    Exercise(
+        id = "u185_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很想姥姥。",
+        targetPinyin = "Wǒ hěn xiǎng lǎolao.",
+        targetTranslation = "Saya sangat rindu nenek.",
+        sentenceWithBlank = "____ 很 想 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "姥姥。:lǎolao.", "想:xiǎng", "很:hěn"),
+        correctAnswer = "我,姥姥。",
+        audioToSpeak = "我很想姥姥。"
+    ),
+    Exercise(
+        id = "u185_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我去看姥姥。",
+        targetPinyin = "Zhōumò wǒ qù kàn lǎolao.",
+        targetTranslation = "Akhir pekan saya pergi mengunjungi nenek.",
+        sentenceWithBlank = "____ 我 去 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "姥姥。:lǎolao.", "去:qù", "看:kàn"),
+        correctAnswer = "周末,姥姥。",
+        audioToSpeak = "周末我去看姥姥。"
+    ),
+    Exercise(
         id = "u185_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

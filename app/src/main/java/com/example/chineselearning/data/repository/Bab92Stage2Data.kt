@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u92_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢看小说。",
+        targetPinyin = "Wǒ xǐhuan kàn xiǎoshuō.",
+        targetTranslation = "Saya suka membaca novel.",
+        dialogueSpeakerText = "你有什么看法？",
+        dialogueSpeakerPinyin = "Nǐ yǒu shénme kànfǎ?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看:kàn", "小说。:xiǎoshuō.", "喜欢:xǐhuan", "我:Wǒ"),
+        correctAnswer = "我,喜欢,看,小说。",
+        audioToSpeak = "我喜欢看小说。"
+    ),
+    Exercise(
+        id = "u92_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你有什么看法？",
+        targetPinyin = "Nǐ yǒu shénme kànfǎ?",
+        targetTranslation = "Apa pendapatmu?",
+        dialogueSpeakerText = "我喜欢看小说。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan kàn xiǎoshuō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "看法？:kànfǎ?", "什么:shénme", "你:Nǐ"),
+        correctAnswer = "你,有,什么,看法？",
+        audioToSpeak = "你有什么看法？"
+    ),
+    Exercise(
+        id = "u92_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢看小说。",
+        targetPinyin = "Wǒ xǐhuan kàn xiǎoshuō.",
+        targetTranslation = "Saya suka membaca novel.",
+        sentenceWithBlank = "____ 喜欢 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "小说。:xiǎoshuō.", "看:kàn", "喜欢:xǐhuan"),
+        correctAnswer = "我,小说。",
+        audioToSpeak = "我喜欢看小说。"
+    ),
+    Exercise(
+        id = "u92_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你有什么看法？",
+        targetPinyin = "Nǐ yǒu shénme kànfǎ?",
+        targetTranslation = "Apa pendapatmu?",
+        sentenceWithBlank = "____ 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "看法？:kànfǎ?", "有:yǒu", "什么:shénme"),
+        correctAnswer = "你,看法？",
+        audioToSpeak = "你有什么看法？"
+    ),
+    Exercise(
         id = "u92_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

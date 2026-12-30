@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u92_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她会弹钢琴。",
+        targetPinyin = "Tā huì tán gāngqín.",
+        targetTranslation = "Dia bisa bermain piano.",
+        dialogueSpeakerText = "哥哥拉着我。",
+        dialogueSpeakerPinyin = "Gēge lā zhe wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("会:huì", "钢琴。:gāngqín.", "弹:tán", "她:Tā"),
+        correctAnswer = "她,会,弹,钢琴。",
+        audioToSpeak = "她会弹钢琴。"
+    ),
+    Exercise(
+        id = "u92_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥拉着我。",
+        targetPinyin = "Gēge lā zhe wǒ.",
+        targetTranslation = "Kakak laki-laki menggandeng saya.",
+        dialogueSpeakerText = "她会弹钢琴。",
+        dialogueSpeakerPinyin = "Tā huì tán gāngqín.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("着:zhe", "拉:lā", "我。:wǒ.", "哥哥:Gēge"),
+        correctAnswer = "哥哥,拉,着,我。",
+        audioToSpeak = "哥哥拉着我。"
+    ),
+    Exercise(
+        id = "u92_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她会弹钢琴。",
+        targetPinyin = "Tā huì tán gāngqín.",
+        targetTranslation = "Dia bisa bermain piano.",
+        sentenceWithBlank = "____ 会 弹 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "钢琴。:gāngqín.", "会:huì", "弹:tán"),
+        correctAnswer = "她,钢琴。",
+        audioToSpeak = "她会弹钢琴。"
+    ),
+    Exercise(
+        id = "u92_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥拉着我。",
+        targetPinyin = "Gēge lā zhe wǒ.",
+        targetTranslation = "Kakak laki-laki menggandeng saya.",
+        sentenceWithBlank = "____ 拉 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "我。:wǒ.", "着:zhe", "拉:lā"),
+        correctAnswer = "哥哥,我。",
+        audioToSpeak = "哥哥拉着我。"
+    ),
+    Exercise(
         id = "u92_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

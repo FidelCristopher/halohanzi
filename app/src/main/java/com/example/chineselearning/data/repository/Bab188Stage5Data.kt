@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u188_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不能因为挫折就丧失信心",
+        targetPinyin = "Bùnéng yīnwèi cuòzhé jiù sàngshī xìnxīn",
+        targetTranslation = "Jangan kehilangan percaya diri hanya karena rintangan.",
+        dialogueSpeakerText = "环保成了大家关注的焦点",
+        dialogueSpeakerPinyin = "Huánbǎo chéng le dàjiā guānzhù de jiāodiǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("因为:yīnwèi", "就:jiù", "挫折:cuòzhé", "丧失:sàngshī", "信心:xìnxīn", "不能:Bùnéng"),
+        correctAnswer = "不能,因为,挫折,就,丧失,信心",
+        audioToSpeak = "不能因为挫折就丧失信心"
+    ),
+    Exercise(
+        id = "u188_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "环保成了大家关注的焦点",
+        targetPinyin = "Huánbǎo chéng le dàjiā guānzhù de jiāodiǎn",
+        targetTranslation = "Pelestarian lingkungan menjadi fokus perhatian semua orang.",
+        dialogueSpeakerText = "不能因为挫折就丧失信心",
+        dialogueSpeakerPinyin = "Bùnéng yīnwèi cuòzhé jiù sàngshī xìnxīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("成:chéng", "了:le", "关注:guānzhù", "的:de", "环保:Huánbǎo", "大家:dàjiā", "焦点:jiāodiǎn"),
+        correctAnswer = "环保,成,了,大家,关注,的,焦点",
+        audioToSpeak = "环保成了大家关注的焦点"
+    ),
+    Exercise(
+        id = "u188_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不能因为挫折就丧失信心",
+        targetPinyin = "Bùnéng yīnwèi cuòzhé jiù sàngshī xìnxīn",
+        targetTranslation = "Jangan kehilangan percaya diri hanya karena rintangan.",
+        sentenceWithBlank = "____ 因为 挫折 就 丧失 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不能:Bùnéng", "信心:xìnxīn", "因为:yīnwèi", "就:jiù"),
+        correctAnswer = "不能,信心",
+        audioToSpeak = "不能因为挫折就丧失信心"
+    ),
+    Exercise(
+        id = "u188_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "环保成了大家关注的焦点",
+        targetPinyin = "Huánbǎo chéng le dàjiā guānzhù de jiāodiǎn",
+        targetTranslation = "Pelestarian lingkungan menjadi fokus perhatian semua orang.",
+        sentenceWithBlank = "____ 成 了 大家 关注 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("环保:Huánbǎo", "焦点:jiāodiǎn", "成:chéng", "了:le"),
+        correctAnswer = "环保,焦点",
+        audioToSpeak = "环保成了大家关注的焦点"
+    ),
+    Exercise(
         id = "u188_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

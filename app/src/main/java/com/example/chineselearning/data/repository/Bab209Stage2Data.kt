@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u209_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "昨天打完网球今天手臂有点酸痛",
+        targetPinyin = "Zuótiān dǎ wán wǎngqiú jīntiān shǒubì yǒudiǎn suāntòng",
+        targetTranslation = "Kemarin selesai main tenis hari ini lengan agak pegal.",
+        dialogueSpeakerText = "小狗歪着脑袋好奇地看着我",
+        dialogueSpeakerPinyin = "Xiǎogǒu wāi zhe nǎodai hàoqí de kàn zhe wǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("手臂:shǒubì", "打:dǎ", "有点:yǒudiǎn", "网球:wǎngqiú", "今天:jīntiān", "完:wán", "酸痛:suāntòng", "昨天:Zuótiān"),
+        correctAnswer = "昨天,打,完,网球,今天,手臂,有点,酸痛",
+        audioToSpeak = "昨天打完网球今天手臂有点酸痛"
+    ),
+    Exercise(
+        id = "u209_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗歪着脑袋好奇地看着我",
+        targetPinyin = "Xiǎogǒu wāi zhe nǎodai hàoqí de kàn zhe wǒ",
+        targetTranslation = "Anak anjing memiringkan kepala menatapku penasaran.",
+        dialogueSpeakerText = "昨天打完网球今天手臂有点酸痛",
+        dialogueSpeakerPinyin = "Zuótiān dǎ wán wǎngqiú jīntiān shǒubì yǒudiǎn suāntòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("歪:wāi", "我:wǒ", "着:zhe", "地:de", "看:kàn", "好奇:hàoqí", "小狗:Xiǎogǒu", "着:zhe", "脑袋:nǎodai"),
+        correctAnswer = "小狗,歪,着,脑袋,好奇,地,看,着,我",
+        audioToSpeak = "小狗歪着脑袋好奇地看着我"
+    ),
+    Exercise(
+        id = "u209_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "昨天打完网球今天手臂有点酸痛",
+        targetPinyin = "Zuótiān dǎ wán wǎngqiú jīntiān shǒubì yǒudiǎn suāntòng",
+        targetTranslation = "Kemarin selesai main tenis hari ini lengan agak pegal.",
+        sentenceWithBlank = "____ 打 完 网球 今天 手臂 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("昨天:Zuótiān", "酸痛:suāntòng", "手臂:shǒubì", "打:dǎ"),
+        correctAnswer = "昨天,酸痛",
+        audioToSpeak = "昨天打完网球今天手臂有点酸痛"
+    ),
+    Exercise(
+        id = "u209_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗歪着脑袋好奇地看着我",
+        targetPinyin = "Xiǎogǒu wāi zhe nǎodai hàoqí de kàn zhe wǒ",
+        targetTranslation = "Anak anjing memiringkan kepala menatapku penasaran.",
+        sentenceWithBlank = "____ 歪 着 脑袋 好奇 地 看 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "我:wǒ", "歪:wāi", "着:zhe"),
+        correctAnswer = "小狗,我",
+        audioToSpeak = "小狗歪着脑袋好奇地看着我"
+    ),
+    Exercise(
         id = "u209_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

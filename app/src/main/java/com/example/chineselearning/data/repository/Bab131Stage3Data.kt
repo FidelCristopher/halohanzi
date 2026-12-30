@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u131_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天你真精神。",
+        targetPinyin = "Jīntiān nǐ zhēn jīngshen.",
+        targetTranslation = "Hari ini kamu tampak sangat bersemangat.",
+        dialogueSpeakerText = "团结就是力量。",
+        dialogueSpeakerPinyin = "Tuánjié jiùshì lìliàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "精神。:jīngshen.", "今天:Jīntiān", "真:zhēn"),
+        correctAnswer = "今天,你,真,精神。",
+        audioToSpeak = "今天你真精神。"
+    ),
+    Exercise(
+        id = "u131_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "团结就是力量。",
+        targetPinyin = "Tuánjié jiùshì lìliàng.",
+        targetTranslation = "Persatuan adalah kekuatan.",
+        dialogueSpeakerText = "今天你真精神。",
+        dialogueSpeakerPinyin = "Jīntiān nǐ zhēn jīngshen.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("力量。:lìliàng.", "就是:jiùshì", "团结:Tuánjié"),
+        correctAnswer = "团结,就是,力量。",
+        audioToSpeak = "团结就是力量。"
+    ),
+    Exercise(
+        id = "u131_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天你真精神。",
+        targetPinyin = "Jīntiān nǐ zhēn jīngshen.",
+        targetTranslation = "Hari ini kamu tampak sangat bersemangat.",
+        sentenceWithBlank = "____ 你 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "精神。:jīngshen.", "你:nǐ", "真:zhēn"),
+        correctAnswer = "今天,精神。",
+        audioToSpeak = "今天你真精神。"
+    ),
+    Exercise(
+        id = "u131_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "团结就是力量。",
+        targetPinyin = "Tuánjié jiùshì lìliàng.",
+        targetTranslation = "Persatuan adalah kekuatan.",
+        sentenceWithBlank = "____ 就是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("团结:Tuánjié", "力量。:lìliàng.", "就是:jiùshì", "你:nǐ"),
+        correctAnswer = "团结,力量。",
+        audioToSpeak = "团结就是力量。"
+    ),
+    Exercise(
         id = "u131_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

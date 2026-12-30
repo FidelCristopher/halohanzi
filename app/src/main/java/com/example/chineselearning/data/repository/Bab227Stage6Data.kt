@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u227_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "抱歉这两个会议时间冲突了需要调整",
+        targetPinyin = "Bàoqiàn zhè liǎng gè huìyì shíjiān chōngtū le xūyào tiáozhěng",
+        targetTranslation = "Maaf jadwal kedua rapat ini bentrok, perlu disesuaikan.",
+        dialogueSpeakerText = "升级防火墙可以有效抵御网络攻击",
+        dialogueSpeakerPinyin = "Shēngjí fánghuǒqiáng kěyǐ yǒuxiào dǐyù wǎngluò gōngjī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冲突:chōngtū", "两:liǎng", "会议:huìyì", "需要:xūyào", "这:zhè", "调整:tiáozhěng", "时间:shíjiān", "抱歉:Bàoqiàn", "了:le", "个:gè"),
+        correctAnswer = "抱歉,这,两,个,会议,时间,冲突,了,需要,调整",
+        audioToSpeak = "抱歉这两个会议时间冲突了需要调整"
+    ),
+    Exercise(
+        id = "u227_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "升级防火墙可以有效抵御网络攻击",
+        targetPinyin = "Shēngjí fánghuǒqiáng kěyǐ yǒuxiào dǐyù wǎngluò gōngjī",
+        targetTranslation = "Memperbarui firewall efektif menangkal serangan siber.",
+        dialogueSpeakerText = "抱歉这两个会议时间冲突了需要调整",
+        dialogueSpeakerPinyin = "Bàoqiàn zhè liǎng gè huìyì shíjiān chōngtū le xūyào tiáozhěng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("升级:Shēngjí", "网络:wǎngluò", "有效:yǒuxiào", "可以:kěyǐ", "抵御:dǐyù", "防火墙:fánghuǒqiáng", "攻击:gōngjī"),
+        correctAnswer = "升级,防火墙,可以,有效,抵御,网络,攻击",
+        audioToSpeak = "升级防火墙可以有效抵御网络攻击"
+    ),
+    Exercise(
+        id = "u227_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "抱歉这两个会议时间冲突了需要调整",
+        targetPinyin = "Bàoqiàn zhè liǎng gè huìyì shíjiān chōngtū le xūyào tiáozhěng",
+        targetTranslation = "Maaf jadwal kedua rapat ini bentrok, perlu disesuaikan.",
+        sentenceWithBlank = "____ 这 两 个 会议 时间 冲突 了 需要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("抱歉:Bàoqiàn", "调整:tiáozhěng", "冲突:chōngtū", "两:liǎng"),
+        correctAnswer = "抱歉,调整",
+        audioToSpeak = "抱歉这两个会议时间冲突了需要调整"
+    ),
+    Exercise(
+        id = "u227_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "升级防火墙可以有效抵御网络攻击",
+        targetPinyin = "Shēngjí fánghuǒqiáng kěyǐ yǒuxiào dǐyù wǎngluò gōngjī",
+        targetTranslation = "Memperbarui firewall efektif menangkal serangan siber.",
+        sentenceWithBlank = "____ 防火墙 可以 有效 抵御 网络 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("升级:Shēngjí", "攻击:gōngjī", "网络:wǎngluò", "有效:yǒuxiào"),
+        correctAnswer = "升级,攻击",
+        audioToSpeak = "升级防火墙可以有效抵御网络攻击"
+    ),
+    Exercise(
         id = "u227_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

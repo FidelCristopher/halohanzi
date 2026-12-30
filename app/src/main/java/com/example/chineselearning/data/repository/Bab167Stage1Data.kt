@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u167_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我步行去学校。",
+        targetPinyin = "Wǒ bùxíng qù xuéxiào.",
+        targetTranslation = "Saya berjalan kaki ke sekolah.",
+        dialogueSpeakerText = "老人慢慢地行走。",
+        dialogueSpeakerPinyin = "Lǎorén mànmàn de xíngzǒu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "学校。:xuéxiào.", "步行:bùxíng", "去:qù"),
+        correctAnswer = "我,步行,去,学校。",
+        audioToSpeak = "我步行去学校。"
+    ),
+    Exercise(
+        id = "u167_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老人慢慢地行走。",
+        targetPinyin = "Lǎorén mànmàn de xíngzǒu.",
+        targetTranslation = "Orang tua itu berjalan dengan perlahan.",
+        dialogueSpeakerText = "我步行去学校。",
+        dialogueSpeakerPinyin = "Wǒ bùxíng qù xuéxiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("行走。:xíngzǒu.", "地:de", "老人:Lǎorén", "慢慢:mànmàn"),
+        correctAnswer = "老人,慢慢,地,行走。",
+        audioToSpeak = "老人慢慢地行走。"
+    ),
+    Exercise(
+        id = "u167_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我步行去学校。",
+        targetPinyin = "Wǒ bùxíng qù xuéxiào.",
+        targetTranslation = "Saya berjalan kaki ke sekolah.",
+        sentenceWithBlank = "____ 步行 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "学校。:xuéxiào.", "步行:bùxíng", "去:qù"),
+        correctAnswer = "我,学校。",
+        audioToSpeak = "我步行去学校。"
+    ),
+    Exercise(
+        id = "u167_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老人慢慢地行走。",
+        targetPinyin = "Lǎorén mànmàn de xíngzǒu.",
+        targetTranslation = "Orang tua itu berjalan dengan perlahan.",
+        sentenceWithBlank = "____ 慢慢 地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老人:Lǎorén", "行走。:xíngzǒu.", "地:de", "慢慢:mànmàn"),
+        correctAnswer = "老人,行走。",
+        audioToSpeak = "老人慢慢地行走。"
+    ),
+    Exercise(
         id = "u167_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

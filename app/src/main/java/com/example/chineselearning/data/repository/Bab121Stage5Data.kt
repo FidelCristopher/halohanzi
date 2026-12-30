@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u121_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司需要优秀的人才。",
+        targetPinyin = "Gōngsī xūyào yōuxiùde réncái.",
+        targetTranslation = "Perusahaan membutuhkan talenta yang unggul.",
+        dialogueSpeakerText = "这个湖是人工的。",
+        dialogueSpeakerPinyin = "Zhège hú shì réngōng de.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公司:Gōngsī", "需要:xūyào", "人才。:réncái.", "优秀的:yōuxiùde"),
+        correctAnswer = "公司,需要,优秀的,人才。",
+        audioToSpeak = "公司需要优秀的人才。"
+    ),
+    Exercise(
+        id = "u121_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个湖是人工的。",
+        targetPinyin = "Zhège hú shì réngōng de.",
+        targetTranslation = "Danau ini adalah buatan manusia.",
+        dialogueSpeakerText = "公司需要优秀的人才。",
+        dialogueSpeakerPinyin = "Gōngsī xūyào yōuxiùde réncái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("湖:hú", "人工:réngōng", "这个:Zhège", "是:shì", "的。:de."),
+        correctAnswer = "这个,湖,是,人工,的。",
+        audioToSpeak = "这个湖是人工的。"
+    ),
+    Exercise(
+        id = "u121_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司需要优秀的人才。",
+        targetPinyin = "Gōngsī xūyào yōuxiùde réncái.",
+        targetTranslation = "Perusahaan membutuhkan talenta yang unggul.",
+        sentenceWithBlank = "____ 需要 优秀的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "人才。:réncái.", "需要:xūyào", "优秀的:yōuxiùde"),
+        correctAnswer = "公司,人才。",
+        audioToSpeak = "公司需要优秀的人才。"
+    ),
+    Exercise(
+        id = "u121_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个湖是人工的。",
+        targetPinyin = "Zhège hú shì réngōng de.",
+        targetTranslation = "Danau ini adalah buatan manusia.",
+        sentenceWithBlank = "____ 湖 是 人工 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "的。:de.", "湖:hú", "人工:réngōng"),
+        correctAnswer = "这个,的。",
+        audioToSpeak = "这个湖是人工的。"
+    ),
+    Exercise(
         id = "u121_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

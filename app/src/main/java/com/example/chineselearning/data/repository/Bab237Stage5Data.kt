@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u237_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夫妻之间偶尔吵架很正常",
+        targetPinyin = "Fūqī zhījiān ǒu'ěr chǎojià hěn zhèngcháng",
+        targetTranslation = "Pasangan suami istri sesekali bertengkar itu hal biasa.",
+        dialogueSpeakerText = "小朋友之间要友好相处别打架",
+        dialogueSpeakerPinyin = "Xiǎopéngyou zhījiān yào yǒuhǎo xiāngchǔ bié dǎjià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("之间:zhījiān", "很:hěn", "夫妻:Fūqī", "正常:zhèngcháng", "偶尔:ǒu'ěr", "吵架:chǎojià"),
+        correctAnswer = "夫妻,之间,偶尔,吵架,很,正常",
+        audioToSpeak = "夫妻之间偶尔吵架很正常。"
+    ),
+    Exercise(
+        id = "u237_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小朋友之间要友好相处别打架",
+        targetPinyin = "Xiǎopéngyou zhījiān yào yǒuhǎo xiāngchǔ bié dǎjià",
+        targetTranslation = "Sesama anak-anak harus rukun, jangan berkelahi.",
+        dialogueSpeakerText = "夫妻之间偶尔吵架很正常",
+        dialogueSpeakerPinyin = "Fūqī zhījiān ǒu'ěr chǎojià hěn zhèngcháng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小朋友:Xiǎopéngyou", "之间:zhījiān", "打架:dǎjià", "要:yào", "别:bié", "友好:yǒuhǎo", "相处:xiāngchǔ"),
+        correctAnswer = "小朋友,之间,要,友好,相处,别,打架",
+        audioToSpeak = "小朋友之间要友好相处别打架。"
+    ),
+    Exercise(
+        id = "u237_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夫妻之间偶尔吵架很正常",
+        targetPinyin = "Fūqī zhījiān ǒu'ěr chǎojià hěn zhèngcháng",
+        targetTranslation = "Pasangan suami istri sesekali bertengkar itu hal biasa.",
+        sentenceWithBlank = "____ 之间 偶尔 吵架 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夫妻:Fūqī", "正常:zhèngcháng", "之间:zhījiān", "很:hěn"),
+        correctAnswer = "夫妻,正常",
+        audioToSpeak = "夫妻之间偶尔吵架很正常。"
+    ),
+    Exercise(
+        id = "u237_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小朋友之间要友好相处别打架",
+        targetPinyin = "Xiǎopéngyou zhījiān yào yǒuhǎo xiāngchǔ bié dǎjià",
+        targetTranslation = "Sesama anak-anak harus rukun, jangan berkelahi.",
+        sentenceWithBlank = "____ 之间 要 友好 相处 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小朋友:Xiǎopéngyou", "打架:dǎjià", "之间:zhījiān", "要:yào"),
+        correctAnswer = "小朋友,打架",
+        audioToSpeak = "小朋友之间要友好相处别打架。"
+    ),
+    Exercise(
         id = "u237_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u192_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种护肤品使用的是天然原料",
+        targetPinyin = "Zhè zhǒng hùfūpǐn shǐyòng de shì tiānrán yuánliào",
+        targetTranslation = "Produk perawatan kulit ini memakai bahan alami.",
+        dialogueSpeakerText = "这场火灾是人为原因造成的",
+        dialogueSpeakerPinyin = "Zhè chǎng huǒzāi shì rénwéi yuányīn zàochéng de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("原料:yuánliào", "护肤品:hùfūpǐn", "使用:shǐyòng", "的:de", "种:zhǒng", "这:Zhè", "是:shì", "天然:tiānrán"),
+        correctAnswer = "这,种,护肤品,使用,的,是,天然,原料",
+        audioToSpeak = "这种护肤品使用的是天然原料"
+    ),
+    Exercise(
+        id = "u192_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这场火灾是人为原因造成的",
+        targetPinyin = "Zhè chǎng huǒzāi shì rénwéi yuányīn zàochéng de",
+        targetTranslation = "Kebakaran ini disebabkan oleh faktor manusia.",
+        dialogueSpeakerText = "这种护肤品使用的是天然原料",
+        dialogueSpeakerPinyin = "Zhè zhǒng hùfūpǐn shǐyòng de shì tiānrán yuánliào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "场:chǎng", "这:Zhè", "火灾:huǒzāi", "人为:rénwéi", "造成:zàochéng", "原因:yuányīn", "的:de"),
+        correctAnswer = "这,场,火灾,是,人为,原因,造成,的",
+        audioToSpeak = "这场火灾是人为原因造成的"
+    ),
+    Exercise(
+        id = "u192_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种护肤品使用的是天然原料",
+        targetPinyin = "Zhè zhǒng hùfūpǐn shǐyòng de shì tiānrán yuánliào",
+        targetTranslation = "Produk perawatan kulit ini memakai bahan alami.",
+        sentenceWithBlank = "____ 种 护肤品 使用 的 是 天然 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "原料:yuánliào", "护肤品:hùfūpǐn", "使用:shǐyòng"),
+        correctAnswer = "这,原料",
+        audioToSpeak = "这种护肤品使用的是天然原料"
+    ),
+    Exercise(
+        id = "u192_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这场火灾是人为原因造成的",
+        targetPinyin = "Zhè chǎng huǒzāi shì rénwéi yuányīn zàochéng de",
+        targetTranslation = "Kebakaran ini disebabkan oleh faktor manusia.",
+        sentenceWithBlank = "____ 场 火灾 是 人为 原因 造成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的:de", "是:shì", "场:chǎng"),
+        correctAnswer = "这,的",
+        audioToSpeak = "这场火灾是人为原因造成的"
+    ),
+    Exercise(
         id = "u192_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

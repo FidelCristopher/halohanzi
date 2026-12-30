@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab266Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u266_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "按照屏幕上的提示操作非常简单",
+        targetPinyin = "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān",
+        targetTranslation = "Mengikuti petunjuk di layar sangat mudah dilakukan.",
+        dialogueSpeakerText = "我已经大致了解了这个项目的流程",
+        dialogueSpeakerPinyin = "Wǒyǐjīng dàzhì liǎojiě le zhège xiàngmù de liúchéng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("简单:jiǎndān", "上:shàng", "按照:Ànzhào", "操作:cāozuò", "的:de", "提示:tíshì", "非常:fēicháng", "屏幕:píngmù"),
+        correctAnswer = "按照,屏幕,上,的,提示,操作,非常,简单",
+        audioToSpeak = "按照屏幕上的提示操作非常简单。"
+    ),
+    Exercise(
+        id = "u266_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经大致了解了这个项目的流程",
+        targetPinyin = "Wǒyǐjīng dàzhì liǎojiě le zhège xiàngmù de liúchéng",
+        targetTranslation = "Saya sudah memahami garis besar alur proyek ini.",
+        dialogueSpeakerText = "按照屏幕上的提示操作非常简单",
+        dialogueSpeakerPinyin = "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "大致:dàzhì", "流程:liúchéng", "我已经:Wǒyǐjīng", "了:le", "项目:xiàngmù", "了解:liǎojiě", "这个:zhège"),
+        correctAnswer = "我已经,大致,了解,了,这个,项目,的,流程",
+        audioToSpeak = "我已经大致了解了这个项目的流程。"
+    ),
+    Exercise(
+        id = "u266_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "按照屏幕上的提示操作非常简单",
+        targetPinyin = "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān",
+        targetTranslation = "Mengikuti petunjuk di layar sangat mudah dilakukan.",
+        sentenceWithBlank = "____ 屏幕 上 的 提示 操作 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("按照:Ànzhào", "简单:jiǎndān", "上:shàng", "操作:cāozuò"),
+        correctAnswer = "按照,简单",
+        audioToSpeak = "按照屏幕上的提示操作非常简单。"
+    ),
+    Exercise(
+        id = "u266_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经大致了解了这个项目的流程",
+        targetPinyin = "Wǒyǐjīng dàzhì liǎojiě le zhège xiàngmù de liúchéng",
+        targetTranslation = "Saya sudah memahami garis besar alur proyek ini.",
+        sentenceWithBlank = "____ 大致 了解 了 这个 项目 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我已经:Wǒyǐjīng", "流程:liúchéng", "的:de", "大致:dàzhì"),
+        correctAnswer = "我已经,流程",
+        audioToSpeak = "我已经大致了解了这个项目的流程。"
+    ),
+    Exercise(
         id = "u266_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

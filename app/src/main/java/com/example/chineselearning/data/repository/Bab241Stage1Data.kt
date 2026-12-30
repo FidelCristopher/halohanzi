@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u241_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家分工明确工作效率提高很多",
+        targetPinyin = "Dàjiā fēngōng míngquè gōngzuò xiàolǜ tígāo hěnduō",
+        targetTranslation = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat.",
+        dialogueSpeakerText = "我们需要提前协调好会议时间",
+        dialogueSpeakerPinyin = "Wǒmen xūyào tíqián xiétiáo hǎo huìyì shíjiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作:gōngzuò", "明确:míngquè", "大家:Dàjiā", "提高:tígāo", "分工:fēngōng", "效率:xiàolǜ", "很多:hěnduō"),
+        correctAnswer = "大家,分工,明确,工作,效率,提高,很多",
+        audioToSpeak = "大家分工明确工作效率提高很多。"
+    ),
+    Exercise(
+        id = "u241_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们需要提前协调好会议时间",
+        targetPinyin = "Wǒmen xūyào tíqián xiétiáo hǎo huìyì shíjiān",
+        targetTranslation = "Kita perlu mengoordinasikan waktu rapat lebih awal.",
+        dialogueSpeakerText = "大家分工明确工作效率提高很多",
+        dialogueSpeakerPinyin = "Dàjiā fēngōng míngquè gōngzuò xiàolǜ tígāo hěnduō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提前:tíqián", "需要:xūyào", "会议:huìyì", "好:hǎo", "我们:Wǒmen", "时间:shíjiān", "协调:xiétiáo"),
+        correctAnswer = "我们,需要,提前,协调,好,会议,时间",
+        audioToSpeak = "我们需要提前协调好会议时间。"
+    ),
+    Exercise(
+        id = "u241_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家分工明确工作效率提高很多",
+        targetPinyin = "Dàjiā fēngōng míngquè gōngzuò xiàolǜ tígāo hěnduō",
+        targetTranslation = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat.",
+        sentenceWithBlank = "____ 分工 明确 工作 效率 提高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "很多:hěnduō", "工作:gōngzuò", "明确:míngquè"),
+        correctAnswer = "大家,很多",
+        audioToSpeak = "大家分工明确工作效率提高很多。"
+    ),
+    Exercise(
+        id = "u241_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们需要提前协调好会议时间",
+        targetPinyin = "Wǒmen xūyào tíqián xiétiáo hǎo huìyì shíjiān",
+        targetTranslation = "Kita perlu mengoordinasikan waktu rapat lebih awal.",
+        sentenceWithBlank = "____ 需要 提前 协调 好 会议 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "时间:shíjiān", "提前:tíqián", "需要:xūyào"),
+        correctAnswer = "我们,时间",
+        audioToSpeak = "我们需要提前协调好会议时间。"
+    ),
+    Exercise(
         id = "u241_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

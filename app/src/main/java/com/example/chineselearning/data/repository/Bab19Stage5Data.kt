@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u19_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店味道不错",
+        targetPinyin = "Zhè jiā diàn wèidào búcuò",
+        targetTranslation = "Rasa di kedai ini lumayan enak.",
+        dialogueSpeakerText = "这本书真有意思",
+        dialogueSpeakerPinyin = "Zhè běn shū zhēn yǒuyìsi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "店:diàn", "味道:wèidào", "不错:búcuò", "家:jiā"),
+        correctAnswer = "这,家,店,味道,不错",
+        audioToSpeak = "这家店味道不错。"
+    ),
+    Exercise(
+        id = "u19_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书真有意思",
+        targetPinyin = "Zhè běn shū zhēn yǒuyìsi",
+        targetTranslation = "Buku ini benar-benar menarik.",
+        dialogueSpeakerText = "这家店味道不错",
+        dialogueSpeakerPinyin = "Zhè jiā diàn wèidào búcuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有意思:yǒuyìsi", "本:běn", "真:zhēn", "书:shū", "这:Zhè"),
+        correctAnswer = "这,本,书,真,有意思",
+        audioToSpeak = "这本书真有意思。"
+    ),
+    Exercise(
+        id = "u19_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店味道不错",
+        targetPinyin = "Zhè jiā diàn wèidào búcuò",
+        targetTranslation = "Rasa di kedai ini lumayan enak.",
+        sentenceWithBlank = "____ 家 店 味道 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "不错:búcuò", "店:diàn", "味道:wèidào"),
+        correctAnswer = "这,不错",
+        audioToSpeak = "这家店味道不错。"
+    ),
+    Exercise(
+        id = "u19_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书真有意思",
+        targetPinyin = "Zhè běn shū zhēn yǒuyìsi",
+        targetTranslation = "Buku ini benar-benar menarik.",
+        sentenceWithBlank = "____ 本 书 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "有意思:yǒuyìsi", "本:běn", "真:zhēn"),
+        correctAnswer = "这,有意思",
+        audioToSpeak = "这本书真有意思。"
+    ),
+    Exercise(
         id = "u19_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

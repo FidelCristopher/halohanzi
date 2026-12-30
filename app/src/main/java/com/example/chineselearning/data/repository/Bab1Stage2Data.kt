@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab1Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u1_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我是大学学生",
+        targetPinyin = "Wǒ shì dàxué xuéshēng",
+        targetTranslation = "Saya adalah mahasiswa.",
+        dialogueSpeakerText = "王老师早上好",
+        dialogueSpeakerPinyin = "Wáng lǎoshī zǎoshang hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大学:dàxué", "学生:xuéshēng", "是:shì", "我:Wǒ"),
+        correctAnswer = "我,是,大学,学生",
+        audioToSpeak = "我是大学学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "王老师早上好",
+        targetPinyin = "Wáng lǎoshī zǎoshang hǎo",
+        targetTranslation = "Selamat pagi, Guru Wang.",
+        dialogueSpeakerText = "我是大学学生",
+        dialogueSpeakerPinyin = "Wǒ shì dàxué xuéshēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:lǎoshī", "王:Wáng", "好:hǎo", "早上:zǎoshang"),
+        correctAnswer = "王,老师,早上,好",
+        audioToSpeak = "王老师早上好。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我是大学学生",
+        targetPinyin = "Wǒ shì dàxué xuéshēng",
+        targetTranslation = "Saya adalah mahasiswa.",
+        sentenceWithBlank = "____ 是 大学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "学生:xuéshēng", "大学:dàxué", "是:shì"),
+        correctAnswer = "我,学生",
+        audioToSpeak = "我是大学学生。"
+    ),
+    Exercise(
+        id = "u1_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "王老师早上好",
+        targetPinyin = "Wáng lǎoshī zǎoshang hǎo",
+        targetTranslation = "Selamat pagi, Guru Wang.",
+        sentenceWithBlank = "____ 老师 早上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("王:Wáng", "好:hǎo", "老师:lǎoshī", "早上:zǎoshang"),
+        correctAnswer = "王,好",
+        audioToSpeak = "王老师早上好。"
+    ),
+    Exercise(
         id = "u1_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

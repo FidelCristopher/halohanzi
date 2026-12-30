@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u169_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "成绩明天公布。",
+        targetPinyin = "Chéngjì míngtiān gōngbù.",
+        targetTranslation = "Nilai akan diumumkan besok.",
+        dialogueSpeakerText = "新年即将到来。",
+        dialogueSpeakerPinyin = "Xīn nián jíjiāng dàolái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明天:míngtiān", "公布。:gōngbù.", "成绩:Chéngjì"),
+        correctAnswer = "成绩,明天,公布。",
+        audioToSpeak = "成绩明天公布。"
+    ),
+    Exercise(
+        id = "u169_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新年即将到来。",
+        targetPinyin = "Xīn nián jíjiāng dàolái.",
+        targetTranslation = "Tahun baru akan segera tiba.",
+        dialogueSpeakerText = "成绩明天公布。",
+        dialogueSpeakerPinyin = "Chéngjì míngtiān gōngbù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("年:nián", "到来。:dàolái.", "新:Xīn", "即将:jíjiāng"),
+        correctAnswer = "新,年,即将,到来。",
+        audioToSpeak = "新年即将到来。"
+    ),
+    Exercise(
+        id = "u169_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "成绩明天公布。",
+        targetPinyin = "Chéngjì míngtiān gōngbù.",
+        targetTranslation = "Nilai akan diumumkan besok.",
+        sentenceWithBlank = "____ 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("成绩:Chéngjì", "公布。:gōngbù.", "明天:míngtiān", "年:nián"),
+        correctAnswer = "成绩,公布。",
+        audioToSpeak = "成绩明天公布。"
+    ),
+    Exercise(
+        id = "u169_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新年即将到来。",
+        targetPinyin = "Xīn nián jíjiāng dàolái.",
+        targetTranslation = "Tahun baru akan segera tiba.",
+        sentenceWithBlank = "____ 年 即将 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "到来。:dàolái.", "年:nián", "即将:jíjiāng"),
+        correctAnswer = "新,到来。",
+        audioToSpeak = "新年即将到来。"
+    ),
+    Exercise(
         id = "u169_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

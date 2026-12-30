@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u121_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹很独立。",
+        targetPinyin = "Mèimei hěn dúlì.",
+        targetTranslation = "Adik perempuan sangat mandiri.",
+        dialogueSpeakerText = "你真了不起！",
+        dialogueSpeakerPinyin = "Nǐ zhēn liǎobuqǐ!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妹妹:Mèimei", "独立。:dúlì.", "很:hěn"),
+        correctAnswer = "妹妹,很,独立。",
+        audioToSpeak = "妹妹很独立。"
+    ),
+    Exercise(
+        id = "u121_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你真了不起！",
+        targetPinyin = "Nǐ zhēn liǎobuqǐ!",
+        targetTranslation = "Kamu sungguh luar biasa!",
+        dialogueSpeakerText = "妹妹很独立。",
+        dialogueSpeakerPinyin = "Mèimei hěn dúlì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:Nǐ", "真:zhēn", "了不起！:liǎobuqǐ!"),
+        correctAnswer = "你,真,了不起！",
+        audioToSpeak = "你真了不起！"
+    ),
+    Exercise(
+        id = "u121_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹很独立。",
+        targetPinyin = "Mèimei hěn dúlì.",
+        targetTranslation = "Adik perempuan sangat mandiri.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "独立。:dúlì.", "很:hěn", "你:Nǐ"),
+        correctAnswer = "妹妹,独立。",
+        audioToSpeak = "妹妹很独立。"
+    ),
+    Exercise(
+        id = "u121_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你真了不起！",
+        targetPinyin = "Nǐ zhēn liǎobuqǐ!",
+        targetTranslation = "Kamu sungguh luar biasa!",
+        sentenceWithBlank = "____ 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了不起！:liǎobuqǐ!", "真:zhēn", "妹妹:Mèimei"),
+        correctAnswer = "你,了不起！",
+        audioToSpeak = "你真了不起！"
+    ),
+    Exercise(
         id = "u121_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

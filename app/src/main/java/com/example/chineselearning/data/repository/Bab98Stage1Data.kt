@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u98_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的错误。",
+        targetPinyin = "Zhè shì wǒde cuòwù.",
+        targetTranslation = "Ini adalah kesalahanku.",
+        dialogueSpeakerText = "你误会我了。",
+        dialogueSpeakerPinyin = "Nǐ wùhuì wǒ le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我的:wǒde", "错误。:cuòwù.", "这:Zhè", "是:shì"),
+        correctAnswer = "这,是,我的,错误。",
+        audioToSpeak = "这是我的错误。"
+    ),
+    Exercise(
+        id = "u98_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你误会我了。",
+        targetPinyin = "Nǐ wùhuì wǒ le.",
+        targetTranslation = "Kamu salah paham padaku.",
+        dialogueSpeakerText = "这是我的错误。",
+        dialogueSpeakerPinyin = "Zhè shì wǒde cuòwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("误会:wùhuì", "我:wǒ", "你:Nǐ", "了。:le."),
+        correctAnswer = "你,误会,我,了。",
+        audioToSpeak = "你误会我了。"
+    ),
+    Exercise(
+        id = "u98_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的错误。",
+        targetPinyin = "Zhè shì wǒde cuòwù.",
+        targetTranslation = "Ini adalah kesalahanku.",
+        sentenceWithBlank = "____ 是 我的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "错误。:cuòwù.", "我的:wǒde", "是:shì"),
+        correctAnswer = "这,错误。",
+        audioToSpeak = "这是我的错误。"
+    ),
+    Exercise(
+        id = "u98_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你误会我了。",
+        targetPinyin = "Nǐ wùhuì wǒ le.",
+        targetTranslation = "Kamu salah paham padaku.",
+        sentenceWithBlank = "____ 误会 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了。:le.", "误会:wùhuì", "我:wǒ"),
+        correctAnswer = "你,了。",
+        audioToSpeak = "你误会我了。"
+    ),
+    Exercise(
         id = "u98_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

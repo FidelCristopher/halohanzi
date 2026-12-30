@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u211_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟对天文学抱有非常浓厚的兴趣",
+        targetPinyin = "Dìdi duì tiānwénxué bàoyǒu fēicháng nónghòu de xìngqù",
+        targetTranslation = "Adik memiliki minat sangat kuat terhadap astronomi.",
+        dialogueSpeakerText = "花园里开满了色彩鲜艳的郁金香",
+        dialogueSpeakerPinyin = "Huāyuán lǐ kāi mǎn le sècǎi xiānyàn de yùjīnxiāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("抱有:bàoyǒu", "浓厚:nónghòu", "天文学:tiānwénxué", "的:de", "对:duì", "兴趣:xìngqù", "非常:fēicháng", "弟弟:Dìdi"),
+        correctAnswer = "弟弟,对,天文学,抱有,非常,浓厚,的,兴趣",
+        audioToSpeak = "弟弟对天文学抱有非常浓厚的兴趣"
+    ),
+    Exercise(
+        id = "u211_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "花园里开满了色彩鲜艳的郁金香",
+        targetPinyin = "Huāyuán lǐ kāi mǎn le sècǎi xiānyàn de yùjīnxiāng",
+        targetTranslation = "Di kebun bermekaran tulip berwarna cerah.",
+        dialogueSpeakerText = "弟弟对天文学抱有非常浓厚的兴趣",
+        dialogueSpeakerPinyin = "Dìdi duì tiānwénxué bàoyǒu fēicháng nónghòu de xìngqù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "开:kāi", "鲜艳:xiānyàn", "色彩:sècǎi", "郁金香:yùjīnxiāng", "花园:Huāyuán", "满:mǎn", "的:de", "了:le"),
+        correctAnswer = "花园,里,开,满,了,色彩,鲜艳,的,郁金香",
+        audioToSpeak = "花园里开满了色彩鲜艳的郁金香"
+    ),
+    Exercise(
+        id = "u211_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟对天文学抱有非常浓厚的兴趣",
+        targetPinyin = "Dìdi duì tiānwénxué bàoyǒu fēicháng nónghòu de xìngqù",
+        targetTranslation = "Adik memiliki minat sangat kuat terhadap astronomi.",
+        sentenceWithBlank = "____ 对 天文学 抱有 非常 浓厚 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "兴趣:xìngqù", "抱有:bàoyǒu", "浓厚:nónghòu"),
+        correctAnswer = "弟弟,兴趣",
+        audioToSpeak = "弟弟对天文学抱有非常浓厚的兴趣"
+    ),
+    Exercise(
+        id = "u211_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "花园里开满了色彩鲜艳的郁金香",
+        targetPinyin = "Huāyuán lǐ kāi mǎn le sècǎi xiānyàn de yùjīnxiāng",
+        targetTranslation = "Di kebun bermekaran tulip berwarna cerah.",
+        sentenceWithBlank = "____ 里 开 满 了 色彩 鲜艳 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("花园:Huāyuán", "郁金香:yùjīnxiāng", "里:lǐ", "开:kāi"),
+        correctAnswer = "花园,郁金香",
+        audioToSpeak = "花园里开满了色彩鲜艳的郁金香"
+    ),
+    Exercise(
         id = "u211_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

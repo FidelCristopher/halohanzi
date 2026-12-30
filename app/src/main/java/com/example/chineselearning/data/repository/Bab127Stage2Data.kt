@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u127_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她笑着挥手。",
+        targetPinyin = "Tā xiàozhe huī shǒu.",
+        targetTranslation = "Dia melambaikan tangan sambil tersenyum.",
+        dialogueSpeakerText = "别碰这杯热水。",
+        dialogueSpeakerPinyin = "Bié pèng zhèbēi rèshuǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("手。:shǒu.", "她:Tā", "笑着:xiàozhe", "挥:huī"),
+        correctAnswer = "她,笑着,挥,手。",
+        audioToSpeak = "她笑着挥手。"
+    ),
+    Exercise(
+        id = "u127_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别碰这杯热水。",
+        targetPinyin = "Bié pèng zhèbēi rèshuǐ.",
+        targetTranslation = "Jangan sentuh segelas air panas ini.",
+        dialogueSpeakerText = "她笑着挥手。",
+        dialogueSpeakerPinyin = "Tā xiàozhe huī shǒu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("碰:pèng", "别:Bié", "这杯:zhèbēi", "热水。:rèshuǐ."),
+        correctAnswer = "别,碰,这杯,热水。",
+        audioToSpeak = "别碰这杯热水。"
+    ),
+    Exercise(
+        id = "u127_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她笑着挥手。",
+        targetPinyin = "Tā xiàozhe huī shǒu.",
+        targetTranslation = "Dia melambaikan tangan sambil tersenyum.",
+        sentenceWithBlank = "____ 笑着 挥 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "手。:shǒu.", "笑着:xiàozhe", "挥:huī"),
+        correctAnswer = "她,手。",
+        audioToSpeak = "她笑着挥手。"
+    ),
+    Exercise(
+        id = "u127_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别碰这杯热水。",
+        targetPinyin = "Bié pèng zhèbēi rèshuǐ.",
+        targetTranslation = "Jangan sentuh segelas air panas ini.",
+        sentenceWithBlank = "____ 碰 这杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "热水。:rèshuǐ.", "碰:pèng", "这杯:zhèbēi"),
+        correctAnswer = "别,热水。",
+        audioToSpeak = "别碰这杯热水。"
+    ),
+    Exercise(
         id = "u127_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

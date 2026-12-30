@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u96_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里禁止停车。",
+        targetPinyin = "Zhèlǐ jìnzhǐ tíngchē.",
+        targetTranslation = "Di sini dilarang parkir.",
+        dialogueSpeakerText = "交警在路边。",
+        dialogueSpeakerPinyin = "Jiāojǐng zài lùbiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("停车。:tíngchē.", "这里:Zhèlǐ", "禁止:jìnzhǐ"),
+        correctAnswer = "这里,禁止,停车。",
+        audioToSpeak = "这里禁止停车。"
+    ),
+    Exercise(
+        id = "u96_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "交警在路边。",
+        targetPinyin = "Jiāojǐng zài lùbiān.",
+        targetTranslation = "Polisi lalu lintas ada di pinggir jalan.",
+        dialogueSpeakerText = "这里禁止停车。",
+        dialogueSpeakerPinyin = "Zhèlǐ jìnzhǐ tíngchē.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("交警:Jiāojǐng", "在:zài", "路边。:lùbiān."),
+        correctAnswer = "交警,在,路边。",
+        audioToSpeak = "交警在路边。"
+    ),
+    Exercise(
+        id = "u96_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里禁止停车。",
+        targetPinyin = "Zhèlǐ jìnzhǐ tíngchē.",
+        targetTranslation = "Di sini dilarang parkir.",
+        sentenceWithBlank = "____ 禁止 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "停车。:tíngchē.", "禁止:jìnzhǐ", "交警:Jiāojǐng"),
+        correctAnswer = "这里,停车。",
+        audioToSpeak = "这里禁止停车。"
+    ),
+    Exercise(
+        id = "u96_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "交警在路边。",
+        targetPinyin = "Jiāojǐng zài lùbiān.",
+        targetTranslation = "Polisi lalu lintas ada di pinggir jalan.",
+        sentenceWithBlank = "____ 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("交警:Jiāojǐng", "路边。:lùbiān.", "在:zài", "停车。:tíngchē."),
+        correctAnswer = "交警,路边。",
+        audioToSpeak = "交警在路边。"
+    ),
+    Exercise(
         id = "u96_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

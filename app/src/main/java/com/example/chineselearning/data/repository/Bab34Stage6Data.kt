@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u34_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开车千万不能喝酒",
+        targetPinyin = "Kāichē qiānwàn bùnéng hē jiǔ",
+        targetTranslation = "Saat menyetir sama sekali tidak boleh minum alkohol.",
+        dialogueSpeakerText = "请来一瓶矿泉水",
+        dialogueSpeakerPinyin = "Qǐng lái yì píng kuàngquánshuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开车:Kāichē", "千万:qiānwàn", "酒:jiǔ", "喝:hē", "不能:bùnéng"),
+        correctAnswer = "开车,千万,不能,喝,酒",
+        audioToSpeak = "开车千万不能喝酒。"
+    ),
+    Exercise(
+        id = "u34_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请来一瓶矿泉水",
+        targetPinyin = "Qǐng lái yì píng kuàngquánshuǐ",
+        targetTranslation = "Tolong satu botol air mineral.",
+        dialogueSpeakerText = "开车千万不能喝酒",
+        dialogueSpeakerPinyin = "Kāichē qiānwàn bùnéng hē jiǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("瓶:píng", "矿泉水:kuàngquánshuǐ", "请:Qǐng", "一:yì", "来:lái"),
+        correctAnswer = "请,来,一,瓶,矿泉水",
+        audioToSpeak = "请来一瓶矿泉水。"
+    ),
+    Exercise(
+        id = "u34_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开车千万不能喝酒",
+        targetPinyin = "Kāichē qiānwàn bùnéng hē jiǔ",
+        targetTranslation = "Saat menyetir sama sekali tidak boleh minum alkohol.",
+        sentenceWithBlank = "____ 千万 不能 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开车:Kāichē", "酒:jiǔ", "千万:qiānwàn", "喝:hē"),
+        correctAnswer = "开车,酒",
+        audioToSpeak = "开车千万不能喝酒。"
+    ),
+    Exercise(
+        id = "u34_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请来一瓶矿泉水",
+        targetPinyin = "Qǐng lái yì píng kuàngquánshuǐ",
+        targetTranslation = "Tolong satu botol air mineral.",
+        sentenceWithBlank = "____ 来 一 瓶 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "矿泉水:kuàngquánshuǐ", "瓶:píng", "一:yì"),
+        correctAnswer = "请,矿泉水",
+        audioToSpeak = "请来一瓶矿泉水。"
+    ),
+    Exercise(
         id = "u34_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

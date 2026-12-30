@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u216_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春雨过后温暖的阳光照耀着大地",
+        targetPinyin = "Chūnyǔ guòhòu wēnnuǎn de yángguāng zhàoyào zhe dàdì",
+        targetTranslation = "Setelah hujan musim semi matahari hangat menyinari bumi.",
+        dialogueSpeakerText = "这个地区的地形以山地和丘陵为主",
+        dialogueSpeakerPinyin = "Zhège dìqū de dìxíng yǐ shāndì hé qiūlíng wéizhǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("着:zhe", "大地:dàdì", "阳光:yángguāng", "春雨:Chūnyǔ", "温暖:wēnnuǎn", "过后:guòhòu", "的:de", "照耀:zhàoyào"),
+        correctAnswer = "春雨,过后,温暖,的,阳光,照耀,着,大地",
+        audioToSpeak = "春雨过后温暖的阳光照耀着大地"
+    ),
+    Exercise(
+        id = "u216_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个地区的地形以山地和丘陵为主",
+        targetPinyin = "Zhège dìqū de dìxíng yǐ shāndì hé qiūlíng wéizhǔ",
+        targetTranslation = "Topografi daerah ini didominasi pegunungan dan perbukitan.",
+        dialogueSpeakerText = "春雨过后温暖的阳光照耀着大地",
+        dialogueSpeakerPinyin = "Chūnyǔ guòhòu wēnnuǎn de yángguāng zhàoyào zhe dàdì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "和:hé", "地区:dìqū", "为主:wéizhǔ", "地形:dìxíng", "山地:shāndì", "丘陵:qiūlíng", "这个:Zhège", "以:yǐ"),
+        correctAnswer = "这个,地区,的,地形,以,山地,和,丘陵,为主",
+        audioToSpeak = "这个地区的地形以山地和丘陵为主"
+    ),
+    Exercise(
+        id = "u216_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春雨过后温暖的阳光照耀着大地",
+        targetPinyin = "Chūnyǔ guòhòu wēnnuǎn de yángguāng zhàoyào zhe dàdì",
+        targetTranslation = "Setelah hujan musim semi matahari hangat menyinari bumi.",
+        sentenceWithBlank = "____ 过后 温暖 的 阳光 照耀 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春雨:Chūnyǔ", "大地:dàdì", "着:zhe", "阳光:yángguāng"),
+        correctAnswer = "春雨,大地",
+        audioToSpeak = "春雨过后温暖的阳光照耀着大地"
+    ),
+    Exercise(
+        id = "u216_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个地区的地形以山地和丘陵为主",
+        targetPinyin = "Zhège dìqū de dìxíng yǐ shāndì hé qiūlíng wéizhǔ",
+        targetTranslation = "Topografi daerah ini didominasi pegunungan dan perbukitan.",
+        sentenceWithBlank = "____ 地区 的 地形 以 山地 和 丘陵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "为主:wéizhǔ", "的:de", "和:hé"),
+        correctAnswer = "这个,为主",
+        audioToSpeak = "这个地区的地形以山地和丘陵为主"
+    ),
+    Exercise(
         id = "u216_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

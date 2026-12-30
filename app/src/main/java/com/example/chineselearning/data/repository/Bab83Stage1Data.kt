@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u83_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "暑假快到了。",
+        targetPinyin = "Shǔjià kuài dào le.",
+        targetTranslation = "Liburan musim panas segera tiba.",
+        dialogueSpeakerText = "寒假我想去滑雪。",
+        dialogueSpeakerPinyin = "Hánjià wǒ xiǎng qù huáxuě.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "暑假:Shǔjià", "快:kuài", "到:dào"),
+        correctAnswer = "暑假,快,到,了。",
+        audioToSpeak = "暑假快到了。"
+    ),
+    Exercise(
+        id = "u83_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "寒假我想去滑雪。",
+        targetPinyin = "Hánjià wǒ xiǎng qù huáxuě.",
+        targetTranslation = "Liburan musim dingin saya ingin pergi bermain ski.",
+        dialogueSpeakerText = "暑假快到了。",
+        dialogueSpeakerPinyin = "Shǔjià kuài dào le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "滑雪。:huáxuě.", "我:wǒ", "想:xiǎng", "寒假:Hánjià"),
+        correctAnswer = "寒假,我,想,去,滑雪。",
+        audioToSpeak = "寒假我想去滑雪。"
+    ),
+    Exercise(
+        id = "u83_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "暑假快到了。",
+        targetPinyin = "Shǔjià kuài dào le.",
+        targetTranslation = "Liburan musim panas segera tiba.",
+        sentenceWithBlank = "____ 快 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("暑假:Shǔjià", "了。:le.", "快:kuài", "到:dào"),
+        correctAnswer = "暑假,了。",
+        audioToSpeak = "暑假快到了。"
+    ),
+    Exercise(
+        id = "u83_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "寒假我想去滑雪。",
+        targetPinyin = "Hánjià wǒ xiǎng qù huáxuě.",
+        targetTranslation = "Liburan musim dingin saya ingin pergi bermain ski.",
+        sentenceWithBlank = "____ 我 想 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("寒假:Hánjià", "滑雪。:huáxuě.", "去:qù", "我:wǒ"),
+        correctAnswer = "寒假,滑雪。",
+        audioToSpeak = "寒假我想去滑雪。"
+    ),
+    Exercise(
         id = "u83_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

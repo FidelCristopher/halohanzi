@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u191_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "许多业内人士参加了这次论坛",
+        targetPinyin = "Xǔduō yènèi rénshì cānjiā le zhè cì lùntán",
+        targetTranslation = "Banyak tokoh industri menghadiri forum kali ini.",
+        dialogueSpeakerText = "王先生和夫人一起来参加晚宴",
+        dialogueSpeakerPinyin = "Wáng xiānsheng hé fūrén yìqǐ lái cānjiā wǎnyàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("论坛:lùntán", "参加:cānjiā", "次:cì", "许多:Xǔduō", "了:le", "人士:rénshì", "这:zhè", "业内:yènèi"),
+        correctAnswer = "许多,业内,人士,参加,了,这,次,论坛",
+        audioToSpeak = "许多业内人士参加了这次论坛"
+    ),
+    Exercise(
+        id = "u191_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "王先生和夫人一起来参加晚宴",
+        targetPinyin = "Wáng xiānsheng hé fūrén yìqǐ lái cānjiā wǎnyàn",
+        targetTranslation = "Tuan Wang dan Nyonya datang bersama menghadiri jamuan malam.",
+        dialogueSpeakerText = "许多业内人士参加了这次论坛",
+        dialogueSpeakerPinyin = "Xǔduō yènèi rénshì cānjiā le zhè cì lùntán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("参加:cānjiā", "先生:xiānsheng", "来:lái", "一起:yìqǐ", "夫人:fūrén", "和:hé", "王:Wáng", "晚宴:wǎnyàn"),
+        correctAnswer = "王,先生,和,夫人,一起,来,参加,晚宴",
+        audioToSpeak = "王先生和夫人一起来参加晚宴"
+    ),
+    Exercise(
+        id = "u191_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "许多业内人士参加了这次论坛",
+        targetPinyin = "Xǔduō yènèi rénshì cānjiā le zhè cì lùntán",
+        targetTranslation = "Banyak tokoh industri menghadiri forum kali ini.",
+        sentenceWithBlank = "____ 业内 人士 参加 了 这 次 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("许多:Xǔduō", "论坛:lùntán", "参加:cānjiā", "次:cì"),
+        correctAnswer = "许多,论坛",
+        audioToSpeak = "许多业内人士参加了这次论坛"
+    ),
+    Exercise(
+        id = "u191_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "王先生和夫人一起来参加晚宴",
+        targetPinyin = "Wáng xiānsheng hé fūrén yìqǐ lái cānjiā wǎnyàn",
+        targetTranslation = "Tuan Wang dan Nyonya datang bersama menghadiri jamuan malam.",
+        sentenceWithBlank = "____ 先生 和 夫人 一起 来 参加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("王:Wáng", "晚宴:wǎnyàn", "参加:cānjiā", "先生:xiānsheng"),
+        correctAnswer = "王,晚宴",
+        audioToSpeak = "王先生和夫人一起来参加晚宴"
+    ),
+    Exercise(
         id = "u191_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u157_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把这里当作家。",
+        targetPinyin = "Qǐng bǎ zhèlǐ dàngzuò jiā.",
+        targetTranslation = "Anggaplah tempat ini seperti rumah.",
+        dialogueSpeakerText = "他的综合能力强。",
+        dialogueSpeakerPinyin = "Tā de zōnghé nénglì qiáng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("把:bǎ", "当作:dàngzuò", "家。:jiā.", "这里:zhèlǐ", "请:Qǐng"),
+        correctAnswer = "请,把,这里,当作,家。",
+        audioToSpeak = "请把这里当作家。"
+    ),
+    Exercise(
+        id = "u157_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的综合能力强。",
+        targetPinyin = "Tā de zōnghé nénglì qiáng.",
+        targetTranslation = "Kemampuan menyeluruhnya kuat.",
+        dialogueSpeakerText = "请把这里当作家。",
+        dialogueSpeakerPinyin = "Qǐng bǎ zhèlǐ dàngzuò jiā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("能力:nénglì", "的:de", "综合:zōnghé", "强。:qiáng.", "他:Tā"),
+        correctAnswer = "他,的,综合,能力,强。",
+        audioToSpeak = "他的综合能力强。"
+    ),
+    Exercise(
+        id = "u157_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把这里当作家。",
+        targetPinyin = "Qǐng bǎ zhèlǐ dàngzuò jiā.",
+        targetTranslation = "Anggaplah tempat ini seperti rumah.",
+        sentenceWithBlank = "____ 把 这里 当作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "家。:jiā.", "把:bǎ", "当作:dàngzuò"),
+        correctAnswer = "请,家。",
+        audioToSpeak = "请把这里当作家。"
+    ),
+    Exercise(
+        id = "u157_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的综合能力强。",
+        targetPinyin = "Tā de zōnghé nénglì qiáng.",
+        targetTranslation = "Kemampuan menyeluruhnya kuat.",
+        sentenceWithBlank = "____ 的 综合 能力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "强。:qiáng.", "能力:nénglì", "的:de"),
+        correctAnswer = "他,强。",
+        audioToSpeak = "他的综合能力强。"
+    ),
+    Exercise(
         id = "u157_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

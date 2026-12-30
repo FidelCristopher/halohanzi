@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u230_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天公园的小路上遍地都是金黄落叶",
+        targetPinyin = "Qiūtiān gōngyuán de xiǎolù shàng biàndì dōu shì jīnhuáng luòyè",
+        targetTranslation = "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+        dialogueSpeakerText = "妈妈特地一大早起床给我煮了长寿面",
+        dialogueSpeakerPinyin = "Māma tèdì yídàzǎo qǐchuáng gěi wǒ zhǔ le chángshòumiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公园:gōngyuán", "小路:xiǎolù", "是:shì", "金黄:jīnhuáng", "上:shàng", "落叶:luòyè", "的:de", "遍地:biàndì", "都:dōu", "秋天:Qiūtiān"),
+        correctAnswer = "秋天,公园,的,小路,上,遍地,都,是,金黄,落叶",
+        audioToSpeak = "秋天公园的小路上遍地都是金黄落叶"
+    ),
+    Exercise(
+        id = "u230_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈特地一大早起床给我煮了长寿面",
+        targetPinyin = "Māma tèdì yídàzǎo qǐchuáng gěi wǒ zhǔ le chángshòumiàn",
+        targetTranslation = "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+        dialogueSpeakerText = "秋天公园的小路上遍地都是金黄落叶",
+        dialogueSpeakerPinyin = "Qiūtiān gōngyuán de xiǎolù shàng biàndì dōu shì jīnhuáng luòyè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("给:gěi", "我:wǒ", "一大早:yídàzǎo", "起床:qǐchuáng", "了:le", "妈妈:Māma", "特地:tèdì", "煮:zhǔ", "长寿面:chángshòumiàn"),
+        correctAnswer = "妈妈,特地,一大早,起床,给,我,煮,了,长寿面",
+        audioToSpeak = "妈妈特地一大早起床给我煮了长寿面"
+    ),
+    Exercise(
+        id = "u230_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天公园的小路上遍地都是金黄落叶",
+        targetPinyin = "Qiūtiān gōngyuán de xiǎolù shàng biàndì dōu shì jīnhuáng luòyè",
+        targetTranslation = "Musim gugur jalan setapak taman dipenuhi daun gugur keemasan.",
+        sentenceWithBlank = "____ 公园 的 小路 上 遍地 都 是 金黄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "落叶:luòyè", "公园:gōngyuán", "小路:xiǎolù"),
+        correctAnswer = "秋天,落叶",
+        audioToSpeak = "秋天公园的小路上遍地都是金黄落叶"
+    ),
+    Exercise(
+        id = "u230_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈特地一大早起床给我煮了长寿面",
+        targetPinyin = "Māma tèdì yídàzǎo qǐchuáng gěi wǒ zhǔ le chángshòumiàn",
+        targetTranslation = "Ibu khusus bangun pagi-pagi memasakkan mie panjang umur untukku.",
+        sentenceWithBlank = "____ 特地 一大早 起床 给 我 煮 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "长寿面:chángshòumiàn", "给:gěi", "我:wǒ"),
+        correctAnswer = "妈妈,长寿面",
+        audioToSpeak = "妈妈特地一大早起床给我煮了长寿面"
+    ),
+    Exercise(
         id = "u230_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u141_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机需要充电了。",
+        targetPinyin = "Shǒujī xūyào chōngdiàn le.",
+        targetTranslation = "Ponsel perlu diisi dayanya.",
+        dialogueSpeakerText = "车厢里很干净。",
+        dialogueSpeakerPinyin = "Chēxiāng lǐ hěn gānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "充电:chōngdiàn", "手机:Shǒujī", "需要:xūyào"),
+        correctAnswer = "手机,需要,充电,了。",
+        audioToSpeak = "手机需要充电了。"
+    ),
+    Exercise(
+        id = "u141_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "车厢里很干净。",
+        targetPinyin = "Chēxiāng lǐ hěn gānjìng.",
+        targetTranslation = "Di dalam gerbong kereta sangat bersih.",
+        dialogueSpeakerText = "手机需要充电了。",
+        dialogueSpeakerPinyin = "Shǒujī xūyào chōngdiàn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "车厢:Chēxiāng", "里:lǐ", "干净。:gānjìng."),
+        correctAnswer = "车厢,里,很,干净。",
+        audioToSpeak = "车厢里很干净。"
+    ),
+    Exercise(
+        id = "u141_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机需要充电了。",
+        targetPinyin = "Shǒujī xūyào chōngdiàn le.",
+        targetTranslation = "Ponsel perlu diisi dayanya.",
+        sentenceWithBlank = "____ 需要 充电 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "了。:le.", "充电:chōngdiàn", "需要:xūyào"),
+        correctAnswer = "手机,了。",
+        audioToSpeak = "手机需要充电了。"
+    ),
+    Exercise(
+        id = "u141_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "车厢里很干净。",
+        targetPinyin = "Chēxiāng lǐ hěn gānjìng.",
+        targetTranslation = "Di dalam gerbong kereta sangat bersih.",
+        sentenceWithBlank = "____ 里 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("车厢:Chēxiāng", "干净。:gānjìng.", "很:hěn", "里:lǐ"),
+        correctAnswer = "车厢,干净。",
+        audioToSpeak = "车厢里很干净。"
+    ),
+    Exercise(
         id = "u141_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

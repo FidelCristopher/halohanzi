@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u71_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢网上购物。",
+        targetPinyin = "Wǒ xǐhuan wǎngshàng gòuwù.",
+        targetTranslation = "Saya suka berbelanja online.",
+        dialogueSpeakerText = "这里商品很多。",
+        dialogueSpeakerPinyin = "Zhèlǐ shāngpǐn hěn duō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "网上:wǎngshàng", "喜欢:xǐhuan", "购物。:gòuwù."),
+        correctAnswer = "我,喜欢,网上,购物。",
+        audioToSpeak = "我喜欢网上购物。"
+    ),
+    Exercise(
+        id = "u71_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里商品很多。",
+        targetPinyin = "Zhèlǐ shāngpǐn hěn duō.",
+        targetTranslation = "Produk di sini sangat banyak.",
+        dialogueSpeakerText = "我喜欢网上购物。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan wǎngshàng gòuwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("多。:duō.", "很:hěn", "这里:Zhèlǐ", "商品:shāngpǐn"),
+        correctAnswer = "这里,商品,很,多。",
+        audioToSpeak = "这里商品很多。"
+    ),
+    Exercise(
+        id = "u71_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢网上购物。",
+        targetPinyin = "Wǒ xǐhuan wǎngshàng gòuwù.",
+        targetTranslation = "Saya suka berbelanja online.",
+        sentenceWithBlank = "____ 喜欢 网上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "购物。:gòuwù.", "网上:wǎngshàng", "喜欢:xǐhuan"),
+        correctAnswer = "我,购物。",
+        audioToSpeak = "我喜欢网上购物。"
+    ),
+    Exercise(
+        id = "u71_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里商品很多。",
+        targetPinyin = "Zhèlǐ shāngpǐn hěn duō.",
+        targetTranslation = "Produk di sini sangat banyak.",
+        sentenceWithBlank = "____ 商品 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "多。:duō.", "很:hěn", "商品:shāngpǐn"),
+        correctAnswer = "这里,多。",
+        audioToSpeak = "这里商品很多。"
+    ),
+    Exercise(
         id = "u71_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u215_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "昆明四季如春气候非常适宜居住",
+        targetPinyin = "Kūnmíng sìjì rú chūn qìhòu fēicháng shìyí jūzhù",
+        targetTranslation = "Kunming empat musim seperti semi, iklimnya sangat cocok dihuni.",
+        dialogueSpeakerText = "针对这些问题我们采取了相应的措施",
+        dialogueSpeakerPinyin = "Zhēnduì zhèxiē wèntí wǒmen cǎiqǔ le xiāngyìng de cuòshī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("居住:jūzhù", "如:rú", "四季:sìjì", "适宜:shìyí", "昆明:Kūnmíng", "非常:fēicháng", "气候:qìhòu", "春:chūn"),
+        correctAnswer = "昆明,四季,如,春,气候,非常,适宜,居住",
+        audioToSpeak = "昆明四季如春气候非常适宜居住"
+    ),
+    Exercise(
+        id = "u215_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "针对这些问题我们采取了相应的措施",
+        targetPinyin = "Zhēnduì zhèxiē wèntí wǒmen cǎiqǔ le xiāngyìng de cuòshī",
+        targetTranslation = "Menghadapi masalah ini kami mengambil langkah yang sesuai.",
+        dialogueSpeakerText = "昆明四季如春气候非常适宜居住",
+        dialogueSpeakerPinyin = "Kūnmíng sìjì rú chūn qìhòu fēicháng shìyí jūzhù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("措施:cuòshī", "的:de", "针对:Zhēnduì", "相应:xiāngyìng", "采取:cǎiqǔ", "了:le", "我们:wǒmen", "这些:zhèxiē", "问题:wèntí"),
+        correctAnswer = "针对,这些,问题,我们,采取,了,相应,的,措施",
+        audioToSpeak = "针对这些问题我们采取了相应的措施"
+    ),
+    Exercise(
+        id = "u215_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "昆明四季如春气候非常适宜居住",
+        targetPinyin = "Kūnmíng sìjì rú chūn qìhòu fēicháng shìyí jūzhù",
+        targetTranslation = "Kunming empat musim seperti semi, iklimnya sangat cocok dihuni.",
+        sentenceWithBlank = "____ 四季 如 春 气候 非常 适宜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("昆明:Kūnmíng", "居住:jūzhù", "如:rú", "四季:sìjì"),
+        correctAnswer = "昆明,居住",
+        audioToSpeak = "昆明四季如春气候非常适宜居住"
+    ),
+    Exercise(
+        id = "u215_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "针对这些问题我们采取了相应的措施",
+        targetPinyin = "Zhēnduì zhèxiē wèntí wǒmen cǎiqǔ le xiāngyìng de cuòshī",
+        targetTranslation = "Menghadapi masalah ini kami mengambil langkah yang sesuai.",
+        sentenceWithBlank = "____ 这些 问题 我们 采取 了 相应 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("针对:Zhēnduì", "措施:cuòshī", "的:de", "相应:xiāngyìng"),
+        correctAnswer = "针对,措施",
+        audioToSpeak = "针对这些问题我们采取了相应的措施"
+    ),
+    Exercise(
         id = "u215_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

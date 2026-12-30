@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u106_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我时常去公园。",
+        targetPinyin = "Wǒ shícháng qù gōngyuán.",
+        targetTranslation = "Aku sering kali pergi ke taman.",
+        dialogueSpeakerText = "这事难以忘记。",
+        dialogueSpeakerPinyin = "Zhè shì nányǐ wàngjì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公园。:gōngyuán.", "我:Wǒ", "时常:shícháng", "去:qù"),
+        correctAnswer = "我,时常,去,公园。",
+        audioToSpeak = "我时常去公园。"
+    ),
+    Exercise(
+        id = "u106_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这事难以忘记。",
+        targetPinyin = "Zhè shì nányǐ wàngjì.",
+        targetTranslation = "Hal ini sulit dilupakan.",
+        dialogueSpeakerText = "我时常去公园。",
+        dialogueSpeakerPinyin = "Wǒ shícháng qù gōngyuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("忘记。:wàngjì.", "这:Zhè", "事:shì", "难以:nányǐ"),
+        correctAnswer = "这,事,难以,忘记。",
+        audioToSpeak = "这事难以忘记。"
+    ),
+    Exercise(
+        id = "u106_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我时常去公园。",
+        targetPinyin = "Wǒ shícháng qù gōngyuán.",
+        targetTranslation = "Aku sering kali pergi ke taman.",
+        sentenceWithBlank = "____ 时常 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "公园。:gōngyuán.", "时常:shícháng", "去:qù"),
+        correctAnswer = "我,公园。",
+        audioToSpeak = "我时常去公园。"
+    ),
+    Exercise(
+        id = "u106_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这事难以忘记。",
+        targetPinyin = "Zhè shì nányǐ wàngjì.",
+        targetTranslation = "Hal ini sulit dilupakan.",
+        sentenceWithBlank = "____ 事 难以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "忘记。:wàngjì.", "事:shì", "难以:nányǐ"),
+        correctAnswer = "这,忘记。",
+        audioToSpeak = "这事难以忘记。"
+    ),
+    Exercise(
         id = "u106_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

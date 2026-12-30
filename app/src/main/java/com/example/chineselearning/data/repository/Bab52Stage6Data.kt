@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u52_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坚持每天练习其实不容易",
+        targetPinyin = "Jiānchí měitiān liànxí qíshíbù róngyì",
+        targetTranslation = "Konsisten berlatih setiap hari sebenarnya tidak mudah.",
+        dialogueSpeakerText = "这是我自己的选择",
+        dialogueSpeakerPinyin = "Zhèshì wǒ zìjǐ de xuǎnzé",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("其实不:qíshíbù", "每天:měitiān", "容易:róngyì", "坚持:Jiānchí", "练习:liànxí"),
+        correctAnswer = "坚持,每天,练习,其实不,容易",
+        audioToSpeak = "坚持每天练习其实不容易。"
+    ),
+    Exercise(
+        id = "u52_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我自己的选择",
+        targetPinyin = "Zhèshì wǒ zìjǐ de xuǎnzé",
+        targetTranslation = "Ini adalah pilihan saya sendiri.",
+        dialogueSpeakerText = "坚持每天练习其实不容易",
+        dialogueSpeakerPinyin = "Jiānchí měitiān liànxí qíshíbù róngyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("自己:zìjǐ", "选择:xuǎnzé", "我:wǒ", "这是:Zhèshì", "的:de"),
+        correctAnswer = "这是,我,自己,的,选择",
+        audioToSpeak = "这是我自己的选择。"
+    ),
+    Exercise(
+        id = "u52_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坚持每天练习其实不容易",
+        targetPinyin = "Jiānchí měitiān liànxí qíshíbù róngyì",
+        targetTranslation = "Konsisten berlatih setiap hari sebenarnya tidak mudah.",
+        sentenceWithBlank = "____ 每天 练习 其实不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坚持:Jiānchí", "容易:róngyì", "其实不:qíshíbù", "每天:měitiān"),
+        correctAnswer = "坚持,容易",
+        audioToSpeak = "坚持每天练习其实不容易。"
+    ),
+    Exercise(
+        id = "u52_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我自己的选择",
+        targetPinyin = "Zhèshì wǒ zìjǐ de xuǎnzé",
+        targetTranslation = "Ini adalah pilihan saya sendiri.",
+        sentenceWithBlank = "____ 我 自己 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "选择:xuǎnzé", "自己:zìjǐ", "我:wǒ"),
+        correctAnswer = "这是,选择",
+        audioToSpeak = "这是我自己的选择。"
+    ),
+    Exercise(
         id = "u52_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

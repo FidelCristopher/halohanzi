@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u155_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司总部在北京。",
+        targetPinyin = "Gōngsī zǒngbù zài Běijīng.",
+        targetTranslation = "Kantor pusat perusahaan ada di Beijing.",
+        dialogueSpeakerText = "这里总共五十块。",
+        dialogueSpeakerPinyin = "Zhèlǐ zǒnggòng wǔshí kuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("北京。:Běijīng.", "公司:Gōngsī", "总部:zǒngbù", "在:zài"),
+        correctAnswer = "公司,总部,在,北京。",
+        audioToSpeak = "公司总部在北京。"
+    ),
+    Exercise(
+        id = "u155_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里总共五十块。",
+        targetPinyin = "Zhèlǐ zǒnggòng wǔshí kuài.",
+        targetTranslation = "Di sini totalnya lima puluh yuan.",
+        dialogueSpeakerText = "公司总部在北京。",
+        dialogueSpeakerPinyin = "Gōngsī zǒngbù zài Běijīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:Zhèlǐ", "五十:wǔshí", "块。:kuài.", "总共:zǒnggòng"),
+        correctAnswer = "这里,总共,五十,块。",
+        audioToSpeak = "这里总共五十块。"
+    ),
+    Exercise(
+        id = "u155_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司总部在北京。",
+        targetPinyin = "Gōngsī zǒngbù zài Běijīng.",
+        targetTranslation = "Kantor pusat perusahaan ada di Beijing.",
+        sentenceWithBlank = "____ 总部 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "北京。:Běijīng.", "总部:zǒngbù", "在:zài"),
+        correctAnswer = "公司,北京。",
+        audioToSpeak = "公司总部在北京。"
+    ),
+    Exercise(
+        id = "u155_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里总共五十块。",
+        targetPinyin = "Zhèlǐ zǒnggòng wǔshí kuài.",
+        targetTranslation = "Di sini totalnya lima puluh yuan.",
+        sentenceWithBlank = "____ 总共 五十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "块。:kuài.", "五十:wǔshí", "总共:zǒnggòng"),
+        correctAnswer = "这里,块。",
+        audioToSpeak = "这里总共五十块。"
+    ),
+    Exercise(
         id = "u155_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

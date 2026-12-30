@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u11_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书很好看",
+        targetPinyin = "Zhè běn shū hěn hǎokàn",
+        targetTranslation = "Buku ini sangat menarik.",
+        dialogueSpeakerText = "周末我去书店",
+        dialogueSpeakerPinyin = "Zhōumò wǒ qù shūdiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("书:shū", "这:Zhè", "很:hěn", "本:běn", "好看:hǎokàn"),
+        correctAnswer = "这,本,书,很,好看",
+        audioToSpeak = "这本书很好看。"
+    ),
+    Exercise(
+        id = "u11_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我去书店",
+        targetPinyin = "Zhōumò wǒ qù shūdiàn",
+        targetTranslation = "Akhir pekan saya pergi ke toko buku.",
+        dialogueSpeakerText = "这本书很好看",
+        dialogueSpeakerPinyin = "Zhè běn shū hěn hǎokàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("书店:shūdiàn", "我:wǒ", "去:qù", "周末:Zhōumò"),
+        correctAnswer = "周末,我,去,书店",
+        audioToSpeak = "周末我去书店。"
+    ),
+    Exercise(
+        id = "u11_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书很好看",
+        targetPinyin = "Zhè běn shū hěn hǎokàn",
+        targetTranslation = "Buku ini sangat menarik.",
+        sentenceWithBlank = "____ 本 书 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好看:hǎokàn", "书:shū", "很:hěn"),
+        correctAnswer = "这,好看",
+        audioToSpeak = "这本书很好看。"
+    ),
+    Exercise(
+        id = "u11_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我去书店",
+        targetPinyin = "Zhōumò wǒ qù shūdiàn",
+        targetTranslation = "Akhir pekan saya pergi ke toko buku.",
+        sentenceWithBlank = "____ 我 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "书店:shūdiàn", "我:wǒ", "去:qù"),
+        correctAnswer = "周末,书店",
+        audioToSpeak = "周末我去书店。"
+    ),
+    Exercise(
         id = "u11_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

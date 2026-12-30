@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab171Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u171_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个面包很软。",
+        targetPinyin = "Zhège miànbāo hěn ruǎn.",
+        targetTranslation = "Roti ini sangat lembut.",
+        dialogueSpeakerText = "我买了信封。",
+        dialogueSpeakerPinyin = "Wǒ mǎi le xìnfēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("软。:ruǎn.", "面包:miànbāo", "这个:Zhège", "很:hěn"),
+        correctAnswer = "这个,面包,很,软。",
+        audioToSpeak = "这个面包很软。"
+    ),
+    Exercise(
+        id = "u171_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了信封。",
+        targetPinyin = "Wǒ mǎi le xìnfēng.",
+        targetTranslation = "Saya sudah membeli amplop.",
+        dialogueSpeakerText = "这个面包很软。",
+        dialogueSpeakerPinyin = "Zhège miànbāo hěn ruǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("买:mǎi", "信封。:xìnfēng.", "了:le", "我:Wǒ"),
+        correctAnswer = "我,买,了,信封。",
+        audioToSpeak = "我买了信封。"
+    ),
+    Exercise(
+        id = "u171_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个面包很软。",
+        targetPinyin = "Zhège miànbāo hěn ruǎn.",
+        targetTranslation = "Roti ini sangat lembut.",
+        sentenceWithBlank = "____ 面包 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "软。:ruǎn.", "面包:miànbāo", "很:hěn"),
+        correctAnswer = "这个,软。",
+        audioToSpeak = "这个面包很软。"
+    ),
+    Exercise(
+        id = "u171_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了信封。",
+        targetPinyin = "Wǒ mǎi le xìnfēng.",
+        targetTranslation = "Saya sudah membeli amplop.",
+        sentenceWithBlank = "____ 买 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "信封。:xìnfēng.", "买:mǎi", "了:le"),
+        correctAnswer = "我,信封。",
+        audioToSpeak = "我买了信封。"
+    ),
+    Exercise(
         id = "u171_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

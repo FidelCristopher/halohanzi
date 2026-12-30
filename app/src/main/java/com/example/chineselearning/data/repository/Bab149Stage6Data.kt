@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u149_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保持原有的风格。",
+        targetPinyin = "Bǎochí yuányǒu de fēnggé.",
+        targetTranslation = "Pertahankan gaya yang sudah ada semula.",
+        dialogueSpeakerText = "这是重要的纪念。",
+        dialogueSpeakerPinyin = "Zhè shì zhòngyào de jìniàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("原有:yuányǒu", "风格。:fēnggé.", "保持:Bǎochí", "的:de"),
+        correctAnswer = "保持,原有,的,风格。",
+        audioToSpeak = "保持原有的风格。"
+    ),
+    Exercise(
+        id = "u149_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是重要的纪念。",
+        targetPinyin = "Zhè shì zhòngyào de jìniàn.",
+        targetTranslation = "Ini adalah kenangan yang penting.",
+        dialogueSpeakerText = "保持原有的风格。",
+        dialogueSpeakerPinyin = "Bǎochí yuányǒu de fēnggé.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "纪念。:jìniàn.", "重要:zhòngyào", "这:Zhè", "是:shì"),
+        correctAnswer = "这,是,重要,的,纪念。",
+        audioToSpeak = "这是重要的纪念。"
+    ),
+    Exercise(
+        id = "u149_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保持原有的风格。",
+        targetPinyin = "Bǎochí yuányǒu de fēnggé.",
+        targetTranslation = "Pertahankan gaya yang sudah ada semula.",
+        sentenceWithBlank = "____ 原有 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保持:Bǎochí", "风格。:fēnggé.", "原有:yuányǒu", "的:de"),
+        correctAnswer = "保持,风格。",
+        audioToSpeak = "保持原有的风格。"
+    ),
+    Exercise(
+        id = "u149_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是重要的纪念。",
+        targetPinyin = "Zhè shì zhòngyào de jìniàn.",
+        targetTranslation = "Ini adalah kenangan yang penting.",
+        sentenceWithBlank = "____ 是 重要 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "纪念。:jìniàn.", "的:de", "重要:zhòngyào"),
+        correctAnswer = "这,纪念。",
+        audioToSpeak = "这是重要的纪念。"
+    ),
+    Exercise(
         id = "u149_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

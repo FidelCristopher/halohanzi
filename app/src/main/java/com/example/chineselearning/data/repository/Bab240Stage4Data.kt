@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u240_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他勇敢地与病魔斗争终于康复了",
+        targetPinyin = "Tā yǒnggǎnde yǔ bìngmó dòuzhēng zhōngyú kāngfù le",
+        targetTranslation = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh.",
+        dialogueSpeakerText = "这场篮球对抗赛打得十分精彩",
+        dialogueSpeakerPinyin = "Zhè chǎng lánqiú duìkàng sài dǎde shífēn jīngcǎi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "他:Tā", "病魔:bìngmó", "斗争:dòuzhēng", "勇敢地:yǒnggǎnde", "终于:zhōngyú", "与:yǔ", "康复:kāngfù"),
+        correctAnswer = "他,勇敢地,与,病魔,斗争,终于,康复,了",
+        audioToSpeak = "他勇敢地与病魔斗争终于康复了。"
+    ),
+    Exercise(
+        id = "u240_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这场篮球对抗赛打得十分精彩",
+        targetPinyin = "Zhè chǎng lánqiú duìkàng sài dǎde shífēn jīngcǎi",
+        targetTranslation = "Pertandingan basket saling berhadapan ini berlangsung sangat seru.",
+        dialogueSpeakerText = "他勇敢地与病魔斗争终于康复了",
+        dialogueSpeakerPinyin = "Tā yǒnggǎnde yǔ bìngmó dòuzhēng zhōngyú kāngfù le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("对抗:duìkàng", "这:Zhè", "场:chǎng", "精彩:jīngcǎi", "篮球:lánqiú", "赛:sài", "十分:shífēn", "打得:dǎde"),
+        correctAnswer = "这,场,篮球,对抗,赛,打得,十分,精彩",
+        audioToSpeak = "这场篮球对抗赛打得十分精彩。"
+    ),
+    Exercise(
+        id = "u240_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他勇敢地与病魔斗争终于康复了",
+        targetPinyin = "Tā yǒnggǎnde yǔ bìngmó dòuzhēng zhōngyú kāngfù le",
+        targetTranslation = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh.",
+        sentenceWithBlank = "____ 勇敢地 与 病魔 斗争 终于 康复 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了:le", "病魔:bìngmó", "斗争:dòuzhēng"),
+        correctAnswer = "他,了",
+        audioToSpeak = "他勇敢地与病魔斗争终于康复了。"
+    ),
+    Exercise(
+        id = "u240_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这场篮球对抗赛打得十分精彩",
+        targetPinyin = "Zhè chǎng lánqiú duìkàng sài dǎde shífēn jīngcǎi",
+        targetTranslation = "Pertandingan basket saling berhadapan ini berlangsung sangat seru.",
+        sentenceWithBlank = "____ 场 篮球 对抗 赛 打得 十分 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "精彩:jīngcǎi", "对抗:duìkàng", "场:chǎng"),
+        correctAnswer = "这,精彩",
+        audioToSpeak = "这场篮球对抗赛打得十分精彩。"
+    ),
+    Exercise(
         id = "u240_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u61_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你学什么专业？",
+        targetPinyin = "Nǐ xué shénme zhuānyè?",
+        targetTranslation = "Kamu belajar jurusan apa?",
+        dialogueSpeakerText = "他是我们院长。",
+        dialogueSpeakerPinyin = "Tā shì wǒmen yuànzhǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学:xué", "什么:shénme", "你:Nǐ", "专业？:zhuānyè?"),
+        correctAnswer = "你,学,什么,专业？",
+        audioToSpeak = "你学什么专业？"
+    ),
+    Exercise(
+        id = "u61_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我们院长。",
+        targetPinyin = "Tā shì wǒmen yuànzhǎng.",
+        targetTranslation = "Dia adalah dekan kami.",
+        dialogueSpeakerText = "你学什么专业？",
+        dialogueSpeakerPinyin = "Nǐ xué shénme zhuānyè?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "他:Tā", "是:shì", "院长。:yuànzhǎng."),
+        correctAnswer = "他,是,我们,院长。",
+        audioToSpeak = "他是我们院长。"
+    ),
+    Exercise(
+        id = "u61_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你学什么专业？",
+        targetPinyin = "Nǐ xué shénme zhuānyè?",
+        targetTranslation = "Kamu belajar jurusan apa?",
+        sentenceWithBlank = "____ 学 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "专业？:zhuānyè?", "学:xué", "什么:shénme"),
+        correctAnswer = "你,专业？",
+        audioToSpeak = "你学什么专业？"
+    ),
+    Exercise(
+        id = "u61_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我们院长。",
+        targetPinyin = "Tā shì wǒmen yuànzhǎng.",
+        targetTranslation = "Dia adalah dekan kami.",
+        sentenceWithBlank = "____ 是 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "院长。:yuànzhǎng.", "我们:wǒmen", "是:shì"),
+        correctAnswer = "他,院长。",
+        audioToSpeak = "他是我们院长。"
+    ),
+    Exercise(
         id = "u61_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

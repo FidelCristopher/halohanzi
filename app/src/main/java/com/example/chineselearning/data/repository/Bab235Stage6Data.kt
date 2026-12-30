@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u235_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我给汽车加三十升油",
+        targetPinyin = "Qǐng bāngwǒ gěi qìchē jiā sānshíshēng yóu",
+        targetTranslation = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil.",
+        dialogueSpeakerText = "小狗摇着尾巴跑到我跟前",
+        dialogueSpeakerPinyin = "Xiǎogǒu yáozhe wěiba pǎo dào wǒ gēnqián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "加:jiā", "三十升:sānshíshēng", "油:yóu", "帮我:bāngwǒ", "汽车:qìchē", "给:gěi"),
+        correctAnswer = "请,帮我,给,汽车,加,三十升,油",
+        audioToSpeak = "请帮我给汽车加三十升油。"
+    ),
+    Exercise(
+        id = "u235_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗摇着尾巴跑到我跟前",
+        targetPinyin = "Xiǎogǒu yáozhe wěiba pǎo dào wǒ gēnqián",
+        targetTranslation = "Anak anjing itu berlari ke hadapan saya sambil menggoyangkan ekor.",
+        dialogueSpeakerText = "请帮我给汽车加三十升油",
+        dialogueSpeakerPinyin = "Qǐng bāngwǒ gěi qìchē jiā sānshíshēng yóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("到:dào", "跑:pǎo", "我:wǒ", "跟前:gēnqián", "小狗:Xiǎogǒu", "摇着:yáozhe", "尾巴:wěiba"),
+        correctAnswer = "小狗,摇着,尾巴,跑,到,我,跟前",
+        audioToSpeak = "小狗摇着尾巴跑到我跟前。"
+    ),
+    Exercise(
+        id = "u235_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我给汽车加三十升油",
+        targetPinyin = "Qǐng bāngwǒ gěi qìchē jiā sānshíshēng yóu",
+        targetTranslation = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil.",
+        sentenceWithBlank = "____ 帮我 给 汽车 加 三十升 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "油:yóu", "加:jiā", "三十升:sānshíshēng"),
+        correctAnswer = "请,油",
+        audioToSpeak = "请帮我给汽车加三十升油。"
+    ),
+    Exercise(
+        id = "u235_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗摇着尾巴跑到我跟前",
+        targetPinyin = "Xiǎogǒu yáozhe wěiba pǎo dào wǒ gēnqián",
+        targetTranslation = "Anak anjing itu berlari ke hadapan saya sambil menggoyangkan ekor.",
+        sentenceWithBlank = "____ 摇着 尾巴 跑 到 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "跟前:gēnqián", "到:dào", "跑:pǎo"),
+        correctAnswer = "小狗,跟前",
+        audioToSpeak = "小狗摇着尾巴跑到我跟前。"
+    ),
+    Exercise(
         id = "u235_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

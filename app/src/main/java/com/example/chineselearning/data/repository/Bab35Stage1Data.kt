@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u35_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这套房子采光很好",
+        targetPinyin = "Zhè tào fángzi cǎiguāng hěnhǎo",
+        targetTranslation = "Rumah ini pencahayaannya sangat baik.",
+        dialogueSpeakerText = "卫生间在走廊尽头",
+        dialogueSpeakerPinyin = "Wèishēngjiān zài zǒuláng jìntóu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很好:hěnhǎo", "套:tào", "房子:fángzi", "这:Zhè", "采光:cǎiguāng"),
+        correctAnswer = "这,套,房子,采光,很好",
+        audioToSpeak = "这套房子采光很好。"
+    ),
+    Exercise(
+        id = "u35_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "卫生间在走廊尽头",
+        targetPinyin = "Wèishēngjiān zài zǒuláng jìntóu",
+        targetTranslation = "Kamar mandi ada di ujung koridor.",
+        dialogueSpeakerText = "这套房子采光很好",
+        dialogueSpeakerPinyin = "Zhè tào fángzi cǎiguāng hěnhǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走廊:zǒuláng", "在:zài", "卫生间:Wèishēngjiān", "尽头:jìntóu"),
+        correctAnswer = "卫生间,在,走廊,尽头",
+        audioToSpeak = "卫生间在走廊尽头。"
+    ),
+    Exercise(
+        id = "u35_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这套房子采光很好",
+        targetPinyin = "Zhè tào fángzi cǎiguāng hěnhǎo",
+        targetTranslation = "Rumah ini pencahayaannya sangat baik.",
+        sentenceWithBlank = "____ 套 房子 采光 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "很好:hěnhǎo", "套:tào", "房子:fángzi"),
+        correctAnswer = "这,很好",
+        audioToSpeak = "这套房子采光很好。"
+    ),
+    Exercise(
+        id = "u35_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "卫生间在走廊尽头",
+        targetPinyin = "Wèishēngjiān zài zǒuláng jìntóu",
+        targetTranslation = "Kamar mandi ada di ujung koridor.",
+        sentenceWithBlank = "____ 在 走廊 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("卫生间:Wèishēngjiān", "尽头:jìntóu", "走廊:zǒuláng", "在:zài"),
+        correctAnswer = "卫生间,尽头",
+        audioToSpeak = "卫生间在走廊尽头。"
+    ),
+    Exercise(
         id = "u35_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

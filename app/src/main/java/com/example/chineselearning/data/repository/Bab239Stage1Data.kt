@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u239_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两国之间的贸易往来越来越频繁",
+        targetPinyin = "Liǎngguó zhījiān de màoyì wǎnglái yuèláiyuè pínfán",
+        targetTranslation = "Hubungan perdagangan antara kedua negara semakin sering.",
+        dialogueSpeakerText = "设计好品牌后要及时注册商标",
+        dialogueSpeakerPinyin = "Shèjì hǎo pǐnpái hòu yào jíshí zhùcè shāngbiāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("之间:zhījiān", "两国:Liǎngguó", "频繁:pínfán", "的:de", "往来:wǎnglái", "贸易:màoyì", "越来越:yuèláiyuè"),
+        correctAnswer = "两国,之间,的,贸易,往来,越来越,频繁",
+        audioToSpeak = "两国之间的贸易往来越来越频繁。"
+    ),
+    Exercise(
+        id = "u239_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "设计好品牌后要及时注册商标",
+        targetPinyin = "Shèjì hǎo pǐnpái hòu yào jíshí zhùcè shāngbiāo",
+        targetTranslation = "Setelah merancang merek, harus segera mendaftarkan merek dagang.",
+        dialogueSpeakerText = "两国之间的贸易往来越来越频繁",
+        dialogueSpeakerPinyin = "Liǎngguó zhījiān de màoyì wǎnglái yuèláiyuè pínfán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("后:hòu", "品牌:pǐnpái", "商标:shāngbiāo", "好:hǎo", "注册:zhùcè", "要:yào", "及时:jíshí", "设计:Shèjì"),
+        correctAnswer = "设计,好,品牌,后,要,及时,注册,商标",
+        audioToSpeak = "设计好品牌后要及时注册商标。"
+    ),
+    Exercise(
+        id = "u239_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两国之间的贸易往来越来越频繁",
+        targetPinyin = "Liǎngguó zhījiān de màoyì wǎnglái yuèláiyuè pínfán",
+        targetTranslation = "Hubungan perdagangan antara kedua negara semakin sering.",
+        sentenceWithBlank = "____ 之间 的 贸易 往来 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两国:Liǎngguó", "频繁:pínfán", "之间:zhījiān", "的:de"),
+        correctAnswer = "两国,频繁",
+        audioToSpeak = "两国之间的贸易往来越来越频繁。"
+    ),
+    Exercise(
+        id = "u239_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "设计好品牌后要及时注册商标",
+        targetPinyin = "Shèjì hǎo pǐnpái hòu yào jíshí zhùcè shāngbiāo",
+        targetTranslation = "Setelah merancang merek, harus segera mendaftarkan merek dagang.",
+        sentenceWithBlank = "____ 好 品牌 后 要 及时 注册 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("设计:Shèjì", "商标:shāngbiāo", "后:hòu", "品牌:pǐnpái"),
+        correctAnswer = "设计,商标",
+        audioToSpeak = "设计好品牌后要及时注册商标。"
+    ),
+    Exercise(
         id = "u239_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u211_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新地铁线路明天正式投入运营",
+        targetPinyin = "Xīn dìtiě xiànlù míngtiān zhèngshì tóurù yùnyíng",
+        targetTranslation = "Jalur MRT baru besok resmi mulai beroperasi.",
+        dialogueSpeakerText = "这次知识竞赛准备了丰厚的奖品",
+        dialogueSpeakerPinyin = "Zhècì zhīshi jìngsài zhǔnbèi le fēnghòu de jiǎngpǐn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正式:zhèngshì", "新:Xīn", "地铁:dìtiě", "运营:yùnyíng", "明天:míngtiān", "线路:xiànlù", "投入:tóurù"),
+        correctAnswer = "新,地铁,线路,明天,正式,投入,运营",
+        audioToSpeak = "新地铁线路明天正式投入运营"
+    ),
+    Exercise(
+        id = "u211_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次知识竞赛准备了丰厚的奖品",
+        targetPinyin = "Zhècì zhīshi jìngsài zhǔnbèi le fēnghòu de jiǎngpǐn",
+        targetTranslation = "Lomba cerdas cermat kali ini menyiapkan hadiah yang melimpah.",
+        dialogueSpeakerText = "新地铁线路明天正式投入运营",
+        dialogueSpeakerPinyin = "Xīn dìtiě xiànlù míngtiān zhèngshì tóurù yùnyíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("竞赛:jìngsài", "准备:zhǔnbèi", "奖品:jiǎngpǐn", "了:le", "丰厚:fēnghòu", "这次:Zhècì", "的:de", "知识:zhīshi"),
+        correctAnswer = "这次,知识,竞赛,准备,了,丰厚,的,奖品",
+        audioToSpeak = "这次知识竞赛准备了丰厚的奖品"
+    ),
+    Exercise(
+        id = "u211_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新地铁线路明天正式投入运营",
+        targetPinyin = "Xīn dìtiě xiànlù míngtiān zhèngshì tóurù yùnyíng",
+        targetTranslation = "Jalur MRT baru besok resmi mulai beroperasi.",
+        sentenceWithBlank = "____ 地铁 线路 明天 正式 投入 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "运营:yùnyíng", "正式:zhèngshì", "地铁:dìtiě"),
+        correctAnswer = "新,运营",
+        audioToSpeak = "新地铁线路明天正式投入运营"
+    ),
+    Exercise(
+        id = "u211_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次知识竞赛准备了丰厚的奖品",
+        targetPinyin = "Zhècì zhīshi jìngsài zhǔnbèi le fēnghòu de jiǎngpǐn",
+        targetTranslation = "Lomba cerdas cermat kali ini menyiapkan hadiah yang melimpah.",
+        sentenceWithBlank = "____ 知识 竞赛 准备 了 丰厚 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "奖品:jiǎngpǐn", "竞赛:jìngsài", "准备:zhǔnbèi"),
+        correctAnswer = "这次,奖品",
+        audioToSpeak = "这次知识竞赛准备了丰厚的奖品"
+    ),
+    Exercise(
         id = "u211_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

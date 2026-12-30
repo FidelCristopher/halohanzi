@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u232_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气恶劣航班临时取消",
+        targetPinyin = "Jīntiān tiānqì èliè hángbān línshí qǔxiāo",
+        targetTranslation = "Cuaca hari ini buruk, penerbangan dibatalkan sementara.",
+        dialogueSpeakerText = "墙上的指示灯一直在闪",
+        dialogueSpeakerPinyin = "Qiángshàng de zhǐshìdēng yìzhízài shǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("取消:qǔxiāo", "今天:Jīntiān", "临时:línshí", "航班:hángbān", "恶劣:èliè", "天气:tiānqì"),
+        correctAnswer = "今天,天气,恶劣,航班,临时,取消",
+        audioToSpeak = "今天天气恶劣航班临时取消。"
+    ),
+    Exercise(
+        id = "u232_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "墙上的指示灯一直在闪",
+        targetPinyin = "Qiángshàng de zhǐshìdēng yìzhízài shǎn",
+        targetTranslation = "Lampu indikator di dinding terus berkedip.",
+        dialogueSpeakerText = "今天天气恶劣航班临时取消",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì èliè hángbān línshí qǔxiāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "指示灯:zhǐshìdēng", "一直在:yìzhízài", "墙上:Qiángshàng", "闪:shǎn"),
+        correctAnswer = "墙上,的,指示灯,一直在,闪",
+        audioToSpeak = "墙上的指示灯一直在闪。"
+    ),
+    Exercise(
+        id = "u232_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气恶劣航班临时取消",
+        targetPinyin = "Jīntiān tiānqì èliè hángbān línshí qǔxiāo",
+        targetTranslation = "Cuaca hari ini buruk, penerbangan dibatalkan sementara.",
+        sentenceWithBlank = "____ 天气 恶劣 航班 临时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "取消:qǔxiāo", "临时:línshí", "航班:hángbān"),
+        correctAnswer = "今天,取消",
+        audioToSpeak = "今天天气恶劣航班临时取消。"
+    ),
+    Exercise(
+        id = "u232_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "墙上的指示灯一直在闪",
+        targetPinyin = "Qiángshàng de zhǐshìdēng yìzhízài shǎn",
+        targetTranslation = "Lampu indikator di dinding terus berkedip.",
+        sentenceWithBlank = "____ 的 指示灯 一直在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("墙上:Qiángshàng", "闪:shǎn", "的:de", "指示灯:zhǐshìdēng"),
+        correctAnswer = "墙上,闪",
+        audioToSpeak = "墙上的指示灯一直在闪。"
+    ),
+    Exercise(
         id = "u232_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

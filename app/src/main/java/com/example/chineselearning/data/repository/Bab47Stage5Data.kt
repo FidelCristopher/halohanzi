@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u47_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下午还有两节音乐课",
+        targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
+        targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
+        dialogueSpeakerText = "我买了两张音乐会门票",
+        dialogueSpeakerPinyin = "Wǒmǎi leliǎng zhāng yīnyuèhuì ménpiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("课:kè", "音乐:yīnyuè", "还有:háiyǒu", "下午:Xiàwǔ", "两节:liǎngjié"),
+        correctAnswer = "下午,还有,两节,音乐,课",
+        audioToSpeak = "下午还有两节音乐课。"
+    ),
+    Exercise(
+        id = "u47_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了两张音乐会门票",
+        targetPinyin = "Wǒmǎi leliǎng zhāng yīnyuèhuì ménpiào",
+        targetTranslation = "Saya membeli dua lembar tiket konser musik.",
+        dialogueSpeakerText = "下午还有两节音乐课",
+        dialogueSpeakerPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我买:Wǒmǎi", "张:zhāng", "门票:ménpiào", "了两:leliǎng", "音乐会:yīnyuèhuì"),
+        correctAnswer = "我买,了两,张,音乐会,门票",
+        audioToSpeak = "我买了两张音乐会门票。"
+    ),
+    Exercise(
+        id = "u47_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下午还有两节音乐课",
+        targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
+        targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
+        sentenceWithBlank = "____ 还有 两节 音乐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下午:Xiàwǔ", "课:kè", "音乐:yīnyuè", "还有:háiyǒu"),
+        correctAnswer = "下午,课",
+        audioToSpeak = "下午还有两节音乐课。"
+    ),
+    Exercise(
+        id = "u47_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了两张音乐会门票",
+        targetPinyin = "Wǒmǎi leliǎng zhāng yīnyuèhuì ménpiào",
+        targetTranslation = "Saya membeli dua lembar tiket konser musik.",
+        sentenceWithBlank = "____ 了两 张 音乐会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我买:Wǒmǎi", "门票:ménpiào", "张:zhāng", "了两:leliǎng"),
+        correctAnswer = "我买,门票",
+        audioToSpeak = "我买了两张音乐会门票。"
+    ),
+    Exercise(
         id = "u47_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

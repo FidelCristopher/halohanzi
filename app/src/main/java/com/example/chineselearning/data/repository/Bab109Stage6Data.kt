@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u109_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里阳光很充足。",
+        targetPinyin = "Zhèlǐ yángguāng hěn chōngzú.",
+        targetTranslation = "Sinar matahari di sini sangat cukup.",
+        dialogueSpeakerText = "这本词典很实用。",
+        dialogueSpeakerPinyin = "Zhè běn cídiǎn hěn shíyòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("充足。:chōngzú.", "很:hěn", "这里:Zhèlǐ", "阳光:yángguāng"),
+        correctAnswer = "这里,阳光,很,充足。",
+        audioToSpeak = "这里阳光很充足。"
+    ),
+    Exercise(
+        id = "u109_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本词典很实用。",
+        targetPinyin = "Zhè běn cídiǎn hěn shíyòng.",
+        targetTranslation = "Kamus ini sangat praktis.",
+        dialogueSpeakerText = "这里阳光很充足。",
+        dialogueSpeakerPinyin = "Zhèlǐ yángguāng hěn chōngzú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "实用。:shíyòng.", "本:běn", "很:hěn", "词典:cídiǎn"),
+        correctAnswer = "这,本,词典,很,实用。",
+        audioToSpeak = "这本词典很实用。"
+    ),
+    Exercise(
+        id = "u109_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里阳光很充足。",
+        targetPinyin = "Zhèlǐ yángguāng hěn chōngzú.",
+        targetTranslation = "Sinar matahari di sini sangat cukup.",
+        sentenceWithBlank = "____ 阳光 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "充足。:chōngzú.", "很:hěn", "阳光:yángguāng"),
+        correctAnswer = "这里,充足。",
+        audioToSpeak = "这里阳光很充足。"
+    ),
+    Exercise(
+        id = "u109_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本词典很实用。",
+        targetPinyin = "Zhè běn cídiǎn hěn shíyòng.",
+        targetTranslation = "Kamus ini sangat praktis.",
+        sentenceWithBlank = "____ 本 词典 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "实用。:shíyòng.", "本:běn", "很:hěn"),
+        correctAnswer = "这,实用。",
+        audioToSpeak = "这本词典很实用。"
+    ),
+    Exercise(
         id = "u109_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u147_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "帮我看下包。",
+        targetPinyin = "Bāng wǒ kān xià bāo.",
+        targetTranslation = "Tolong jaga tas saya sebentar.",
+        dialogueSpeakerText = "别摘公园的花。",
+        dialogueSpeakerPinyin = "Bié zhāi gōngyuán de huā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "帮:Bāng", "看:kān", "下:xià", "包。:bāo."),
+        correctAnswer = "帮,我,看,下,包。",
+        audioToSpeak = "帮我看下包。"
+    ),
+    Exercise(
+        id = "u147_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别摘公园的花。",
+        targetPinyin = "Bié zhāi gōngyuán de huā.",
+        targetTranslation = "Jangan petik bunga di taman.",
+        dialogueSpeakerText = "帮我看下包。",
+        dialogueSpeakerPinyin = "Bāng wǒ kān xià bāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别:Bié", "的:de", "公园:gōngyuán", "摘:zhāi", "花。:huā."),
+        correctAnswer = "别,摘,公园,的,花。",
+        audioToSpeak = "别摘公园的花。"
+    ),
+    Exercise(
+        id = "u147_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "帮我看下包。",
+        targetPinyin = "Bāng wǒ kān xià bāo.",
+        targetTranslation = "Tolong jaga tas saya sebentar.",
+        sentenceWithBlank = "____ 我 看 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("帮:Bāng", "包。:bāo.", "我:wǒ", "看:kān"),
+        correctAnswer = "帮,包。",
+        audioToSpeak = "帮我看下包。"
+    ),
+    Exercise(
+        id = "u147_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别摘公园的花。",
+        targetPinyin = "Bié zhāi gōngyuán de huā.",
+        targetTranslation = "Jangan petik bunga di taman.",
+        sentenceWithBlank = "____ 摘 公园 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "花。:huā.", "的:de", "公园:gōngyuán"),
+        correctAnswer = "别,花。",
+        audioToSpeak = "别摘公园的花。"
+    ),
+    Exercise(
         id = "u147_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

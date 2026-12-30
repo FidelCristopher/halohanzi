@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab243Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u243_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我打算去拜访大学时的导师",
+        targetPinyin = "Zhōumò wǒ dǎsuàn qù bàifǎng dàxué shíde dǎoshī",
+        targetTranslation = "Akhir pekan saya berencana mengunjungi dosen pembimbing saat kuliah.",
+        dialogueSpeakerText = "昨晚熬夜了今天中午得补一觉",
+        dialogueSpeakerPinyin = "Zuówǎn áoyè le jīntiān zhōngwǔ děi bǔ yíjiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大学:dàxué", "时的:shíde", "去:qù", "周末:Zhōumò", "拜访:bàifǎng", "我:wǒ", "导师:dǎoshī", "打算:dǎsuàn"),
+        correctAnswer = "周末,我,打算,去,拜访,大学,时的,导师",
+        audioToSpeak = "周末我打算去拜访大学时的导师。"
+    ),
+    Exercise(
+        id = "u243_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "昨晚熬夜了今天中午得补一觉",
+        targetPinyin = "Zuówǎn áoyè le jīntiān zhōngwǔ děi bǔ yíjiào",
+        targetTranslation = "Semalam begadang, siang ini harus menebus tidur sebentar.",
+        dialogueSpeakerText = "周末我打算去拜访大学时的导师",
+        dialogueSpeakerPinyin = "Zhōumò wǒ dǎsuàn qù bàifǎng dàxué shíde dǎoshī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("得:děi", "熬夜:áoyè", "今天:jīntiān", "昨晚:Zuówǎn", "一觉:yíjiào", "了:le", "中午:zhōngwǔ", "补:bǔ"),
+        correctAnswer = "昨晚,熬夜,了,今天,中午,得,补,一觉",
+        audioToSpeak = "昨晚熬夜了今天中午得补一觉。"
+    ),
+    Exercise(
+        id = "u243_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我打算去拜访大学时的导师",
+        targetPinyin = "Zhōumò wǒ dǎsuàn qù bàifǎng dàxué shíde dǎoshī",
+        targetTranslation = "Akhir pekan saya berencana mengunjungi dosen pembimbing saat kuliah.",
+        sentenceWithBlank = "____ 我 打算 去 拜访 大学 时的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "导师:dǎoshī", "大学:dàxué", "时的:shíde"),
+        correctAnswer = "周末,导师",
+        audioToSpeak = "周末我打算去拜访大学时的导师。"
+    ),
+    Exercise(
+        id = "u243_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "昨晚熬夜了今天中午得补一觉",
+        targetPinyin = "Zuówǎn áoyè le jīntiān zhōngwǔ děi bǔ yíjiào",
+        targetTranslation = "Semalam begadang, siang ini harus menebus tidur sebentar.",
+        sentenceWithBlank = "____ 熬夜 了 今天 中午 得 补 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("昨晚:Zuówǎn", "一觉:yíjiào", "得:děi", "熬夜:áoyè"),
+        correctAnswer = "昨晚,一觉",
+        audioToSpeak = "昨晚熬夜了今天中午得补一觉。"
+    ),
+    Exercise(
         id = "u243_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u147_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她喜欢写作。",
+        targetPinyin = "Tā xǐhuan xiězuò.",
+        targetTranslation = "Dia suka menulis.",
+        dialogueSpeakerText = "请大声念出来。",
+        dialogueSpeakerPinyin = "Qǐng dàshēng niàn chūlái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("写作。:xiězuò.", "喜欢:xǐhuan", "她:Tā"),
+        correctAnswer = "她,喜欢,写作。",
+        audioToSpeak = "她喜欢写作。"
+    ),
+    Exercise(
+        id = "u147_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请大声念出来。",
+        targetPinyin = "Qǐng dàshēng niàn chūlái.",
+        targetTranslation = "Tolong baca lantang.",
+        dialogueSpeakerText = "她喜欢写作。",
+        dialogueSpeakerPinyin = "Tā xǐhuan xiězuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("出来。:chūlái.", "请:Qǐng", "念:niàn", "大声:dàshēng"),
+        correctAnswer = "请,大声,念,出来。",
+        audioToSpeak = "请大声念出来。"
+    ),
+    Exercise(
+        id = "u147_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她喜欢写作。",
+        targetPinyin = "Tā xǐhuan xiězuò.",
+        targetTranslation = "Dia suka menulis.",
+        sentenceWithBlank = "____ 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "写作。:xiězuò.", "喜欢:xǐhuan", "出来。:chūlái."),
+        correctAnswer = "她,写作。",
+        audioToSpeak = "她喜欢写作。"
+    ),
+    Exercise(
+        id = "u147_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请大声念出来。",
+        targetPinyin = "Qǐng dàshēng niàn chūlái.",
+        targetTranslation = "Tolong baca lantang.",
+        sentenceWithBlank = "____ 大声 念 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "出来。:chūlái.", "念:niàn", "大声:dàshēng"),
+        correctAnswer = "请,出来。",
+        audioToSpeak = "请大声念出来。"
+    ),
+    Exercise(
         id = "u147_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

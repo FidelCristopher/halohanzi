@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u275_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太棒啦我们终于学完全部六级课程啦",
+        targetPinyin = "Tàibàngla wǒmen zhōngyú xuéwán quánbù liùjí kèchéng la",
+        targetTranslation = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6!",
+        dialogueSpeakerText = "好朋友之间互相帮忙是应该的嘛",
+        dialogueSpeakerPinyin = "Hǎopéngyou zhījiān hùxiāng bāngmáng shì yīnggāi de ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("太棒啦:Tàibàngla", "六级:liùjí", "课程:kèchéng", "我们:wǒmen", "啦:la", "终于:zhōngyú", "学完:xuéwán", "全部:quánbù"),
+        correctAnswer = "太棒啦,我们,终于,学完,全部,六级,课程,啦",
+        audioToSpeak = "太棒啦我们终于学完全部六级课程啦。"
+    ),
+    Exercise(
+        id = "u275_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "好朋友之间互相帮忙是应该的嘛",
+        targetPinyin = "Hǎopéngyou zhījiān hùxiāng bāngmáng shì yīnggāi de ma",
+        targetTranslation = "Sesama sahabat saling membantu itu sudah sewajarnya dong.",
+        dialogueSpeakerText = "太棒啦我们终于学完全部六级课程啦",
+        dialogueSpeakerPinyin = "Tàibàngla wǒmen zhōngyú xuéwán quánbù liùjí kèchéng la",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "之间:zhījiān", "嘛:ma", "互相:hùxiāng", "帮忙:bāngmáng", "应该:yīnggāi", "好朋友:Hǎopéngyou", "的:de"),
+        correctAnswer = "好朋友,之间,互相,帮忙,是,应该,的,嘛",
+        audioToSpeak = "好朋友之间互相帮忙是应该的嘛。"
+    ),
+    Exercise(
+        id = "u275_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太棒啦我们终于学完全部六级课程啦",
+        targetPinyin = "Tàibàngla wǒmen zhōngyú xuéwán quánbù liùjí kèchéng la",
+        targetTranslation = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6!",
+        sentenceWithBlank = "____ 我们 终于 学完 全部 六级 课程 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太棒啦:Tàibàngla", "啦:la", "六级:liùjí", "课程:kèchéng"),
+        correctAnswer = "太棒啦,啦",
+        audioToSpeak = "太棒啦我们终于学完全部六级课程啦。"
+    ),
+    Exercise(
+        id = "u275_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "好朋友之间互相帮忙是应该的嘛",
+        targetPinyin = "Hǎopéngyou zhījiān hùxiāng bāngmáng shì yīnggāi de ma",
+        targetTranslation = "Sesama sahabat saling membantu itu sudah sewajarnya dong.",
+        sentenceWithBlank = "____ 之间 互相 帮忙 是 应该 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("好朋友:Hǎopéngyou", "嘛:ma", "是:shì", "之间:zhījiān"),
+        correctAnswer = "好朋友,嘛",
+        audioToSpeak = "好朋友之间互相帮忙是应该的嘛。"
+    ),
+    Exercise(
         id = "u275_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab156Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u156_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起划船。",
+        targetPinyin = "Wǒmen yìqǐ huá chuán.",
+        targetTranslation = "Kami mendayung perahu bersama.",
+        dialogueSpeakerText = "他跑得如风。",
+        dialogueSpeakerPinyin = "Tā pǎo de rú fēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "船。:chuán.", "划:huá", "一起:yìqǐ"),
+        correctAnswer = "我们,一起,划,船。",
+        audioToSpeak = "我们一起划船。"
+    ),
+    Exercise(
+        id = "u156_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他跑得如风。",
+        targetPinyin = "Tā pǎo de rú fēng.",
+        targetTranslation = "Dia berlari seperti angin.",
+        dialogueSpeakerText = "我们一起划船。",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ huá chuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("如:rú", "得:de", "风。:fēng.", "他:Tā", "跑:pǎo"),
+        correctAnswer = "他,跑,得,如,风。",
+        audioToSpeak = "他跑得如风。"
+    ),
+    Exercise(
+        id = "u156_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起划船。",
+        targetPinyin = "Wǒmen yìqǐ huá chuán.",
+        targetTranslation = "Kami mendayung perahu bersama.",
+        sentenceWithBlank = "____ 一起 划 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "船。:chuán.", "划:huá", "一起:yìqǐ"),
+        correctAnswer = "我们,船。",
+        audioToSpeak = "我们一起划船。"
+    ),
+    Exercise(
+        id = "u156_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他跑得如风。",
+        targetPinyin = "Tā pǎo de rú fēng.",
+        targetTranslation = "Dia berlari seperti angin.",
+        sentenceWithBlank = "____ 跑 得 如 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "风。:fēng.", "如:rú", "得:de"),
+        correctAnswer = "他,风。",
+        audioToSpeak = "他跑得如风。"
+    ),
+    Exercise(
         id = "u156_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

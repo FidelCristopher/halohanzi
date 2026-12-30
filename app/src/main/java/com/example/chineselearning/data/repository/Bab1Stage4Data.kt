@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab1Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u1_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我哥哥",
+        targetPinyin = "Tā shì wǒ gēge",
+        targetTranslation = "Dia adalah kakak laki-laki saya.",
+        dialogueSpeakerText = "你是老师吗",
+        dialogueSpeakerPinyin = "Nǐ shì lǎoshī ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("哥哥:gēge", "是:shì", "他:Tā", "我:wǒ"),
+        correctAnswer = "他,是,我,哥哥",
+        audioToSpeak = "他是我哥哥。"
+    ),
+    Exercise(
+        id = "u1_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你是老师吗",
+        targetPinyin = "Nǐ shì lǎoshī ma",
+        targetTranslation = "Apakah kamu seorang guru?",
+        dialogueSpeakerText = "他是我哥哥",
+        dialogueSpeakerPinyin = "Tā shì wǒ gēge",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:lǎoshī", "吗:ma", "是:shì", "你:Nǐ"),
+        correctAnswer = "你,是,老师,吗",
+        audioToSpeak = "你是老师吗。"
+    ),
+    Exercise(
+        id = "u1_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我哥哥",
+        targetPinyin = "Tā shì wǒ gēge",
+        targetTranslation = "Dia adalah kakak laki-laki saya.",
+        sentenceWithBlank = "____ 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "哥哥:gēge", "是:shì", "我:wǒ"),
+        correctAnswer = "他,哥哥",
+        audioToSpeak = "他是我哥哥。"
+    ),
+    Exercise(
+        id = "u1_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你是老师吗",
+        targetPinyin = "Nǐ shì lǎoshī ma",
+        targetTranslation = "Apakah kamu seorang guru?",
+        sentenceWithBlank = "____ 是 老师 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗:ma", "老师:lǎoshī", "是:shì"),
+        correctAnswer = "你,吗",
+        audioToSpeak = "你是老师吗。"
+    ),
+    Exercise(
         id = "u1_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

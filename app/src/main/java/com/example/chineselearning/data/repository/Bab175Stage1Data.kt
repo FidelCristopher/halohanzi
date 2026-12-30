@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab175Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u175_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐在海外学习。",
+        targetPinyin = "Jiějie zài hǎiwài xuéxí.",
+        targetTranslation = "Kakak perempuan belajar di luar negeri.",
+        dialogueSpeakerText = "这张照片背景很美。",
+        dialogueSpeakerPinyin = "Zhèzhāng zhàopiàn bèijǐng hěnměi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("海外:hǎiwài", "在:zài", "姐姐:Jiějie", "学习。:xuéxí."),
+        correctAnswer = "姐姐,在,海外,学习。",
+        audioToSpeak = "姐姐在海外学习。"
+    ),
+    Exercise(
+        id = "u175_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张照片背景很美。",
+        targetPinyin = "Zhèzhāng zhàopiàn bèijǐng hěnměi.",
+        targetTranslation = "Latar belakang foto ini sangat indah.",
+        dialogueSpeakerText = "姐姐在海外学习。",
+        dialogueSpeakerPinyin = "Jiějie zài hǎiwài xuéxí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("背景:bèijǐng", "很美。:hěnměi.", "照片:zhàopiàn", "这张:Zhèzhāng"),
+        correctAnswer = "这张,照片,背景,很美。",
+        audioToSpeak = "这张照片背景很美。"
+    ),
+    Exercise(
+        id = "u175_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐在海外学习。",
+        targetPinyin = "Jiějie zài hǎiwài xuéxí.",
+        targetTranslation = "Kakak perempuan belajar di luar negeri.",
+        sentenceWithBlank = "____ 在 海外 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "学习。:xuéxí.", "海外:hǎiwài", "在:zài"),
+        correctAnswer = "姐姐,学习。",
+        audioToSpeak = "姐姐在海外学习。"
+    ),
+    Exercise(
+        id = "u175_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张照片背景很美。",
+        targetPinyin = "Zhèzhāng zhàopiàn bèijǐng hěnměi.",
+        targetTranslation = "Latar belakang foto ini sangat indah.",
+        sentenceWithBlank = "____ 照片 背景 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这张:Zhèzhāng", "很美。:hěnměi.", "背景:bèijǐng", "照片:zhàopiàn"),
+        correctAnswer = "这张,很美。",
+        audioToSpeak = "这张照片背景很美。"
+    ),
+    Exercise(
         id = "u175_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

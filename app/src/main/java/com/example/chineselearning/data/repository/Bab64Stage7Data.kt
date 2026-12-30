@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u64_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很想念家乡。",
+        targetPinyin = "Wǒ hěn xiǎngniàn jiāxiāng.",
+        targetTranslation = "Saya sangat merindukan kampung halaman.",
+        dialogueSpeakerText = "妹妹很喜欢巧克力。",
+        dialogueSpeakerPinyin = "Mèimei hěn xǐhuan qiǎokèlì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "我:Wǒ", "想念:xiǎngniàn", "家乡。:jiāxiāng."),
+        correctAnswer = "我,很,想念,家乡。",
+        audioToSpeak = "我很想念家乡。"
+    ),
+    Exercise(
+        id = "u64_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹很喜欢巧克力。",
+        targetPinyin = "Mèimei hěn xǐhuan qiǎokèlì.",
+        targetTranslation = "Adik perempuan sangat suka cokelat.",
+        dialogueSpeakerText = "我很想念家乡。",
+        dialogueSpeakerPinyin = "Wǒ hěn xiǎngniàn jiāxiāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("妹妹:Mèimei", "很:hěn", "喜欢:xǐhuan", "巧克力。:qiǎokèlì."),
+        correctAnswer = "妹妹,很,喜欢,巧克力。",
+        audioToSpeak = "妹妹很喜欢巧克力。"
+    ),
+    Exercise(
+        id = "u64_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很想念家乡。",
+        targetPinyin = "Wǒ hěn xiǎngniàn jiāxiāng.",
+        targetTranslation = "Saya sangat merindukan kampung halaman.",
+        sentenceWithBlank = "____ 很 想念 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "家乡。:jiāxiāng.", "很:hěn", "想念:xiǎngniàn"),
+        correctAnswer = "我,家乡。",
+        audioToSpeak = "我很想念家乡。"
+    ),
+    Exercise(
+        id = "u64_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹很喜欢巧克力。",
+        targetPinyin = "Mèimei hěn xǐhuan qiǎokèlì.",
+        targetTranslation = "Adik perempuan sangat suka cokelat.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "巧克力。:qiǎokèlì.", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "妹妹,巧克力。",
+        audioToSpeak = "妹妹很喜欢巧克力。"
+    ),
+    Exercise(
         id = "u64_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

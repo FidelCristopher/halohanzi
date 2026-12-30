@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u155_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老人充满了智慧。",
+        targetPinyin = "Lǎorén chōngmǎn le zhìhuì.",
+        targetTranslation = "Orang tua itu penuh kebijaksanaan.",
+        dialogueSpeakerText = "这是生活常识。",
+        dialogueSpeakerPinyin = "Zhè shì shēnghuó chángshí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "充满:chōngmǎn", "老人:Lǎorén", "智慧。:zhìhuì."),
+        correctAnswer = "老人,充满,了,智慧。",
+        audioToSpeak = "老人充满了智慧。"
+    ),
+    Exercise(
+        id = "u155_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是生活常识。",
+        targetPinyin = "Zhè shì shēnghuó chángshí.",
+        targetTranslation = "Ini adalah pengetahuan umum sehari-hari.",
+        dialogueSpeakerText = "老人充满了智慧。",
+        dialogueSpeakerPinyin = "Lǎorén chōngmǎn le zhìhuì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "常识。:chángshí.", "是:shì", "生活:shēnghuó"),
+        correctAnswer = "这,是,生活,常识。",
+        audioToSpeak = "这是生活常识。"
+    ),
+    Exercise(
+        id = "u155_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老人充满了智慧。",
+        targetPinyin = "Lǎorén chōngmǎn le zhìhuì.",
+        targetTranslation = "Orang tua itu penuh kebijaksanaan.",
+        sentenceWithBlank = "____ 充满 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老人:Lǎorén", "智慧。:zhìhuì.", "了:le", "充满:chōngmǎn"),
+        correctAnswer = "老人,智慧。",
+        audioToSpeak = "老人充满了智慧。"
+    ),
+    Exercise(
+        id = "u155_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是生活常识。",
+        targetPinyin = "Zhè shì shēnghuó chángshí.",
+        targetTranslation = "Ini adalah pengetahuan umum sehari-hari.",
+        sentenceWithBlank = "____ 是 生活 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "常识。:chángshí.", "是:shì", "生活:shēnghuó"),
+        correctAnswer = "这,常识。",
+        audioToSpeak = "这是生活常识。"
+    ),
+    Exercise(
         id = "u155_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

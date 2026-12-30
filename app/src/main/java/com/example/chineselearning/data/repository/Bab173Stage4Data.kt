@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u173_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐在学舞蹈。",
+        targetPinyin = "Jiějie zài xué wǔdǎo.",
+        targetTranslation = "Kakak perempuan sedang belajar tarian.",
+        dialogueSpeakerText = "哥哥喜欢练武术。",
+        dialogueSpeakerPinyin = "Gēge xǐhuan liàn wǔshù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("姐姐:Jiějie", "学:xué", "舞蹈。:wǔdǎo.", "在:zài"),
+        correctAnswer = "姐姐,在,学,舞蹈。",
+        audioToSpeak = "姐姐在学舞蹈。"
+    ),
+    Exercise(
+        id = "u173_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥喜欢练武术。",
+        targetPinyin = "Gēge xǐhuan liàn wǔshù.",
+        targetTranslation = "Kakak laki-laki suka berlatih bela diri.",
+        dialogueSpeakerText = "姐姐在学舞蹈。",
+        dialogueSpeakerPinyin = "Jiějie zài xué wǔdǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("武术。:wǔshù.", "哥哥:Gēge", "练:liàn", "喜欢:xǐhuan"),
+        correctAnswer = "哥哥,喜欢,练,武术。",
+        audioToSpeak = "哥哥喜欢练武术。"
+    ),
+    Exercise(
+        id = "u173_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐在学舞蹈。",
+        targetPinyin = "Jiějie zài xué wǔdǎo.",
+        targetTranslation = "Kakak perempuan sedang belajar tarian.",
+        sentenceWithBlank = "____ 在 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "舞蹈。:wǔdǎo.", "学:xué", "在:zài"),
+        correctAnswer = "姐姐,舞蹈。",
+        audioToSpeak = "姐姐在学舞蹈。"
+    ),
+    Exercise(
+        id = "u173_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥喜欢练武术。",
+        targetPinyin = "Gēge xǐhuan liàn wǔshù.",
+        targetTranslation = "Kakak laki-laki suka berlatih bela diri.",
+        sentenceWithBlank = "____ 喜欢 练 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "武术。:wǔshù.", "练:liàn", "喜欢:xǐhuan"),
+        correctAnswer = "哥哥,武术。",
+        audioToSpeak = "哥哥喜欢练武术。"
+    ),
+    Exercise(
         id = "u173_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

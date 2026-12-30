@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u8_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买两件衣服",
+        targetPinyin = "Wǒ mǎi liǎng jiàn yīfu",
+        targetTranslation = "Saya beli dua potong baju.",
+        dialogueSpeakerText = "这是我新手机",
+        dialogueSpeakerPinyin = "Zhè shì wǒ xīn shǒujī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("件:jiàn", "买:mǎi", "我:Wǒ", "衣服:yīfu", "两:liǎng"),
+        correctAnswer = "我,买,两,件,衣服",
+        audioToSpeak = "我买两件衣服。"
+    ),
+    Exercise(
+        id = "u8_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我新手机",
+        targetPinyin = "Zhè shì wǒ xīn shǒujī",
+        targetTranslation = "Ini ponsel baru saya.",
+        dialogueSpeakerText = "我买两件衣服",
+        dialogueSpeakerPinyin = "Wǒ mǎi liǎng jiàn yīfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "是:shì", "手机:shǒujī", "新:xīn", "这:Zhè"),
+        correctAnswer = "这,是,我,新,手机",
+        audioToSpeak = "这是我新手机。"
+    ),
+    Exercise(
+        id = "u8_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买两件衣服",
+        targetPinyin = "Wǒ mǎi liǎng jiàn yīfu",
+        targetTranslation = "Saya beli dua potong baju.",
+        sentenceWithBlank = "____ 买 两 件 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "衣服:yīfu", "件:jiàn", "买:mǎi"),
+        correctAnswer = "我,衣服",
+        audioToSpeak = "我买两件衣服。"
+    ),
+    Exercise(
+        id = "u8_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我新手机",
+        targetPinyin = "Zhè shì wǒ xīn shǒujī",
+        targetTranslation = "Ini ponsel baru saya.",
+        sentenceWithBlank = "____ 是 我 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "手机:shǒujī", "我:wǒ", "是:shì"),
+        correctAnswer = "这,手机",
+        audioToSpeak = "这是我新手机。"
+    ),
+    Exercise(
         id = "u8_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

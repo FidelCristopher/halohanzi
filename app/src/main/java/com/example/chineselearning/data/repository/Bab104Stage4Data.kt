@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u104_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我十分感谢你。",
+        targetPinyin = "Wǒ shífēn gǎnxiè nǐ.",
+        targetTranslation = "Aku sangat berterima kasih padamu.",
+        dialogueSpeakerText = "我完全同意你的看法。",
+        dialogueSpeakerPinyin = "Wǒ wánquán tóngyì nǐde kànfǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("感谢:gǎnxiè", "十分:shífēn", "你。:nǐ.", "我:Wǒ"),
+        correctAnswer = "我,十分,感谢,你。",
+        audioToSpeak = "我十分感谢你。"
+    ),
+    Exercise(
+        id = "u104_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我完全同意你的看法。",
+        targetPinyin = "Wǒ wánquán tóngyì nǐde kànfǎ.",
+        targetTranslation = "Aku sepenuhnya setuju dengan pendapatmu.",
+        dialogueSpeakerText = "我十分感谢你。",
+        dialogueSpeakerPinyin = "Wǒ shífēn gǎnxiè nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看法。:kànfǎ.", "同意:tóngyì", "你的:nǐde", "我:Wǒ", "完全:wánquán"),
+        correctAnswer = "我,完全,同意,你的,看法。",
+        audioToSpeak = "我完全同意你的看法。"
+    ),
+    Exercise(
+        id = "u104_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我十分感谢你。",
+        targetPinyin = "Wǒ shífēn gǎnxiè nǐ.",
+        targetTranslation = "Aku sangat berterima kasih padamu.",
+        sentenceWithBlank = "____ 十分 感谢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "感谢:gǎnxiè", "十分:shífēn"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我十分感谢你。"
+    ),
+    Exercise(
+        id = "u104_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我完全同意你的看法。",
+        targetPinyin = "Wǒ wánquán tóngyì nǐde kànfǎ.",
+        targetTranslation = "Aku sepenuhnya setuju dengan pendapatmu.",
+        sentenceWithBlank = "____ 完全 同意 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "看法。:kànfǎ.", "同意:tóngyì", "你的:nǐde"),
+        correctAnswer = "我,看法。",
+        audioToSpeak = "我完全同意你的看法。"
+    ),
+    Exercise(
         id = "u104_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

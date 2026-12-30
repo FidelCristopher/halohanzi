@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u211_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "炒青菜时加一点酱油味道更香",
+        targetPinyin = "Chǎoqīngcài shí jiā yìdiǎn jiàngyóu wèidào gèng xiāng",
+        targetTranslation = "Saat menumis sayur tambah sedikit kecap asin rasanya lebih harum.",
+        dialogueSpeakerText = "这种草药有一股独特的清香气味",
+        dialogueSpeakerPinyin = "Zhèzhǒng cǎoyào yǒu yì gǔ dútè de qīngxiāng qìwèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("酱油:jiàngyóu", "味道:wèidào", "一点:yìdiǎn", "炒青菜:Chǎoqīngcài", "时:shí", "香:xiāng", "加:jiā", "更:gèng"),
+        correctAnswer = "炒青菜,时,加,一点,酱油,味道,更,香",
+        audioToSpeak = "炒青菜时加一点酱油味道更香"
+    ),
+    Exercise(
+        id = "u211_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种草药有一股独特的清香气味",
+        targetPinyin = "Zhèzhǒng cǎoyào yǒu yì gǔ dútè de qīngxiāng qìwèi",
+        targetTranslation = "Herbal ini memiliki aroma segar yang khas.",
+        dialogueSpeakerText = "炒青菜时加一点酱油味道更香",
+        dialogueSpeakerPinyin = "Chǎoqīngcài shí jiā yìdiǎn jiàngyóu wèidào gèng xiāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("独特:dútè", "有:yǒu", "这种:Zhèzhǒng", "气味:qìwèi", "草药:cǎoyào", "清香:qīngxiāng", "股:gǔ", "一:yì", "的:de"),
+        correctAnswer = "这种,草药,有,一,股,独特,的,清香,气味",
+        audioToSpeak = "这种草药有一股独特的清香气味"
+    ),
+    Exercise(
+        id = "u211_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "炒青菜时加一点酱油味道更香",
+        targetPinyin = "Chǎoqīngcài shí jiā yìdiǎn jiàngyóu wèidào gèng xiāng",
+        targetTranslation = "Saat menumis sayur tambah sedikit kecap asin rasanya lebih harum.",
+        sentenceWithBlank = "____ 时 加 一点 酱油 味道 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("炒青菜:Chǎoqīngcài", "香:xiāng", "酱油:jiàngyóu", "味道:wèidào"),
+        correctAnswer = "炒青菜,香",
+        audioToSpeak = "炒青菜时加一点酱油味道更香"
+    ),
+    Exercise(
+        id = "u211_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种草药有一股独特的清香气味",
+        targetPinyin = "Zhèzhǒng cǎoyào yǒu yì gǔ dútè de qīngxiāng qìwèi",
+        targetTranslation = "Herbal ini memiliki aroma segar yang khas.",
+        sentenceWithBlank = "____ 草药 有 一 股 独特 的 清香 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这种:Zhèzhǒng", "气味:qìwèi", "独特:dútè", "有:yǒu"),
+        correctAnswer = "这种,气味",
+        audioToSpeak = "这种草药有一股独特的清香气味"
+    ),
+    Exercise(
         id = "u211_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

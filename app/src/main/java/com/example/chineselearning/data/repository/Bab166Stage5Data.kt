@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u166_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的设施很好。",
+        targetPinyin = "Zhèlǐ de shèshī hěnhǎo.",
+        targetTranslation = "Fasilitas di sini sangat bagus.",
+        dialogueSpeakerText = "这东西很臭。",
+        dialogueSpeakerPinyin = "Zhè dōngxi hěn chòu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "很好。:hěnhǎo.", "设施:shèshī", "这里:Zhèlǐ"),
+        correctAnswer = "这里,的,设施,很好。",
+        audioToSpeak = "这里的设施很好。"
+    ),
+    Exercise(
+        id = "u166_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这东西很臭。",
+        targetPinyin = "Zhè dōngxi hěn chòu.",
+        targetTranslation = "Benda ini sangat bau.",
+        dialogueSpeakerText = "这里的设施很好。",
+        dialogueSpeakerPinyin = "Zhèlǐ de shèshī hěnhǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "臭。:chòu.", "东西:dōngxi", "这:Zhè"),
+        correctAnswer = "这,东西,很,臭。",
+        audioToSpeak = "这东西很臭。"
+    ),
+    Exercise(
+        id = "u166_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的设施很好。",
+        targetPinyin = "Zhèlǐ de shèshī hěnhǎo.",
+        targetTranslation = "Fasilitas di sini sangat bagus.",
+        sentenceWithBlank = "____ 的 设施 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "很好。:hěnhǎo.", "的:de", "设施:shèshī"),
+        correctAnswer = "这里,很好。",
+        audioToSpeak = "这里的设施很好。"
+    ),
+    Exercise(
+        id = "u166_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这东西很臭。",
+        targetPinyin = "Zhè dōngxi hěn chòu.",
+        targetTranslation = "Benda ini sangat bau.",
+        sentenceWithBlank = "____ 东西 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "臭。:chòu.", "很:hěn", "东西:dōngxi"),
+        correctAnswer = "这,臭。",
+        audioToSpeak = "这东西很臭。"
+    ),
+    Exercise(
         id = "u166_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab30Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u30_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去过上海两次",
+        targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
+        targetTranslation = "Saya pernah ke Shanghai dua kali.",
+        dialogueSpeakerText = "请问您几位用餐",
+        dialogueSpeakerPinyin = "Qǐngwèn nín jǐ wèi yòngcān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "上海:Shànghǎi", "次:cì", "两:liǎng", "去过:qùguò"),
+        correctAnswer = "我,去过,上海,两,次",
+        audioToSpeak = "我去过上海两次。"
+    ),
+    Exercise(
+        id = "u30_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问您几位用餐",
+        targetPinyin = "Qǐngwèn nín jǐ wèi yòngcān",
+        targetTranslation = "Permisi, untuk berapa orang?",
+        dialogueSpeakerText = "我去过上海两次",
+        dialogueSpeakerPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("几:jǐ", "请问:Qǐngwèn", "位:wèi", "用餐:yòngcān", "您:nín"),
+        correctAnswer = "请问,您,几,位,用餐",
+        audioToSpeak = "请问您几位用餐。"
+    ),
+    Exercise(
+        id = "u30_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去过上海两次",
+        targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
+        targetTranslation = "Saya pernah ke Shanghai dua kali.",
+        sentenceWithBlank = "____ 去过 上海 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "次:cì", "上海:Shànghǎi", "两:liǎng"),
+        correctAnswer = "我,次",
+        audioToSpeak = "我去过上海两次。"
+    ),
+    Exercise(
+        id = "u30_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问您几位用餐",
+        targetPinyin = "Qǐngwèn nín jǐ wèi yòngcān",
+        targetTranslation = "Permisi, untuk berapa orang?",
+        sentenceWithBlank = "____ 您 几 位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "用餐:yòngcān", "几:jǐ", "位:wèi"),
+        correctAnswer = "请问,用餐",
+        audioToSpeak = "请问您几位用餐。"
+    ),
+    Exercise(
         id = "u30_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u116_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的卧室很干净。",
+        targetPinyin = "Wǒde wòshì hěn gānjìng.",
+        targetTranslation = "Kamar tidur saya sangat bersih.",
+        dialogueSpeakerText = "爸爸在书房看书。",
+        dialogueSpeakerPinyin = "Bàba zài shūfáng kànshū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我的:Wǒde", "卧室:wòshì", "干净。:gānjìng.", "很:hěn"),
+        correctAnswer = "我的,卧室,很,干净。",
+        audioToSpeak = "我的卧室很干净。"
+    ),
+    Exercise(
+        id = "u116_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸在书房看书。",
+        targetPinyin = "Bàba zài shūfáng kànshū.",
+        targetTranslation = "Ayah membaca buku di ruang baca.",
+        dialogueSpeakerText = "我的卧室很干净。",
+        dialogueSpeakerPinyin = "Wǒde wòshì hěn gānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "看书。:kànshū.", "书房:shūfáng", "爸爸:Bàba"),
+        correctAnswer = "爸爸,在,书房,看书。",
+        audioToSpeak = "爸爸在书房看书。"
+    ),
+    Exercise(
+        id = "u116_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的卧室很干净。",
+        targetPinyin = "Wǒde wòshì hěn gānjìng.",
+        targetTranslation = "Kamar tidur saya sangat bersih.",
+        sentenceWithBlank = "____ 卧室 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "干净。:gānjìng.", "卧室:wòshì", "很:hěn"),
+        correctAnswer = "我的,干净。",
+        audioToSpeak = "我的卧室很干净。"
+    ),
+    Exercise(
+        id = "u116_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸在书房看书。",
+        targetPinyin = "Bàba zài shūfáng kànshū.",
+        targetTranslation = "Ayah membaca buku di ruang baca.",
+        sentenceWithBlank = "____ 在 书房 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "看书。:kànshū.", "在:zài", "书房:shūfáng"),
+        correctAnswer = "爸爸,看书。",
+        audioToSpeak = "爸爸在书房看书。"
+    ),
+    Exercise(
         id = "u116_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

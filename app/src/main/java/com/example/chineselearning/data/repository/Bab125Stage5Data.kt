@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u125_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请扫这个二维码。",
+        targetPinyin = "Qǐng sǎo zhège èrwéimǎ.",
+        targetTranslation = "Silakan pindai kode QR ini.",
+        dialogueSpeakerText = "请填一下表格。",
+        dialogueSpeakerPinyin = "Qǐng tián yí xià biǎogé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("二维码。:èrwéimǎ.", "请:Qǐng", "扫:sǎo", "这个:zhège"),
+        correctAnswer = "请,扫,这个,二维码。",
+        audioToSpeak = "请扫这个二维码。"
+    ),
+    Exercise(
+        id = "u125_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请填一下表格。",
+        targetPinyin = "Qǐng tián yí xià biǎogé.",
+        targetTranslation = "Silakan isi formulir sebentar.",
+        dialogueSpeakerText = "请扫这个二维码。",
+        dialogueSpeakerPinyin = "Qǐng sǎo zhège èrwéimǎ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:yí", "下:xià", "填:tián", "表格。:biǎogé.", "请:Qǐng"),
+        correctAnswer = "请,填,一,下,表格。",
+        audioToSpeak = "请填一下表格。"
+    ),
+    Exercise(
+        id = "u125_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请扫这个二维码。",
+        targetPinyin = "Qǐng sǎo zhège èrwéimǎ.",
+        targetTranslation = "Silakan pindai kode QR ini.",
+        sentenceWithBlank = "____ 扫 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "二维码。:èrwéimǎ.", "扫:sǎo", "这个:zhège"),
+        correctAnswer = "请,二维码。",
+        audioToSpeak = "请扫这个二维码。"
+    ),
+    Exercise(
+        id = "u125_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请填一下表格。",
+        targetPinyin = "Qǐng tián yí xià biǎogé.",
+        targetTranslation = "Silakan isi formulir sebentar.",
+        sentenceWithBlank = "____ 填 一 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "表格。:biǎogé.", "一:yí", "下:xià"),
+        correctAnswer = "请,表格。",
+        audioToSpeak = "请填一下表格。"
+    ),
+    Exercise(
         id = "u125_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

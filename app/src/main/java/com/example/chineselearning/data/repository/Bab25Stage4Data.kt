@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u25_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把球传给我",
+        targetPinyin = "Qǐngbǎ qiú chuán gěi wǒ",
+        targetTranslation = "Tolong oper bolanya kepadaku.",
+        dialogueSpeakerText = "周末我们去打羽毛球",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen qù dǎ yǔmáoqiú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("球:qiú", "我:wǒ", "请把:Qǐngbǎ", "传:chuán", "给:gěi"),
+        correctAnswer = "请把,球,传,给,我",
+        audioToSpeak = "请把球传给我。"
+    ),
+    Exercise(
+        id = "u25_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们去打羽毛球",
+        targetPinyin = "Zhōumò wǒmen qù dǎ yǔmáoqiú",
+        targetTranslation = "Akhir pekan kita pergi main bulu tangkis.",
+        dialogueSpeakerText = "请把球传给我",
+        dialogueSpeakerPinyin = "Qǐngbǎ qiú chuán gěi wǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("羽毛球:yǔmáoqiú", "打:dǎ", "我们:wǒmen", "去:qù", "周末:Zhōumò"),
+        correctAnswer = "周末,我们,去,打,羽毛球",
+        audioToSpeak = "周末我们去打羽毛球。"
+    ),
+    Exercise(
+        id = "u25_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把球传给我",
+        targetPinyin = "Qǐngbǎ qiú chuán gěi wǒ",
+        targetTranslation = "Tolong oper bolanya kepadaku.",
+        sentenceWithBlank = "____ 球 传 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请把:Qǐngbǎ", "我:wǒ", "球:qiú", "传:chuán"),
+        correctAnswer = "请把,我",
+        audioToSpeak = "请把球传给我。"
+    ),
+    Exercise(
+        id = "u25_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们去打羽毛球",
+        targetPinyin = "Zhōumò wǒmen qù dǎ yǔmáoqiú",
+        targetTranslation = "Akhir pekan kita pergi main bulu tangkis.",
+        sentenceWithBlank = "____ 我们 去 打 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "羽毛球:yǔmáoqiú", "打:dǎ", "我们:wǒmen"),
+        correctAnswer = "周末,羽毛球",
+        audioToSpeak = "周末我们去打羽毛球。"
+    ),
+    Exercise(
         id = "u25_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

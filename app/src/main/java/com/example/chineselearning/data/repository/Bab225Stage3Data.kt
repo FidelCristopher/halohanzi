@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u225_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "苏州的古典园林设计得精巧雅致",
+        targetPinyin = "Sūzhōu de gǔdiǎn yuánlín shèjì de jīngqiǎo yǎzhì",
+        targetTranslation = "Taman klasik Suzhou dirancang sangat halus dan elegan.",
+        dialogueSpeakerText = "这个依山傍水的小村庄非常宁静",
+        dialogueSpeakerPinyin = "Zhège yīshānbàngshuǐ de xiǎo cūnzhuāng fēicháng níngjìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("雅致:yǎzhì", "的:de", "苏州:Sūzhōu", "古典:gǔdiǎn", "得:de", "园林:yuánlín", "精巧:jīngqiǎo", "设计:shèjì"),
+        correctAnswer = "苏州,的,古典,园林,设计,得,精巧,雅致",
+        audioToSpeak = "苏州的古典园林设计得精巧雅致"
+    ),
+    Exercise(
+        id = "u225_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个依山傍水的小村庄非常宁静",
+        targetPinyin = "Zhège yīshānbàngshuǐ de xiǎo cūnzhuāng fēicháng níngjìng",
+        targetTranslation = "Desa kecil di kaki gunung tepi air ini sangat tenang.",
+        dialogueSpeakerText = "苏州的古典园林设计得精巧雅致",
+        dialogueSpeakerPinyin = "Sūzhōu de gǔdiǎn yuánlín shèjì de jīngqiǎo yǎzhì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "非常:fēicháng", "宁静:níngjìng", "小:xiǎo", "村庄:cūnzhuāng", "这个:Zhège", "依山傍水:yīshānbàngshuǐ"),
+        correctAnswer = "这个,依山傍水,的,小,村庄,非常,宁静",
+        audioToSpeak = "这个依山傍水的小村庄非常宁静"
+    ),
+    Exercise(
+        id = "u225_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "苏州的古典园林设计得精巧雅致",
+        targetPinyin = "Sūzhōu de gǔdiǎn yuánlín shèjì de jīngqiǎo yǎzhì",
+        targetTranslation = "Taman klasik Suzhou dirancang sangat halus dan elegan.",
+        sentenceWithBlank = "____ 的 古典 园林 设计 得 精巧 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("苏州:Sūzhōu", "雅致:yǎzhì", "的:de", "古典:gǔdiǎn"),
+        correctAnswer = "苏州,雅致",
+        audioToSpeak = "苏州的古典园林设计得精巧雅致"
+    ),
+    Exercise(
+        id = "u225_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个依山傍水的小村庄非常宁静",
+        targetPinyin = "Zhège yīshānbàngshuǐ de xiǎo cūnzhuāng fēicháng níngjìng",
+        targetTranslation = "Desa kecil di kaki gunung tepi air ini sangat tenang.",
+        sentenceWithBlank = "____ 依山傍水 的 小 村庄 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "宁静:níngjìng", "的:de", "非常:fēicháng"),
+        correctAnswer = "这个,宁静",
+        audioToSpeak = "这个依山傍水的小村庄非常宁静"
+    ),
+    Exercise(
         id = "u225_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

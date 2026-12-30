@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u44_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早市的蔬菜特别新鲜",
+        targetPinyin = "Zǎoshì de shūcài tèbié xīnxiān",
+        targetTranslation = "Sayuran di pasar pagi sangat segar.",
+        dialogueSpeakerText = "今晚太累点份外卖吧",
+        dialogueSpeakerPinyin = "Jīnwǎn tàilèi diǎnfèn wàimài ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新鲜:xīnxiān", "特别:tèbié", "的:de", "早市:Zǎoshì", "蔬菜:shūcài"),
+        correctAnswer = "早市,的,蔬菜,特别,新鲜",
+        audioToSpeak = "早市的蔬菜特别新鲜。"
+    ),
+    Exercise(
+        id = "u44_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚太累点份外卖吧",
+        targetPinyin = "Jīnwǎn tàilèi diǎnfèn wàimài ba",
+        targetTranslation = "Malam ini terlalu lelah, pesan makanan antar yuk.",
+        dialogueSpeakerText = "早市的蔬菜特别新鲜",
+        dialogueSpeakerPinyin = "Zǎoshì de shūcài tèbié xīnxiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("太累:tàilèi", "吧:ba", "点份:diǎnfèn", "外卖:wàimài", "今晚:Jīnwǎn"),
+        correctAnswer = "今晚,太累,点份,外卖,吧",
+        audioToSpeak = "今晚太累点份外卖吧。"
+    ),
+    Exercise(
+        id = "u44_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早市的蔬菜特别新鲜",
+        targetPinyin = "Zǎoshì de shūcài tèbié xīnxiān",
+        targetTranslation = "Sayuran di pasar pagi sangat segar.",
+        sentenceWithBlank = "____ 的 蔬菜 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早市:Zǎoshì", "新鲜:xīnxiān", "特别:tèbié", "的:de"),
+        correctAnswer = "早市,新鲜",
+        audioToSpeak = "早市的蔬菜特别新鲜。"
+    ),
+    Exercise(
+        id = "u44_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚太累点份外卖吧",
+        targetPinyin = "Jīnwǎn tàilèi diǎnfèn wàimài ba",
+        targetTranslation = "Malam ini terlalu lelah, pesan makanan antar yuk.",
+        sentenceWithBlank = "____ 太累 点份 外卖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "吧:ba", "太累:tàilèi", "点份:diǎnfèn"),
+        correctAnswer = "今晚,吧",
+        audioToSpeak = "今晚太累点份外卖吧。"
+    ),
+    Exercise(
         id = "u44_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

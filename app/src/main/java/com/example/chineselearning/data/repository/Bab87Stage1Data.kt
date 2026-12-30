@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u87_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥每天都健身。",
+        targetPinyin = "Gēge měitiān dōu jiànshēn.",
+        targetTranslation = "Kakak setiap hari berolahraga kebugaran.",
+        dialogueSpeakerText = "我流了很多汗。",
+        dialogueSpeakerPinyin = "Wǒ liú le hěnduō hàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都:dōu", "每天:měitiān", "健身。:jiànshēn.", "哥哥:Gēge"),
+        correctAnswer = "哥哥,每天,都,健身。",
+        audioToSpeak = "哥哥每天都健身。"
+    ),
+    Exercise(
+        id = "u87_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我流了很多汗。",
+        targetPinyin = "Wǒ liú le hěnduō hàn.",
+        targetTranslation = "Saya berkeringat sangat banyak.",
+        dialogueSpeakerText = "哥哥每天都健身。",
+        dialogueSpeakerPinyin = "Gēge měitiān dōu jiànshēn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "流:liú", "很多:hěnduō", "了:le", "汗。:hàn."),
+        correctAnswer = "我,流,了,很多,汗。",
+        audioToSpeak = "我流了很多汗。"
+    ),
+    Exercise(
+        id = "u87_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥每天都健身。",
+        targetPinyin = "Gēge měitiān dōu jiànshēn.",
+        targetTranslation = "Kakak setiap hari berolahraga kebugaran.",
+        sentenceWithBlank = "____ 每天 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "健身。:jiànshēn.", "都:dōu", "每天:měitiān"),
+        correctAnswer = "哥哥,健身。",
+        audioToSpeak = "哥哥每天都健身。"
+    ),
+    Exercise(
+        id = "u87_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我流了很多汗。",
+        targetPinyin = "Wǒ liú le hěnduō hàn.",
+        targetTranslation = "Saya berkeringat sangat banyak.",
+        sentenceWithBlank = "____ 流 了 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "汗。:hàn.", "流:liú", "很多:hěnduō"),
+        correctAnswer = "我,汗。",
+        audioToSpeak = "我流了很多汗。"
+    ),
+    Exercise(
         id = "u87_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

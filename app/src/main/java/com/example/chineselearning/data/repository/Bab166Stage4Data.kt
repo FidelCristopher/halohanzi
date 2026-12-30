@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u166_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座大厦很高。",
+        targetPinyin = "Zhèzuò dàshà hěn gāo.",
+        targetTranslation = "Gedung bertingkat ini sangat tinggi.",
+        dialogueSpeakerText = "我们去广场走走。",
+        dialogueSpeakerPinyin = "Wǒmen qù guǎngchǎng zǒuzou.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "高。:gāo.", "这座:Zhèzuò", "大厦:dàshà"),
+        correctAnswer = "这座,大厦,很,高。",
+        audioToSpeak = "这座大厦很高。"
+    ),
+    Exercise(
+        id = "u166_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去广场走走。",
+        targetPinyin = "Wǒmen qù guǎngchǎng zǒuzou.",
+        targetTranslation = "Kita pergi jalan-jalan ke alun-alun.",
+        dialogueSpeakerText = "这座大厦很高。",
+        dialogueSpeakerPinyin = "Zhèzuò dàshà hěn gāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("广场:guǎngchǎng", "去:qù", "走走。:zǒuzou.", "我们:Wǒmen"),
+        correctAnswer = "我们,去,广场,走走。",
+        audioToSpeak = "我们去广场走走。"
+    ),
+    Exercise(
+        id = "u166_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座大厦很高。",
+        targetPinyin = "Zhèzuò dàshà hěn gāo.",
+        targetTranslation = "Gedung bertingkat ini sangat tinggi.",
+        sentenceWithBlank = "____ 大厦 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "高。:gāo.", "很:hěn", "大厦:dàshà"),
+        correctAnswer = "这座,高。",
+        audioToSpeak = "这座大厦很高。"
+    ),
+    Exercise(
+        id = "u166_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去广场走走。",
+        targetPinyin = "Wǒmen qù guǎngchǎng zǒuzou.",
+        targetTranslation = "Kita pergi jalan-jalan ke alun-alun.",
+        sentenceWithBlank = "____ 去 广场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "走走。:zǒuzou.", "广场:guǎngchǎng", "去:qù"),
+        correctAnswer = "我们,走走。",
+        audioToSpeak = "我们去广场走走。"
+    ),
+    Exercise(
         id = "u166_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

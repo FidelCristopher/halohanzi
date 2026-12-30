@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab267Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u267_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那座破旧的老仓库上个月已经拆除了",
+        targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
+        targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+        dialogueSpeakerText = "他因为搬去外地打算转让这家咖啡馆",
+        dialogueSpeakerPinyin = "Tā yīnwèi bānqù wàidì dǎsuàn zhuǎnràng zhèjiā kāfēiguǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老仓库:lǎocāngkù", "上个月:shànggèyuè", "那座:Nàzuò", "了:le", "已经:yǐjīng", "拆除:chāichú", "破旧的:pòjiùde"),
+        correctAnswer = "那座,破旧的,老仓库,上个月,已经,拆除,了",
+        audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他因为搬去外地打算转让这家咖啡馆",
+        targetPinyin = "Tā yīnwèi bānqù wàidì dǎsuàn zhuǎnràng zhèjiā kāfēiguǎn",
+        targetTranslation = "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
+        dialogueSpeakerText = "那座破旧的老仓库上个月已经拆除了",
+        dialogueSpeakerPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("因为:yīnwèi", "咖啡馆:kāfēiguǎn", "搬去:bānqù", "这家:zhèjiā", "他:Tā", "转让:zhuǎnràng", "外地:wàidì", "打算:dǎsuàn"),
+        correctAnswer = "他,因为,搬去,外地,打算,转让,这家,咖啡馆",
+        audioToSpeak = "他因为搬去外地打算转让这家咖啡馆。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那座破旧的老仓库上个月已经拆除了",
+        targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
+        targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
+        sentenceWithBlank = "____ 破旧的 老仓库 上个月 已经 拆除 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那座:Nàzuò", "了:le", "老仓库:lǎocāngkù", "上个月:shànggèyuè"),
+        correctAnswer = "那座,了",
+        audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
+    ),
+    Exercise(
+        id = "u267_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他因为搬去外地打算转让这家咖啡馆",
+        targetPinyin = "Tā yīnwèi bānqù wàidì dǎsuàn zhuǎnràng zhèjiā kāfēiguǎn",
+        targetTranslation = "Karena pindah ke luar kota, dia berencana mengalihkan kedai kopi ini.",
+        sentenceWithBlank = "____ 因为 搬去 外地 打算 转让 这家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "咖啡馆:kāfēiguǎn", "因为:yīnwèi", "搬去:bānqù"),
+        correctAnswer = "他,咖啡馆",
+        audioToSpeak = "他因为搬去外地打算转让这家咖啡馆。"
+    ),
+    Exercise(
         id = "u267_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

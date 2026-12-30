@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u214_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "加拿大和美国都位于北美洲",
+        targetPinyin = "Jiānádà hé Měiguó dōu wèiyú Běiměizhōu",
+        targetTranslation = "Kanada dan Amerika Serikat keduanya terletak di Amerika Utara.",
+        dialogueSpeakerText = "巴西是南美洲面积最大的国家",
+        dialogueSpeakerPinyin = "Bāxī shì Nánměizhōu miànjī zuìdà de guójiā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("位于:wèiyú", "加拿大:Jiānádà", "北美洲:Běiměizhōu", "都:dōu", "美国:Měiguó", "和:hé"),
+        correctAnswer = "加拿大,和,美国,都,位于,北美洲",
+        audioToSpeak = "加拿大和美国都位于北美洲"
+    ),
+    Exercise(
+        id = "u214_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "巴西是南美洲面积最大的国家",
+        targetPinyin = "Bāxī shì Nánměizhōu miànjī zuìdà de guójiā",
+        targetTranslation = "Brasil adalah negara terluas di Amerika Selatan.",
+        dialogueSpeakerText = "加拿大和美国都位于北美洲",
+        dialogueSpeakerPinyin = "Jiānádà hé Měiguó dōu wèiyú Běiměizhōu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "南美洲:Nánměizhōu", "最大:zuìdà", "国家:guójiā", "面积:miànjī", "是:shì", "巴西:Bāxī"),
+        correctAnswer = "巴西,是,南美洲,面积,最大,的,国家",
+        audioToSpeak = "巴西是南美洲面积最大的国家"
+    ),
+    Exercise(
+        id = "u214_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "加拿大和美国都位于北美洲",
+        targetPinyin = "Jiānádà hé Měiguó dōu wèiyú Běiměizhōu",
+        targetTranslation = "Kanada dan Amerika Serikat keduanya terletak di Amerika Utara.",
+        sentenceWithBlank = "____ 和 美国 都 位于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("加拿大:Jiānádà", "北美洲:Běiměizhōu", "位于:wèiyú", "都:dōu"),
+        correctAnswer = "加拿大,北美洲",
+        audioToSpeak = "加拿大和美国都位于北美洲"
+    ),
+    Exercise(
+        id = "u214_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "巴西是南美洲面积最大的国家",
+        targetPinyin = "Bāxī shì Nánměizhōu miànjī zuìdà de guójiā",
+        targetTranslation = "Brasil adalah negara terluas di Amerika Selatan.",
+        sentenceWithBlank = "____ 是 南美洲 面积 最大 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("巴西:Bāxī", "国家:guójiā", "的:de", "南美洲:Nánměizhōu"),
+        correctAnswer = "巴西,国家",
+        audioToSpeak = "巴西是南美洲面积最大的国家"
+    ),
+    Exercise(
         id = "u214_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

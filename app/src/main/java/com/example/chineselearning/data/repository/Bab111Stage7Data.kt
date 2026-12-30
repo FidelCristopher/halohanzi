@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u111_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这颜色很配你。",
+        targetPinyin = "Zhè yánsè hěn pèi nǐ.",
+        targetTranslation = "Warna ini sangat cocok denganmu.",
+        dialogueSpeakerText = "这家店免费配送。",
+        dialogueSpeakerPinyin = "Zhèjiā diàn miǎnfèi pèisòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("配:pèi", "你。:nǐ.", "颜色:yánsè", "这:Zhè", "很:hěn"),
+        correctAnswer = "这,颜色,很,配,你。",
+        audioToSpeak = "这颜色很配你。"
+    ),
+    Exercise(
+        id = "u111_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店免费配送。",
+        targetPinyin = "Zhèjiā diàn miǎnfèi pèisòng.",
+        targetTranslation = "Toko ini gratis pengantaran.",
+        dialogueSpeakerText = "这颜色很配你。",
+        dialogueSpeakerPinyin = "Zhè yánsè hěn pèi nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("店:diàn", "免费:miǎnfèi", "配送。:pèisòng.", "这家:Zhèjiā"),
+        correctAnswer = "这家,店,免费,配送。",
+        audioToSpeak = "这家店免费配送。"
+    ),
+    Exercise(
+        id = "u111_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这颜色很配你。",
+        targetPinyin = "Zhè yánsè hěn pèi nǐ.",
+        targetTranslation = "Warna ini sangat cocok denganmu.",
+        sentenceWithBlank = "____ 颜色 很 配 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "你。:nǐ.", "配:pèi", "颜色:yánsè"),
+        correctAnswer = "这,你。",
+        audioToSpeak = "这颜色很配你。"
+    ),
+    Exercise(
+        id = "u111_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店免费配送。",
+        targetPinyin = "Zhèjiā diàn miǎnfèi pèisòng.",
+        targetTranslation = "Toko ini gratis pengantaran.",
+        sentenceWithBlank = "____ 店 免费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "配送。:pèisòng.", "店:diàn", "免费:miǎnfèi"),
+        correctAnswer = "这家,配送。",
+        audioToSpeak = "这家店免费配送。"
+    ),
+    Exercise(
         id = "u111_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

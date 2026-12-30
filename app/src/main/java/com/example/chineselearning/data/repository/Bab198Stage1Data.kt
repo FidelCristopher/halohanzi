@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u198_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大都市的生活节奏通常比较快",
+        targetPinyin = "Dà dūshì de shēnghuó jiézòu tōngcháng bǐjiào kuài",
+        targetTranslation = "Ritme hidup kota metropolitan biasanya cukup cepat.",
+        dialogueSpeakerText = "近年来城镇交通越来越方便",
+        dialogueSpeakerPinyin = "Jìn nián lái chéngzhèn jiāotōng yuèláiyuè fāngbiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("生活:shēnghuó", "节奏:jiézòu", "比较:bǐjiào", "快:kuài", "都市:dūshì", "的:de", "通常:tōngcháng", "大:Dà"),
+        correctAnswer = "大,都市,的,生活,节奏,通常,比较,快",
+        audioToSpeak = "大都市的生活节奏通常比较快"
+    ),
+    Exercise(
+        id = "u198_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "近年来城镇交通越来越方便",
+        targetPinyin = "Jìn nián lái chéngzhèn jiāotōng yuèláiyuè fāngbiàn",
+        targetTranslation = "Beberapa tahun ini transportasi kota dan pekan makin mudah.",
+        dialogueSpeakerText = "大都市的生活节奏通常比较快",
+        dialogueSpeakerPinyin = "Dà dūshì de shēnghuó jiézòu tōngcháng bǐjiào kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("年:nián", "越来越:yuèláiyuè", "城镇:chéngzhèn", "交通:jiāotōng", "近:Jìn", "来:lái", "方便:fāngbiàn"),
+        correctAnswer = "近,年,来,城镇,交通,越来越,方便",
+        audioToSpeak = "近年来城镇交通越来越方便"
+    ),
+    Exercise(
+        id = "u198_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大都市的生活节奏通常比较快",
+        targetPinyin = "Dà dūshì de shēnghuó jiézòu tōngcháng bǐjiào kuài",
+        targetTranslation = "Ritme hidup kota metropolitan biasanya cukup cepat.",
+        sentenceWithBlank = "____ 都市 的 生活 节奏 通常 比较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大:Dà", "快:kuài", "生活:shēnghuó", "节奏:jiézòu"),
+        correctAnswer = "大,快",
+        audioToSpeak = "大都市的生活节奏通常比较快"
+    ),
+    Exercise(
+        id = "u198_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "近年来城镇交通越来越方便",
+        targetPinyin = "Jìn nián lái chéngzhèn jiāotōng yuèláiyuè fāngbiàn",
+        targetTranslation = "Beberapa tahun ini transportasi kota dan pekan makin mudah.",
+        sentenceWithBlank = "____ 年 来 城镇 交通 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("近:Jìn", "方便:fāngbiàn", "年:nián", "越来越:yuèláiyuè"),
+        correctAnswer = "近,方便",
+        audioToSpeak = "近年来城镇交通越来越方便"
+    ),
+    Exercise(
         id = "u198_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

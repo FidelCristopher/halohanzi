@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u77_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问厕所在哪儿？",
+        targetPinyin = "Qǐngwèn cèsuǒ zài nǎr?",
+        targetTranslation = "Permisi, di mana toilet?",
+        dialogueSpeakerText = "请写下你的地址。",
+        dialogueSpeakerPinyin = "Qǐng xiěxià nǐde dìzhǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "哪儿？:nǎr?", "厕所:cèsuǒ", "请问:Qǐngwèn"),
+        correctAnswer = "请问,厕所,在,哪儿？",
+        audioToSpeak = "请问厕所在哪儿？"
+    ),
+    Exercise(
+        id = "u77_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请写下你的地址。",
+        targetPinyin = "Qǐng xiěxià nǐde dìzhǐ.",
+        targetTranslation = "Tolong tuliskan alamatmu.",
+        dialogueSpeakerText = "请问厕所在哪儿？",
+        dialogueSpeakerPinyin = "Qǐngwèn cèsuǒ zài nǎr?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你的:nǐde", "写下:xiěxià", "请:Qǐng", "地址。:dìzhǐ."),
+        correctAnswer = "请,写下,你的,地址。",
+        audioToSpeak = "请写下你的地址。"
+    ),
+    Exercise(
+        id = "u77_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问厕所在哪儿？",
+        targetPinyin = "Qǐngwèn cèsuǒ zài nǎr?",
+        targetTranslation = "Permisi, di mana toilet?",
+        sentenceWithBlank = "____ 厕所 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "哪儿？:nǎr?", "在:zài", "厕所:cèsuǒ"),
+        correctAnswer = "请问,哪儿？",
+        audioToSpeak = "请问厕所在哪儿？"
+    ),
+    Exercise(
+        id = "u77_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请写下你的地址。",
+        targetPinyin = "Qǐng xiěxià nǐde dìzhǐ.",
+        targetTranslation = "Tolong tuliskan alamatmu.",
+        sentenceWithBlank = "____ 写下 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "地址。:dìzhǐ.", "你的:nǐde", "写下:xiěxià"),
+        correctAnswer = "请,地址。",
+        audioToSpeak = "请写下你的地址。"
+    ),
+    Exercise(
         id = "u77_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

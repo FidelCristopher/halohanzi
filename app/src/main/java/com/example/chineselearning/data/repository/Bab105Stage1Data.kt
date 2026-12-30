@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u105_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的目的是什么？",
+        targetPinyin = "Nǐde mùdì shì shénme?",
+        targetTranslation = "Apa tujuanmu?",
+        dialogueSpeakerText = "现在情况很好。",
+        dialogueSpeakerPinyin = "Xiànzài qíngkuàng hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("什么？:shénme?", "目的:mùdì", "是:shì", "你的:Nǐde"),
+        correctAnswer = "你的,目的,是,什么？",
+        audioToSpeak = "你的目的是什么？"
+    ),
+    Exercise(
+        id = "u105_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在情况很好。",
+        targetPinyin = "Xiànzài qíngkuàng hěn hǎo.",
+        targetTranslation = "Situasi sekarang sangat baik.",
+        dialogueSpeakerText = "你的目的是什么？",
+        dialogueSpeakerPinyin = "Nǐde mùdì shì shénme?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "好。:hǎo.", "情况:qíngkuàng", "现在:Xiànzài"),
+        correctAnswer = "现在,情况,很,好。",
+        audioToSpeak = "现在情况很好。"
+    ),
+    Exercise(
+        id = "u105_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的目的是什么？",
+        targetPinyin = "Nǐde mùdì shì shénme?",
+        targetTranslation = "Apa tujuanmu?",
+        sentenceWithBlank = "____ 目的 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "什么？:shénme?", "目的:mùdì", "是:shì"),
+        correctAnswer = "你的,什么？",
+        audioToSpeak = "你的目的是什么？"
+    ),
+    Exercise(
+        id = "u105_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在情况很好。",
+        targetPinyin = "Xiànzài qíngkuàng hěn hǎo.",
+        targetTranslation = "Situasi sekarang sangat baik.",
+        sentenceWithBlank = "____ 情况 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "好。:hǎo.", "很:hěn", "情况:qíngkuàng"),
+        correctAnswer = "现在,好。",
+        audioToSpeak = "现在情况很好。"
+    ),
+    Exercise(
         id = "u105_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

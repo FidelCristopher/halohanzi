@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u215_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "排队等了半小时有几个人开始不耐烦了",
+        targetPinyin = "Páiduì děng le bàn xiǎoshí yǒu jǐ gè rén kāishǐ búnàifán le",
+        targetTranslation = "Mengantre setengah jam beberapa orang mulai tidak sabar.",
+        dialogueSpeakerText = "台风让沿海地区遭受了严重的经济损失",
+        dialogueSpeakerPinyin = "Táifēng ràng yánhǎi dìqū zāoshòu le yánzhòng de jīngjì sǔnshī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("半:bàn", "几:jǐ", "个:gè", "人:rén", "有:yǒu", "开始:kāishǐ", "等:děng", "不耐烦:búnàifán", "小时:xiǎoshí", "了:le", "了:le", "排队:Páiduì"),
+        correctAnswer = "排队,等,了,半,小时,有,几,个,人,开始,不耐烦,了",
+        audioToSpeak = "排队等了半小时有几个人开始不耐烦了"
+    ),
+    Exercise(
+        id = "u215_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "台风让沿海地区遭受了严重的经济损失",
+        targetPinyin = "Táifēng ràng yánhǎi dìqū zāoshòu le yánzhòng de jīngjì sǔnshī",
+        targetTranslation = "Topan membuat wilayah pesisir mengalami kerugian ekonomi berat.",
+        dialogueSpeakerText = "排队等了半小时有几个人开始不耐烦了",
+        dialogueSpeakerPinyin = "Páiduì děng le bàn xiǎoshí yǒu jǐ gè rén kāishǐ búnàifán le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("地区:dìqū", "台风:Táifēng", "经济:jīngjì", "沿海:yánhǎi", "让:ràng", "的:de", "严重:yánzhòng", "了:le", "损失:sǔnshī", "遭受:zāoshòu"),
+        correctAnswer = "台风,让,沿海,地区,遭受,了,严重,的,经济,损失",
+        audioToSpeak = "台风让沿海地区遭受了严重的经济损失"
+    ),
+    Exercise(
+        id = "u215_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "排队等了半小时有几个人开始不耐烦了",
+        targetPinyin = "Páiduì děng le bàn xiǎoshí yǒu jǐ gè rén kāishǐ búnàifán le",
+        targetTranslation = "Mengantre setengah jam beberapa orang mulai tidak sabar.",
+        sentenceWithBlank = "____ 等 了 半 小时 有 几 个 人 开始 不耐烦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("排队:Páiduì", "了:le", "半:bàn", "几:jǐ"),
+        correctAnswer = "排队,了",
+        audioToSpeak = "排队等了半小时有几个人开始不耐烦了"
+    ),
+    Exercise(
+        id = "u215_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "台风让沿海地区遭受了严重的经济损失",
+        targetPinyin = "Táifēng ràng yánhǎi dìqū zāoshòu le yánzhòng de jīngjì sǔnshī",
+        targetTranslation = "Topan membuat wilayah pesisir mengalami kerugian ekonomi berat.",
+        sentenceWithBlank = "____ 让 沿海 地区 遭受 了 严重 的 经济 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("台风:Táifēng", "损失:sǔnshī", "地区:dìqū", "经济:jīngjì"),
+        correctAnswer = "台风,损失",
+        audioToSpeak = "台风让沿海地区遭受了严重的经济损失"
+    ),
+    Exercise(
         id = "u215_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

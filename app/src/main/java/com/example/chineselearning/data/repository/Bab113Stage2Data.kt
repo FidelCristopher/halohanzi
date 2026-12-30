@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u113_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别怪我！",
+        targetPinyin = "Bié guài wǒ!",
+        targetTranslation = "Jangan salahkan aku!",
+        dialogueSpeakerText = "他们有点矛盾。",
+        dialogueSpeakerPinyin = "Tāmen yǒu diǎn máodùn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("怪:guài", "我！:wǒ!", "别:Bié"),
+        correctAnswer = "别,怪,我！",
+        audioToSpeak = "别怪我！"
+    ),
+    Exercise(
+        id = "u113_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们有点矛盾。",
+        targetPinyin = "Tāmen yǒu diǎn máodùn.",
+        targetTranslation = "Mereka ada sedikit konflik.",
+        dialogueSpeakerText = "别怪我！",
+        dialogueSpeakerPinyin = "Bié guài wǒ!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他们:Tāmen", "点:diǎn", "矛盾。:máodùn.", "有:yǒu"),
+        correctAnswer = "他们,有,点,矛盾。",
+        audioToSpeak = "他们有点矛盾。"
+    ),
+    Exercise(
+        id = "u113_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别怪我！",
+        targetPinyin = "Bié guài wǒ!",
+        targetTranslation = "Jangan salahkan aku!",
+        sentenceWithBlank = "____ 怪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "我！:wǒ!", "怪:guài", "他们:Tāmen"),
+        correctAnswer = "别,我！",
+        audioToSpeak = "别怪我！"
+    ),
+    Exercise(
+        id = "u113_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们有点矛盾。",
+        targetPinyin = "Tāmen yǒu diǎn máodùn.",
+        targetTranslation = "Mereka ada sedikit konflik.",
+        sentenceWithBlank = "____ 有 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "矛盾。:máodùn.", "点:diǎn", "有:yǒu"),
+        correctAnswer = "他们,矛盾。",
+        audioToSpeak = "他们有点矛盾。"
+    ),
+    Exercise(
         id = "u113_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

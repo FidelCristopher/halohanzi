@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u45_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多喝温水预防感冒",
+        targetPinyin = "Duō hē wēnshuǐ yùfáng gǎnmào",
+        targetTranslation = "Banyak minum air hangat untuk mencegah flu.",
+        dialogueSpeakerText = "身体健康比什么都重要",
+        dialogueSpeakerPinyin = "Shēntǐ jiànkāngbǐ shénme dōu zhòngyào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喝:hē", "预防:yùfáng", "多:Duō", "感冒:gǎnmào", "温水:wēnshuǐ"),
+        correctAnswer = "多,喝,温水,预防,感冒",
+        audioToSpeak = "多喝温水预防感冒。"
+    ),
+    Exercise(
+        id = "u45_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "身体健康比什么都重要",
+        targetPinyin = "Shēntǐ jiànkāngbǐ shénme dōu zhòngyào",
+        targetTranslation = "Kesehatan tubuh lebih penting daripada apa pun.",
+        dialogueSpeakerText = "多喝温水预防感冒",
+        dialogueSpeakerPinyin = "Duō hē wēnshuǐ yùfáng gǎnmào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("什么:shénme", "都:dōu", "重要:zhòngyào", "健康比:jiànkāngbǐ", "身体:Shēntǐ"),
+        correctAnswer = "身体,健康比,什么,都,重要",
+        audioToSpeak = "身体健康比什么都重要。"
+    ),
+    Exercise(
+        id = "u45_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多喝温水预防感冒",
+        targetPinyin = "Duō hē wēnshuǐ yùfáng gǎnmào",
+        targetTranslation = "Banyak minum air hangat untuk mencegah flu.",
+        sentenceWithBlank = "____ 喝 温水 预防 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "感冒:gǎnmào", "喝:hē", "预防:yùfáng"),
+        correctAnswer = "多,感冒",
+        audioToSpeak = "多喝温水预防感冒。"
+    ),
+    Exercise(
+        id = "u45_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "身体健康比什么都重要",
+        targetPinyin = "Shēntǐ jiànkāngbǐ shénme dōu zhòngyào",
+        targetTranslation = "Kesehatan tubuh lebih penting daripada apa pun.",
+        sentenceWithBlank = "____ 健康比 什么 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("身体:Shēntǐ", "重要:zhòngyào", "什么:shénme", "都:dōu"),
+        correctAnswer = "身体,重要",
+        audioToSpeak = "身体健康比什么都重要。"
+    ),
+    Exercise(
         id = "u45_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

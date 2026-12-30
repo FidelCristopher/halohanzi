@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u188_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷每天早上都会量血压",
+        targetPinyin = "Yéye měitiān zǎoshang dōu huì liáng xuèyā",
+        targetTranslation = "Kakek setiap pagi selalu mengukur tekanan darah.",
+        dialogueSpeakerText = "请把这个文件压缩一下再发",
+        dialogueSpeakerPinyin = "Qǐng bǎ zhège wénjiàn yāsuō yíxià zài fā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爷爷:Yéye", "血压:xuèyā", "早上:zǎoshang", "会:huì", "每天:měitiān", "量:liáng", "都:dōu"),
+        correctAnswer = "爷爷,每天,早上,都,会,量,血压",
+        audioToSpeak = "爷爷每天早上都会量血压"
+    ),
+    Exercise(
+        id = "u188_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把这个文件压缩一下再发",
+        targetPinyin = "Qǐng bǎ zhège wénjiàn yāsuō yíxià zài fā",
+        targetTranslation = "Tolong kompres file ini dulu sebelum dikirim.",
+        dialogueSpeakerText = "爷爷每天早上都会量血压",
+        dialogueSpeakerPinyin = "Yéye měitiān zǎoshang dōu huì liáng xuèyā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("再:zài", "文件:wénjiàn", "把:bǎ", "发:fā", "请:Qǐng", "这个:zhège", "一下:yíxià", "压缩:yāsuō"),
+        correctAnswer = "请,把,这个,文件,压缩,一下,再,发",
+        audioToSpeak = "请把这个文件压缩一下再发"
+    ),
+    Exercise(
+        id = "u188_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷每天早上都会量血压",
+        targetPinyin = "Yéye měitiān zǎoshang dōu huì liáng xuèyā",
+        targetTranslation = "Kakek setiap pagi selalu mengukur tekanan darah.",
+        sentenceWithBlank = "____ 每天 早上 都 会 量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "血压:xuèyā", "早上:zǎoshang", "会:huì"),
+        correctAnswer = "爷爷,血压",
+        audioToSpeak = "爷爷每天早上都会量血压"
+    ),
+    Exercise(
+        id = "u188_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把这个文件压缩一下再发",
+        targetPinyin = "Qǐng bǎ zhège wénjiàn yāsuō yíxià zài fā",
+        targetTranslation = "Tolong kompres file ini dulu sebelum dikirim.",
+        sentenceWithBlank = "____ 把 这个 文件 压缩 一下 再 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "发:fā", "再:zài", "文件:wénjiàn"),
+        correctAnswer = "请,发",
+        audioToSpeak = "请把这个文件压缩一下再发"
+    ),
+    Exercise(
         id = "u188_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

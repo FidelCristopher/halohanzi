@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u225_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚海边的日落景色真是太迷人了",
+        targetPinyin = "Bàngwǎn hǎibiān de rìluò jǐngsè zhēnshì tài mírén le",
+        targetTranslation = "Pemandangan matahari terbenam di pantai sore hari sungguh mempesona.",
+        dialogueSpeakerText = "我们坐双层观光巴士游览了市中心",
+        dialogueSpeakerPinyin = "Wǒmen zuò shuāngcéng guānguāng bāshì yóulǎn le shìzhōngxīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("日落:rìluò", "景色:jǐngsè", "海边:hǎibiān", "的:de", "了:le", "太:tài", "傍晚:Bàngwǎn", "迷人:mírén", "真是:zhēnshì"),
+        correctAnswer = "傍晚,海边,的,日落,景色,真是,太,迷人,了",
+        audioToSpeak = "傍晚海边的日落景色真是太迷人了"
+    ),
+    Exercise(
+        id = "u225_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坐双层观光巴士游览了市中心",
+        targetPinyin = "Wǒmen zuò shuāngcéng guānguāng bāshì yóulǎn le shìzhōngxīn",
+        targetTranslation = "Kami naik bus wisata tingkat berkeliling pusat kota.",
+        dialogueSpeakerText = "傍晚海边的日落景色真是太迷人了",
+        dialogueSpeakerPinyin = "Bàngwǎn hǎibiān de rìluò jǐngsè zhēnshì tài mírén le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "巴士:bāshì", "双层:shuāngcéng", "坐:zuò", "观光:guānguāng", "游览:yóulǎn", "了:le", "市中心:shìzhōngxīn"),
+        correctAnswer = "我们,坐,双层,观光,巴士,游览,了,市中心",
+        audioToSpeak = "我们坐双层观光巴士游览了市中心"
+    ),
+    Exercise(
+        id = "u225_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚海边的日落景色真是太迷人了",
+        targetPinyin = "Bàngwǎn hǎibiān de rìluò jǐngsè zhēnshì tài mírén le",
+        targetTranslation = "Pemandangan matahari terbenam di pantai sore hari sungguh mempesona.",
+        sentenceWithBlank = "____ 海边 的 日落 景色 真是 太 迷人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "了:le", "日落:rìluò", "景色:jǐngsè"),
+        correctAnswer = "傍晚,了",
+        audioToSpeak = "傍晚海边的日落景色真是太迷人了"
+    ),
+    Exercise(
+        id = "u225_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坐双层观光巴士游览了市中心",
+        targetPinyin = "Wǒmen zuò shuāngcéng guānguāng bāshì yóulǎn le shìzhōngxīn",
+        targetTranslation = "Kami naik bus wisata tingkat berkeliling pusat kota.",
+        sentenceWithBlank = "____ 坐 双层 观光 巴士 游览 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "市中心:shìzhōngxīn", "巴士:bāshì", "双层:shuāngcéng"),
+        correctAnswer = "我们,市中心",
+        audioToSpeak = "我们坐双层观光巴士游览了市中心"
+    ),
+    Exercise(
         id = "u225_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

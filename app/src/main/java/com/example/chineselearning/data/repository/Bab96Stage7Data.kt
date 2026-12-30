@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u96_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这把刀很快。",
+        targetPinyin = "Zhè bǎ dāo hěn kuài.",
+        targetTranslation = "Pisau ini sangat tajam.",
+        dialogueSpeakerText = "今天热死了！",
+        dialogueSpeakerPinyin = "Jīntiān rè sǐ le!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "刀:dāo", "快。:kuài.", "这:Zhè", "把:bǎ"),
+        correctAnswer = "这,把,刀,很,快。",
+        audioToSpeak = "这把刀很快。"
+    ),
+    Exercise(
+        id = "u96_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天热死了！",
+        targetPinyin = "Jīntiān rè sǐ le!",
+        targetTranslation = "Hari ini panas sekali!",
+        dialogueSpeakerText = "这把刀很快。",
+        dialogueSpeakerPinyin = "Zhè bǎ dāo hěn kuài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了！:le!", "今天:Jīntiān", "死:sǐ", "热:rè"),
+        correctAnswer = "今天,热,死,了！",
+        audioToSpeak = "今天热死了！"
+    ),
+    Exercise(
+        id = "u96_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这把刀很快。",
+        targetPinyin = "Zhè bǎ dāo hěn kuài.",
+        targetTranslation = "Pisau ini sangat tajam.",
+        sentenceWithBlank = "____ 把 刀 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "快。:kuài.", "很:hěn", "刀:dāo"),
+        correctAnswer = "这,快。",
+        audioToSpeak = "这把刀很快。"
+    ),
+    Exercise(
+        id = "u96_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天热死了！",
+        targetPinyin = "Jīntiān rè sǐ le!",
+        targetTranslation = "Hari ini panas sekali!",
+        sentenceWithBlank = "____ 热 死 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了！:le!", "死:sǐ", "热:rè"),
+        correctAnswer = "今天,了！",
+        audioToSpeak = "今天热死了！"
+    ),
+    Exercise(
         id = "u96_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

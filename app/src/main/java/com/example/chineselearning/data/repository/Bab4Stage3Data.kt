@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u4_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我来中国两年",
+        targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
+        targetTranslation = "Saya sudah di Tiongkok dua tahun.",
+        dialogueSpeakerText = "明年我想毕业",
+        dialogueSpeakerPinyin = "Míngnián wǒ xiǎng bìyè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "年:nián", "来:lái", "两:liǎng", "中国:Zhōngguó"),
+        correctAnswer = "我,来,中国,两,年",
+        audioToSpeak = "我来中国两年。"
+    ),
+    Exercise(
+        id = "u4_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明年我想毕业",
+        targetPinyin = "Míngnián wǒ xiǎng bìyè",
+        targetTranslation = "Tahun depan saya akan lulus.",
+        dialogueSpeakerText = "我来中国两年",
+        dialogueSpeakerPinyin = "Wǒ lái Zhōngguó liǎng nián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("想:xiǎng", "我:wǒ", "明年:Míngnián", "毕业:bìyè"),
+        correctAnswer = "明年,我,想,毕业",
+        audioToSpeak = "明年我想毕业。"
+    ),
+    Exercise(
+        id = "u4_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我来中国两年",
+        targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
+        targetTranslation = "Saya sudah di Tiongkok dua tahun.",
+        sentenceWithBlank = "____ 来 中国 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "年:nián", "来:lái", "两:liǎng"),
+        correctAnswer = "我,年",
+        audioToSpeak = "我来中国两年。"
+    ),
+    Exercise(
+        id = "u4_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明年我想毕业",
+        targetPinyin = "Míngnián wǒ xiǎng bìyè",
+        targetTranslation = "Tahun depan saya akan lulus.",
+        sentenceWithBlank = "____ 我 想 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明年:Míngnián", "毕业:bìyè", "想:xiǎng", "我:wǒ"),
+        correctAnswer = "明年,毕业",
+        audioToSpeak = "明年我想毕业。"
+    ),
+    Exercise(
         id = "u4_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

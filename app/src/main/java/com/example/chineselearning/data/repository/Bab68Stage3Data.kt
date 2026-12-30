@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u68_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我们队长。",
+        targetPinyin = "Tā shì wǒmen duìzhǎng.",
+        targetTranslation = "Dia adalah ketua tim kami.",
+        dialogueSpeakerText = "要遵守公司规定。",
+        dialogueSpeakerPinyin = "Yào zūnshǒu gōngsī guīdìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("队长。:duìzhǎng.", "他:Tā", "是:shì", "我们:wǒmen"),
+        correctAnswer = "他,是,我们,队长。",
+        audioToSpeak = "他是我们队长。"
+    ),
+    Exercise(
+        id = "u68_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "要遵守公司规定。",
+        targetPinyin = "Yào zūnshǒu gōngsī guīdìng.",
+        targetTranslation = "Harus mematuhi peraturan perusahaan.",
+        dialogueSpeakerText = "他是我们队长。",
+        dialogueSpeakerPinyin = "Tā shì wǒmen duìzhǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("遵守:zūnshǒu", "要:Yào", "规定。:guīdìng.", "公司:gōngsī"),
+        correctAnswer = "要,遵守,公司,规定。",
+        audioToSpeak = "要遵守公司规定。"
+    ),
+    Exercise(
+        id = "u68_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我们队长。",
+        targetPinyin = "Tā shì wǒmen duìzhǎng.",
+        targetTranslation = "Dia adalah ketua tim kami.",
+        sentenceWithBlank = "____ 是 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "队长。:duìzhǎng.", "是:shì", "我们:wǒmen"),
+        correctAnswer = "他,队长。",
+        audioToSpeak = "他是我们队长。"
+    ),
+    Exercise(
+        id = "u68_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "要遵守公司规定。",
+        targetPinyin = "Yào zūnshǒu gōngsī guīdìng.",
+        targetTranslation = "Harus mematuhi peraturan perusahaan.",
+        sentenceWithBlank = "____ 遵守 公司 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("要:Yào", "规定。:guīdìng.", "遵守:zūnshǒu", "公司:gōngsī"),
+        correctAnswer = "要,规定。",
+        audioToSpeak = "要遵守公司规定。"
+    ),
+    Exercise(
         id = "u68_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

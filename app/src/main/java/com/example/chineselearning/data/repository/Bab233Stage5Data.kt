@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u233_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在夜市买了一串糖葫芦",
+        targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
+        targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
+        dialogueSpeakerText = "窗户上落了几滴雨水",
+        dialogueSpeakerPinyin = "Chuānghu shàng luò le jǐ dī yǔshuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "一:yí", "在:zài", "夜市:yèshì", "了:le", "买:mǎi", "糖葫芦:tánghúlu", "串:chuàn"),
+        correctAnswer = "我,在,夜市,买,了,一,串,糖葫芦",
+        audioToSpeak = "我在夜市买了一串糖葫芦。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "窗户上落了几滴雨水",
+        targetPinyin = "Chuānghu shàng luò le jǐ dī yǔshuǐ",
+        targetTranslation = "Beberapa tetes air hujan jatuh di kaca jendela.",
+        dialogueSpeakerText = "我在夜市买了一串糖葫芦",
+        dialogueSpeakerPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("几:jǐ", "雨水:yǔshuǐ", "上:shàng", "窗户:Chuānghu", "了:le", "落:luò", "滴:dī"),
+        correctAnswer = "窗户,上,落,了,几,滴,雨水",
+        audioToSpeak = "窗户上落了几滴雨水。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在夜市买了一串糖葫芦",
+        targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
+        targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
+        sentenceWithBlank = "____ 在 夜市 买 了 一 串 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "糖葫芦:tánghúlu", "一:yí", "在:zài"),
+        correctAnswer = "我,糖葫芦",
+        audioToSpeak = "我在夜市买了一串糖葫芦。"
+    ),
+    Exercise(
+        id = "u233_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "窗户上落了几滴雨水",
+        targetPinyin = "Chuānghu shàng luò le jǐ dī yǔshuǐ",
+        targetTranslation = "Beberapa tetes air hujan jatuh di kaca jendela.",
+        sentenceWithBlank = "____ 上 落 了 几 滴 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("窗户:Chuānghu", "雨水:yǔshuǐ", "几:jǐ", "上:shàng"),
+        correctAnswer = "窗户,雨水",
+        audioToSpeak = "窗户上落了几滴雨水。"
+    ),
+    Exercise(
         id = "u233_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

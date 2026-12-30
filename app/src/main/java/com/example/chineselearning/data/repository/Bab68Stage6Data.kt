@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u68_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你直接说吧。",
+        targetPinyin = "Nǐ zhíjiē shuō ba.",
+        targetTranslation = "Katakan saja langsung.",
+        dialogueSpeakerText = "我没任何问题。",
+        dialogueSpeakerPinyin = "Wǒ méi rènhé wèntí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("说:shuō", "直接:zhíjiē", "吧。:ba.", "你:Nǐ"),
+        correctAnswer = "你,直接,说,吧。",
+        audioToSpeak = "你直接说吧。"
+    ),
+    Exercise(
+        id = "u68_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我没任何问题。",
+        targetPinyin = "Wǒ méi rènhé wèntí.",
+        targetTranslation = "Saya tidak punya masalah apapun.",
+        dialogueSpeakerText = "你直接说吧。",
+        dialogueSpeakerPinyin = "Nǐ zhíjiē shuō ba.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("问题。:wèntí.", "我:Wǒ", "任何:rènhé", "没:méi"),
+        correctAnswer = "我,没,任何,问题。",
+        audioToSpeak = "我没任何问题。"
+    ),
+    Exercise(
+        id = "u68_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你直接说吧。",
+        targetPinyin = "Nǐ zhíjiē shuō ba.",
+        targetTranslation = "Katakan saja langsung.",
+        sentenceWithBlank = "____ 直接 说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吧。:ba.", "说:shuō", "直接:zhíjiē"),
+        correctAnswer = "你,吧。",
+        audioToSpeak = "你直接说吧。"
+    ),
+    Exercise(
+        id = "u68_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我没任何问题。",
+        targetPinyin = "Wǒ méi rènhé wèntí.",
+        targetTranslation = "Saya tidak punya masalah apapun.",
+        sentenceWithBlank = "____ 没 任何 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "问题。:wèntí.", "任何:rènhé", "没:méi"),
+        correctAnswer = "我,问题。",
+        audioToSpeak = "我没任何问题。"
+    ),
+    Exercise(
         id = "u68_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

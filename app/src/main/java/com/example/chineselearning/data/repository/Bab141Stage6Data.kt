@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u141_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请大家积极发言。",
+        targetPinyin = "Qǐng dàjiā jījí fāyán.",
+        targetTranslation = "Silakan semua orang aktif berbicara.",
+        dialogueSpeakerText = "会议展开了讨论。",
+        dialogueSpeakerPinyin = "Huìyì zhǎnkāi le tǎolùn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("积极:jījí", "大家:dàjiā", "发言。:fāyán.", "请:Qǐng"),
+        correctAnswer = "请,大家,积极,发言。",
+        audioToSpeak = "请大家积极发言。"
+    ),
+    Exercise(
+        id = "u141_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议展开了讨论。",
+        targetPinyin = "Huìyì zhǎnkāi le tǎolùn.",
+        targetTranslation = "Rapat memulai diskusi.",
+        dialogueSpeakerText = "请大家积极发言。",
+        dialogueSpeakerPinyin = "Qǐng dàjiā jījí fāyán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "讨论。:tǎolùn.", "会议:Huìyì", "展开:zhǎnkāi"),
+        correctAnswer = "会议,展开,了,讨论。",
+        audioToSpeak = "会议展开了讨论。"
+    ),
+    Exercise(
+        id = "u141_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请大家积极发言。",
+        targetPinyin = "Qǐng dàjiā jījí fāyán.",
+        targetTranslation = "Silakan semua orang aktif berbicara.",
+        sentenceWithBlank = "____ 大家 积极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "发言。:fāyán.", "积极:jījí", "大家:dàjiā"),
+        correctAnswer = "请,发言。",
+        audioToSpeak = "请大家积极发言。"
+    ),
+    Exercise(
+        id = "u141_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议展开了讨论。",
+        targetPinyin = "Huìyì zhǎnkāi le tǎolùn.",
+        targetTranslation = "Rapat memulai diskusi.",
+        sentenceWithBlank = "____ 展开 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "讨论。:tǎolùn.", "了:le", "展开:zhǎnkāi"),
+        correctAnswer = "会议,讨论。",
+        audioToSpeak = "会议展开了讨论。"
+    ),
+    Exercise(
         id = "u141_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

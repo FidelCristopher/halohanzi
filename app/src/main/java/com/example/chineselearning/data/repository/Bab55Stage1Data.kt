@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u55_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我一般早上七点起床",
+        targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
+        targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
+        dialogueSpeakerText = "谢谢你一直以来的支持",
+        dialogueSpeakerPinyin = "Xièxienǐ yìzhí yǐlái de zhīchí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早上:zǎoshang", "我:Wǒ", "七点:qīdiǎn", "一般:yìbān", "起床:qǐchuáng"),
+        correctAnswer = "我,一般,早上,七点,起床",
+        audioToSpeak = "我一般早上七点起床。"
+    ),
+    Exercise(
+        id = "u55_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你一直以来的支持",
+        targetPinyin = "Xièxienǐ yìzhí yǐlái de zhīchí",
+        targetTranslation = "Terima kasih atas dukunganmu selama ini.",
+        dialogueSpeakerText = "我一般早上七点起床",
+        dialogueSpeakerPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("以来:yǐlái", "支持:zhīchí", "一直:yìzhí", "谢谢你:Xièxienǐ", "的:de"),
+        correctAnswer = "谢谢你,一直,以来,的,支持",
+        audioToSpeak = "谢谢你一直以来的支持。"
+    ),
+    Exercise(
+        id = "u55_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我一般早上七点起床",
+        targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
+        targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
+        sentenceWithBlank = "____ 一般 早上 七点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "起床:qǐchuáng", "早上:zǎoshang", "七点:qīdiǎn"),
+        correctAnswer = "我,起床",
+        audioToSpeak = "我一般早上七点起床。"
+    ),
+    Exercise(
+        id = "u55_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你一直以来的支持",
+        targetPinyin = "Xièxienǐ yìzhí yǐlái de zhīchí",
+        targetTranslation = "Terima kasih atas dukunganmu selama ini.",
+        sentenceWithBlank = "____ 一直 以来 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢你:Xièxienǐ", "支持:zhīchí", "以来:yǐlái", "一直:yìzhí"),
+        correctAnswer = "谢谢你,支持",
+        audioToSpeak = "谢谢你一直以来的支持。"
+    ),
+    Exercise(
         id = "u55_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

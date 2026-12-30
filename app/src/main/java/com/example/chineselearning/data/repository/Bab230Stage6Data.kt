@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u230_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问各位需要点什么茶水或酒水",
+        targetPinyin = "Qǐngwèn gèwèi xūyào diǎn shénme cháshuǐ huò jiǔshuǐ",
+        targetTranslation = "Permisi Bapak Ibu ingin memesan teh atau minuman apa?",
+        dialogueSpeakerText = "中国跳水队在国际赛场上屡创佳绩",
+        dialogueSpeakerPinyin = "Zhōngguó tiàoshuǐ duì zài guójì sàichǎng shàng lǚchuàngjiājì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("茶水:cháshuǐ", "请问:Qǐngwèn", "酒水:jiǔshuǐ", "需要:xūyào", "点:diǎn", "什么:shénme", "或:huò", "各位:gèwèi"),
+        correctAnswer = "请问,各位,需要,点,什么,茶水,或,酒水",
+        audioToSpeak = "请问各位需要点什么茶水或酒水"
+    ),
+    Exercise(
+        id = "u230_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国跳水队在国际赛场上屡创佳绩",
+        targetPinyin = "Zhōngguó tiàoshuǐ duì zài guójì sàichǎng shàng lǚchuàngjiājì",
+        targetTranslation = "Tim loncat indah Tiongkok berulang kali meraih prestasi gemilang.",
+        dialogueSpeakerText = "请问各位需要点什么茶水或酒水",
+        dialogueSpeakerPinyin = "Qǐngwèn gèwèi xūyào diǎn shénme cháshuǐ huò jiǔshuǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "队:duì", "赛场:sàichǎng", "上:shàng", "中国:Zhōngguó", "屡创佳绩:lǚchuàngjiājì", "跳水:tiàoshuǐ", "国际:guójì"),
+        correctAnswer = "中国,跳水,队,在,国际,赛场,上,屡创佳绩",
+        audioToSpeak = "中国跳水队在国际赛场上屡创佳绩"
+    ),
+    Exercise(
+        id = "u230_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问各位需要点什么茶水或酒水",
+        targetPinyin = "Qǐngwèn gèwèi xūyào diǎn shénme cháshuǐ huò jiǔshuǐ",
+        targetTranslation = "Permisi Bapak Ibu ingin memesan teh atau minuman apa?",
+        sentenceWithBlank = "____ 各位 需要 点 什么 茶水 或 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "酒水:jiǔshuǐ", "茶水:cháshuǐ", "需要:xūyào"),
+        correctAnswer = "请问,酒水",
+        audioToSpeak = "请问各位需要点什么茶水或酒水"
+    ),
+    Exercise(
+        id = "u230_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国跳水队在国际赛场上屡创佳绩",
+        targetPinyin = "Zhōngguó tiàoshuǐ duì zài guójì sàichǎng shàng lǚchuàngjiājì",
+        targetTranslation = "Tim loncat indah Tiongkok berulang kali meraih prestasi gemilang.",
+        sentenceWithBlank = "____ 跳水 队 在 国际 赛场 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "屡创佳绩:lǚchuàngjiājì", "在:zài", "队:duì"),
+        correctAnswer = "中国,屡创佳绩",
+        audioToSpeak = "中国跳水队在国际赛场上屡创佳绩"
+    ),
+    Exercise(
         id = "u230_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

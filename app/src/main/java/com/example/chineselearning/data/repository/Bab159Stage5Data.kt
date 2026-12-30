@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u159_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们制订了计划。",
+        targetPinyin = "Wǒmen zhìdìng le jìhuà.",
+        targetTranslation = "Kami sudah menyusun rencana.",
+        dialogueSpeakerText = "请控制好时间。",
+        dialogueSpeakerPinyin = "Qǐng kòngzhì hǎo shíjiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("计划。:jìhuà.", "制订:zhìdìng", "了:le", "我们:Wǒmen"),
+        correctAnswer = "我们,制订,了,计划。",
+        audioToSpeak = "我们制订了计划。"
+    ),
+    Exercise(
+        id = "u159_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请控制好时间。",
+        targetPinyin = "Qǐng kòngzhì hǎo shíjiān.",
+        targetTranslation = "Tolong atur waktu dengan baik.",
+        dialogueSpeakerText = "我们制订了计划。",
+        dialogueSpeakerPinyin = "Wǒmen zhìdìng le jìhuà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("控制:kòngzhì", "时间。:shíjiān.", "好:hǎo", "请:Qǐng"),
+        correctAnswer = "请,控制,好,时间。",
+        audioToSpeak = "请控制好时间。"
+    ),
+    Exercise(
+        id = "u159_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们制订了计划。",
+        targetPinyin = "Wǒmen zhìdìng le jìhuà.",
+        targetTranslation = "Kami sudah menyusun rencana.",
+        sentenceWithBlank = "____ 制订 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "计划。:jìhuà.", "制订:zhìdìng", "了:le"),
+        correctAnswer = "我们,计划。",
+        audioToSpeak = "我们制订了计划。"
+    ),
+    Exercise(
+        id = "u159_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请控制好时间。",
+        targetPinyin = "Qǐng kòngzhì hǎo shíjiān.",
+        targetTranslation = "Tolong atur waktu dengan baik.",
+        sentenceWithBlank = "____ 控制 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "时间。:shíjiān.", "控制:kòngzhì", "好:hǎo"),
+        correctAnswer = "请,时间。",
+        audioToSpeak = "请控制好时间。"
+    ),
+    Exercise(
         id = "u159_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

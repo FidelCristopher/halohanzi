@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u270_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "技术团队不断优化软件的运行速度",
+        targetPinyin = "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù",
+        targetTranslation = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.",
+        dialogueSpeakerText = "自然博物馆介绍了生物漫长的进化过程",
+        dialogueSpeakerPinyin = "Zìrán bówùguǎn jièshàole shēngwù mànchángde jìnhuà guòchéng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("运行:yùnxíng", "优化:yōuhuà", "软件:ruǎnjiàn", "的:de", "技术:Jìshù", "速度:sùdù", "团队:tuánduì", "不断:búduàn"),
+        correctAnswer = "技术,团队,不断,优化,软件,的,运行,速度",
+        audioToSpeak = "技术团队不断优化软件的运行速度。"
+    ),
+    Exercise(
+        id = "u270_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "自然博物馆介绍了生物漫长的进化过程",
+        targetPinyin = "Zìrán bówùguǎn jièshàole shēngwù mànchángde jìnhuà guòchéng",
+        targetTranslation = "Museum alam menjelaskan proses evolusi makhluk hidup yang panjang.",
+        dialogueSpeakerText = "技术团队不断优化软件的运行速度",
+        dialogueSpeakerPinyin = "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("博物馆:bówùguǎn", "进化:jìnhuà", "漫长的:mànchángde", "生物:shēngwù", "自然:Zìrán", "过程:guòchéng", "介绍了:jièshàole"),
+        correctAnswer = "自然,博物馆,介绍了,生物,漫长的,进化,过程",
+        audioToSpeak = "自然博物馆介绍了生物漫长的进化过程。"
+    ),
+    Exercise(
+        id = "u270_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "技术团队不断优化软件的运行速度",
+        targetPinyin = "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù",
+        targetTranslation = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.",
+        sentenceWithBlank = "____ 团队 不断 优化 软件 的 运行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("技术:Jìshù", "速度:sùdù", "运行:yùnxíng", "优化:yōuhuà"),
+        correctAnswer = "技术,速度",
+        audioToSpeak = "技术团队不断优化软件的运行速度。"
+    ),
+    Exercise(
+        id = "u270_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "自然博物馆介绍了生物漫长的进化过程",
+        targetPinyin = "Zìrán bówùguǎn jièshàole shēngwù mànchángde jìnhuà guòchéng",
+        targetTranslation = "Museum alam menjelaskan proses evolusi makhluk hidup yang panjang.",
+        sentenceWithBlank = "____ 博物馆 介绍了 生物 漫长的 进化 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("自然:Zìrán", "过程:guòchéng", "博物馆:bówùguǎn", "进化:jìnhuà"),
+        correctAnswer = "自然,过程",
+        audioToSpeak = "自然博物馆介绍了生物漫长的进化过程。"
+    ),
+    Exercise(
         id = "u270_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u203_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的外卖订单已经送达门口了",
+        targetPinyin = "Nǐ de wàimài dìngdān yǐjīng sòngdá ménkǒu le",
+        targetTranslation = "Pesanan makanan antar Anda sudah tiba di depan pintu.",
+        dialogueSpeakerText = "请拿好麦克风开始你的发言",
+        dialogueSpeakerPinyin = "Qǐng ná hǎo màikèfēng kāishǐ nǐ de fāyán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("送达:sòngdá", "了:le", "订单:dìngdān", "外卖:wàimài", "已经:yǐjīng", "的:de", "门口:ménkǒu", "你:Nǐ"),
+        correctAnswer = "你,的,外卖,订单,已经,送达,门口,了",
+        audioToSpeak = "你的外卖订单已经送达门口了"
+    ),
+    Exercise(
+        id = "u203_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请拿好麦克风开始你的发言",
+        targetPinyin = "Qǐng ná hǎo màikèfēng kāishǐ nǐ de fāyán",
+        targetTranslation = "Silakan pegang mikrofon dan mulai paparan Anda.",
+        dialogueSpeakerText = "你的外卖订单已经送达门口了",
+        dialogueSpeakerPinyin = "Nǐ de wàimài dìngdān yǐjīng sòngdá ménkǒu le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("麦克风:màikèfēng", "的:de", "发言:fāyán", "好:hǎo", "开始:kāishǐ", "你:nǐ", "拿:ná", "请:Qǐng"),
+        correctAnswer = "请,拿,好,麦克风,开始,你,的,发言",
+        audioToSpeak = "请拿好麦克风开始你的发言"
+    ),
+    Exercise(
+        id = "u203_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的外卖订单已经送达门口了",
+        targetPinyin = "Nǐ de wàimài dìngdān yǐjīng sòngdá ménkǒu le",
+        targetTranslation = "Pesanan makanan antar Anda sudah tiba di depan pintu.",
+        sentenceWithBlank = "____ 的 外卖 订单 已经 送达 门口 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了:le", "送达:sòngdá", "订单:dìngdān"),
+        correctAnswer = "你,了",
+        audioToSpeak = "你的外卖订单已经送达门口了"
+    ),
+    Exercise(
+        id = "u203_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请拿好麦克风开始你的发言",
+        targetPinyin = "Qǐng ná hǎo màikèfēng kāishǐ nǐ de fāyán",
+        targetTranslation = "Silakan pegang mikrofon dan mulai paparan Anda.",
+        sentenceWithBlank = "____ 拿 好 麦克风 开始 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "发言:fāyán", "麦克风:màikèfēng", "的:de"),
+        correctAnswer = "请,发言",
+        audioToSpeak = "请拿好麦克风开始你的发言"
+    ),
+    Exercise(
         id = "u203_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

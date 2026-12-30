@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u262_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天清晨环卫工人都认真清扫街道",
+        targetPinyin = "Měitiān qīngchén huánwèi gōngrén dōu rènzhēn qīngsǎo jiēdào",
+        targetTranslation = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti.",
+        dialogueSpeakerText = "夏天使用空调前记得先清洗滤网",
+        dialogueSpeakerPinyin = "Xiàtiān shǐyòng kōngtiáo qián jìde xiān qīngxǐ lǜwǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("清扫:qīngsǎo", "每天:Měitiān", "工人:gōngrén", "清晨:qīngchén", "环卫:huánwèi", "认真:rènzhēn", "街道:jiēdào", "都:dōu"),
+        correctAnswer = "每天,清晨,环卫,工人,都,认真,清扫,街道",
+        audioToSpeak = "每天清晨环卫工人都认真清扫街道。"
+    ),
+    Exercise(
+        id = "u262_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天使用空调前记得先清洗滤网",
+        targetPinyin = "Xiàtiān shǐyòng kōngtiáo qián jìde xiān qīngxǐ lǜwǎng",
+        targetTranslation = "Sebelum memakai AC di musim panas, ingat cuci filternya dulu.",
+        dialogueSpeakerText = "每天清晨环卫工人都认真清扫街道",
+        dialogueSpeakerPinyin = "Měitiān qīngchén huánwèi gōngrén dōu rènzhēn qīngsǎo jiēdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("先:xiān", "空调:kōngtiáo", "记得:jìde", "清洗:qīngxǐ", "使用:shǐyòng", "滤网:lǜwǎng", "前:qián", "夏天:Xiàtiān"),
+        correctAnswer = "夏天,使用,空调,前,记得,先,清洗,滤网",
+        audioToSpeak = "夏天使用空调前记得先清洗滤网。"
+    ),
+    Exercise(
+        id = "u262_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天清晨环卫工人都认真清扫街道",
+        targetPinyin = "Měitiān qīngchén huánwèi gōngrén dōu rènzhēn qīngsǎo jiēdào",
+        targetTranslation = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti.",
+        sentenceWithBlank = "____ 清晨 环卫 工人 都 认真 清扫 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "街道:jiēdào", "清扫:qīngsǎo", "工人:gōngrén"),
+        correctAnswer = "每天,街道",
+        audioToSpeak = "每天清晨环卫工人都认真清扫街道。"
+    ),
+    Exercise(
+        id = "u262_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天使用空调前记得先清洗滤网",
+        targetPinyin = "Xiàtiān shǐyòng kōngtiáo qián jìde xiān qīngxǐ lǜwǎng",
+        targetTranslation = "Sebelum memakai AC di musim panas, ingat cuci filternya dulu.",
+        sentenceWithBlank = "____ 使用 空调 前 记得 先 清洗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "滤网:lǜwǎng", "先:xiān", "空调:kōngtiáo"),
+        correctAnswer = "夏天,滤网",
+        audioToSpeak = "夏天使用空调前记得先清洗滤网。"
+    ),
+    Exercise(
         id = "u262_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

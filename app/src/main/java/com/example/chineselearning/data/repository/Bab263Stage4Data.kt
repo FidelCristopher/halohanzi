@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u263_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "办事流程简化以后群众省了很多时间",
+        targetPinyin = "Bànshì liúchéng jiǎnhuà yǐhòu qúnzhòng shěngle hěnduō shíjiān",
+        targetTranslation = "Setelah prosedur disederhanakan, warga menghemat banyak waktu.",
+        dialogueSpeakerText = "考前这两周我打算重点强化听力训练",
+        dialogueSpeakerPinyin = "Kǎoqián zhèliǎngzhōu wǒ dǎsuàn zhòngdiǎn qiánghuà tīnglì xùnliàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("群众:qúnzhòng", "时间:shíjiān", "以后:yǐhòu", "简化:jiǎnhuà", "流程:liúchéng", "办事:Bànshì", "省了:shěngle", "很多:hěnduō"),
+        correctAnswer = "办事,流程,简化,以后,群众,省了,很多,时间",
+        audioToSpeak = "办事流程简化以后群众省了很多时间。"
+    ),
+    Exercise(
+        id = "u263_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "考前这两周我打算重点强化听力训练",
+        targetPinyin = "Kǎoqián zhèliǎngzhōu wǒ dǎsuàn zhòngdiǎn qiánghuà tīnglì xùnliàn",
+        targetTranslation = "Dua minggu sebelum ujian saya ingin memperkuat latihan mendengar.",
+        dialogueSpeakerText = "办事流程简化以后群众省了很多时间",
+        dialogueSpeakerPinyin = "Bànshì liúchéng jiǎnhuà yǐhòu qúnzhòng shěngle hěnduō shíjiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("训练:xùnliàn", "考前:Kǎoqián", "这两周:zhèliǎngzhōu", "重点:zhòngdiǎn", "我:wǒ", "听力:tīnglì", "强化:qiánghuà", "打算:dǎsuàn"),
+        correctAnswer = "考前,这两周,我,打算,重点,强化,听力,训练",
+        audioToSpeak = "考前这两周我打算重点强化听力训练。"
+    ),
+    Exercise(
+        id = "u263_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "办事流程简化以后群众省了很多时间",
+        targetPinyin = "Bànshì liúchéng jiǎnhuà yǐhòu qúnzhòng shěngle hěnduō shíjiān",
+        targetTranslation = "Setelah prosedur disederhanakan, warga menghemat banyak waktu.",
+        sentenceWithBlank = "____ 流程 简化 以后 群众 省了 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("办事:Bànshì", "时间:shíjiān", "群众:qúnzhòng", "以后:yǐhòu"),
+        correctAnswer = "办事,时间",
+        audioToSpeak = "办事流程简化以后群众省了很多时间。"
+    ),
+    Exercise(
+        id = "u263_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "考前这两周我打算重点强化听力训练",
+        targetPinyin = "Kǎoqián zhèliǎngzhōu wǒ dǎsuàn zhòngdiǎn qiánghuà tīnglì xùnliàn",
+        targetTranslation = "Dua minggu sebelum ujian saya ingin memperkuat latihan mendengar.",
+        sentenceWithBlank = "____ 这两周 我 打算 重点 强化 听力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("考前:Kǎoqián", "训练:xùnliàn", "这两周:zhèliǎngzhōu", "重点:zhòngdiǎn"),
+        correctAnswer = "考前,训练",
+        audioToSpeak = "考前这两周我打算重点强化听力训练。"
+    ),
+    Exercise(
         id = "u263_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

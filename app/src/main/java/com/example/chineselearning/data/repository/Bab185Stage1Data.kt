@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u185_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大学生活丰富多彩。",
+        targetPinyin = "Dàxué shēnghuó fēngfùduōcǎi.",
+        targetTranslation = "Kehidupan kuliah kaya ragam dan berwarna.",
+        dialogueSpeakerText = "花园里五颜六色。",
+        dialogueSpeakerPinyin = "Huāyuán lǐ wǔyánliùsè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大学:Dàxué", "丰富多彩。:fēngfùduōcǎi.", "生活:shēnghuó"),
+        correctAnswer = "大学,生活,丰富多彩。",
+        audioToSpeak = "大学生活丰富多彩。"
+    ),
+    Exercise(
+        id = "u185_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "花园里五颜六色。",
+        targetPinyin = "Huāyuán lǐ wǔyánliùsè.",
+        targetTranslation = "Di dalam taman bunga berwarna-warni.",
+        dialogueSpeakerText = "大学生活丰富多彩。",
+        dialogueSpeakerPinyin = "Dàxué shēnghuó fēngfùduōcǎi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("五颜六色。:wǔyánliùsè.", "花园:Huāyuán", "里:lǐ"),
+        correctAnswer = "花园,里,五颜六色。",
+        audioToSpeak = "花园里五颜六色。"
+    ),
+    Exercise(
+        id = "u185_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大学生活丰富多彩。",
+        targetPinyin = "Dàxué shēnghuó fēngfùduōcǎi.",
+        targetTranslation = "Kehidupan kuliah kaya ragam dan berwarna.",
+        sentenceWithBlank = "____ 生活 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大学:Dàxué", "丰富多彩。:fēngfùduōcǎi.", "生活:shēnghuó", "五颜六色。:wǔyánliùsè."),
+        correctAnswer = "大学,丰富多彩。",
+        audioToSpeak = "大学生活丰富多彩。"
+    ),
+    Exercise(
+        id = "u185_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "花园里五颜六色。",
+        targetPinyin = "Huāyuán lǐ wǔyánliùsè.",
+        targetTranslation = "Di dalam taman bunga berwarna-warni.",
+        sentenceWithBlank = "____ 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("花园:Huāyuán", "五颜六色。:wǔyánliùsè.", "里:lǐ", "大学:Dàxué"),
+        correctAnswer = "花园,五颜六色。",
+        audioToSpeak = "花园里五颜六色。"
+    ),
+    Exercise(
         id = "u185_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

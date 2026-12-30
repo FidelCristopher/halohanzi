@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u46_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是位很有名的教练",
+        targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
+        targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
+        dialogueSpeakerText = "草原上几匹马正在奔跑",
+        dialogueSpeakerPinyin = "Cǎoyuán shàngjǐ pǐmǎ zhèngzài bēnpǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("教练:jiàoliàn", "的:de", "他是:Tāshì", "位很:wèihěn", "有名:yǒumíng"),
+        correctAnswer = "他是,位很,有名,的,教练",
+        audioToSpeak = "他是位很有名的教练。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "草原上几匹马正在奔跑",
+        targetPinyin = "Cǎoyuán shàngjǐ pǐmǎ zhèngzài bēnpǎo",
+        targetTranslation = "Di padang rumput beberapa ekor kuda sedang berlari.",
+        dialogueSpeakerText = "他是位很有名的教练",
+        dialogueSpeakerPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "奔跑:bēnpǎo", "匹马:pǐmǎ", "草原:Cǎoyuán", "上几:shàngjǐ"),
+        correctAnswer = "草原,上几,匹马,正在,奔跑",
+        audioToSpeak = "草原上几匹马正在奔跑。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是位很有名的教练",
+        targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
+        targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
+        sentenceWithBlank = "____ 位很 有名 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他是:Tāshì", "教练:jiàoliàn", "的:de", "位很:wèihěn"),
+        correctAnswer = "他是,教练",
+        audioToSpeak = "他是位很有名的教练。"
+    ),
+    Exercise(
+        id = "u46_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "草原上几匹马正在奔跑",
+        targetPinyin = "Cǎoyuán shàngjǐ pǐmǎ zhèngzài bēnpǎo",
+        targetTranslation = "Di padang rumput beberapa ekor kuda sedang berlari.",
+        sentenceWithBlank = "____ 上几 匹马 正在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("草原:Cǎoyuán", "奔跑:bēnpǎo", "正在:zhèngzài", "匹马:pǐmǎ"),
+        correctAnswer = "草原,奔跑",
+        audioToSpeak = "草原上几匹马正在奔跑。"
+    ),
+    Exercise(
         id = "u46_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

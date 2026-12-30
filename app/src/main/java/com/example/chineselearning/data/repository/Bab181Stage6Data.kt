@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab181Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u181_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的工作很稳定。",
+        targetPinyin = "Tā de gōngzuò hěn wěndìng.",
+        targetTranslation = "Pekerjaannya sangat stabil.",
+        dialogueSpeakerText = "我定期去医院。",
+        dialogueSpeakerPinyin = "Wǒ dìngqī qù yīyuàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "工作:gōngzuò", "稳定。:wěndìng.", "很:hěn", "他:Tā"),
+        correctAnswer = "他,的,工作,很,稳定。",
+        audioToSpeak = "他的工作很稳定。"
+    ),
+    Exercise(
+        id = "u181_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我定期去医院。",
+        targetPinyin = "Wǒ dìngqī qù yīyuàn.",
+        targetTranslation = "Saya rutin pergi ke rumah sakit.",
+        dialogueSpeakerText = "他的工作很稳定。",
+        dialogueSpeakerPinyin = "Tā de gōngzuò hěn wěndìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "定期:dìngqī", "医院。:yīyuàn.", "去:qù"),
+        correctAnswer = "我,定期,去,医院。",
+        audioToSpeak = "我定期去医院。"
+    ),
+    Exercise(
+        id = "u181_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的工作很稳定。",
+        targetPinyin = "Tā de gōngzuò hěn wěndìng.",
+        targetTranslation = "Pekerjaannya sangat stabil.",
+        sentenceWithBlank = "____ 的 工作 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "稳定。:wěndìng.", "的:de", "工作:gōngzuò"),
+        correctAnswer = "他,稳定。",
+        audioToSpeak = "他的工作很稳定。"
+    ),
+    Exercise(
+        id = "u181_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我定期去医院。",
+        targetPinyin = "Wǒ dìngqī qù yīyuàn.",
+        targetTranslation = "Saya rutin pergi ke rumah sakit.",
+        sentenceWithBlank = "____ 定期 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "医院。:yīyuàn.", "定期:dìngqī", "去:qù"),
+        correctAnswer = "我,医院。",
+        audioToSpeak = "我定期去医院。"
+    ),
+    Exercise(
         id = "u181_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

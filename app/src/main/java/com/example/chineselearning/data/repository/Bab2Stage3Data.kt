@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab2Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u2_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是我女朋友",
+        targetPinyin = "Tā shì wǒ nǚpéngyou",
+        targetTranslation = "Dia adalah pacar perempuan saya.",
+        dialogueSpeakerText = "我们是公司同事",
+        dialogueSpeakerPinyin = "Wǒmen shì gōngsī tóngshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "是:shì", "她:Tā", "女朋友:nǚpéngyou"),
+        correctAnswer = "她,是,我,女朋友",
+        audioToSpeak = "她是我女朋友。"
+    ),
+    Exercise(
+        id = "u2_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们是公司同事",
+        targetPinyin = "Wǒmen shì gōngsī tóngshì",
+        targetTranslation = "Kami adalah rekan sekantor.",
+        dialogueSpeakerText = "她是我女朋友",
+        dialogueSpeakerPinyin = "Tā shì wǒ nǚpéngyou",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "公司:gōngsī", "是:shì", "同事:tóngshì"),
+        correctAnswer = "我们,是,公司,同事",
+        audioToSpeak = "我们是公司同事。"
+    ),
+    Exercise(
+        id = "u2_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是我女朋友",
+        targetPinyin = "Tā shì wǒ nǚpéngyou",
+        targetTranslation = "Dia adalah pacar perempuan saya.",
+        sentenceWithBlank = "____ 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "女朋友:nǚpéngyou", "我:wǒ", "是:shì"),
+        correctAnswer = "她,女朋友",
+        audioToSpeak = "她是我女朋友。"
+    ),
+    Exercise(
+        id = "u2_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们是公司同事",
+        targetPinyin = "Wǒmen shì gōngsī tóngshì",
+        targetTranslation = "Kami adalah rekan sekantor.",
+        sentenceWithBlank = "____ 是 公司 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "同事:tóngshì", "公司:gōngsī", "是:shì"),
+        correctAnswer = "我们,同事",
+        audioToSpeak = "我们是公司同事。"
+    ),
+    Exercise(
         id = "u2_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

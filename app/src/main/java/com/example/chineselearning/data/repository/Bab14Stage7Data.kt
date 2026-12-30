@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u14_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我家养了小狗",
+        targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
+        targetTranslation = "Rumah saya memelihara anak anjing.",
+        dialogueSpeakerText = "这只小猫很可爱",
+        dialogueSpeakerPinyin = "Zhèzhī xiǎo māo hěn kěài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "养:yǎng", "我家:Wǒjiā", "狗:gǒu", "小:xiǎo"),
+        correctAnswer = "我家,养,了,小,狗",
+        audioToSpeak = "我家养了小狗。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只小猫很可爱",
+        targetPinyin = "Zhèzhī xiǎo māo hěn kěài",
+        targetTranslation = "Anak kucing ini sangat lucu.",
+        dialogueSpeakerText = "我家养了小狗",
+        dialogueSpeakerPinyin = "Wǒjiā yǎng le xiǎo gǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("猫:māo", "这只:Zhèzhī", "很:hěn", "可爱:kěài", "小:xiǎo"),
+        correctAnswer = "这只,小,猫,很,可爱",
+        audioToSpeak = "这只小猫很可爱。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我家养了小狗",
+        targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
+        targetTranslation = "Rumah saya memelihara anak anjing.",
+        sentenceWithBlank = "____ 养 了 小 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我家:Wǒjiā", "狗:gǒu", "了:le", "养:yǎng"),
+        correctAnswer = "我家,狗",
+        audioToSpeak = "我家养了小狗。"
+    ),
+    Exercise(
+        id = "u14_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只小猫很可爱",
+        targetPinyin = "Zhèzhī xiǎo māo hěn kěài",
+        targetTranslation = "Anak kucing ini sangat lucu.",
+        sentenceWithBlank = "____ 小 猫 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这只:Zhèzhī", "可爱:kěài", "猫:māo", "很:hěn"),
+        correctAnswer = "这只,可爱",
+        audioToSpeak = "这只小猫很可爱。"
+    ),
+    Exercise(
         id = "u14_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u146_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥是工程师。",
+        targetPinyin = "Gēge shì gōngchéngshī.",
+        targetTranslation = "Kakak laki-laki seorang insinyur.",
+        dialogueSpeakerText = "时间很有限。",
+        dialogueSpeakerPinyin = "Shíjiān hěn yǒuxiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工程师。:gōngchéngshī.", "是:shì", "哥哥:Gēge"),
+        correctAnswer = "哥哥,是,工程师。",
+        audioToSpeak = "哥哥是工程师。"
+    ),
+    Exercise(
+        id = "u146_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间很有限。",
+        targetPinyin = "Shíjiān hěn yǒuxiàn.",
+        targetTranslation = "Waktunya sangat terbatas.",
+        dialogueSpeakerText = "哥哥是工程师。",
+        dialogueSpeakerPinyin = "Gēge shì gōngchéngshī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "有限。:yǒuxiàn.", "时间:Shíjiān"),
+        correctAnswer = "时间,很,有限。",
+        audioToSpeak = "时间很有限。"
+    ),
+    Exercise(
+        id = "u146_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥是工程师。",
+        targetPinyin = "Gēge shì gōngchéngshī.",
+        targetTranslation = "Kakak laki-laki seorang insinyur.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "工程师。:gōngchéngshī.", "是:shì", "很:hěn"),
+        correctAnswer = "哥哥,工程师。",
+        audioToSpeak = "哥哥是工程师。"
+    ),
+    Exercise(
+        id = "u146_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间很有限。",
+        targetPinyin = "Shíjiān hěn yǒuxiàn.",
+        targetTranslation = "Waktunya sangat terbatas.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "有限。:yǒuxiàn.", "很:hěn", "工程师。:gōngchéngshī."),
+        correctAnswer = "时间,有限。",
+        audioToSpeak = "时间很有限。"
+    ),
+    Exercise(
         id = "u146_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u104_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他究竟去哪儿了？",
+        targetPinyin = "Tā jiūjìng qù nǎr le?",
+        targetTranslation = "Dia sebenarnya pergi ke mana?",
+        dialogueSpeakerText = "这题并不难。",
+        dialogueSpeakerPinyin = "Zhè tí bìng bù nán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "了？:le?", "去:qù", "究竟:jiūjìng", "哪儿:nǎr"),
+        correctAnswer = "他,究竟,去,哪儿,了？",
+        audioToSpeak = "他究竟去哪儿了？"
+    ),
+    Exercise(
+        id = "u104_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这题并不难。",
+        targetPinyin = "Zhè tí bìng bù nán.",
+        targetTranslation = "Soal ini sesungguhnya tidak sulit.",
+        dialogueSpeakerText = "他究竟去哪儿了？",
+        dialogueSpeakerPinyin = "Tā jiūjìng qù nǎr le?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("难。:nán.", "并:bìng", "不:bù", "题:tí", "这:Zhè"),
+        correctAnswer = "这,题,并,不,难。",
+        audioToSpeak = "这题并不难。"
+    ),
+    Exercise(
+        id = "u104_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他究竟去哪儿了？",
+        targetPinyin = "Tā jiūjìng qù nǎr le?",
+        targetTranslation = "Dia sebenarnya pergi ke mana?",
+        sentenceWithBlank = "____ 究竟 去 哪儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了？:le?", "去:qù", "究竟:jiūjìng"),
+        correctAnswer = "他,了？",
+        audioToSpeak = "他究竟去哪儿了？"
+    ),
+    Exercise(
+        id = "u104_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这题并不难。",
+        targetPinyin = "Zhè tí bìng bù nán.",
+        targetTranslation = "Soal ini sesungguhnya tidak sulit.",
+        sentenceWithBlank = "____ 题 并 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "难。:nán.", "并:bìng", "不:bù"),
+        correctAnswer = "这,难。",
+        audioToSpeak = "这题并不难。"
+    ),
+    Exercise(
         id = "u104_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u65_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你猜这是什么？",
+        targetPinyin = "Nǐ cāi zhè shì shénme?",
+        targetTranslation = "Coba tebak ini apa?",
+        dialogueSpeakerText = "我估计明天下雨。",
+        dialogueSpeakerPinyin = "Wǒ gūjì míngtiān xiàyǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "猜:cāi", "什么？:shénme?", "这:zhè", "是:shì"),
+        correctAnswer = "你,猜,这,是,什么？",
+        audioToSpeak = "你猜这是什么？"
+    ),
+    Exercise(
+        id = "u65_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我估计明天下雨。",
+        targetPinyin = "Wǒ gūjì míngtiān xiàyǔ.",
+        targetTranslation = "Saya perkirakan besok hujan.",
+        dialogueSpeakerText = "你猜这是什么？",
+        dialogueSpeakerPinyin = "Nǐ cāi zhè shì shénme?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("明天:míngtiān", "估计:gūjì", "我:Wǒ", "下雨。:xiàyǔ."),
+        correctAnswer = "我,估计,明天,下雨。",
+        audioToSpeak = "我估计明天下雨。"
+    ),
+    Exercise(
+        id = "u65_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你猜这是什么？",
+        targetPinyin = "Nǐ cāi zhè shì shénme?",
+        targetTranslation = "Coba tebak ini apa?",
+        sentenceWithBlank = "____ 猜 这 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "什么？:shénme?", "猜:cāi", "这:zhè"),
+        correctAnswer = "你,什么？",
+        audioToSpeak = "你猜这是什么？"
+    ),
+    Exercise(
+        id = "u65_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我估计明天下雨。",
+        targetPinyin = "Wǒ gūjì míngtiān xiàyǔ.",
+        targetTranslation = "Saya perkirakan besok hujan.",
+        sentenceWithBlank = "____ 估计 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "下雨。:xiàyǔ.", "明天:míngtiān", "估计:gūjì"),
+        correctAnswer = "我,下雨。",
+        audioToSpeak = "我估计明天下雨。"
+    ),
+    Exercise(
         id = "u65_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

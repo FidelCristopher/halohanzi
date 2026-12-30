@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u168_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你别催我！",
+        targetPinyin = "Nǐ bié cuī wǒ!",
+        targetTranslation = "Kamu jangan mendesak saya!",
+        dialogueSpeakerText = "我也没法儿帮他。",
+        dialogueSpeakerPinyin = "Wǒ yě méifǎr bāngtā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:bié", "你:Nǐ", "催:cuī", "我！:wǒ!"),
+        correctAnswer = "你,别,催,我！",
+        audioToSpeak = "你别催我！"
+    ),
+    Exercise(
+        id = "u168_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我也没法儿帮他。",
+        targetPinyin = "Wǒ yě méifǎr bāngtā.",
+        targetTranslation = "Saya juga tidak punya cara membantunya.",
+        dialogueSpeakerText = "你别催我！",
+        dialogueSpeakerPinyin = "Nǐ bié cuī wǒ!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("也:yě", "没法儿:méifǎr", "我:Wǒ", "帮他。:bāngtā."),
+        correctAnswer = "我,也,没法儿,帮他。",
+        audioToSpeak = "我也没法儿帮他。"
+    ),
+    Exercise(
+        id = "u168_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你别催我！",
+        targetPinyin = "Nǐ bié cuī wǒ!",
+        targetTranslation = "Kamu jangan mendesak saya!",
+        sentenceWithBlank = "____ 别 催 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "我！:wǒ!", "别:bié", "催:cuī"),
+        correctAnswer = "你,我！",
+        audioToSpeak = "你别催我！"
+    ),
+    Exercise(
+        id = "u168_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我也没法儿帮他。",
+        targetPinyin = "Wǒ yě méifǎr bāngtā.",
+        targetTranslation = "Saya juga tidak punya cara membantunya.",
+        sentenceWithBlank = "____ 也 没法儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "帮他。:bāngtā.", "也:yě", "没法儿:méifǎr"),
+        correctAnswer = "我,帮他。",
+        audioToSpeak = "我也没法儿帮他。"
+    ),
+    Exercise(
         id = "u168_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u174_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶正在喝中药。",
+        targetPinyin = "Nǎinai zhèngzài hē zhōngyào.",
+        targetTranslation = "Nenek sedang minum obat tradisional Tiongkok.",
+        dialogueSpeakerText = "爷爷是老中医。",
+        dialogueSpeakerPinyin = "Yéye shì lǎo zhōngyī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("奶奶:Nǎinai", "喝:hē", "中药。:zhōngyào.", "正在:zhèngzài"),
+        correctAnswer = "奶奶,正在,喝,中药。",
+        audioToSpeak = "奶奶正在喝中药。"
+    ),
+    Exercise(
+        id = "u174_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷是老中医。",
+        targetPinyin = "Yéye shì lǎo zhōngyī.",
+        targetTranslation = "Kakek adalah dokter pengobatan tradisional Tiongkok.",
+        dialogueSpeakerText = "奶奶正在喝中药。",
+        dialogueSpeakerPinyin = "Nǎinai zhèngzài hē zhōngyào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爷爷:Yéye", "老:lǎo", "是:shì", "中医。:zhōngyī."),
+        correctAnswer = "爷爷,是,老,中医。",
+        audioToSpeak = "爷爷是老中医。"
+    ),
+    Exercise(
+        id = "u174_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶正在喝中药。",
+        targetPinyin = "Nǎinai zhèngzài hē zhōngyào.",
+        targetTranslation = "Nenek sedang minum obat tradisional Tiongkok.",
+        sentenceWithBlank = "____ 正在 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "中药。:zhōngyào.", "喝:hē", "正在:zhèngzài"),
+        correctAnswer = "奶奶,中药。",
+        audioToSpeak = "奶奶正在喝中药。"
+    ),
+    Exercise(
+        id = "u174_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷是老中医。",
+        targetPinyin = "Yéye shì lǎo zhōngyī.",
+        targetTranslation = "Kakek adalah dokter pengobatan tradisional Tiongkok.",
+        sentenceWithBlank = "____ 是 老 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "中医。:zhōngyī.", "老:lǎo", "是:shì"),
+        correctAnswer = "爷爷,中医。",
+        audioToSpeak = "爷爷是老中医。"
+    ),
+    Exercise(
         id = "u174_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u65_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很理解你。",
+        targetPinyin = "Wǒ hěn lǐjiě nǐ.",
+        targetTranslation = "Saya sangat memahamimu.",
+        dialogueSpeakerText = "他的经验很丰富。",
+        dialogueSpeakerPinyin = "Tā de jīngyàn hěn fēngfù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("理解:lǐjiě", "你。:nǐ.", "我:Wǒ", "很:hěn"),
+        correctAnswer = "我,很,理解,你。",
+        audioToSpeak = "我很理解你。"
+    ),
+    Exercise(
+        id = "u65_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的经验很丰富。",
+        targetPinyin = "Tā de jīngyàn hěn fēngfù.",
+        targetTranslation = "Pengalamannya sangat kaya.",
+        dialogueSpeakerText = "我很理解你。",
+        dialogueSpeakerPinyin = "Wǒ hěn lǐjiě nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "经验:jīngyàn", "的:de", "丰富。:fēngfù.", "他:Tā"),
+        correctAnswer = "他,的,经验,很,丰富。",
+        audioToSpeak = "他的经验很丰富。"
+    ),
+    Exercise(
+        id = "u65_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很理解你。",
+        targetPinyin = "Wǒ hěn lǐjiě nǐ.",
+        targetTranslation = "Saya sangat memahamimu.",
+        sentenceWithBlank = "____ 很 理解 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "理解:lǐjiě", "很:hěn"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我很理解你。"
+    ),
+    Exercise(
+        id = "u65_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的经验很丰富。",
+        targetPinyin = "Tā de jīngyàn hěn fēngfù.",
+        targetTranslation = "Pengalamannya sangat kaya.",
+        sentenceWithBlank = "____ 的 经验 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "丰富。:fēngfù.", "很:hěn", "经验:jīngyàn"),
+        correctAnswer = "他,丰富。",
+        audioToSpeak = "他的经验很丰富。"
+    ),
+    Exercise(
         id = "u65_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

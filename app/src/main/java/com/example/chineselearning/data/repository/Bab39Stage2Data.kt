@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u39_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "家里今天来客人了",
+        targetPinyin = "Jiālǐ jīntiān lái kèrén le",
+        targetTranslation = "Hari ini ada tamu datang ke rumah.",
+        dialogueSpeakerText = "今天晚餐我请客",
+        dialogueSpeakerPinyin = "Jīntiān wǎncān wǒ qǐngkè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "家里:Jiālǐ", "了:le", "今天:jīntiān", "客人:kèrén"),
+        correctAnswer = "家里,今天,来,客人,了",
+        audioToSpeak = "家里今天来客人了。"
+    ),
+    Exercise(
+        id = "u39_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天晚餐我请客",
+        targetPinyin = "Jīntiān wǎncān wǒ qǐngkè",
+        targetTranslation = "Makan malam hari ini saya yang traktir.",
+        dialogueSpeakerText = "家里今天来客人了",
+        dialogueSpeakerPinyin = "Jiālǐ jīntiān lái kèrén le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "晚餐:wǎncān", "今天:Jīntiān", "请客:qǐngkè"),
+        correctAnswer = "今天,晚餐,我,请客",
+        audioToSpeak = "今天晚餐我请客。"
+    ),
+    Exercise(
+        id = "u39_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "家里今天来客人了",
+        targetPinyin = "Jiālǐ jīntiān lái kèrén le",
+        targetTranslation = "Hari ini ada tamu datang ke rumah.",
+        sentenceWithBlank = "____ 今天 来 客人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("家里:Jiālǐ", "了:le", "来:lái", "今天:jīntiān"),
+        correctAnswer = "家里,了",
+        audioToSpeak = "家里今天来客人了。"
+    ),
+    Exercise(
+        id = "u39_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天晚餐我请客",
+        targetPinyin = "Jīntiān wǎncān wǒ qǐngkè",
+        targetTranslation = "Makan malam hari ini saya yang traktir.",
+        sentenceWithBlank = "____ 晚餐 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "请客:qǐngkè", "我:wǒ", "晚餐:wǎncān"),
+        correctAnswer = "今天,请客",
+        audioToSpeak = "今天晚餐我请客。"
+    ),
+    Exercise(
         id = "u39_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

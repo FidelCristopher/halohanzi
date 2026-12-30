@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u241_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件衬衫搭配牛仔裤非常好看",
+        targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
+        targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+        dialogueSpeakerText = "每间教室都配备了投影仪和空调",
+        dialogueSpeakerPinyin = "Měijiān jiàoshì dōu pèibèi le tóuyǐngyí hé kōngtiáo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("搭配:dāpèi", "这件:Zhèjiàn", "非常:fēicháng", "衬衫:chènshān", "牛仔裤:niúzǎikù", "好看:hǎokàn"),
+        correctAnswer = "这件,衬衫,搭配,牛仔裤,非常,好看",
+        audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每间教室都配备了投影仪和空调",
+        targetPinyin = "Měijiān jiàoshì dōu pèibèi le tóuyǐngyí hé kōngtiáo",
+        targetTranslation = "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
+        dialogueSpeakerText = "这件衬衫搭配牛仔裤非常好看",
+        dialogueSpeakerPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "空调:kōngtiáo", "了:le", "投影仪:tóuyǐngyí", "配备:pèibèi", "每间:Měijiān", "教室:jiàoshì", "和:hé"),
+        correctAnswer = "每间,教室,都,配备,了,投影仪,和,空调",
+        audioToSpeak = "每间教室都配备了投影仪和空调。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件衬衫搭配牛仔裤非常好看",
+        targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
+        targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
+        sentenceWithBlank = "____ 衬衫 搭配 牛仔裤 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件:Zhèjiàn", "好看:hǎokàn", "搭配:dāpèi", "非常:fēicháng"),
+        correctAnswer = "这件,好看",
+        audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
+    ),
+    Exercise(
+        id = "u241_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每间教室都配备了投影仪和空调",
+        targetPinyin = "Měijiān jiàoshì dōu pèibèi le tóuyǐngyí hé kōngtiáo",
+        targetTranslation = "Setiap ruang kelas dilengkapi proyektor dan pendingin udara.",
+        sentenceWithBlank = "____ 教室 都 配备 了 投影仪 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每间:Měijiān", "空调:kōngtiáo", "都:dōu", "了:le"),
+        correctAnswer = "每间,空调",
+        audioToSpeak = "每间教室都配备了投影仪和空调。"
+    ),
+    Exercise(
         id = "u241_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

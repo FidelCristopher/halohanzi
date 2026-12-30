@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u264_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看到大家的支持我顿时信心倍增",
+        targetPinyin = "Kàndào dàjiā de zhīchí wǒ dùnshí xìnxīn bèizēng",
+        targetTranslation = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda.",
+        dialogueSpeakerText = "这套两室一厅的房子大概八十平方",
+        dialogueSpeakerPinyin = "Zhètào liǎngshìyìtīng de fángzi dàgài bāshí píngfāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("倍增:bèizēng", "大家:dàjiā", "信心:xìnxīn", "我:wǒ", "看到:Kàndào", "顿时:dùnshí", "的:de", "支持:zhīchí"),
+        correctAnswer = "看到,大家,的,支持,我,顿时,信心,倍增",
+        audioToSpeak = "看到大家的支持我顿时信心倍增。"
+    ),
+    Exercise(
+        id = "u264_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这套两室一厅的房子大概八十平方",
+        targetPinyin = "Zhètào liǎngshìyìtīng de fángzi dàgài bāshí píngfāng",
+        targetTranslation = "Apartemen dua kamar ini luasnya sekitar delapan puluh meter persegi.",
+        dialogueSpeakerText = "看到大家的支持我顿时信心倍增",
+        dialogueSpeakerPinyin = "Kàndào dàjiā de zhīchí wǒ dùnshí xìnxīn bèizēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这套:Zhètào", "大概:dàgài", "八十:bāshí", "两室一厅:liǎngshìyìtīng", "的:de", "平方:píngfāng", "房子:fángzi"),
+        correctAnswer = "这套,两室一厅,的,房子,大概,八十,平方",
+        audioToSpeak = "这套两室一厅的房子大概八十平方。"
+    ),
+    Exercise(
+        id = "u264_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看到大家的支持我顿时信心倍增",
+        targetPinyin = "Kàndào dàjiā de zhīchí wǒ dùnshí xìnxīn bèizēng",
+        targetTranslation = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda.",
+        sentenceWithBlank = "____ 大家 的 支持 我 顿时 信心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看到:Kàndào", "倍增:bèizēng", "大家:dàjiā", "信心:xìnxīn"),
+        correctAnswer = "看到,倍增",
+        audioToSpeak = "看到大家的支持我顿时信心倍增。"
+    ),
+    Exercise(
+        id = "u264_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这套两室一厅的房子大概八十平方",
+        targetPinyin = "Zhètào liǎngshìyìtīng de fángzi dàgài bāshí píngfāng",
+        targetTranslation = "Apartemen dua kamar ini luasnya sekitar delapan puluh meter persegi.",
+        sentenceWithBlank = "____ 两室一厅 的 房子 大概 八十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这套:Zhètào", "平方:píngfāng", "大概:dàgài", "八十:bāshí"),
+        correctAnswer = "这套,平方",
+        audioToSpeak = "这套两室一厅的房子大概八十平方。"
+    ),
+    Exercise(
         id = "u264_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u234_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请不要在安全通道里堆放物品",
+        targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
+        targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
+        dialogueSpeakerText = "阅读是增长知识的重要途径",
+        dialogueSpeakerPinyin = "Yuèdú shì zēngzhǎng zhīshi de zhòngyào tújìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "物品:wùpǐn", "不要:búyào", "里:lǐ", "安全:ānquán", "请:Qǐng", "堆放:duīfàng", "通道:tōngdào"),
+        correctAnswer = "请,不要,在,安全,通道,里,堆放,物品",
+        audioToSpeak = "请不要在安全通道里堆放物品。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "阅读是增长知识的重要途径",
+        targetPinyin = "Yuèdú shì zēngzhǎng zhīshi de zhòngyào tújìng",
+        targetTranslation = "Membaca adalah jalur penting untuk menambah pengetahuan.",
+        dialogueSpeakerText = "请不要在安全通道里堆放物品",
+        dialogueSpeakerPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("增长:zēngzhǎng", "是:shì", "的:de", "知识:zhīshi", "途径:tújìng", "阅读:Yuèdú", "重要:zhòngyào"),
+        correctAnswer = "阅读,是,增长,知识,的,重要,途径",
+        audioToSpeak = "阅读是增长知识的重要途径。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请不要在安全通道里堆放物品",
+        targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
+        targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
+        sentenceWithBlank = "____ 不要 在 安全 通道 里 堆放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "物品:wùpǐn", "在:zài", "不要:búyào"),
+        correctAnswer = "请,物品",
+        audioToSpeak = "请不要在安全通道里堆放物品。"
+    ),
+    Exercise(
+        id = "u234_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "阅读是增长知识的重要途径",
+        targetPinyin = "Yuèdú shì zēngzhǎng zhīshi de zhòngyào tújìng",
+        targetTranslation = "Membaca adalah jalur penting untuk menambah pengetahuan.",
+        sentenceWithBlank = "____ 是 增长 知识 的 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("阅读:Yuèdú", "途径:tújìng", "增长:zēngzhǎng", "是:shì"),
+        correctAnswer = "阅读,途径",
+        audioToSpeak = "阅读是增长知识的重要途径。"
+    ),
+    Exercise(
         id = "u234_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

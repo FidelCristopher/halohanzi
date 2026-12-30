@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u245_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他每天要处理很多日常行政事务",
+        targetPinyin = "Tā měitiān yào chǔlǐ hěnduō rìcháng xíngzhèng shìwù",
+        targetTranslation = "Dia setiap hari harus menangani banyak urusan administrasi harian.",
+        dialogueSpeakerText = "无论担任什么职务都要认真负责",
+        dialogueSpeakerPinyin = "Wúlùn dānrèn shénme zhíwù dōu yào rènzhēn fùzé",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("行政:xíngzhèng", "日常:rìcháng", "事务:shìwù", "他:Tā", "要:yào", "处理:chǔlǐ", "每天:měitiān", "很多:hěnduō"),
+        correctAnswer = "他,每天,要,处理,很多,日常,行政,事务",
+        audioToSpeak = "他每天要处理很多日常行政事务。"
+    ),
+    Exercise(
+        id = "u245_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "无论担任什么职务都要认真负责",
+        targetPinyin = "Wúlùn dānrèn shénme zhíwù dōu yào rènzhēn fùzé",
+        targetTranslation = "Apa pun jabatan yang diemban, harus dikerjakan dengan sungguh-sungguh.",
+        dialogueSpeakerText = "他每天要处理很多日常行政事务",
+        dialogueSpeakerPinyin = "Tā měitiān yào chǔlǐ hěnduō rìcháng xíngzhèng shìwù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("职务:zhíwù", "认真:rènzhēn", "都:dōu", "无论:Wúlùn", "担任:dānrèn", "负责:fùzé", "要:yào", "什么:shénme"),
+        correctAnswer = "无论,担任,什么,职务,都,要,认真,负责",
+        audioToSpeak = "无论担任什么职务都要认真负责。"
+    ),
+    Exercise(
+        id = "u245_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他每天要处理很多日常行政事务",
+        targetPinyin = "Tā měitiān yào chǔlǐ hěnduō rìcháng xíngzhèng shìwù",
+        targetTranslation = "Dia setiap hari harus menangani banyak urusan administrasi harian.",
+        sentenceWithBlank = "____ 每天 要 处理 很多 日常 行政 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "事务:shìwù", "行政:xíngzhèng", "日常:rìcháng"),
+        correctAnswer = "他,事务",
+        audioToSpeak = "他每天要处理很多日常行政事务。"
+    ),
+    Exercise(
+        id = "u245_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "无论担任什么职务都要认真负责",
+        targetPinyin = "Wúlùn dānrèn shénme zhíwù dōu yào rènzhēn fùzé",
+        targetTranslation = "Apa pun jabatan yang diemban, harus dikerjakan dengan sungguh-sungguh.",
+        sentenceWithBlank = "____ 担任 什么 职务 都 要 认真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("无论:Wúlùn", "负责:fùzé", "职务:zhíwù", "认真:rènzhēn"),
+        correctAnswer = "无论,负责",
+        audioToSpeak = "无论担任什么职务都要认真负责。"
+    ),
+    Exercise(
         id = "u245_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

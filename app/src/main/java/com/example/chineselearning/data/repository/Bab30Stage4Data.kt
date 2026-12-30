@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab30Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u30_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我马上就过去",
+        targetPinyin = "Wǒ mǎshàng jiù guòqù",
+        targetTranslation = "Saya segera langsung ke sana.",
+        dialogueSpeakerText = "我从雅加达来",
+        dialogueSpeakerPinyin = "Wǒ cóng Yǎjiādá lái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "就:jiù", "过去:guòqù", "马上:mǎshàng"),
+        correctAnswer = "我,马上,就,过去",
+        audioToSpeak = "我马上就过去。"
+    ),
+    Exercise(
+        id = "u30_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我从雅加达来",
+        targetPinyin = "Wǒ cóng Yǎjiādá lái",
+        targetTranslation = "Saya datang dari Jakarta.",
+        dialogueSpeakerText = "我马上就过去",
+        dialogueSpeakerPinyin = "Wǒ mǎshàng jiù guòqù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("从:cóng", "我:Wǒ", "雅加达:Yǎjiādá", "来:lái"),
+        correctAnswer = "我,从,雅加达,来",
+        audioToSpeak = "我从雅加达来。"
+    ),
+    Exercise(
+        id = "u30_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我马上就过去",
+        targetPinyin = "Wǒ mǎshàng jiù guòqù",
+        targetTranslation = "Saya segera langsung ke sana.",
+        sentenceWithBlank = "____ 马上 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "过去:guòqù", "就:jiù", "马上:mǎshàng"),
+        correctAnswer = "我,过去",
+        audioToSpeak = "我马上就过去。"
+    ),
+    Exercise(
+        id = "u30_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我从雅加达来",
+        targetPinyin = "Wǒ cóng Yǎjiādá lái",
+        targetTranslation = "Saya datang dari Jakarta.",
+        sentenceWithBlank = "____ 从 雅加达 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "来:lái", "从:cóng", "雅加达:Yǎjiādá"),
+        correctAnswer = "我,来",
+        audioToSpeak = "我从雅加达来。"
+    ),
+    Exercise(
         id = "u30_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

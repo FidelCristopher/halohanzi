@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u200_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只小猫特别淘气总爱抓窗帘",
+        targetPinyin = "Zhè zhī xiǎomāo tèbié táoqì zǒng ài zhuā chuānglián",
+        targetTranslation = "Anak kucing ini sangat nakal selalu suka mencakar gorden.",
+        dialogueSpeakerText = "他从来不小气总是乐于分享",
+        dialogueSpeakerPinyin = "Tā cónglái bù xiǎoqi zǒngshì lèyú fēnxiǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("只:zhī", "抓:zhuā", "淘气:táoqì", "小猫:xiǎomāo", "这:Zhè", "总:zǒng", "窗帘:chuānglián", "特别:tèbié", "爱:ài"),
+        correctAnswer = "这,只,小猫,特别,淘气,总,爱,抓,窗帘",
+        audioToSpeak = "这只小猫特别淘气总爱抓窗帘"
+    ),
+    Exercise(
+        id = "u200_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他从来不小气总是乐于分享",
+        targetPinyin = "Tā cónglái bù xiǎoqi zǒngshì lèyú fēnxiǎng",
+        targetTranslation = "Dia tidak pernah pelit selalu senang berbagi.",
+        dialogueSpeakerText = "这只小猫特别淘气总爱抓窗帘",
+        dialogueSpeakerPinyin = "Zhè zhī xiǎomāo tèbié táoqì zǒng ài zhuā chuānglián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不:bù", "他:Tā", "乐于:lèyú", "总是:zǒngshì", "小气:xiǎoqi", "分享:fēnxiǎng", "从来:cónglái"),
+        correctAnswer = "他,从来,不,小气,总是,乐于,分享",
+        audioToSpeak = "他从来不小气总是乐于分享"
+    ),
+    Exercise(
+        id = "u200_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只小猫特别淘气总爱抓窗帘",
+        targetPinyin = "Zhè zhī xiǎomāo tèbié táoqì zǒng ài zhuā chuānglián",
+        targetTranslation = "Anak kucing ini sangat nakal selalu suka mencakar gorden.",
+        sentenceWithBlank = "____ 只 小猫 特别 淘气 总 爱 抓 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "窗帘:chuānglián", "只:zhī", "抓:zhuā"),
+        correctAnswer = "这,窗帘",
+        audioToSpeak = "这只小猫特别淘气总爱抓窗帘"
+    ),
+    Exercise(
+        id = "u200_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他从来不小气总是乐于分享",
+        targetPinyin = "Tā cónglái bù xiǎoqi zǒngshì lèyú fēnxiǎng",
+        targetTranslation = "Dia tidak pernah pelit selalu senang berbagi.",
+        sentenceWithBlank = "____ 从来 不 小气 总是 乐于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "分享:fēnxiǎng", "不:bù", "乐于:lèyú"),
+        correctAnswer = "他,分享",
+        audioToSpeak = "他从来不小气总是乐于分享"
+    ),
+    Exercise(
         id = "u200_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

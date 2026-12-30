@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u55_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "平时我喜欢自己做晚饭",
+        targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
+        targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
+        dialogueSpeakerText = "周末我常常去图书馆看书",
+        dialogueSpeakerPinyin = "Zhōumòwǒ chángcháng qù túshūguǎn kànshū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "晚饭:wǎnfàn", "平时我:Píngshíwǒ", "自己:zìjǐ", "做:zuò"),
+        correctAnswer = "平时我,喜欢,自己,做,晚饭",
+        audioToSpeak = "平时我喜欢自己做晚饭。"
+    ),
+    Exercise(
+        id = "u55_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我常常去图书馆看书",
+        targetPinyin = "Zhōumòwǒ chángcháng qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
+        dialogueSpeakerText = "平时我喜欢自己做晚饭",
+        dialogueSpeakerPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("常常:chángcháng", "看书:kànshū", "图书馆:túshūguǎn", "去:qù", "周末我:Zhōumòwǒ"),
+        correctAnswer = "周末我,常常,去,图书馆,看书",
+        audioToSpeak = "周末我常常去图书馆看书。"
+    ),
+    Exercise(
+        id = "u55_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "平时我喜欢自己做晚饭",
+        targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
+        targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
+        sentenceWithBlank = "____ 喜欢 自己 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("平时我:Píngshíwǒ", "晚饭:wǎnfàn", "喜欢:xǐhuan", "自己:zìjǐ"),
+        correctAnswer = "平时我,晚饭",
+        audioToSpeak = "平时我喜欢自己做晚饭。"
+    ),
+    Exercise(
+        id = "u55_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我常常去图书馆看书",
+        targetPinyin = "Zhōumòwǒ chángcháng qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan saya sering kali pergi ke perpustakaan membaca.",
+        sentenceWithBlank = "____ 常常 去 图书馆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末我:Zhōumòwǒ", "看书:kànshū", "常常:chángcháng", "图书馆:túshūguǎn"),
+        correctAnswer = "周末我,看书",
+        audioToSpeak = "周末我常常去图书馆看书。"
+    ),
+    Exercise(
         id = "u55_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

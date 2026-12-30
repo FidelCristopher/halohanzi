@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u20_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请坐在我旁边",
+        targetPinyin = "Qǐng zuò zài wǒ pángbiān",
+        targetTranslation = "Silakan duduk di samping saya.",
+        dialogueSpeakerText = "对面有家书店",
+        dialogueSpeakerPinyin = "Duì miàn yǒu jiā shūdiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坐:zuò", "在:zài", "我:wǒ", "旁边:pángbiān", "请:Qǐng"),
+        correctAnswer = "请,坐,在,我,旁边",
+        audioToSpeak = "请坐在我旁边。"
+    ),
+    Exercise(
+        id = "u20_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "对面有家书店",
+        targetPinyin = "Duì miàn yǒu jiā shūdiàn",
+        targetTranslation = "Di seberang ada toko buku.",
+        dialogueSpeakerText = "请坐在我旁边",
+        dialogueSpeakerPinyin = "Qǐng zuò zài wǒ pángbiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("对:Duì", "面:miàn", "有:yǒu", "家:jiā", "书店:shūdiàn"),
+        correctAnswer = "对,面,有,家,书店",
+        audioToSpeak = "对面有家书店。"
+    ),
+    Exercise(
+        id = "u20_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请坐在我旁边",
+        targetPinyin = "Qǐng zuò zài wǒ pángbiān",
+        targetTranslation = "Silakan duduk di samping saya.",
+        sentenceWithBlank = "____ 坐 在 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "旁边:pángbiān", "坐:zuò", "在:zài"),
+        correctAnswer = "请,旁边",
+        audioToSpeak = "请坐在我旁边。"
+    ),
+    Exercise(
+        id = "u20_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "对面有家书店",
+        targetPinyin = "Duì miàn yǒu jiā shūdiàn",
+        targetTranslation = "Di seberang ada toko buku.",
+        sentenceWithBlank = "____ 面 有 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("对:Duì", "书店:shūdiàn", "面:miàn", "有:yǒu"),
+        correctAnswer = "对,书店",
+        audioToSpeak = "对面有家书店。"
+    ),
+    Exercise(
         id = "u20_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

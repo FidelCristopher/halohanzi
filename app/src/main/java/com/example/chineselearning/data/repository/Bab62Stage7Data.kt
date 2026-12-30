@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab62Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u62_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天路过这里。",
+        targetPinyin = "Wǒ měitiān lùguò zhèlǐ.",
+        targetTranslation = "Saya melewati tempat ini setiap hari.",
+        dialogueSpeakerText = "请顺便买点儿水果。",
+        dialogueSpeakerPinyin = "Qǐng shùnbiàn mǎi diǎnr shuǐguǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里。:zhèlǐ.", "每天:měitiān", "我:Wǒ", "路过:lùguò"),
+        correctAnswer = "我,每天,路过,这里。",
+        audioToSpeak = "我每天路过这里。"
+    ),
+    Exercise(
+        id = "u62_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请顺便买点儿水果。",
+        targetPinyin = "Qǐng shùnbiàn mǎi diǎnr shuǐguǒ.",
+        targetTranslation = "Tolong sekalian beli sedikit buah.",
+        dialogueSpeakerText = "我每天路过这里。",
+        dialogueSpeakerPinyin = "Wǒ měitiān lùguò zhèlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水果。:shuǐguǒ.", "买:mǎi", "顺便:shùnbiàn", "请:Qǐng", "点儿:diǎnr"),
+        correctAnswer = "请,顺便,买,点儿,水果。",
+        audioToSpeak = "请顺便买点儿水果。"
+    ),
+    Exercise(
+        id = "u62_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天路过这里。",
+        targetPinyin = "Wǒ měitiān lùguò zhèlǐ.",
+        targetTranslation = "Saya melewati tempat ini setiap hari.",
+        sentenceWithBlank = "____ 每天 路过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "这里。:zhèlǐ.", "每天:měitiān", "路过:lùguò"),
+        correctAnswer = "我,这里。",
+        audioToSpeak = "我每天路过这里。"
+    ),
+    Exercise(
+        id = "u62_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请顺便买点儿水果。",
+        targetPinyin = "Qǐng shùnbiàn mǎi diǎnr shuǐguǒ.",
+        targetTranslation = "Tolong sekalian beli sedikit buah.",
+        sentenceWithBlank = "____ 顺便 买 点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "水果。:shuǐguǒ.", "买:mǎi", "顺便:shùnbiàn"),
+        correctAnswer = "请,水果。",
+        audioToSpeak = "请顺便买点儿水果。"
+    ),
+    Exercise(
         id = "u62_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

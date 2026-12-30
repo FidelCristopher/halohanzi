@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u215_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷奶奶一辈子都非常勤劳节俭",
+        targetPinyin = "Yéye nǎinai yíbèizi dōu fēicháng qínláo jiéjiǎn",
+        targetTranslation = "Kakek nenek seumur hidup sangat rajin dan hemat.",
+        dialogueSpeakerText = "自动化设备解放了大量重复劳动力",
+        dialogueSpeakerPinyin = "Zìdònghuà shèbèi jiěfàng le dàliàng chóngfù láodònglì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("勤劳:qínláo", "爷爷:Yéye", "非常:fēicháng", "都:dōu", "一辈子:yíbèizi", "节俭:jiéjiǎn", "奶奶:nǎinai"),
+        correctAnswer = "爷爷,奶奶,一辈子,都,非常,勤劳,节俭",
+        audioToSpeak = "爷爷奶奶一辈子都非常勤劳节俭"
+    ),
+    Exercise(
+        id = "u215_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "自动化设备解放了大量重复劳动力",
+        targetPinyin = "Zìdònghuà shèbèi jiěfàng le dàliàng chóngfù láodònglì",
+        targetTranslation = "Peralatan otomatis membebaskan banyak tenaga kerja berulang.",
+        dialogueSpeakerText = "爷爷奶奶一辈子都非常勤劳节俭",
+        dialogueSpeakerPinyin = "Yéye nǎinai yíbèizi dōu fēicháng qínláo jiéjiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大量:dàliàng", "了:le", "设备:shèbèi", "解放:jiěfàng", "自动化:Zìdònghuà", "劳动力:láodònglì", "重复:chóngfù"),
+        correctAnswer = "自动化,设备,解放,了,大量,重复,劳动力",
+        audioToSpeak = "自动化设备解放了大量重复劳动力"
+    ),
+    Exercise(
+        id = "u215_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷奶奶一辈子都非常勤劳节俭",
+        targetPinyin = "Yéye nǎinai yíbèizi dōu fēicháng qínláo jiéjiǎn",
+        targetTranslation = "Kakek nenek seumur hidup sangat rajin dan hemat.",
+        sentenceWithBlank = "____ 奶奶 一辈子 都 非常 勤劳 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "节俭:jiéjiǎn", "勤劳:qínláo", "非常:fēicháng"),
+        correctAnswer = "爷爷,节俭",
+        audioToSpeak = "爷爷奶奶一辈子都非常勤劳节俭"
+    ),
+    Exercise(
+        id = "u215_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "自动化设备解放了大量重复劳动力",
+        targetPinyin = "Zìdònghuà shèbèi jiěfàng le dàliàng chóngfù láodònglì",
+        targetTranslation = "Peralatan otomatis membebaskan banyak tenaga kerja berulang.",
+        sentenceWithBlank = "____ 设备 解放 了 大量 重复 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("自动化:Zìdònghuà", "劳动力:láodònglì", "大量:dàliàng", "了:le"),
+        correctAnswer = "自动化,劳动力",
+        audioToSpeak = "自动化设备解放了大量重复劳动力"
+    ),
+    Exercise(
         id = "u215_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

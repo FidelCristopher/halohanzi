@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u116_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里房屋很新。",
+        targetPinyin = "Zhèlǐ fángwū hěn xīn.",
+        targetTranslation = "Rumah-rumah di sini sangat baru.",
+        dialogueSpeakerText = "我居住在北京。",
+        dialogueSpeakerPinyin = "Wǒ jūzhù zài Běijīng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:Zhèlǐ", "房屋:fángwū", "很:hěn", "新。:xīn."),
+        correctAnswer = "这里,房屋,很,新。",
+        audioToSpeak = "这里房屋很新。"
+    ),
+    Exercise(
+        id = "u116_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我居住在北京。",
+        targetPinyin = "Wǒ jūzhù zài Běijīng.",
+        targetTranslation = "Saya tinggal di Beijing.",
+        dialogueSpeakerText = "这里房屋很新。",
+        dialogueSpeakerPinyin = "Zhèlǐ fángwū hěn xīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("北京。:Běijīng.", "居住:jūzhù", "在:zài", "我:Wǒ"),
+        correctAnswer = "我,居住,在,北京。",
+        audioToSpeak = "我居住在北京。"
+    ),
+    Exercise(
+        id = "u116_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里房屋很新。",
+        targetPinyin = "Zhèlǐ fángwū hěn xīn.",
+        targetTranslation = "Rumah-rumah di sini sangat baru.",
+        sentenceWithBlank = "____ 房屋 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "新。:xīn.", "房屋:fángwū", "很:hěn"),
+        correctAnswer = "这里,新。",
+        audioToSpeak = "这里房屋很新。"
+    ),
+    Exercise(
+        id = "u116_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我居住在北京。",
+        targetPinyin = "Wǒ jūzhù zài Běijīng.",
+        targetTranslation = "Saya tinggal di Beijing.",
+        sentenceWithBlank = "____ 居住 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "北京。:Běijīng.", "居住:jūzhù", "在:zài"),
+        correctAnswer = "我,北京。",
+        audioToSpeak = "我居住在北京。"
+    ),
+    Exercise(
         id = "u116_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

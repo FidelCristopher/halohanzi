@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u130_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这杯茶太浓。",
+        targetPinyin = "Zhèbēi chá tài nóng.",
+        targetTranslation = "Teh segelas ini terlalu pekat.",
+        dialogueSpeakerText = "我们享受周末时光。",
+        dialogueSpeakerPinyin = "Wǒmen xiǎngshòu zhōumò shíguāng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("茶:chá", "这杯:Zhèbēi", "太:tài", "浓。:nóng."),
+        correctAnswer = "这杯,茶,太,浓。",
+        audioToSpeak = "这杯茶太浓。"
+    ),
+    Exercise(
+        id = "u130_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们享受周末时光。",
+        targetPinyin = "Wǒmen xiǎngshòu zhōumò shíguāng.",
+        targetTranslation = "Kami menikmati waktu akhir pekan.",
+        dialogueSpeakerText = "这杯茶太浓。",
+        dialogueSpeakerPinyin = "Zhèbēi chá tài nóng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("周末:zhōumò", "我们:Wǒmen", "享受:xiǎngshòu", "时光。:shíguāng."),
+        correctAnswer = "我们,享受,周末,时光。",
+        audioToSpeak = "我们享受周末时光。"
+    ),
+    Exercise(
+        id = "u130_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这杯茶太浓。",
+        targetPinyin = "Zhèbēi chá tài nóng.",
+        targetTranslation = "Teh segelas ini terlalu pekat.",
+        sentenceWithBlank = "____ 茶 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这杯:Zhèbēi", "浓。:nóng.", "茶:chá", "太:tài"),
+        correctAnswer = "这杯,浓。",
+        audioToSpeak = "这杯茶太浓。"
+    ),
+    Exercise(
+        id = "u130_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们享受周末时光。",
+        targetPinyin = "Wǒmen xiǎngshòu zhōumò shíguāng.",
+        targetTranslation = "Kami menikmati waktu akhir pekan.",
+        sentenceWithBlank = "____ 享受 周末 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "时光。:shíguāng.", "周末:zhōumò", "享受:xiǎngshòu"),
+        correctAnswer = "我们,时光。",
+        audioToSpeak = "我们享受周末时光。"
+    ),
+    Exercise(
         id = "u130_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

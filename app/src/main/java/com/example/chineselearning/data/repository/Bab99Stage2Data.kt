@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u99_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面出现了问题。",
+        targetPinyin = "Qiánmiàn chūxiàn le wèntí.",
+        targetTranslation = "Di depan muncul sebuah masalah.",
+        dialogueSpeakerText = "请继续说吧。",
+        dialogueSpeakerPinyin = "Qǐng jìxù shuō ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前面:Qiánmiàn", "问题。:wèntí.", "了:le", "出现:chūxiàn"),
+        correctAnswer = "前面,出现,了,问题。",
+        audioToSpeak = "前面出现了问题。"
+    ),
+    Exercise(
+        id = "u99_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请继续说吧。",
+        targetPinyin = "Qǐng jìxù shuō ba.",
+        targetTranslation = "Silakan lanjutkan bicaranya.",
+        dialogueSpeakerText = "前面出现了问题。",
+        dialogueSpeakerPinyin = "Qiánmiàn chūxiàn le wèntí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吧。:ba.", "说:shuō", "继续:jìxù", "请:Qǐng"),
+        correctAnswer = "请,继续,说,吧。",
+        audioToSpeak = "请继续说吧。"
+    ),
+    Exercise(
+        id = "u99_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面出现了问题。",
+        targetPinyin = "Qiánmiàn chūxiàn le wèntí.",
+        targetTranslation = "Di depan muncul sebuah masalah.",
+        sentenceWithBlank = "____ 出现 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "问题。:wèntí.", "了:le", "出现:chūxiàn"),
+        correctAnswer = "前面,问题。",
+        audioToSpeak = "前面出现了问题。"
+    ),
+    Exercise(
+        id = "u99_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请继续说吧。",
+        targetPinyin = "Qǐng jìxù shuō ba.",
+        targetTranslation = "Silakan lanjutkan bicaranya.",
+        sentenceWithBlank = "____ 继续 说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "吧。:ba.", "说:shuō", "继续:jìxù"),
+        correctAnswer = "请,吧。",
+        audioToSpeak = "请继续说吧。"
+    ),
+    Exercise(
         id = "u99_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

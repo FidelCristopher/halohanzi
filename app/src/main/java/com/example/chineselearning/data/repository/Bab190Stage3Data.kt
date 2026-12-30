@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u190_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他对朋友一向非常大方",
+        targetPinyin = "Tā duì péngyou yíxiàng fēicháng dàfang",
+        targetTranslation = "Dia terhadap teman selalu sangat dermawan.",
+        dialogueSpeakerText = "弟弟非常崇拜那位科学家",
+        dialogueSpeakerPinyin = "Dìdi fēicháng chóngbài nà wèi kēxuéjiā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对:duì", "朋友:péngyou", "非常:fēicháng", "他:Tā", "一向:yíxiàng", "大方:dàfang"),
+        correctAnswer = "他,对,朋友,一向,非常,大方",
+        audioToSpeak = "他对朋友一向非常大方"
+    ),
+    Exercise(
+        id = "u190_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟非常崇拜那位科学家",
+        targetPinyin = "Dìdi fēicháng chóngbài nà wèi kēxuéjiā",
+        targetTranslation = "Adik laki-laki sangat mengidolakan ilmuwan itu.",
+        dialogueSpeakerText = "他对朋友一向非常大方",
+        dialogueSpeakerPinyin = "Tā duì péngyou yíxiàng fēicháng dàfang",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("位:wèi", "崇拜:chóngbài", "那:nà", "科学家:kēxuéjiā", "弟弟:Dìdi", "非常:fēicháng"),
+        correctAnswer = "弟弟,非常,崇拜,那,位,科学家",
+        audioToSpeak = "弟弟非常崇拜那位科学家"
+    ),
+    Exercise(
+        id = "u190_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他对朋友一向非常大方",
+        targetPinyin = "Tā duì péngyou yíxiàng fēicháng dàfang",
+        targetTranslation = "Dia terhadap teman selalu sangat dermawan.",
+        sentenceWithBlank = "____ 对 朋友 一向 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "大方:dàfang", "对:duì", "朋友:péngyou"),
+        correctAnswer = "他,大方",
+        audioToSpeak = "他对朋友一向非常大方"
+    ),
+    Exercise(
+        id = "u190_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟非常崇拜那位科学家",
+        targetPinyin = "Dìdi fēicháng chóngbài nà wèi kēxuéjiā",
+        targetTranslation = "Adik laki-laki sangat mengidolakan ilmuwan itu.",
+        sentenceWithBlank = "____ 非常 崇拜 那 位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "科学家:kēxuéjiā", "位:wèi", "崇拜:chóngbài"),
+        correctAnswer = "弟弟,科学家",
+        audioToSpeak = "弟弟非常崇拜那位科学家"
+    ),
+    Exercise(
         id = "u190_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

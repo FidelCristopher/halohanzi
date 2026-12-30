@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u21_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起进去看看",
+        targetPinyin = "Wǒmen yìqǐ jìnqù kànkan",
+        targetTranslation = "Yuk kita masuk ke sana melihat-lihat.",
+        dialogueSpeakerText = "太阳从东边出来",
+        dialogueSpeakerPinyin = "Tàiyáng cóng dōngbiān chū lái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看看:kànkan", "我们:Wǒmen", "进去:jìnqù", "一起:yìqǐ"),
+        correctAnswer = "我们,一起,进去,看看",
+        audioToSpeak = "我们一起进去看看。"
+    ),
+    Exercise(
+        id = "u21_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太阳从东边出来",
+        targetPinyin = "Tàiyáng cóng dōngbiān chū lái",
+        targetTranslation = "Matahari terbit dari sebelah timur.",
+        dialogueSpeakerText = "我们一起进去看看",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ jìnqù kànkan",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("太阳:Tàiyáng", "东边:dōngbiān", "出:chū", "从:cóng", "来:lái"),
+        correctAnswer = "太阳,从,东边,出,来",
+        audioToSpeak = "太阳从东边出来。"
+    ),
+    Exercise(
+        id = "u21_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起进去看看",
+        targetPinyin = "Wǒmen yìqǐ jìnqù kànkan",
+        targetTranslation = "Yuk kita masuk ke sana melihat-lihat.",
+        sentenceWithBlank = "____ 一起 进去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "看看:kànkan", "进去:jìnqù", "一起:yìqǐ"),
+        correctAnswer = "我们,看看",
+        audioToSpeak = "我们一起进去看看。"
+    ),
+    Exercise(
+        id = "u21_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太阳从东边出来",
+        targetPinyin = "Tàiyáng cóng dōngbiān chū lái",
+        targetTranslation = "Matahari terbit dari sebelah timur.",
+        sentenceWithBlank = "____ 从 东边 出 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太阳:Tàiyáng", "来:lái", "东边:dōngbiān", "出:chū"),
+        correctAnswer = "太阳,来",
+        audioToSpeak = "太阳从东边出来。"
+    ),
+    Exercise(
         id = "u21_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

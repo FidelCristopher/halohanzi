@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u161_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个人都要交税。",
+        targetPinyin = "Měigè réndōu yào jiāo shuì.",
+        targetTranslation = "Setiap orang harus membayar pajak.",
+        dialogueSpeakerText = "这样做对你有利。",
+        dialogueSpeakerPinyin = "Zhèyàng zuò duì nǐ yǒulì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("交:jiāo", "税。:shuì.", "人都:réndōu", "每个:Měigè", "要:yào"),
+        correctAnswer = "每个,人都,要,交,税。",
+        audioToSpeak = "每个人都要交税。"
+    ),
+    Exercise(
+        id = "u161_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这样做对你有利。",
+        targetPinyin = "Zhèyàng zuò duì nǐ yǒulì.",
+        targetTranslation = "Melakukan ini menguntungkan bagimu.",
+        dialogueSpeakerText = "每个人都要交税。",
+        dialogueSpeakerPinyin = "Měigè réndōu yào jiāo shuì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("对:duì", "有利。:yǒulì.", "做:zuò", "你:nǐ", "这样:Zhèyàng"),
+        correctAnswer = "这样,做,对,你,有利。",
+        audioToSpeak = "这样做对你有利。"
+    ),
+    Exercise(
+        id = "u161_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个人都要交税。",
+        targetPinyin = "Měigè réndōu yào jiāo shuì.",
+        targetTranslation = "Setiap orang harus membayar pajak.",
+        sentenceWithBlank = "____ 人都 要 交 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měigè", "税。:shuì.", "交:jiāo", "人都:réndōu"),
+        correctAnswer = "每个,税。",
+        audioToSpeak = "每个人都要交税。"
+    ),
+    Exercise(
+        id = "u161_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这样做对你有利。",
+        targetPinyin = "Zhèyàng zuò duì nǐ yǒulì.",
+        targetTranslation = "Melakukan ini menguntungkan bagimu.",
+        sentenceWithBlank = "____ 做 对 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这样:Zhèyàng", "有利。:yǒulì.", "对:duì", "做:zuò"),
+        correctAnswer = "这样,有利。",
+        audioToSpeak = "这样做对你有利。"
+    ),
+    Exercise(
         id = "u161_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

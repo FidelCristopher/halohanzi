@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u37_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太阳从西方落下",
+        targetPinyin = "Tàiyáng cóng xīfāng luòxià",
+        targetTranslation = "Matahari terbenam di arah barat.",
+        dialogueSpeakerText = "南方冬天比较暖和",
+        dialogueSpeakerPinyin = "Nánfāng dōngtiān bǐjiào nuǎnhuo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("西方:xīfāng", "从:cóng", "太阳:Tàiyáng", "落下:luòxià"),
+        correctAnswer = "太阳,从,西方,落下",
+        audioToSpeak = "太阳从西方落下。"
+    ),
+    Exercise(
+        id = "u37_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "南方冬天比较暖和",
+        targetPinyin = "Nánfāng dōngtiān bǐjiào nuǎnhuo",
+        targetTranslation = "Musim dingin di daerah selatan cukup hangat.",
+        dialogueSpeakerText = "太阳从西方落下",
+        dialogueSpeakerPinyin = "Tàiyáng cóng xīfāng luòxià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("暖和:nuǎnhuo", "冬天:dōngtiān", "南方:Nánfāng", "比较:bǐjiào"),
+        correctAnswer = "南方,冬天,比较,暖和",
+        audioToSpeak = "南方冬天比较暖和。"
+    ),
+    Exercise(
+        id = "u37_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太阳从西方落下",
+        targetPinyin = "Tàiyáng cóng xīfāng luòxià",
+        targetTranslation = "Matahari terbenam di arah barat.",
+        sentenceWithBlank = "____ 从 西方 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太阳:Tàiyáng", "落下:luòxià", "西方:xīfāng", "从:cóng"),
+        correctAnswer = "太阳,落下",
+        audioToSpeak = "太阳从西方落下。"
+    ),
+    Exercise(
+        id = "u37_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "南方冬天比较暖和",
+        targetPinyin = "Nánfāng dōngtiān bǐjiào nuǎnhuo",
+        targetTranslation = "Musim dingin di daerah selatan cukup hangat.",
+        sentenceWithBlank = "____ 冬天 比较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("南方:Nánfāng", "暖和:nuǎnhuo", "冬天:dōngtiān", "比较:bǐjiào"),
+        correctAnswer = "南方,暖和",
+        audioToSpeak = "南方冬天比较暖和。"
+    ),
+    Exercise(
         id = "u37_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

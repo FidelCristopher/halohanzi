@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u242_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "优美的音乐伴随我们度过愉快夜晚",
+        targetPinyin = "Yōuměide yīnyuè bànsuí wǒmen dùguò yúkuài yèwǎn",
+        targetTranslation = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan.",
+        dialogueSpeakerText = "每天坚持晨跑对身体很有益处",
+        dialogueSpeakerPinyin = "Měitiān jiānchí chénpǎo duì shēntǐ hěnyǒu yìchù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("度过:dùguò", "愉快:yúkuài", "伴随:bànsuí", "音乐:yīnyuè", "夜晚:yèwǎn", "我们:wǒmen", "优美的:Yōuměide"),
+        correctAnswer = "优美的,音乐,伴随,我们,度过,愉快,夜晚",
+        audioToSpeak = "优美的音乐伴随我们度过愉快夜晚。"
+    ),
+    Exercise(
+        id = "u242_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天坚持晨跑对身体很有益处",
+        targetPinyin = "Měitiān jiānchí chénpǎo duì shēntǐ hěnyǒu yìchù",
+        targetTranslation = "Rutin lari pagi setiap hari sangat bermanfaat bagi tubuh.",
+        dialogueSpeakerText = "优美的音乐伴随我们度过愉快夜晚",
+        dialogueSpeakerPinyin = "Yōuměide yīnyuè bànsuí wǒmen dùguò yúkuài yèwǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("益处:yìchù", "对:duì", "身体:shēntǐ", "晨跑:chénpǎo", "很有:hěnyǒu", "每天:Měitiān", "坚持:jiānchí"),
+        correctAnswer = "每天,坚持,晨跑,对,身体,很有,益处",
+        audioToSpeak = "每天坚持晨跑对身体很有益处。"
+    ),
+    Exercise(
+        id = "u242_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "优美的音乐伴随我们度过愉快夜晚",
+        targetPinyin = "Yōuměide yīnyuè bànsuí wǒmen dùguò yúkuài yèwǎn",
+        targetTranslation = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan.",
+        sentenceWithBlank = "____ 音乐 伴随 我们 度过 愉快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("优美的:Yōuměide", "夜晚:yèwǎn", "度过:dùguò", "愉快:yúkuài"),
+        correctAnswer = "优美的,夜晚",
+        audioToSpeak = "优美的音乐伴随我们度过愉快夜晚。"
+    ),
+    Exercise(
+        id = "u242_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天坚持晨跑对身体很有益处",
+        targetPinyin = "Měitiān jiānchí chénpǎo duì shēntǐ hěnyǒu yìchù",
+        targetTranslation = "Rutin lari pagi setiap hari sangat bermanfaat bagi tubuh.",
+        sentenceWithBlank = "____ 坚持 晨跑 对 身体 很有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "益处:yìchù", "对:duì", "身体:shēntǐ"),
+        correctAnswer = "每天,益处",
+        audioToSpeak = "每天坚持晨跑对身体很有益处。"
+    ),
+    Exercise(
         id = "u242_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u216_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们原本打算周六去爬山结果下雨了",
+        targetPinyin = "Wǒmen yuánběn dǎsuàn zhōuliù qù páshān jiéguǒ xiàyǔ le",
+        targetTranslation = "Kami semula berencana mendaki hari Sabtu ternyata hujan.",
+        dialogueSpeakerText = "原先这里只是一片空地现在成了公园",
+        dialogueSpeakerPinyin = "Yuánxiān zhèlǐ zhǐ shì yí piàn kòngdì xiànzài chéngle gōngyuán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("原本:yuánběn", "去:qù", "打算:dǎsuàn", "我们:Wǒmen", "爬山:páshān", "下雨:xiàyǔ", "周六:zhōuliù", "结果:jiéguǒ", "了:le"),
+        correctAnswer = "我们,原本,打算,周六,去,爬山,结果,下雨,了",
+        audioToSpeak = "我们原本打算周六去爬山结果下雨了"
+    ),
+    Exercise(
+        id = "u216_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "原先这里只是一片空地现在成了公园",
+        targetPinyin = "Yuánxiān zhèlǐ zhǐ shì yí piàn kòngdì xiànzài chéngle gōngyuán",
+        targetTranslation = "Dulunya tempat ini hanya tanah kosong sekarang jadi taman.",
+        dialogueSpeakerText = "我们原本打算周六去爬山结果下雨了",
+        dialogueSpeakerPinyin = "Wǒmen yuánběn dǎsuàn zhōuliù qù páshān jiéguǒ xiàyǔ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("成了:chéngle", "是:shì", "只:zhǐ", "公园:gōngyuán", "这里:zhèlǐ", "原先:Yuánxiān", "空地:kòngdì", "现在:xiànzài", "片:piàn", "一:yí"),
+        correctAnswer = "原先,这里,只,是,一,片,空地,现在,成了,公园",
+        audioToSpeak = "原先这里只是一片空地现在成了公园"
+    ),
+    Exercise(
+        id = "u216_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们原本打算周六去爬山结果下雨了",
+        targetPinyin = "Wǒmen yuánběn dǎsuàn zhōuliù qù páshān jiéguǒ xiàyǔ le",
+        targetTranslation = "Kami semula berencana mendaki hari Sabtu ternyata hujan.",
+        sentenceWithBlank = "____ 原本 打算 周六 去 爬山 结果 下雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "了:le", "原本:yuánběn", "去:qù"),
+        correctAnswer = "我们,了",
+        audioToSpeak = "我们原本打算周六去爬山结果下雨了"
+    ),
+    Exercise(
+        id = "u216_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "原先这里只是一片空地现在成了公园",
+        targetPinyin = "Yuánxiān zhèlǐ zhǐ shì yí piàn kòngdì xiànzài chéngle gōngyuán",
+        targetTranslation = "Dulunya tempat ini hanya tanah kosong sekarang jadi taman.",
+        sentenceWithBlank = "____ 这里 只 是 一 片 空地 现在 成了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("原先:Yuánxiān", "公园:gōngyuán", "成了:chéngle", "是:shì"),
+        correctAnswer = "原先,公园",
+        audioToSpeak = "原先这里只是一片空地现在成了公园"
+    ),
+    Exercise(
         id = "u216_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

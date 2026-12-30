@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab259Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u259_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我加入了公司的羽毛球俱乐部每周打球",
+        targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
+        targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+        dialogueSpeakerText = "冬天我最喜欢和朋友去滑冰场滑冰",
+        dialogueSpeakerPinyin = "Dōngtiān wǒzuì xǐhuan hé péngyou qù huábīngchǎng huábīng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("每周:měizhōu", "公司:gōngsī", "我:Wǒ", "俱乐部:jùlèbù", "加入了:jiārùle", "打球:dǎqiú", "的:de", "羽毛球:yǔmáoqiú"),
+        correctAnswer = "我,加入了,公司,的,羽毛球,俱乐部,每周,打球",
+        audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天我最喜欢和朋友去滑冰场滑冰",
+        targetPinyin = "Dōngtiān wǒzuì xǐhuan hé péngyou qù huábīngchǎng huábīng",
+        targetTranslation = "Musim dingin saya paling suka bermain seluncur es bersama teman.",
+        dialogueSpeakerText = "我加入了公司的羽毛球俱乐部每周打球",
+        dialogueSpeakerPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "朋友:péngyou", "滑冰场:huábīngchǎng", "我最:wǒzuì", "冬天:Dōngtiān", "滑冰:huábīng", "去:qù", "和:hé"),
+        correctAnswer = "冬天,我最,喜欢,和,朋友,去,滑冰场,滑冰",
+        audioToSpeak = "冬天我最喜欢和朋友去滑冰场滑冰。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我加入了公司的羽毛球俱乐部每周打球",
+        targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
+        targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
+        sentenceWithBlank = "____ 加入了 公司 的 羽毛球 俱乐部 每周 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "打球:dǎqiú", "每周:měizhōu", "公司:gōngsī"),
+        correctAnswer = "我,打球",
+        audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
+    ),
+    Exercise(
+        id = "u259_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天我最喜欢和朋友去滑冰场滑冰",
+        targetPinyin = "Dōngtiān wǒzuì xǐhuan hé péngyou qù huábīngchǎng huábīng",
+        targetTranslation = "Musim dingin saya paling suka bermain seluncur es bersama teman.",
+        sentenceWithBlank = "____ 我最 喜欢 和 朋友 去 滑冰场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "滑冰:huábīng", "喜欢:xǐhuan", "朋友:péngyou"),
+        correctAnswer = "冬天,滑冰",
+        audioToSpeak = "冬天我最喜欢和朋友去滑冰场滑冰。"
+    ),
+    Exercise(
         id = "u259_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

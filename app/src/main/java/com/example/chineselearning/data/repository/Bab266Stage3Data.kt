@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab266Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u266_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前期准备做得越充分后面越顺利",
+        targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
+        targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+        dialogueSpeakerText = "这家店比先前装修得更加温馨了",
+        dialogueSpeakerPinyin = "Zhèjiā diànbǐ xiānqián zhuāngxiū de gèngjiā wēnxīn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("做得:zuòde", "前期:Qiánqī", "越:yuè", "越:yuè", "后面:hòumiàn", "准备:zhǔnbèi", "顺利:shùnlì", "充分:chōngfèn"),
+        correctAnswer = "前期,准备,做得,越,充分,后面,越,顺利",
+        audioToSpeak = "前期准备做得越充分后面越顺利。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店比先前装修得更加温馨了",
+        targetPinyin = "Zhèjiā diànbǐ xiānqián zhuāngxiū de gèngjiā wēnxīn le",
+        targetTranslation = "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
+        dialogueSpeakerText = "前期准备做得越充分后面越顺利",
+        dialogueSpeakerPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("得:de", "更加:gèngjiā", "店比:diànbǐ", "了:le", "先前:xiānqián", "装修:zhuāngxiū", "温馨:wēnxīn", "这家:Zhèjiā"),
+        correctAnswer = "这家,店比,先前,装修,得,更加,温馨,了",
+        audioToSpeak = "这家店比先前装修得更加温馨了。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前期准备做得越充分后面越顺利",
+        targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
+        targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
+        sentenceWithBlank = "____ 准备 做得 越 充分 后面 越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前期:Qiánqī", "顺利:shùnlì", "做得:zuòde", "越:yuè"),
+        correctAnswer = "前期,顺利",
+        audioToSpeak = "前期准备做得越充分后面越顺利。"
+    ),
+    Exercise(
+        id = "u266_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店比先前装修得更加温馨了",
+        targetPinyin = "Zhèjiā diànbǐ xiānqián zhuāngxiū de gèngjiā wēnxīn le",
+        targetTranslation = "Toko ini direnovasi lebih nyaman dibanding sebelumnya.",
+        sentenceWithBlank = "____ 店比 先前 装修 得 更加 温馨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "了:le", "得:de", "更加:gèngjiā"),
+        correctAnswer = "这家,了",
+        audioToSpeak = "这家店比先前装修得更加温馨了。"
+    ),
+    Exercise(
         id = "u266_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

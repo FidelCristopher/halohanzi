@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u6_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她儿子很聪明",
+        targetPinyin = "Tā érzi hěn cōngming",
+        targetTranslation = "Putranya sangat pintar.",
+        dialogueSpeakerText = "王老师有个女儿",
+        dialogueSpeakerPinyin = "Wáng lǎoshī yǒu gè nǚ'ér",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "儿子:érzi", "她:Tā", "聪明:cōngming"),
+        correctAnswer = "她,儿子,很,聪明",
+        audioToSpeak = "她儿子很聪明。"
+    ),
+    Exercise(
+        id = "u6_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "王老师有个女儿",
+        targetPinyin = "Wáng lǎoshī yǒu gè nǚ'ér",
+        targetTranslation = "Guru Wang punya seorang putri.",
+        dialogueSpeakerText = "她儿子很聪明",
+        dialogueSpeakerPinyin = "Tā érzi hěn cōngming",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "个:gè", "老师:lǎoshī", "王:Wáng", "女儿:nǚ'ér"),
+        correctAnswer = "王,老师,有,个,女儿",
+        audioToSpeak = "王老师有个女儿。"
+    ),
+    Exercise(
+        id = "u6_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她儿子很聪明",
+        targetPinyin = "Tā érzi hěn cōngming",
+        targetTranslation = "Putranya sangat pintar.",
+        sentenceWithBlank = "____ 儿子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "聪明:cōngming", "很:hěn", "儿子:érzi"),
+        correctAnswer = "她,聪明",
+        audioToSpeak = "她儿子很聪明。"
+    ),
+    Exercise(
+        id = "u6_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "王老师有个女儿",
+        targetPinyin = "Wáng lǎoshī yǒu gè nǚ'ér",
+        targetTranslation = "Guru Wang punya seorang putri.",
+        sentenceWithBlank = "____ 老师 有 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("王:Wáng", "女儿:nǚ'ér", "有:yǒu", "个:gè"),
+        correctAnswer = "王,女儿",
+        audioToSpeak = "王老师有个女儿。"
+    ),
+    Exercise(
         id = "u6_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

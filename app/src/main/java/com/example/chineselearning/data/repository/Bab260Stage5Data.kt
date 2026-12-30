@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u260_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "考前多做历年真题能熟悉考试题型",
+        targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
+        targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+        dialogueSpeakerText = "移动支付已经逐渐取代了现金付款",
+        dialogueSpeakerPinyin = "Yídòng zhīfù yǐjīng zhújiàn qǔdài le xiànjīn fùkuǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("考前:Kǎoqián", "历年:lìnián", "题型:tíxíng", "熟悉:shúxī", "能:néng", "考试:kǎoshì", "真题:zhēntí", "多做:duōzuò"),
+        correctAnswer = "考前,多做,历年,真题,能,熟悉,考试,题型",
+        audioToSpeak = "考前多做历年真题能熟悉考试题型。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "移动支付已经逐渐取代了现金付款",
+        targetPinyin = "Yídòng zhīfù yǐjīng zhújiàn qǔdài le xiànjīn fùkuǎn",
+        targetTranslation = "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
+        dialogueSpeakerText = "考前多做历年真题能熟悉考试题型",
+        dialogueSpeakerPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("取代:qǔdài", "已经:yǐjīng", "逐渐:zhújiàn", "移动:Yídòng", "了:le", "支付:zhīfù", "付款:fùkuǎn", "现金:xiànjīn"),
+        correctAnswer = "移动,支付,已经,逐渐,取代,了,现金,付款",
+        audioToSpeak = "移动支付已经逐渐取代了现金付款。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "考前多做历年真题能熟悉考试题型",
+        targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
+        targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
+        sentenceWithBlank = "____ 多做 历年 真题 能 熟悉 考试 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("考前:Kǎoqián", "题型:tíxíng", "历年:lìnián", "熟悉:shúxī"),
+        correctAnswer = "考前,题型",
+        audioToSpeak = "考前多做历年真题能熟悉考试题型。"
+    ),
+    Exercise(
+        id = "u260_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "移动支付已经逐渐取代了现金付款",
+        targetPinyin = "Yídòng zhīfù yǐjīng zhújiàn qǔdài le xiànjīn fùkuǎn",
+        targetTranslation = "Pembayaran digital perlahan sudah menggantikan pembayaran tunai.",
+        sentenceWithBlank = "____ 支付 已经 逐渐 取代 了 现金 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("移动:Yídòng", "付款:fùkuǎn", "取代:qǔdài", "已经:yǐjīng"),
+        correctAnswer = "移动,付款",
+        audioToSpeak = "移动支付已经逐渐取代了现金付款。"
+    ),
+    Exercise(
         id = "u260_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u75_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "十减三等于七。",
+        targetPinyin = "Shí jiǎn sān děngyú qī.",
+        targetTranslation = "Sepuluh dikurangi tiga sama dengan tujuh.",
+        dialogueSpeakerText = "今天零下五度。",
+        dialogueSpeakerPinyin = "Jīntiān língxià wǔ dù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("十:Shí", "三:sān", "减:jiǎn", "等于:děngyú", "七。:qī."),
+        correctAnswer = "十,减,三,等于,七。",
+        audioToSpeak = "十减三等于七。"
+    ),
+    Exercise(
+        id = "u75_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天零下五度。",
+        targetPinyin = "Jīntiān língxià wǔ dù.",
+        targetTranslation = "Hari ini lima derajat di bawah nol.",
+        dialogueSpeakerText = "十减三等于七。",
+        dialogueSpeakerPinyin = "Shí jiǎn sān děngyú qī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "度。:dù.", "五:wǔ", "零下:língxià"),
+        correctAnswer = "今天,零下,五,度。",
+        audioToSpeak = "今天零下五度。"
+    ),
+    Exercise(
+        id = "u75_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "十减三等于七。",
+        targetPinyin = "Shí jiǎn sān děngyú qī.",
+        targetTranslation = "Sepuluh dikurangi tiga sama dengan tujuh.",
+        sentenceWithBlank = "____ 减 三 等于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("十:Shí", "七。:qī.", "三:sān", "减:jiǎn"),
+        correctAnswer = "十,七。",
+        audioToSpeak = "十减三等于七。"
+    ),
+    Exercise(
+        id = "u75_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天零下五度。",
+        targetPinyin = "Jīntiān língxià wǔ dù.",
+        targetTranslation = "Hari ini lima derajat di bawah nol.",
+        sentenceWithBlank = "____ 零下 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "度。:dù.", "五:wǔ", "零下:língxià"),
+        correctAnswer = "今天,度。",
+        audioToSpeak = "今天零下五度。"
+    ),
+    Exercise(
         id = "u75_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u269_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这两栋教学楼通过空中走廊彼此相连",
+        targetPinyin = "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián",
+        targetTranslation = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.",
+        dialogueSpeakerText = "我和妹妹年龄相差三岁感情非常好",
+        dialogueSpeakerPinyin = "Wǒhé mèimei niánlíng xiāngchà sānsuì gǎnqíng fēicháng hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "教学楼:jiàoxuélóu", "彼此:bǐcǐ", "空中:kōngzhōng", "通过:tōngguò", "相连:xiānglián", "走廊:zǒuláng", "两栋:liǎngdòng"),
+        correctAnswer = "这,两栋,教学楼,通过,空中,走廊,彼此,相连",
+        audioToSpeak = "这两栋教学楼通过空中走廊彼此相连。"
+    ),
+    Exercise(
+        id = "u269_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我和妹妹年龄相差三岁感情非常好",
+        targetPinyin = "Wǒhé mèimei niánlíng xiāngchà sānsuì gǎnqíng fēicháng hǎo",
+        targetTranslation = "Usia saya dan adik berselisih tiga tahun, hubungan kami sangat akrab.",
+        dialogueSpeakerText = "这两栋教学楼通过空中走廊彼此相连",
+        dialogueSpeakerPinyin = "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "我和:Wǒhé", "妹妹:mèimei", "相差:xiāngchà", "三岁:sānsuì", "非常:fēicháng", "感情:gǎnqíng", "年龄:niánlíng"),
+        correctAnswer = "我和,妹妹,年龄,相差,三岁,感情,非常,好",
+        audioToSpeak = "我和妹妹年龄相差三岁感情非常好。"
+    ),
+    Exercise(
+        id = "u269_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这两栋教学楼通过空中走廊彼此相连",
+        targetPinyin = "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián",
+        targetTranslation = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.",
+        sentenceWithBlank = "____ 两栋 教学楼 通过 空中 走廊 彼此 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "相连:xiānglián", "教学楼:jiàoxuélóu", "彼此:bǐcǐ"),
+        correctAnswer = "这,相连",
+        audioToSpeak = "这两栋教学楼通过空中走廊彼此相连。"
+    ),
+    Exercise(
+        id = "u269_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我和妹妹年龄相差三岁感情非常好",
+        targetPinyin = "Wǒhé mèimei niánlíng xiāngchà sānsuì gǎnqíng fēicháng hǎo",
+        targetTranslation = "Usia saya dan adik berselisih tiga tahun, hubungan kami sangat akrab.",
+        sentenceWithBlank = "____ 妹妹 年龄 相差 三岁 感情 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我和:Wǒhé", "好:hǎo", "妹妹:mèimei", "相差:xiāngchà"),
+        correctAnswer = "我和,好",
+        audioToSpeak = "我和妹妹年龄相差三岁感情非常好。"
+    ),
+    Exercise(
         id = "u269_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

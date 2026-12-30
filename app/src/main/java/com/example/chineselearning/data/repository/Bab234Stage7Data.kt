@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u234_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "切菜时小心别割伤手指",
+        targetPinyin = "Qiēcài shí xiǎoxīn bié gē shāng shǒuzhǐ",
+        targetTranslation = "Saat memotong sayur, hati-hati jangan sampai jari teriris.",
+        dialogueSpeakerText = "房间里有一扇朝南的大窗户",
+        dialogueSpeakerPinyin = "Fángjiānlǐ yǒu yíshàn cháonán de dà chuānghu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "切菜:Qiēcài", "割:gē", "伤:shāng", "别:bié", "小心:xiǎoxīn", "手指:shǒuzhǐ"),
+        correctAnswer = "切菜,时,小心,别,割,伤,手指",
+        audioToSpeak = "切菜时小心别割伤手指。"
+    ),
+    Exercise(
+        id = "u234_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间里有一扇朝南的大窗户",
+        targetPinyin = "Fángjiānlǐ yǒu yíshàn cháonán de dà chuānghu",
+        targetTranslation = "Di dalam kamar ada sebuah jendela besar yang menghadap ke selatan.",
+        dialogueSpeakerText = "切菜时小心别割伤手指",
+        dialogueSpeakerPinyin = "Qiēcài shí xiǎoxīn bié gē shāng shǒuzhǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("房间里:Fángjiānlǐ", "朝南:cháonán", "一扇:yíshàn", "的:de", "窗户:chuānghu", "有:yǒu", "大:dà"),
+        correctAnswer = "房间里,有,一扇,朝南,的,大,窗户",
+        audioToSpeak = "房间里有一扇朝南的大窗户。"
+    ),
+    Exercise(
+        id = "u234_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "切菜时小心别割伤手指",
+        targetPinyin = "Qiēcài shí xiǎoxīn bié gē shāng shǒuzhǐ",
+        targetTranslation = "Saat memotong sayur, hati-hati jangan sampai jari teriris.",
+        sentenceWithBlank = "____ 时 小心 别 割 伤 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("切菜:Qiēcài", "手指:shǒuzhǐ", "时:shí", "割:gē"),
+        correctAnswer = "切菜,手指",
+        audioToSpeak = "切菜时小心别割伤手指。"
+    ),
+    Exercise(
+        id = "u234_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间里有一扇朝南的大窗户",
+        targetPinyin = "Fángjiānlǐ yǒu yíshàn cháonán de dà chuānghu",
+        targetTranslation = "Di dalam kamar ada sebuah jendela besar yang menghadap ke selatan.",
+        sentenceWithBlank = "____ 有 一扇 朝南 的 大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间里:Fángjiānlǐ", "窗户:chuānghu", "朝南:cháonán", "一扇:yíshàn"),
+        correctAnswer = "房间里,窗户",
+        audioToSpeak = "房间里有一扇朝南的大窗户。"
+    ),
+    Exercise(
         id = "u234_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

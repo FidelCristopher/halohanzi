@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u250_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "洪水来临时救援部队第一时间赶到",
+        targetPinyin = "Hóngshuǐ láilín shí jiùyuán bùduì dìyīshíjiān gǎndào",
+        targetTranslation = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali.",
+        dialogueSpeakerText = "这支纪律严明的军队守护着边境安全",
+        dialogueSpeakerPinyin = "Zhèzhī jìlǜ yánmíngde jūnduì shǒuhù zhe biānjìng ānquán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("第一时间:dìyīshíjiān", "来临:láilín", "救援:jiùyuán", "部队:bùduì", "赶到:gǎndào", "时:shí", "洪水:Hóngshuǐ"),
+        correctAnswer = "洪水,来临,时,救援,部队,第一时间,赶到",
+        audioToSpeak = "洪水来临时救援部队第一时间赶到。"
+    ),
+    Exercise(
+        id = "u250_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这支纪律严明的军队守护着边境安全",
+        targetPinyin = "Zhèzhī jìlǜ yánmíngde jūnduì shǒuhù zhe biānjìng ānquán",
+        targetTranslation = "Tentara yang berdisiplin tinggi ini menjaga keamanan perbatasan.",
+        dialogueSpeakerText = "洪水来临时救援部队第一时间赶到",
+        dialogueSpeakerPinyin = "Hóngshuǐ láilín shí jiùyuán bùduì dìyīshíjiān gǎndào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("安全:ānquán", "军队:jūnduì", "这支:Zhèzhī", "边境:biānjìng", "守护:shǒuhù", "纪律:jìlǜ", "严明的:yánmíngde", "着:zhe"),
+        correctAnswer = "这支,纪律,严明的,军队,守护,着,边境,安全",
+        audioToSpeak = "这支纪律严明的军队守护着边境安全。"
+    ),
+    Exercise(
+        id = "u250_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "洪水来临时救援部队第一时间赶到",
+        targetPinyin = "Hóngshuǐ láilín shí jiùyuán bùduì dìyīshíjiān gǎndào",
+        targetTranslation = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali.",
+        sentenceWithBlank = "____ 来临 时 救援 部队 第一时间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("洪水:Hóngshuǐ", "赶到:gǎndào", "第一时间:dìyīshíjiān", "来临:láilín"),
+        correctAnswer = "洪水,赶到",
+        audioToSpeak = "洪水来临时救援部队第一时间赶到。"
+    ),
+    Exercise(
+        id = "u250_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这支纪律严明的军队守护着边境安全",
+        targetPinyin = "Zhèzhī jìlǜ yánmíngde jūnduì shǒuhù zhe biānjìng ānquán",
+        targetTranslation = "Tentara yang berdisiplin tinggi ini menjaga keamanan perbatasan.",
+        sentenceWithBlank = "____ 纪律 严明的 军队 守护 着 边境 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这支:Zhèzhī", "安全:ānquán", "军队:jūnduì", "边境:biānjìng"),
+        correctAnswer = "这支,安全",
+        audioToSpeak = "这支纪律严明的军队守护着边境安全。"
+    ),
+    Exercise(
         id = "u250_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

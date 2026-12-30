@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u19_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道肉很香",
+        targetPinyin = "Zhè dào ròu hěn xiāng",
+        targetTranslation = "Hidangan daging ini sangat harum.",
+        dialogueSpeakerText = "清蒸鱼非常鲜嫩",
+        dialogueSpeakerPinyin = "Qīngzhēng yú fēicháng xiānnèn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("香:xiāng", "肉:ròu", "道:dào", "这:Zhè", "很:hěn"),
+        correctAnswer = "这,道,肉,很,香",
+        audioToSpeak = "这道肉很香。"
+    ),
+    Exercise(
+        id = "u19_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清蒸鱼非常鲜嫩",
+        targetPinyin = "Qīngzhēng yú fēicháng xiānnèn",
+        targetTranslation = "Ikan kukus sangat segar dan lembut.",
+        dialogueSpeakerText = "这道肉很香",
+        dialogueSpeakerPinyin = "Zhè dào ròu hěn xiāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "鲜嫩:xiānnèn", "清蒸:Qīngzhēng", "鱼:yú"),
+        correctAnswer = "清蒸,鱼,非常,鲜嫩",
+        audioToSpeak = "清蒸鱼非常鲜嫩。"
+    ),
+    Exercise(
+        id = "u19_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道肉很香",
+        targetPinyin = "Zhè dào ròu hěn xiāng",
+        targetTranslation = "Hidangan daging ini sangat harum.",
+        sentenceWithBlank = "____ 道 肉 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "香:xiāng", "肉:ròu", "道:dào"),
+        correctAnswer = "这,香",
+        audioToSpeak = "这道肉很香。"
+    ),
+    Exercise(
+        id = "u19_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清蒸鱼非常鲜嫩",
+        targetPinyin = "Qīngzhēng yú fēicháng xiānnèn",
+        targetTranslation = "Ikan kukus sangat segar dan lembut.",
+        sentenceWithBlank = "____ 鱼 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清蒸:Qīngzhēng", "鲜嫩:xiānnèn", "非常:fēicháng", "鱼:yú"),
+        correctAnswer = "清蒸,鲜嫩",
+        audioToSpeak = "清蒸鱼非常鲜嫩。"
+    ),
+    Exercise(
         id = "u19_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

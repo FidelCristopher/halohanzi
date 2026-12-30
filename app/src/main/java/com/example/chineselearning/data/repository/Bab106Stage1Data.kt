@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u106_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哎，你看！",
+        targetPinyin = "Āi, nǐ kàn!",
+        targetTranslation = "Hei, coba lihat!",
+        dialogueSpeakerText = "哎呀，下雨了！",
+        dialogueSpeakerPinyin = "Āiyā, xià yǔ le!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看！:kàn!", "你:nǐ", "哎，:Āi,"),
+        correctAnswer = "哎，,你,看！",
+        audioToSpeak = "哎，你看！"
+    ),
+    Exercise(
+        id = "u106_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哎呀，下雨了！",
+        targetPinyin = "Āiyā, xià yǔ le!",
+        targetTranslation = "Ya ampun, hujan turun!",
+        dialogueSpeakerText = "哎，你看！",
+        dialogueSpeakerPinyin = "Āi, nǐ kàn!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了！:le!", "下:xià", "哎呀，:Āiyā,", "雨:yǔ"),
+        correctAnswer = "哎呀，,下,雨,了！",
+        audioToSpeak = "哎呀，下雨了！"
+    ),
+    Exercise(
+        id = "u106_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哎，你看！",
+        targetPinyin = "Āi, nǐ kàn!",
+        targetTranslation = "Hei, coba lihat!",
+        sentenceWithBlank = "____ 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哎，:Āi,", "看！:kàn!", "你:nǐ", "了！:le!"),
+        correctAnswer = "哎，,看！",
+        audioToSpeak = "哎，你看！"
+    ),
+    Exercise(
+        id = "u106_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哎呀，下雨了！",
+        targetPinyin = "Āiyā, xià yǔ le!",
+        targetTranslation = "Ya ampun, hujan turun!",
+        sentenceWithBlank = "____ 下 雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哎呀，:Āiyā,", "了！:le!", "下:xià", "雨:yǔ"),
+        correctAnswer = "哎呀，,了！",
+        audioToSpeak = "哎呀，下雨了！"
+    ),
+    Exercise(
         id = "u106_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

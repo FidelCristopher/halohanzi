@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u143_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开车千万别超速。",
+        targetPinyin = "Kāichē qiānwàn bié chāosù.",
+        targetTranslation = "Mengemudi jangan pernah mengebut.",
+        dialogueSpeakerText = "教育的地位很高。",
+        dialogueSpeakerPinyin = "Jiàoyù de dìwèi hěn gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开车:Kāichē", "超速。:chāosù.", "别:bié", "千万:qiānwàn"),
+        correctAnswer = "开车,千万,别,超速。",
+        audioToSpeak = "开车千万别超速。"
+    ),
+    Exercise(
+        id = "u143_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教育的地位很高。",
+        targetPinyin = "Jiàoyù de dìwèi hěn gāo.",
+        targetTranslation = "Kedudukan pendidikan sangat tinggi.",
+        dialogueSpeakerText = "开车千万别超速。",
+        dialogueSpeakerPinyin = "Kāichē qiānwàn bié chāosù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("教育:Jiàoyù", "的:de", "很:hěn", "高。:gāo.", "地位:dìwèi"),
+        correctAnswer = "教育,的,地位,很,高。",
+        audioToSpeak = "教育的地位很高。"
+    ),
+    Exercise(
+        id = "u143_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开车千万别超速。",
+        targetPinyin = "Kāichē qiānwàn bié chāosù.",
+        targetTranslation = "Mengemudi jangan pernah mengebut.",
+        sentenceWithBlank = "____ 千万 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开车:Kāichē", "超速。:chāosù.", "别:bié", "千万:qiānwàn"),
+        correctAnswer = "开车,超速。",
+        audioToSpeak = "开车千万别超速。"
+    ),
+    Exercise(
+        id = "u143_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教育的地位很高。",
+        targetPinyin = "Jiàoyù de dìwèi hěn gāo.",
+        targetTranslation = "Kedudukan pendidikan sangat tinggi.",
+        sentenceWithBlank = "____ 的 地位 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教育:Jiàoyù", "高。:gāo.", "的:de", "很:hěn"),
+        correctAnswer = "教育,高。",
+        audioToSpeak = "教育的地位很高。"
+    ),
+    Exercise(
         id = "u143_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

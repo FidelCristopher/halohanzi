@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u49_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚起风了很凉快",
+        targetPinyin = "Bàngwǎn qǐfēng le hěn liángkuai",
+        targetTranslation = "Sore hari angin bertiup terasa sangat sejuk.",
+        dialogueSpeakerText = "外面刮大风了关窗吧",
+        dialogueSpeakerPinyin = "Wàimiàn guādà fēngle guānchuāng ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "很:hěn", "凉快:liángkuai", "傍晚:Bàngwǎn", "起风:qǐfēng"),
+        correctAnswer = "傍晚,起风,了,很,凉快",
+        audioToSpeak = "傍晚起风了很凉快。"
+    ),
+    Exercise(
+        id = "u49_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面刮大风了关窗吧",
+        targetPinyin = "Wàimiàn guādà fēngle guānchuāng ba",
+        targetTranslation = "Di luar angin bertiup kencang, tutup jendela yuk.",
+        dialogueSpeakerText = "傍晚起风了很凉快",
+        dialogueSpeakerPinyin = "Bàngwǎn qǐfēng le hěn liángkuai",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("关窗:guānchuāng", "外面:Wàimiàn", "刮大:guādà", "风了:fēngle", "吧:ba"),
+        correctAnswer = "外面,刮大,风了,关窗,吧",
+        audioToSpeak = "外面刮大风了关窗吧。"
+    ),
+    Exercise(
+        id = "u49_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚起风了很凉快",
+        targetPinyin = "Bàngwǎn qǐfēng le hěn liángkuai",
+        targetTranslation = "Sore hari angin bertiup terasa sangat sejuk.",
+        sentenceWithBlank = "____ 起风 了 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "凉快:liángkuai", "了:le", "很:hěn"),
+        correctAnswer = "傍晚,凉快",
+        audioToSpeak = "傍晚起风了很凉快。"
+    ),
+    Exercise(
+        id = "u49_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面刮大风了关窗吧",
+        targetPinyin = "Wàimiàn guādà fēngle guānchuāng ba",
+        targetTranslation = "Di luar angin bertiup kencang, tutup jendela yuk.",
+        sentenceWithBlank = "____ 刮大 风了 关窗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "吧:ba", "关窗:guānchuāng", "刮大:guādà"),
+        correctAnswer = "外面,吧",
+        audioToSpeak = "外面刮大风了关窗吧。"
+    ),
+    Exercise(
         id = "u49_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

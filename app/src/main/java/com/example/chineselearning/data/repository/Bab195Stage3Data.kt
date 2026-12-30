@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u195_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道数学题我终于解出来了",
+        targetPinyin = "Zhè dào shùxué tí wǒ zhōngyú jiě chūlái le",
+        targetTranslation = "Soal matematika ini akhirnya berhasil kupecahkan.",
+        dialogueSpeakerText = "客服耐心解答了顾客的问题",
+        dialogueSpeakerPinyin = "Kèfú nàixīn jiědá le gùkè de wèntí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("数学:shùxué", "终于:zhōngyú", "我:wǒ", "出来:chūlái", "道:dào", "解:jiě", "这:Zhè", "题:tí", "了:le"),
+        correctAnswer = "这,道,数学,题,我,终于,解,出来,了",
+        audioToSpeak = "这道数学题我终于解出来了"
+    ),
+    Exercise(
+        id = "u195_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "客服耐心解答了顾客的问题",
+        targetPinyin = "Kèfú nàixīn jiědá le gùkè de wèntí",
+        targetTranslation = "Layanan pelanggan dengan sabar menjawab pertanyaan pembeli.",
+        dialogueSpeakerText = "这道数学题我终于解出来了",
+        dialogueSpeakerPinyin = "Zhè dào shùxué tí wǒ zhōngyú jiě chūlái le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("客服:Kèfú", "耐心:nàixīn", "顾客:gùkè", "的:de", "了:le", "解答:jiědá", "问题:wèntí"),
+        correctAnswer = "客服,耐心,解答,了,顾客,的,问题",
+        audioToSpeak = "客服耐心解答了顾客的问题"
+    ),
+    Exercise(
+        id = "u195_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道数学题我终于解出来了",
+        targetPinyin = "Zhè dào shùxué tí wǒ zhōngyú jiě chūlái le",
+        targetTranslation = "Soal matematika ini akhirnya berhasil kupecahkan.",
+        sentenceWithBlank = "____ 道 数学 题 我 终于 解 出来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "了:le", "数学:shùxué", "终于:zhōngyú"),
+        correctAnswer = "这,了",
+        audioToSpeak = "这道数学题我终于解出来了"
+    ),
+    Exercise(
+        id = "u195_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "客服耐心解答了顾客的问题",
+        targetPinyin = "Kèfú nàixīn jiědá le gùkè de wèntí",
+        targetTranslation = "Layanan pelanggan dengan sabar menjawab pertanyaan pembeli.",
+        sentenceWithBlank = "____ 耐心 解答 了 顾客 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("客服:Kèfú", "问题:wèntí", "耐心:nàixīn", "顾客:gùkè"),
+        correctAnswer = "客服,问题",
+        audioToSpeak = "客服耐心解答了顾客的问题"
+    ),
+    Exercise(
         id = "u195_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

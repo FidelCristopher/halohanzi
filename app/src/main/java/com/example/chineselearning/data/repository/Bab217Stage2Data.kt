@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u217_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "刚才那声响雷吓了小猫一跳",
+        targetPinyin = "Gāngcái nà shēng xiǎng léi xià le xiǎomāo yí tiào",
+        targetTranslation = "Suara guntur keras barusan mengejutkan anak kucing.",
+        dialogueSpeakerText = "无论遇到多大风雨我们都一起面对",
+        dialogueSpeakerPinyin = "Wúlùn yùdào duō dà fēngyǔ wǒmen dōu yìqǐ miànduì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("声:shēng", "那:nà", "了:le", "吓:xià", "刚才:Gāngcái", "一:yí", "响:xiǎng", "雷:léi", "小猫:xiǎomāo", "跳:tiào"),
+        correctAnswer = "刚才,那,声,响,雷,吓,了,小猫,一,跳",
+        audioToSpeak = "刚才那声响雷吓了小猫一跳"
+    ),
+    Exercise(
+        id = "u217_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "无论遇到多大风雨我们都一起面对",
+        targetPinyin = "Wúlùn yùdào duō dà fēngyǔ wǒmen dōu yìqǐ miànduì",
+        targetTranslation = "Sebesar apa pun cobaan kita hadapi bersama.",
+        dialogueSpeakerText = "刚才那声响雷吓了小猫一跳",
+        dialogueSpeakerPinyin = "Gāngcái nà shēng xiǎng léi xià le xiǎomāo yí tiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "面对:miànduì", "大:dà", "无论:Wúlùn", "一起:yìqǐ", "我们:wǒmen", "多:duō", "风雨:fēngyǔ", "遇到:yùdào"),
+        correctAnswer = "无论,遇到,多,大,风雨,我们,都,一起,面对",
+        audioToSpeak = "无论遇到多大风雨我们都一起面对"
+    ),
+    Exercise(
+        id = "u217_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "刚才那声响雷吓了小猫一跳",
+        targetPinyin = "Gāngcái nà shēng xiǎng léi xià le xiǎomāo yí tiào",
+        targetTranslation = "Suara guntur keras barusan mengejutkan anak kucing.",
+        sentenceWithBlank = "____ 那 声 响 雷 吓 了 小猫 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("刚才:Gāngcái", "跳:tiào", "声:shēng", "那:nà"),
+        correctAnswer = "刚才,跳",
+        audioToSpeak = "刚才那声响雷吓了小猫一跳"
+    ),
+    Exercise(
+        id = "u217_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "无论遇到多大风雨我们都一起面对",
+        targetPinyin = "Wúlùn yùdào duō dà fēngyǔ wǒmen dōu yìqǐ miànduì",
+        targetTranslation = "Sebesar apa pun cobaan kita hadapi bersama.",
+        sentenceWithBlank = "____ 遇到 多 大 风雨 我们 都 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("无论:Wúlùn", "面对:miànduì", "都:dōu", "大:dà"),
+        correctAnswer = "无论,面对",
+        audioToSpeak = "无论遇到多大风雨我们都一起面对"
+    ),
+    Exercise(
         id = "u217_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

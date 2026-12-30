@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u268_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保持良好睡眠对身体健康极为重要",
+        targetPinyin = "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào",
+        targetTranslation = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.",
+        dialogueSpeakerText = "遇到极端天气时尽量留在室内保证安全",
+        dialogueSpeakerPinyin = "Yùdào jíduān tiānqìshí jǐnliàng liúzài shìnèi bǎozhèng ānquán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("身体健康:shēntǐjiànkāng", "重要:zhòngyào", "保持:Bǎochí", "睡眠:shuìmián", "良好:liánghǎo", "极为:jíwéi", "对:duì"),
+        correctAnswer = "保持,良好,睡眠,对,身体健康,极为,重要",
+        audioToSpeak = "保持良好睡眠对身体健康极为重要。"
+    ),
+    Exercise(
+        id = "u268_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到极端天气时尽量留在室内保证安全",
+        targetPinyin = "Yùdào jíduān tiānqìshí jǐnliàng liúzài shìnèi bǎozhèng ānquán",
+        targetTranslation = "Saat cuaca ekstrem, usahakan tetap di dalam ruangan demi keamanan.",
+        dialogueSpeakerText = "保持良好睡眠对身体健康极为重要",
+        dialogueSpeakerPinyin = "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("留在:liúzài", "遇到:Yùdào", "安全:ānquán", "室内:shìnèi", "极端:jíduān", "保证:bǎozhèng", "天气时:tiānqìshí", "尽量:jǐnliàng"),
+        correctAnswer = "遇到,极端,天气时,尽量,留在,室内,保证,安全",
+        audioToSpeak = "遇到极端天气时尽量留在室内保证安全。"
+    ),
+    Exercise(
+        id = "u268_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保持良好睡眠对身体健康极为重要",
+        targetPinyin = "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào",
+        targetTranslation = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.",
+        sentenceWithBlank = "____ 良好 睡眠 对 身体健康 极为 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保持:Bǎochí", "重要:zhòngyào", "身体健康:shēntǐjiànkāng", "睡眠:shuìmián"),
+        correctAnswer = "保持,重要",
+        audioToSpeak = "保持良好睡眠对身体健康极为重要。"
+    ),
+    Exercise(
+        id = "u268_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到极端天气时尽量留在室内保证安全",
+        targetPinyin = "Yùdào jíduān tiānqìshí jǐnliàng liúzài shìnèi bǎozhèng ānquán",
+        targetTranslation = "Saat cuaca ekstrem, usahakan tetap di dalam ruangan demi keamanan.",
+        sentenceWithBlank = "____ 极端 天气时 尽量 留在 室内 保证 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "安全:ānquán", "留在:liúzài", "室内:shìnèi"),
+        correctAnswer = "遇到,安全",
+        audioToSpeak = "遇到极端天气时尽量留在室内保证安全。"
+    ),
+    Exercise(
         id = "u268_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

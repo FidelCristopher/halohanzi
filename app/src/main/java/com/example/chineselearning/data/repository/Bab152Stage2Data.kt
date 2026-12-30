@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u152_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢学物理。",
+        targetPinyin = "Wǒ xǐhuan xué wùlǐ.",
+        targetTranslation = "Saya suka belajar fisika.",
+        dialogueSpeakerText = "化学课很有趣。",
+        dialogueSpeakerPinyin = "Huàxué kè hěn yǒuqù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("物理。:wùlǐ.", "我:Wǒ", "喜欢:xǐhuan", "学:xué"),
+        correctAnswer = "我,喜欢,学,物理。",
+        audioToSpeak = "我喜欢学物理。"
+    ),
+    Exercise(
+        id = "u152_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "化学课很有趣。",
+        targetPinyin = "Huàxué kè hěn yǒuqù.",
+        targetTranslation = "Pelajaran kimia sangat menarik.",
+        dialogueSpeakerText = "我喜欢学物理。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xué wùlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "课:kè", "有趣。:yǒuqù.", "化学:Huàxué"),
+        correctAnswer = "化学,课,很,有趣。",
+        audioToSpeak = "化学课很有趣。"
+    ),
+    Exercise(
+        id = "u152_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢学物理。",
+        targetPinyin = "Wǒ xǐhuan xué wùlǐ.",
+        targetTranslation = "Saya suka belajar fisika.",
+        sentenceWithBlank = "____ 喜欢 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "物理。:wùlǐ.", "喜欢:xǐhuan", "学:xué"),
+        correctAnswer = "我,物理。",
+        audioToSpeak = "我喜欢学物理。"
+    ),
+    Exercise(
+        id = "u152_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "化学课很有趣。",
+        targetPinyin = "Huàxué kè hěn yǒuqù.",
+        targetTranslation = "Pelajaran kimia sangat menarik.",
+        sentenceWithBlank = "____ 课 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("化学:Huàxué", "有趣。:yǒuqù.", "很:hěn", "课:kè"),
+        correctAnswer = "化学,有趣。",
+        audioToSpeak = "化学课很有趣。"
+    ),
+    Exercise(
         id = "u152_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

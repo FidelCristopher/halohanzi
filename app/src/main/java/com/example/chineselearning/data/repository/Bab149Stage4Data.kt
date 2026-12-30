@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u149_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请概括文章大意。",
+        targetPinyin = "Qǐng gàikuò wénzhāng dàyì.",
+        targetTranslation = "Tolong ringkas garis besar artikelnya.",
+        dialogueSpeakerText = "效果非常明显。",
+        dialogueSpeakerPinyin = "Xiàoguǒ fēicháng míngxiǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("概括:gàikuò", "请:Qǐng", "大意。:dàyì.", "文章:wénzhāng"),
+        correctAnswer = "请,概括,文章,大意。",
+        audioToSpeak = "请概括文章大意。"
+    ),
+    Exercise(
+        id = "u149_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "效果非常明显。",
+        targetPinyin = "Xiàoguǒ fēicháng míngxiǎn.",
+        targetTranslation = "Efeknya sangat jelas.",
+        dialogueSpeakerText = "请概括文章大意。",
+        dialogueSpeakerPinyin = "Qǐng gàikuò wénzhāng dàyì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "明显。:míngxiǎn.", "效果:Xiàoguǒ"),
+        correctAnswer = "效果,非常,明显。",
+        audioToSpeak = "效果非常明显。"
+    ),
+    Exercise(
+        id = "u149_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请概括文章大意。",
+        targetPinyin = "Qǐng gàikuò wénzhāng dàyì.",
+        targetTranslation = "Tolong ringkas garis besar artikelnya.",
+        sentenceWithBlank = "____ 概括 文章 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "大意。:dàyì.", "概括:gàikuò", "文章:wénzhāng"),
+        correctAnswer = "请,大意。",
+        audioToSpeak = "请概括文章大意。"
+    ),
+    Exercise(
+        id = "u149_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "效果非常明显。",
+        targetPinyin = "Xiàoguǒ fēicháng míngxiǎn.",
+        targetTranslation = "Efeknya sangat jelas.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("效果:Xiàoguǒ", "明显。:míngxiǎn.", "非常:fēicháng", "概括:gàikuò"),
+        correctAnswer = "效果,明显。",
+        audioToSpeak = "效果非常明显。"
+    ),
+    Exercise(
         id = "u149_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u72_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请举例说明。",
+        targetPinyin = "Qǐng jǔlì shuōmíng.",
+        targetTranslation = "Tolong jelaskan dengan memberi contoh.",
+        dialogueSpeakerText = "我不是故意的。",
+        dialogueSpeakerPinyin = "Wǒ bùshì gùyì de.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("说明。:shuōmíng.", "举例:jǔlì", "请:Qǐng"),
+        correctAnswer = "请,举例,说明。",
+        audioToSpeak = "请举例说明。"
+    ),
+    Exercise(
+        id = "u72_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我不是故意的。",
+        targetPinyin = "Wǒ bùshì gùyì de.",
+        targetTranslation = "Saya tidak sengaja.",
+        dialogueSpeakerText = "请举例说明。",
+        dialogueSpeakerPinyin = "Qǐng jǔlì shuōmíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不是:bùshì", "的。:de.", "故意:gùyì", "我:Wǒ"),
+        correctAnswer = "我,不是,故意,的。",
+        audioToSpeak = "我不是故意的。"
+    ),
+    Exercise(
+        id = "u72_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请举例说明。",
+        targetPinyin = "Qǐng jǔlì shuōmíng.",
+        targetTranslation = "Tolong jelaskan dengan memberi contoh.",
+        sentenceWithBlank = "____ 举例 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "说明。:shuōmíng.", "举例:jǔlì", "不是:bùshì"),
+        correctAnswer = "请,说明。",
+        audioToSpeak = "请举例说明。"
+    ),
+    Exercise(
+        id = "u72_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我不是故意的。",
+        targetPinyin = "Wǒ bùshì gùyì de.",
+        targetTranslation = "Saya tidak sengaja.",
+        sentenceWithBlank = "____ 不是 故意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "的。:de.", "不是:bùshì", "故意:gùyì"),
+        correctAnswer = "我,的。",
+        audioToSpeak = "我不是故意的。"
+    ),
+    Exercise(
         id = "u72_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

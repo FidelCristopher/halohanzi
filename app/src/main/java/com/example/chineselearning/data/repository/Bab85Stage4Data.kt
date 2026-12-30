@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u85_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "海洋非常大。",
+        targetPinyin = "Hǎiyáng fēicháng dà.",
+        targetTranslation = "Samudra sangat luas.",
+        dialogueSpeakerText = "森林里有很多树。",
+        dialogueSpeakerPinyin = "Sēnlín lǐ yǒu hěnduō shù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("海洋:Hǎiyáng", "非常:fēicháng", "大。:dà."),
+        correctAnswer = "海洋,非常,大。",
+        audioToSpeak = "海洋非常大。"
+    ),
+    Exercise(
+        id = "u85_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "森林里有很多树。",
+        targetPinyin = "Sēnlín lǐ yǒu hěnduō shù.",
+        targetTranslation = "Di dalam hutan ada banyak pohon.",
+        dialogueSpeakerText = "海洋非常大。",
+        dialogueSpeakerPinyin = "Hǎiyáng fēicháng dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "森林:Sēnlín", "树。:shù.", "里:lǐ", "很多:hěnduō"),
+        correctAnswer = "森林,里,有,很多,树。",
+        audioToSpeak = "森林里有很多树。"
+    ),
+    Exercise(
+        id = "u85_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "海洋非常大。",
+        targetPinyin = "Hǎiyáng fēicháng dà.",
+        targetTranslation = "Samudra sangat luas.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("海洋:Hǎiyáng", "大。:dà.", "非常:fēicháng", "有:yǒu"),
+        correctAnswer = "海洋,大。",
+        audioToSpeak = "海洋非常大。"
+    ),
+    Exercise(
+        id = "u85_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "森林里有很多树。",
+        targetPinyin = "Sēnlín lǐ yǒu hěnduō shù.",
+        targetTranslation = "Di dalam hutan ada banyak pohon.",
+        sentenceWithBlank = "____ 里 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("森林:Sēnlín", "树。:shù.", "有:yǒu", "里:lǐ"),
+        correctAnswer = "森林,树。",
+        audioToSpeak = "森林里有很多树。"
+    ),
+    Exercise(
         id = "u85_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

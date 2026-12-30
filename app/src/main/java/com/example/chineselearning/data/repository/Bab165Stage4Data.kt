@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u165_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请用力推这扇门。",
+        targetPinyin = "Qǐng yònglì tuīzhè shàn mén.",
+        targetTranslation = "Tolong dorong pintu ini dengan kuat.",
+        dialogueSpeakerText = "老师表情很严肃。",
+        dialogueSpeakerPinyin = "Lǎoshī biǎoqíng hěn yánsù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("门。:mén.", "请:Qǐng", "推这:tuīzhè", "用力:yònglì", "扇:shàn"),
+        correctAnswer = "请,用力,推这,扇,门。",
+        audioToSpeak = "请用力推这扇门。"
+    ),
+    Exercise(
+        id = "u165_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师表情很严肃。",
+        targetPinyin = "Lǎoshī biǎoqíng hěn yánsù.",
+        targetTranslation = "Ekspresi guru sangat serius.",
+        dialogueSpeakerText = "请用力推这扇门。",
+        dialogueSpeakerPinyin = "Qǐng yònglì tuīzhè shàn mén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("表情:biǎoqíng", "老师:Lǎoshī", "严肃。:yánsù.", "很:hěn"),
+        correctAnswer = "老师,表情,很,严肃。",
+        audioToSpeak = "老师表情很严肃。"
+    ),
+    Exercise(
+        id = "u165_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请用力推这扇门。",
+        targetPinyin = "Qǐng yònglì tuīzhè shàn mén.",
+        targetTranslation = "Tolong dorong pintu ini dengan kuat.",
+        sentenceWithBlank = "____ 用力 推这 扇 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "门。:mén.", "推这:tuīzhè", "用力:yònglì"),
+        correctAnswer = "请,门。",
+        audioToSpeak = "请用力推这扇门。"
+    ),
+    Exercise(
+        id = "u165_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师表情很严肃。",
+        targetPinyin = "Lǎoshī biǎoqíng hěn yánsù.",
+        targetTranslation = "Ekspresi guru sangat serius.",
+        sentenceWithBlank = "____ 表情 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "严肃。:yánsù.", "表情:biǎoqíng", "很:hěn"),
+        correctAnswer = "老师,严肃。",
+        audioToSpeak = "老师表情很严肃。"
+    ),
+    Exercise(
         id = "u165_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

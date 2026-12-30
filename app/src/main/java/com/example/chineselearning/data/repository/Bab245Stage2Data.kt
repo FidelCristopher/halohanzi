@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u245_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节期间超市蔬菜水果供应充足",
+        targetPinyin = "Chūnjié qījiān chāoshì shūcài shuǐguǒ gōngyìng chōngzú",
+        targetTranslation = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi.",
+        dialogueSpeakerText = "这座发电厂为附近城市供给电力",
+        dialogueSpeakerPinyin = "Zhèzuò fādiànchǎng wèi fùjìn chéngshì gōngjǐ diànlì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("水果:shuǐguǒ", "超市:chāoshì", "春节:Chūnjié", "蔬菜:shūcài", "期间:qījiān", "充足:chōngzú", "供应:gōngyìng"),
+        correctAnswer = "春节,期间,超市,蔬菜,水果,供应,充足",
+        audioToSpeak = "春节期间超市蔬菜水果供应充足。"
+    ),
+    Exercise(
+        id = "u245_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座发电厂为附近城市供给电力",
+        targetPinyin = "Zhèzuò fādiànchǎng wèi fùjìn chéngshì gōngjǐ diànlì",
+        targetTranslation = "Pembangkit listrik ini menyediakan pasokan listrik untuk kota sekitar.",
+        dialogueSpeakerText = "春节期间超市蔬菜水果供应充足",
+        dialogueSpeakerPinyin = "Chūnjié qījiān chāoshì shūcài shuǐguǒ gōngyìng chōngzú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这座:Zhèzuò", "电力:diànlì", "发电厂:fādiànchǎng", "供给:gōngjǐ", "为:wèi", "附近:fùjìn", "城市:chéngshì"),
+        correctAnswer = "这座,发电厂,为,附近,城市,供给,电力",
+        audioToSpeak = "这座发电厂为附近城市供给电力。"
+    ),
+    Exercise(
+        id = "u245_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节期间超市蔬菜水果供应充足",
+        targetPinyin = "Chūnjié qījiān chāoshì shūcài shuǐguǒ gōngyìng chōngzú",
+        targetTranslation = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi.",
+        sentenceWithBlank = "____ 期间 超市 蔬菜 水果 供应 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节:Chūnjié", "充足:chōngzú", "水果:shuǐguǒ", "超市:chāoshì"),
+        correctAnswer = "春节,充足",
+        audioToSpeak = "春节期间超市蔬菜水果供应充足。"
+    ),
+    Exercise(
+        id = "u245_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座发电厂为附近城市供给电力",
+        targetPinyin = "Zhèzuò fādiànchǎng wèi fùjìn chéngshì gōngjǐ diànlì",
+        targetTranslation = "Pembangkit listrik ini menyediakan pasokan listrik untuk kota sekitar.",
+        sentenceWithBlank = "____ 发电厂 为 附近 城市 供给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "电力:diànlì", "发电厂:fādiànchǎng", "供给:gōngjǐ"),
+        correctAnswer = "这座,电力",
+        audioToSpeak = "这座发电厂为附近城市供给电力。"
+    ),
+    Exercise(
         id = "u245_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

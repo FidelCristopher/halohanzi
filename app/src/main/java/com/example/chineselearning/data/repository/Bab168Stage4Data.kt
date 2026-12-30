@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u168_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他生活很规律。",
+        targetPinyin = "Tā shēnghuó hěn guīlǜ.",
+        targetTranslation = "Hidupnya sangat teratur.",
+        dialogueSpeakerText = "这家公司规模很大。",
+        dialogueSpeakerPinyin = "Zhèjiā gōngsī guīmó hěndà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("规律。:guīlǜ.", "很:hěn", "生活:shēnghuó", "他:Tā"),
+        correctAnswer = "他,生活,很,规律。",
+        audioToSpeak = "他生活很规律。"
+    ),
+    Exercise(
+        id = "u168_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家公司规模很大。",
+        targetPinyin = "Zhèjiā gōngsī guīmó hěndà.",
+        targetTranslation = "Skala perusahaan ini sangat besar.",
+        dialogueSpeakerText = "他生活很规律。",
+        dialogueSpeakerPinyin = "Tā shēnghuó hěn guīlǜ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很大。:hěndà.", "这家:Zhèjiā", "公司:gōngsī", "规模:guīmó"),
+        correctAnswer = "这家,公司,规模,很大。",
+        audioToSpeak = "这家公司规模很大。"
+    ),
+    Exercise(
+        id = "u168_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他生活很规律。",
+        targetPinyin = "Tā shēnghuó hěn guīlǜ.",
+        targetTranslation = "Hidupnya sangat teratur.",
+        sentenceWithBlank = "____ 生活 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "规律。:guīlǜ.", "很:hěn", "生活:shēnghuó"),
+        correctAnswer = "他,规律。",
+        audioToSpeak = "他生活很规律。"
+    ),
+    Exercise(
+        id = "u168_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家公司规模很大。",
+        targetPinyin = "Zhèjiā gōngsī guīmó hěndà.",
+        targetTranslation = "Skala perusahaan ini sangat besar.",
+        sentenceWithBlank = "____ 公司 规模 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "很大。:hěndà.", "公司:gōngsī", "规模:guīmó"),
+        correctAnswer = "这家,很大。",
+        audioToSpeak = "这家公司规模很大。"
+    ),
+    Exercise(
         id = "u168_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

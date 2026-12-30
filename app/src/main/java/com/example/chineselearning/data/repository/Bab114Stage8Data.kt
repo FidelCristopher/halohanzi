@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u114_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个梨很甜。",
+        targetPinyin = "Zhè ge lí hěn tián.",
+        targetTranslation = "Buah pir ini sangat manis.",
+        dialogueSpeakerText = "把照片贴墙上。",
+        dialogueSpeakerPinyin = "Bǎ zhàopiàn tiē qiáng shàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("个:ge", "这:Zhè", "梨:lí", "很:hěn", "甜。:tián."),
+        correctAnswer = "这,个,梨,很,甜。",
+        audioToSpeak = "这个梨很甜。"
+    ),
+    Exercise(
+        id = "u114_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "把照片贴墙上。",
+        targetPinyin = "Bǎ zhàopiàn tiē qiáng shàng.",
+        targetTranslation = "Tempelkan foto di dinding.",
+        dialogueSpeakerText = "这个梨很甜。",
+        dialogueSpeakerPinyin = "Zhè ge lí hěn tián.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("把:Bǎ", "墙:qiáng", "贴:tiē", "照片:zhàopiàn", "上。:shàng."),
+        correctAnswer = "把,照片,贴,墙,上。",
+        audioToSpeak = "把照片贴墙上。"
+    ),
+    Exercise(
+        id = "u114_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个梨很甜。",
+        targetPinyin = "Zhè ge lí hěn tián.",
+        targetTranslation = "Buah pir ini sangat manis.",
+        sentenceWithBlank = "____ 个 梨 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "甜。:tián.", "个:ge", "梨:lí"),
+        correctAnswer = "这,甜。",
+        audioToSpeak = "这个梨很甜。"
+    ),
+    Exercise(
+        id = "u114_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "把照片贴墙上。",
+        targetPinyin = "Bǎ zhàopiàn tiē qiáng shàng.",
+        targetTranslation = "Tempelkan foto di dinding.",
+        sentenceWithBlank = "____ 照片 贴 墙 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("把:Bǎ", "上。:shàng.", "墙:qiáng", "贴:tiē"),
+        correctAnswer = "把,上。",
+        audioToSpeak = "把照片贴墙上。"
+    ),
+    Exercise(
         id = "u114_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

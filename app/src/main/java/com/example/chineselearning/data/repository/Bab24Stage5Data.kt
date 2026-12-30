@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u24_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "王老师教我们汉语",
+        targetPinyin = "Wáng lǎoshī jiāo wǒmen Hànyǔ",
+        targetTranslation = "Guru Wang mengajar kami bahasa Mandarin.",
+        dialogueSpeakerText = "这个语法我懂了",
+        dialogueSpeakerPinyin = "Zhègè yǔfǎ wǒ dǒng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老师:lǎoshī", "王:Wáng", "教:jiāo", "汉语:Hànyǔ", "我们:wǒmen"),
+        correctAnswer = "王,老师,教,我们,汉语",
+        audioToSpeak = "王老师教我们汉语。"
+    ),
+    Exercise(
+        id = "u24_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个语法我懂了",
+        targetPinyin = "Zhègè yǔfǎ wǒ dǒng le",
+        targetTranslation = "Tata bahasa ini saya sudah paham.",
+        dialogueSpeakerText = "王老师教我们汉语",
+        dialogueSpeakerPinyin = "Wáng lǎoshī jiāo wǒmen Hànyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("懂:dǒng", "了:le", "我:wǒ", "这个:Zhègè", "语法:yǔfǎ"),
+        correctAnswer = "这个,语法,我,懂,了",
+        audioToSpeak = "这个语法我懂了。"
+    ),
+    Exercise(
+        id = "u24_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "王老师教我们汉语",
+        targetPinyin = "Wáng lǎoshī jiāo wǒmen Hànyǔ",
+        targetTranslation = "Guru Wang mengajar kami bahasa Mandarin.",
+        sentenceWithBlank = "____ 老师 教 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("王:Wáng", "汉语:Hànyǔ", "老师:lǎoshī", "教:jiāo"),
+        correctAnswer = "王,汉语",
+        audioToSpeak = "王老师教我们汉语。"
+    ),
+    Exercise(
+        id = "u24_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个语法我懂了",
+        targetPinyin = "Zhègè yǔfǎ wǒ dǒng le",
+        targetTranslation = "Tata bahasa ini saya sudah paham.",
+        sentenceWithBlank = "____ 语法 我 懂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "了:le", "懂:dǒng", "我:wǒ"),
+        correctAnswer = "这个,了",
+        audioToSpeak = "这个语法我懂了。"
+    ),
+    Exercise(
         id = "u24_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

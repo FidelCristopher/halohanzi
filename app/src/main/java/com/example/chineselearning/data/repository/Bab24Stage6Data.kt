@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u24_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天学了十个新词",
+        targetPinyin = "Jīntiān xuéle shígè xīn cí",
+        targetTranslation = "Hari ini belajar sepuluh kata baru.",
+        dialogueSpeakerText = "比赛马上要开始了",
+        dialogueSpeakerPinyin = "Bǐsài mǎshàng yào kāishǐ le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "学了:xuéle", "词:cí", "十个:shígè", "新:xīn"),
+        correctAnswer = "今天,学了,十个,新,词",
+        audioToSpeak = "今天学了十个新词。"
+    ),
+    Exercise(
+        id = "u24_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛马上要开始了",
+        targetPinyin = "Bǐsài mǎshàng yào kāishǐ le",
+        targetTranslation = "Pertandingan sebentar lagi akan dimulai.",
+        dialogueSpeakerText = "今天学了十个新词",
+        dialogueSpeakerPinyin = "Jīntiān xuéle shígè xīn cí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开始:kāishǐ", "要:yào", "了:le", "马上:mǎshàng", "比赛:Bǐsài"),
+        correctAnswer = "比赛,马上,要,开始,了",
+        audioToSpeak = "比赛马上要开始了。"
+    ),
+    Exercise(
+        id = "u24_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天学了十个新词",
+        targetPinyin = "Jīntiān xuéle shígè xīn cí",
+        targetTranslation = "Hari ini belajar sepuluh kata baru.",
+        sentenceWithBlank = "____ 学了 十个 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "词:cí", "学了:xuéle", "十个:shígè"),
+        correctAnswer = "今天,词",
+        audioToSpeak = "今天学了十个新词。"
+    ),
+    Exercise(
+        id = "u24_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛马上要开始了",
+        targetPinyin = "Bǐsài mǎshàng yào kāishǐ le",
+        targetTranslation = "Pertandingan sebentar lagi akan dimulai.",
+        sentenceWithBlank = "____ 马上 要 开始 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "了:le", "开始:kāishǐ", "要:yào"),
+        correctAnswer = "比赛,了",
+        audioToSpeak = "比赛马上要开始了。"
+    ),
+    Exercise(
         id = "u24_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

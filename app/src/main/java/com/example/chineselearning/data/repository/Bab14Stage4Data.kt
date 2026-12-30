@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u14_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她唱得真好",
+        targetPinyin = "Tā chàng de zhēn hǎo",
+        targetTranslation = "Dia menyanyi dengan sangat bagus.",
+        dialogueSpeakerText = "这首歌真好听",
+        dialogueSpeakerPinyin = "Zhè shǒu gē zhēn hǎotīng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("得:de", "真:zhēn", "唱:chàng", "她:Tā", "好:hǎo"),
+        correctAnswer = "她,唱,得,真,好",
+        audioToSpeak = "她唱得真好。"
+    ),
+    Exercise(
+        id = "u14_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌真好听",
+        targetPinyin = "Zhè shǒu gē zhēn hǎotīng",
+        targetTranslation = "Lagu ini benar-benar enak didengar.",
+        dialogueSpeakerText = "她唱得真好",
+        dialogueSpeakerPinyin = "Tā chàng de zhēn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("首:shǒu", "好听:hǎotīng", "这:Zhè", "真:zhēn", "歌:gē"),
+        correctAnswer = "这,首,歌,真,好听",
+        audioToSpeak = "这首歌真好听。"
+    ),
+    Exercise(
+        id = "u14_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她唱得真好",
+        targetPinyin = "Tā chàng de zhēn hǎo",
+        targetTranslation = "Dia menyanyi dengan sangat bagus.",
+        sentenceWithBlank = "____ 唱 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好:hǎo", "得:de", "真:zhēn"),
+        correctAnswer = "她,好",
+        audioToSpeak = "她唱得真好。"
+    ),
+    Exercise(
+        id = "u14_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌真好听",
+        targetPinyin = "Zhè shǒu gē zhēn hǎotīng",
+        targetTranslation = "Lagu ini benar-benar enak didengar.",
+        sentenceWithBlank = "____ 首 歌 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好听:hǎotīng", "首:shǒu", "真:zhēn"),
+        correctAnswer = "这,好听",
+        audioToSpeak = "这首歌真好听。"
+    ),
+    Exercise(
         id = "u14_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

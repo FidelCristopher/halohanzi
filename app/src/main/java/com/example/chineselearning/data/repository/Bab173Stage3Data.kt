@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u173_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去剧场看戏。",
+        targetPinyin = "Wǒmen qù jùchǎng kànxì.",
+        targetTranslation = "Kita pergi ke teater menonton drama.",
+        dialogueSpeakerText = "这出戏很好看。",
+        dialogueSpeakerPinyin = "Zhèchū xì hěn hǎokàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "看戏。:kànxì.", "剧场:jùchǎng", "我们:Wǒmen"),
+        correctAnswer = "我们,去,剧场,看戏。",
+        audioToSpeak = "我们去剧场看戏。"
+    ),
+    Exercise(
+        id = "u173_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这出戏很好看。",
+        targetPinyin = "Zhèchū xì hěn hǎokàn.",
+        targetTranslation = "Pertunjukan drama ini sangat bagus.",
+        dialogueSpeakerText = "我们去剧场看戏。",
+        dialogueSpeakerPinyin = "Wǒmen qù jùchǎng kànxì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好看。:hǎokàn.", "这出:Zhèchū", "很:hěn", "戏:xì"),
+        correctAnswer = "这出,戏,很,好看。",
+        audioToSpeak = "这出戏很好看。"
+    ),
+    Exercise(
+        id = "u173_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去剧场看戏。",
+        targetPinyin = "Wǒmen qù jùchǎng kànxì.",
+        targetTranslation = "Kita pergi ke teater menonton drama.",
+        sentenceWithBlank = "____ 去 剧场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "看戏。:kànxì.", "去:qù", "剧场:jùchǎng"),
+        correctAnswer = "我们,看戏。",
+        audioToSpeak = "我们去剧场看戏。"
+    ),
+    Exercise(
+        id = "u173_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这出戏很好看。",
+        targetPinyin = "Zhèchū xì hěn hǎokàn.",
+        targetTranslation = "Pertunjukan drama ini sangat bagus.",
+        sentenceWithBlank = "____ 戏 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这出:Zhèchū", "好看。:hǎokàn.", "很:hěn", "戏:xì"),
+        correctAnswer = "这出,好看。",
+        audioToSpeak = "这出戏很好看。"
+    ),
+    Exercise(
         id = "u173_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

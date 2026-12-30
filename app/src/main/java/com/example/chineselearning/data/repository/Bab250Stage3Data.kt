@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u250_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在危急时刻挺身而出的消防员是英雄",
+        targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
+        targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+        dialogueSpeakerText = "我们班篮球队在校赛中获得了亚军",
+        dialogueSpeakerPinyin = "Wǒmen bān lánqiúduì zài xiàosài zhōng huòdéle yàjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时刻:shíkè", "英雄:yīngxióng", "是:shì", "在:Zài", "挺身而出:tǐngshēn'érchū", "消防员:xiāofángyuán", "危急:wēijí", "的:de"),
+        correctAnswer = "在,危急,时刻,挺身而出,的,消防员,是,英雄",
+        audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们班篮球队在校赛中获得了亚军",
+        targetPinyin = "Wǒmen bān lánqiúduì zài xiàosài zhōng huòdéle yàjūn",
+        targetTranslation = "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
+        dialogueSpeakerText = "在危急时刻挺身而出的消防员是英雄",
+        dialogueSpeakerPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "获得了:huòdéle", "校赛:xiàosài", "在:zài", "中:zhōng", "亚军:yàjūn", "篮球队:lánqiúduì", "班:bān"),
+        correctAnswer = "我们,班,篮球队,在,校赛,中,获得了,亚军",
+        audioToSpeak = "我们班篮球队在校赛中获得了亚军。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在危急时刻挺身而出的消防员是英雄",
+        targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
+        targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
+        sentenceWithBlank = "____ 危急 时刻 挺身而出 的 消防员 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "英雄:yīngxióng", "时刻:shíkè", "是:shì"),
+        correctAnswer = "在,英雄",
+        audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
+    ),
+    Exercise(
+        id = "u250_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们班篮球队在校赛中获得了亚军",
+        targetPinyin = "Wǒmen bān lánqiúduì zài xiàosài zhōng huòdéle yàjūn",
+        targetTranslation = "Tim basket kelas kami meraih juara kedua di turnamen sekolah.",
+        sentenceWithBlank = "____ 班 篮球队 在 校赛 中 获得了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "亚军:yàjūn", "获得了:huòdéle", "校赛:xiàosài"),
+        correctAnswer = "我们,亚军",
+        audioToSpeak = "我们班篮球队在校赛中获得了亚军。"
+    ),
+    Exercise(
         id = "u250_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

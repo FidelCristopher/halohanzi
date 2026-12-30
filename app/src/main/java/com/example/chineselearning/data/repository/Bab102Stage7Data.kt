@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u102_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些钱够吗？",
+        targetPinyin = "Zhèxiē qián gòu ma?",
+        targetTranslation = "Apakah uang ini cukup?",
+        dialogueSpeakerText = "十是五的两倍。",
+        dialogueSpeakerPinyin = "Shí shì wǔde liǎng bèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吗？:ma?", "钱:qián", "这些:Zhèxiē", "够:gòu"),
+        correctAnswer = "这些,钱,够,吗？",
+        audioToSpeak = "这些钱够吗？"
+    ),
+    Exercise(
+        id = "u102_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "十是五的两倍。",
+        targetPinyin = "Shí shì wǔde liǎng bèi.",
+        targetTranslation = "Sepuluh adalah dua kali lipat dari lima.",
+        dialogueSpeakerText = "这些钱够吗？",
+        dialogueSpeakerPinyin = "Zhèxiē qián gòu ma?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("五的:wǔde", "十:Shí", "两:liǎng", "是:shì", "倍。:bèi."),
+        correctAnswer = "十,是,五的,两,倍。",
+        audioToSpeak = "十是五的两倍。"
+    ),
+    Exercise(
+        id = "u102_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些钱够吗？",
+        targetPinyin = "Zhèxiē qián gòu ma?",
+        targetTranslation = "Apakah uang ini cukup?",
+        sentenceWithBlank = "____ 钱 够 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "吗？:ma?", "钱:qián", "够:gòu"),
+        correctAnswer = "这些,吗？",
+        audioToSpeak = "这些钱够吗？"
+    ),
+    Exercise(
+        id = "u102_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "十是五的两倍。",
+        targetPinyin = "Shí shì wǔde liǎng bèi.",
+        targetTranslation = "Sepuluh adalah dua kali lipat dari lima.",
+        sentenceWithBlank = "____ 是 五的 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("十:Shí", "倍。:bèi.", "五的:wǔde", "两:liǎng"),
+        correctAnswer = "十,倍。",
+        audioToSpeak = "十是五的两倍。"
+    ),
+    Exercise(
         id = "u102_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

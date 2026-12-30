@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u67_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请填这张表格。",
+        targetPinyin = "Qǐng tián zhèzhāng biǎogé.",
+        targetTranslation = "Silakan isi formulir ini.",
+        dialogueSpeakerText = "文件在桌上。",
+        dialogueSpeakerPinyin = "Wénjiàn zài zhuōshàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这张:zhèzhāng", "表格。:biǎogé.", "填:tián", "请:Qǐng"),
+        correctAnswer = "请,填,这张,表格。",
+        audioToSpeak = "请填这张表格。"
+    ),
+    Exercise(
+        id = "u67_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "文件在桌上。",
+        targetPinyin = "Wénjiàn zài zhuōshàng.",
+        targetTranslation = "Dokumennya ada di atas meja.",
+        dialogueSpeakerText = "请填这张表格。",
+        dialogueSpeakerPinyin = "Qǐng tián zhèzhāng biǎogé.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "桌上。:zhuōshàng.", "文件:Wénjiàn"),
+        correctAnswer = "文件,在,桌上。",
+        audioToSpeak = "文件在桌上。"
+    ),
+    Exercise(
+        id = "u67_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请填这张表格。",
+        targetPinyin = "Qǐng tián zhèzhāng biǎogé.",
+        targetTranslation = "Silakan isi formulir ini.",
+        sentenceWithBlank = "____ 填 这张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "表格。:biǎogé.", "这张:zhèzhāng", "填:tián"),
+        correctAnswer = "请,表格。",
+        audioToSpeak = "请填这张表格。"
+    ),
+    Exercise(
+        id = "u67_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "文件在桌上。",
+        targetPinyin = "Wénjiàn zài zhuōshàng.",
+        targetTranslation = "Dokumennya ada di atas meja.",
+        sentenceWithBlank = "____ 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("文件:Wénjiàn", "桌上。:zhuōshàng.", "在:zài", "这张:zhèzhāng"),
+        correctAnswer = "文件,桌上。",
+        audioToSpeak = "文件在桌上。"
+    ),
+    Exercise(
         id = "u67_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u41_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的汉语水平很高",
+        targetPinyin = "Tā de Hànyǔ shuǐpíng hěngāo",
+        targetTranslation = "Tingkat kemahiran Mandarinnya sangat tinggi.",
+        dialogueSpeakerText = "每天坚持练习写汉字",
+        dialogueSpeakerPinyin = "Měitiān jiānchí liànxí xiě Hànzì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很高:hěngāo", "水平:shuǐpíng", "的:de", "她:Tā", "汉语:Hànyǔ"),
+        correctAnswer = "她,的,汉语,水平,很高",
+        audioToSpeak = "她的汉语水平很高。"
+    ),
+    Exercise(
+        id = "u41_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天坚持练习写汉字",
+        targetPinyin = "Měitiān jiānchí liànxí xiě Hànzì",
+        targetTranslation = "Setiap hari rutin berlatih menulis aksara Hanzi.",
+        dialogueSpeakerText = "她的汉语水平很高",
+        dialogueSpeakerPinyin = "Tā de Hànyǔ shuǐpíng hěngāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("汉字:Hànzì", "写:xiě", "练习:liànxí", "坚持:jiānchí", "每天:Měitiān"),
+        correctAnswer = "每天,坚持,练习,写,汉字",
+        audioToSpeak = "每天坚持练习写汉字。"
+    ),
+    Exercise(
+        id = "u41_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的汉语水平很高",
+        targetPinyin = "Tā de Hànyǔ shuǐpíng hěngāo",
+        targetTranslation = "Tingkat kemahiran Mandarinnya sangat tinggi.",
+        sentenceWithBlank = "____ 的 汉语 水平 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "很高:hěngāo", "水平:shuǐpíng", "的:de"),
+        correctAnswer = "她,很高",
+        audioToSpeak = "她的汉语水平很高。"
+    ),
+    Exercise(
+        id = "u41_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天坚持练习写汉字",
+        targetPinyin = "Měitiān jiānchí liànxí xiě Hànzì",
+        targetTranslation = "Setiap hari rutin berlatih menulis aksara Hanzi.",
+        sentenceWithBlank = "____ 坚持 练习 写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "汉字:Hànzì", "写:xiě", "练习:liànxí"),
+        correctAnswer = "每天,汉字",
+        audioToSpeak = "每天坚持练习写汉字。"
+    ),
+    Exercise(
         id = "u41_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

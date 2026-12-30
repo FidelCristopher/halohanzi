@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab193Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u193_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "纪录片里介绍了草原上的狼",
+        targetPinyin = "Jìlùpiàn lǐ jièshào le cǎoyuán shàng de láng",
+        targetTranslation = "Dokumenter itu memperkenalkan serigala di padang rumput.",
+        dialogueSpeakerText = "心理热线帮助预防自杀悲剧",
+        dialogueSpeakerPinyin = "Xīnlǐ rèxiàn bāngzhù yùfáng zìshā bēijù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("狼:láng", "了:le", "纪录片:Jìlùpiàn", "介绍:jièshào", "的:de", "上:shàng", "草原:cǎoyuán", "里:lǐ"),
+        correctAnswer = "纪录片,里,介绍,了,草原,上,的,狼",
+        audioToSpeak = "纪录片里介绍了草原上的狼"
+    ),
+    Exercise(
+        id = "u193_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "心理热线帮助预防自杀悲剧",
+        targetPinyin = "Xīnlǐ rèxiàn bāngzhù yùfáng zìshā bēijù",
+        targetTranslation = "Hotline psikologi membantu mencegah tragedi bunuh diri.",
+        dialogueSpeakerText = "纪录片里介绍了草原上的狼",
+        dialogueSpeakerPinyin = "Jìlùpiàn lǐ jièshào le cǎoyuán shàng de láng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("预防:yùfáng", "自杀:zìshā", "悲剧:bēijù", "热线:rèxiàn", "帮助:bāngzhù", "心理:Xīnlǐ"),
+        correctAnswer = "心理,热线,帮助,预防,自杀,悲剧",
+        audioToSpeak = "心理热线帮助预防自杀悲剧"
+    ),
+    Exercise(
+        id = "u193_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "纪录片里介绍了草原上的狼",
+        targetPinyin = "Jìlùpiàn lǐ jièshào le cǎoyuán shàng de láng",
+        targetTranslation = "Dokumenter itu memperkenalkan serigala di padang rumput.",
+        sentenceWithBlank = "____ 里 介绍 了 草原 上 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("纪录片:Jìlùpiàn", "狼:láng", "了:le", "介绍:jièshào"),
+        correctAnswer = "纪录片,狼",
+        audioToSpeak = "纪录片里介绍了草原上的狼"
+    ),
+    Exercise(
+        id = "u193_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "心理热线帮助预防自杀悲剧",
+        targetPinyin = "Xīnlǐ rèxiàn bāngzhù yùfáng zìshā bēijù",
+        targetTranslation = "Hotline psikologi membantu mencegah tragedi bunuh diri.",
+        sentenceWithBlank = "____ 热线 帮助 预防 自杀 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("心理:Xīnlǐ", "悲剧:bēijù", "预防:yùfáng", "自杀:zìshā"),
+        correctAnswer = "心理,悲剧",
+        audioToSpeak = "心理热线帮助预防自杀悲剧"
+    ),
+    Exercise(
         id = "u193_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

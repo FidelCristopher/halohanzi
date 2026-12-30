@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u187_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别强迫孩子学不喜欢的课",
+        targetPinyin = "Bié qiǎngpò háizi xué bù xǐhuan de kè",
+        targetTranslation = "Jangan paksa anak belajar pelajaran yang tidak disukai.",
+        dialogueSpeakerText = "如果太累就别勉强自己",
+        dialogueSpeakerPinyin = "Rúguǒ tài lèi jiù bié miǎnqiǎng zìjǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学:xué", "别:Bié", "的:de", "孩子:háizi", "强迫:qiǎngpò", "喜欢:xǐhuan", "课:kè", "不:bù"),
+        correctAnswer = "别,强迫,孩子,学,不,喜欢,的,课",
+        audioToSpeak = "别强迫孩子学不喜欢的课"
+    ),
+    Exercise(
+        id = "u187_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "如果太累就别勉强自己",
+        targetPinyin = "Rúguǒ tài lèi jiù bié miǎnqiǎng zìjǐ",
+        targetTranslation = "Kalau terlalu lelah jangan memaksakan diri.",
+        dialogueSpeakerText = "别强迫孩子学不喜欢的课",
+        dialogueSpeakerPinyin = "Bié qiǎngpò háizi xué bù xǐhuan de kè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("太:tài", "如果:Rúguǒ", "累:lèi", "自己:zìjǐ", "别:bié", "就:jiù", "勉强:miǎnqiǎng"),
+        correctAnswer = "如果,太,累,就,别,勉强,自己",
+        audioToSpeak = "如果太累就别勉强自己"
+    ),
+    Exercise(
+        id = "u187_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别强迫孩子学不喜欢的课",
+        targetPinyin = "Bié qiǎngpò háizi xué bù xǐhuan de kè",
+        targetTranslation = "Jangan paksa anak belajar pelajaran yang tidak disukai.",
+        sentenceWithBlank = "____ 强迫 孩子 学 不 喜欢 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "课:kè", "学:xué", "的:de"),
+        correctAnswer = "别,课",
+        audioToSpeak = "别强迫孩子学不喜欢的课"
+    ),
+    Exercise(
+        id = "u187_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "如果太累就别勉强自己",
+        targetPinyin = "Rúguǒ tài lèi jiù bié miǎnqiǎng zìjǐ",
+        targetTranslation = "Kalau terlalu lelah jangan memaksakan diri.",
+        sentenceWithBlank = "____ 太 累 就 别 勉强 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("如果:Rúguǒ", "自己:zìjǐ", "太:tài", "累:lèi"),
+        correctAnswer = "如果,自己",
+        audioToSpeak = "如果太累就别勉强自己"
+    ),
+    Exercise(
         id = "u187_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

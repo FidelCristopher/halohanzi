@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u81_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机已经降落了。",
+        targetPinyin = "Fēijī yǐjīng jiàngluò le.",
+        targetTranslation = "Pesawat sudah mendarat.",
+        dialogueSpeakerText = "我需要在香港转机。",
+        dialogueSpeakerPinyin = "Wǒ xūyào zài Xiānggǎng zhuǎnjī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("飞机:Fēijī", "已经:yǐjīng", "了。:le.", "降落:jiàngluò"),
+        correctAnswer = "飞机,已经,降落,了。",
+        audioToSpeak = "飞机已经降落了。"
+    ),
+    Exercise(
+        id = "u81_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我需要在香港转机。",
+        targetPinyin = "Wǒ xūyào zài Xiānggǎng zhuǎnjī.",
+        targetTranslation = "Saya perlu transit pesawat di Hong Kong.",
+        dialogueSpeakerText = "飞机已经降落了。",
+        dialogueSpeakerPinyin = "Fēijī yǐjīng jiàngluò le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "香港:Xiānggǎng", "转机。:zhuǎnjī.", "需要:xūyào", "我:Wǒ"),
+        correctAnswer = "我,需要,在,香港,转机。",
+        audioToSpeak = "我需要在香港转机。"
+    ),
+    Exercise(
+        id = "u81_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机已经降落了。",
+        targetPinyin = "Fēijī yǐjīng jiàngluò le.",
+        targetTranslation = "Pesawat sudah mendarat.",
+        sentenceWithBlank = "____ 已经 降落 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "了。:le.", "已经:yǐjīng", "降落:jiàngluò"),
+        correctAnswer = "飞机,了。",
+        audioToSpeak = "飞机已经降落了。"
+    ),
+    Exercise(
+        id = "u81_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我需要在香港转机。",
+        targetPinyin = "Wǒ xūyào zài Xiānggǎng zhuǎnjī.",
+        targetTranslation = "Saya perlu transit pesawat di Hong Kong.",
+        sentenceWithBlank = "____ 需要 在 香港 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "转机。:zhuǎnjī.", "在:zài", "香港:Xiānggǎng"),
+        correctAnswer = "我,转机。",
+        audioToSpeak = "我需要在香港转机。"
+    ),
+    Exercise(
         id = "u81_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

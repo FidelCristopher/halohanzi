@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u138_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子是木头的。",
+        targetPinyin = "Zhuōzi shì mùtou de.",
+        targetTranslation = "Meja ini terbuat dari kayu.",
+        dialogueSpeakerText = "你的生肖是什么？",
+        dialogueSpeakerPinyin = "Nǐ de shēngxiào shì shénme?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "的。:de.", "桌子:Zhuōzi", "木头:mùtou"),
+        correctAnswer = "桌子,是,木头,的。",
+        audioToSpeak = "桌子是木头的。"
+    ),
+    Exercise(
+        id = "u138_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的生肖是什么？",
+        targetPinyin = "Nǐ de shēngxiào shì shénme?",
+        targetTranslation = "Apa shio kamu?",
+        dialogueSpeakerText = "桌子是木头的。",
+        dialogueSpeakerPinyin = "Zhuōzi shì mùtou de.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生肖:shēngxiào", "的:de", "是:shì", "什么？:shénme?", "你:Nǐ"),
+        correctAnswer = "你,的,生肖,是,什么？",
+        audioToSpeak = "你的生肖是什么？"
+    ),
+    Exercise(
+        id = "u138_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子是木头的。",
+        targetPinyin = "Zhuōzi shì mùtou de.",
+        targetTranslation = "Meja ini terbuat dari kayu.",
+        sentenceWithBlank = "____ 是 木头 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "的。:de.", "是:shì", "木头:mùtou"),
+        correctAnswer = "桌子,的。",
+        audioToSpeak = "桌子是木头的。"
+    ),
+    Exercise(
+        id = "u138_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的生肖是什么？",
+        targetPinyin = "Nǐ de shēngxiào shì shénme?",
+        targetTranslation = "Apa shio kamu?",
+        sentenceWithBlank = "____ 的 生肖 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "什么？:shénme?", "生肖:shēngxiào", "的:de"),
+        correctAnswer = "你,什么？",
+        audioToSpeak = "你的生肖是什么？"
+    ),
+    Exercise(
         id = "u138_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

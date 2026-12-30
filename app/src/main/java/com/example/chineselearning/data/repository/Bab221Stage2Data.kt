@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u221_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工厂必须严格控制废气的排放标准",
+        targetPinyin = "Gōngchǎng bìxū yángé kòngzhì fèiqì de páifàng biāozhǔn",
+        targetTranslation = "Pabrik wajib mengontrol ketat standar emisi gas buang.",
+        dialogueSpeakerText = "废纸和塑料瓶回收后可以循环利用",
+        dialogueSpeakerPinyin = "Fèizhǐ hé sùliàopíng huíshōu hòu kěyǐ xúnhuán lìyòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("排放:páifàng", "工厂:Gōngchǎng", "必须:bìxū", "严格:yángé", "废气:fèiqì", "的:de", "标准:biāozhǔn", "控制:kòngzhì"),
+        correctAnswer = "工厂,必须,严格,控制,废气,的,排放,标准",
+        audioToSpeak = "工厂必须严格控制废气的排放标准"
+    ),
+    Exercise(
+        id = "u221_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "废纸和塑料瓶回收后可以循环利用",
+        targetPinyin = "Fèizhǐ hé sùliàopíng huíshōu hòu kěyǐ xúnhuán lìyòng",
+        targetTranslation = "Kertas bekas dan botol plastik setelah didaur ulang bisa dipakai kembali.",
+        dialogueSpeakerText = "工厂必须严格控制废气的排放标准",
+        dialogueSpeakerPinyin = "Gōngchǎng bìxū yángé kòngzhì fèiqì de páifàng biāozhǔn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("循环:xúnhuán", "利用:lìyòng", "回收:huíshōu", "和:hé", "可以:kěyǐ", "塑料瓶:sùliàopíng", "后:hòu", "废纸:Fèizhǐ"),
+        correctAnswer = "废纸,和,塑料瓶,回收,后,可以,循环,利用",
+        audioToSpeak = "废纸和塑料瓶回收后可以循环利用"
+    ),
+    Exercise(
+        id = "u221_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工厂必须严格控制废气的排放标准",
+        targetPinyin = "Gōngchǎng bìxū yángé kòngzhì fèiqì de páifàng biāozhǔn",
+        targetTranslation = "Pabrik wajib mengontrol ketat standar emisi gas buang.",
+        sentenceWithBlank = "____ 必须 严格 控制 废气 的 排放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工厂:Gōngchǎng", "标准:biāozhǔn", "排放:páifàng", "必须:bìxū"),
+        correctAnswer = "工厂,标准",
+        audioToSpeak = "工厂必须严格控制废气的排放标准"
+    ),
+    Exercise(
+        id = "u221_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "废纸和塑料瓶回收后可以循环利用",
+        targetPinyin = "Fèizhǐ hé sùliàopíng huíshōu hòu kěyǐ xúnhuán lìyòng",
+        targetTranslation = "Kertas bekas dan botol plastik setelah didaur ulang bisa dipakai kembali.",
+        sentenceWithBlank = "____ 和 塑料瓶 回收 后 可以 循环 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("废纸:Fèizhǐ", "利用:lìyòng", "循环:xúnhuán", "回收:huíshōu"),
+        correctAnswer = "废纸,利用",
+        audioToSpeak = "废纸和塑料瓶回收后可以循环利用"
+    ),
+    Exercise(
         id = "u221_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u160_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "商店九点开始营业。",
+        targetPinyin = "Shāngdiàn jiǔdiǎn kāishǐ yíngyè.",
+        targetTranslation = "Toko mulai buka pukul sembilan.",
+        dialogueSpeakerText = "这里是商业中心。",
+        dialogueSpeakerPinyin = "Zhèlǐ shì shāngyè zhōngxīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("商店:Shāngdiàn", "营业。:yíngyè.", "九点:jiǔdiǎn", "开始:kāishǐ"),
+        correctAnswer = "商店,九点,开始,营业。",
+        audioToSpeak = "商店九点开始营业。"
+    ),
+    Exercise(
+        id = "u160_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里是商业中心。",
+        targetPinyin = "Zhèlǐ shì shāngyè zhōngxīn.",
+        targetTranslation = "Di sini adalah pusat bisnis.",
+        dialogueSpeakerText = "商店九点开始营业。",
+        dialogueSpeakerPinyin = "Shāngdiàn jiǔdiǎn kāishǐ yíngyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "中心。:zhōngxīn.", "这里:Zhèlǐ", "商业:shāngyè"),
+        correctAnswer = "这里,是,商业,中心。",
+        audioToSpeak = "这里是商业中心。"
+    ),
+    Exercise(
+        id = "u160_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "商店九点开始营业。",
+        targetPinyin = "Shāngdiàn jiǔdiǎn kāishǐ yíngyè.",
+        targetTranslation = "Toko mulai buka pukul sembilan.",
+        sentenceWithBlank = "____ 九点 开始 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("商店:Shāngdiàn", "营业。:yíngyè.", "九点:jiǔdiǎn", "开始:kāishǐ"),
+        correctAnswer = "商店,营业。",
+        audioToSpeak = "商店九点开始营业。"
+    ),
+    Exercise(
+        id = "u160_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里是商业中心。",
+        targetPinyin = "Zhèlǐ shì shāngyè zhōngxīn.",
+        targetTranslation = "Di sini adalah pusat bisnis.",
+        sentenceWithBlank = "____ 是 商业 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "中心。:zhōngxīn.", "是:shì", "商业:shāngyè"),
+        correctAnswer = "这里,中心。",
+        audioToSpeak = "这里是商业中心。"
+    ),
+    Exercise(
         id = "u160_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u234_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我把这个通知传达给大家",
+        targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
+        targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+        dialogueSpeakerText = "光纤让数据传输速度变得很快",
+        dialogueSpeakerPinyin = "Guāngxiān ràng shùjù chuánshū sùdù biànde hěn kuài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("把:bǎ", "帮我:bāngwǒ", "这个:zhège", "给:gěi", "传达:chuándá", "通知:tōngzhī", "大家:dàjiā", "请:Qǐng"),
+        correctAnswer = "请,帮我,把,这个,通知,传达,给,大家",
+        audioToSpeak = "请帮我把这个通知传达给大家。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "光纤让数据传输速度变得很快",
+        targetPinyin = "Guāngxiān ràng shùjù chuánshū sùdù biànde hěn kuài",
+        targetTranslation = "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
+        dialogueSpeakerText = "请帮我把这个通知传达给大家",
+        dialogueSpeakerPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("让:ràng", "传输:chuánshū", "光纤:Guāngxiān", "很:hěn", "快:kuài", "速度:sùdù", "数据:shùjù", "变得:biànde"),
+        correctAnswer = "光纤,让,数据,传输,速度,变得,很,快",
+        audioToSpeak = "光纤让数据传输速度变得很快。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我把这个通知传达给大家",
+        targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
+        targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
+        sentenceWithBlank = "____ 帮我 把 这个 通知 传达 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "大家:dàjiā", "把:bǎ", "帮我:bāngwǒ"),
+        correctAnswer = "请,大家",
+        audioToSpeak = "请帮我把这个通知传达给大家。"
+    ),
+    Exercise(
+        id = "u234_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "光纤让数据传输速度变得很快",
+        targetPinyin = "Guāngxiān ràng shùjù chuánshū sùdù biànde hěn kuài",
+        targetTranslation = "Serat optik membuat kecepatan transmisi data menjadi sangat cepat.",
+        sentenceWithBlank = "____ 让 数据 传输 速度 变得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("光纤:Guāngxiān", "快:kuài", "让:ràng", "传输:chuánshū"),
+        correctAnswer = "光纤,快",
+        audioToSpeak = "光纤让数据传输速度变得很快。"
+    ),
+    Exercise(
         id = "u234_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

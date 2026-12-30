@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u236_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末爸爸经常和邻居下围棋",
+        targetPinyin = "Zhōumò bàba jīngcháng hé línjū xià wéiqí",
+        targetTranslation = "Akhir pekan Ayah sering bermain catur Go bersama tetangga.",
+        dialogueSpeakerText = "老师对同学们的提问一一作了回答",
+        dialogueSpeakerPinyin = "Lǎoshī duì tóngxuémende tíwèn yīyī zuòle huídá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("和:hé", "邻居:línjū", "周末:Zhōumò", "经常:jīngcháng", "下:xià", "围棋:wéiqí", "爸爸:bàba"),
+        correctAnswer = "周末,爸爸,经常,和,邻居,下,围棋",
+        audioToSpeak = "周末爸爸经常和邻居下围棋。"
+    ),
+    Exercise(
+        id = "u236_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师对同学们的提问一一作了回答",
+        targetPinyin = "Lǎoshī duì tóngxuémende tíwèn yīyī zuòle huídá",
+        targetTranslation = "Guru menjawab pertanyaan para siswa satu per satu.",
+        dialogueSpeakerText = "周末爸爸经常和邻居下围棋",
+        dialogueSpeakerPinyin = "Zhōumò bàba jīngcháng hé línjū xià wéiqí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("回答:huídá", "老师:Lǎoshī", "对:duì", "作了:zuòle", "同学们的:tóngxuémende", "一一:yīyī", "提问:tíwèn"),
+        correctAnswer = "老师,对,同学们的,提问,一一,作了,回答",
+        audioToSpeak = "老师对同学们的提问一一作了回答。"
+    ),
+    Exercise(
+        id = "u236_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末爸爸经常和邻居下围棋",
+        targetPinyin = "Zhōumò bàba jīngcháng hé línjū xià wéiqí",
+        targetTranslation = "Akhir pekan Ayah sering bermain catur Go bersama tetangga.",
+        sentenceWithBlank = "____ 爸爸 经常 和 邻居 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "围棋:wéiqí", "和:hé", "邻居:línjū"),
+        correctAnswer = "周末,围棋",
+        audioToSpeak = "周末爸爸经常和邻居下围棋。"
+    ),
+    Exercise(
+        id = "u236_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师对同学们的提问一一作了回答",
+        targetPinyin = "Lǎoshī duì tóngxuémende tíwèn yīyī zuòle huídá",
+        targetTranslation = "Guru menjawab pertanyaan para siswa satu per satu.",
+        sentenceWithBlank = "____ 对 同学们的 提问 一一 作了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "回答:huídá", "对:duì", "作了:zuòle"),
+        correctAnswer = "老师,回答",
+        audioToSpeak = "老师对同学们的提问一一作了回答。"
+    ),
+    Exercise(
         id = "u236_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

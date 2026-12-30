@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u65_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的人很友好。",
+        targetPinyin = "Zhèlǐ de rén hěn yǒuhǎo.",
+        targetTranslation = "Orang-orang di sini sangat ramah.",
+        dialogueSpeakerText = "这个故事真好笑。",
+        dialogueSpeakerPinyin = "Zhège gùshi zhēn hǎoxiào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "友好。:yǒuhǎo.", "人:rén", "这里:Zhèlǐ", "的:de"),
+        correctAnswer = "这里,的,人,很,友好。",
+        audioToSpeak = "这里的人很友好。"
+    ),
+    Exercise(
+        id = "u65_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事真好笑。",
+        targetPinyin = "Zhège gùshi zhēn hǎoxiào.",
+        targetTranslation = "Cerita ini sungguh lucu.",
+        dialogueSpeakerText = "这里的人很友好。",
+        dialogueSpeakerPinyin = "Zhèlǐ de rén hěn yǒuhǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "这个:Zhège", "好笑。:hǎoxiào.", "故事:gùshi"),
+        correctAnswer = "这个,故事,真,好笑。",
+        audioToSpeak = "这个故事真好笑。"
+    ),
+    Exercise(
+        id = "u65_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的人很友好。",
+        targetPinyin = "Zhèlǐ de rén hěn yǒuhǎo.",
+        targetTranslation = "Orang-orang di sini sangat ramah.",
+        sentenceWithBlank = "____ 的 人 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "友好。:yǒuhǎo.", "很:hěn", "人:rén"),
+        correctAnswer = "这里,友好。",
+        audioToSpeak = "这里的人很友好。"
+    ),
+    Exercise(
+        id = "u65_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事真好笑。",
+        targetPinyin = "Zhège gùshi zhēn hǎoxiào.",
+        targetTranslation = "Cerita ini sungguh lucu.",
+        sentenceWithBlank = "____ 故事 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好笑。:hǎoxiào.", "真:zhēn", "故事:gùshi"),
+        correctAnswer = "这个,好笑。",
+        audioToSpeak = "这个故事真好笑。"
+    ),
+    Exercise(
         id = "u65_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u124_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条河水很浅。",
+        targetPinyin = "Zhètiáo hé shuǐ hěn qiǎn.",
+        targetTranslation = "Air sungai ini sangat dangkal.",
+        dialogueSpeakerText = "请注意每个细节。",
+        dialogueSpeakerPinyin = "Qǐng zhùyì měigè xìjié.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这条:Zhètiáo", "河:hé", "浅。:qiǎn.", "很:hěn", "水:shuǐ"),
+        correctAnswer = "这条,河,水,很,浅。",
+        audioToSpeak = "这条河水很浅。"
+    ),
+    Exercise(
+        id = "u124_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请注意每个细节。",
+        targetPinyin = "Qǐng zhùyì měigè xìjié.",
+        targetTranslation = "Harap perhatikan setiap detail.",
+        dialogueSpeakerText = "这条河水很浅。",
+        dialogueSpeakerPinyin = "Zhètiáo hé shuǐ hěn qiǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "细节。:xìjié.", "注意:zhùyì", "每个:měigè"),
+        correctAnswer = "请,注意,每个,细节。",
+        audioToSpeak = "请注意每个细节。"
+    ),
+    Exercise(
+        id = "u124_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条河水很浅。",
+        targetPinyin = "Zhètiáo hé shuǐ hěn qiǎn.",
+        targetTranslation = "Air sungai ini sangat dangkal.",
+        sentenceWithBlank = "____ 河 水 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "浅。:qiǎn.", "河:hé", "很:hěn"),
+        correctAnswer = "这条,浅。",
+        audioToSpeak = "这条河水很浅。"
+    ),
+    Exercise(
+        id = "u124_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请注意每个细节。",
+        targetPinyin = "Qǐng zhùyì měigè xìjié.",
+        targetTranslation = "Harap perhatikan setiap detail.",
+        sentenceWithBlank = "____ 注意 每个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "细节。:xìjié.", "注意:zhùyì", "每个:měigè"),
+        correctAnswer = "请,细节。",
+        audioToSpeak = "请注意每个细节。"
+    ),
+    Exercise(
         id = "u124_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

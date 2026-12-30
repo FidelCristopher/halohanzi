@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u58_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我今天心情很好。",
+        targetPinyin = "Wǒ jīntiān xīnqíng hěn hǎo.",
+        targetTranslation = "Suasana hati saya hari ini sangat baik.",
+        dialogueSpeakerText = "你感觉怎么样？",
+        dialogueSpeakerPinyin = "Nǐ gǎnjué zěnmeyàng?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("心情:xīnqíng", "很:hěn", "今天:jīntiān", "我:Wǒ", "好。:hǎo."),
+        correctAnswer = "我,今天,心情,很,好。",
+        audioToSpeak = "我今天心情很好。"
+    ),
+    Exercise(
+        id = "u58_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你感觉怎么样？",
+        targetPinyin = "Nǐ gǎnjué zěnmeyàng?",
+        targetTranslation = "Bagaimana perasaanmu?",
+        dialogueSpeakerText = "我今天心情很好。",
+        dialogueSpeakerPinyin = "Wǒ jīntiān xīnqíng hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:Nǐ", "感觉:gǎnjué", "怎么样？:zěnmeyàng?"),
+        correctAnswer = "你,感觉,怎么样？",
+        audioToSpeak = "你感觉怎么样？"
+    ),
+    Exercise(
+        id = "u58_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我今天心情很好。",
+        targetPinyin = "Wǒ jīntiān xīnqíng hěn hǎo.",
+        targetTranslation = "Suasana hati saya hari ini sangat baik.",
+        sentenceWithBlank = "____ 今天 心情 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "好。:hǎo.", "心情:xīnqíng", "很:hěn"),
+        correctAnswer = "我,好。",
+        audioToSpeak = "我今天心情很好。"
+    ),
+    Exercise(
+        id = "u58_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你感觉怎么样？",
+        targetPinyin = "Nǐ gǎnjué zěnmeyàng?",
+        targetTranslation = "Bagaimana perasaanmu?",
+        sentenceWithBlank = "____ 感觉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "怎么样？:zěnmeyàng?", "感觉:gǎnjué", "心情:xīnqíng"),
+        correctAnswer = "你,怎么样？",
+        audioToSpeak = "你感觉怎么样？"
+    ),
+    Exercise(
         id = "u58_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

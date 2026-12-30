@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u149_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你这样说太过分。",
+        targetPinyin = "Nǐ zhèyàng shuō tài guòfèn.",
+        targetTranslation = "Kamu bicara begitu terlalu berlebihan.",
+        dialogueSpeakerText = "今天天气真糟糕。",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì zhēn zāogāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "太:tài", "这样:zhèyàng", "说:shuō", "过分。:guòfèn."),
+        correctAnswer = "你,这样,说,太,过分。",
+        audioToSpeak = "你这样说太过分。"
+    ),
+    Exercise(
+        id = "u149_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气真糟糕。",
+        targetPinyin = "Jīntiān tiānqì zhēn zāogāo.",
+        targetTranslation = "Cuaca hari ini sungguh buruk.",
+        dialogueSpeakerText = "你这样说太过分。",
+        dialogueSpeakerPinyin = "Nǐ zhèyàng shuō tài guòfèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("糟糕。:zāogāo.", "今天:Jīntiān", "天气:tiānqì", "真:zhēn"),
+        correctAnswer = "今天,天气,真,糟糕。",
+        audioToSpeak = "今天天气真糟糕。"
+    ),
+    Exercise(
+        id = "u149_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你这样说太过分。",
+        targetPinyin = "Nǐ zhèyàng shuō tài guòfèn.",
+        targetTranslation = "Kamu bicara begitu terlalu berlebihan.",
+        sentenceWithBlank = "____ 这样 说 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "过分。:guòfèn.", "太:tài", "这样:zhèyàng"),
+        correctAnswer = "你,过分。",
+        audioToSpeak = "你这样说太过分。"
+    ),
+    Exercise(
+        id = "u149_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气真糟糕。",
+        targetPinyin = "Jīntiān tiānqì zhēn zāogāo.",
+        targetTranslation = "Cuaca hari ini sungguh buruk.",
+        sentenceWithBlank = "____ 天气 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "糟糕。:zāogāo.", "天气:tiānqì", "真:zhēn"),
+        correctAnswer = "今天,糟糕。",
+        audioToSpeak = "今天天气真糟糕。"
+    ),
+    Exercise(
         id = "u149_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

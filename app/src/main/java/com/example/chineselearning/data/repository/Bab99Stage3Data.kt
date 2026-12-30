@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u99_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他想当老师。",
+        targetPinyin = "Tā xiǎng dāng lǎoshī.",
+        targetTranslation = "Dia ingin menjadi guru.",
+        dialogueSpeakerText = "当时我不在家。",
+        dialogueSpeakerPinyin = "Dāngshí wǒ bú zài jiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("当:dāng", "老师。:lǎoshī.", "他:Tā", "想:xiǎng"),
+        correctAnswer = "他,想,当,老师。",
+        audioToSpeak = "他想当老师。"
+    ),
+    Exercise(
+        id = "u99_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当时我不在家。",
+        targetPinyin = "Dāngshí wǒ bú zài jiā.",
+        targetTranslation = "Pada saat itu aku tidak di rumah.",
+        dialogueSpeakerText = "他想当老师。",
+        dialogueSpeakerPinyin = "Tā xiǎng dāng lǎoshī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "当时:Dāngshí", "不:bú", "在:zài", "家。:jiā."),
+        correctAnswer = "当时,我,不,在,家。",
+        audioToSpeak = "当时我不在家。"
+    ),
+    Exercise(
+        id = "u99_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他想当老师。",
+        targetPinyin = "Tā xiǎng dāng lǎoshī.",
+        targetTranslation = "Dia ingin menjadi guru.",
+        sentenceWithBlank = "____ 想 当 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "老师。:lǎoshī.", "当:dāng", "想:xiǎng"),
+        correctAnswer = "他,老师。",
+        audioToSpeak = "他想当老师。"
+    ),
+    Exercise(
+        id = "u99_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当时我不在家。",
+        targetPinyin = "Dāngshí wǒ bú zài jiā.",
+        targetTranslation = "Pada saat itu aku tidak di rumah.",
+        sentenceWithBlank = "____ 我 不 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当时:Dāngshí", "家。:jiā.", "我:wǒ", "不:bú"),
+        correctAnswer = "当时,家。",
+        audioToSpeak = "当时我不在家。"
+    ),
+    Exercise(
         id = "u99_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

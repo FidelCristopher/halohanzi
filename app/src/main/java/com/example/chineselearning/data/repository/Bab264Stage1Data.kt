@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u264_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "阅读好书能够滋养心灵带来内心平静",
+        targetPinyin = "Yuèdú hǎoshū nénggòu zīyǎng xīnlíng dàilái nèixīn píngjìng",
+        targetTranslation = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan.",
+        dialogueSpeakerText = "正是坚定的信念支撑他走过艰难岁月",
+        dialogueSpeakerPinyin = "Zhèngshì jiāndìngde xìnniàn zhīchēng tā zǒuguò jiānnán suìyuè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("带来:dàilái", "阅读:Yuèdú", "好书:hǎoshū", "能够:nénggòu", "滋养:zīyǎng", "平静:píngjìng", "内心:nèixīn", "心灵:xīnlíng"),
+        correctAnswer = "阅读,好书,能够,滋养,心灵,带来,内心,平静",
+        audioToSpeak = "阅读好书能够滋养心灵带来内心平静。"
+    ),
+    Exercise(
+        id = "u264_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "正是坚定的信念支撑他走过艰难岁月",
+        targetPinyin = "Zhèngshì jiāndìngde xìnniàn zhīchēng tā zǒuguò jiānnán suìyuè",
+        targetTranslation = "Keyakinan teguhlah yang menopangnya melewati masa-masa sulit.",
+        dialogueSpeakerText = "阅读好书能够滋养心灵带来内心平静",
+        dialogueSpeakerPinyin = "Yuèdú hǎoshū nénggòu zīyǎng xīnlíng dàilái nèixīn píngjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:tā", "岁月:suìyuè", "艰难:jiānnán", "正是:Zhèngshì", "坚定的:jiāndìngde", "走过:zǒuguò", "信念:xìnniàn", "支撑:zhīchēng"),
+        correctAnswer = "正是,坚定的,信念,支撑,他,走过,艰难,岁月",
+        audioToSpeak = "正是坚定的信念支撑他走过艰难岁月。"
+    ),
+    Exercise(
+        id = "u264_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "阅读好书能够滋养心灵带来内心平静",
+        targetPinyin = "Yuèdú hǎoshū nénggòu zīyǎng xīnlíng dàilái nèixīn píngjìng",
+        targetTranslation = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan.",
+        sentenceWithBlank = "____ 好书 能够 滋养 心灵 带来 内心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("阅读:Yuèdú", "平静:píngjìng", "带来:dàilái", "好书:hǎoshū"),
+        correctAnswer = "阅读,平静",
+        audioToSpeak = "阅读好书能够滋养心灵带来内心平静。"
+    ),
+    Exercise(
+        id = "u264_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "正是坚定的信念支撑他走过艰难岁月",
+        targetPinyin = "Zhèngshì jiāndìngde xìnniàn zhīchēng tā zǒuguò jiānnán suìyuè",
+        targetTranslation = "Keyakinan teguhlah yang menopangnya melewati masa-masa sulit.",
+        sentenceWithBlank = "____ 坚定的 信念 支撑 他 走过 艰难 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("正是:Zhèngshì", "岁月:suìyuè", "他:tā", "艰难:jiānnán"),
+        correctAnswer = "正是,岁月",
+        audioToSpeak = "正是坚定的信念支撑他走过艰难岁月。"
+    ),
+    Exercise(
         id = "u264_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

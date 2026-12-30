@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u273_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "许多专家非常看好新能源产业的未来",
+        targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
+        targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+        dialogueSpeakerText = "出门早点走就算堵车也不至于迟到",
+        dialogueSpeakerPinyin = "Chūmén zǎodiǎn zǒu jiùsuàn dǔchē yě búzhìyú chídào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("许多:Xǔduō", "专家:zhuānjiā", "的:de", "新能源:xīnnéngyuán", "看好:kànhǎo", "未来:wèilái", "产业:chǎnyè", "非常:fēicháng"),
+        correctAnswer = "许多,专家,非常,看好,新能源,产业,的,未来",
+        audioToSpeak = "许多专家非常看好新能源产业的未来。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门早点走就算堵车也不至于迟到",
+        targetPinyin = "Chūmén zǎodiǎn zǒu jiùsuàn dǔchē yě búzhìyú chídào",
+        targetTranslation = "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
+        dialogueSpeakerText = "许多专家非常看好新能源产业的未来",
+        dialogueSpeakerPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("堵车:dǔchē", "出门:Chūmén", "走:zǒu", "迟到:chídào", "不至于:búzhìyú", "就算:jiùsuàn", "也:yě", "早点:zǎodiǎn"),
+        correctAnswer = "出门,早点,走,就算,堵车,也,不至于,迟到",
+        audioToSpeak = "出门早点走就算堵车也不至于迟到。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "许多专家非常看好新能源产业的未来",
+        targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
+        targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
+        sentenceWithBlank = "____ 专家 非常 看好 新能源 产业 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("许多:Xǔduō", "未来:wèilái", "专家:zhuānjiā", "的:de"),
+        correctAnswer = "许多,未来",
+        audioToSpeak = "许多专家非常看好新能源产业的未来。"
+    ),
+    Exercise(
+        id = "u273_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门早点走就算堵车也不至于迟到",
+        targetPinyin = "Chūmén zǎodiǎn zǒu jiùsuàn dǔchē yě búzhìyú chídào",
+        targetTranslation = "Berangkat lebih awal, kalaupun macet tidak sampai terlambat.",
+        sentenceWithBlank = "____ 早点 走 就算 堵车 也 不至于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "迟到:chídào", "堵车:dǔchē", "走:zǒu"),
+        correctAnswer = "出门,迟到",
+        audioToSpeak = "出门早点走就算堵车也不至于迟到。"
+    ),
+    Exercise(
         id = "u273_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

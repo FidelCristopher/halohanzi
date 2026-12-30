@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u81_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们正在过安检。",
+        targetPinyin = "Wǒmen zhèngzài guò ānjiǎn.",
+        targetTranslation = "Kami sedang melewati pemeriksaan keamanan.",
+        dialogueSpeakerText = "现在开始登机了。",
+        dialogueSpeakerPinyin = "Xiànzài kāishǐ dēngjī le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "安检。:ānjiǎn.", "过:guò", "正在:zhèngzài"),
+        correctAnswer = "我们,正在,过,安检。",
+        audioToSpeak = "我们正在过安检。"
+    ),
+    Exercise(
+        id = "u81_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在开始登机了。",
+        targetPinyin = "Xiànzài kāishǐ dēngjī le.",
+        targetTranslation = "Sekarang mulai naik pesawat.",
+        dialogueSpeakerText = "我们正在过安检。",
+        dialogueSpeakerPinyin = "Wǒmen zhèngzài guò ānjiǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("现在:Xiànzài", "了。:le.", "登机:dēngjī", "开始:kāishǐ"),
+        correctAnswer = "现在,开始,登机,了。",
+        audioToSpeak = "现在开始登机了。"
+    ),
+    Exercise(
+        id = "u81_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们正在过安检。",
+        targetPinyin = "Wǒmen zhèngzài guò ānjiǎn.",
+        targetTranslation = "Kami sedang melewati pemeriksaan keamanan.",
+        sentenceWithBlank = "____ 正在 过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "安检。:ānjiǎn.", "过:guò", "正在:zhèngzài"),
+        correctAnswer = "我们,安检。",
+        audioToSpeak = "我们正在过安检。"
+    ),
+    Exercise(
+        id = "u81_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在开始登机了。",
+        targetPinyin = "Xiànzài kāishǐ dēngjī le.",
+        targetTranslation = "Sekarang mulai naik pesawat.",
+        sentenceWithBlank = "____ 开始 登机 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "了。:le.", "登机:dēngjī", "开始:kāishǐ"),
+        correctAnswer = "现在,了。",
+        audioToSpeak = "现在开始登机了。"
+    ),
+    Exercise(
         id = "u81_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

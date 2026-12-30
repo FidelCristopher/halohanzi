@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u100_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是优秀学生。",
+        targetPinyin = "Tā shì yōuxiù xuésheng.",
+        targetTranslation = "Dia adalah siswa yang unggul.",
+        dialogueSpeakerText = "这个包真值！",
+        dialogueSpeakerPinyin = "Zhège bāo zhēn zhí!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("优秀:yōuxiù", "学生。:xuésheng.", "是:shì", "她:Tā"),
+        correctAnswer = "她,是,优秀,学生。",
+        audioToSpeak = "她是优秀学生。"
+    ),
+    Exercise(
+        id = "u100_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个包真值！",
+        targetPinyin = "Zhège bāo zhēn zhí!",
+        targetTranslation = "Tas ini sungguh sepadan harganya!",
+        dialogueSpeakerText = "她是优秀学生。",
+        dialogueSpeakerPinyin = "Tā shì yōuxiù xuésheng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "值！:zhí!", "包:bāo", "真:zhēn"),
+        correctAnswer = "这个,包,真,值！",
+        audioToSpeak = "这个包真值！"
+    ),
+    Exercise(
+        id = "u100_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是优秀学生。",
+        targetPinyin = "Tā shì yōuxiù xuésheng.",
+        targetTranslation = "Dia adalah siswa yang unggul.",
+        sentenceWithBlank = "____ 是 优秀 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "学生。:xuésheng.", "优秀:yōuxiù", "是:shì"),
+        correctAnswer = "她,学生。",
+        audioToSpeak = "她是优秀学生。"
+    ),
+    Exercise(
+        id = "u100_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个包真值！",
+        targetPinyin = "Zhège bāo zhēn zhí!",
+        targetTranslation = "Tas ini sungguh sepadan harganya!",
+        sentenceWithBlank = "____ 包 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "值！:zhí!", "包:bāo", "真:zhēn"),
+        correctAnswer = "这个,值！",
+        audioToSpeak = "这个包真值！"
+    ),
+    Exercise(
         id = "u100_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab158Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u158_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢分享快乐。",
+        targetPinyin = "Wǒ xǐhuan fēnxiǎng kuàilè.",
+        targetTranslation = "Saya suka berbagi kebahagiaan.",
+        dialogueSpeakerText = "这是我的秘密。",
+        dialogueSpeakerPinyin = "Zhè shì wǒ de mìmì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("分享:fēnxiǎng", "我:Wǒ", "喜欢:xǐhuan", "快乐。:kuàilè."),
+        correctAnswer = "我,喜欢,分享,快乐。",
+        audioToSpeak = "我喜欢分享快乐。"
+    ),
+    Exercise(
+        id = "u158_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的秘密。",
+        targetPinyin = "Zhè shì wǒ de mìmì.",
+        targetTranslation = "Ini adalah rahasia saya.",
+        dialogueSpeakerText = "我喜欢分享快乐。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan fēnxiǎng kuàilè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "我:wǒ", "的:de", "秘密。:mìmì.", "是:shì"),
+        correctAnswer = "这,是,我,的,秘密。",
+        audioToSpeak = "这是我的秘密。"
+    ),
+    Exercise(
+        id = "u158_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢分享快乐。",
+        targetPinyin = "Wǒ xǐhuan fēnxiǎng kuàilè.",
+        targetTranslation = "Saya suka berbagi kebahagiaan.",
+        sentenceWithBlank = "____ 喜欢 分享 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "快乐。:kuàilè.", "分享:fēnxiǎng", "喜欢:xǐhuan"),
+        correctAnswer = "我,快乐。",
+        audioToSpeak = "我喜欢分享快乐。"
+    ),
+    Exercise(
+        id = "u158_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的秘密。",
+        targetPinyin = "Zhè shì wǒ de mìmì.",
+        targetTranslation = "Ini adalah rahasia saya.",
+        sentenceWithBlank = "____ 是 我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "秘密。:mìmì.", "我:wǒ", "的:de"),
+        correctAnswer = "这,秘密。",
+        audioToSpeak = "这是我的秘密。"
+    ),
+    Exercise(
         id = "u158_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

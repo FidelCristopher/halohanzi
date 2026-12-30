@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u53_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喝咖啡或者喝茶都可以",
+        targetPinyin = "Hēkāfēi huòzhě hēchá dōu kěyǐ",
+        targetTranslation = "Minum kopi atau minum teh sama-sama boleh.",
+        dialogueSpeakerText = "先吃早饭然后去上班",
+        dialogueSpeakerPinyin = "Xiānchī zǎofàn ránhòu qù shàngbān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("可以:kěyǐ", "都:dōu", "喝茶:hēchá", "或者:huòzhě", "喝咖啡:Hēkāfēi"),
+        correctAnswer = "喝咖啡,或者,喝茶,都,可以",
+        audioToSpeak = "喝咖啡或者喝茶都可以。"
+    ),
+    Exercise(
+        id = "u53_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "先吃早饭然后去上班",
+        targetPinyin = "Xiānchī zǎofàn ránhòu qù shàngbān",
+        targetTranslation = "Sarapan dulu kemudian berangkat kerja.",
+        dialogueSpeakerText = "喝咖啡或者喝茶都可以",
+        dialogueSpeakerPinyin = "Hēkāfēi huòzhě hēchá dōu kěyǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早饭:zǎofàn", "然后:ránhòu", "去:qù", "先吃:Xiānchī", "上班:shàngbān"),
+        correctAnswer = "先吃,早饭,然后,去,上班",
+        audioToSpeak = "先吃早饭然后去上班。"
+    ),
+    Exercise(
+        id = "u53_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喝咖啡或者喝茶都可以",
+        targetPinyin = "Hēkāfēi huòzhě hēchá dōu kěyǐ",
+        targetTranslation = "Minum kopi atau minum teh sama-sama boleh.",
+        sentenceWithBlank = "____ 或者 喝茶 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喝咖啡:Hēkāfēi", "可以:kěyǐ", "都:dōu", "喝茶:hēchá"),
+        correctAnswer = "喝咖啡,可以",
+        audioToSpeak = "喝咖啡或者喝茶都可以。"
+    ),
+    Exercise(
+        id = "u53_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "先吃早饭然后去上班",
+        targetPinyin = "Xiānchī zǎofàn ránhòu qù shàngbān",
+        targetTranslation = "Sarapan dulu kemudian berangkat kerja.",
+        sentenceWithBlank = "____ 早饭 然后 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("先吃:Xiānchī", "上班:shàngbān", "早饭:zǎofàn", "然后:ránhòu"),
+        correctAnswer = "先吃,上班",
+        audioToSpeak = "先吃早饭然后去上班。"
+    ),
+    Exercise(
         id = "u53_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

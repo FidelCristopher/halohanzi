@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u20_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "盒子里面是什么",
+        targetPinyin = "Hézi lǐmiàn shì shénme",
+        targetTranslation = "Di dalam kotak ada apa?",
+        dialogueSpeakerText = "外面太阳很暖和",
+        dialogueSpeakerPinyin = "Wàimiàn tàiyáng hěn nuǎnhuo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "里面:lǐmiàn", "什么:shénme", "盒子:Hézi"),
+        correctAnswer = "盒子,里面,是,什么",
+        audioToSpeak = "盒子里面是什么。"
+    ),
+    Exercise(
+        id = "u20_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面太阳很暖和",
+        targetPinyin = "Wàimiàn tàiyáng hěn nuǎnhuo",
+        targetTranslation = "Di luar sinar matahari sangat hangat.",
+        dialogueSpeakerText = "盒子里面是什么",
+        dialogueSpeakerPinyin = "Hézi lǐmiàn shì shénme",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "暖和:nuǎnhuo", "外面:Wàimiàn", "太阳:tàiyáng"),
+        correctAnswer = "外面,太阳,很,暖和",
+        audioToSpeak = "外面太阳很暖和。"
+    ),
+    Exercise(
+        id = "u20_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "盒子里面是什么",
+        targetPinyin = "Hézi lǐmiàn shì shénme",
+        targetTranslation = "Di dalam kotak ada apa?",
+        sentenceWithBlank = "____ 里面 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("盒子:Hézi", "什么:shénme", "是:shì", "里面:lǐmiàn"),
+        correctAnswer = "盒子,什么",
+        audioToSpeak = "盒子里面是什么。"
+    ),
+    Exercise(
+        id = "u20_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面太阳很暖和",
+        targetPinyin = "Wàimiàn tàiyáng hěn nuǎnhuo",
+        targetTranslation = "Di luar sinar matahari sangat hangat.",
+        sentenceWithBlank = "____ 太阳 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "暖和:nuǎnhuo", "很:hěn", "太阳:tàiyáng"),
+        correctAnswer = "外面,暖和",
+        audioToSpeak = "外面太阳很暖和。"
+    ),
+    Exercise(
         id = "u20_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

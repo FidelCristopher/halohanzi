@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u6_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下班后我马上回家",
+        targetPinyin = "Xiàbān hòu wǒ mǎshàng huíjiā",
+        targetTranslation = "Sepulang kerja saya langsung pulang ke rumah.",
+        dialogueSpeakerText = "你住在哪儿",
+        dialogueSpeakerPinyin = "Nǐ zhù zài nǎr",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("马上:mǎshàng", "后:hòu", "我:wǒ", "下班:Xiàbān", "回家:huíjiā"),
+        correctAnswer = "下班,后,我,马上,回家",
+        audioToSpeak = "下班后我马上回家。"
+    ),
+    Exercise(
+        id = "u6_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你住在哪儿",
+        targetPinyin = "Nǐ zhù zài nǎr",
+        targetTranslation = "Kamu tinggal di mana?",
+        dialogueSpeakerText = "下班后我马上回家",
+        dialogueSpeakerPinyin = "Xiàbān hòu wǒ mǎshàng huíjiā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "住:zhù", "你:Nǐ", "哪儿:nǎr"),
+        correctAnswer = "你,住,在,哪儿",
+        audioToSpeak = "你住在哪儿。"
+    ),
+    Exercise(
+        id = "u6_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下班后我马上回家",
+        targetPinyin = "Xiàbān hòu wǒ mǎshàng huíjiā",
+        targetTranslation = "Sepulang kerja saya langsung pulang ke rumah.",
+        sentenceWithBlank = "____ 后 我 马上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下班:Xiàbān", "回家:huíjiā", "马上:mǎshàng", "后:hòu"),
+        correctAnswer = "下班,回家",
+        audioToSpeak = "下班后我马上回家。"
+    ),
+    Exercise(
+        id = "u6_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你住在哪儿",
+        targetPinyin = "Nǐ zhù zài nǎr",
+        targetTranslation = "Kamu tinggal di mana?",
+        sentenceWithBlank = "____ 住 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "哪儿:nǎr", "在:zài", "住:zhù"),
+        correctAnswer = "你,哪儿",
+        audioToSpeak = "你住在哪儿。"
+    ),
+    Exercise(
         id = "u6_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

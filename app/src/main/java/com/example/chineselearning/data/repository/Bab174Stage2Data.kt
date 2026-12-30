@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u174_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节是传统节日。",
+        targetPinyin = "Chūnjié shì chuántǒng jiérì.",
+        targetTranslation = "Imlek adalah hari raya tradisional.",
+        dialogueSpeakerText = "这是一个美丽的传说。",
+        dialogueSpeakerPinyin = "Zhèshì yígè měilìde chuánshuō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("春节:Chūnjié", "传统:chuántǒng", "节日。:jiérì.", "是:shì"),
+        correctAnswer = "春节,是,传统,节日。",
+        audioToSpeak = "春节是传统节日。"
+    ),
+    Exercise(
+        id = "u174_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是一个美丽的传说。",
+        targetPinyin = "Zhèshì yígè měilìde chuánshuō.",
+        targetTranslation = "Ini adalah sebuah legenda yang indah.",
+        dialogueSpeakerText = "春节是传统节日。",
+        dialogueSpeakerPinyin = "Chūnjié shì chuántǒng jiérì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这是:Zhèshì", "传说。:chuánshuō.", "美丽的:měilìde", "一个:yígè"),
+        correctAnswer = "这是,一个,美丽的,传说。",
+        audioToSpeak = "这是一个美丽的传说。"
+    ),
+    Exercise(
+        id = "u174_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节是传统节日。",
+        targetPinyin = "Chūnjié shì chuántǒng jiérì.",
+        targetTranslation = "Imlek adalah hari raya tradisional.",
+        sentenceWithBlank = "____ 是 传统 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节:Chūnjié", "节日。:jiérì.", "传统:chuántǒng", "是:shì"),
+        correctAnswer = "春节,节日。",
+        audioToSpeak = "春节是传统节日。"
+    ),
+    Exercise(
+        id = "u174_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是一个美丽的传说。",
+        targetPinyin = "Zhèshì yígè měilìde chuánshuō.",
+        targetTranslation = "Ini adalah sebuah legenda yang indah.",
+        sentenceWithBlank = "____ 一个 美丽的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "传说。:chuánshuō.", "美丽的:měilìde", "一个:yígè"),
+        correctAnswer = "这是,传说。",
+        audioToSpeak = "这是一个美丽的传说。"
+    ),
+    Exercise(
         id = "u174_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

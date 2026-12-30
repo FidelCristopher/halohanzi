@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u126_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "箱子里头有书。",
+        targetPinyin = "Xiāngzi lǐtou yǒu shū.",
+        targetTranslation = "Di dalam kotak ada buku.",
+        dialogueSpeakerText = "他站在背后。",
+        dialogueSpeakerPinyin = "Tā zhàn zài bèihòu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "里头:lǐtou", "书。:shū.", "箱子:Xiāngzi"),
+        correctAnswer = "箱子,里头,有,书。",
+        audioToSpeak = "箱子里头有书。"
+    ),
+    Exercise(
+        id = "u126_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他站在背后。",
+        targetPinyin = "Tā zhàn zài bèihòu.",
+        targetTranslation = "Dia berdiri di belakang.",
+        dialogueSpeakerText = "箱子里头有书。",
+        dialogueSpeakerPinyin = "Xiāngzi lǐtou yǒu shū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "站:zhàn", "背后。:bèihòu.", "在:zài"),
+        correctAnswer = "他,站,在,背后。",
+        audioToSpeak = "他站在背后。"
+    ),
+    Exercise(
+        id = "u126_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "箱子里头有书。",
+        targetPinyin = "Xiāngzi lǐtou yǒu shū.",
+        targetTranslation = "Di dalam kotak ada buku.",
+        sentenceWithBlank = "____ 里头 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("箱子:Xiāngzi", "书。:shū.", "有:yǒu", "里头:lǐtou"),
+        correctAnswer = "箱子,书。",
+        audioToSpeak = "箱子里头有书。"
+    ),
+    Exercise(
+        id = "u126_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他站在背后。",
+        targetPinyin = "Tā zhàn zài bèihòu.",
+        targetTranslation = "Dia berdiri di belakang.",
+        sentenceWithBlank = "____ 站 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "背后。:bèihòu.", "站:zhàn", "在:zài"),
+        correctAnswer = "他,背后。",
+        audioToSpeak = "他站在背后。"
+    ),
+    Exercise(
         id = "u126_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

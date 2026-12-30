@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u131_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天她的情绪不错。",
+        targetPinyin = "Jīntiān tāde qíngxù búcuò.",
+        targetTranslation = "Suasana hatinya hari ini cukup baik.",
+        dialogueSpeakerText = "心理健康很重要。",
+        dialogueSpeakerPinyin = "Xīnlǐ jiànkāng hěn zhòngyào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不错。:búcuò.", "情绪:qíngxù", "今天:Jīntiān", "她的:tāde"),
+        correctAnswer = "今天,她的,情绪,不错。",
+        audioToSpeak = "今天她的情绪不错。"
+    ),
+    Exercise(
+        id = "u131_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "心理健康很重要。",
+        targetPinyin = "Xīnlǐ jiànkāng hěn zhòngyào.",
+        targetTranslation = "Kesehatan mental sangat penting.",
+        dialogueSpeakerText = "今天她的情绪不错。",
+        dialogueSpeakerPinyin = "Jīntiān tāde qíngxù búcuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "重要。:zhòngyào.", "心理:Xīnlǐ", "健康:jiànkāng"),
+        correctAnswer = "心理,健康,很,重要。",
+        audioToSpeak = "心理健康很重要。"
+    ),
+    Exercise(
+        id = "u131_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天她的情绪不错。",
+        targetPinyin = "Jīntiān tāde qíngxù búcuò.",
+        targetTranslation = "Suasana hatinya hari ini cukup baik.",
+        sentenceWithBlank = "____ 她的 情绪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "不错。:búcuò.", "情绪:qíngxù", "她的:tāde"),
+        correctAnswer = "今天,不错。",
+        audioToSpeak = "今天她的情绪不错。"
+    ),
+    Exercise(
+        id = "u131_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "心理健康很重要。",
+        targetPinyin = "Xīnlǐ jiànkāng hěn zhòngyào.",
+        targetTranslation = "Kesehatan mental sangat penting.",
+        sentenceWithBlank = "____ 健康 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("心理:Xīnlǐ", "重要。:zhòngyào.", "很:hěn", "健康:jiànkāng"),
+        correctAnswer = "心理,重要。",
+        audioToSpeak = "心理健康很重要。"
+    ),
+    Exercise(
         id = "u131_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

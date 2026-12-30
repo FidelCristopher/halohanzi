@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u84_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我租了一套房子。",
+        targetPinyin = "Wǒ zū le yítào fángzi.",
+        targetTranslation = "Saya menyewa sebuah rumah.",
+        dialogueSpeakerText = "房东对我们很好。",
+        dialogueSpeakerPinyin = "Fángdōng duì wǒmen hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一套:yítào", "我:Wǒ", "了:le", "房子。:fángzi.", "租:zū"),
+        correctAnswer = "我,租,了,一套,房子。",
+        audioToSpeak = "我租了一套房子。"
+    ),
+    Exercise(
+        id = "u84_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房东对我们很好。",
+        targetPinyin = "Fángdōng duì wǒmen hěn hǎo.",
+        targetTranslation = "Pemilik rumah sangat baik kepada kami.",
+        dialogueSpeakerText = "我租了一套房子。",
+        dialogueSpeakerPinyin = "Wǒ zū le yítào fángzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "对:duì", "好。:hǎo.", "房东:Fángdōng", "很:hěn"),
+        correctAnswer = "房东,对,我们,很,好。",
+        audioToSpeak = "房东对我们很好。"
+    ),
+    Exercise(
+        id = "u84_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我租了一套房子。",
+        targetPinyin = "Wǒ zū le yítào fángzi.",
+        targetTranslation = "Saya menyewa sebuah rumah.",
+        sentenceWithBlank = "____ 租 了 一套 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "房子。:fángzi.", "一套:yítào", "了:le"),
+        correctAnswer = "我,房子。",
+        audioToSpeak = "我租了一套房子。"
+    ),
+    Exercise(
+        id = "u84_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房东对我们很好。",
+        targetPinyin = "Fángdōng duì wǒmen hěn hǎo.",
+        targetTranslation = "Pemilik rumah sangat baik kepada kami.",
+        sentenceWithBlank = "____ 对 我们 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房东:Fángdōng", "好。:hǎo.", "我们:wǒmen", "对:duì"),
+        correctAnswer = "房东,好。",
+        audioToSpeak = "房东对我们很好。"
+    ),
+    Exercise(
         id = "u84_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

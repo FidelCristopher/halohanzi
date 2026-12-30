@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u241_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款耳机音质好而且性价比很高",
+        targetPinyin = "Zhèkuǎn ěrjī yīnzhì hǎo érqiě xìngjiàbǐ hěn gāo",
+        targetTranslation = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi.",
+        dialogueSpeakerText = "看目录可以快速找到需要的章节",
+        dialogueSpeakerPinyin = "Kàn mùlù kěyǐ kuàisù zhǎodào xūyào de zhāngjié",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("耳机:ěrjī", "很:hěn", "性价比:xìngjiàbǐ", "而且:érqiě", "高:gāo", "音质:yīnzhì", "好:hǎo", "这款:Zhèkuǎn"),
+        correctAnswer = "这款,耳机,音质,好,而且,性价比,很,高",
+        audioToSpeak = "这款耳机音质好而且性价比很高。"
+    ),
+    Exercise(
+        id = "u241_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看目录可以快速找到需要的章节",
+        targetPinyin = "Kàn mùlù kěyǐ kuàisù zhǎodào xūyào de zhāngjié",
+        targetTranslation = "Melihat daftar isi dapat menemukan bab yang dicari dengan cepat.",
+        dialogueSpeakerText = "这款耳机音质好而且性价比很高",
+        dialogueSpeakerPinyin = "Zhèkuǎn ěrjī yīnzhì hǎo érqiě xìngjiàbǐ hěn gāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "快速:kuàisù", "章节:zhāngjié", "目录:mùlù", "看:Kàn", "找到:zhǎodào", "需要:xūyào", "可以:kěyǐ"),
+        correctAnswer = "看,目录,可以,快速,找到,需要,的,章节",
+        audioToSpeak = "看目录可以快速找到需要的章节。"
+    ),
+    Exercise(
+        id = "u241_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款耳机音质好而且性价比很高",
+        targetPinyin = "Zhèkuǎn ěrjī yīnzhì hǎo érqiě xìngjiàbǐ hěn gāo",
+        targetTranslation = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi.",
+        sentenceWithBlank = "____ 耳机 音质 好 而且 性价比 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "高:gāo", "耳机:ěrjī", "很:hěn"),
+        correctAnswer = "这款,高",
+        audioToSpeak = "这款耳机音质好而且性价比很高。"
+    ),
+    Exercise(
+        id = "u241_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看目录可以快速找到需要的章节",
+        targetPinyin = "Kàn mùlù kěyǐ kuàisù zhǎodào xūyào de zhāngjié",
+        targetTranslation = "Melihat daftar isi dapat menemukan bab yang dicari dengan cepat.",
+        sentenceWithBlank = "____ 目录 可以 快速 找到 需要 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看:Kàn", "章节:zhāngjié", "的:de", "快速:kuàisù"),
+        correctAnswer = "看,章节",
+        audioToSpeak = "看目录可以快速找到需要的章节。"
+    ),
+    Exercise(
         id = "u241_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

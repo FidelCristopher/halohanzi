@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u34_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我饿了先吃饭吧",
+        targetPinyin = "Wǒè le xiān chīfàn ba",
+        targetTranslation = "Saya lapar, makan dulu yuk.",
+        dialogueSpeakerText = "这个西瓜真甜",
+        dialogueSpeakerPinyin = "Zhè gè xīguā zhēn tián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "吃饭:chīfàn", "我饿:Wǒè", "先:xiān", "吧:ba"),
+        correctAnswer = "我饿,了,先,吃饭,吧",
+        audioToSpeak = "我饿了先吃饭吧。"
+    ),
+    Exercise(
+        id = "u34_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个西瓜真甜",
+        targetPinyin = "Zhè gè xīguā zhēn tián",
+        targetTranslation = "Semangka ini manis sekali.",
+        dialogueSpeakerText = "我饿了先吃饭吧",
+        dialogueSpeakerPinyin = "Wǒè le xiān chīfàn ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "这:Zhè", "个:gè", "甜:tián", "西瓜:xīguā"),
+        correctAnswer = "这,个,西瓜,真,甜",
+        audioToSpeak = "这个西瓜真甜。"
+    ),
+    Exercise(
+        id = "u34_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我饿了先吃饭吧",
+        targetPinyin = "Wǒè le xiān chīfàn ba",
+        targetTranslation = "Saya lapar, makan dulu yuk.",
+        sentenceWithBlank = "____ 了 先 吃饭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我饿:Wǒè", "吧:ba", "了:le", "吃饭:chīfàn"),
+        correctAnswer = "我饿,吧",
+        audioToSpeak = "我饿了先吃饭吧。"
+    ),
+    Exercise(
+        id = "u34_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个西瓜真甜",
+        targetPinyin = "Zhè gè xīguā zhēn tián",
+        targetTranslation = "Semangka ini manis sekali.",
+        sentenceWithBlank = "____ 个 西瓜 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "甜:tián", "真:zhēn", "个:gè"),
+        correctAnswer = "这,甜",
+        audioToSpeak = "这个西瓜真甜。"
+    ),
+    Exercise(
         id = "u34_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

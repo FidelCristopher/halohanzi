@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u240_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清晨温暖的阳光射进了卧室",
+        targetPinyin = "Qīngchén wēnnuǎnde yángguāng shè jìn le wòshì",
+        targetTranslation = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur.",
+        dialogueSpeakerText = "在人多的车站要小心防范小偷儿",
+        dialogueSpeakerPinyin = "Zài rénduō de chēzhàn yào xiǎoxīn fángfàn xiǎotōur",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("射:shè", "了:le", "卧室:wòshì", "阳光:yángguāng", "温暖的:wēnnuǎnde", "清晨:Qīngchén", "进:jìn"),
+        correctAnswer = "清晨,温暖的,阳光,射,进,了,卧室",
+        audioToSpeak = "清晨温暖的阳光射进了卧室。"
+    ),
+    Exercise(
+        id = "u240_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在人多的车站要小心防范小偷儿",
+        targetPinyin = "Zài rénduō de chēzhàn yào xiǎoxīn fángfàn xiǎotōur",
+        targetTranslation = "Di stasiun yang ramai harus berhati-hati mewaspadai pencuri.",
+        dialogueSpeakerText = "清晨温暖的阳光射进了卧室",
+        dialogueSpeakerPinyin = "Qīngchén wēnnuǎnde yángguāng shè jìn le wòshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "小心:xiǎoxīn", "人多:rénduō", "小偷儿:xiǎotōur", "在:Zài", "防范:fángfàn", "要:yào", "车站:chēzhàn"),
+        correctAnswer = "在,人多,的,车站,要,小心,防范,小偷儿",
+        audioToSpeak = "在人多的车站要小心防范小偷儿。"
+    ),
+    Exercise(
+        id = "u240_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清晨温暖的阳光射进了卧室",
+        targetPinyin = "Qīngchén wēnnuǎnde yángguāng shè jìn le wòshì",
+        targetTranslation = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur.",
+        sentenceWithBlank = "____ 温暖的 阳光 射 进 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清晨:Qīngchén", "卧室:wòshì", "射:shè", "了:le"),
+        correctAnswer = "清晨,卧室",
+        audioToSpeak = "清晨温暖的阳光射进了卧室。"
+    ),
+    Exercise(
+        id = "u240_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在人多的车站要小心防范小偷儿",
+        targetPinyin = "Zài rénduō de chēzhàn yào xiǎoxīn fángfàn xiǎotōur",
+        targetTranslation = "Di stasiun yang ramai harus berhati-hati mewaspadai pencuri.",
+        sentenceWithBlank = "____ 人多 的 车站 要 小心 防范 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "小偷儿:xiǎotōur", "的:de", "小心:xiǎoxīn"),
+        correctAnswer = "在,小偷儿",
+        audioToSpeak = "在人多的车站要小心防范小偷儿。"
+    ),
+    Exercise(
         id = "u240_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

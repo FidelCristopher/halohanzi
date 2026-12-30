@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab197Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u197_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个村子一共有两百多户人家",
+        targetPinyin = "Zhège cūnzi yígòng yǒu liǎngbǎi duō hù rénjia",
+        targetTranslation = "Desa ini seluruhnya memiliki lebih dari dua ratus keluarga.",
+        dialogueSpeakerText = "老家院子里还保留着一口老井",
+        dialogueSpeakerPinyin = "Lǎojiā yuànzi lǐ hái bǎoliú zhe yì kǒu lǎo jǐng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一共:yígòng", "人家:rénjia", "有:yǒu", "这个:Zhège", "户:hù", "村子:cūnzi", "多:duō", "两百:liǎngbǎi"),
+        correctAnswer = "这个,村子,一共,有,两百,多,户,人家",
+        audioToSpeak = "这个村子一共有两百多户人家"
+    ),
+    Exercise(
+        id = "u197_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老家院子里还保留着一口老井",
+        targetPinyin = "Lǎojiā yuànzi lǐ hái bǎoliú zhe yì kǒu lǎo jǐng",
+        targetTranslation = "Di halaman kampung masih ada sebuah sumur tua.",
+        dialogueSpeakerText = "这个村子一共有两百多户人家",
+        dialogueSpeakerPinyin = "Zhège cūnzi yígòng yǒu liǎngbǎi duō hù rénjia",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "还:hái", "口:kǒu", "老:lǎo", "井:jǐng", "院子:yuànzi", "一:yì", "老家:Lǎojiā", "保留:bǎoliú", "着:zhe"),
+        correctAnswer = "老家,院子,里,还,保留,着,一,口,老,井",
+        audioToSpeak = "老家院子里还保留着一口老井"
+    ),
+    Exercise(
+        id = "u197_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个村子一共有两百多户人家",
+        targetPinyin = "Zhège cūnzi yígòng yǒu liǎngbǎi duō hù rénjia",
+        targetTranslation = "Desa ini seluruhnya memiliki lebih dari dua ratus keluarga.",
+        sentenceWithBlank = "____ 村子 一共 有 两百 多 户 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "人家:rénjia", "一共:yígòng", "有:yǒu"),
+        correctAnswer = "这个,人家",
+        audioToSpeak = "这个村子一共有两百多户人家"
+    ),
+    Exercise(
+        id = "u197_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老家院子里还保留着一口老井",
+        targetPinyin = "Lǎojiā yuànzi lǐ hái bǎoliú zhe yì kǒu lǎo jǐng",
+        targetTranslation = "Di halaman kampung masih ada sebuah sumur tua.",
+        sentenceWithBlank = "____ 院子 里 还 保留 着 一 口 老 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老家:Lǎojiā", "井:jǐng", "里:lǐ", "还:hái"),
+        correctAnswer = "老家,井",
+        audioToSpeak = "老家院子里还保留着一口老井"
+    ),
+    Exercise(
         id = "u197_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

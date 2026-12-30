@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u28_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我经常去爬山",
+        targetPinyin = "Zhōumò wǒ jīngcháng qù páshān",
+        targetTranslation = "Akhir pekan saya sering pergi mendaki.",
+        dialogueSpeakerText = "有时我在家做饭",
+        dialogueSpeakerPinyin = "Yǒushí wǒ zài jiā zuòfàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "经常:jīngcháng", "我:wǒ", "爬山:páshān", "周末:Zhōumò"),
+        correctAnswer = "周末,我,经常,去,爬山",
+        audioToSpeak = "周末我经常去爬山。"
+    ),
+    Exercise(
+        id = "u28_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有时我在家做饭",
+        targetPinyin = "Yǒushí wǒ zài jiā zuòfàn",
+        targetTranslation = "Kadang-kadang saya memasak di rumah.",
+        dialogueSpeakerText = "周末我经常去爬山",
+        dialogueSpeakerPinyin = "Zhōumò wǒ jīngcháng qù páshān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "家:jiā", "我:wǒ", "有时:Yǒushí", "做饭:zuòfàn"),
+        correctAnswer = "有时,我,在,家,做饭",
+        audioToSpeak = "有时我在家做饭。"
+    ),
+    Exercise(
+        id = "u28_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我经常去爬山",
+        targetPinyin = "Zhōumò wǒ jīngcháng qù páshān",
+        targetTranslation = "Akhir pekan saya sering pergi mendaki.",
+        sentenceWithBlank = "____ 我 经常 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "爬山:páshān", "去:qù", "经常:jīngcháng"),
+        correctAnswer = "周末,爬山",
+        audioToSpeak = "周末我经常去爬山。"
+    ),
+    Exercise(
+        id = "u28_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有时我在家做饭",
+        targetPinyin = "Yǒushí wǒ zài jiā zuòfàn",
+        targetTranslation = "Kadang-kadang saya memasak di rumah.",
+        sentenceWithBlank = "____ 我 在 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有时:Yǒushí", "做饭:zuòfàn", "在:zài", "家:jiā"),
+        correctAnswer = "有时,做饭",
+        audioToSpeak = "有时我在家做饭。"
+    ),
+    Exercise(
         id = "u28_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

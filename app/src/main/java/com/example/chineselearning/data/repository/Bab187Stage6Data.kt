@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u187_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我从来不曾忘记过那次约定",
+        targetPinyin = "Wǒ cónglái bùcéng wàngjì guo nà cì yuēdìng",
+        targetTranslation = "Saya tidak pernah melupakan janji waktu itu.",
+        dialogueSpeakerText = "听到好消息大家激动不已",
+        dialogueSpeakerPinyin = "Tīngdào hǎo xiāoxi dàjiā jīdòng bùyǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("那:nà", "过:guo", "我:Wǒ", "不曾:bùcéng", "忘记:wàngjì", "次:cì", "从来:cónglái", "约定:yuēdìng"),
+        correctAnswer = "我,从来,不曾,忘记,过,那,次,约定",
+        audioToSpeak = "我从来不曾忘记过那次约定"
+    ),
+    Exercise(
+        id = "u187_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听到好消息大家激动不已",
+        targetPinyin = "Tīngdào hǎo xiāoxi dàjiā jīdòng bùyǐ",
+        targetTranslation = "Mendengar kabar baik semua orang amat bersemangat.",
+        dialogueSpeakerText = "我从来不曾忘记过那次约定",
+        dialogueSpeakerPinyin = "Wǒ cónglái bùcéng wàngjì guo nà cì yuēdìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不已:bùyǐ", "激动:jīdòng", "听到:Tīngdào", "消息:xiāoxi", "大家:dàjiā", "好:hǎo"),
+        correctAnswer = "听到,好,消息,大家,激动,不已",
+        audioToSpeak = "听到好消息大家激动不已"
+    ),
+    Exercise(
+        id = "u187_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我从来不曾忘记过那次约定",
+        targetPinyin = "Wǒ cónglái bùcéng wàngjì guo nà cì yuēdìng",
+        targetTranslation = "Saya tidak pernah melupakan janji waktu itu.",
+        sentenceWithBlank = "____ 从来 不曾 忘记 过 那 次 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "约定:yuēdìng", "那:nà", "过:guo"),
+        correctAnswer = "我,约定",
+        audioToSpeak = "我从来不曾忘记过那次约定"
+    ),
+    Exercise(
+        id = "u187_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听到好消息大家激动不已",
+        targetPinyin = "Tīngdào hǎo xiāoxi dàjiā jīdòng bùyǐ",
+        targetTranslation = "Mendengar kabar baik semua orang amat bersemangat.",
+        sentenceWithBlank = "____ 好 消息 大家 激动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听到:Tīngdào", "不已:bùyǐ", "激动:jīdòng", "消息:xiāoxi"),
+        correctAnswer = "听到,不已",
+        audioToSpeak = "听到好消息大家激动不已"
+    ),
+    Exercise(
         id = "u187_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

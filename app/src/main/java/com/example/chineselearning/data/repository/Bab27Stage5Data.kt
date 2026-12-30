@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab27Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u27_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝大家周末快乐",
+        targetPinyin = "Zhù dàjiā zhōumò kuàilè",
+        targetTranslation = "Selamat berakhir pekan semuanya.",
+        dialogueSpeakerText = "我每天读十分钟中文",
+        dialogueSpeakerPinyin = "Wǒměi tiāndú shí fēnzhōng Zhōngwén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家:dàjiā", "周末:zhōumò", "祝:Zhù", "快乐:kuàilè"),
+        correctAnswer = "祝,大家,周末,快乐",
+        audioToSpeak = "祝大家周末快乐。"
+    ),
+    Exercise(
+        id = "u27_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天读十分钟中文",
+        targetPinyin = "Wǒměi tiāndú shí fēnzhōng Zhōngwén",
+        targetTranslation = "Saya setiap hari membaca Mandarin sepuluh menit.",
+        dialogueSpeakerText = "祝大家周末快乐",
+        dialogueSpeakerPinyin = "Zhù dàjiā zhōumò kuàilè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("分钟:fēnzhōng", "中文:Zhōngwén", "我每:Wǒměi", "天读:tiāndú", "十:shí"),
+        correctAnswer = "我每,天读,十,分钟,中文",
+        audioToSpeak = "我每天读十分钟中文。"
+    ),
+    Exercise(
+        id = "u27_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝大家周末快乐",
+        targetPinyin = "Zhù dàjiā zhōumò kuàilè",
+        targetTranslation = "Selamat berakhir pekan semuanya.",
+        sentenceWithBlank = "____ 大家 周末 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "快乐:kuàilè", "大家:dàjiā", "周末:zhōumò"),
+        correctAnswer = "祝,快乐",
+        audioToSpeak = "祝大家周末快乐。"
+    ),
+    Exercise(
+        id = "u27_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天读十分钟中文",
+        targetPinyin = "Wǒměi tiāndú shí fēnzhōng Zhōngwén",
+        targetTranslation = "Saya setiap hari membaca Mandarin sepuluh menit.",
+        sentenceWithBlank = "____ 天读 十 分钟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我每:Wǒměi", "中文:Zhōngwén", "分钟:fēnzhōng", "天读:tiāndú"),
+        correctAnswer = "我每,中文",
+        audioToSpeak = "我每天读十分钟中文。"
+    ),
+    Exercise(
         id = "u27_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

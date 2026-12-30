@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u82_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨终于停了。",
+        targetPinyin = "Yǔ zhōngyú tíng le.",
+        targetTranslation = "Hujannya akhirnya berhenti.",
+        dialogueSpeakerText = "请停止说话。",
+        dialogueSpeakerPinyin = "Qǐng tíngzhǐ shuōhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("停:tíng", "了。:le.", "雨:Yǔ", "终于:zhōngyú"),
+        correctAnswer = "雨,终于,停,了。",
+        audioToSpeak = "雨终于停了。"
+    ),
+    Exercise(
+        id = "u82_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请停止说话。",
+        targetPinyin = "Qǐng tíngzhǐ shuōhuà.",
+        targetTranslation = "Tolong berhenti berbicara.",
+        dialogueSpeakerText = "雨终于停了。",
+        dialogueSpeakerPinyin = "Yǔ zhōngyú tíng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("停止:tíngzhǐ", "请:Qǐng", "说话。:shuōhuà."),
+        correctAnswer = "请,停止,说话。",
+        audioToSpeak = "请停止说话。"
+    ),
+    Exercise(
+        id = "u82_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨终于停了。",
+        targetPinyin = "Yǔ zhōngyú tíng le.",
+        targetTranslation = "Hujannya akhirnya berhenti.",
+        sentenceWithBlank = "____ 终于 停 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨:Yǔ", "了。:le.", "停:tíng", "终于:zhōngyú"),
+        correctAnswer = "雨,了。",
+        audioToSpeak = "雨终于停了。"
+    ),
+    Exercise(
+        id = "u82_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请停止说话。",
+        targetPinyin = "Qǐng tíngzhǐ shuōhuà.",
+        targetTranslation = "Tolong berhenti berbicara.",
+        sentenceWithBlank = "____ 停止 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "说话。:shuōhuà.", "停止:tíngzhǐ", "停:tíng"),
+        correctAnswer = "请,说话。",
+        audioToSpeak = "请停止说话。"
+    ),
+    Exercise(
         id = "u82_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

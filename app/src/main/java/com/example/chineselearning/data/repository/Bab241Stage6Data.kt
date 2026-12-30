@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u241_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "愤怒时先深呼吸让自己冷静下来",
+        targetPinyin = "Fènnù shí xiān shēnhūxī ràngzìjǐ lěngjìng xiàlái",
+        targetTranslation = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang.",
+        dialogueSpeakerText = "他在奥运会射击比赛中赢得金牌",
+        dialogueSpeakerPinyin = "Tā zài Àoyùnhuì shèjī bǐsài zhōng yíngdé jīnpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("深呼吸:shēnhūxī", "先:xiān", "时:shí", "让自己:ràngzìjǐ", "愤怒:Fènnù", "下来:xiàlái", "冷静:lěngjìng"),
+        correctAnswer = "愤怒,时,先,深呼吸,让自己,冷静,下来",
+        audioToSpeak = "愤怒时先深呼吸让自己冷静下来。"
+    ),
+    Exercise(
+        id = "u241_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他在奥运会射击比赛中赢得金牌",
+        targetPinyin = "Tā zài Àoyùnhuì shèjī bǐsài zhōng yíngdé jīnpái",
+        targetTranslation = "Dia memenangkan medali emas pada cabang menembak Olimpiade.",
+        dialogueSpeakerText = "愤怒时先深呼吸让自己冷静下来",
+        dialogueSpeakerPinyin = "Fènnù shí xiān shēnhūxī ràngzìjǐ lěngjìng xiàlái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("金牌:jīnpái", "射击:shèjī", "在:zài", "比赛:bǐsài", "中:zhōng", "赢得:yíngdé", "奥运会:Àoyùnhuì", "他:Tā"),
+        correctAnswer = "他,在,奥运会,射击,比赛,中,赢得,金牌",
+        audioToSpeak = "他在奥运会射击比赛中赢得金牌。"
+    ),
+    Exercise(
+        id = "u241_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "愤怒时先深呼吸让自己冷静下来",
+        targetPinyin = "Fènnù shí xiān shēnhūxī ràngzìjǐ lěngjìng xiàlái",
+        targetTranslation = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang.",
+        sentenceWithBlank = "____ 时 先 深呼吸 让自己 冷静 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("愤怒:Fènnù", "下来:xiàlái", "深呼吸:shēnhūxī", "先:xiān"),
+        correctAnswer = "愤怒,下来",
+        audioToSpeak = "愤怒时先深呼吸让自己冷静下来。"
+    ),
+    Exercise(
+        id = "u241_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他在奥运会射击比赛中赢得金牌",
+        targetPinyin = "Tā zài Àoyùnhuì shèjī bǐsài zhōng yíngdé jīnpái",
+        targetTranslation = "Dia memenangkan medali emas pada cabang menembak Olimpiade.",
+        sentenceWithBlank = "____ 在 奥运会 射击 比赛 中 赢得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "金牌:jīnpái", "射击:shèjī", "在:zài"),
+        correctAnswer = "他,金牌",
+        audioToSpeak = "他在奥运会射击比赛中赢得金牌。"
+    ),
+    Exercise(
         id = "u241_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

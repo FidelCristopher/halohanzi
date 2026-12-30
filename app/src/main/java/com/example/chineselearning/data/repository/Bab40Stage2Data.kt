@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u40_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清晨的校园很安静",
+        targetPinyin = "Qīngchén de xiàoyuán hěn ānjìng",
+        targetTranslation = "Lingkungan sekolah di pagi hari sangat tenang.",
+        dialogueSpeakerText = "请打开汉语课本",
+        dialogueSpeakerPinyin = "Qǐng dǎkāi Hànyǔ kèběn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "清晨:Qīngchén", "校园:xiàoyuán", "很:hěn", "安静:ānjìng"),
+        correctAnswer = "清晨,的,校园,很,安静",
+        audioToSpeak = "清晨的校园很安静。"
+    ),
+    Exercise(
+        id = "u40_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请打开汉语课本",
+        targetPinyin = "Qǐng dǎkāi Hànyǔ kèběn",
+        targetTranslation = "Silakan buka buku pelajaran bahasa Mandarin.",
+        dialogueSpeakerText = "清晨的校园很安静",
+        dialogueSpeakerPinyin = "Qīngchén de xiàoyuán hěn ānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "打开:dǎkāi", "课本:kèběn", "汉语:Hànyǔ"),
+        correctAnswer = "请,打开,汉语,课本",
+        audioToSpeak = "请打开汉语课本。"
+    ),
+    Exercise(
+        id = "u40_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清晨的校园很安静",
+        targetPinyin = "Qīngchén de xiàoyuán hěn ānjìng",
+        targetTranslation = "Lingkungan sekolah di pagi hari sangat tenang.",
+        sentenceWithBlank = "____ 的 校园 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清晨:Qīngchén", "安静:ānjìng", "的:de", "校园:xiàoyuán"),
+        correctAnswer = "清晨,安静",
+        audioToSpeak = "清晨的校园很安静。"
+    ),
+    Exercise(
+        id = "u40_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请打开汉语课本",
+        targetPinyin = "Qǐng dǎkāi Hànyǔ kèběn",
+        targetTranslation = "Silakan buka buku pelajaran bahasa Mandarin.",
+        sentenceWithBlank = "____ 打开 汉语 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "课本:kèběn", "打开:dǎkāi", "汉语:Hànyǔ"),
+        correctAnswer = "请,课本",
+        audioToSpeak = "请打开汉语课本。"
+    ),
+    Exercise(
         id = "u40_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u115_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "要保持好心态。",
+        targetPinyin = "Yào bǎochí hǎo xīntài.",
+        targetTranslation = "Harus menjaga pola pikir yang baik.",
+        dialogueSpeakerText = "他很注意形象。",
+        dialogueSpeakerPinyin = "Tā hěn zhùyì xíngxiàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:Yào", "好:hǎo", "心态。:xīntài.", "保持:bǎochí"),
+        correctAnswer = "要,保持,好,心态。",
+        audioToSpeak = "要保持好心态。"
+    ),
+    Exercise(
+        id = "u115_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很注意形象。",
+        targetPinyin = "Tā hěn zhùyì xíngxiàng.",
+        targetTranslation = "Dia sangat memperhatikan citra diri.",
+        dialogueSpeakerText = "要保持好心态。",
+        dialogueSpeakerPinyin = "Yào bǎochí hǎo xīntài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "他:Tā", "注意:zhùyì", "形象。:xíngxiàng."),
+        correctAnswer = "他,很,注意,形象。",
+        audioToSpeak = "他很注意形象。"
+    ),
+    Exercise(
+        id = "u115_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "要保持好心态。",
+        targetPinyin = "Yào bǎochí hǎo xīntài.",
+        targetTranslation = "Harus menjaga pola pikir yang baik.",
+        sentenceWithBlank = "____ 保持 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("要:Yào", "心态。:xīntài.", "好:hǎo", "保持:bǎochí"),
+        correctAnswer = "要,心态。",
+        audioToSpeak = "要保持好心态。"
+    ),
+    Exercise(
+        id = "u115_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很注意形象。",
+        targetPinyin = "Tā hěn zhùyì xíngxiàng.",
+        targetTranslation = "Dia sangat memperhatikan citra diri.",
+        sentenceWithBlank = "____ 很 注意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "形象。:xíngxiàng.", "很:hěn", "注意:zhùyì"),
+        correctAnswer = "他,形象。",
+        audioToSpeak = "他很注意形象。"
+    ),
+    Exercise(
         id = "u115_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

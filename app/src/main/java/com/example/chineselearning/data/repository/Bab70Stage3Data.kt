@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u70_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是有名歌手。",
+        targetPinyin = "Tā shì yǒumíng gēshǒu.",
+        targetTranslation = "Dia adalah penyanyi terkenal.",
+        dialogueSpeakerText = "记者在采访他。",
+        dialogueSpeakerPinyin = "Jìzhě zài cǎifǎng tā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("歌手。:gēshǒu.", "有名:yǒumíng", "是:shì", "她:Tā"),
+        correctAnswer = "她,是,有名,歌手。",
+        audioToSpeak = "她是有名歌手。"
+    ),
+    Exercise(
+        id = "u70_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "记者在采访他。",
+        targetPinyin = "Jìzhě zài cǎifǎng tā.",
+        targetTranslation = "Wartawan sedang mewawancarainya.",
+        dialogueSpeakerText = "她是有名歌手。",
+        dialogueSpeakerPinyin = "Tā shì yǒumíng gēshǒu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("记者:Jìzhě", "在:zài", "他。:tā.", "采访:cǎifǎng"),
+        correctAnswer = "记者,在,采访,他。",
+        audioToSpeak = "记者在采访他。"
+    ),
+    Exercise(
+        id = "u70_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是有名歌手。",
+        targetPinyin = "Tā shì yǒumíng gēshǒu.",
+        targetTranslation = "Dia adalah penyanyi terkenal.",
+        sentenceWithBlank = "____ 是 有名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "歌手。:gēshǒu.", "有名:yǒumíng", "是:shì"),
+        correctAnswer = "她,歌手。",
+        audioToSpeak = "她是有名歌手。"
+    ),
+    Exercise(
+        id = "u70_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "记者在采访他。",
+        targetPinyin = "Jìzhě zài cǎifǎng tā.",
+        targetTranslation = "Wartawan sedang mewawancarainya.",
+        sentenceWithBlank = "____ 在 采访 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("记者:Jìzhě", "他。:tā.", "在:zài", "采访:cǎifǎng"),
+        correctAnswer = "记者,他。",
+        audioToSpeak = "记者在采访他。"
+    ),
+    Exercise(
         id = "u70_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

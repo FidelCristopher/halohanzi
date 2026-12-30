@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u274_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过多年发展这个小村庄变得越来越富裕",
+        targetPinyin = "Jīngguò duōnián fāzhǎn zhège xiǎocūnzhuāng biànde yuèláiyuè fùyù",
+        targetTranslation = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur.",
+        dialogueSpeakerText = "保护好绿水青山是留给后人最美的礼物",
+        dialogueSpeakerPinyin = "Bǎohù hǎo lǜshuǐqīngshān shì liúgěi hòurén zuìměide lǐwù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("多年:duōnián", "小村庄:xiǎocūnzhuāng", "发展:fāzhǎn", "这个:zhège", "经过:Jīngguò", "富裕:fùyù", "变得:biànde", "越来越:yuèláiyuè"),
+        correctAnswer = "经过,多年,发展,这个,小村庄,变得,越来越,富裕",
+        audioToSpeak = "经过多年发展这个小村庄变得越来越富裕。"
+    ),
+    Exercise(
+        id = "u274_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保护好绿水青山是留给后人最美的礼物",
+        targetPinyin = "Bǎohù hǎo lǜshuǐqīngshān shì liúgěi hòurén zuìměide lǐwù",
+        targetTranslation = "Menjaga alam hijau adalah hadiah terindah bagi generasi penerus.",
+        dialogueSpeakerText = "经过多年发展这个小村庄变得越来越富裕",
+        dialogueSpeakerPinyin = "Jīngguò duōnián fāzhǎn zhège xiǎocūnzhuāng biànde yuèláiyuè fùyù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("绿水青山:lǜshuǐqīngshān", "后人:hòurén", "最美的:zuìměide", "礼物:lǐwù", "保护:Bǎohù", "好:hǎo", "是:shì", "留给:liúgěi"),
+        correctAnswer = "保护,好,绿水青山,是,留给,后人,最美的,礼物",
+        audioToSpeak = "保护好绿水青山是留给后人最美的礼物。"
+    ),
+    Exercise(
+        id = "u274_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过多年发展这个小村庄变得越来越富裕",
+        targetPinyin = "Jīngguò duōnián fāzhǎn zhège xiǎocūnzhuāng biànde yuèláiyuè fùyù",
+        targetTranslation = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur.",
+        sentenceWithBlank = "____ 多年 发展 这个 小村庄 变得 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "富裕:fùyù", "多年:duōnián", "小村庄:xiǎocūnzhuāng"),
+        correctAnswer = "经过,富裕",
+        audioToSpeak = "经过多年发展这个小村庄变得越来越富裕。"
+    ),
+    Exercise(
+        id = "u274_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保护好绿水青山是留给后人最美的礼物",
+        targetPinyin = "Bǎohù hǎo lǜshuǐqīngshān shì liúgěi hòurén zuìměide lǐwù",
+        targetTranslation = "Menjaga alam hijau adalah hadiah terindah bagi generasi penerus.",
+        sentenceWithBlank = "____ 好 绿水青山 是 留给 后人 最美的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保护:Bǎohù", "礼物:lǐwù", "绿水青山:lǜshuǐqīngshān", "后人:hòurén"),
+        correctAnswer = "保护,礼物",
+        audioToSpeak = "保护好绿水青山是留给后人最美的礼物。"
+    ),
+    Exercise(
         id = "u274_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

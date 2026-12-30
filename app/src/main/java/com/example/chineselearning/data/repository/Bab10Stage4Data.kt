@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab10Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u10_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐飞机回国",
+        targetPinyin = "Wǒ zuò fēijī huíguó",
+        targetTranslation = "Saya pulang ke tanah air naik pesawat.",
+        dialogueSpeakerText = "周末你去哪儿",
+        dialogueSpeakerPinyin = "Zhōumò nǐ qù nǎr",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("飞机:fēijī", "我:Wǒ", "回国:huíguó", "坐:zuò"),
+        correctAnswer = "我,坐,飞机,回国",
+        audioToSpeak = "我坐飞机回国。"
+    ),
+    Exercise(
+        id = "u10_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末你去哪儿",
+        targetPinyin = "Zhōumò nǐ qù nǎr",
+        targetTranslation = "Akhir pekan kamu pergi ke mana?",
+        dialogueSpeakerText = "我坐飞机回国",
+        dialogueSpeakerPinyin = "Wǒ zuò fēijī huíguó",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("哪儿:nǎr", "你:nǐ", "周末:Zhōumò", "去:qù"),
+        correctAnswer = "周末,你,去,哪儿",
+        audioToSpeak = "周末你去哪儿。"
+    ),
+    Exercise(
+        id = "u10_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐飞机回国",
+        targetPinyin = "Wǒ zuò fēijī huíguó",
+        targetTranslation = "Saya pulang ke tanah air naik pesawat.",
+        sentenceWithBlank = "____ 坐 飞机 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "回国:huíguó", "飞机:fēijī", "坐:zuò"),
+        correctAnswer = "我,回国",
+        audioToSpeak = "我坐飞机回国。"
+    ),
+    Exercise(
+        id = "u10_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末你去哪儿",
+        targetPinyin = "Zhōumò nǐ qù nǎr",
+        targetTranslation = "Akhir pekan kamu pergi ke mana?",
+        sentenceWithBlank = "____ 你 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "哪儿:nǎr", "你:nǐ", "去:qù"),
+        correctAnswer = "周末,哪儿",
+        audioToSpeak = "周末你去哪儿。"
+    ),
+    Exercise(
         id = "u10_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

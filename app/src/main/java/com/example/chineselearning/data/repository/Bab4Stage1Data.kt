@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u4_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气真好",
+        targetPinyin = "Jīntiān tiānqì zhēn hǎo",
+        targetTranslation = "Cuaca hari ini benar-benar cerah.",
+        dialogueSpeakerText = "明天我去学校",
+        dialogueSpeakerPinyin = "Míngtiān wǒ qù xuéxiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("真:zhēn", "好:hǎo", "天气:tiānqì", "今天:Jīntiān"),
+        correctAnswer = "今天,天气,真,好",
+        audioToSpeak = "今天天气真好。"
+    ),
+    Exercise(
+        id = "u4_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我去学校",
+        targetPinyin = "Míngtiān wǒ qù xuéxiào",
+        targetTranslation = "Besok saya pergi ke sekolah.",
+        dialogueSpeakerText = "今天天气真好",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì zhēn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "学校:xuéxiào", "明天:Míngtiān", "去:qù"),
+        correctAnswer = "明天,我,去,学校",
+        audioToSpeak = "明天我去学校。"
+    ),
+    Exercise(
+        id = "u4_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气真好",
+        targetPinyin = "Jīntiān tiānqì zhēn hǎo",
+        targetTranslation = "Cuaca hari ini benar-benar cerah.",
+        sentenceWithBlank = "____ 天气 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "好:hǎo", "真:zhēn", "天气:tiānqì"),
+        correctAnswer = "今天,好",
+        audioToSpeak = "今天天气真好。"
+    ),
+    Exercise(
+        id = "u4_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我去学校",
+        targetPinyin = "Míngtiān wǒ qù xuéxiào",
+        targetTranslation = "Besok saya pergi ke sekolah.",
+        sentenceWithBlank = "____ 我 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "学校:xuéxiào", "我:wǒ", "去:qù"),
+        correctAnswer = "明天,学校",
+        audioToSpeak = "明天我去学校。"
+    ),
+    Exercise(
         id = "u4_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

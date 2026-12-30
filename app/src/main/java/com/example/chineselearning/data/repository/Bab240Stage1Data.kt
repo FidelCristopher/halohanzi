@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u240_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本新出版的小说非常畅销",
+        targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
+        targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
+        dialogueSpeakerText = "销售员热情地向顾客推销新款式",
+        dialogueSpeakerPinyin = "Xiāoshòuyuán rèqíngde xiàng gùkè tuīxiāo xīn kuǎnshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("畅销:chàngxiāo", "非常:fēicháng", "小说:xiǎoshuō", "的:de", "这本:Zhèběn", "出版:chūbǎn", "新:xīn"),
+        correctAnswer = "这本,新,出版,的,小说,非常,畅销",
+        audioToSpeak = "这本新出版的小说非常畅销。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "销售员热情地向顾客推销新款式",
+        targetPinyin = "Xiāoshòuyuán rèqíngde xiàng gùkè tuīxiāo xīn kuǎnshì",
+        targetTranslation = "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
+        dialogueSpeakerText = "这本新出版的小说非常畅销",
+        dialogueSpeakerPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("销售员:Xiāoshòuyuán", "顾客:gùkè", "推销:tuīxiāo", "新:xīn", "向:xiàng", "热情地:rèqíngde", "款式:kuǎnshì"),
+        correctAnswer = "销售员,热情地,向,顾客,推销,新,款式",
+        audioToSpeak = "销售员热情地向顾客推销新款式。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本新出版的小说非常畅销",
+        targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
+        targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
+        sentenceWithBlank = "____ 新 出版 的 小说 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "畅销:chàngxiāo", "非常:fēicháng", "小说:xiǎoshuō"),
+        correctAnswer = "这本,畅销",
+        audioToSpeak = "这本新出版的小说非常畅销。"
+    ),
+    Exercise(
+        id = "u240_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "销售员热情地向顾客推销新款式",
+        targetPinyin = "Xiāoshòuyuán rèqíngde xiàng gùkè tuīxiāo xīn kuǎnshì",
+        targetTranslation = "Tenaga penjual dengan ramah mempromosikan model baru kepada pelanggan.",
+        sentenceWithBlank = "____ 热情地 向 顾客 推销 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("销售员:Xiāoshòuyuán", "款式:kuǎnshì", "顾客:gùkè", "推销:tuīxiāo"),
+        correctAnswer = "销售员,款式",
+        audioToSpeak = "销售员热情地向顾客推销新款式。"
+    ),
+    Exercise(
         id = "u240_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

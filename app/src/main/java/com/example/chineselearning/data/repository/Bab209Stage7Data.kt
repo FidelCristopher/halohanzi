@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u209_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大伙儿齐心协力很快就把场地搭好了",
+        targetPinyin = "Dàhuǒr qíxīnxiélì hěn kuài jiù bǎ chǎngdì dāhǎo le",
+        targetTranslation = "Semua orang bahu-membahu dengan cepat menyiapkan lokasi acara.",
+        dialogueSpeakerText = "几片落叶在清澈的湖面上轻轻漂着",
+        dialogueSpeakerPinyin = "Jǐ piàn luòyè zài qīngchè de húmiàn shàng qīngqīng piāo zhe",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "快:kuài", "把:bǎ", "了:le", "齐心协力:qíxīnxiélì", "搭好:dāhǎo", "场地:chǎngdì", "很:hěn", "大伙儿:Dàhuǒr"),
+        correctAnswer = "大伙儿,齐心协力,很,快,就,把,场地,搭好,了",
+        audioToSpeak = "大伙儿齐心协力很快就把场地搭好了"
+    ),
+    Exercise(
+        id = "u209_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "几片落叶在清澈的湖面上轻轻漂着",
+        targetPinyin = "Jǐ piàn luòyè zài qīngchè de húmiàn shàng qīngqīng piāo zhe",
+        targetTranslation = "Beberapa lembar daun gugur mengapung pelan di permukaan danau jernih.",
+        dialogueSpeakerText = "大伙儿齐心协力很快就把场地搭好了",
+        dialogueSpeakerPinyin = "Dàhuǒr qíxīnxiélì hěn kuài jiù bǎ chǎngdì dāhǎo le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "漂:piāo", "轻轻:qīngqīng", "上:shàng", "湖面:húmiàn", "几:Jǐ", "清澈:qīngchè", "片:piàn", "落叶:luòyè", "着:zhe", "的:de"),
+        correctAnswer = "几,片,落叶,在,清澈,的,湖面,上,轻轻,漂,着",
+        audioToSpeak = "几片落叶在清澈的湖面上轻轻漂着"
+    ),
+    Exercise(
+        id = "u209_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大伙儿齐心协力很快就把场地搭好了",
+        targetPinyin = "Dàhuǒr qíxīnxiélì hěn kuài jiù bǎ chǎngdì dāhǎo le",
+        targetTranslation = "Semua orang bahu-membahu dengan cepat menyiapkan lokasi acara.",
+        sentenceWithBlank = "____ 齐心协力 很 快 就 把 场地 搭好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大伙儿:Dàhuǒr", "了:le", "就:jiù", "快:kuài"),
+        correctAnswer = "大伙儿,了",
+        audioToSpeak = "大伙儿齐心协力很快就把场地搭好了"
+    ),
+    Exercise(
+        id = "u209_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "几片落叶在清澈的湖面上轻轻漂着",
+        targetPinyin = "Jǐ piàn luòyè zài qīngchè de húmiàn shàng qīngqīng piāo zhe",
+        targetTranslation = "Beberapa lembar daun gugur mengapung pelan di permukaan danau jernih.",
+        sentenceWithBlank = "____ 片 落叶 在 清澈 的 湖面 上 轻轻 漂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("几:Jǐ", "着:zhe", "在:zài", "漂:piāo"),
+        correctAnswer = "几,着",
+        audioToSpeak = "几片落叶在清澈的湖面上轻轻漂着"
+    ),
+    Exercise(
         id = "u209_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u120_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别打断别人说话。",
+        targetPinyin = "Bié dǎduàn biérén shuōhuà.",
+        targetTranslation = "Jangan menyela pembicaraan orang lain.",
+        dialogueSpeakerText = "弟弟打破了杯子。",
+        dialogueSpeakerPinyin = "Dìdi dǎpò le bēizi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:Bié", "打断:dǎduàn", "别人:biérén", "说话。:shuōhuà."),
+        correctAnswer = "别,打断,别人,说话。",
+        audioToSpeak = "别打断别人说话。"
+    ),
+    Exercise(
+        id = "u120_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟打破了杯子。",
+        targetPinyin = "Dìdi dǎpò le bēizi.",
+        targetTranslation = "Adik laki-laki memecahkan gelas.",
+        dialogueSpeakerText = "别打断别人说话。",
+        dialogueSpeakerPinyin = "Bié dǎduàn biérén shuōhuà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打破:dǎpò", "弟弟:Dìdi", "杯子。:bēizi.", "了:le"),
+        correctAnswer = "弟弟,打破,了,杯子。",
+        audioToSpeak = "弟弟打破了杯子。"
+    ),
+    Exercise(
+        id = "u120_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别打断别人说话。",
+        targetPinyin = "Bié dǎduàn biérén shuōhuà.",
+        targetTranslation = "Jangan menyela pembicaraan orang lain.",
+        sentenceWithBlank = "____ 打断 别人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "说话。:shuōhuà.", "打断:dǎduàn", "别人:biérén"),
+        correctAnswer = "别,说话。",
+        audioToSpeak = "别打断别人说话。"
+    ),
+    Exercise(
+        id = "u120_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟打破了杯子。",
+        targetPinyin = "Dìdi dǎpò le bēizi.",
+        targetTranslation = "Adik laki-laki memecahkan gelas.",
+        sentenceWithBlank = "____ 打破 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "杯子。:bēizi.", "打破:dǎpò", "了:le"),
+        correctAnswer = "弟弟,杯子。",
+        audioToSpeak = "弟弟打破了杯子。"
+    ),
+    Exercise(
         id = "u120_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

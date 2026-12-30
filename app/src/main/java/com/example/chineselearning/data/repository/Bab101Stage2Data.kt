@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u101_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在去还来得及。",
+        targetPinyin = "Xiànzài qù hái láidejí.",
+        targetTranslation = "Pergi sekarang masih sempat.",
+        dialogueSpeakerText = "明天你有空吗？",
+        dialogueSpeakerPinyin = "Míngtiān nǐ yǒu kòng ma?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "还:hái", "来得及。:láidejí.", "现在:Xiànzài"),
+        correctAnswer = "现在,去,还,来得及。",
+        audioToSpeak = "现在去还来得及。"
+    ),
+    Exercise(
+        id = "u101_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天你有空吗？",
+        targetPinyin = "Míngtiān nǐ yǒu kòng ma?",
+        targetTranslation = "Besok kamu ada waktu luang?",
+        dialogueSpeakerText = "现在去还来得及。",
+        dialogueSpeakerPinyin = "Xiànzài qù hái láidejí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "明天:Míngtiān", "吗？:ma?", "你:nǐ", "空:kòng"),
+        correctAnswer = "明天,你,有,空,吗？",
+        audioToSpeak = "明天你有空吗？"
+    ),
+    Exercise(
+        id = "u101_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在去还来得及。",
+        targetPinyin = "Xiànzài qù hái láidejí.",
+        targetTranslation = "Pergi sekarang masih sempat.",
+        sentenceWithBlank = "____ 去 还 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "来得及。:láidejí.", "去:qù", "还:hái"),
+        correctAnswer = "现在,来得及。",
+        audioToSpeak = "现在去还来得及。"
+    ),
+    Exercise(
+        id = "u101_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天你有空吗？",
+        targetPinyin = "Míngtiān nǐ yǒu kòng ma?",
+        targetTranslation = "Besok kamu ada waktu luang?",
+        sentenceWithBlank = "____ 你 有 空 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "吗？:ma?", "有:yǒu", "你:nǐ"),
+        correctAnswer = "明天,吗？",
+        audioToSpeak = "明天你有空吗？"
+    ),
+    Exercise(
         id = "u101_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

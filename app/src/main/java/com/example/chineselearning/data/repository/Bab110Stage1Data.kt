@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u110_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很想念亲人。",
+        targetPinyin = "Wǒ hěn xiǎngniàn qīnrén.",
+        targetTranslation = "Aku sangat merindukan keluarga.",
+        dialogueSpeakerText = "妈妈亲了一下宝宝。",
+        dialogueSpeakerPinyin = "Māma qīn le yīxià bǎobao.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "很:hěn", "想念:xiǎngniàn", "亲人。:qīnrén."),
+        correctAnswer = "我,很,想念,亲人。",
+        audioToSpeak = "我很想念亲人。"
+    ),
+    Exercise(
+        id = "u110_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈亲了一下宝宝。",
+        targetPinyin = "Māma qīn le yīxià bǎobao.",
+        targetTranslation = "Ibu mencium bayi sebentar.",
+        dialogueSpeakerText = "我很想念亲人。",
+        dialogueSpeakerPinyin = "Wǒ hěn xiǎngniàn qīnrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一下:yīxià", "妈妈:Māma", "了:le", "亲:qīn", "宝宝。:bǎobao."),
+        correctAnswer = "妈妈,亲,了,一下,宝宝。",
+        audioToSpeak = "妈妈亲了一下宝宝。"
+    ),
+    Exercise(
+        id = "u110_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很想念亲人。",
+        targetPinyin = "Wǒ hěn xiǎngniàn qīnrén.",
+        targetTranslation = "Aku sangat merindukan keluarga.",
+        sentenceWithBlank = "____ 很 想念 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "亲人。:qīnrén.", "很:hěn", "想念:xiǎngniàn"),
+        correctAnswer = "我,亲人。",
+        audioToSpeak = "我很想念亲人。"
+    ),
+    Exercise(
+        id = "u110_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈亲了一下宝宝。",
+        targetPinyin = "Māma qīn le yīxià bǎobao.",
+        targetTranslation = "Ibu mencium bayi sebentar.",
+        sentenceWithBlank = "____ 亲 了 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "宝宝。:bǎobao.", "一下:yīxià", "了:le"),
+        correctAnswer = "妈妈,宝宝。",
+        audioToSpeak = "妈妈亲了一下宝宝。"
+    ),
+    Exercise(
         id = "u110_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

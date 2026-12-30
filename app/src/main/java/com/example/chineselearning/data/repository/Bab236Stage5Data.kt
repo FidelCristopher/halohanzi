@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u236_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把快递送到指定的地点",
+        targetPinyin = "Qǐng bǎ kuàidì sòngdào zhǐdìng de dìdiǎn",
+        targetTranslation = "Mohon antar paket ke lokasi yang telah ditentukan.",
+        dialogueSpeakerText = "交警正在路口忙着指挥交通",
+        dialogueSpeakerPinyin = "Jiāojǐng zhèngzài lùkǒu mángzhe zhǐhuī jiāotōng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("把:bǎ", "指定:zhǐdìng", "快递:kuàidì", "送到:sòngdào", "地点:dìdiǎn", "请:Qǐng", "的:de"),
+        correctAnswer = "请,把,快递,送到,指定,的,地点",
+        audioToSpeak = "请把快递送到指定的地点。"
+    ),
+    Exercise(
+        id = "u236_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "交警正在路口忙着指挥交通",
+        targetPinyin = "Jiāojǐng zhèngzài lùkǒu mángzhe zhǐhuī jiāotōng",
+        targetTranslation = "Polisi lalu lintas sedang sibuk mengatur lalu lintas di persimpangan.",
+        dialogueSpeakerText = "请把快递送到指定的地点",
+        dialogueSpeakerPinyin = "Qǐng bǎ kuàidì sòngdào zhǐdìng de dìdiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("指挥:zhǐhuī", "正在:zhèngzài", "交通:jiāotōng", "忙着:mángzhe", "交警:Jiāojǐng", "路口:lùkǒu"),
+        correctAnswer = "交警,正在,路口,忙着,指挥,交通",
+        audioToSpeak = "交警正在路口忙着指挥交通。"
+    ),
+    Exercise(
+        id = "u236_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把快递送到指定的地点",
+        targetPinyin = "Qǐng bǎ kuàidì sòngdào zhǐdìng de dìdiǎn",
+        targetTranslation = "Mohon antar paket ke lokasi yang telah ditentukan.",
+        sentenceWithBlank = "____ 把 快递 送到 指定 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "地点:dìdiǎn", "把:bǎ", "指定:zhǐdìng"),
+        correctAnswer = "请,地点",
+        audioToSpeak = "请把快递送到指定的地点。"
+    ),
+    Exercise(
+        id = "u236_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "交警正在路口忙着指挥交通",
+        targetPinyin = "Jiāojǐng zhèngzài lùkǒu mángzhe zhǐhuī jiāotōng",
+        targetTranslation = "Polisi lalu lintas sedang sibuk mengatur lalu lintas di persimpangan.",
+        sentenceWithBlank = "____ 正在 路口 忙着 指挥 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("交警:Jiāojǐng", "交通:jiāotōng", "指挥:zhǐhuī", "正在:zhèngzài"),
+        correctAnswer = "交警,交通",
+        audioToSpeak = "交警正在路口忙着指挥交通。"
+    ),
+    Exercise(
         id = "u236_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

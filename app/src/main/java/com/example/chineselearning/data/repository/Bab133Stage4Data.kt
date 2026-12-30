@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab133Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u133_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的伤已经好了。",
+        targetPinyin = "Tāde shāng yǐjīng hǎole.",
+        targetTranslation = "Lukanya sudah sembuh.",
+        dialogueSpeakerText = "别伤害小动物。",
+        dialogueSpeakerPinyin = "Bié shānghài xiǎo dòngwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("伤:shāng", "已经:yǐjīng", "好了。:hǎole.", "他的:Tāde"),
+        correctAnswer = "他的,伤,已经,好了。",
+        audioToSpeak = "他的伤已经好了。"
+    ),
+    Exercise(
+        id = "u133_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别伤害小动物。",
+        targetPinyin = "Bié shānghài xiǎo dòngwù.",
+        targetTranslation = "Jangan menyakiti hewan kecil.",
+        dialogueSpeakerText = "他的伤已经好了。",
+        dialogueSpeakerPinyin = "Tāde shāng yǐjīng hǎole.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别:Bié", "伤害:shānghài", "动物。:dòngwù.", "小:xiǎo"),
+        correctAnswer = "别,伤害,小,动物。",
+        audioToSpeak = "别伤害小动物。"
+    ),
+    Exercise(
+        id = "u133_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的伤已经好了。",
+        targetPinyin = "Tāde shāng yǐjīng hǎole.",
+        targetTranslation = "Lukanya sudah sembuh.",
+        sentenceWithBlank = "____ 伤 已经 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "好了。:hǎole.", "伤:shāng", "已经:yǐjīng"),
+        correctAnswer = "他的,好了。",
+        audioToSpeak = "他的伤已经好了。"
+    ),
+    Exercise(
+        id = "u133_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别伤害小动物。",
+        targetPinyin = "Bié shānghài xiǎo dòngwù.",
+        targetTranslation = "Jangan menyakiti hewan kecil.",
+        sentenceWithBlank = "____ 伤害 小 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "动物。:dòngwù.", "伤害:shānghài", "小:xiǎo"),
+        correctAnswer = "别,动物。",
+        audioToSpeak = "别伤害小动物。"
+    ),
+    Exercise(
         id = "u133_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

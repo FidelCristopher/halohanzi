@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u216_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚我们沿着河岸慢慢散步",
+        targetPinyin = "Bàngwǎn wǒmen yánzhe hé àn mànmàn sànbù",
+        targetTranslation = "Sore hari kami berjalan santai menyusuri tepi sungai.",
+        dialogueSpeakerText = "这段海岸线的风景非常壮丽",
+        dialogueSpeakerPinyin = "Zhè duàn hǎi’àn xiàn de fēngjǐng fēicháng zhuànglì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("沿着:yánzhe", "河:hé", "岸:àn", "我们:wǒmen", "慢慢:mànmàn", "散步:sànbù", "傍晚:Bàngwǎn"),
+        correctAnswer = "傍晚,我们,沿着,河,岸,慢慢,散步",
+        audioToSpeak = "傍晚我们沿着河岸慢慢散步"
+    ),
+    Exercise(
+        id = "u216_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这段海岸线的风景非常壮丽",
+        targetPinyin = "Zhè duàn hǎi’àn xiàn de fēngjǐng fēicháng zhuànglì",
+        targetTranslation = "Pemandangan garis pantai ini sangat megah.",
+        dialogueSpeakerText = "傍晚我们沿着河岸慢慢散步",
+        dialogueSpeakerPinyin = "Bàngwǎn wǒmen yánzhe hé àn mànmàn sànbù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "非常:fēicháng", "线:xiàn", "这:Zhè", "海岸:hǎi’àn", "壮丽:zhuànglì", "段:duàn", "风景:fēngjǐng"),
+        correctAnswer = "这,段,海岸,线,的,风景,非常,壮丽",
+        audioToSpeak = "这段海岸线的风景非常壮丽"
+    ),
+    Exercise(
+        id = "u216_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚我们沿着河岸慢慢散步",
+        targetPinyin = "Bàngwǎn wǒmen yánzhe hé àn mànmàn sànbù",
+        targetTranslation = "Sore hari kami berjalan santai menyusuri tepi sungai.",
+        sentenceWithBlank = "____ 我们 沿着 河 岸 慢慢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "散步:sànbù", "沿着:yánzhe", "河:hé"),
+        correctAnswer = "傍晚,散步",
+        audioToSpeak = "傍晚我们沿着河岸慢慢散步"
+    ),
+    Exercise(
+        id = "u216_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这段海岸线的风景非常壮丽",
+        targetPinyin = "Zhè duàn hǎi’àn xiàn de fēngjǐng fēicháng zhuànglì",
+        targetTranslation = "Pemandangan garis pantai ini sangat megah.",
+        sentenceWithBlank = "____ 段 海岸 线 的 风景 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "壮丽:zhuànglì", "的:de", "非常:fēicháng"),
+        correctAnswer = "这,壮丽",
+        audioToSpeak = "这段海岸线的风景非常壮丽"
+    ),
+    Exercise(
         id = "u216_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

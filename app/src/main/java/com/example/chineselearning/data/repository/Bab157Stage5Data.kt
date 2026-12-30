@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u157_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在医院实习。",
+        targetPinyin = "Wǒ zài yīyuàn shíxí.",
+        targetTranslation = "Saya magang di rumah sakit.",
+        dialogueSpeakerText = "这个手机很好操作。",
+        dialogueSpeakerPinyin = "Zhège shǒujī hěn hǎo cāozuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "实习。:shíxí.", "医院:yīyuàn", "我:Wǒ"),
+        correctAnswer = "我,在,医院,实习。",
+        audioToSpeak = "我在医院实习。"
+    ),
+    Exercise(
+        id = "u157_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个手机很好操作。",
+        targetPinyin = "Zhège shǒujī hěn hǎo cāozuò.",
+        targetTranslation = "Ponsel ini sangat mudah dioperasikan.",
+        dialogueSpeakerText = "我在医院实习。",
+        dialogueSpeakerPinyin = "Wǒ zài yīyuàn shíxí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "手机:shǒujī", "操作。:cāozuò.", "这个:Zhège", "好:hǎo"),
+        correctAnswer = "这个,手机,很,好,操作。",
+        audioToSpeak = "这个手机很好操作。"
+    ),
+    Exercise(
+        id = "u157_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在医院实习。",
+        targetPinyin = "Wǒ zài yīyuàn shíxí.",
+        targetTranslation = "Saya magang di rumah sakit.",
+        sentenceWithBlank = "____ 在 医院 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "实习。:shíxí.", "在:zài", "医院:yīyuàn"),
+        correctAnswer = "我,实习。",
+        audioToSpeak = "我在医院实习。"
+    ),
+    Exercise(
+        id = "u157_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个手机很好操作。",
+        targetPinyin = "Zhège shǒujī hěn hǎo cāozuò.",
+        targetTranslation = "Ponsel ini sangat mudah dioperasikan.",
+        sentenceWithBlank = "____ 手机 很 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "操作。:cāozuò.", "很:hěn", "手机:shǒujī"),
+        correctAnswer = "这个,操作。",
+        audioToSpeak = "这个手机很好操作。"
+    ),
+    Exercise(
         id = "u157_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

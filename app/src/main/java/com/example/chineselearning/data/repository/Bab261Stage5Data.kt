@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u261_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "因为下大雨户外音乐节决定延期举行",
+        targetPinyin = "Yīnwèi xiàdàyǔ hùwài yīnyuèjié juédìng yánqī jǔxíng",
+        targetTranslation = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda.",
+        dialogueSpeakerText = "今晚轮到我在医院急诊科值班",
+        dialogueSpeakerPinyin = "Jīnwǎn lúndào wǒ zài yīyuàn jízhěnkē zhíbān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("因为:Yīnwèi", "延期:yánqī", "音乐节:yīnyuèjié", "决定:juédìng", "举行:jǔxíng", "下大雨:xiàdàyǔ", "户外:hùwài"),
+        correctAnswer = "因为,下大雨,户外,音乐节,决定,延期,举行",
+        audioToSpeak = "因为下大雨户外音乐节决定延期举行。"
+    ),
+    Exercise(
+        id = "u261_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚轮到我在医院急诊科值班",
+        targetPinyin = "Jīnwǎn lúndào wǒ zài yīyuàn jízhěnkē zhíbān",
+        targetTranslation = "Malam ini giliran saya bertugas jaga di UGD rumah sakit.",
+        dialogueSpeakerText = "因为下大雨户外音乐节决定延期举行",
+        dialogueSpeakerPinyin = "Yīnwèi xiàdàyǔ hùwài yīnyuèjié juédìng yánqī jǔxíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("值班:zhíbān", "在:zài", "医院:yīyuàn", "急诊科:jízhěnkē", "今晚:Jīnwǎn", "轮到:lúndào", "我:wǒ"),
+        correctAnswer = "今晚,轮到,我,在,医院,急诊科,值班",
+        audioToSpeak = "今晚轮到我在医院急诊科值班。"
+    ),
+    Exercise(
+        id = "u261_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "因为下大雨户外音乐节决定延期举行",
+        targetPinyin = "Yīnwèi xiàdàyǔ hùwài yīnyuèjié juédìng yánqī jǔxíng",
+        targetTranslation = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda.",
+        sentenceWithBlank = "____ 下大雨 户外 音乐节 决定 延期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("因为:Yīnwèi", "举行:jǔxíng", "延期:yánqī", "音乐节:yīnyuèjié"),
+        correctAnswer = "因为,举行",
+        audioToSpeak = "因为下大雨户外音乐节决定延期举行。"
+    ),
+    Exercise(
+        id = "u261_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚轮到我在医院急诊科值班",
+        targetPinyin = "Jīnwǎn lúndào wǒ zài yīyuàn jízhěnkē zhíbān",
+        targetTranslation = "Malam ini giliran saya bertugas jaga di UGD rumah sakit.",
+        sentenceWithBlank = "____ 轮到 我 在 医院 急诊科 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "值班:zhíbān", "在:zài", "医院:yīyuàn"),
+        correctAnswer = "今晚,值班",
+        audioToSpeak = "今晚轮到我在医院急诊科值班。"
+    ),
+    Exercise(
         id = "u261_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

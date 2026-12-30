@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u117_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢吃火锅。",
+        targetPinyin = "Wǒ hěn xǐhuan chī huǒguō.",
+        targetTranslation = "Saya sangat suka makan hotpot.",
+        dialogueSpeakerText = "这口锅很大。",
+        dialogueSpeakerPinyin = "Zhè kǒu guō hěn dà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "很:hěn", "我:Wǒ", "火锅。:huǒguō.", "吃:chī"),
+        correctAnswer = "我,很,喜欢,吃,火锅。",
+        audioToSpeak = "我很喜欢吃火锅。"
+    ),
+    Exercise(
+        id = "u117_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这口锅很大。",
+        targetPinyin = "Zhè kǒu guō hěn dà.",
+        targetTranslation = "Panci ini sangat besar.",
+        dialogueSpeakerText = "我很喜欢吃火锅。",
+        dialogueSpeakerPinyin = "Wǒ hěn xǐhuan chī huǒguō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "大。:dà.", "锅:guō", "很:hěn", "口:kǒu"),
+        correctAnswer = "这,口,锅,很,大。",
+        audioToSpeak = "这口锅很大。"
+    ),
+    Exercise(
+        id = "u117_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢吃火锅。",
+        targetPinyin = "Wǒ hěn xǐhuan chī huǒguō.",
+        targetTranslation = "Saya sangat suka makan hotpot.",
+        sentenceWithBlank = "____ 很 喜欢 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "火锅。:huǒguō.", "喜欢:xǐhuan", "很:hěn"),
+        correctAnswer = "我,火锅。",
+        audioToSpeak = "我很喜欢吃火锅。"
+    ),
+    Exercise(
+        id = "u117_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这口锅很大。",
+        targetPinyin = "Zhè kǒu guō hěn dà.",
+        targetTranslation = "Panci ini sangat besar.",
+        sentenceWithBlank = "____ 口 锅 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "大。:dà.", "锅:guō", "很:hěn"),
+        correctAnswer = "这,大。",
+        audioToSpeak = "这口锅很大。"
+    ),
+    Exercise(
         id = "u117_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

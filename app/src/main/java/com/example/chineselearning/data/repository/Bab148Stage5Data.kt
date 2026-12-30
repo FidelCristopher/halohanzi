@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u148_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了一束花。",
+        targetPinyin = "Wǒ mǎile yí shù huā.",
+        targetTranslation = "Saya membeli seikat bunga.",
+        dialogueSpeakerText = "草原上有一匹马。",
+        dialogueSpeakerPinyin = "Cǎoyuánshàng yǒu yì pǐ mǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("买了:mǎile", "花。:huā.", "一:yí", "我:Wǒ", "束:shù"),
+        correctAnswer = "我,买了,一,束,花。",
+        audioToSpeak = "我买了一束花。"
+    ),
+    Exercise(
+        id = "u148_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "草原上有一匹马。",
+        targetPinyin = "Cǎoyuánshàng yǒu yì pǐ mǎ.",
+        targetTranslation = "Di padang rumput ada seekor kuda.",
+        dialogueSpeakerText = "我买了一束花。",
+        dialogueSpeakerPinyin = "Wǒ mǎile yí shù huā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("匹:pǐ", "马。:mǎ.", "一:yì", "草原上:Cǎoyuánshàng", "有:yǒu"),
+        correctAnswer = "草原上,有,一,匹,马。",
+        audioToSpeak = "草原上有一匹马。"
+    ),
+    Exercise(
+        id = "u148_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了一束花。",
+        targetPinyin = "Wǒ mǎile yí shù huā.",
+        targetTranslation = "Saya membeli seikat bunga.",
+        sentenceWithBlank = "____ 买了 一 束 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "花。:huā.", "买了:mǎile", "一:yí"),
+        correctAnswer = "我,花。",
+        audioToSpeak = "我买了一束花。"
+    ),
+    Exercise(
+        id = "u148_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "草原上有一匹马。",
+        targetPinyin = "Cǎoyuánshàng yǒu yì pǐ mǎ.",
+        targetTranslation = "Di padang rumput ada seekor kuda.",
+        sentenceWithBlank = "____ 有 一 匹 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("草原上:Cǎoyuánshàng", "马。:mǎ.", "匹:pǐ", "一:yì"),
+        correctAnswer = "草原上,马。",
+        audioToSpeak = "草原上有一匹马。"
+    ),
+    Exercise(
         id = "u148_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

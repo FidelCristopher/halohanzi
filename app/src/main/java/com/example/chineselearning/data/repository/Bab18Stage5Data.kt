@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u18_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这块手表很精致",
+        targetPinyin = "Zhè kuài shǒubiǎo hěn jīngzhì",
+        targetTranslation = "Jam tangan ini sangat elegan.",
+        dialogueSpeakerText = "哥哥个子非常高",
+        dialogueSpeakerPinyin = "Gēge gèzi fēicháng gāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "手表:shǒubiǎo", "这:Zhè", "精致:jīngzhì", "块:kuài"),
+        correctAnswer = "这,块,手表,很,精致",
+        audioToSpeak = "这块手表很精致。"
+    ),
+    Exercise(
+        id = "u18_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥个子非常高",
+        targetPinyin = "Gēge gèzi fēicháng gāo",
+        targetTranslation = "Postur kakak laki-laki sangat tinggi.",
+        dialogueSpeakerText = "这块手表很精致",
+        dialogueSpeakerPinyin = "Zhè kuài shǒubiǎo hěn jīngzhì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("高:gāo", "非常:fēicháng", "个子:gèzi", "哥哥:Gēge"),
+        correctAnswer = "哥哥,个子,非常,高",
+        audioToSpeak = "哥哥个子非常高。"
+    ),
+    Exercise(
+        id = "u18_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这块手表很精致",
+        targetPinyin = "Zhè kuài shǒubiǎo hěn jīngzhì",
+        targetTranslation = "Jam tangan ini sangat elegan.",
+        sentenceWithBlank = "____ 块 手表 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "精致:jīngzhì", "很:hěn", "手表:shǒubiǎo"),
+        correctAnswer = "这,精致",
+        audioToSpeak = "这块手表很精致。"
+    ),
+    Exercise(
+        id = "u18_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥个子非常高",
+        targetPinyin = "Gēge gèzi fēicháng gāo",
+        targetTranslation = "Postur kakak laki-laki sangat tinggi.",
+        sentenceWithBlank = "____ 个子 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "高:gāo", "非常:fēicháng", "个子:gèzi"),
+        correctAnswer = "哥哥,高",
+        audioToSpeak = "哥哥个子非常高。"
+    ),
+    Exercise(
         id = "u18_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

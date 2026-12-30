@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u154_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别跑，我追不上！",
+        targetPinyin = "Bié pǎo, wǒ zhuī búshàng!",
+        targetTranslation = "Jangan lari, saya tidak terkejar!",
+        dialogueSpeakerText = "我们队伍很团结。",
+        dialogueSpeakerPinyin = "Wǒmen duìwu hěn tuánjié.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("跑，:pǎo,", "别:Bié", "我:wǒ", "不上！:búshàng!", "追:zhuī"),
+        correctAnswer = "别,跑，,我,追,不上！",
+        audioToSpeak = "别跑，我追不上！"
+    ),
+    Exercise(
+        id = "u154_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们队伍很团结。",
+        targetPinyin = "Wǒmen duìwu hěn tuánjié.",
+        targetTranslation = "Tim kami sangat kompak.",
+        dialogueSpeakerText = "别跑，我追不上！",
+        dialogueSpeakerPinyin = "Bié pǎo, wǒ zhuī búshàng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("队伍:duìwu", "我们:Wǒmen", "团结。:tuánjié.", "很:hěn"),
+        correctAnswer = "我们,队伍,很,团结。",
+        audioToSpeak = "我们队伍很团结。"
+    ),
+    Exercise(
+        id = "u154_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别跑，我追不上！",
+        targetPinyin = "Bié pǎo, wǒ zhuī búshàng!",
+        targetTranslation = "Jangan lari, saya tidak terkejar!",
+        sentenceWithBlank = "____ 跑， 我 追 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "不上！:búshàng!", "跑，:pǎo,", "我:wǒ"),
+        correctAnswer = "别,不上！",
+        audioToSpeak = "别跑，我追不上！"
+    ),
+    Exercise(
+        id = "u154_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们队伍很团结。",
+        targetPinyin = "Wǒmen duìwu hěn tuánjié.",
+        targetTranslation = "Tim kami sangat kompak.",
+        sentenceWithBlank = "____ 队伍 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "团结。:tuánjié.", "队伍:duìwu", "很:hěn"),
+        correctAnswer = "我们,团结。",
+        audioToSpeak = "我们队伍很团结。"
+    ),
+    Exercise(
         id = "u154_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u220_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个个体都有自己独特的闪光点",
+        targetPinyin = "Měige gètǐ dōu yǒu zìjǐ dútè de shǎnguāngdiǎn",
+        targetTranslation = "Setiap individu memiliki keistimewaan uniknya sendiri.",
+        dialogueSpeakerText = "年轻的士兵们在烈日下刻苦训练",
+        dialogueSpeakerPinyin = "Niánqīng de shìbīng men zài lièrì xià kèkǔ xùnliàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "个体:gètǐ", "自己:zìjǐ", "每个:Měige", "有:yǒu", "闪光点:shǎnguāngdiǎn", "都:dōu", "独特:dútè"),
+        correctAnswer = "每个,个体,都,有,自己,独特,的,闪光点",
+        audioToSpeak = "每个个体都有自己独特的闪光点"
+    ),
+    Exercise(
+        id = "u220_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年轻的士兵们在烈日下刻苦训练",
+        targetPinyin = "Niánqīng de shìbīng men zài lièrì xià kèkǔ xùnliàn",
+        targetTranslation = "Para prajurit muda berlatih keras di bawah terik matahari.",
+        dialogueSpeakerText = "每个个体都有自己独特的闪光点",
+        dialogueSpeakerPinyin = "Měige gètǐ dōu yǒu zìjǐ dútè de shǎnguāngdiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("刻苦:kèkǔ", "下:xià", "烈日:lièrì", "在:zài", "年轻:Niánqīng", "们:men", "训练:xùnliàn", "的:de", "士兵:shìbīng"),
+        correctAnswer = "年轻,的,士兵,们,在,烈日,下,刻苦,训练",
+        audioToSpeak = "年轻的士兵们在烈日下刻苦训练"
+    ),
+    Exercise(
+        id = "u220_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个个体都有自己独特的闪光点",
+        targetPinyin = "Měige gètǐ dōu yǒu zìjǐ dútè de shǎnguāngdiǎn",
+        targetTranslation = "Setiap individu memiliki keistimewaan uniknya sendiri.",
+        sentenceWithBlank = "____ 个体 都 有 自己 独特 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měige", "闪光点:shǎnguāngdiǎn", "的:de", "个体:gètǐ"),
+        correctAnswer = "每个,闪光点",
+        audioToSpeak = "每个个体都有自己独特的闪光点"
+    ),
+    Exercise(
+        id = "u220_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年轻的士兵们在烈日下刻苦训练",
+        targetPinyin = "Niánqīng de shìbīng men zài lièrì xià kèkǔ xùnliàn",
+        targetTranslation = "Para prajurit muda berlatih keras di bawah terik matahari.",
+        sentenceWithBlank = "____ 的 士兵 们 在 烈日 下 刻苦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年轻:Niánqīng", "训练:xùnliàn", "刻苦:kèkǔ", "下:xià"),
+        correctAnswer = "年轻,训练",
+        audioToSpeak = "年轻的士兵们在烈日下刻苦训练"
+    ),
+    Exercise(
         id = "u220_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

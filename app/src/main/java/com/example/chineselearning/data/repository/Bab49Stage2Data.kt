@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u49_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天百花盛开真漂亮",
+        targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
+        targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
+        dialogueSpeakerText = "秋天天高气爽适合郊游",
+        dialogueSpeakerPinyin = "Qiūtiān tiāngāoqìshuǎng shìhé jiāoyóu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("盛开:shèngkāi", "百花:bǎihuā", "春天:Chūntiān", "真:zhēn", "漂亮:piàoliang"),
+        correctAnswer = "春天,百花,盛开,真,漂亮",
+        audioToSpeak = "春天百花盛开真漂亮。"
+    ),
+    Exercise(
+        id = "u49_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天天高气爽适合郊游",
+        targetPinyin = "Qiūtiān tiāngāoqìshuǎng shìhé jiāoyóu",
+        targetTranslation = "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
+        dialogueSpeakerText = "春天百花盛开真漂亮",
+        dialogueSpeakerPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("郊游:jiāoyóu", "适合:shìhé", "秋天:Qiūtiān", "天高气爽:tiāngāoqìshuǎng"),
+        correctAnswer = "秋天,天高气爽,适合,郊游",
+        audioToSpeak = "秋天天高气爽适合郊游。"
+    ),
+    Exercise(
+        id = "u49_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天百花盛开真漂亮",
+        targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
+        targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
+        sentenceWithBlank = "____ 百花 盛开 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "漂亮:piàoliang", "盛开:shèngkāi", "百花:bǎihuā"),
+        correctAnswer = "春天,漂亮",
+        audioToSpeak = "春天百花盛开真漂亮。"
+    ),
+    Exercise(
+        id = "u49_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天天高气爽适合郊游",
+        targetPinyin = "Qiūtiān tiāngāoqìshuǎng shìhé jiāoyóu",
+        targetTranslation = "Musim gugur cerah dan sejuk, cocok piknik ke alam.",
+        sentenceWithBlank = "____ 天高气爽 适合 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "郊游:jiāoyóu", "适合:shìhé", "天高气爽:tiāngāoqìshuǎng"),
+        correctAnswer = "秋天,郊游",
+        audioToSpeak = "秋天天高气爽适合郊游。"
+    ),
+    Exercise(
         id = "u49_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

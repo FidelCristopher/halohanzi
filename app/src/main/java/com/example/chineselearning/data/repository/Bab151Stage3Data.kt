@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u151_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都很自觉。",
+        targetPinyin = "Dàjiā dōu hěn zìjué.",
+        targetTranslation = "Semua orang sangat sadar diri.",
+        dialogueSpeakerText = "请确认一下时间。",
+        dialogueSpeakerPinyin = "Qǐng quèrèn yíxià shíjiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("自觉。:zìjué.", "很:hěn", "大家:Dàjiā", "都:dōu"),
+        correctAnswer = "大家,都,很,自觉。",
+        audioToSpeak = "大家都很自觉。"
+    ),
+    Exercise(
+        id = "u151_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请确认一下时间。",
+        targetPinyin = "Qǐng quèrèn yíxià shíjiān.",
+        targetTranslation = "Tolong konfirmasi waktunya sebentar.",
+        dialogueSpeakerText = "大家都很自觉。",
+        dialogueSpeakerPinyin = "Dàjiā dōu hěn zìjué.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时间。:shíjiān.", "确认:quèrèn", "一下:yíxià", "请:Qǐng"),
+        correctAnswer = "请,确认,一下,时间。",
+        audioToSpeak = "请确认一下时间。"
+    ),
+    Exercise(
+        id = "u151_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都很自觉。",
+        targetPinyin = "Dàjiā dōu hěn zìjué.",
+        targetTranslation = "Semua orang sangat sadar diri.",
+        sentenceWithBlank = "____ 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "自觉。:zìjué.", "很:hěn", "都:dōu"),
+        correctAnswer = "大家,自觉。",
+        audioToSpeak = "大家都很自觉。"
+    ),
+    Exercise(
+        id = "u151_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请确认一下时间。",
+        targetPinyin = "Qǐng quèrèn yíxià shíjiān.",
+        targetTranslation = "Tolong konfirmasi waktunya sebentar.",
+        sentenceWithBlank = "____ 确认 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "时间。:shíjiān.", "确认:quèrèn", "一下:yíxià"),
+        correctAnswer = "请,时间。",
+        audioToSpeak = "请确认一下时间。"
+    ),
+    Exercise(
         id = "u151_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u183_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们相处得很好。",
+        targetPinyin = "Wǒmen xiāngchǔ de hěn hǎo.",
+        targetTranslation = "Kami bergaul dengan sangat baik.",
+        dialogueSpeakerText = "课堂互动很有趣。",
+        dialogueSpeakerPinyin = "Kètáng hùdòng hěn yǒuqù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "相处:xiāngchǔ", "得:de", "我们:Wǒmen", "好。:hǎo."),
+        correctAnswer = "我们,相处,得,很,好。",
+        audioToSpeak = "我们相处得很好。"
+    ),
+    Exercise(
+        id = "u183_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "课堂互动很有趣。",
+        targetPinyin = "Kètáng hùdòng hěn yǒuqù.",
+        targetTranslation = "Interaksi di kelas sangat menarik.",
+        dialogueSpeakerText = "我们相处得很好。",
+        dialogueSpeakerPinyin = "Wǒmen xiāngchǔ de hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有趣。:yǒuqù.", "互动:hùdòng", "很:hěn", "课堂:Kètáng"),
+        correctAnswer = "课堂,互动,很,有趣。",
+        audioToSpeak = "课堂互动很有趣。"
+    ),
+    Exercise(
+        id = "u183_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们相处得很好。",
+        targetPinyin = "Wǒmen xiāngchǔ de hěn hǎo.",
+        targetTranslation = "Kami bergaul dengan sangat baik.",
+        sentenceWithBlank = "____ 相处 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "好。:hǎo.", "很:hěn", "相处:xiāngchǔ"),
+        correctAnswer = "我们,好。",
+        audioToSpeak = "我们相处得很好。"
+    ),
+    Exercise(
+        id = "u183_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "课堂互动很有趣。",
+        targetPinyin = "Kètáng hùdòng hěn yǒuqù.",
+        targetTranslation = "Interaksi di kelas sangat menarik.",
+        sentenceWithBlank = "____ 互动 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("课堂:Kètáng", "有趣。:yǒuqù.", "互动:hùdòng", "很:hěn"),
+        correctAnswer = "课堂,有趣。",
+        audioToSpeak = "课堂互动很有趣。"
+    ),
+    Exercise(
         id = "u183_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

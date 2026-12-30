@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u96_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有许多人。",
+        targetPinyin = "Zhèlǐ yǒu xǔduō rén.",
+        targetTranslation = "Di sini ada banyak sekali orang.",
+        dialogueSpeakerText = "我们俩是朋友。",
+        dialogueSpeakerPinyin = "Wǒmen liǎ shì péngyou.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:Zhèlǐ", "人。:rén.", "有:yǒu", "许多:xǔduō"),
+        correctAnswer = "这里,有,许多,人。",
+        audioToSpeak = "这里有许多人。"
+    ),
+    Exercise(
+        id = "u96_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们俩是朋友。",
+        targetPinyin = "Wǒmen liǎ shì péngyou.",
+        targetTranslation = "Kami berdua adalah teman.",
+        dialogueSpeakerText = "这里有许多人。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu xǔduō rén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "朋友。:péngyou.", "俩:liǎ", "是:shì"),
+        correctAnswer = "我们,俩,是,朋友。",
+        audioToSpeak = "我们俩是朋友。"
+    ),
+    Exercise(
+        id = "u96_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有许多人。",
+        targetPinyin = "Zhèlǐ yǒu xǔduō rén.",
+        targetTranslation = "Di sini ada banyak sekali orang.",
+        sentenceWithBlank = "____ 有 许多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "人。:rén.", "有:yǒu", "许多:xǔduō"),
+        correctAnswer = "这里,人。",
+        audioToSpeak = "这里有许多人。"
+    ),
+    Exercise(
+        id = "u96_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们俩是朋友。",
+        targetPinyin = "Wǒmen liǎ shì péngyou.",
+        targetTranslation = "Kami berdua adalah teman.",
+        sentenceWithBlank = "____ 俩 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "朋友。:péngyou.", "俩:liǎ", "是:shì"),
+        correctAnswer = "我们,朋友。",
+        audioToSpeak = "我们俩是朋友。"
+    ),
+    Exercise(
         id = "u96_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u15_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "很高兴认识你",
+        targetPinyin = "Hěn gāoxìng rènshi nǐ",
+        targetTranslation = "Senang sekali berkenalan denganmu.",
+        dialogueSpeakerText = "今天我非常高兴",
+        dialogueSpeakerPinyin = "Jīntiān wǒ fēicháng gāoxìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "很:Hěn", "高兴:gāoxìng", "认识:rènshi"),
+        correctAnswer = "很,高兴,认识,你",
+        audioToSpeak = "很高兴认识你。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天我非常高兴",
+        targetPinyin = "Jīntiān wǒ fēicháng gāoxìng",
+        targetTranslation = "Hari ini saya sangat senang.",
+        dialogueSpeakerText = "很高兴认识你",
+        dialogueSpeakerPinyin = "Hěn gāoxìng rènshi nǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "非常:fēicháng", "高兴:gāoxìng", "今天:Jīntiān"),
+        correctAnswer = "今天,我,非常,高兴",
+        audioToSpeak = "今天我非常高兴。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "很高兴认识你",
+        targetPinyin = "Hěn gāoxìng rènshi nǐ",
+        targetTranslation = "Senang sekali berkenalan denganmu.",
+        sentenceWithBlank = "____ 高兴 认识 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("很:Hěn", "你:nǐ", "高兴:gāoxìng", "认识:rènshi"),
+        correctAnswer = "很,你",
+        audioToSpeak = "很高兴认识你。"
+    ),
+    Exercise(
+        id = "u15_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天我非常高兴",
+        targetPinyin = "Jīntiān wǒ fēicháng gāoxìng",
+        targetTranslation = "Hari ini saya sangat senang.",
+        sentenceWithBlank = "____ 我 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "高兴:gāoxìng", "我:wǒ", "非常:fēicháng"),
+        correctAnswer = "今天,高兴",
+        audioToSpeak = "今天我非常高兴。"
+    ),
+    Exercise(
         id = "u15_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

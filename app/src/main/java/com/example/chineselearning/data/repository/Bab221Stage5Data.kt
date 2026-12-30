@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u221_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的设计方案得到了客户的高度认可",
+        targetPinyin = "Tā de shèjì fāng’àn dédào le kèhù de gāodù rènkě",
+        targetTranslation = "Rancangan desainnya mendapat pengakuan tinggi dari klien.",
+        dialogueSpeakerText = "未经许可请勿在展厅内拍照",
+        dialogueSpeakerPinyin = "Wèijīng xǔkě qǐng wù zài zhǎntīng nèi pāizhào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "方案:fāng’àn", "得到:dédào", "她:Tā", "设计:shèjì", "认可:rènkě", "了:le", "高度:gāodù", "客户:kèhù", "的:de"),
+        correctAnswer = "她,的,设计,方案,得到,了,客户,的,高度,认可",
+        audioToSpeak = "她的设计方案得到了客户的高度认可"
+    ),
+    Exercise(
+        id = "u221_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "未经许可请勿在展厅内拍照",
+        targetPinyin = "Wèijīng xǔkě qǐng wù zài zhǎntīng nèi pāizhào",
+        targetTranslation = "Tanpa izin dilarang memotret di dalam ruang pameran.",
+        dialogueSpeakerText = "她的设计方案得到了客户的高度认可",
+        dialogueSpeakerPinyin = "Tā de shèjì fāng’àn dédào le kèhù de gāodù rènkě",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("勿:wù", "拍照:pāizhào", "许可:xǔkě", "在:zài", "内:nèi", "请:qǐng", "未经:Wèijīng", "展厅:zhǎntīng"),
+        correctAnswer = "未经,许可,请,勿,在,展厅,内,拍照",
+        audioToSpeak = "未经许可请勿在展厅内拍照"
+    ),
+    Exercise(
+        id = "u221_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的设计方案得到了客户的高度认可",
+        targetPinyin = "Tā de shèjì fāng’àn dédào le kèhù de gāodù rènkě",
+        targetTranslation = "Rancangan desainnya mendapat pengakuan tinggi dari klien.",
+        sentenceWithBlank = "____ 的 设计 方案 得到 了 客户 的 高度 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "认可:rènkě", "的:de", "方案:fāng’àn"),
+        correctAnswer = "她,认可",
+        audioToSpeak = "她的设计方案得到了客户的高度认可"
+    ),
+    Exercise(
+        id = "u221_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "未经许可请勿在展厅内拍照",
+        targetPinyin = "Wèijīng xǔkě qǐng wù zài zhǎntīng nèi pāizhào",
+        targetTranslation = "Tanpa izin dilarang memotret di dalam ruang pameran.",
+        sentenceWithBlank = "____ 许可 请 勿 在 展厅 内 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("未经:Wèijīng", "拍照:pāizhào", "勿:wù", "许可:xǔkě"),
+        correctAnswer = "未经,拍照",
+        audioToSpeak = "未经许可请勿在展厅内拍照"
+    ),
+    Exercise(
         id = "u221_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

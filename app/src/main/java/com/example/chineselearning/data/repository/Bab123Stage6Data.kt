@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u123_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请随我进来。",
+        targetPinyin = "Qǐng suí wǒ jìnlái.",
+        targetTranslation = "Silakan ikuti saya masuk.",
+        dialogueSpeakerText = "孩子们围绕着老师。",
+        dialogueSpeakerPinyin = "Háizi men wéirào zhe lǎoshī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "随:suí", "我:wǒ", "进来。:jìnlái."),
+        correctAnswer = "请,随,我,进来。",
+        audioToSpeak = "请随我进来。"
+    ),
+    Exercise(
+        id = "u123_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们围绕着老师。",
+        targetPinyin = "Háizi men wéirào zhe lǎoshī.",
+        targetTranslation = "Anak-anak mengelilingi guru.",
+        dialogueSpeakerText = "请随我进来。",
+        dialogueSpeakerPinyin = "Qǐng suí wǒ jìnlái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("围绕:wéirào", "们:men", "老师。:lǎoshī.", "孩子:Háizi", "着:zhe"),
+        correctAnswer = "孩子,们,围绕,着,老师。",
+        audioToSpeak = "孩子们围绕着老师。"
+    ),
+    Exercise(
+        id = "u123_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请随我进来。",
+        targetPinyin = "Qǐng suí wǒ jìnlái.",
+        targetTranslation = "Silakan ikuti saya masuk.",
+        sentenceWithBlank = "____ 随 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "进来。:jìnlái.", "随:suí", "我:wǒ"),
+        correctAnswer = "请,进来。",
+        audioToSpeak = "请随我进来。"
+    ),
+    Exercise(
+        id = "u123_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们围绕着老师。",
+        targetPinyin = "Háizi men wéirào zhe lǎoshī.",
+        targetTranslation = "Anak-anak mengelilingi guru.",
+        sentenceWithBlank = "____ 们 围绕 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "老师。:lǎoshī.", "围绕:wéirào", "们:men"),
+        correctAnswer = "孩子,老师。",
+        audioToSpeak = "孩子们围绕着老师。"
+    ),
+    Exercise(
         id = "u123_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

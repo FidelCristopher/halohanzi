@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab222Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u222_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "去博物馆坐地铁很方便不用倒车",
+        targetPinyin = "Qù bówùguǎn zuò dìtiě hěn fāngbiàn búyòng dǎochē",
+        targetTranslation = "Ke museum naik MRT sangat praktis tidak perlu transit.",
+        dialogueSpeakerText = "看电影时我喜欢吃一包黄瓜味薯片",
+        dialogueSpeakerPinyin = "Kàn diànyǐng shí wǒ xǐhuan chī yì bāo huángguāwèi shǔpiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("方便:fāngbiàn", "不用:búyòng", "坐:zuò", "地铁:dìtiě", "去:Qù", "很:hěn", "博物馆:bówùguǎn", "倒车:dǎochē"),
+        correctAnswer = "去,博物馆,坐,地铁,很,方便,不用,倒车",
+        audioToSpeak = "去博物馆坐地铁很方便不用倒车"
+    ),
+    Exercise(
+        id = "u222_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看电影时我喜欢吃一包黄瓜味薯片",
+        targetPinyin = "Kàn diànyǐng shí wǒ xǐhuan chī yì bāo huángguāwèi shǔpiàn",
+        targetTranslation = "Saat menonton film saya suka makan sebungkus keripik kentang rasa timun.",
+        dialogueSpeakerText = "去博物馆坐地铁很方便不用倒车",
+        dialogueSpeakerPinyin = "Qù bówùguǎn zuò dìtiě hěn fāngbiàn búyòng dǎochē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时:shí", "电影:diànyǐng", "黄瓜味:huángguāwèi", "吃:chī", "喜欢:xǐhuan", "看:Kàn", "包:bāo", "一:yì", "薯片:shǔpiàn", "我:wǒ"),
+        correctAnswer = "看,电影,时,我,喜欢,吃,一,包,黄瓜味,薯片",
+        audioToSpeak = "看电影时我喜欢吃一包黄瓜味薯片"
+    ),
+    Exercise(
+        id = "u222_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "去博物馆坐地铁很方便不用倒车",
+        targetPinyin = "Qù bówùguǎn zuò dìtiě hěn fāngbiàn búyòng dǎochē",
+        targetTranslation = "Ke museum naik MRT sangat praktis tidak perlu transit.",
+        sentenceWithBlank = "____ 博物馆 坐 地铁 很 方便 不用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("去:Qù", "倒车:dǎochē", "方便:fāngbiàn", "不用:búyòng"),
+        correctAnswer = "去,倒车",
+        audioToSpeak = "去博物馆坐地铁很方便不用倒车"
+    ),
+    Exercise(
+        id = "u222_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看电影时我喜欢吃一包黄瓜味薯片",
+        targetPinyin = "Kàn diànyǐng shí wǒ xǐhuan chī yì bāo huángguāwèi shǔpiàn",
+        targetTranslation = "Saat menonton film saya suka makan sebungkus keripik kentang rasa timun.",
+        sentenceWithBlank = "____ 电影 时 我 喜欢 吃 一 包 黄瓜味 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看:Kàn", "薯片:shǔpiàn", "时:shí", "电影:diànyǐng"),
+        correctAnswer = "看,薯片",
+        audioToSpeak = "看电影时我喜欢吃一包黄瓜味薯片"
+    ),
+    Exercise(
         id = "u222_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

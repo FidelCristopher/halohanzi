@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u81_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸下周去出差。",
+        targetPinyin = "Bàba xiàzhōu qù chūchāi.",
+        targetTranslation = "Ayah minggu depan pergi dinas.",
+        dialogueSpeakerText = "欢迎你的到来！",
+        dialogueSpeakerPinyin = "Huānyíng nǐde dàolái!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爸爸:Bàba", "下周:xiàzhōu", "出差。:chūchāi.", "去:qù"),
+        correctAnswer = "爸爸,下周,去,出差。",
+        audioToSpeak = "爸爸下周去出差。"
+    ),
+    Exercise(
+        id = "u81_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎你的到来！",
+        targetPinyin = "Huānyíng nǐde dàolái!",
+        targetTranslation = "Selamat datang atas kedatanganmu!",
+        dialogueSpeakerText = "爸爸下周去出差。",
+        dialogueSpeakerPinyin = "Bàba xiàzhōu qù chūchāi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("欢迎:Huānyíng", "到来！:dàolái!", "你的:nǐde"),
+        correctAnswer = "欢迎,你的,到来！",
+        audioToSpeak = "欢迎你的到来！"
+    ),
+    Exercise(
+        id = "u81_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸下周去出差。",
+        targetPinyin = "Bàba xiàzhōu qù chūchāi.",
+        targetTranslation = "Ayah minggu depan pergi dinas.",
+        sentenceWithBlank = "____ 下周 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "出差。:chūchāi.", "下周:xiàzhōu", "去:qù"),
+        correctAnswer = "爸爸,出差。",
+        audioToSpeak = "爸爸下周去出差。"
+    ),
+    Exercise(
+        id = "u81_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎你的到来！",
+        targetPinyin = "Huānyíng nǐde dàolái!",
+        targetTranslation = "Selamat datang atas kedatanganmu!",
+        sentenceWithBlank = "____ 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "到来！:dàolái!", "你的:nǐde", "爸爸:Bàba"),
+        correctAnswer = "欢迎,到来！",
+        audioToSpeak = "欢迎你的到来！"
+    ),
+    Exercise(
         id = "u81_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

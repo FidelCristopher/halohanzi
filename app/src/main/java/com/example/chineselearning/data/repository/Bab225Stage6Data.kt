@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u225_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学习时把手机调成静音减少外界干扰",
+        targetPinyin = "Xuéxí shí bǎ shǒujī tiáo chéng jìngyīn jiǎnshǎo wàijiè gānrǎo",
+        targetTranslation = "Saat belajar setel ponsel ke senyap untuk mengurangi gangguan luar.",
+        dialogueSpeakerText = "请把声音调小一点免得妨碍别人休息",
+        dialogueSpeakerPinyin = "Qǐng bǎ shēngyīn tiáoxiǎo yìdiǎn miǎnde fáng’ài biérén xiūxi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("减少:jiǎnshǎo", "把:bǎ", "调:tiáo", "外界:wàijiè", "干扰:gānrǎo", "时:shí", "学习:Xuéxí", "成:chéng", "手机:shǒujī", "静音:jìngyīn"),
+        correctAnswer = "学习,时,把,手机,调,成,静音,减少,外界,干扰",
+        audioToSpeak = "学习时把手机调成静音减少外界干扰"
+    ),
+    Exercise(
+        id = "u225_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把声音调小一点免得妨碍别人休息",
+        targetPinyin = "Qǐng bǎ shēngyīn tiáoxiǎo yìdiǎn miǎnde fáng’ài biérén xiūxi",
+        targetTranslation = "Tolong kecilkan suara agar tidak mengganggu orang lain istirahat.",
+        dialogueSpeakerText = "学习时把手机调成静音减少外界干扰",
+        dialogueSpeakerPinyin = "Xuéxí shí bǎ shǒujī tiáo chéng jìngyīn jiǎnshǎo wàijiè gānrǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("把:bǎ", "免得:miǎnde", "一点:yìdiǎn", "调小:tiáoxiǎo", "休息:xiūxi", "请:Qǐng", "别人:biérén", "声音:shēngyīn", "妨碍:fáng’ài"),
+        correctAnswer = "请,把,声音,调小,一点,免得,妨碍,别人,休息",
+        audioToSpeak = "请把声音调小一点免得妨碍别人休息"
+    ),
+    Exercise(
+        id = "u225_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学习时把手机调成静音减少外界干扰",
+        targetPinyin = "Xuéxí shí bǎ shǒujī tiáo chéng jìngyīn jiǎnshǎo wàijiè gānrǎo",
+        targetTranslation = "Saat belajar setel ponsel ke senyap untuk mengurangi gangguan luar.",
+        sentenceWithBlank = "____ 时 把 手机 调 成 静音 减少 外界 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学习:Xuéxí", "干扰:gānrǎo", "减少:jiǎnshǎo", "把:bǎ"),
+        correctAnswer = "学习,干扰",
+        audioToSpeak = "学习时把手机调成静音减少外界干扰"
+    ),
+    Exercise(
+        id = "u225_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把声音调小一点免得妨碍别人休息",
+        targetPinyin = "Qǐng bǎ shēngyīn tiáoxiǎo yìdiǎn miǎnde fáng’ài biérén xiūxi",
+        targetTranslation = "Tolong kecilkan suara agar tidak mengganggu orang lain istirahat.",
+        sentenceWithBlank = "____ 把 声音 调小 一点 免得 妨碍 别人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "休息:xiūxi", "把:bǎ", "免得:miǎnde"),
+        correctAnswer = "请,休息",
+        audioToSpeak = "请把声音调小一点免得妨碍别人休息"
+    ),
+    Exercise(
         id = "u225_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

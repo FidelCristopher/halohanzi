@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u102_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天有一场比赛。",
+        targetPinyin = "Míngtiān yǒu yì chǎng bǐsài.",
+        targetTranslation = "Besok ada satu pertandingan.",
+        dialogueSpeakerText = "我去了一趟银行。",
+        dialogueSpeakerPinyin = "Wǒ qùle yí tàng yínháng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yì", "场:chǎng", "比赛。:bǐsài.", "明天:Míngtiān", "有:yǒu"),
+        correctAnswer = "明天,有,一,场,比赛。",
+        audioToSpeak = "明天有一场比赛。"
+    ),
+    Exercise(
+        id = "u102_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去了一趟银行。",
+        targetPinyin = "Wǒ qùle yí tàng yínháng.",
+        targetTranslation = "Aku pergi ke bank sekali.",
+        dialogueSpeakerText = "明天有一场比赛。",
+        dialogueSpeakerPinyin = "Míngtiān yǒu yì chǎng bǐsài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "去了:qùle", "一:yí", "银行。:yínháng.", "趟:tàng"),
+        correctAnswer = "我,去了,一,趟,银行。",
+        audioToSpeak = "我去了一趟银行。"
+    ),
+    Exercise(
+        id = "u102_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天有一场比赛。",
+        targetPinyin = "Míngtiān yǒu yì chǎng bǐsài.",
+        targetTranslation = "Besok ada satu pertandingan.",
+        sentenceWithBlank = "____ 有 一 场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "比赛。:bǐsài.", "一:yì", "场:chǎng"),
+        correctAnswer = "明天,比赛。",
+        audioToSpeak = "明天有一场比赛。"
+    ),
+    Exercise(
+        id = "u102_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去了一趟银行。",
+        targetPinyin = "Wǒ qùle yí tàng yínháng.",
+        targetTranslation = "Aku pergi ke bank sekali.",
+        sentenceWithBlank = "____ 去了 一 趟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "银行。:yínháng.", "去了:qùle", "一:yí"),
+        correctAnswer = "我,银行。",
+        audioToSpeak = "我去了一趟银行。"
+    ),
+    Exercise(
         id = "u102_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

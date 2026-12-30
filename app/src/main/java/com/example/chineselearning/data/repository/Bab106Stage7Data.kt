@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u106_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起登山。",
+        targetPinyin = "Wǒmen yīqǐ dēng shān.",
+        targetTranslation = "Kami mendaki gunung bersama.",
+        dialogueSpeakerText = "车开得很缓慢。",
+        dialogueSpeakerPinyin = "Chē kāi de hěn huǎnmàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "山。:shān.", "一起:yīqǐ", "登:dēng"),
+        correctAnswer = "我们,一起,登,山。",
+        audioToSpeak = "我们一起登山。"
+    ),
+    Exercise(
+        id = "u106_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "车开得很缓慢。",
+        targetPinyin = "Chē kāi de hěn huǎnmàn.",
+        targetTranslation = "Mobil melaju dengan sangat lambat.",
+        dialogueSpeakerText = "我们一起登山。",
+        dialogueSpeakerPinyin = "Wǒmen yīqǐ dēng shān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("得:de", "车:Chē", "很:hěn", "开:kāi", "缓慢。:huǎnmàn."),
+        correctAnswer = "车,开,得,很,缓慢。",
+        audioToSpeak = "车开得很缓慢。"
+    ),
+    Exercise(
+        id = "u106_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起登山。",
+        targetPinyin = "Wǒmen yīqǐ dēng shān.",
+        targetTranslation = "Kami mendaki gunung bersama.",
+        sentenceWithBlank = "____ 一起 登 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "山。:shān.", "一起:yīqǐ", "登:dēng"),
+        correctAnswer = "我们,山。",
+        audioToSpeak = "我们一起登山。"
+    ),
+    Exercise(
+        id = "u106_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "车开得很缓慢。",
+        targetPinyin = "Chē kāi de hěn huǎnmàn.",
+        targetTranslation = "Mobil melaju dengan sangat lambat.",
+        sentenceWithBlank = "____ 开 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("车:Chē", "缓慢。:huǎnmàn.", "得:de", "很:hěn"),
+        correctAnswer = "车,缓慢。",
+        audioToSpeak = "车开得很缓慢。"
+    ),
+    Exercise(
         id = "u106_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

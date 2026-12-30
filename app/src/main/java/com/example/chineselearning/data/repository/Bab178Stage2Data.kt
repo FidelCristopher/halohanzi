@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u178_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你有什么理由？",
+        targetPinyin = "Nǐ yǒu shénme lǐyóu?",
+        targetTranslation = "Kamu punya alasan apa?",
+        dialogueSpeakerText = "时间是重要因素。",
+        dialogueSpeakerPinyin = "Shíjiān shì zhòngyào yīnsù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("什么:shénme", "你:Nǐ", "有:yǒu", "理由？:lǐyóu?"),
+        correctAnswer = "你,有,什么,理由？",
+        audioToSpeak = "你有什么理由？"
+    ),
+    Exercise(
+        id = "u178_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间是重要因素。",
+        targetPinyin = "Shíjiān shì zhòngyào yīnsù.",
+        targetTranslation = "Waktu adalah faktor penting.",
+        dialogueSpeakerText = "你有什么理由？",
+        dialogueSpeakerPinyin = "Nǐ yǒu shénme lǐyóu?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("因素。:yīnsù.", "重要:zhòngyào", "时间:Shíjiān", "是:shì"),
+        correctAnswer = "时间,是,重要,因素。",
+        audioToSpeak = "时间是重要因素。"
+    ),
+    Exercise(
+        id = "u178_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你有什么理由？",
+        targetPinyin = "Nǐ yǒu shénme lǐyóu?",
+        targetTranslation = "Kamu punya alasan apa?",
+        sentenceWithBlank = "____ 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "理由？:lǐyóu?", "什么:shénme", "有:yǒu"),
+        correctAnswer = "你,理由？",
+        audioToSpeak = "你有什么理由？"
+    ),
+    Exercise(
+        id = "u178_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间是重要因素。",
+        targetPinyin = "Shíjiān shì zhòngyào yīnsù.",
+        targetTranslation = "Waktu adalah faktor penting.",
+        sentenceWithBlank = "____ 是 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "因素。:yīnsù.", "重要:zhòngyào", "是:shì"),
+        correctAnswer = "时间,因素。",
+        audioToSpeak = "时间是重要因素。"
+    ),
+    Exercise(
         id = "u178_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

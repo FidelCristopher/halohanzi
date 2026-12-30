@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u83_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去参观博物馆。",
+        targetPinyin = "Wǒmen qù cānguān bówùguǎn.",
+        targetTranslation = "Kami pergi mengunjungi museum.",
+        dialogueSpeakerText = "请帮我拍照片。",
+        dialogueSpeakerPinyin = "Qǐng bāng wǒ pāi zhàopiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("参观:cānguān", "去:qù", "我们:Wǒmen", "博物馆。:bówùguǎn."),
+        correctAnswer = "我们,去,参观,博物馆。",
+        audioToSpeak = "我们去参观博物馆。"
+    ),
+    Exercise(
+        id = "u83_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我拍照片。",
+        targetPinyin = "Qǐng bāng wǒ pāi zhàopiàn.",
+        targetTranslation = "Tolong bantu saya memotret.",
+        dialogueSpeakerText = "我们去参观博物馆。",
+        dialogueSpeakerPinyin = "Wǒmen qù cānguān bówùguǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "拍:pāi", "照片。:zhàopiàn.", "请:Qǐng", "帮:bāng"),
+        correctAnswer = "请,帮,我,拍,照片。",
+        audioToSpeak = "请帮我拍照片。"
+    ),
+    Exercise(
+        id = "u83_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去参观博物馆。",
+        targetPinyin = "Wǒmen qù cānguān bówùguǎn.",
+        targetTranslation = "Kami pergi mengunjungi museum.",
+        sentenceWithBlank = "____ 去 参观 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "博物馆。:bówùguǎn.", "参观:cānguān", "去:qù"),
+        correctAnswer = "我们,博物馆。",
+        audioToSpeak = "我们去参观博物馆。"
+    ),
+    Exercise(
+        id = "u83_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我拍照片。",
+        targetPinyin = "Qǐng bāng wǒ pāi zhàopiàn.",
+        targetTranslation = "Tolong bantu saya memotret.",
+        sentenceWithBlank = "____ 帮 我 拍 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "照片。:zhàopiàn.", "我:wǒ", "拍:pāi"),
+        correctAnswer = "请,照片。",
+        audioToSpeak = "请帮我拍照片。"
+    ),
+    Exercise(
         id = "u83_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

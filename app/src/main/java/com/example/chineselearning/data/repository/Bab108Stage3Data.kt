@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u108_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的手机丢失了。",
+        targetPinyin = "Wǒde shǒujī diūshī le.",
+        targetTranslation = "Ponselku hilang.",
+        dialogueSpeakerText = "云慢慢消失了。",
+        dialogueSpeakerPinyin = "Yún mànmàn xiāoshī le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我的:Wǒde", "手机:shǒujī", "了。:le.", "丢失:diūshī"),
+        correctAnswer = "我的,手机,丢失,了。",
+        audioToSpeak = "我的手机丢失了。"
+    ),
+    Exercise(
+        id = "u108_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "云慢慢消失了。",
+        targetPinyin = "Yún mànmàn xiāoshī le.",
+        targetTranslation = "Awan perlahan menghilang.",
+        dialogueSpeakerText = "我的手机丢失了。",
+        dialogueSpeakerPinyin = "Wǒde shǒujī diūshī le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("慢慢:mànmàn", "云:Yún", "消失:xiāoshī", "了。:le."),
+        correctAnswer = "云,慢慢,消失,了。",
+        audioToSpeak = "云慢慢消失了。"
+    ),
+    Exercise(
+        id = "u108_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的手机丢失了。",
+        targetPinyin = "Wǒde shǒujī diūshī le.",
+        targetTranslation = "Ponselku hilang.",
+        sentenceWithBlank = "____ 手机 丢失 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "了。:le.", "手机:shǒujī", "丢失:diūshī"),
+        correctAnswer = "我的,了。",
+        audioToSpeak = "我的手机丢失了。"
+    ),
+    Exercise(
+        id = "u108_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "云慢慢消失了。",
+        targetPinyin = "Yún mànmàn xiāoshī le.",
+        targetTranslation = "Awan perlahan menghilang.",
+        sentenceWithBlank = "____ 慢慢 消失 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("云:Yún", "了。:le.", "慢慢:mànmàn", "消失:xiāoshī"),
+        correctAnswer = "云,了。",
+        audioToSpeak = "云慢慢消失了。"
+    ),
+    Exercise(
         id = "u108_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

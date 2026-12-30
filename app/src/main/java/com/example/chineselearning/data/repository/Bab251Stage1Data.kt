@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u251_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爱护公共环境是每个公民的责任",
+        targetPinyin = "Àihù gōnggòng huánjìng shì měigè gōngmín de zérèn",
+        targetTranslation = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara.",
+        dialogueSpeakerText = "我们团队讨论问题的气氛非常民主",
+        dialogueSpeakerPinyin = "Wǒmen tuánduì tǎolùn wèntí de qìfēn fēicháng mínzhǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公民:gōngmín", "环境:huánjìng", "责任:zérèn", "爱护:Àihù", "公共:gōnggòng", "是:shì", "每个:měigè", "的:de"),
+        correctAnswer = "爱护,公共,环境,是,每个,公民,的,责任",
+        audioToSpeak = "爱护公共环境是每个公民的责任。"
+    ),
+    Exercise(
+        id = "u251_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们团队讨论问题的气氛非常民主",
+        targetPinyin = "Wǒmen tuánduì tǎolùn wèntí de qìfēn fēicháng mínzhǔ",
+        targetTranslation = "Suasana diskusi tim kami sangat demokratis.",
+        dialogueSpeakerText = "爱护公共环境是每个公民的责任",
+        dialogueSpeakerPinyin = "Àihù gōnggòng huánjìng shì měigè gōngmín de zérèn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("团队:tuánduì", "的:de", "我们:Wǒmen", "气氛:qìfēn", "民主:mínzhǔ", "讨论:tǎolùn", "问题:wèntí", "非常:fēicháng"),
+        correctAnswer = "我们,团队,讨论,问题,的,气氛,非常,民主",
+        audioToSpeak = "我们团队讨论问题的气氛非常民主。"
+    ),
+    Exercise(
+        id = "u251_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爱护公共环境是每个公民的责任",
+        targetPinyin = "Àihù gōnggòng huánjìng shì měigè gōngmín de zérèn",
+        targetTranslation = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara.",
+        sentenceWithBlank = "____ 公共 环境 是 每个 公民 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爱护:Àihù", "责任:zérèn", "公民:gōngmín", "环境:huánjìng"),
+        correctAnswer = "爱护,责任",
+        audioToSpeak = "爱护公共环境是每个公民的责任。"
+    ),
+    Exercise(
+        id = "u251_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们团队讨论问题的气氛非常民主",
+        targetPinyin = "Wǒmen tuánduì tǎolùn wèntí de qìfēn fēicháng mínzhǔ",
+        targetTranslation = "Suasana diskusi tim kami sangat demokratis.",
+        sentenceWithBlank = "____ 团队 讨论 问题 的 气氛 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "民主:mínzhǔ", "团队:tuánduì", "的:de"),
+        correctAnswer = "我们,民主",
+        audioToSpeak = "我们团队讨论问题的气氛非常民主。"
+    ),
+    Exercise(
         id = "u251_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

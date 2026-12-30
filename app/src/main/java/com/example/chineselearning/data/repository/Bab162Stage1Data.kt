@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u162_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请仔细看合同。",
+        targetPinyin = "Qǐng zǐxì kàn hétóng.",
+        targetTranslation = "Tolong baca kontraknya dengan teliti.",
+        dialogueSpeakerText = "我们约定明天见面。",
+        dialogueSpeakerPinyin = "Wǒmen yuēdìng míngtiān jiànmiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看:kàn", "合同。:hétóng.", "请:Qǐng", "仔细:zǐxì"),
+        correctAnswer = "请,仔细,看,合同。",
+        audioToSpeak = "请仔细看合同。"
+    ),
+    Exercise(
+        id = "u162_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们约定明天见面。",
+        targetPinyin = "Wǒmen yuēdìng míngtiān jiànmiàn.",
+        targetTranslation = "Kami berjanji bertemu besok.",
+        dialogueSpeakerText = "请仔细看合同。",
+        dialogueSpeakerPinyin = "Qǐng zǐxì kàn hétóng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "明天:míngtiān", "见面。:jiànmiàn.", "约定:yuēdìng"),
+        correctAnswer = "我们,约定,明天,见面。",
+        audioToSpeak = "我们约定明天见面。"
+    ),
+    Exercise(
+        id = "u162_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请仔细看合同。",
+        targetPinyin = "Qǐng zǐxì kàn hétóng.",
+        targetTranslation = "Tolong baca kontraknya dengan teliti.",
+        sentenceWithBlank = "____ 仔细 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "合同。:hétóng.", "看:kàn", "仔细:zǐxì"),
+        correctAnswer = "请,合同。",
+        audioToSpeak = "请仔细看合同。"
+    ),
+    Exercise(
+        id = "u162_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们约定明天见面。",
+        targetPinyin = "Wǒmen yuēdìng míngtiān jiànmiàn.",
+        targetTranslation = "Kami berjanji bertemu besok.",
+        sentenceWithBlank = "____ 约定 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "见面。:jiànmiàn.", "明天:míngtiān", "约定:yuēdìng"),
+        correctAnswer = "我们,见面。",
+        audioToSpeak = "我们约定明天见面。"
+    ),
+    Exercise(
         id = "u162_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

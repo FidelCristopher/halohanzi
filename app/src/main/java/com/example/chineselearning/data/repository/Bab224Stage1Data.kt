@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u224_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "提前做好预警能减少自然灾害的损失",
+        targetPinyin = "Tíqián zuòhǎo yùjǐng néng jiǎnshǎo zìrán zāihài de sǔnshī",
+        targetTranslation = "Peringatan dini yang baik bisa mengurangi kerugian bencana alam.",
+        dialogueSpeakerText = "灾难面前大家守望相助令人感动",
+        dialogueSpeakerPinyin = "Zāinàn miànqián dàjiā shǒuwàngxiāngzhù lìngrén gǎndòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("做好:zuòhǎo", "提前:Tíqián", "能:néng", "的:de", "自然:zìrán", "损失:sǔnshī", "减少:jiǎnshǎo", "预警:yùjǐng", "灾害:zāihài"),
+        correctAnswer = "提前,做好,预警,能,减少,自然,灾害,的,损失",
+        audioToSpeak = "提前做好预警能减少自然灾害的损失"
+    ),
+    Exercise(
+        id = "u224_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "灾难面前大家守望相助令人感动",
+        targetPinyin = "Zāinàn miànqián dàjiā shǒuwàngxiāngzhù lìngrén gǎndòng",
+        targetTranslation = "Di hadapan bencana semua saling menjaga sungguh mengharukan.",
+        dialogueSpeakerText = "提前做好预警能减少自然灾害的损失",
+        dialogueSpeakerPinyin = "Tíqián zuòhǎo yùjǐng néng jiǎnshǎo zìrán zāihài de sǔnshī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("守望相助:shǒuwàngxiāngzhù", "大家:dàjiā", "灾难:Zāinàn", "感动:gǎndòng", "面前:miànqián", "令人:lìngrén"),
+        correctAnswer = "灾难,面前,大家,守望相助,令人,感动",
+        audioToSpeak = "灾难面前大家守望相助令人感动"
+    ),
+    Exercise(
+        id = "u224_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "提前做好预警能减少自然灾害的损失",
+        targetPinyin = "Tíqián zuòhǎo yùjǐng néng jiǎnshǎo zìrán zāihài de sǔnshī",
+        targetTranslation = "Peringatan dini yang baik bisa mengurangi kerugian bencana alam.",
+        sentenceWithBlank = "____ 做好 预警 能 减少 自然 灾害 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("提前:Tíqián", "损失:sǔnshī", "做好:zuòhǎo", "能:néng"),
+        correctAnswer = "提前,损失",
+        audioToSpeak = "提前做好预警能减少自然灾害的损失"
+    ),
+    Exercise(
+        id = "u224_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "灾难面前大家守望相助令人感动",
+        targetPinyin = "Zāinàn miànqián dàjiā shǒuwàngxiāngzhù lìngrén gǎndòng",
+        targetTranslation = "Di hadapan bencana semua saling menjaga sungguh mengharukan.",
+        sentenceWithBlank = "____ 面前 大家 守望相助 令人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("灾难:Zāinàn", "感动:gǎndòng", "守望相助:shǒuwàngxiāngzhù", "大家:dàjiā"),
+        correctAnswer = "灾难,感动",
+        audioToSpeak = "灾难面前大家守望相助令人感动"
+    ),
+    Exercise(
         id = "u224_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

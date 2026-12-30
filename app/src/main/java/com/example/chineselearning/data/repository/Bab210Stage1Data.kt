@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u210_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "规律作息和均衡饮食能提高免疫力",
+        targetPinyin = "Guīlǜ zuòxī hé jūnhéng yǐnshí néng tígāo miǎnyì lì",
+        targetTranslation = "Jadwal teratur dan makan seimbang bisa meningkatkan imunitas.",
+        dialogueSpeakerText = "坚持锻炼可以增强身体抵抗疾病的能力",
+        dialogueSpeakerPinyin = "Jiānchí duànliàn kěyǐ zēngqiáng shēntǐ dǐkàng jíbìng de nénglì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("饮食:yǐnshí", "免疫:miǎnyì", "提高:tígāo", "规律:Guīlǜ", "均衡:jūnhéng", "和:hé", "能:néng", "力:lì", "作息:zuòxī"),
+        correctAnswer = "规律,作息,和,均衡,饮食,能,提高,免疫,力",
+        audioToSpeak = "规律作息和均衡饮食能提高免疫力"
+    ),
+    Exercise(
+        id = "u210_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坚持锻炼可以增强身体抵抗疾病的能力",
+        targetPinyin = "Jiānchí duànliàn kěyǐ zēngqiáng shēntǐ dǐkàng jíbìng de nénglì",
+        targetTranslation = "Rutin berolahraga memperkuat daya tahan tubuh melawan penyakit.",
+        dialogueSpeakerText = "规律作息和均衡饮食能提高免疫力",
+        dialogueSpeakerPinyin = "Guīlǜ zuòxī hé jūnhéng yǐnshí néng tígāo miǎnyì lì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("疾病:jíbìng", "抵抗:dǐkàng", "身体:shēntǐ", "锻炼:duànliàn", "的:de", "可以:kěyǐ", "能力:nénglì", "坚持:Jiānchí", "增强:zēngqiáng"),
+        correctAnswer = "坚持,锻炼,可以,增强,身体,抵抗,疾病,的,能力",
+        audioToSpeak = "坚持锻炼可以增强身体抵抗疾病的能力"
+    ),
+    Exercise(
+        id = "u210_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "规律作息和均衡饮食能提高免疫力",
+        targetPinyin = "Guīlǜ zuòxī hé jūnhéng yǐnshí néng tígāo miǎnyì lì",
+        targetTranslation = "Jadwal teratur dan makan seimbang bisa meningkatkan imunitas.",
+        sentenceWithBlank = "____ 作息 和 均衡 饮食 能 提高 免疫 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("规律:Guīlǜ", "力:lì", "饮食:yǐnshí", "免疫:miǎnyì"),
+        correctAnswer = "规律,力",
+        audioToSpeak = "规律作息和均衡饮食能提高免疫力"
+    ),
+    Exercise(
+        id = "u210_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坚持锻炼可以增强身体抵抗疾病的能力",
+        targetPinyin = "Jiānchí duànliàn kěyǐ zēngqiáng shēntǐ dǐkàng jíbìng de nénglì",
+        targetTranslation = "Rutin berolahraga memperkuat daya tahan tubuh melawan penyakit.",
+        sentenceWithBlank = "____ 锻炼 可以 增强 身体 抵抗 疾病 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坚持:Jiānchí", "能力:nénglì", "疾病:jíbìng", "抵抗:dǐkàng"),
+        correctAnswer = "坚持,能力",
+        audioToSpeak = "坚持锻炼可以增强身体抵抗疾病的能力"
+    ),
+    Exercise(
         id = "u210_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

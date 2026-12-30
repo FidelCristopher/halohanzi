@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u173_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢读诗。",
+        targetPinyin = "Wǒ xǐhuan dú shī.",
+        targetTranslation = "Saya suka membaca puisi.",
+        dialogueSpeakerText = "他在学文学。",
+        dialogueSpeakerPinyin = "Tā zài xué wénxué.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("诗。:shī.", "喜欢:xǐhuan", "我:Wǒ", "读:dú"),
+        correctAnswer = "我,喜欢,读,诗。",
+        audioToSpeak = "我喜欢读诗。"
+    ),
+    Exercise(
+        id = "u173_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他在学文学。",
+        targetPinyin = "Tā zài xué wénxué.",
+        targetTranslation = "Dia sedang belajar sastra.",
+        dialogueSpeakerText = "我喜欢读诗。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan dú shī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "文学。:wénxué.", "学:xué", "他:Tā"),
+        correctAnswer = "他,在,学,文学。",
+        audioToSpeak = "他在学文学。"
+    ),
+    Exercise(
+        id = "u173_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢读诗。",
+        targetPinyin = "Wǒ xǐhuan dú shī.",
+        targetTranslation = "Saya suka membaca puisi.",
+        sentenceWithBlank = "____ 喜欢 读 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "诗。:shī.", "喜欢:xǐhuan", "读:dú"),
+        correctAnswer = "我,诗。",
+        audioToSpeak = "我喜欢读诗。"
+    ),
+    Exercise(
+        id = "u173_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他在学文学。",
+        targetPinyin = "Tā zài xué wénxué.",
+        targetTranslation = "Dia sedang belajar sastra.",
+        sentenceWithBlank = "____ 在 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "文学。:wénxué.", "在:zài", "学:xué"),
+        correctAnswer = "他,文学。",
+        audioToSpeak = "他在学文学。"
+    ),
+    Exercise(
         id = "u173_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

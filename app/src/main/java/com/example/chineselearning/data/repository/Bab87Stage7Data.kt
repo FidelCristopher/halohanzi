@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u87_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的球鞋破了。",
+        targetPinyin = "Wǒ de qiúxié pò le.",
+        targetTranslation = "Sepatu olahraga saya rusak.",
+        dialogueSpeakerText = "五加上三等于八。",
+        dialogueSpeakerPinyin = "Wǔ jiāshàng sān děngyú bā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "了。:le.", "球鞋:qiúxié", "我:Wǒ", "破:pò"),
+        correctAnswer = "我,的,球鞋,破,了。",
+        audioToSpeak = "我的球鞋破了。"
+    ),
+    Exercise(
+        id = "u87_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "五加上三等于八。",
+        targetPinyin = "Wǔ jiāshàng sān děngyú bā.",
+        targetTranslation = "Lima ditambah tiga sama dengan delapan.",
+        dialogueSpeakerText = "我的球鞋破了。",
+        dialogueSpeakerPinyin = "Wǒ de qiúxié pò le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("五:Wǔ", "等于:děngyú", "加上:jiāshàng", "八。:bā.", "三:sān"),
+        correctAnswer = "五,加上,三,等于,八。",
+        audioToSpeak = "五加上三等于八。"
+    ),
+    Exercise(
+        id = "u87_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的球鞋破了。",
+        targetPinyin = "Wǒ de qiúxié pò le.",
+        targetTranslation = "Sepatu olahraga saya rusak.",
+        sentenceWithBlank = "____ 的 球鞋 破 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "的:de", "球鞋:qiúxié"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我的球鞋破了。"
+    ),
+    Exercise(
+        id = "u87_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "五加上三等于八。",
+        targetPinyin = "Wǔ jiāshàng sān děngyú bā.",
+        targetTranslation = "Lima ditambah tiga sama dengan delapan.",
+        sentenceWithBlank = "____ 加上 三 等于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("五:Wǔ", "八。:bā.", "等于:děngyú", "加上:jiāshàng"),
+        correctAnswer = "五,八。",
+        audioToSpeak = "五加上三等于八。"
+    ),
+    Exercise(
         id = "u87_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

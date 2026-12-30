@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u146_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们做科研。",
+        targetPinyin = "Tāmen zuò kēyán.",
+        targetTranslation = "Mereka melakukan riset ilmiah.",
+        dialogueSpeakerText = "团队正在调研。",
+        dialogueSpeakerPinyin = "Tuánduì zhèngzài diàoyán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("科研。:kēyán.", "他们:Tāmen", "做:zuò"),
+        correctAnswer = "他们,做,科研。",
+        audioToSpeak = "他们做科研。"
+    ),
+    Exercise(
+        id = "u146_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "团队正在调研。",
+        targetPinyin = "Tuánduì zhèngzài diàoyán.",
+        targetTranslation = "Tim sedang melakukan riset lapangan.",
+        dialogueSpeakerText = "他们做科研。",
+        dialogueSpeakerPinyin = "Tāmen zuò kēyán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "团队:Tuánduì", "调研。:diàoyán."),
+        correctAnswer = "团队,正在,调研。",
+        audioToSpeak = "团队正在调研。"
+    ),
+    Exercise(
+        id = "u146_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们做科研。",
+        targetPinyin = "Tāmen zuò kēyán.",
+        targetTranslation = "Mereka melakukan riset ilmiah.",
+        sentenceWithBlank = "____ 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "科研。:kēyán.", "做:zuò", "正在:zhèngzài"),
+        correctAnswer = "他们,科研。",
+        audioToSpeak = "他们做科研。"
+    ),
+    Exercise(
+        id = "u146_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "团队正在调研。",
+        targetPinyin = "Tuánduì zhèngzài diàoyán.",
+        targetTranslation = "Tim sedang melakukan riset lapangan.",
+        sentenceWithBlank = "____ 正在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("团队:Tuánduì", "调研。:diàoyán.", "正在:zhèngzài", "科研。:kēyán."),
+        correctAnswer = "团队,调研。",
+        audioToSpeak = "团队正在调研。"
+    ),
+    Exercise(
         id = "u146_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

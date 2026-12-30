@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u246_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看到感人的电影结局她不禁流下眼泪",
+        targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
+        targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+        dialogueSpeakerText = "北方冬天严寒出门要穿厚羽绒服",
+        dialogueSpeakerPinyin = "Běifāng dōngtiān yánhán chūmén yào chuān hòu yǔróngfú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("眼泪:yǎnlèi", "电影:diànyǐng", "不禁:bùjīn", "看到:Kàndào", "结局:jiéjú", "她:tā", "流下:liúxià", "感人的:gǎnrénde"),
+        correctAnswer = "看到,感人的,电影,结局,她,不禁,流下,眼泪",
+        audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北方冬天严寒出门要穿厚羽绒服",
+        targetPinyin = "Běifāng dōngtiān yánhán chūmén yào chuān hòu yǔróngfú",
+        targetTranslation = "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
+        dialogueSpeakerText = "看到感人的电影结局她不禁流下眼泪",
+        dialogueSpeakerPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("出门:chūmén", "冬天:dōngtiān", "要:yào", "穿:chuān", "北方:Běifāng", "厚:hòu", "羽绒服:yǔróngfú", "严寒:yánhán"),
+        correctAnswer = "北方,冬天,严寒,出门,要,穿,厚,羽绒服",
+        audioToSpeak = "北方冬天严寒出门要穿厚羽绒服。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看到感人的电影结局她不禁流下眼泪",
+        targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
+        targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
+        sentenceWithBlank = "____ 感人的 电影 结局 她 不禁 流下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看到:Kàndào", "眼泪:yǎnlèi", "电影:diànyǐng", "不禁:bùjīn"),
+        correctAnswer = "看到,眼泪",
+        audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
+    ),
+    Exercise(
+        id = "u246_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北方冬天严寒出门要穿厚羽绒服",
+        targetPinyin = "Běifāng dōngtiān yánhán chūmén yào chuān hòu yǔróngfú",
+        targetTranslation = "Musim dingin di utara sangat dingin, keluar harus memakai jaket tebal.",
+        sentenceWithBlank = "____ 冬天 严寒 出门 要 穿 厚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北方:Běifāng", "羽绒服:yǔróngfú", "出门:chūmén", "冬天:dōngtiān"),
+        correctAnswer = "北方,羽绒服",
+        audioToSpeak = "北方冬天严寒出门要穿厚羽绒服。"
+    ),
+    Exercise(
         id = "u246_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

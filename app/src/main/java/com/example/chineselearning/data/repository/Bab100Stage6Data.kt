@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u100_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你要好好休息。",
+        targetPinyin = "Nǐ yào hǎohǎo xiūxi.",
+        targetTranslation = "Kamu harus beristirahat dengan baik.",
+        dialogueSpeakerText = "吃饭之前要洗手。",
+        dialogueSpeakerPinyin = "Chīfàn zhīqián yào xǐshǒu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("休息。:xiūxi.", "好好:hǎohǎo", "要:yào", "你:Nǐ"),
+        correctAnswer = "你,要,好好,休息。",
+        audioToSpeak = "你要好好休息。"
+    ),
+    Exercise(
+        id = "u100_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吃饭之前要洗手。",
+        targetPinyin = "Chīfàn zhīqián yào xǐshǒu.",
+        targetTranslation = "Sebelum makan harus mencuci tangan.",
+        dialogueSpeakerText = "你要好好休息。",
+        dialogueSpeakerPinyin = "Nǐ yào hǎohǎo xiūxi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("之前:zhīqián", "洗手。:xǐshǒu.", "要:yào", "吃饭:Chīfàn"),
+        correctAnswer = "吃饭,之前,要,洗手。",
+        audioToSpeak = "吃饭之前要洗手。"
+    ),
+    Exercise(
+        id = "u100_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你要好好休息。",
+        targetPinyin = "Nǐ yào hǎohǎo xiūxi.",
+        targetTranslation = "Kamu harus beristirahat dengan baik.",
+        sentenceWithBlank = "____ 要 好好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "休息。:xiūxi.", "好好:hǎohǎo", "要:yào"),
+        correctAnswer = "你,休息。",
+        audioToSpeak = "你要好好休息。"
+    ),
+    Exercise(
+        id = "u100_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吃饭之前要洗手。",
+        targetPinyin = "Chīfàn zhīqián yào xǐshǒu.",
+        targetTranslation = "Sebelum makan harus mencuci tangan.",
+        sentenceWithBlank = "____ 之前 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吃饭:Chīfàn", "洗手。:xǐshǒu.", "之前:zhīqián", "要:yào"),
+        correctAnswer = "吃饭,洗手。",
+        audioToSpeak = "吃饭之前要洗手。"
+    ),
+    Exercise(
         id = "u100_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

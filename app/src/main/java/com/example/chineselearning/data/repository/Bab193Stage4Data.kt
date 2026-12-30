@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab193Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u193_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听到这个消息大家心情都很沉重",
+        targetPinyin = "Tīngdào zhège xiāoxi dàjiā xīnqíng dōu hěn chénzhòng",
+        targetTranslation = "Mendengar kabar ini hati semua orang terasa berat.",
+        dialogueSpeakerText = "请随身保管好自己的贵重物品",
+        dialogueSpeakerPinyin = "Qǐng suíshēn bǎoguǎn hǎo zìjǐ de guìzhòng wùpǐn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "心情:xīnqíng", "沉重:chénzhòng", "都:dōu", "听到:Tīngdào", "消息:xiāoxi", "大家:dàjiā", "很:hěn"),
+        correctAnswer = "听到,这个,消息,大家,心情,都,很,沉重",
+        audioToSpeak = "听到这个消息大家心情都很沉重"
+    ),
+    Exercise(
+        id = "u193_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请随身保管好自己的贵重物品",
+        targetPinyin = "Qǐng suíshēn bǎoguǎn hǎo zìjǐ de guìzhòng wùpǐn",
+        targetTranslation = "Tolong jaga baik-baik barang berharga Anda.",
+        dialogueSpeakerText = "听到这个消息大家心情都很沉重",
+        dialogueSpeakerPinyin = "Tīngdào zhège xiāoxi dàjiā xīnqíng dōu hěn chénzhòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("自己:zìjǐ", "保管:bǎoguǎn", "好:hǎo", "随身:suíshēn", "的:de", "请:Qǐng", "物品:wùpǐn", "贵重:guìzhòng"),
+        correctAnswer = "请,随身,保管,好,自己,的,贵重,物品",
+        audioToSpeak = "请随身保管好自己的贵重物品"
+    ),
+    Exercise(
+        id = "u193_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听到这个消息大家心情都很沉重",
+        targetPinyin = "Tīngdào zhège xiāoxi dàjiā xīnqíng dōu hěn chénzhòng",
+        targetTranslation = "Mendengar kabar ini hati semua orang terasa berat.",
+        sentenceWithBlank = "____ 这个 消息 大家 心情 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听到:Tīngdào", "沉重:chénzhòng", "这个:zhège", "心情:xīnqíng"),
+        correctAnswer = "听到,沉重",
+        audioToSpeak = "听到这个消息大家心情都很沉重"
+    ),
+    Exercise(
+        id = "u193_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请随身保管好自己的贵重物品",
+        targetPinyin = "Qǐng suíshēn bǎoguǎn hǎo zìjǐ de guìzhòng wùpǐn",
+        targetTranslation = "Tolong jaga baik-baik barang berharga Anda.",
+        sentenceWithBlank = "____ 随身 保管 好 自己 的 贵重 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "物品:wùpǐn", "自己:zìjǐ", "保管:bǎoguǎn"),
+        correctAnswer = "请,物品",
+        audioToSpeak = "请随身保管好自己的贵重物品"
+    ),
+    Exercise(
         id = "u193_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

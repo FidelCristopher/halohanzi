@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u232_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种新材料是人工合成的",
+        targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
+        targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
+        dialogueSpeakerText = "软件可以自动生成详细的报告",
+        dialogueSpeakerPinyin = "Ruǎnjiàn kěyǐ zìdòng shēngchéng xiángxì de bàogào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("种:zhǒng", "这:Zhè", "是:shì", "材料:cáiliào", "人工:réngōng", "新:xīn", "合成:héchéng", "的:de"),
+        correctAnswer = "这,种,新,材料,是,人工,合成,的",
+        audioToSpeak = "这种新材料是人工合成的。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "软件可以自动生成详细的报告",
+        targetPinyin = "Ruǎnjiàn kěyǐ zìdòng shēngchéng xiángxì de bàogào",
+        targetTranslation = "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
+        dialogueSpeakerText = "这种新材料是人工合成的",
+        dialogueSpeakerPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "详细:xiángxì", "软件:Ruǎnjiàn", "生成:shēngchéng", "自动:zìdòng", "的:de", "报告:bàogào"),
+        correctAnswer = "软件,可以,自动,生成,详细,的,报告",
+        audioToSpeak = "软件可以自动生成详细的报告。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种新材料是人工合成的",
+        targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
+        targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
+        sentenceWithBlank = "____ 种 新 材料 是 人工 合成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的:de", "种:zhǒng", "是:shì"),
+        correctAnswer = "这,的",
+        audioToSpeak = "这种新材料是人工合成的。"
+    ),
+    Exercise(
+        id = "u232_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "软件可以自动生成详细的报告",
+        targetPinyin = "Ruǎnjiàn kěyǐ zìdòng shēngchéng xiángxì de bàogào",
+        targetTranslation = "Perangkat lunak dapat menghasilkan laporan rinci secara otomatis.",
+        sentenceWithBlank = "____ 可以 自动 生成 详细 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("软件:Ruǎnjiàn", "报告:bàogào", "可以:kěyǐ", "详细:xiángxì"),
+        correctAnswer = "软件,报告",
+        audioToSpeak = "软件可以自动生成详细的报告。"
+    ),
+    Exercise(
         id = "u232_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

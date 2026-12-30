@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u5_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "上午我有汉语课",
+        targetPinyin = "Shàngwǔ wǒ yǒu Hànyǔkè",
+        targetTranslation = "Pagi menjelang siang saya ada kelas Mandarin.",
+        dialogueSpeakerText = "中午我们吃什么",
+        dialogueSpeakerPinyin = "Zhōngwǔ wǒmen chī shénme",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("汉语课:Hànyǔkè", "有:yǒu", "我:wǒ", "上午:Shàngwǔ"),
+        correctAnswer = "上午,我,有,汉语课",
+        audioToSpeak = "上午我有汉语课。"
+    ),
+    Exercise(
+        id = "u5_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中午我们吃什么",
+        targetPinyin = "Zhōngwǔ wǒmen chī shénme",
+        targetTranslation = "Siang ini kita makan apa?",
+        dialogueSpeakerText = "上午我有汉语课",
+        dialogueSpeakerPinyin = "Shàngwǔ wǒ yǒu Hànyǔkè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "中午:Zhōngwǔ", "什么:shénme", "吃:chī"),
+        correctAnswer = "中午,我们,吃,什么",
+        audioToSpeak = "中午我们吃什么。"
+    ),
+    Exercise(
+        id = "u5_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "上午我有汉语课",
+        targetPinyin = "Shàngwǔ wǒ yǒu Hànyǔkè",
+        targetTranslation = "Pagi menjelang siang saya ada kelas Mandarin.",
+        sentenceWithBlank = "____ 我 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("上午:Shàngwǔ", "汉语课:Hànyǔkè", "有:yǒu", "我:wǒ"),
+        correctAnswer = "上午,汉语课",
+        audioToSpeak = "上午我有汉语课。"
+    ),
+    Exercise(
+        id = "u5_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中午我们吃什么",
+        targetPinyin = "Zhōngwǔ wǒmen chī shénme",
+        targetTranslation = "Siang ini kita makan apa?",
+        sentenceWithBlank = "____ 我们 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中午:Zhōngwǔ", "什么:shénme", "我们:wǒmen", "吃:chī"),
+        correctAnswer = "中午,什么",
+        audioToSpeak = "中午我们吃什么。"
+    ),
+    Exercise(
         id = "u5_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

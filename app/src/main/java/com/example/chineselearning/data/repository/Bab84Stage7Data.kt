@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u84_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种现象很普遍。",
+        targetPinyin = "Zhèzhǒng xiànxiàng hěn pǔbiàn.",
+        targetTranslation = "Fenomena seperti ini sangat umum.",
+        dialogueSpeakerText = "这里需要大量的水。",
+        dialogueSpeakerPinyin = "Zhèlǐ xūyào dàliàng de shuǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("现象:xiànxiàng", "这种:Zhèzhǒng", "很:hěn", "普遍。:pǔbiàn."),
+        correctAnswer = "这种,现象,很,普遍。",
+        audioToSpeak = "这种现象很普遍。"
+    ),
+    Exercise(
+        id = "u84_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里需要大量的水。",
+        targetPinyin = "Zhèlǐ xūyào dàliàng de shuǐ.",
+        targetTranslation = "Di sini memerlukan air dalam jumlah besar.",
+        dialogueSpeakerText = "这种现象很普遍。",
+        dialogueSpeakerPinyin = "Zhèzhǒng xiànxiàng hěn pǔbiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("需要:xūyào", "大量:dàliàng", "这里:Zhèlǐ", "水。:shuǐ.", "的:de"),
+        correctAnswer = "这里,需要,大量,的,水。",
+        audioToSpeak = "这里需要大量的水。"
+    ),
+    Exercise(
+        id = "u84_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种现象很普遍。",
+        targetPinyin = "Zhèzhǒng xiànxiàng hěn pǔbiàn.",
+        targetTranslation = "Fenomena seperti ini sangat umum.",
+        sentenceWithBlank = "____ 现象 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这种:Zhèzhǒng", "普遍。:pǔbiàn.", "现象:xiànxiàng", "很:hěn"),
+        correctAnswer = "这种,普遍。",
+        audioToSpeak = "这种现象很普遍。"
+    ),
+    Exercise(
+        id = "u84_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里需要大量的水。",
+        targetPinyin = "Zhèlǐ xūyào dàliàng de shuǐ.",
+        targetTranslation = "Di sini memerlukan air dalam jumlah besar.",
+        sentenceWithBlank = "____ 需要 大量 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "水。:shuǐ.", "需要:xūyào", "大量:dàliàng"),
+        correctAnswer = "这里,水。",
+        audioToSpeak = "这里需要大量的水。"
+    ),
+    Exercise(
         id = "u84_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

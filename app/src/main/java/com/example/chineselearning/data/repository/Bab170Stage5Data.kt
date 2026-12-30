@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u170_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是一名志愿者。",
+        targetPinyin = "Tā shì yìmíng zhìyuànzhě.",
+        targetTranslation = "Dia adalah seorang sukarelawan.",
+        dialogueSpeakerText = "今天他出席会议。",
+        dialogueSpeakerPinyin = "Jīntiān tā chūxí huìyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "志愿者。:zhìyuànzhě.", "一名:yìmíng", "他:Tā"),
+        correctAnswer = "他,是,一名,志愿者。",
+        audioToSpeak = "他是一名志愿者。"
+    ),
+    Exercise(
+        id = "u170_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天他出席会议。",
+        targetPinyin = "Jīntiān tā chūxí huìyì.",
+        targetTranslation = "Hari ini dia menghadiri rapat.",
+        dialogueSpeakerText = "他是一名志愿者。",
+        dialogueSpeakerPinyin = "Tā shì yìmíng zhìyuànzhě.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:tā", "会议。:huìyì.", "今天:Jīntiān", "出席:chūxí"),
+        correctAnswer = "今天,他,出席,会议。",
+        audioToSpeak = "今天他出席会议。"
+    ),
+    Exercise(
+        id = "u170_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是一名志愿者。",
+        targetPinyin = "Tā shì yìmíng zhìyuànzhě.",
+        targetTranslation = "Dia adalah seorang sukarelawan.",
+        sentenceWithBlank = "____ 是 一名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "志愿者。:zhìyuànzhě.", "是:shì", "一名:yìmíng"),
+        correctAnswer = "他,志愿者。",
+        audioToSpeak = "他是一名志愿者。"
+    ),
+    Exercise(
+        id = "u170_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天他出席会议。",
+        targetPinyin = "Jīntiān tā chūxí huìyì.",
+        targetTranslation = "Hari ini dia menghadiri rapat.",
+        sentenceWithBlank = "____ 他 出席 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "会议。:huìyì.", "他:tā", "出席:chūxí"),
+        correctAnswer = "今天,会议。",
+        audioToSpeak = "今天他出席会议。"
+    ),
+    Exercise(
         id = "u170_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

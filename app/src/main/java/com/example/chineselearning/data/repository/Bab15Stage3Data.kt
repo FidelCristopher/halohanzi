@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u15_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请进请坐喝茶",
+        targetPinyin = "Qǐng jìn qǐng zuò hēchá",
+        targetTranslation = "Silakan masuk, silakan duduk minum teh.",
+        dialogueSpeakerText = "请问地铁站怎么走",
+        dialogueSpeakerPinyin = "Qǐngwèn dìtiězhàn zěnme zǒu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坐:zuò", "喝茶:hēchá", "请:Qǐng", "请:qǐng", "进:jìn"),
+        correctAnswer = "请,进,请,坐,喝茶",
+        audioToSpeak = "请进请坐喝茶。"
+    ),
+    Exercise(
+        id = "u15_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问地铁站怎么走",
+        targetPinyin = "Qǐngwèn dìtiězhàn zěnme zǒu",
+        targetTranslation = "Permisi, bagaimana jalan ke stasiun MRT?",
+        dialogueSpeakerText = "请进请坐喝茶",
+        dialogueSpeakerPinyin = "Qǐng jìn qǐng zuò hēchá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("地铁站:dìtiězhàn", "请问:Qǐngwèn", "走:zǒu", "怎么:zěnme"),
+        correctAnswer = "请问,地铁站,怎么,走",
+        audioToSpeak = "请问地铁站怎么走。"
+    ),
+    Exercise(
+        id = "u15_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请进请坐喝茶",
+        targetPinyin = "Qǐng jìn qǐng zuò hēchá",
+        targetTranslation = "Silakan masuk, silakan duduk minum teh.",
+        sentenceWithBlank = "____ 进 请 坐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "喝茶:hēchá", "坐:zuò", "进:jìn"),
+        correctAnswer = "请,喝茶",
+        audioToSpeak = "请进请坐喝茶。"
+    ),
+    Exercise(
+        id = "u15_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问地铁站怎么走",
+        targetPinyin = "Qǐngwèn dìtiězhàn zěnme zǒu",
+        targetTranslation = "Permisi, bagaimana jalan ke stasiun MRT?",
+        sentenceWithBlank = "____ 地铁站 怎么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "走:zǒu", "地铁站:dìtiězhàn", "怎么:zěnme"),
+        correctAnswer = "请问,走",
+        audioToSpeak = "请问地铁站怎么走。"
+    ),
+    Exercise(
         id = "u15_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

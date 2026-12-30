@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u162_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我提前预约了医生。",
+        targetPinyin = "Wǒ tíqián yùyuē le yīshēng.",
+        targetTranslation = "Saya sudah membuat janji dokter sebelumnya.",
+        dialogueSpeakerText = "他是我的好伙伴。",
+        dialogueSpeakerPinyin = "Tā shì wǒde hǎo huǒbàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "我:Wǒ", "医生。:yīshēng.", "提前:tíqián", "预约:yùyuē"),
+        correctAnswer = "我,提前,预约,了,医生。",
+        audioToSpeak = "我提前预约了医生。"
+    ),
+    Exercise(
+        id = "u162_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我的好伙伴。",
+        targetPinyin = "Tā shì wǒde hǎo huǒbàn.",
+        targetTranslation = "Dia adalah rekan baik saya.",
+        dialogueSpeakerText = "我提前预约了医生。",
+        dialogueSpeakerPinyin = "Wǒ tíqián yùyuē le yīshēng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "好:hǎo", "是:shì", "伙伴。:huǒbàn.", "我的:wǒde"),
+        correctAnswer = "他,是,我的,好,伙伴。",
+        audioToSpeak = "他是我的好伙伴。"
+    ),
+    Exercise(
+        id = "u162_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我提前预约了医生。",
+        targetPinyin = "Wǒ tíqián yùyuē le yīshēng.",
+        targetTranslation = "Saya sudah membuat janji dokter sebelumnya.",
+        sentenceWithBlank = "____ 提前 预约 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "医生。:yīshēng.", "了:le", "提前:tíqián"),
+        correctAnswer = "我,医生。",
+        audioToSpeak = "我提前预约了医生。"
+    ),
+    Exercise(
+        id = "u162_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我的好伙伴。",
+        targetPinyin = "Tā shì wǒde hǎo huǒbàn.",
+        targetTranslation = "Dia adalah rekan baik saya.",
+        sentenceWithBlank = "____ 是 我的 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "伙伴。:huǒbàn.", "好:hǎo", "是:shì"),
+        correctAnswer = "他,伙伴。",
+        audioToSpeak = "他是我的好伙伴。"
+    ),
+    Exercise(
         id = "u162_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u163_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他爸爸是商人。",
+        targetPinyin = "Tā bàba shì shāngrén.",
+        targetTranslation = "Ayahnya adalah seorang pengusaha.",
+        dialogueSpeakerText = "今天买东西有优惠。",
+        dialogueSpeakerPinyin = "Jīntiān mǎi dōngxi yǒu yōuhuì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爸爸:bàba", "是:shì", "他:Tā", "商人。:shāngrén."),
+        correctAnswer = "他,爸爸,是,商人。",
+        audioToSpeak = "他爸爸是商人。"
+    ),
+    Exercise(
+        id = "u163_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天买东西有优惠。",
+        targetPinyin = "Jīntiān mǎi dōngxi yǒu yōuhuì.",
+        targetTranslation = "Hari ini belanja ada potongan harga.",
+        dialogueSpeakerText = "他爸爸是商人。",
+        dialogueSpeakerPinyin = "Tā bàba shì shāngrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "今天:Jīntiān", "优惠。:yōuhuì.", "东西:dōngxi", "买:mǎi"),
+        correctAnswer = "今天,买,东西,有,优惠。",
+        audioToSpeak = "今天买东西有优惠。"
+    ),
+    Exercise(
+        id = "u163_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他爸爸是商人。",
+        targetPinyin = "Tā bàba shì shāngrén.",
+        targetTranslation = "Ayahnya adalah seorang pengusaha.",
+        sentenceWithBlank = "____ 爸爸 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "商人。:shāngrén.", "爸爸:bàba", "是:shì"),
+        correctAnswer = "他,商人。",
+        audioToSpeak = "他爸爸是商人。"
+    ),
+    Exercise(
+        id = "u163_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天买东西有优惠。",
+        targetPinyin = "Jīntiān mǎi dōngxi yǒu yōuhuì.",
+        targetTranslation = "Hari ini belanja ada potongan harga.",
+        sentenceWithBlank = "____ 买 东西 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "优惠。:yōuhuì.", "有:yǒu", "东西:dōngxi"),
+        correctAnswer = "今天,优惠。",
+        audioToSpeak = "今天买东西有优惠。"
+    ),
+    Exercise(
         id = "u163_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u201_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她现在担任总经理的行政助理",
+        targetPinyin = "Tā xiànzài dānrèn zǒngjīnglǐ de xíngzhèng zhùlǐ",
+        targetTranslation = "Dia sekarang menjabat asisten administrasi direktur utama.",
+        dialogueSpeakerText = "小王细心能干是我的得力助手",
+        dialogueSpeakerPinyin = "XiǎoWáng xìxīn nénggàn shì wǒ de délì zhùshǒu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("现在:xiànzài", "她:Tā", "担任:dānrèn", "行政:xíngzhèng", "总经理:zǒngjīnglǐ", "的:de", "助理:zhùlǐ"),
+        correctAnswer = "她,现在,担任,总经理,的,行政,助理",
+        audioToSpeak = "她现在担任总经理的行政助理"
+    ),
+    Exercise(
+        id = "u201_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小王细心能干是我的得力助手",
+        targetPinyin = "XiǎoWáng xìxīn nénggàn shì wǒ de délì zhùshǒu",
+        targetTranslation = "Xiao Wang teliti dan cakap, dia asisten andalanku.",
+        dialogueSpeakerText = "她现在担任总经理的行政助理",
+        dialogueSpeakerPinyin = "Tā xiànzài dānrèn zǒngjīnglǐ de xíngzhèng zhùlǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "得力:délì", "的:de", "小王:XiǎoWáng", "助手:zhùshǒu", "能干:nénggàn", "细心:xìxīn", "是:shì"),
+        correctAnswer = "小王,细心,能干,是,我,的,得力,助手",
+        audioToSpeak = "小王细心能干是我的得力助手"
+    ),
+    Exercise(
+        id = "u201_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她现在担任总经理的行政助理",
+        targetPinyin = "Tā xiànzài dānrèn zǒngjīnglǐ de xíngzhèng zhùlǐ",
+        targetTranslation = "Dia sekarang menjabat asisten administrasi direktur utama.",
+        sentenceWithBlank = "____ 现在 担任 总经理 的 行政 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "助理:zhùlǐ", "现在:xiànzài", "担任:dānrèn"),
+        correctAnswer = "她,助理",
+        audioToSpeak = "她现在担任总经理的行政助理"
+    ),
+    Exercise(
+        id = "u201_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小王细心能干是我的得力助手",
+        targetPinyin = "XiǎoWáng xìxīn nénggàn shì wǒ de délì zhùshǒu",
+        targetTranslation = "Xiao Wang teliti dan cakap, dia asisten andalanku.",
+        sentenceWithBlank = "____ 细心 能干 是 我 的 得力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小王:XiǎoWáng", "助手:zhùshǒu", "我:wǒ", "得力:délì"),
+        correctAnswer = "小王,助手",
+        audioToSpeak = "小王细心能干是我的得力助手"
+    ),
+    Exercise(
         id = "u201_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

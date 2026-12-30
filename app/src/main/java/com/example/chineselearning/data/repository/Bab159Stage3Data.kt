@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u159_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们在造桥。",
+        targetPinyin = "Tāmen zài zào qiáo.",
+        targetTranslation = "Mereka sedang membangun jembatan.",
+        dialogueSpeakerText = "我会制作蛋糕。",
+        dialogueSpeakerPinyin = "Wǒ huì zhìzuò dàngāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "造:zào", "他们:Tāmen", "桥。:qiáo."),
+        correctAnswer = "他们,在,造,桥。",
+        audioToSpeak = "他们在造桥。"
+    ),
+    Exercise(
+        id = "u159_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我会制作蛋糕。",
+        targetPinyin = "Wǒ huì zhìzuò dàngāo.",
+        targetTranslation = "Saya bisa membuat kue.",
+        dialogueSpeakerText = "他们在造桥。",
+        dialogueSpeakerPinyin = "Tāmen zài zào qiáo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("蛋糕。:dàngāo.", "制作:zhìzuò", "会:huì", "我:Wǒ"),
+        correctAnswer = "我,会,制作,蛋糕。",
+        audioToSpeak = "我会制作蛋糕。"
+    ),
+    Exercise(
+        id = "u159_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们在造桥。",
+        targetPinyin = "Tāmen zài zào qiáo.",
+        targetTranslation = "Mereka sedang membangun jembatan.",
+        sentenceWithBlank = "____ 在 造 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "桥。:qiáo.", "在:zài", "造:zào"),
+        correctAnswer = "他们,桥。",
+        audioToSpeak = "他们在造桥。"
+    ),
+    Exercise(
+        id = "u159_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我会制作蛋糕。",
+        targetPinyin = "Wǒ huì zhìzuò dàngāo.",
+        targetTranslation = "Saya bisa membuat kue.",
+        sentenceWithBlank = "____ 会 制作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "蛋糕。:dàngāo.", "制作:zhìzuò", "会:huì"),
+        correctAnswer = "我,蛋糕。",
+        audioToSpeak = "我会制作蛋糕。"
+    ),
+    Exercise(
         id = "u159_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

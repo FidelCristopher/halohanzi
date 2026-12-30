@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u11_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "八点准时上课",
+        targetPinyin = "Bā diǎn zhǔnshí shàngkè",
+        targetTranslation = "Masuk kelas tepat pukul delapan.",
+        dialogueSpeakerText = "下课后去喝茶",
+        dialogueSpeakerPinyin = "Xiàkè hòu qù hēchá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("点:diǎn", "八:Bā", "上课:shàngkè", "准时:zhǔnshí"),
+        correctAnswer = "八,点,准时,上课",
+        audioToSpeak = "八点准时上课。"
+    ),
+    Exercise(
+        id = "u11_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下课后去喝茶",
+        targetPinyin = "Xiàkè hòu qù hēchá",
+        targetTranslation = "Setelah kelas selesai pergi minum teh.",
+        dialogueSpeakerText = "八点准时上课",
+        dialogueSpeakerPinyin = "Bā diǎn zhǔnshí shàngkè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("后:hòu", "去:qù", "下课:Xiàkè", "喝茶:hēchá"),
+        correctAnswer = "下课,后,去,喝茶",
+        audioToSpeak = "下课后去喝茶。"
+    ),
+    Exercise(
+        id = "u11_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "八点准时上课",
+        targetPinyin = "Bā diǎn zhǔnshí shàngkè",
+        targetTranslation = "Masuk kelas tepat pukul delapan.",
+        sentenceWithBlank = "____ 点 准时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("八:Bā", "上课:shàngkè", "点:diǎn", "准时:zhǔnshí"),
+        correctAnswer = "八,上课",
+        audioToSpeak = "八点准时上课。"
+    ),
+    Exercise(
+        id = "u11_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下课后去喝茶",
+        targetPinyin = "Xiàkè hòu qù hēchá",
+        targetTranslation = "Setelah kelas selesai pergi minum teh.",
+        sentenceWithBlank = "____ 后 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下课:Xiàkè", "喝茶:hēchá", "后:hòu", "去:qù"),
+        correctAnswer = "下课,喝茶",
+        audioToSpeak = "下课后去喝茶。"
+    ),
+    Exercise(
         id = "u11_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

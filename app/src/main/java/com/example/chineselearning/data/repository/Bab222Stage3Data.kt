@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab222Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u222_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "买家电时我优先选择一级节能产品",
+        targetPinyin = "Mǎi jiādiàn shí wǒ yōuxiān xuǎnzé yījí jiénéng chǎnpǐn",
+        targetTranslation = "Saat beli elektronik saya utamakan produk hemat energi kelas satu.",
+        dialogueSpeakerText = "今天海边风力很大不适合放风筝",
+        dialogueSpeakerPinyin = "Jīntiān hǎibiān fēnglì hěn dà bú shìhé fàng fēngzheng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("优先:yōuxiān", "买:Mǎi", "时:shí", "产品:chǎnpǐn", "家电:jiādiàn", "一级:yījí", "我:wǒ", "节能:jiénéng", "选择:xuǎnzé"),
+        correctAnswer = "买,家电,时,我,优先,选择,一级,节能,产品",
+        audioToSpeak = "买家电时我优先选择一级节能产品"
+    ),
+    Exercise(
+        id = "u222_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天海边风力很大不适合放风筝",
+        targetPinyin = "Jīntiān hǎibiān fēnglì hěn dà bú shìhé fàng fēngzheng",
+        targetTranslation = "Hari ini angin di pantai sangat kencang tidak cocok main layangan.",
+        dialogueSpeakerText = "买家电时我优先选择一级节能产品",
+        dialogueSpeakerPinyin = "Mǎi jiādiàn shí wǒ yōuxiān xuǎnzé yījí jiénéng chǎnpǐn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("海边:hǎibiān", "适合:shìhé", "风筝:fēngzheng", "今天:Jīntiān", "风力:fēnglì", "很:hěn", "放:fàng", "大:dà", "不:bú"),
+        correctAnswer = "今天,海边,风力,很,大,不,适合,放,风筝",
+        audioToSpeak = "今天海边风力很大不适合放风筝"
+    ),
+    Exercise(
+        id = "u222_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "买家电时我优先选择一级节能产品",
+        targetPinyin = "Mǎi jiādiàn shí wǒ yōuxiān xuǎnzé yījí jiénéng chǎnpǐn",
+        targetTranslation = "Saat beli elektronik saya utamakan produk hemat energi kelas satu.",
+        sentenceWithBlank = "____ 家电 时 我 优先 选择 一级 节能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("买:Mǎi", "产品:chǎnpǐn", "优先:yōuxiān", "时:shí"),
+        correctAnswer = "买,产品",
+        audioToSpeak = "买家电时我优先选择一级节能产品"
+    ),
+    Exercise(
+        id = "u222_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天海边风力很大不适合放风筝",
+        targetPinyin = "Jīntiān hǎibiān fēnglì hěn dà bú shìhé fàng fēngzheng",
+        targetTranslation = "Hari ini angin di pantai sangat kencang tidak cocok main layangan.",
+        sentenceWithBlank = "____ 海边 风力 很 大 不 适合 放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "风筝:fēngzheng", "海边:hǎibiān", "适合:shìhé"),
+        correctAnswer = "今天,风筝",
+        audioToSpeak = "今天海边风力很大不适合放风筝"
+    ),
+    Exercise(
         id = "u222_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

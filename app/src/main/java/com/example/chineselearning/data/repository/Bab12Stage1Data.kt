@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u12_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢这份工作",
+        targetPinyin = "Wǒ hěn xǐhuan zhèfèn gōngzuò",
+        targetTranslation = "Saya sangat menyukai pekerjaan ini.",
+        dialogueSpeakerText = "我们公司在市中心",
+        dialogueSpeakerPinyin = "Wǒmen gōngsī zài shìzhōngxīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这份:zhèfèn", "我:Wǒ", "工作:gōngzuò", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "我,很,喜欢,这份,工作",
+        audioToSpeak = "我很喜欢这份工作。"
+    ),
+    Exercise(
+        id = "u12_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们公司在市中心",
+        targetPinyin = "Wǒmen gōngsī zài shìzhōngxīn",
+        targetTranslation = "Perusahaan kami ada di pusat kota.",
+        dialogueSpeakerText = "我很喜欢这份工作",
+        dialogueSpeakerPinyin = "Wǒ hěn xǐhuan zhèfèn gōngzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "市中心:shìzhōngxīn", "公司:gōngsī", "在:zài"),
+        correctAnswer = "我们,公司,在,市中心",
+        audioToSpeak = "我们公司在市中心。"
+    ),
+    Exercise(
+        id = "u12_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢这份工作",
+        targetPinyin = "Wǒ hěn xǐhuan zhèfèn gōngzuò",
+        targetTranslation = "Saya sangat menyukai pekerjaan ini.",
+        sentenceWithBlank = "____ 很 喜欢 这份 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "工作:gōngzuò", "这份:zhèfèn", "很:hěn"),
+        correctAnswer = "我,工作",
+        audioToSpeak = "我很喜欢这份工作。"
+    ),
+    Exercise(
+        id = "u12_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们公司在市中心",
+        targetPinyin = "Wǒmen gōngsī zài shìzhōngxīn",
+        targetTranslation = "Perusahaan kami ada di pusat kota.",
+        sentenceWithBlank = "____ 公司 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "市中心:shìzhōngxīn", "公司:gōngsī", "在:zài"),
+        correctAnswer = "我们,市中心",
+        audioToSpeak = "我们公司在市中心。"
+    ),
+    Exercise(
         id = "u12_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

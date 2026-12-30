@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u14_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚饭后看一会儿电视",
+        targetPinyin = "Wǎnfàn hòu kàn yíhuìr diànshì",
+        targetTranslation = "Setelah makan malam menonton TV sebentar.",
+        dialogueSpeakerText = "今晚我们看电影吧",
+        dialogueSpeakerPinyin = "Jīnwǎn wǒmen kàn diànyǐng ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电视:diànshì", "后:hòu", "晚饭:Wǎnfàn", "看:kàn", "一会儿:yíhuìr"),
+        correctAnswer = "晚饭,后,看,一会儿,电视",
+        audioToSpeak = "晚饭后看一会儿电视。"
+    ),
+    Exercise(
+        id = "u14_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚我们看电影吧",
+        targetPinyin = "Jīnwǎn wǒmen kàn diànyǐng ba",
+        targetTranslation = "Malam ini yuk kita nonton film.",
+        dialogueSpeakerText = "晚饭后看一会儿电视",
+        dialogueSpeakerPinyin = "Wǎnfàn hòu kàn yíhuìr diànshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吧:ba", "电影:diànyǐng", "看:kàn", "今晚:Jīnwǎn", "我们:wǒmen"),
+        correctAnswer = "今晚,我们,看,电影,吧",
+        audioToSpeak = "今晚我们看电影吧。"
+    ),
+    Exercise(
+        id = "u14_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚饭后看一会儿电视",
+        targetPinyin = "Wǎnfàn hòu kàn yíhuìr diànshì",
+        targetTranslation = "Setelah makan malam menonton TV sebentar.",
+        sentenceWithBlank = "____ 后 看 一会儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚饭:Wǎnfàn", "电视:diànshì", "后:hòu", "看:kàn"),
+        correctAnswer = "晚饭,电视",
+        audioToSpeak = "晚饭后看一会儿电视。"
+    ),
+    Exercise(
+        id = "u14_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚我们看电影吧",
+        targetPinyin = "Jīnwǎn wǒmen kàn diànyǐng ba",
+        targetTranslation = "Malam ini yuk kita nonton film.",
+        sentenceWithBlank = "____ 我们 看 电影 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "吧:ba", "电影:diànyǐng", "看:kàn"),
+        correctAnswer = "今晚,吧",
+        audioToSpeak = "今晚我们看电影吧。"
+    ),
+    Exercise(
         id = "u14_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

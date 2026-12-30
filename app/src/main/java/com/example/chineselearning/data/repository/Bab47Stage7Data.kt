@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u47_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "好久不见你最近怎么样",
+        targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
+        targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+        dialogueSpeakerText = "这种乐器在民间很常见",
+        dialogueSpeakerPinyin = "Zhèzhǒng yuèqìzài mínjiān hěn chángjiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("怎么样:zěnmeyàng", "你:nǐ", "不见:bújiàn", "最近:zuìjìn", "好久:Hǎojiǔ"),
+        correctAnswer = "好久,不见,你,最近,怎么样",
+        audioToSpeak = "好久不见你最近怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种乐器在民间很常见",
+        targetPinyin = "Zhèzhǒng yuèqìzài mínjiān hěn chángjiàn",
+        targetTranslation = "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
+        dialogueSpeakerText = "好久不见你最近怎么样",
+        dialogueSpeakerPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这种:Zhèzhǒng", "民间:mínjiān", "常见:chángjiàn", "很:hěn", "乐器在:yuèqìzài"),
+        correctAnswer = "这种,乐器在,民间,很,常见",
+        audioToSpeak = "这种乐器在民间很常见。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "好久不见你最近怎么样",
+        targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
+        targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
+        sentenceWithBlank = "____ 不见 你 最近 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("好久:Hǎojiǔ", "怎么样:zěnmeyàng", "你:nǐ", "不见:bújiàn"),
+        correctAnswer = "好久,怎么样",
+        audioToSpeak = "好久不见你最近怎么样。"
+    ),
+    Exercise(
+        id = "u47_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种乐器在民间很常见",
+        targetPinyin = "Zhèzhǒng yuèqìzài mínjiān hěn chángjiàn",
+        targetTranslation = "Alat musik jenis ini sangat sering dijumpai di masyarakat.",
+        sentenceWithBlank = "____ 乐器在 民间 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这种:Zhèzhǒng", "常见:chángjiàn", "民间:mínjiān", "很:hěn"),
+        correctAnswer = "这种,常见",
+        audioToSpeak = "这种乐器在民间很常见。"
+    ),
+    Exercise(
         id = "u47_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

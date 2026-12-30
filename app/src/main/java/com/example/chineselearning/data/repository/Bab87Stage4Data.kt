@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u87_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸是个球迷。",
+        targetPinyin = "Bàba shì ge qiúmí.",
+        targetTranslation = "Ayah adalah seorang penggemar bola.",
+        dialogueSpeakerText = "他决定明天参赛。",
+        dialogueSpeakerPinyin = "Tā juédìng míngtiān cānsài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爸爸:Bàba", "球迷。:qiúmí.", "个:ge", "是:shì"),
+        correctAnswer = "爸爸,是,个,球迷。",
+        audioToSpeak = "爸爸是个球迷。"
+    ),
+    Exercise(
+        id = "u87_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他决定明天参赛。",
+        targetPinyin = "Tā juédìng míngtiān cānsài.",
+        targetTranslation = "Dia memutuskan ikut bertanding besok.",
+        dialogueSpeakerText = "爸爸是个球迷。",
+        dialogueSpeakerPinyin = "Bàba shì ge qiúmí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "明天:míngtiān", "参赛。:cānsài.", "决定:juédìng"),
+        correctAnswer = "他,决定,明天,参赛。",
+        audioToSpeak = "他决定明天参赛。"
+    ),
+    Exercise(
+        id = "u87_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸是个球迷。",
+        targetPinyin = "Bàba shì ge qiúmí.",
+        targetTranslation = "Ayah adalah seorang penggemar bola.",
+        sentenceWithBlank = "____ 是 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "球迷。:qiúmí.", "个:ge", "是:shì"),
+        correctAnswer = "爸爸,球迷。",
+        audioToSpeak = "爸爸是个球迷。"
+    ),
+    Exercise(
+        id = "u87_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他决定明天参赛。",
+        targetPinyin = "Tā juédìng míngtiān cānsài.",
+        targetTranslation = "Dia memutuskan ikut bertanding besok.",
+        sentenceWithBlank = "____ 决定 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "参赛。:cānsài.", "明天:míngtiān", "决定:juédìng"),
+        correctAnswer = "他,参赛。",
+        audioToSpeak = "他决定明天参赛。"
+    ),
+    Exercise(
         id = "u87_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u179_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那里风景极其美。",
+        targetPinyin = "Nà lǐ fēngjǐng jíqí měi.",
+        targetTranslation = "Pemandangan di sana amat sangat indah.",
+        dialogueSpeakerText = "这道菜相当好吃。",
+        dialogueSpeakerPinyin = "Zhè dào cài xiāngdāng hǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("极其:jíqí", "风景:fēngjǐng", "美。:měi.", "那:Nà", "里:lǐ"),
+        correctAnswer = "那,里,风景,极其,美。",
+        audioToSpeak = "那里风景极其美。"
+    ),
+    Exercise(
+        id = "u179_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道菜相当好吃。",
+        targetPinyin = "Zhè dào cài xiāngdāng hǎochī.",
+        targetTranslation = "Masakan ini lumayan enak.",
+        dialogueSpeakerText = "那里风景极其美。",
+        dialogueSpeakerPinyin = "Nà lǐ fēngjǐng jíqí měi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("菜:cài", "道:dào", "好吃。:hǎochī.", "相当:xiāngdāng", "这:Zhè"),
+        correctAnswer = "这,道,菜,相当,好吃。",
+        audioToSpeak = "这道菜相当好吃。"
+    ),
+    Exercise(
+        id = "u179_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那里风景极其美。",
+        targetPinyin = "Nà lǐ fēngjǐng jíqí měi.",
+        targetTranslation = "Pemandangan di sana amat sangat indah.",
+        sentenceWithBlank = "____ 里 风景 极其 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "美。:měi.", "极其:jíqí", "风景:fēngjǐng"),
+        correctAnswer = "那,美。",
+        audioToSpeak = "那里风景极其美。"
+    ),
+    Exercise(
+        id = "u179_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道菜相当好吃。",
+        targetPinyin = "Zhè dào cài xiāngdāng hǎochī.",
+        targetTranslation = "Masakan ini lumayan enak.",
+        sentenceWithBlank = "____ 道 菜 相当 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好吃。:hǎochī.", "菜:cài", "道:dào"),
+        correctAnswer = "这,好吃。",
+        audioToSpeak = "这道菜相当好吃。"
+    ),
+    Exercise(
         id = "u179_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

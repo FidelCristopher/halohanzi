@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u90_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他每天都戴眼镜。",
+        targetPinyin = "Tā měitiān dōu dài yǎnjìng.",
+        targetTranslation = "Dia setiap hari memakai kacamata.",
+        dialogueSpeakerText = "你的帽子真好看。",
+        dialogueSpeakerPinyin = "Nǐ de màozi zhēn hǎokàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("眼镜。:yǎnjìng.", "他:Tā", "每天:měitiān", "都:dōu", "戴:dài"),
+        correctAnswer = "他,每天,都,戴,眼镜。",
+        audioToSpeak = "他每天都戴眼镜。"
+    ),
+    Exercise(
+        id = "u90_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的帽子真好看。",
+        targetPinyin = "Nǐ de màozi zhēn hǎokàn.",
+        targetTranslation = "Topimu sungguh bagus.",
+        dialogueSpeakerText = "他每天都戴眼镜。",
+        dialogueSpeakerPinyin = "Tā měitiān dōu dài yǎnjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("帽子:màozi", "你:Nǐ", "好看。:hǎokàn.", "的:de", "真:zhēn"),
+        correctAnswer = "你,的,帽子,真,好看。",
+        audioToSpeak = "你的帽子真好看。"
+    ),
+    Exercise(
+        id = "u90_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他每天都戴眼镜。",
+        targetPinyin = "Tā měitiān dōu dài yǎnjìng.",
+        targetTranslation = "Dia setiap hari memakai kacamata.",
+        sentenceWithBlank = "____ 每天 都 戴 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "眼镜。:yǎnjìng.", "每天:měitiān", "都:dōu"),
+        correctAnswer = "他,眼镜。",
+        audioToSpeak = "他每天都戴眼镜。"
+    ),
+    Exercise(
+        id = "u90_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的帽子真好看。",
+        targetPinyin = "Nǐ de màozi zhēn hǎokàn.",
+        targetTranslation = "Topimu sungguh bagus.",
+        sentenceWithBlank = "____ 的 帽子 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "好看。:hǎokàn.", "帽子:màozi", "的:de"),
+        correctAnswer = "你,好看。",
+        audioToSpeak = "你的帽子真好看。"
+    ),
+    Exercise(
         id = "u90_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

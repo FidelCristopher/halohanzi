@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u109_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很虚心学习。",
+        targetPinyin = "Tā hěn xūxīn xuéxí.",
+        targetTranslation = "Dia belajar dengan sangat rendah hati.",
+        dialogueSpeakerText = "爸爸做事很谨慎。",
+        dialogueSpeakerPinyin = "Bàba zuòshì hěn jǐnshèn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "学习。:xuéxí.", "他:Tā", "虚心:xūxīn"),
+        correctAnswer = "他,很,虚心,学习。",
+        audioToSpeak = "他很虚心学习。"
+    ),
+    Exercise(
+        id = "u109_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸做事很谨慎。",
+        targetPinyin = "Bàba zuòshì hěn jǐnshèn.",
+        targetTranslation = "Ayah sangat berhati-hati dalam bekerja.",
+        dialogueSpeakerText = "他很虚心学习。",
+        dialogueSpeakerPinyin = "Tā hěn xūxīn xuéxí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "谨慎。:jǐnshèn.", "做事:zuòshì", "爸爸:Bàba"),
+        correctAnswer = "爸爸,做事,很,谨慎。",
+        audioToSpeak = "爸爸做事很谨慎。"
+    ),
+    Exercise(
+        id = "u109_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很虚心学习。",
+        targetPinyin = "Tā hěn xūxīn xuéxí.",
+        targetTranslation = "Dia belajar dengan sangat rendah hati.",
+        sentenceWithBlank = "____ 很 虚心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "学习。:xuéxí.", "很:hěn", "虚心:xūxīn"),
+        correctAnswer = "他,学习。",
+        audioToSpeak = "他很虚心学习。"
+    ),
+    Exercise(
+        id = "u109_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸做事很谨慎。",
+        targetPinyin = "Bàba zuòshì hěn jǐnshèn.",
+        targetTranslation = "Ayah sangat berhati-hati dalam bekerja.",
+        sentenceWithBlank = "____ 做事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "谨慎。:jǐnshèn.", "很:hěn", "做事:zuòshì"),
+        correctAnswer = "爸爸,谨慎。",
+        audioToSpeak = "爸爸做事很谨慎。"
+    ),
+    Exercise(
         id = "u109_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

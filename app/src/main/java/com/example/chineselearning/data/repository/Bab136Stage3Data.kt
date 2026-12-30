@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u136_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里充满希望。",
+        targetPinyin = "Zhèlǐ chōngmǎn xīwàng.",
+        targetTranslation = "Di sini penuh dengan harapan.",
+        dialogueSpeakerText = "这片土地很好。",
+        dialogueSpeakerPinyin = "Zhèpiàn tǔdì hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("充满:chōngmǎn", "这里:Zhèlǐ", "希望。:xīwàng."),
+        correctAnswer = "这里,充满,希望。",
+        audioToSpeak = "这里充满希望。"
+    ),
+    Exercise(
+        id = "u136_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这片土地很好。",
+        targetPinyin = "Zhèpiàn tǔdì hěn hǎo.",
+        targetTranslation = "Tanah ini sangat bagus.",
+        dialogueSpeakerText = "这里充满希望。",
+        dialogueSpeakerPinyin = "Zhèlǐ chōngmǎn xīwàng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("土地:tǔdì", "这片:Zhèpiàn", "好。:hǎo.", "很:hěn"),
+        correctAnswer = "这片,土地,很,好。",
+        audioToSpeak = "这片土地很好。"
+    ),
+    Exercise(
+        id = "u136_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里充满希望。",
+        targetPinyin = "Zhèlǐ chōngmǎn xīwàng.",
+        targetTranslation = "Di sini penuh dengan harapan.",
+        sentenceWithBlank = "____ 充满 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "希望。:xīwàng.", "充满:chōngmǎn", "土地:tǔdì"),
+        correctAnswer = "这里,希望。",
+        audioToSpeak = "这里充满希望。"
+    ),
+    Exercise(
+        id = "u136_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这片土地很好。",
+        targetPinyin = "Zhèpiàn tǔdì hěn hǎo.",
+        targetTranslation = "Tanah ini sangat bagus.",
+        sentenceWithBlank = "____ 土地 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这片:Zhèpiàn", "好。:hǎo.", "土地:tǔdì", "很:hěn"),
+        correctAnswer = "这片,好。",
+        audioToSpeak = "这片土地很好。"
+    ),
+    Exercise(
         id = "u136_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

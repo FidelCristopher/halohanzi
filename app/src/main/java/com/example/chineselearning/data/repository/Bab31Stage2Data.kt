@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u31_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她们是亲姐妹",
+        targetPinyin = "Tāmen shì qīn jiěmèi",
+        targetTranslation = "Mereka adalah kakak beradik kandung.",
+        dialogueSpeakerText = "李阿姨非常热情",
+        dialogueSpeakerPinyin = "Lǐ āyí fēicháng rèqíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("亲:qīn", "她们:Tāmen", "是:shì", "姐妹:jiěmèi"),
+        correctAnswer = "她们,是,亲,姐妹",
+        audioToSpeak = "她们是亲姐妹。"
+    ),
+    Exercise(
+        id = "u31_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "李阿姨非常热情",
+        targetPinyin = "Lǐ āyí fēicháng rèqíng",
+        targetTranslation = "Tante Li sangat ramah.",
+        dialogueSpeakerText = "她们是亲姐妹",
+        dialogueSpeakerPinyin = "Tāmen shì qīn jiěmèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("阿姨:āyí", "李:Lǐ", "热情:rèqíng", "非常:fēicháng"),
+        correctAnswer = "李,阿姨,非常,热情",
+        audioToSpeak = "李阿姨非常热情。"
+    ),
+    Exercise(
+        id = "u31_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她们是亲姐妹",
+        targetPinyin = "Tāmen shì qīn jiěmèi",
+        targetTranslation = "Mereka adalah kakak beradik kandung.",
+        sentenceWithBlank = "____ 是 亲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她们:Tāmen", "姐妹:jiěmèi", "亲:qīn", "是:shì"),
+        correctAnswer = "她们,姐妹",
+        audioToSpeak = "她们是亲姐妹。"
+    ),
+    Exercise(
+        id = "u31_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "李阿姨非常热情",
+        targetPinyin = "Lǐ āyí fēicháng rèqíng",
+        targetTranslation = "Tante Li sangat ramah.",
+        sentenceWithBlank = "____ 阿姨 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("李:Lǐ", "热情:rèqíng", "阿姨:āyí", "非常:fēicháng"),
+        correctAnswer = "李,热情",
+        audioToSpeak = "李阿姨非常热情。"
+    ),
+    Exercise(
         id = "u31_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u177_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间没有变动。",
+        targetPinyin = "Shíjiān méiyǒu biàndòng.",
+        targetTranslation = "Waktunya tidak berubah.",
+        dialogueSpeakerText = "雪很快化了。",
+        dialogueSpeakerPinyin = "Xuě hěnkuài huà le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("没有:méiyǒu", "变动。:biàndòng.", "时间:Shíjiān"),
+        correctAnswer = "时间,没有,变动。",
+        audioToSpeak = "时间没有变动。"
+    ),
+    Exercise(
+        id = "u177_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雪很快化了。",
+        targetPinyin = "Xuě hěnkuài huà le.",
+        targetTranslation = "Saljunya cepat mencair.",
+        dialogueSpeakerText = "时间没有变动。",
+        dialogueSpeakerPinyin = "Shíjiān méiyǒu biàndòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("化:huà", "雪:Xuě", "很快:hěnkuài", "了。:le."),
+        correctAnswer = "雪,很快,化,了。",
+        audioToSpeak = "雪很快化了。"
+    ),
+    Exercise(
+        id = "u177_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间没有变动。",
+        targetPinyin = "Shíjiān méiyǒu biàndòng.",
+        targetTranslation = "Waktunya tidak berubah.",
+        sentenceWithBlank = "____ 没有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "变动。:biàndòng.", "没有:méiyǒu", "化:huà"),
+        correctAnswer = "时间,变动。",
+        audioToSpeak = "时间没有变动。"
+    ),
+    Exercise(
+        id = "u177_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雪很快化了。",
+        targetPinyin = "Xuě hěnkuài huà le.",
+        targetTranslation = "Saljunya cepat mencair.",
+        sentenceWithBlank = "____ 很快 化 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雪:Xuě", "了。:le.", "化:huà", "很快:hěnkuài"),
+        correctAnswer = "雪,了。",
+        audioToSpeak = "雪很快化了。"
+    ),
+    Exercise(
         id = "u177_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

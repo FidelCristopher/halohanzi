@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u207_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的鞋带散了快蹲下来系好",
+        targetPinyin = "Nǐ de xiédài sǎn le kuài dūnxiàlái jì hǎo",
+        targetTranslation = "Tali sepatumu lepas, cepat jongkok dan ikat.",
+        dialogueSpeakerText = "会议散了以后我们一起去吃饭",
+        dialogueSpeakerPinyin = "Huìyì sàn le yǐhòu wǒmen yìqǐ qù chīfàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("鞋带:xiédài", "的:de", "快:kuài", "散:sǎn", "蹲下来:dūnxiàlái", "好:hǎo", "你:Nǐ", "了:le", "系:jì"),
+        correctAnswer = "你,的,鞋带,散,了,快,蹲下来,系,好",
+        audioToSpeak = "你的鞋带散了快蹲下来系好"
+    ),
+    Exercise(
+        id = "u207_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议散了以后我们一起去吃饭",
+        targetPinyin = "Huìyì sàn le yǐhòu wǒmen yìqǐ qù chīfàn",
+        targetTranslation = "Setelah rapat bubar ayo kita makan bersama.",
+        dialogueSpeakerText = "你的鞋带散了快蹲下来系好",
+        dialogueSpeakerPinyin = "Nǐ de xiédài sǎn le kuài dūnxiàlái jì hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃饭:chīfàn", "了:le", "会议:Huìyì", "去:qù", "以后:yǐhòu", "我们:wǒmen", "散:sàn", "一起:yìqǐ"),
+        correctAnswer = "会议,散,了,以后,我们,一起,去,吃饭",
+        audioToSpeak = "会议散了以后我们一起去吃饭"
+    ),
+    Exercise(
+        id = "u207_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的鞋带散了快蹲下来系好",
+        targetPinyin = "Nǐ de xiédài sǎn le kuài dūnxiàlái jì hǎo",
+        targetTranslation = "Tali sepatumu lepas, cepat jongkok dan ikat.",
+        sentenceWithBlank = "____ 的 鞋带 散 了 快 蹲下来 系 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "好:hǎo", "鞋带:xiédài", "的:de"),
+        correctAnswer = "你,好",
+        audioToSpeak = "你的鞋带散了快蹲下来系好"
+    ),
+    Exercise(
+        id = "u207_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议散了以后我们一起去吃饭",
+        targetPinyin = "Huìyì sàn le yǐhòu wǒmen yìqǐ qù chīfàn",
+        targetTranslation = "Setelah rapat bubar ayo kita makan bersama.",
+        sentenceWithBlank = "____ 散 了 以后 我们 一起 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "吃饭:chīfàn", "了:le", "去:qù"),
+        correctAnswer = "会议,吃饭",
+        audioToSpeak = "会议散了以后我们一起去吃饭"
+    ),
+    Exercise(
         id = "u207_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

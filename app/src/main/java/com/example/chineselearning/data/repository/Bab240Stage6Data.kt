@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u240_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国传统建筑非常讲究左右对称",
+        targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
+        targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+        dialogueSpeakerText = "春天公园里开满了粉红色的桃花",
+        dialogueSpeakerPinyin = "Chūntiān gōngyuán lǐ kāimǎnle fěn hóngsè de táohuā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对称:duìchèn", "传统:chuántǒng", "左右:zuǒyòu", "讲究:jiǎngjiu", "建筑:jiànzhù", "中国:Zhōngguó", "非常:fēicháng"),
+        correctAnswer = "中国,传统,建筑,非常,讲究,左右,对称",
+        audioToSpeak = "中国传统建筑非常讲究左右对称。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天公园里开满了粉红色的桃花",
+        targetPinyin = "Chūntiān gōngyuán lǐ kāimǎnle fěn hóngsè de táohuā",
+        targetTranslation = "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
+        dialogueSpeakerText = "中国传统建筑非常讲究左右对称",
+        dialogueSpeakerPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("粉:fěn", "开满了:kāimǎnle", "里:lǐ", "的:de", "桃花:táohuā", "红色:hóngsè", "公园:gōngyuán", "春天:Chūntiān"),
+        correctAnswer = "春天,公园,里,开满了,粉,红色,的,桃花",
+        audioToSpeak = "春天公园里开满了粉红色的桃花。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国传统建筑非常讲究左右对称",
+        targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
+        targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
+        sentenceWithBlank = "____ 传统 建筑 非常 讲究 左右 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "对称:duìchèn", "传统:chuántǒng", "左右:zuǒyòu"),
+        correctAnswer = "中国,对称",
+        audioToSpeak = "中国传统建筑非常讲究左右对称。"
+    ),
+    Exercise(
+        id = "u240_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天公园里开满了粉红色的桃花",
+        targetPinyin = "Chūntiān gōngyuán lǐ kāimǎnle fěn hóngsè de táohuā",
+        targetTranslation = "Di musim semi taman dipenuhi bunga persik berwarna merah muda.",
+        sentenceWithBlank = "____ 公园 里 开满了 粉 红色 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "桃花:táohuā", "粉:fěn", "开满了:kāimǎnle"),
+        correctAnswer = "春天,桃花",
+        audioToSpeak = "春天公园里开满了粉红色的桃花。"
+    ),
+    Exercise(
         id = "u240_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

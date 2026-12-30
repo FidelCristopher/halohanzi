@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u245_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请通过正规渠道购买演唱会门票",
+        targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
+        targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
+        dialogueSpeakerText = "公司每月十号准时发放工资",
+        dialogueSpeakerPinyin = "Gōngsī měiyuè shíhào zhǔnshí fāfàng gōngzī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正规:zhèngguī", "门票:ménpiào", "请:Qǐng", "通过:tōngguò", "演唱会:yǎnchànghuì", "购买:gòumǎi", "渠道:qúdào"),
+        correctAnswer = "请,通过,正规,渠道,购买,演唱会,门票",
+        audioToSpeak = "请通过正规渠道购买演唱会门票。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司每月十号准时发放工资",
+        targetPinyin = "Gōngsī měiyuè shíhào zhǔnshí fāfàng gōngzī",
+        targetTranslation = "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
+        dialogueSpeakerText = "请通过正规渠道购买演唱会门票",
+        dialogueSpeakerPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("每月:měiyuè", "公司:Gōngsī", "准时:zhǔnshí", "工资:gōngzī", "十号:shíhào", "发放:fāfàng"),
+        correctAnswer = "公司,每月,十号,准时,发放,工资",
+        audioToSpeak = "公司每月十号准时发放工资。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请通过正规渠道购买演唱会门票",
+        targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
+        targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
+        sentenceWithBlank = "____ 通过 正规 渠道 购买 演唱会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "门票:ménpiào", "正规:zhèngguī", "通过:tōngguò"),
+        correctAnswer = "请,门票",
+        audioToSpeak = "请通过正规渠道购买演唱会门票。"
+    ),
+    Exercise(
+        id = "u245_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司每月十号准时发放工资",
+        targetPinyin = "Gōngsī měiyuè shíhào zhǔnshí fāfàng gōngzī",
+        targetTranslation = "Perusahaan membagikan gaji tepat waktu setiap tanggal sepuluh.",
+        sentenceWithBlank = "____ 每月 十号 准时 发放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "工资:gōngzī", "每月:měiyuè", "准时:zhǔnshí"),
+        correctAnswer = "公司,工资",
+        audioToSpeak = "公司每月十号准时发放工资。"
+    ),
+    Exercise(
         id = "u245_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

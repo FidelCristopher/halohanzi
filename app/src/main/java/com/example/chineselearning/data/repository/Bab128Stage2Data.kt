@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u128_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他身体很弱。",
+        targetPinyin = "Tā shēntǐ hěn ruò.",
+        targetTranslation = "Tubuhnya sangat lemah.",
+        dialogueSpeakerText = "你的反应真快。",
+        dialogueSpeakerPinyin = "Nǐde fǎnyìng zhēn kuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("身体:shēntǐ", "弱。:ruò.", "很:hěn", "他:Tā"),
+        correctAnswer = "他,身体,很,弱。",
+        audioToSpeak = "他身体很弱。"
+    ),
+    Exercise(
+        id = "u128_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的反应真快。",
+        targetPinyin = "Nǐde fǎnyìng zhēn kuài.",
+        targetTranslation = "Reaksimu cepat sekali.",
+        dialogueSpeakerText = "他身体很弱。",
+        dialogueSpeakerPinyin = "Tā shēntǐ hěn ruò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("反应:fǎnyìng", "快。:kuài.", "你的:Nǐde", "真:zhēn"),
+        correctAnswer = "你的,反应,真,快。",
+        audioToSpeak = "你的反应真快。"
+    ),
+    Exercise(
+        id = "u128_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他身体很弱。",
+        targetPinyin = "Tā shēntǐ hěn ruò.",
+        targetTranslation = "Tubuhnya sangat lemah.",
+        sentenceWithBlank = "____ 身体 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "弱。:ruò.", "身体:shēntǐ", "很:hěn"),
+        correctAnswer = "他,弱。",
+        audioToSpeak = "他身体很弱。"
+    ),
+    Exercise(
+        id = "u128_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的反应真快。",
+        targetPinyin = "Nǐde fǎnyìng zhēn kuài.",
+        targetTranslation = "Reaksimu cepat sekali.",
+        sentenceWithBlank = "____ 反应 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "快。:kuài.", "反应:fǎnyìng", "真:zhēn"),
+        correctAnswer = "你的,快。",
+        audioToSpeak = "你的反应真快。"
+    ),
+    Exercise(
         id = "u128_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

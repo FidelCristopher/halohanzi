@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u228_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现代化工厂里机械手臂正在精准装配",
+        targetPinyin = "Xiàndàihuà gōngchǎng lǐ jīxiè shǒubì zhèngzài jīngzhǔn zhuāngpèi",
+        targetTranslation = "Di pabrik modern lengan mekanis sedang merakit dengan presisi.",
+        dialogueSpeakerText = "实验室里的精密仪器需要专人定期维护",
+        dialogueSpeakerPinyin = "Shíyànshì lǐ de jīngmì yíqì xūyào zhuānrén dìngqī wéihù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("装配:zhuāngpèi", "现代化:Xiàndàihuà", "精准:jīngzhǔn", "正在:zhèngzài", "里:lǐ", "工厂:gōngchǎng", "手臂:shǒubì", "机械:jīxiè"),
+        correctAnswer = "现代化,工厂,里,机械,手臂,正在,精准,装配",
+        audioToSpeak = "现代化工厂里机械手臂正在精准装配"
+    ),
+    Exercise(
+        id = "u228_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "实验室里的精密仪器需要专人定期维护",
+        targetPinyin = "Shíyànshì lǐ de jīngmì yíqì xūyào zhuānrén dìngqī wéihù",
+        targetTranslation = "Instrumen presisi di laboratorium perlu dirawat rutin oleh ahli.",
+        dialogueSpeakerText = "现代化工厂里机械手臂正在精准装配",
+        dialogueSpeakerPinyin = "Xiàndàihuà gōngchǎng lǐ jīxiè shǒubì zhèngzài jīngzhǔn zhuāngpèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("维护:wéihù", "实验室:Shíyànshì", "里:lǐ", "定期:dìngqī", "仪器:yíqì", "的:de", "精密:jīngmì", "需要:xūyào", "专人:zhuānrén"),
+        correctAnswer = "实验室,里,的,精密,仪器,需要,专人,定期,维护",
+        audioToSpeak = "实验室里的精密仪器需要专人定期维护"
+    ),
+    Exercise(
+        id = "u228_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现代化工厂里机械手臂正在精准装配",
+        targetPinyin = "Xiàndàihuà gōngchǎng lǐ jīxiè shǒubì zhèngzài jīngzhǔn zhuāngpèi",
+        targetTranslation = "Di pabrik modern lengan mekanis sedang merakit dengan presisi.",
+        sentenceWithBlank = "____ 工厂 里 机械 手臂 正在 精准 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现代化:Xiàndàihuà", "装配:zhuāngpèi", "精准:jīngzhǔn", "正在:zhèngzài"),
+        correctAnswer = "现代化,装配",
+        audioToSpeak = "现代化工厂里机械手臂正在精准装配"
+    ),
+    Exercise(
+        id = "u228_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "实验室里的精密仪器需要专人定期维护",
+        targetPinyin = "Shíyànshì lǐ de jīngmì yíqì xūyào zhuānrén dìngqī wéihù",
+        targetTranslation = "Instrumen presisi di laboratorium perlu dirawat rutin oleh ahli.",
+        sentenceWithBlank = "____ 里 的 精密 仪器 需要 专人 定期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("实验室:Shíyànshì", "维护:wéihù", "里:lǐ", "定期:dìngqī"),
+        correctAnswer = "实验室,维护",
+        audioToSpeak = "实验室里的精密仪器需要专人定期维护"
+    ),
+    Exercise(
         id = "u228_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

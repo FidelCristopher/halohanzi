@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab257Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u257_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "编辑正在仔细审阅作者寄来的稿件",
+        targetPinyin = "Biānjí zhèngzài zǐxì shěnyuè zuòzhě jìláide gǎojiàn",
+        targetTranslation = "Editor sedang memeriksa naskah kiriman penulis dengan teliti.",
+        dialogueSpeakerText = "演讲之前我把演讲稿子修改了三遍",
+        dialogueSpeakerPinyin = "Yǎnjiǎng zhīqián wǒbǎ yǎnjiǎng gǎozi xiūgǎi le sānbiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("作者:zuòzhě", "编辑:Biānjí", "稿件:gǎojiàn", "审阅:shěnyuè", "寄来的:jìláide", "正在:zhèngzài", "仔细:zǐxì"),
+        correctAnswer = "编辑,正在,仔细,审阅,作者,寄来的,稿件",
+        audioToSpeak = "编辑正在仔细审阅作者寄来的稿件。"
+    ),
+    Exercise(
+        id = "u257_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "演讲之前我把演讲稿子修改了三遍",
+        targetPinyin = "Yǎnjiǎng zhīqián wǒbǎ yǎnjiǎng gǎozi xiūgǎi le sānbiàn",
+        targetTranslation = "Sebelum berpidato, saya merevisi draf pidato tiga kali.",
+        dialogueSpeakerText = "编辑正在仔细审阅作者寄来的稿件",
+        dialogueSpeakerPinyin = "Biānjí zhèngzài zǐxì shěnyuè zuòzhě jìláide gǎojiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我把:wǒbǎ", "稿子:gǎozi", "了:le", "演讲:yǎnjiǎng", "三遍:sānbiàn", "之前:zhīqián", "修改:xiūgǎi", "演讲:Yǎnjiǎng"),
+        correctAnswer = "演讲,之前,我把,演讲,稿子,修改,了,三遍",
+        audioToSpeak = "演讲之前我把演讲稿子修改了三遍。"
+    ),
+    Exercise(
+        id = "u257_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "编辑正在仔细审阅作者寄来的稿件",
+        targetPinyin = "Biānjí zhèngzài zǐxì shěnyuè zuòzhě jìláide gǎojiàn",
+        targetTranslation = "Editor sedang memeriksa naskah kiriman penulis dengan teliti.",
+        sentenceWithBlank = "____ 正在 仔细 审阅 作者 寄来的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("编辑:Biānjí", "稿件:gǎojiàn", "作者:zuòzhě", "审阅:shěnyuè"),
+        correctAnswer = "编辑,稿件",
+        audioToSpeak = "编辑正在仔细审阅作者寄来的稿件。"
+    ),
+    Exercise(
+        id = "u257_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "演讲之前我把演讲稿子修改了三遍",
+        targetPinyin = "Yǎnjiǎng zhīqián wǒbǎ yǎnjiǎng gǎozi xiūgǎi le sānbiàn",
+        targetTranslation = "Sebelum berpidato, saya merevisi draf pidato tiga kali.",
+        sentenceWithBlank = "____ 之前 我把 演讲 稿子 修改 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("演讲:yǎnjiǎng", "三遍:sānbiàn", "我把:wǒbǎ", "稿子:gǎozi"),
+        correctAnswer = "演讲,三遍",
+        audioToSpeak = "演讲之前我把演讲稿子修改了三遍。"
+    ),
+    Exercise(
         id = "u257_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

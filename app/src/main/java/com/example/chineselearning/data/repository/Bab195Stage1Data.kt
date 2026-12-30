@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u195_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学会倾听是沟通的第一步",
+        targetPinyin = "Xuéhuì qīngtīng shì gōutōng de dìyī bù",
+        targetTranslation = "Belajar mendengarkan adalah langkah pertama komunikasi.",
+        dialogueSpeakerText = "我非常认同你刚才的观点",
+        dialogueSpeakerPinyin = "Wǒ fēicháng rèntóng nǐ gāngcái de guāndiǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学会:Xuéhuì", "第一:dìyī", "沟通:gōutōng", "的:de", "倾听:qīngtīng", "是:shì", "步:bù"),
+        correctAnswer = "学会,倾听,是,沟通,的,第一,步",
+        audioToSpeak = "学会倾听是沟通的第一步"
+    ),
+    Exercise(
+        id = "u195_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我非常认同你刚才的观点",
+        targetPinyin = "Wǒ fēicháng rèntóng nǐ gāngcái de guāndiǎn",
+        targetTranslation = "Saya sangat setuju dengan pendapatmu barusan.",
+        dialogueSpeakerText = "学会倾听是沟通的第一步",
+        dialogueSpeakerPinyin = "Xuéhuì qīngtīng shì gōutōng de dìyī bù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "非常:fēicháng", "的:de", "刚才:gāngcái", "认同:rèntóng", "观点:guāndiǎn", "你:nǐ"),
+        correctAnswer = "我,非常,认同,你,刚才,的,观点",
+        audioToSpeak = "我非常认同你刚才的观点"
+    ),
+    Exercise(
+        id = "u195_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学会倾听是沟通的第一步",
+        targetPinyin = "Xuéhuì qīngtīng shì gōutōng de dìyī bù",
+        targetTranslation = "Belajar mendengarkan adalah langkah pertama komunikasi.",
+        sentenceWithBlank = "____ 倾听 是 沟通 的 第一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学会:Xuéhuì", "步:bù", "第一:dìyī", "沟通:gōutōng"),
+        correctAnswer = "学会,步",
+        audioToSpeak = "学会倾听是沟通的第一步"
+    ),
+    Exercise(
+        id = "u195_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我非常认同你刚才的观点",
+        targetPinyin = "Wǒ fēicháng rèntóng nǐ gāngcái de guāndiǎn",
+        targetTranslation = "Saya sangat setuju dengan pendapatmu barusan.",
+        sentenceWithBlank = "____ 非常 认同 你 刚才 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "观点:guāndiǎn", "非常:fēicháng", "的:de"),
+        correctAnswer = "我,观点",
+        audioToSpeak = "我非常认同你刚才的观点"
+    ),
+    Exercise(
         id = "u195_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

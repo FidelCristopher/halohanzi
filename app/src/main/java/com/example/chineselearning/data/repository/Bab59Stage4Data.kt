@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u59_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你仔细看。",
+        targetPinyin = "Qǐng nǐ zǐxì kàn.",
+        targetTranslation = "Tolong lihat dengan saksama.",
+        dialogueSpeakerText = "老师非常耐心。",
+        dialogueSpeakerPinyin = "Lǎoshī fēicháng nàixīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看。:kàn.", "请:Qǐng", "仔细:zǐxì", "你:nǐ"),
+        correctAnswer = "请,你,仔细,看。",
+        audioToSpeak = "请你仔细看。"
+    ),
+    Exercise(
+        id = "u59_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师非常耐心。",
+        targetPinyin = "Lǎoshī fēicháng nàixīn.",
+        targetTranslation = "Guru sangat sabar.",
+        dialogueSpeakerText = "请你仔细看。",
+        dialogueSpeakerPinyin = "Qǐng nǐ zǐxì kàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("耐心。:nàixīn.", "老师:Lǎoshī", "非常:fēicháng"),
+        correctAnswer = "老师,非常,耐心。",
+        audioToSpeak = "老师非常耐心。"
+    ),
+    Exercise(
+        id = "u59_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你仔细看。",
+        targetPinyin = "Qǐng nǐ zǐxì kàn.",
+        targetTranslation = "Tolong lihat dengan saksama.",
+        sentenceWithBlank = "____ 你 仔细 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "看。:kàn.", "仔细:zǐxì", "你:nǐ"),
+        correctAnswer = "请,看。",
+        audioToSpeak = "请你仔细看。"
+    ),
+    Exercise(
+        id = "u59_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师非常耐心。",
+        targetPinyin = "Lǎoshī fēicháng nàixīn.",
+        targetTranslation = "Guru sangat sabar.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "耐心。:nàixīn.", "非常:fēicháng", "看。:kàn."),
+        correctAnswer = "老师,耐心。",
+        audioToSpeak = "老师非常耐心。"
+    ),
+    Exercise(
         id = "u59_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u137_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "四周很安静。",
+        targetPinyin = "Sìzhōu hěn ānjìng.",
+        targetTranslation = "Sekeliling sangat tenang.",
+        dialogueSpeakerText = "大海无限大。",
+        dialogueSpeakerPinyin = "Dàhǎi wúxiàn dà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("安静。:ānjìng.", "很:hěn", "四周:Sìzhōu"),
+        correctAnswer = "四周,很,安静。",
+        audioToSpeak = "四周很安静。"
+    ),
+    Exercise(
+        id = "u137_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大海无限大。",
+        targetPinyin = "Dàhǎi wúxiàn dà.",
+        targetTranslation = "Lautan luas tak terbatas.",
+        dialogueSpeakerText = "四周很安静。",
+        dialogueSpeakerPinyin = "Sìzhōu hěn ānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大海:Dàhǎi", "无限:wúxiàn", "大。:dà."),
+        correctAnswer = "大海,无限,大。",
+        audioToSpeak = "大海无限大。"
+    ),
+    Exercise(
+        id = "u137_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "四周很安静。",
+        targetPinyin = "Sìzhōu hěn ānjìng.",
+        targetTranslation = "Sekeliling sangat tenang.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("四周:Sìzhōu", "安静。:ānjìng.", "很:hěn", "大海:Dàhǎi"),
+        correctAnswer = "四周,安静。",
+        audioToSpeak = "四周很安静。"
+    ),
+    Exercise(
+        id = "u137_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大海无限大。",
+        targetPinyin = "Dàhǎi wúxiàn dà.",
+        targetTranslation = "Lautan luas tak terbatas.",
+        sentenceWithBlank = "____ 无限 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大海:Dàhǎi", "大。:dà.", "无限:wúxiàn", "安静。:ānjìng."),
+        correctAnswer = "大海,大。",
+        audioToSpeak = "大海无限大。"
+    ),
+    Exercise(
         id = "u137_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

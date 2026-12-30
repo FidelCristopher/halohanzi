@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u205_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们已经预订好了羽毛球比赛场地",
+        targetPinyin = "Wǒmen yǐjīng yùdìng hǎo le yǔmáoqiú bǐsài chǎngdì",
+        targetTranslation = "Kami sudah memesan lapangan untuk pertandingan bulu tangkis.",
+        dialogueSpeakerText = "请告诉医生具体是哪个部位疼",
+        dialogueSpeakerPinyin = "Qǐng gàosu yīshēng jùtǐ shì nǎge bùwèi téng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("预订:yùdìng", "羽毛球:yǔmáoqiú", "好:hǎo", "场地:chǎngdì", "我们:Wǒmen", "了:le", "已经:yǐjīng", "比赛:bǐsài"),
+        correctAnswer = "我们,已经,预订,好,了,羽毛球,比赛,场地",
+        audioToSpeak = "我们已经预订好了羽毛球比赛场地"
+    ),
+    Exercise(
+        id = "u205_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请告诉医生具体是哪个部位疼",
+        targetPinyin = "Qǐng gàosu yīshēng jùtǐ shì nǎge bùwèi téng",
+        targetTranslation = "Tolong beri tahu dokter bagian mana tepatnya yang sakit.",
+        dialogueSpeakerText = "我们已经预订好了羽毛球比赛场地",
+        dialogueSpeakerPinyin = "Wǒmen yǐjīng yùdìng hǎo le yǔmáoqiú bǐsài chǎngdì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("具体:jùtǐ", "医生:yīshēng", "告诉:gàosu", "疼:téng", "哪个:nǎge", "是:shì", "请:Qǐng", "部位:bùwèi"),
+        correctAnswer = "请,告诉,医生,具体,是,哪个,部位,疼",
+        audioToSpeak = "请告诉医生具体是哪个部位疼"
+    ),
+    Exercise(
+        id = "u205_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们已经预订好了羽毛球比赛场地",
+        targetPinyin = "Wǒmen yǐjīng yùdìng hǎo le yǔmáoqiú bǐsài chǎngdì",
+        targetTranslation = "Kami sudah memesan lapangan untuk pertandingan bulu tangkis.",
+        sentenceWithBlank = "____ 已经 预订 好 了 羽毛球 比赛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "场地:chǎngdì", "预订:yùdìng", "羽毛球:yǔmáoqiú"),
+        correctAnswer = "我们,场地",
+        audioToSpeak = "我们已经预订好了羽毛球比赛场地"
+    ),
+    Exercise(
+        id = "u205_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请告诉医生具体是哪个部位疼",
+        targetPinyin = "Qǐng gàosu yīshēng jùtǐ shì nǎge bùwèi téng",
+        targetTranslation = "Tolong beri tahu dokter bagian mana tepatnya yang sakit.",
+        sentenceWithBlank = "____ 告诉 医生 具体 是 哪个 部位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "疼:téng", "具体:jùtǐ", "医生:yīshēng"),
+        correctAnswer = "请,疼",
+        audioToSpeak = "请告诉医生具体是哪个部位疼"
+    ),
+    Exercise(
         id = "u205_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u66_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别大声喊。",
+        targetPinyin = "Bié dàshēng hǎn.",
+        targetTranslation = "Jangan berteriak keras.",
+        dialogueSpeakerText = "厨房着火了！",
+        dialogueSpeakerPinyin = "Chúfáng zháohuǒ le!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大声:dàshēng", "别:Bié", "喊。:hǎn."),
+        correctAnswer = "别,大声,喊。",
+        audioToSpeak = "别大声喊。"
+    ),
+    Exercise(
+        id = "u66_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "厨房着火了！",
+        targetPinyin = "Chúfáng zháohuǒ le!",
+        targetTranslation = "Dapur terbakar!",
+        dialogueSpeakerText = "别大声喊。",
+        dialogueSpeakerPinyin = "Bié dàshēng hǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("着火:zháohuǒ", "了！:le!", "厨房:Chúfáng"),
+        correctAnswer = "厨房,着火,了！",
+        audioToSpeak = "厨房着火了！"
+    ),
+    Exercise(
+        id = "u66_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别大声喊。",
+        targetPinyin = "Bié dàshēng hǎn.",
+        targetTranslation = "Jangan berteriak keras.",
+        sentenceWithBlank = "____ 大声 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "喊。:hǎn.", "大声:dàshēng", "着火:zháohuǒ"),
+        correctAnswer = "别,喊。",
+        audioToSpeak = "别大声喊。"
+    ),
+    Exercise(
+        id = "u66_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "厨房着火了！",
+        targetPinyin = "Chúfáng zháohuǒ le!",
+        targetTranslation = "Dapur terbakar!",
+        sentenceWithBlank = "____ 着火 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("厨房:Chúfáng", "了！:le!", "着火:zháohuǒ", "大声:dàshēng"),
+        correctAnswer = "厨房,了！",
+        audioToSpeak = "厨房着火了！"
+    ),
+    Exercise(
         id = "u66_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

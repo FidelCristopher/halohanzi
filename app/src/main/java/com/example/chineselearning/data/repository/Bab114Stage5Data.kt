@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u114_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这话有依据吗？",
+        targetPinyin = "Zhè huà yǒu yījù ma?",
+        targetTranslation = "Apakah perkataan ini ada dasarnya?",
+        dialogueSpeakerText = "这两件事相关。",
+        dialogueSpeakerPinyin = "Zhè liǎng jiànshì xiāngguān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("依据:yījù", "话:huà", "有:yǒu", "吗？:ma?", "这:Zhè"),
+        correctAnswer = "这,话,有,依据,吗？",
+        audioToSpeak = "这话有依据吗？"
+    ),
+    Exercise(
+        id = "u114_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这两件事相关。",
+        targetPinyin = "Zhè liǎng jiànshì xiāngguān.",
+        targetTranslation = "Kedua hal ini saling berkaitan.",
+        dialogueSpeakerText = "这话有依据吗？",
+        dialogueSpeakerPinyin = "Zhè huà yǒu yījù ma?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "两:liǎng", "件事:jiànshì", "相关。:xiāngguān."),
+        correctAnswer = "这,两,件事,相关。",
+        audioToSpeak = "这两件事相关。"
+    ),
+    Exercise(
+        id = "u114_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这话有依据吗？",
+        targetPinyin = "Zhè huà yǒu yījù ma?",
+        targetTranslation = "Apakah perkataan ini ada dasarnya?",
+        sentenceWithBlank = "____ 话 有 依据 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "吗？:ma?", "依据:yījù", "话:huà"),
+        correctAnswer = "这,吗？",
+        audioToSpeak = "这话有依据吗？"
+    ),
+    Exercise(
+        id = "u114_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这两件事相关。",
+        targetPinyin = "Zhè liǎng jiànshì xiāngguān.",
+        targetTranslation = "Kedua hal ini saling berkaitan.",
+        sentenceWithBlank = "____ 两 件事 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "相关。:xiāngguān.", "两:liǎng", "件事:jiànshì"),
+        correctAnswer = "这,相关。",
+        audioToSpeak = "这两件事相关。"
+    ),
+    Exercise(
         id = "u114_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

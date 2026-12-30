@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u32_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟比哥哥矮一点",
+        targetPinyin = "Dìdi bǐ gēge ǎi yìdiǎn",
+        targetTranslation = "Adik sedikit lebih pendek dari kakak.",
+        dialogueSpeakerText = "最近坚持跑步瘦了",
+        dialogueSpeakerPinyin = "Zuìjìn jiānchí pǎobù shòu le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("比:bǐ", "哥哥:gēge", "矮:ǎi", "一点:yìdiǎn", "弟弟:Dìdi"),
+        correctAnswer = "弟弟,比,哥哥,矮,一点",
+        audioToSpeak = "弟弟比哥哥矮一点。"
+    ),
+    Exercise(
+        id = "u32_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最近坚持跑步瘦了",
+        targetPinyin = "Zuìjìn jiānchí pǎobù shòu le",
+        targetTranslation = "Belakangan rutin lari jadi lebih ramping.",
+        dialogueSpeakerText = "弟弟比哥哥矮一点",
+        dialogueSpeakerPinyin = "Dìdi bǐ gēge ǎi yìdiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("跑步:pǎobù", "了:le", "坚持:jiānchí", "最近:Zuìjìn", "瘦:shòu"),
+        correctAnswer = "最近,坚持,跑步,瘦,了",
+        audioToSpeak = "最近坚持跑步瘦了。"
+    ),
+    Exercise(
+        id = "u32_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟比哥哥矮一点",
+        targetPinyin = "Dìdi bǐ gēge ǎi yìdiǎn",
+        targetTranslation = "Adik sedikit lebih pendek dari kakak.",
+        sentenceWithBlank = "____ 比 哥哥 矮 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "一点:yìdiǎn", "比:bǐ", "哥哥:gēge"),
+        correctAnswer = "弟弟,一点",
+        audioToSpeak = "弟弟比哥哥矮一点。"
+    ),
+    Exercise(
+        id = "u32_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最近坚持跑步瘦了",
+        targetPinyin = "Zuìjìn jiānchí pǎobù shòu le",
+        targetTranslation = "Belakangan rutin lari jadi lebih ramping.",
+        sentenceWithBlank = "____ 坚持 跑步 瘦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最近:Zuìjìn", "了:le", "跑步:pǎobù", "坚持:jiānchí"),
+        correctAnswer = "最近,了",
+        audioToSpeak = "最近坚持跑步瘦了。"
+    ),
+    Exercise(
         id = "u32_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

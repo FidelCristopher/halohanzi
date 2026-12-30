@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u29_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别客气像在自己家",
+        targetPinyin = "Bié kèqi xiàng zài zìjǐjiā",
+        targetTranslation = "Jangan sungkan, anggap seperti rumah sendiri.",
+        dialogueSpeakerText = "今天天气真好啊",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì zhēn hǎo a",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "自己家:zìjǐjiā", "客气:kèqi", "像:xiàng", "别:Bié"),
+        correctAnswer = "别,客气,像,在,自己家",
+        audioToSpeak = "别客气像在自己家。"
+    ),
+    Exercise(
+        id = "u29_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气真好啊",
+        targetPinyin = "Jīntiān tiānqì zhēn hǎo a",
+        targetTranslation = "Cuaca hari ini benar-benar cerah ya!",
+        dialogueSpeakerText = "别客气像在自己家",
+        dialogueSpeakerPinyin = "Bié kèqi xiàng zài zìjǐjiā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("天气:tiānqì", "啊:a", "真:zhēn", "今天:Jīntiān", "好:hǎo"),
+        correctAnswer = "今天,天气,真,好,啊",
+        audioToSpeak = "今天天气真好啊。"
+    ),
+    Exercise(
+        id = "u29_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别客气像在自己家",
+        targetPinyin = "Bié kèqi xiàng zài zìjǐjiā",
+        targetTranslation = "Jangan sungkan, anggap seperti rumah sendiri.",
+        sentenceWithBlank = "____ 客气 像 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "自己家:zìjǐjiā", "在:zài", "客气:kèqi"),
+        correctAnswer = "别,自己家",
+        audioToSpeak = "别客气像在自己家。"
+    ),
+    Exercise(
+        id = "u29_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气真好啊",
+        targetPinyin = "Jīntiān tiānqì zhēn hǎo a",
+        targetTranslation = "Cuaca hari ini benar-benar cerah ya!",
+        sentenceWithBlank = "____ 天气 真 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "啊:a", "天气:tiānqì", "真:zhēn"),
+        correctAnswer = "今天,啊",
+        audioToSpeak = "今天天气真好啊。"
+    ),
+    Exercise(
         id = "u29_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

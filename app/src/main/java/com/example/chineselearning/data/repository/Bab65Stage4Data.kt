@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u65_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条河很深。",
+        targetPinyin = "Zhè tiáo hé hěn shēn.",
+        targetTranslation = "Sungai ini sangat dalam.",
+        dialogueSpeakerText = "我不怀疑你。",
+        dialogueSpeakerPinyin = "Wǒ bù huáiyí nǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "深。:shēn.", "河:hé", "这:Zhè", "条:tiáo"),
+        correctAnswer = "这,条,河,很,深。",
+        audioToSpeak = "这条河很深。"
+    ),
+    Exercise(
+        id = "u65_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我不怀疑你。",
+        targetPinyin = "Wǒ bù huáiyí nǐ.",
+        targetTranslation = "Saya tidak meragukanmu.",
+        dialogueSpeakerText = "这条河很深。",
+        dialogueSpeakerPinyin = "Zhè tiáo hé hěn shēn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不:bù", "怀疑:huáiyí", "你。:nǐ.", "我:Wǒ"),
+        correctAnswer = "我,不,怀疑,你。",
+        audioToSpeak = "我不怀疑你。"
+    ),
+    Exercise(
+        id = "u65_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条河很深。",
+        targetPinyin = "Zhè tiáo hé hěn shēn.",
+        targetTranslation = "Sungai ini sangat dalam.",
+        sentenceWithBlank = "____ 条 河 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "深。:shēn.", "很:hěn", "河:hé"),
+        correctAnswer = "这,深。",
+        audioToSpeak = "这条河很深。"
+    ),
+    Exercise(
+        id = "u65_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我不怀疑你。",
+        targetPinyin = "Wǒ bù huáiyí nǐ.",
+        targetTranslation = "Saya tidak meragukanmu.",
+        sentenceWithBlank = "____ 不 怀疑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "不:bù", "怀疑:huáiyí"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我不怀疑你。"
+    ),
+    Exercise(
         id = "u65_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

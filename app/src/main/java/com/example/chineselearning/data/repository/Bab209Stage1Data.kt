@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u209_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "近年来生物医药行业发展迅速",
+        targetPinyin = "Jìn nián lái shēngwù yīyào hángyè fāzhǎn xùnsù",
+        targetTranslation = "Beberapa tahun ini industri biofarmasi berkembang pesat.",
+        dialogueSpeakerText = "祝你早日康复重新回到球场",
+        dialogueSpeakerPinyin = "Zhù nǐ zǎorì kāngfù chóngxīn huídào qiúchǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("生物:shēngwù", "迅速:xùnsù", "近:Jìn", "行业:hángyè", "年:nián", "发展:fāzhǎn", "来:lái", "医药:yīyào"),
+        correctAnswer = "近,年,来,生物,医药,行业,发展,迅速",
+        audioToSpeak = "近年来生物医药行业发展迅速"
+    ),
+    Exercise(
+        id = "u209_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你早日康复重新回到球场",
+        targetPinyin = "Zhù nǐ zǎorì kāngfù chóngxīn huídào qiúchǎng",
+        targetTranslation = "Semoga kamu lekas pulih dan kembali ke lapangan.",
+        dialogueSpeakerText = "近年来生物医药行业发展迅速",
+        dialogueSpeakerPinyin = "Jìn nián lái shēngwù yīyào hángyè fāzhǎn xùnsù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("回到:huídào", "重新:chóngxīn", "球场:qiúchǎng", "早日:zǎorì", "祝:Zhù", "康复:kāngfù", "你:nǐ"),
+        correctAnswer = "祝,你,早日,康复,重新,回到,球场",
+        audioToSpeak = "祝你早日康复重新回到球场"
+    ),
+    Exercise(
+        id = "u209_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "近年来生物医药行业发展迅速",
+        targetPinyin = "Jìn nián lái shēngwù yīyào hángyè fāzhǎn xùnsù",
+        targetTranslation = "Beberapa tahun ini industri biofarmasi berkembang pesat.",
+        sentenceWithBlank = "____ 年 来 生物 医药 行业 发展 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("近:Jìn", "迅速:xùnsù", "生物:shēngwù", "行业:hángyè"),
+        correctAnswer = "近,迅速",
+        audioToSpeak = "近年来生物医药行业发展迅速"
+    ),
+    Exercise(
+        id = "u209_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你早日康复重新回到球场",
+        targetPinyin = "Zhù nǐ zǎorì kāngfù chóngxīn huídào qiúchǎng",
+        targetTranslation = "Semoga kamu lekas pulih dan kembali ke lapangan.",
+        sentenceWithBlank = "____ 你 早日 康复 重新 回到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "球场:qiúchǎng", "回到:huídào", "重新:chóngxīn"),
+        correctAnswer = "祝,球场",
+        audioToSpeak = "祝你早日康复重新回到球场"
+    ),
+    Exercise(
         id = "u209_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

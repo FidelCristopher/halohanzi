@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab175Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u175_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款手机外观很美。",
+        targetPinyin = "Zhèkuǎn shǒujī wàiguān hěnměi.",
+        targetTranslation = "Tampilan luar ponsel ini sangat cantik.",
+        dialogueSpeakerText = "公司名称很好听。",
+        dialogueSpeakerPinyin = "Gōngsī míngchēng hěn hǎotīng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("外观:wàiguān", "这款:Zhèkuǎn", "很美。:hěnměi.", "手机:shǒujī"),
+        correctAnswer = "这款,手机,外观,很美。",
+        audioToSpeak = "这款手机外观很美。"
+    ),
+    Exercise(
+        id = "u175_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司名称很好听。",
+        targetPinyin = "Gōngsī míngchēng hěn hǎotīng.",
+        targetTranslation = "Nama perusahaannya sangat enak didengar.",
+        dialogueSpeakerText = "这款手机外观很美。",
+        dialogueSpeakerPinyin = "Zhèkuǎn shǒujī wàiguān hěnměi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("公司:Gōngsī", "好听。:hǎotīng.", "名称:míngchēng", "很:hěn"),
+        correctAnswer = "公司,名称,很,好听。",
+        audioToSpeak = "公司名称很好听。"
+    ),
+    Exercise(
+        id = "u175_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款手机外观很美。",
+        targetPinyin = "Zhèkuǎn shǒujī wàiguān hěnměi.",
+        targetTranslation = "Tampilan luar ponsel ini sangat cantik.",
+        sentenceWithBlank = "____ 手机 外观 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "很美。:hěnměi.", "外观:wàiguān", "手机:shǒujī"),
+        correctAnswer = "这款,很美。",
+        audioToSpeak = "这款手机外观很美。"
+    ),
+    Exercise(
+        id = "u175_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司名称很好听。",
+        targetPinyin = "Gōngsī míngchēng hěn hǎotīng.",
+        targetTranslation = "Nama perusahaannya sangat enak didengar.",
+        sentenceWithBlank = "____ 名称 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "好听。:hǎotīng.", "名称:míngchēng", "很:hěn"),
+        correctAnswer = "公司,好听。",
+        audioToSpeak = "公司名称很好听。"
+    ),
+    Exercise(
         id = "u175_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

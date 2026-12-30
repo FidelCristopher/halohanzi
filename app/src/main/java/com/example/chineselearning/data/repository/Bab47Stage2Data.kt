@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u47_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们的舞台表演很精彩",
+        targetPinyin = "Tāmende wǔtái biǎoyǎn hěn jīngcǎi",
+        targetTranslation = "Penampilan panggung mereka sangat memukau.",
+        dialogueSpeakerText = "奶奶睡前常给孩子讲故事",
+        dialogueSpeakerPinyin = "Nǎinai shuìqián chánggěi háizijiǎng gùshi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("舞台:wǔtái", "表演:biǎoyǎn", "他们的:Tāmende", "很:hěn", "精彩:jīngcǎi"),
+        correctAnswer = "他们的,舞台,表演,很,精彩",
+        audioToSpeak = "他们的舞台表演很精彩。"
+    ),
+    Exercise(
+        id = "u47_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶睡前常给孩子讲故事",
+        targetPinyin = "Nǎinai shuìqián chánggěi háizijiǎng gùshi",
+        targetTranslation = "Nenek sebelum tidur sering bercerita kepada anak-anak.",
+        dialogueSpeakerText = "他们的舞台表演很精彩",
+        dialogueSpeakerPinyin = "Tāmende wǔtái biǎoyǎn hěn jīngcǎi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("睡前:shuìqián", "故事:gùshi", "常给:chánggěi", "孩子讲:háizijiǎng", "奶奶:Nǎinai"),
+        correctAnswer = "奶奶,睡前,常给,孩子讲,故事",
+        audioToSpeak = "奶奶睡前常给孩子讲故事。"
+    ),
+    Exercise(
+        id = "u47_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们的舞台表演很精彩",
+        targetPinyin = "Tāmende wǔtái biǎoyǎn hěn jīngcǎi",
+        targetTranslation = "Penampilan panggung mereka sangat memukau.",
+        sentenceWithBlank = "____ 舞台 表演 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们的:Tāmende", "精彩:jīngcǎi", "舞台:wǔtái", "表演:biǎoyǎn"),
+        correctAnswer = "他们的,精彩",
+        audioToSpeak = "他们的舞台表演很精彩。"
+    ),
+    Exercise(
+        id = "u47_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶睡前常给孩子讲故事",
+        targetPinyin = "Nǎinai shuìqián chánggěi háizijiǎng gùshi",
+        targetTranslation = "Nenek sebelum tidur sering bercerita kepada anak-anak.",
+        sentenceWithBlank = "____ 睡前 常给 孩子讲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "故事:gùshi", "睡前:shuìqián", "常给:chánggěi"),
+        correctAnswer = "奶奶,故事",
+        audioToSpeak = "奶奶睡前常给孩子讲故事。"
+    ),
+    Exercise(
         id = "u47_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

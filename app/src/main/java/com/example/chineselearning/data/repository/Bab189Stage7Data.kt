@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u189_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道菜放了太多辣椒",
+        targetPinyin = "Zhè dào cài fàng le tài duō làjiāo",
+        targetTranslation = "Masakan ini diberi terlalu banyak cabai.",
+        dialogueSpeakerText = "自来水必须烧开才能喝",
+        dialogueSpeakerPinyin = "Zìláishuǐ bìxū shāokāi cái néng hē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("辣椒:làjiāo", "菜:cài", "这:Zhè", "多:duō", "太:tài", "放:fàng", "道:dào", "了:le"),
+        correctAnswer = "这,道,菜,放,了,太,多,辣椒",
+        audioToSpeak = "这道菜放了太多辣椒"
+    ),
+    Exercise(
+        id = "u189_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "自来水必须烧开才能喝",
+        targetPinyin = "Zìláishuǐ bìxū shāokāi cái néng hē",
+        targetTranslation = "Air keran harus dimasak mendidih baru boleh diminum.",
+        dialogueSpeakerText = "这道菜放了太多辣椒",
+        dialogueSpeakerPinyin = "Zhè dào cài fàng le tài duō làjiāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("必须:bìxū", "喝:hē", "才:cái", "自来水:Zìláishuǐ", "烧开:shāokāi", "能:néng"),
+        correctAnswer = "自来水,必须,烧开,才,能,喝",
+        audioToSpeak = "自来水必须烧开才能喝"
+    ),
+    Exercise(
+        id = "u189_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道菜放了太多辣椒",
+        targetPinyin = "Zhè dào cài fàng le tài duō làjiāo",
+        targetTranslation = "Masakan ini diberi terlalu banyak cabai.",
+        sentenceWithBlank = "____ 道 菜 放 了 太 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "辣椒:làjiāo", "菜:cài", "多:duō"),
+        correctAnswer = "这,辣椒",
+        audioToSpeak = "这道菜放了太多辣椒"
+    ),
+    Exercise(
+        id = "u189_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "自来水必须烧开才能喝",
+        targetPinyin = "Zìláishuǐ bìxū shāokāi cái néng hē",
+        targetTranslation = "Air keran harus dimasak mendidih baru boleh diminum.",
+        sentenceWithBlank = "____ 必须 烧开 才 能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("自来水:Zìláishuǐ", "喝:hē", "必须:bìxū", "才:cái"),
+        correctAnswer = "自来水,喝",
+        audioToSpeak = "自来水必须烧开才能喝"
+    ),
+    Exercise(
         id = "u189_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

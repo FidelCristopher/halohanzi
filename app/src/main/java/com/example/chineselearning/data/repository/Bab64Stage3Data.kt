@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u64_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的能力很强。",
+        targetPinyin = "Tā de nénglì hěn qiáng.",
+        targetTranslation = "Kemampuannya sangat kuat.",
+        dialogueSpeakerText = "我无法回答你。",
+        dialogueSpeakerPinyin = "Wǒ wúfǎ huídá nǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她:Tā", "能力:nénglì", "的:de", "强。:qiáng.", "很:hěn"),
+        correctAnswer = "她,的,能力,很,强。",
+        audioToSpeak = "她的能力很强。"
+    ),
+    Exercise(
+        id = "u64_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我无法回答你。",
+        targetPinyin = "Wǒ wúfǎ huídá nǐ.",
+        targetTranslation = "Saya tidak dapat menjawabmu.",
+        dialogueSpeakerText = "她的能力很强。",
+        dialogueSpeakerPinyin = "Tā de nénglì hěn qiáng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你。:nǐ.", "无法:wúfǎ", "我:Wǒ", "回答:huídá"),
+        correctAnswer = "我,无法,回答,你。",
+        audioToSpeak = "我无法回答你。"
+    ),
+    Exercise(
+        id = "u64_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的能力很强。",
+        targetPinyin = "Tā de nénglì hěn qiáng.",
+        targetTranslation = "Kemampuannya sangat kuat.",
+        sentenceWithBlank = "____ 的 能力 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "强。:qiáng.", "能力:nénglì", "的:de"),
+        correctAnswer = "她,强。",
+        audioToSpeak = "她的能力很强。"
+    ),
+    Exercise(
+        id = "u64_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我无法回答你。",
+        targetPinyin = "Wǒ wúfǎ huídá nǐ.",
+        targetTranslation = "Saya tidak dapat menjawabmu.",
+        sentenceWithBlank = "____ 无法 回答 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "无法:wúfǎ", "回答:huídá"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我无法回答你。"
+    ),
+    Exercise(
         id = "u64_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

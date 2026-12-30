@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u77_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹很活泼。",
+        targetPinyin = "Mèimei hěn huópō.",
+        targetTranslation = "Adik perempuan sangat ceria.",
+        dialogueSpeakerText = "老师常常鼓励我。",
+        dialogueSpeakerPinyin = "Lǎoshī chángcháng gǔlì wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妹妹:Mèimei", "活泼。:huópō.", "很:hěn"),
+        correctAnswer = "妹妹,很,活泼。",
+        audioToSpeak = "妹妹很活泼。"
+    ),
+    Exercise(
+        id = "u77_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师常常鼓励我。",
+        targetPinyin = "Lǎoshī chángcháng gǔlì wǒ.",
+        targetTranslation = "Guru sering menyemangati saya.",
+        dialogueSpeakerText = "妹妹很活泼。",
+        dialogueSpeakerPinyin = "Mèimei hěn huópō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("常常:chángcháng", "鼓励:gǔlì", "我。:wǒ.", "老师:Lǎoshī"),
+        correctAnswer = "老师,常常,鼓励,我。",
+        audioToSpeak = "老师常常鼓励我。"
+    ),
+    Exercise(
+        id = "u77_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹很活泼。",
+        targetPinyin = "Mèimei hěn huópō.",
+        targetTranslation = "Adik perempuan sangat ceria.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "活泼。:huópō.", "很:hěn", "常常:chángcháng"),
+        correctAnswer = "妹妹,活泼。",
+        audioToSpeak = "妹妹很活泼。"
+    ),
+    Exercise(
+        id = "u77_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师常常鼓励我。",
+        targetPinyin = "Lǎoshī chángcháng gǔlì wǒ.",
+        targetTranslation = "Guru sering menyemangati saya.",
+        sentenceWithBlank = "____ 常常 鼓励 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "我。:wǒ.", "常常:chángcháng", "鼓励:gǔlì"),
+        correctAnswer = "老师,我。",
+        audioToSpeak = "老师常常鼓励我。"
+    ),
+    Exercise(
         id = "u77_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

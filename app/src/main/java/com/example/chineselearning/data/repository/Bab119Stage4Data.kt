@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u119_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个菜很美味。",
+        targetPinyin = "Zhège cài hěn měiwèi.",
+        targetTranslation = "Masakan ini sangat lezat.",
+        dialogueSpeakerText = "每个人的口味不同。",
+        dialogueSpeakerPinyin = "Měigè rénde kǒuwèi bùtóng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "美味。:měiwèi.", "这个:Zhège", "菜:cài"),
+        correctAnswer = "这个,菜,很,美味。",
+        audioToSpeak = "这个菜很美味。"
+    ),
+    Exercise(
+        id = "u119_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个人的口味不同。",
+        targetPinyin = "Měigè rénde kǒuwèi bùtóng.",
+        targetTranslation = "Selera setiap orang berbeda.",
+        dialogueSpeakerText = "这个菜很美味。",
+        dialogueSpeakerPinyin = "Zhège cài hěn měiwèi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人的:rénde", "不同。:bùtóng.", "每个:Měigè", "口味:kǒuwèi"),
+        correctAnswer = "每个,人的,口味,不同。",
+        audioToSpeak = "每个人的口味不同。"
+    ),
+    Exercise(
+        id = "u119_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个菜很美味。",
+        targetPinyin = "Zhège cài hěn měiwèi.",
+        targetTranslation = "Masakan ini sangat lezat.",
+        sentenceWithBlank = "____ 菜 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "美味。:měiwèi.", "很:hěn", "菜:cài"),
+        correctAnswer = "这个,美味。",
+        audioToSpeak = "这个菜很美味。"
+    ),
+    Exercise(
+        id = "u119_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个人的口味不同。",
+        targetPinyin = "Měigè rénde kǒuwèi bùtóng.",
+        targetTranslation = "Selera setiap orang berbeda.",
+        sentenceWithBlank = "____ 人的 口味 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měigè", "不同。:bùtóng.", "人的:rénde", "口味:kǒuwèi"),
+        correctAnswer = "每个,不同。",
+        audioToSpeak = "每个人的口味不同。"
+    ),
+    Exercise(
         id = "u119_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

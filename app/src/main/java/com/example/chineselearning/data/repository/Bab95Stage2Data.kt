@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u95_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶喜欢种花。",
+        targetPinyin = "Nǎinai xǐhuan zhòng huā.",
+        targetTranslation = "Nenek suka menanam bunga.",
+        dialogueSpeakerText = "桌子上有鲜花。",
+        dialogueSpeakerPinyin = "Zhuōzi shàng yǒu xiānhuā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "种:zhòng", "奶奶:Nǎinai", "花。:huā."),
+        correctAnswer = "奶奶,喜欢,种,花。",
+        audioToSpeak = "奶奶喜欢种花。"
+    ),
+    Exercise(
+        id = "u95_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有鲜花。",
+        targetPinyin = "Zhuōzi shàng yǒu xiānhuā.",
+        targetTranslation = "Di atas meja ada bunga segar.",
+        dialogueSpeakerText = "奶奶喜欢种花。",
+        dialogueSpeakerPinyin = "Nǎinai xǐhuan zhòng huā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上:shàng", "有:yǒu", "桌子:Zhuōzi", "鲜花。:xiānhuā."),
+        correctAnswer = "桌子,上,有,鲜花。",
+        audioToSpeak = "桌子上有鲜花。"
+    ),
+    Exercise(
+        id = "u95_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶喜欢种花。",
+        targetPinyin = "Nǎinai xǐhuan zhòng huā.",
+        targetTranslation = "Nenek suka menanam bunga.",
+        sentenceWithBlank = "____ 喜欢 种 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "花。:huā.", "喜欢:xǐhuan", "种:zhòng"),
+        correctAnswer = "奶奶,花。",
+        audioToSpeak = "奶奶喜欢种花。"
+    ),
+    Exercise(
+        id = "u95_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有鲜花。",
+        targetPinyin = "Zhuōzi shàng yǒu xiānhuā.",
+        targetTranslation = "Di atas meja ada bunga segar.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "鲜花。:xiānhuā.", "上:shàng", "有:yǒu"),
+        correctAnswer = "桌子,鲜花。",
+        audioToSpeak = "桌子上有鲜花。"
+    ),
+    Exercise(
         id = "u95_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

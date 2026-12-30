@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u274_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天晒着太阳喝热茶心里暖烘烘的",
+        targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
+        targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+        dialogueSpeakerText = "早上烤面包涂一点草莓酱特别好吃",
+        dialogueSpeakerPinyin = "Zǎoshang kǎomiànbāo tú yìdiǎn cǎoméi jiàng tèbié hǎochī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("太阳喝:tàiyánghē", "烘烘:hōnghōng", "晒着:shàizhe", "热茶:rèchá", "的:de", "暖:nuǎn", "心里:xīnlǐ", "冬天:Dōngtiān"),
+        correctAnswer = "冬天,晒着,太阳喝,热茶,心里,暖,烘烘,的",
+        audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上烤面包涂一点草莓酱特别好吃",
+        targetPinyin = "Zǎoshang kǎomiànbāo tú yìdiǎn cǎoméi jiàng tèbié hǎochī",
+        targetTranslation = "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
+        dialogueSpeakerText = "冬天晒着太阳喝热茶心里暖烘烘的",
+        dialogueSpeakerPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("特别:tèbié", "涂:tú", "酱:jiàng", "一点:yìdiǎn", "草莓:cǎoméi", "早上:Zǎoshang", "烤面包:kǎomiànbāo", "好吃:hǎochī"),
+        correctAnswer = "早上,烤面包,涂,一点,草莓,酱,特别,好吃",
+        audioToSpeak = "早上烤面包涂一点草莓酱特别好吃。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天晒着太阳喝热茶心里暖烘烘的",
+        targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
+        targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
+        sentenceWithBlank = "____ 晒着 太阳喝 热茶 心里 暖 烘烘 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "的:de", "太阳喝:tàiyánghē", "烘烘:hōnghōng"),
+        correctAnswer = "冬天,的",
+        audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
+    ),
+    Exercise(
+        id = "u274_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上烤面包涂一点草莓酱特别好吃",
+        targetPinyin = "Zǎoshang kǎomiànbāo tú yìdiǎn cǎoméi jiàng tèbié hǎochī",
+        targetTranslation = "Pagi hari roti panggang diolesi sedikit selai stroberi sangat lezat.",
+        sentenceWithBlank = "____ 烤面包 涂 一点 草莓 酱 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "好吃:hǎochī", "特别:tèbié", "涂:tú"),
+        correctAnswer = "早上,好吃",
+        audioToSpeak = "早上烤面包涂一点草莓酱特别好吃。"
+    ),
+    Exercise(
         id = "u274_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

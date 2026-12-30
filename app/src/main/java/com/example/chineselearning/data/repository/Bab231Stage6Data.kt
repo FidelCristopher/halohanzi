@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u231_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我想去百货商场逛逛",
+        targetPinyin = "Zhōumò wǒ xiǎng qù bǎihuò shāngchǎng guàngguang",
+        targetTranslation = "Akhir pekan saya ingin jalan-jalan ke toko serba ada.",
+        dialogueSpeakerText = "出国旅游前要换点当地货币",
+        dialogueSpeakerPinyin = "Chūguó lǚyóu qián yào huàn diǎn dāngdì huòbì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "周末:Zhōumò", "想:xiǎng", "我:wǒ", "百货:bǎihuò", "商场:shāngchǎng", "逛逛:guàngguang"),
+        correctAnswer = "周末,我,想,去,百货,商场,逛逛",
+        audioToSpeak = "周末我想去百货商场逛逛。"
+    ),
+    Exercise(
+        id = "u231_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出国旅游前要换点当地货币",
+        targetPinyin = "Chūguó lǚyóu qián yào huàn diǎn dāngdì huòbì",
+        targetTranslation = "Sebelum wisata ke luar negeri, perlu menukar sedikit mata uang lokal.",
+        dialogueSpeakerText = "周末我想去百货商场逛逛",
+        dialogueSpeakerPinyin = "Zhōumò wǒ xiǎng qù bǎihuò shāngchǎng guàngguang",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "点:diǎn", "出国:Chūguó", "当地:dāngdì", "换:huàn", "货币:huòbì", "旅游:lǚyóu", "前:qián"),
+        correctAnswer = "出国,旅游,前,要,换,点,当地,货币",
+        audioToSpeak = "出国旅游前要换点当地货币。"
+    ),
+    Exercise(
+        id = "u231_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我想去百货商场逛逛",
+        targetPinyin = "Zhōumò wǒ xiǎng qù bǎihuò shāngchǎng guàngguang",
+        targetTranslation = "Akhir pekan saya ingin jalan-jalan ke toko serba ada.",
+        sentenceWithBlank = "____ 我 想 去 百货 商场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "逛逛:guàngguang", "去:qù", "想:xiǎng"),
+        correctAnswer = "周末,逛逛",
+        audioToSpeak = "周末我想去百货商场逛逛。"
+    ),
+    Exercise(
+        id = "u231_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出国旅游前要换点当地货币",
+        targetPinyin = "Chūguó lǚyóu qián yào huàn diǎn dāngdì huòbì",
+        targetTranslation = "Sebelum wisata ke luar negeri, perlu menukar sedikit mata uang lokal.",
+        sentenceWithBlank = "____ 旅游 前 要 换 点 当地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出国:Chūguó", "货币:huòbì", "要:yào", "点:diǎn"),
+        correctAnswer = "出国,货币",
+        audioToSpeak = "出国旅游前要换点当地货币。"
+    ),
+    Exercise(
         id = "u231_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

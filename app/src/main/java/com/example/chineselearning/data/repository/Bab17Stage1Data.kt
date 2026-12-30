@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u17_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷喜欢喝热茶",
+        targetPinyin = "Yéye xǐhuan hē rèchá",
+        targetTranslation = "Kakek suka minum teh hangat.",
+        dialogueSpeakerText = "奶奶做饭很好吃",
+        dialogueSpeakerPinyin = "Nǎinai zuòfàn hěn hǎochī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喝:hē", "热茶:rèchá", "喜欢:xǐhuan", "爷爷:Yéye"),
+        correctAnswer = "爷爷,喜欢,喝,热茶",
+        audioToSpeak = "爷爷喜欢喝热茶。"
+    ),
+    Exercise(
+        id = "u17_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶做饭很好吃",
+        targetPinyin = "Nǎinai zuòfàn hěn hǎochī",
+        targetTranslation = "Masakan nenek sangat enak.",
+        dialogueSpeakerText = "爷爷喜欢喝热茶",
+        dialogueSpeakerPinyin = "Yéye xǐhuan hē rèchá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("做饭:zuòfàn", "很:hěn", "好吃:hǎochī", "奶奶:Nǎinai"),
+        correctAnswer = "奶奶,做饭,很,好吃",
+        audioToSpeak = "奶奶做饭很好吃。"
+    ),
+    Exercise(
+        id = "u17_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷喜欢喝热茶",
+        targetPinyin = "Yéye xǐhuan hē rèchá",
+        targetTranslation = "Kakek suka minum teh hangat.",
+        sentenceWithBlank = "____ 喜欢 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "热茶:rèchá", "喝:hē", "喜欢:xǐhuan"),
+        correctAnswer = "爷爷,热茶",
+        audioToSpeak = "爷爷喜欢喝热茶。"
+    ),
+    Exercise(
+        id = "u17_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶做饭很好吃",
+        targetPinyin = "Nǎinai zuòfàn hěn hǎochī",
+        targetTranslation = "Masakan nenek sangat enak.",
+        sentenceWithBlank = "____ 做饭 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "好吃:hǎochī", "做饭:zuòfàn", "很:hěn"),
+        correctAnswer = "奶奶,好吃",
+        audioToSpeak = "奶奶做饭很好吃。"
+    ),
+    Exercise(
         id = "u17_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

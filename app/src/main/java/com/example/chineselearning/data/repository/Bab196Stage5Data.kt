@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab196Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u196_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "低头看手机太久脖子很酸",
+        targetPinyin = "Dītóu kàn shǒujī tài jiǔ bózi hěn suān",
+        targetTranslation = "Menunduk melihat ponsel terlalu lama membuat leher pegal.",
+        dialogueSpeakerText = "昨天唱歌太多今天嗓子哑了",
+        dialogueSpeakerPinyin = "Zuótiān chàng gē tài duō jīntiān sǎngzi yǎ le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "久:jiǔ", "手机:shǒujī", "太:tài", "低头:Dītóu", "看:kàn", "酸:suān", "脖子:bózi"),
+        correctAnswer = "低头,看,手机,太,久,脖子,很,酸",
+        audioToSpeak = "低头看手机太久脖子很酸"
+    ),
+    Exercise(
+        id = "u196_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "昨天唱歌太多今天嗓子哑了",
+        targetPinyin = "Zuótiān chàng gē tài duō jīntiān sǎngzi yǎ le",
+        targetTranslation = "Kemarin terlalu banyak bernyanyi hari ini suara serak.",
+        dialogueSpeakerText = "低头看手机太久脖子很酸",
+        dialogueSpeakerPinyin = "Dītóu kàn shǒujī tài jiǔ bózi hěn suān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("唱:chàng", "嗓子:sǎngzi", "太:tài", "多:duō", "今天:jīntiān", "了:le", "昨天:Zuótiān", "哑:yǎ", "歌:gē"),
+        correctAnswer = "昨天,唱,歌,太,多,今天,嗓子,哑,了",
+        audioToSpeak = "昨天唱歌太多今天嗓子哑了"
+    ),
+    Exercise(
+        id = "u196_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "低头看手机太久脖子很酸",
+        targetPinyin = "Dītóu kàn shǒujī tài jiǔ bózi hěn suān",
+        targetTranslation = "Menunduk melihat ponsel terlalu lama membuat leher pegal.",
+        sentenceWithBlank = "____ 看 手机 太 久 脖子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("低头:Dītóu", "酸:suān", "很:hěn", "久:jiǔ"),
+        correctAnswer = "低头,酸",
+        audioToSpeak = "低头看手机太久脖子很酸"
+    ),
+    Exercise(
+        id = "u196_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "昨天唱歌太多今天嗓子哑了",
+        targetPinyin = "Zuótiān chàng gē tài duō jīntiān sǎngzi yǎ le",
+        targetTranslation = "Kemarin terlalu banyak bernyanyi hari ini suara serak.",
+        sentenceWithBlank = "____ 唱 歌 太 多 今天 嗓子 哑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("昨天:Zuótiān", "了:le", "唱:chàng", "嗓子:sǎngzi"),
+        correctAnswer = "昨天,了",
+        audioToSpeak = "昨天唱歌太多今天嗓子哑了"
+    ),
+    Exercise(
         id = "u196_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

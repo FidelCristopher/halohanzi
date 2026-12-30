@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u253_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "写汉字时通常先写横再写竖",
+        targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
+        targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+        dialogueSpeakerText = "请借我一把尺画一条直线",
+        dialogueSpeakerPinyin = "Qǐng jiè wǒ yìbǎ chǐ huà yìtiáo zhíxiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("写:Xiě", "横再:héngzài", "竖:shù", "汉字:Hànzì", "写:xiě", "时:shí", "先写:xiānxiě", "通常:tōngcháng"),
+        correctAnswer = "写,汉字,时,通常,先写,横再,写,竖",
+        audioToSpeak = "写汉字时通常先写横再写竖。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请借我一把尺画一条直线",
+        targetPinyin = "Qǐng jiè wǒ yìbǎ chǐ huà yìtiáo zhíxiàn",
+        targetTranslation = "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
+        dialogueSpeakerText = "写汉字时通常先写横再写竖",
+        dialogueSpeakerPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("尺:chǐ", "一把:yìbǎ", "画:huà", "请:Qǐng", "直线:zhíxiàn", "借:jiè", "一条:yìtiáo", "我:wǒ"),
+        correctAnswer = "请,借,我,一把,尺,画,一条,直线",
+        audioToSpeak = "请借我一把尺画一条直线。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "写汉字时通常先写横再写竖",
+        targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
+        targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
+        sentenceWithBlank = "____ 汉字 时 通常 先写 横再 写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("写:Xiě", "竖:shù", "横再:héngzài", "汉字:Hànzì"),
+        correctAnswer = "写,竖",
+        audioToSpeak = "写汉字时通常先写横再写竖。"
+    ),
+    Exercise(
+        id = "u253_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请借我一把尺画一条直线",
+        targetPinyin = "Qǐng jiè wǒ yìbǎ chǐ huà yìtiáo zhíxiàn",
+        targetTranslation = "Tolong pinjami saya sebuah penggaris untuk menggambar garis lurus.",
+        sentenceWithBlank = "____ 借 我 一把 尺 画 一条 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "直线:zhíxiàn", "尺:chǐ", "一把:yìbǎ"),
+        correctAnswer = "请,直线",
+        audioToSpeak = "请借我一把尺画一条直线。"
+    ),
+    Exercise(
         id = "u253_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

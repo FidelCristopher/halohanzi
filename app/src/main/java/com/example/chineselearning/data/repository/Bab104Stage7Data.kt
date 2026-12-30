@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u104_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请稍等一下。",
+        targetPinyin = "Qǐng shāo děng yíxià.",
+        targetTranslation = "Mohon tunggu sebentar.",
+        dialogueSpeakerText = "碗底还有糖。",
+        dialogueSpeakerPinyin = "Wǎn dǐ hái yǒu táng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("稍:shāo", "一下。:yíxià.", "等:děng", "请:Qǐng"),
+        correctAnswer = "请,稍,等,一下。",
+        audioToSpeak = "请稍等一下。"
+    ),
+    Exercise(
+        id = "u104_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "碗底还有糖。",
+        targetPinyin = "Wǎn dǐ hái yǒu táng.",
+        targetTranslation = "Di dasar mangkuk masih ada gula.",
+        dialogueSpeakerText = "请稍等一下。",
+        dialogueSpeakerPinyin = "Qǐng shāo děng yíxià.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("还:hái", "糖。:táng.", "碗:Wǎn", "底:dǐ", "有:yǒu"),
+        correctAnswer = "碗,底,还,有,糖。",
+        audioToSpeak = "碗底还有糖。"
+    ),
+    Exercise(
+        id = "u104_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请稍等一下。",
+        targetPinyin = "Qǐng shāo děng yíxià.",
+        targetTranslation = "Mohon tunggu sebentar.",
+        sentenceWithBlank = "____ 稍 等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下。:yíxià.", "稍:shāo", "等:děng"),
+        correctAnswer = "请,一下。",
+        audioToSpeak = "请稍等一下。"
+    ),
+    Exercise(
+        id = "u104_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "碗底还有糖。",
+        targetPinyin = "Wǎn dǐ hái yǒu táng.",
+        targetTranslation = "Di dasar mangkuk masih ada gula.",
+        sentenceWithBlank = "____ 底 还 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("碗:Wǎn", "糖。:táng.", "还:hái", "底:dǐ"),
+        correctAnswer = "碗,糖。",
+        audioToSpeak = "碗底还有糖。"
+    ),
+    Exercise(
         id = "u104_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

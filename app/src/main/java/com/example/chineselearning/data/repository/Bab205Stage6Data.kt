@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u205_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天运动完之后我胃口特别好",
+        targetPinyin = "Jīntiān yùndòng wán zhīhòu wǒ wèikǒu tèbié hǎo",
+        targetTranslation = "Hari ini selesai olahraga selera makanku sangat bagus.",
+        dialogueSpeakerText = "吃苹果前我习惯先削皮",
+        dialogueSpeakerPinyin = "Chī píngguǒ qián wǒ xíguàn xiān xiāo pí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("完:wán", "今天:Jīntiān", "胃口:wèikǒu", "特别:tèbié", "运动:yùndòng", "之后:zhīhòu", "我:wǒ", "好:hǎo"),
+        correctAnswer = "今天,运动,完,之后,我,胃口,特别,好",
+        audioToSpeak = "今天运动完之后我胃口特别好"
+    ),
+    Exercise(
+        id = "u205_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吃苹果前我习惯先削皮",
+        targetPinyin = "Chī píngguǒ qián wǒ xíguàn xiān xiāo pí",
+        targetTranslation = "Sebelum makan apel saya biasa mengupas kulitnya dulu.",
+        dialogueSpeakerText = "今天运动完之后我胃口特别好",
+        dialogueSpeakerPinyin = "Jīntiān yùndòng wán zhīhòu wǒ wèikǒu tèbié hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("皮:pí", "苹果:píngguǒ", "我:wǒ", "吃:Chī", "削:xiāo", "习惯:xíguàn", "先:xiān", "前:qián"),
+        correctAnswer = "吃,苹果,前,我,习惯,先,削,皮",
+        audioToSpeak = "吃苹果前我习惯先削皮"
+    ),
+    Exercise(
+        id = "u205_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天运动完之后我胃口特别好",
+        targetPinyin = "Jīntiān yùndòng wán zhīhòu wǒ wèikǒu tèbié hǎo",
+        targetTranslation = "Hari ini selesai olahraga selera makanku sangat bagus.",
+        sentenceWithBlank = "____ 运动 完 之后 我 胃口 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "好:hǎo", "完:wán", "胃口:wèikǒu"),
+        correctAnswer = "今天,好",
+        audioToSpeak = "今天运动完之后我胃口特别好"
+    ),
+    Exercise(
+        id = "u205_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吃苹果前我习惯先削皮",
+        targetPinyin = "Chī píngguǒ qián wǒ xíguàn xiān xiāo pí",
+        targetTranslation = "Sebelum makan apel saya biasa mengupas kulitnya dulu.",
+        sentenceWithBlank = "____ 苹果 前 我 习惯 先 削 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吃:Chī", "皮:pí", "苹果:píngguǒ", "我:wǒ"),
+        correctAnswer = "吃,皮",
+        audioToSpeak = "吃苹果前我习惯先削皮"
+    ),
+    Exercise(
         id = "u205_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

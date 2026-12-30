@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u12_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "陈女士请进",
+        targetPinyin = "Chén nǚshì qǐng jìn",
+        targetTranslation = "Ibu Chen, silakan masuk.",
+        dialogueSpeakerText = "请问你找谁",
+        dialogueSpeakerPinyin = "Qǐngwèn nǐ zhǎo shéi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:qǐng", "女士:nǚshì", "陈:Chén", "进:jìn"),
+        correctAnswer = "陈,女士,请,进",
+        audioToSpeak = "陈女士请进。"
+    ),
+    Exercise(
+        id = "u12_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问你找谁",
+        targetPinyin = "Qǐngwèn nǐ zhǎo shéi",
+        targetTranslation = "Permisi, Anda mencari siapa?",
+        dialogueSpeakerText = "陈女士请进",
+        dialogueSpeakerPinyin = "Chén nǚshì qǐng jìn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "找:zhǎo", "请问:Qǐngwèn", "谁:shéi"),
+        correctAnswer = "请问,你,找,谁",
+        audioToSpeak = "请问你找谁。"
+    ),
+    Exercise(
+        id = "u12_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "陈女士请进",
+        targetPinyin = "Chén nǚshì qǐng jìn",
+        targetTranslation = "Ibu Chen, silakan masuk.",
+        sentenceWithBlank = "____ 女士 请 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("陈:Chén", "进:jìn", "请:qǐng", "女士:nǚshì"),
+        correctAnswer = "陈,进",
+        audioToSpeak = "陈女士请进。"
+    ),
+    Exercise(
+        id = "u12_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问你找谁",
+        targetPinyin = "Qǐngwèn nǐ zhǎo shéi",
+        targetTranslation = "Permisi, Anda mencari siapa?",
+        sentenceWithBlank = "____ 你 找 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "谁:shéi", "你:nǐ", "找:zhǎo"),
+        correctAnswer = "请问,谁",
+        audioToSpeak = "请问你找谁。"
+    ),
+    Exercise(
         id = "u12_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

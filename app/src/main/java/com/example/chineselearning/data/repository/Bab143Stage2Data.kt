@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u143_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园在市中心。",
+        targetPinyin = "Gōngyuán zài shì zhōngxīn.",
+        targetTranslation = "Taman ada di pusat kota.",
+        dialogueSpeakerText = "我们住在高处。",
+        dialogueSpeakerPinyin = "Wǒmen zhù zài gāo chù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "中心。:zhōngxīn.", "市:shì", "公园:Gōngyuán"),
+        correctAnswer = "公园,在,市,中心。",
+        audioToSpeak = "公园在市中心。"
+    ),
+    Exercise(
+        id = "u143_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们住在高处。",
+        targetPinyin = "Wǒmen zhù zài gāo chù.",
+        targetTranslation = "Kami tinggal di tempat tinggi.",
+        dialogueSpeakerText = "公园在市中心。",
+        dialogueSpeakerPinyin = "Gōngyuán zài shì zhōngxīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("高:gāo", "处。:chù.", "住:zhù", "我们:Wǒmen", "在:zài"),
+        correctAnswer = "我们,住,在,高,处。",
+        audioToSpeak = "我们住在高处。"
+    ),
+    Exercise(
+        id = "u143_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园在市中心。",
+        targetPinyin = "Gōngyuán zài shì zhōngxīn.",
+        targetTranslation = "Taman ada di pusat kota.",
+        sentenceWithBlank = "____ 在 市 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "中心。:zhōngxīn.", "在:zài", "市:shì"),
+        correctAnswer = "公园,中心。",
+        audioToSpeak = "公园在市中心。"
+    ),
+    Exercise(
+        id = "u143_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们住在高处。",
+        targetPinyin = "Wǒmen zhù zài gāo chù.",
+        targetTranslation = "Kami tinggal di tempat tinggi.",
+        sentenceWithBlank = "____ 住 在 高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "处。:chù.", "高:gāo", "住:zhù"),
+        correctAnswer = "我们,处。",
+        audioToSpeak = "我们住在高处。"
+    ),
+    Exercise(
         id = "u143_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

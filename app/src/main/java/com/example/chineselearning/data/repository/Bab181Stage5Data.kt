@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab181Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u181_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是可靠的人。",
+        targetPinyin = "Tā shì kěkào de rén.",
+        targetTranslation = "Ia adalah orang yang dapat diandalkan.",
+        dialogueSpeakerText = "目标很明确。",
+        dialogueSpeakerPinyin = "Mùbiāo hěn míngquè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "是:shì", "人。:rén.", "的:de", "可靠:kěkào"),
+        correctAnswer = "他,是,可靠,的,人。",
+        audioToSpeak = "他是可靠的人。"
+    ),
+    Exercise(
+        id = "u181_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "目标很明确。",
+        targetPinyin = "Mùbiāo hěn míngquè.",
+        targetTranslation = "Tujuannya sangat jelas.",
+        dialogueSpeakerText = "他是可靠的人。",
+        dialogueSpeakerPinyin = "Tā shì kěkào de rén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "明确。:míngquè.", "目标:Mùbiāo"),
+        correctAnswer = "目标,很,明确。",
+        audioToSpeak = "目标很明确。"
+    ),
+    Exercise(
+        id = "u181_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是可靠的人。",
+        targetPinyin = "Tā shì kěkào de rén.",
+        targetTranslation = "Ia adalah orang yang dapat diandalkan.",
+        sentenceWithBlank = "____ 是 可靠 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "人。:rén.", "是:shì", "的:de"),
+        correctAnswer = "他,人。",
+        audioToSpeak = "他是可靠的人。"
+    ),
+    Exercise(
+        id = "u181_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "目标很明确。",
+        targetPinyin = "Mùbiāo hěn míngquè.",
+        targetTranslation = "Tujuannya sangat jelas.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("目标:Mùbiāo", "明确。:míngquè.", "很:hěn", "他:Tā"),
+        correctAnswer = "目标,明确。",
+        audioToSpeak = "目标很明确。"
+    ),
+    Exercise(
         id = "u181_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

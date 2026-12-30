@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u96_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你说得正确。",
+        targetPinyin = "Nǐ shuō de zhèngquè.",
+        targetTranslation = "Yang kamu katakan benar.",
+        dialogueSpeakerText = "一切都很正常。",
+        dialogueSpeakerPinyin = "Yíqiè dōu hěn zhèngcháng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "正确。:zhèngquè.", "说:shuō", "得:de"),
+        correctAnswer = "你,说,得,正确。",
+        audioToSpeak = "你说得正确。"
+    ),
+    Exercise(
+        id = "u96_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "一切都很正常。",
+        targetPinyin = "Yíqiè dōu hěn zhèngcháng.",
+        targetTranslation = "Semuanya sangat normal.",
+        dialogueSpeakerText = "你说得正确。",
+        dialogueSpeakerPinyin = "Nǐ shuō de zhèngquè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一切:Yíqiè", "都:dōu", "正常。:zhèngcháng.", "很:hěn"),
+        correctAnswer = "一切,都,很,正常。",
+        audioToSpeak = "一切都很正常。"
+    ),
+    Exercise(
+        id = "u96_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你说得正确。",
+        targetPinyin = "Nǐ shuō de zhèngquè.",
+        targetTranslation = "Yang kamu katakan benar.",
+        sentenceWithBlank = "____ 说 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "正确。:zhèngquè.", "说:shuō", "得:de"),
+        correctAnswer = "你,正确。",
+        audioToSpeak = "你说得正确。"
+    ),
+    Exercise(
+        id = "u96_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "一切都很正常。",
+        targetPinyin = "Yíqiè dōu hěn zhèngcháng.",
+        targetTranslation = "Semuanya sangat normal.",
+        sentenceWithBlank = "____ 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("一切:Yíqiè", "正常。:zhèngcháng.", "都:dōu", "很:hěn"),
+        correctAnswer = "一切,正常。",
+        audioToSpeak = "一切都很正常。"
+    ),
+    Exercise(
         id = "u96_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u238_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐在金融中心的银行工作",
+        targetPinyin = "Jiějie zài jīnróng zhōngxīn de yínháng gōngzuò",
+        targetTranslation = "Kakak perempuan bekerja di bank di pusat keuangan.",
+        dialogueSpeakerText = "出门旅游时要保管好个人财产",
+        dialogueSpeakerPinyin = "Chūmén lǚyóu shí yào bǎoguǎnhǎo gèrén cáichǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "中心:zhōngxīn", "的:de", "银行:yínháng", "工作:gōngzuò", "姐姐:Jiějie", "金融:jīnróng"),
+        correctAnswer = "姐姐,在,金融,中心,的,银行,工作",
+        audioToSpeak = "姐姐在金融中心的银行工作。"
+    ),
+    Exercise(
+        id = "u238_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门旅游时要保管好个人财产",
+        targetPinyin = "Chūmén lǚyóu shí yào bǎoguǎnhǎo gèrén cáichǎn",
+        targetTranslation = "Saat bepergian wisata, jagalah harta pribadi dengan baik.",
+        dialogueSpeakerText = "姐姐在金融中心的银行工作",
+        dialogueSpeakerPinyin = "Jiějie zài jīnróng zhōngxīn de yínháng gōngzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "财产:cáichǎn", "时:shí", "个人:gèrén", "保管好:bǎoguǎnhǎo", "出门:Chūmén", "旅游:lǚyóu"),
+        correctAnswer = "出门,旅游,时,要,保管好,个人,财产",
+        audioToSpeak = "出门旅游时要保管好个人财产。"
+    ),
+    Exercise(
+        id = "u238_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐在金融中心的银行工作",
+        targetPinyin = "Jiějie zài jīnróng zhōngxīn de yínháng gōngzuò",
+        targetTranslation = "Kakak perempuan bekerja di bank di pusat keuangan.",
+        sentenceWithBlank = "____ 在 金融 中心 的 银行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "工作:gōngzuò", "在:zài", "中心:zhōngxīn"),
+        correctAnswer = "姐姐,工作",
+        audioToSpeak = "姐姐在金融中心的银行工作。"
+    ),
+    Exercise(
+        id = "u238_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门旅游时要保管好个人财产",
+        targetPinyin = "Chūmén lǚyóu shí yào bǎoguǎnhǎo gèrén cáichǎn",
+        targetTranslation = "Saat bepergian wisata, jagalah harta pribadi dengan baik.",
+        sentenceWithBlank = "____ 旅游 时 要 保管好 个人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "财产:cáichǎn", "要:yào", "时:shí"),
+        correctAnswer = "出门,财产",
+        audioToSpeak = "出门旅游时要保管好个人财产。"
+    ),
+    Exercise(
         id = "u238_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

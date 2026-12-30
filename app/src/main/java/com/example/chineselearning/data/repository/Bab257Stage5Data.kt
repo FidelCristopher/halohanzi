@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab257Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u257_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "设计师为这座老建筑赋予了新的生命",
+        targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
+        targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+        dialogueSpeakerText = "从校园到职场需要一个适应过渡期",
+        dialogueSpeakerPinyin = "Cóngxiàoyuán dào zhíchǎng xūyào yígè shìyìng guòdù qī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老建筑:lǎojiànzhù", "了:le", "赋予:fùyǔ", "为:wèi", "新的:xīnde", "设计师:Shèjìshī", "生命:shēngmìng", "这座:zhèzuò"),
+        correctAnswer = "设计师,为,这座,老建筑,赋予,了,新的,生命",
+        audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "从校园到职场需要一个适应过渡期",
+        targetPinyin = "Cóngxiàoyuán dào zhíchǎng xūyào yígè shìyìng guòdù qī",
+        targetTranslation = "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
+        dialogueSpeakerText = "设计师为这座老建筑赋予了新的生命",
+        dialogueSpeakerPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("职场:zhíchǎng", "适应:shìyìng", "到:dào", "过渡:guòdù", "从校园:Cóngxiàoyuán", "一个:yígè", "期:qī", "需要:xūyào"),
+        correctAnswer = "从校园,到,职场,需要,一个,适应,过渡,期",
+        audioToSpeak = "从校园到职场需要一个适应过渡期。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "设计师为这座老建筑赋予了新的生命",
+        targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
+        targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
+        sentenceWithBlank = "____ 为 这座 老建筑 赋予 了 新的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("设计师:Shèjìshī", "生命:shēngmìng", "老建筑:lǎojiànzhù", "了:le"),
+        correctAnswer = "设计师,生命",
+        audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
+    ),
+    Exercise(
+        id = "u257_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "从校园到职场需要一个适应过渡期",
+        targetPinyin = "Cóngxiàoyuán dào zhíchǎng xūyào yígè shìyìng guòdù qī",
+        targetTranslation = "Dari kampus ke dunia kerja membutuhkan masa transisi adaptasi.",
+        sentenceWithBlank = "____ 到 职场 需要 一个 适应 过渡 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("从校园:Cóngxiàoyuán", "期:qī", "职场:zhíchǎng", "适应:shìyìng"),
+        correctAnswer = "从校园,期",
+        audioToSpeak = "从校园到职场需要一个适应过渡期。"
+    ),
+    Exercise(
         id = "u257_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

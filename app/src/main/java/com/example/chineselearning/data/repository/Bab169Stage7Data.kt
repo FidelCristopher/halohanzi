@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u169_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爱吃番茄。",
+        targetPinyin = "Wǒ ài chī fānqié.",
+        targetTranslation = "Saya suka makan tomat.",
+        dialogueSpeakerText = "请盖好盖子。",
+        dialogueSpeakerPinyin = "Qǐng gài hǎo gàizi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爱:ài", "番茄。:fānqié.", "吃:chī", "我:Wǒ"),
+        correctAnswer = "我,爱,吃,番茄。",
+        audioToSpeak = "我爱吃番茄。"
+    ),
+    Exercise(
+        id = "u169_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请盖好盖子。",
+        targetPinyin = "Qǐng gài hǎo gàizi.",
+        targetTranslation = "Silakan tutup rapat tutupnya.",
+        dialogueSpeakerText = "我爱吃番茄。",
+        dialogueSpeakerPinyin = "Wǒ ài chī fānqié.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "盖:gài", "盖子。:gàizi.", "好:hǎo"),
+        correctAnswer = "请,盖,好,盖子。",
+        audioToSpeak = "请盖好盖子。"
+    ),
+    Exercise(
+        id = "u169_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爱吃番茄。",
+        targetPinyin = "Wǒ ài chī fānqié.",
+        targetTranslation = "Saya suka makan tomat.",
+        sentenceWithBlank = "____ 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "番茄。:fānqié.", "爱:ài", "吃:chī"),
+        correctAnswer = "我,番茄。",
+        audioToSpeak = "我爱吃番茄。"
+    ),
+    Exercise(
+        id = "u169_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请盖好盖子。",
+        targetPinyin = "Qǐng gài hǎo gàizi.",
+        targetTranslation = "Silakan tutup rapat tutupnya.",
+        sentenceWithBlank = "____ 盖 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "盖子。:gàizi.", "盖:gài", "好:hǎo"),
+        correctAnswer = "请,盖子。",
+        audioToSpeak = "请盖好盖子。"
+    ),
+    Exercise(
         id = "u169_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u163_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢新的挑战。",
+        targetPinyin = "Wǒ xǐhuan xīnde tiǎozhàn.",
+        targetTranslation = "Saya suka tantangan baru.",
+        dialogueSpeakerText = "这个计划有风险。",
+        dialogueSpeakerPinyin = "Zhège jìhuà yǒu fēngxiǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "挑战。:tiǎozhàn.", "我:Wǒ", "新的:xīnde"),
+        correctAnswer = "我,喜欢,新的,挑战。",
+        audioToSpeak = "我喜欢新的挑战。"
+    ),
+    Exercise(
+        id = "u163_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个计划有风险。",
+        targetPinyin = "Zhège jìhuà yǒu fēngxiǎn.",
+        targetTranslation = "Rencana ini memiliki risiko.",
+        dialogueSpeakerText = "我喜欢新的挑战。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xīnde tiǎozhàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("计划:jìhuà", "这个:Zhège", "风险。:fēngxiǎn.", "有:yǒu"),
+        correctAnswer = "这个,计划,有,风险。",
+        audioToSpeak = "这个计划有风险。"
+    ),
+    Exercise(
+        id = "u163_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢新的挑战。",
+        targetPinyin = "Wǒ xǐhuan xīnde tiǎozhàn.",
+        targetTranslation = "Saya suka tantangan baru.",
+        sentenceWithBlank = "____ 喜欢 新的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "挑战。:tiǎozhàn.", "喜欢:xǐhuan", "新的:xīnde"),
+        correctAnswer = "我,挑战。",
+        audioToSpeak = "我喜欢新的挑战。"
+    ),
+    Exercise(
+        id = "u163_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个计划有风险。",
+        targetPinyin = "Zhège jìhuà yǒu fēngxiǎn.",
+        targetTranslation = "Rencana ini memiliki risiko.",
+        sentenceWithBlank = "____ 计划 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "风险。:fēngxiǎn.", "计划:jìhuà", "有:yǒu"),
+        correctAnswer = "这个,风险。",
+        audioToSpeak = "这个计划有风险。"
+    ),
+    Exercise(
         id = "u163_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

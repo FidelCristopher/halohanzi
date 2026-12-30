@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u218_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电商平台帮助当地农产品销往全国",
+        targetPinyin = "Diànshāng píngtái bāngzhù dāngdì nóngchǎnpǐn xiāowǎng quánguó",
+        targetTranslation = "Platform e-commerce membantu produk tani lokal dijual ke seluruh negeri.",
+        dialogueSpeakerText = "这套家具是用环保优质木材打造的",
+        dialogueSpeakerPinyin = "Zhè tào jiājù shì yòng huánbǎo yōuzhì mùcái dǎzào de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮助:bāngzhù", "全国:quánguó", "当地:dāngdì", "电商:Diànshāng", "销往:xiāowǎng", "农产品:nóngchǎnpǐn", "平台:píngtái"),
+        correctAnswer = "电商,平台,帮助,当地,农产品,销往,全国",
+        audioToSpeak = "电商平台帮助当地农产品销往全国"
+    ),
+    Exercise(
+        id = "u218_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这套家具是用环保优质木材打造的",
+        targetPinyin = "Zhè tào jiājù shì yòng huánbǎo yōuzhì mùcái dǎzào de",
+        targetTranslation = "Set perabot ini dibuat dari kayu berkualitas ramah lingkungan.",
+        dialogueSpeakerText = "电商平台帮助当地农产品销往全国",
+        dialogueSpeakerPinyin = "Diànshāng píngtái bāngzhù dāngdì nóngchǎnpǐn xiāowǎng quánguó",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打造:dǎzào", "是:shì", "这:Zhè", "的:de", "木材:mùcái", "优质:yōuzhì", "环保:huánbǎo", "套:tào", "用:yòng", "家具:jiājù"),
+        correctAnswer = "这,套,家具,是,用,环保,优质,木材,打造,的",
+        audioToSpeak = "这套家具是用环保优质木材打造的"
+    ),
+    Exercise(
+        id = "u218_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电商平台帮助当地农产品销往全国",
+        targetPinyin = "Diànshāng píngtái bāngzhù dāngdì nóngchǎnpǐn xiāowǎng quánguó",
+        targetTranslation = "Platform e-commerce membantu produk tani lokal dijual ke seluruh negeri.",
+        sentenceWithBlank = "____ 平台 帮助 当地 农产品 销往 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电商:Diànshāng", "全国:quánguó", "帮助:bāngzhù", "当地:dāngdì"),
+        correctAnswer = "电商,全国",
+        audioToSpeak = "电商平台帮助当地农产品销往全国"
+    ),
+    Exercise(
+        id = "u218_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这套家具是用环保优质木材打造的",
+        targetPinyin = "Zhè tào jiājù shì yòng huánbǎo yōuzhì mùcái dǎzào de",
+        targetTranslation = "Set perabot ini dibuat dari kayu berkualitas ramah lingkungan.",
+        sentenceWithBlank = "____ 套 家具 是 用 环保 优质 木材 打造 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的:de", "打造:dǎzào", "是:shì"),
+        correctAnswer = "这,的",
+        audioToSpeak = "这套家具是用环保优质木材打造的"
+    ),
+    Exercise(
         id = "u218_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

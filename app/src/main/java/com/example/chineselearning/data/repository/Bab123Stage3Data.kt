@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u123_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢欣赏音乐。",
+        targetPinyin = "Wǒ xǐhuan xīnshǎng yīnyuè.",
+        targetTranslation = "Saya suka menikmati musik.",
+        dialogueSpeakerText = "今天天气好可以晒被子。",
+        dialogueSpeakerPinyin = "Jīntiān tiānqìhǎo kěyǐ shài bèizi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "我:Wǒ", "音乐。:yīnyuè.", "欣赏:xīnshǎng"),
+        correctAnswer = "我,喜欢,欣赏,音乐。",
+        audioToSpeak = "我喜欢欣赏音乐。"
+    ),
+    Exercise(
+        id = "u123_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气好可以晒被子。",
+        targetPinyin = "Jīntiān tiānqìhǎo kěyǐ shài bèizi.",
+        targetTranslation = "Hari ini cuaca bagus bisa menjemur selimut.",
+        dialogueSpeakerText = "我喜欢欣赏音乐。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xīnshǎng yīnyuè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("晒:shài", "可以:kěyǐ", "被子。:bèizi.", "今天:Jīntiān", "天气好:tiānqìhǎo"),
+        correctAnswer = "今天,天气好,可以,晒,被子。",
+        audioToSpeak = "今天天气好可以晒被子。"
+    ),
+    Exercise(
+        id = "u123_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢欣赏音乐。",
+        targetPinyin = "Wǒ xǐhuan xīnshǎng yīnyuè.",
+        targetTranslation = "Saya suka menikmati musik.",
+        sentenceWithBlank = "____ 喜欢 欣赏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "音乐。:yīnyuè.", "喜欢:xǐhuan", "欣赏:xīnshǎng"),
+        correctAnswer = "我,音乐。",
+        audioToSpeak = "我喜欢欣赏音乐。"
+    ),
+    Exercise(
+        id = "u123_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气好可以晒被子。",
+        targetPinyin = "Jīntiān tiānqìhǎo kěyǐ shài bèizi.",
+        targetTranslation = "Hari ini cuaca bagus bisa menjemur selimut.",
+        sentenceWithBlank = "____ 天气好 可以 晒 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "被子。:bèizi.", "晒:shài", "可以:kěyǐ"),
+        correctAnswer = "今天,被子。",
+        audioToSpeak = "今天天气好可以晒被子。"
+    ),
+    Exercise(
         id = "u123_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u61_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教育非常重要。",
+        targetPinyin = "Jiàoyù fēicháng zhòngyào.",
+        targetTranslation = "Pendidikan sangat penting.",
+        dialogueSpeakerText = "多数人都同意。",
+        dialogueSpeakerPinyin = "Duōshù rén dōu tóngyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("重要。:zhòngyào.", "教育:Jiàoyù", "非常:fēicháng"),
+        correctAnswer = "教育,非常,重要。",
+        audioToSpeak = "教育非常重要。"
+    ),
+    Exercise(
+        id = "u61_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多数人都同意。",
+        targetPinyin = "Duōshù rén dōu tóngyì.",
+        targetTranslation = "Mayoritas orang semuanya setuju.",
+        dialogueSpeakerText = "教育非常重要。",
+        dialogueSpeakerPinyin = "Jiàoyù fēicháng zhòngyào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人:rén", "同意。:tóngyì.", "多数:Duōshù", "都:dōu"),
+        correctAnswer = "多数,人,都,同意。",
+        audioToSpeak = "多数人都同意。"
+    ),
+    Exercise(
+        id = "u61_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教育非常重要。",
+        targetPinyin = "Jiàoyù fēicháng zhòngyào.",
+        targetTranslation = "Pendidikan sangat penting.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教育:Jiàoyù", "重要。:zhòngyào.", "非常:fēicháng", "人:rén"),
+        correctAnswer = "教育,重要。",
+        audioToSpeak = "教育非常重要。"
+    ),
+    Exercise(
+        id = "u61_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多数人都同意。",
+        targetPinyin = "Duōshù rén dōu tóngyì.",
+        targetTranslation = "Mayoritas orang semuanya setuju.",
+        sentenceWithBlank = "____ 人 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多数:Duōshù", "同意。:tóngyì.", "人:rén", "都:dōu"),
+        correctAnswer = "多数,同意。",
+        audioToSpeak = "多数人都同意。"
+    ),
+    Exercise(
         id = "u61_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

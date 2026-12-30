@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u178_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家意见很一致。",
+        targetPinyin = "Dàjiā yìjiàn hěn yízhì.",
+        targetTranslation = "Pendapat semua orang sangat sejalan.",
+        dialogueSpeakerText = "我至今还记得他。",
+        dialogueSpeakerPinyin = "Wǒ zhìjīn hái jìde tā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "一致。:yízhì.", "意见:yìjiàn", "大家:Dàjiā"),
+        correctAnswer = "大家,意见,很,一致。",
+        audioToSpeak = "大家意见很一致。"
+    ),
+    Exercise(
+        id = "u178_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我至今还记得他。",
+        targetPinyin = "Wǒ zhìjīn hái jìde tā.",
+        targetTranslation = "Hingga kini saya masih mengingatnya.",
+        dialogueSpeakerText = "大家意见很一致。",
+        dialogueSpeakerPinyin = "Dàjiā yìjiàn hěn yízhì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他。:tā.", "至今:zhìjīn", "还:hái", "记得:jìde", "我:Wǒ"),
+        correctAnswer = "我,至今,还,记得,他。",
+        audioToSpeak = "我至今还记得他。"
+    ),
+    Exercise(
+        id = "u178_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家意见很一致。",
+        targetPinyin = "Dàjiā yìjiàn hěn yízhì.",
+        targetTranslation = "Pendapat semua orang sangat sejalan.",
+        sentenceWithBlank = "____ 意见 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "一致。:yízhì.", "很:hěn", "意见:yìjiàn"),
+        correctAnswer = "大家,一致。",
+        audioToSpeak = "大家意见很一致。"
+    ),
+    Exercise(
+        id = "u178_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我至今还记得他。",
+        targetPinyin = "Wǒ zhìjīn hái jìde tā.",
+        targetTranslation = "Hingga kini saya masih mengingatnya.",
+        sentenceWithBlank = "____ 至今 还 记得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "他。:tā.", "至今:zhìjīn", "还:hái"),
+        correctAnswer = "我,他。",
+        audioToSpeak = "我至今还记得他。"
+    ),
+    Exercise(
         id = "u178_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

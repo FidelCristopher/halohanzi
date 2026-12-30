@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u271_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公交车上请优先给老人和孕妇让座",
+        targetPinyin = "Gōngjiāochē shàngqǐng yōuxiān gěi lǎorén hé yùnfù ràngzuò",
+        targetTranslation = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil.",
+        dialogueSpeakerText = "截至今天中午已有两千人报名参加活动",
+        dialogueSpeakerPinyin = "Jiézhì jīntiān zhōngwǔ yǐyǒu liǎngqiānrén bàomíng cānjiā huódòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上请:shàngqǐng", "孕妇:yùnfù", "和:hé", "公交车:Gōngjiāochē", "老人:lǎorén", "让座:ràngzuò", "优先:yōuxiān", "给:gěi"),
+        correctAnswer = "公交车,上请,优先,给,老人,和,孕妇,让座",
+        audioToSpeak = "公交车上请优先给老人和孕妇让座。"
+    ),
+    Exercise(
+        id = "u271_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "截至今天中午已有两千人报名参加活动",
+        targetPinyin = "Jiézhì jīntiān zhōngwǔ yǐyǒu liǎngqiānrén bàomíng cānjiā huódòng",
+        targetTranslation = "Hingga siang ini sudah ada dua ribu orang mendaftar acara.",
+        dialogueSpeakerText = "公交车上请优先给老人和孕妇让座",
+        dialogueSpeakerPinyin = "Gōngjiāochē shàngqǐng yōuxiān gěi lǎorén hé yùnfù ràngzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("截至:Jiézhì", "参加:cānjiā", "两千人:liǎngqiānrén", "报名:bàomíng", "活动:huódòng", "今天:jīntiān", "已有:yǐyǒu", "中午:zhōngwǔ"),
+        correctAnswer = "截至,今天,中午,已有,两千人,报名,参加,活动",
+        audioToSpeak = "截至今天中午已有两千人报名参加活动。"
+    ),
+    Exercise(
+        id = "u271_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公交车上请优先给老人和孕妇让座",
+        targetPinyin = "Gōngjiāochē shàngqǐng yōuxiān gěi lǎorén hé yùnfù ràngzuò",
+        targetTranslation = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil.",
+        sentenceWithBlank = "____ 上请 优先 给 老人 和 孕妇 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公交车:Gōngjiāochē", "让座:ràngzuò", "上请:shàngqǐng", "孕妇:yùnfù"),
+        correctAnswer = "公交车,让座",
+        audioToSpeak = "公交车上请优先给老人和孕妇让座。"
+    ),
+    Exercise(
+        id = "u271_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "截至今天中午已有两千人报名参加活动",
+        targetPinyin = "Jiézhì jīntiān zhōngwǔ yǐyǒu liǎngqiānrén bàomíng cānjiā huódòng",
+        targetTranslation = "Hingga siang ini sudah ada dua ribu orang mendaftar acara.",
+        sentenceWithBlank = "____ 今天 中午 已有 两千人 报名 参加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("截至:Jiézhì", "活动:huódòng", "参加:cānjiā", "两千人:liǎngqiānrén"),
+        correctAnswer = "截至,活动",
+        audioToSpeak = "截至今天中午已有两千人报名参加活动。"
+    ),
+    Exercise(
         id = "u271_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

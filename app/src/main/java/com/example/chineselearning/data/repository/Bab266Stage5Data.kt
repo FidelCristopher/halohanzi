@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab266Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u266_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面雨越下越大我们干脆在家做饭吧",
+        targetPinyin = "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba",
+        targetTranslation = "Di luar hujan makin deras, langsung saja kita masak di rumah.",
+        dialogueSpeakerText = "今天晚霞异常美丽大家纷纷拍照",
+        dialogueSpeakerPinyin = "Jīntiān wǎnxiá yìcháng měilì dàjiā fēnfēn pāizhào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吧:ba", "越下越大:yuèxiàyuèdà", "雨:yǔ", "干脆:gāncuì", "外面:Wàimiàn", "做饭:zuòfàn", "我们:wǒmen", "在家:zàijiā"),
+        correctAnswer = "外面,雨,越下越大,我们,干脆,在家,做饭,吧",
+        audioToSpeak = "外面雨越下越大我们干脆在家做饭吧。"
+    ),
+    Exercise(
+        id = "u266_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天晚霞异常美丽大家纷纷拍照",
+        targetPinyin = "Jīntiān wǎnxiá yìcháng měilì dàjiā fēnfēn pāizhào",
+        targetTranslation = "Awan senja hari ini luar biasa indah, semua ramai memotret.",
+        dialogueSpeakerText = "外面雨越下越大我们干脆在家做饭吧",
+        dialogueSpeakerPinyin = "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("美丽:měilì", "晚霞:wǎnxiá", "今天:Jīntiān", "异常:yìcháng", "拍照:pāizhào", "大家:dàjiā", "纷纷:fēnfēn"),
+        correctAnswer = "今天,晚霞,异常,美丽,大家,纷纷,拍照",
+        audioToSpeak = "今天晚霞异常美丽大家纷纷拍照。"
+    ),
+    Exercise(
+        id = "u266_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面雨越下越大我们干脆在家做饭吧",
+        targetPinyin = "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba",
+        targetTranslation = "Di luar hujan makin deras, langsung saja kita masak di rumah.",
+        sentenceWithBlank = "____ 雨 越下越大 我们 干脆 在家 做饭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "吧:ba", "越下越大:yuèxiàyuèdà", "雨:yǔ"),
+        correctAnswer = "外面,吧",
+        audioToSpeak = "外面雨越下越大我们干脆在家做饭吧。"
+    ),
+    Exercise(
+        id = "u266_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天晚霞异常美丽大家纷纷拍照",
+        targetPinyin = "Jīntiān wǎnxiá yìcháng měilì dàjiā fēnfēn pāizhào",
+        targetTranslation = "Awan senja hari ini luar biasa indah, semua ramai memotret.",
+        sentenceWithBlank = "____ 晚霞 异常 美丽 大家 纷纷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "拍照:pāizhào", "美丽:měilì", "晚霞:wǎnxiá"),
+        correctAnswer = "今天,拍照",
+        audioToSpeak = "今天晚霞异常美丽大家纷纷拍照。"
+    ),
+    Exercise(
         id = "u266_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

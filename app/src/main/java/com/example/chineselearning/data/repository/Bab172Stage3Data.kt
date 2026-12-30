@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u172_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请递给我。",
+        targetPinyin = "Qǐng dì gěi wǒ.",
+        targetTranslation = "Tolong serahkan kepada saya.",
+        dialogueSpeakerText = "我代替他去。",
+        dialogueSpeakerPinyin = "Wǒ dàitì tā qù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("给:gěi", "请:Qǐng", "我。:wǒ.", "递:dì"),
+        correctAnswer = "请,递,给,我。",
+        audioToSpeak = "请递给我。"
+    ),
+    Exercise(
+        id = "u172_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我代替他去。",
+        targetPinyin = "Wǒ dàitì tā qù.",
+        targetTranslation = "Saya menggantikan dia pergi.",
+        dialogueSpeakerText = "请递给我。",
+        dialogueSpeakerPinyin = "Qǐng dì gěi wǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("代替:dàitì", "去。:qù.", "我:Wǒ", "他:tā"),
+        correctAnswer = "我,代替,他,去。",
+        audioToSpeak = "我代替他去。"
+    ),
+    Exercise(
+        id = "u172_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请递给我。",
+        targetPinyin = "Qǐng dì gěi wǒ.",
+        targetTranslation = "Tolong serahkan kepada saya.",
+        sentenceWithBlank = "____ 递 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "我。:wǒ.", "给:gěi", "递:dì"),
+        correctAnswer = "请,我。",
+        audioToSpeak = "请递给我。"
+    ),
+    Exercise(
+        id = "u172_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我代替他去。",
+        targetPinyin = "Wǒ dàitì tā qù.",
+        targetTranslation = "Saya menggantikan dia pergi.",
+        sentenceWithBlank = "____ 代替 他 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "去。:qù.", "代替:dàitì", "他:tā"),
+        correctAnswer = "我,去。",
+        audioToSpeak = "我代替他去。"
+    ),
+    Exercise(
         id = "u172_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u256_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚上爸爸经常耐心地辅导弟弟做作业",
+        targetPinyin = "Wǎnshang bàba jīngcháng nàixīnde fǔdǎo dìdi zuò zuòyè",
+        targetTranslation = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR.",
+        dialogueSpeakerText = "下周学校举办一场教育创新研讨会",
+        dialogueSpeakerPinyin = "Xiàzhōu xuéxiào jǔbàn yìchǎng jiàoyù chuàngxīn yántǎohuì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("弟弟:dìdi", "做:zuò", "经常:jīngcháng", "辅导:fǔdǎo", "爸爸:bàba", "晚上:Wǎnshang", "作业:zuòyè", "耐心地:nàixīnde"),
+        correctAnswer = "晚上,爸爸,经常,耐心地,辅导,弟弟,做,作业",
+        audioToSpeak = "晚上爸爸经常耐心地辅导弟弟做作业。"
+    ),
+    Exercise(
+        id = "u256_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下周学校举办一场教育创新研讨会",
+        targetPinyin = "Xiàzhōu xuéxiào jǔbàn yìchǎng jiàoyù chuàngxīn yántǎohuì",
+        targetTranslation = "Minggu depan sekolah mengadakan seminar inovasi pendidikan.",
+        dialogueSpeakerText = "晚上爸爸经常耐心地辅导弟弟做作业",
+        dialogueSpeakerPinyin = "Wǎnshang bàba jīngcháng nàixīnde fǔdǎo dìdi zuò zuòyè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学校:xuéxiào", "教育:jiàoyù", "研讨会:yántǎohuì", "一场:yìchǎng", "下周:Xiàzhōu", "创新:chuàngxīn", "举办:jǔbàn"),
+        correctAnswer = "下周,学校,举办,一场,教育,创新,研讨会",
+        audioToSpeak = "下周学校举办一场教育创新研讨会。"
+    ),
+    Exercise(
+        id = "u256_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚上爸爸经常耐心地辅导弟弟做作业",
+        targetPinyin = "Wǎnshang bàba jīngcháng nàixīnde fǔdǎo dìdi zuò zuòyè",
+        targetTranslation = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR.",
+        sentenceWithBlank = "____ 爸爸 经常 耐心地 辅导 弟弟 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚上:Wǎnshang", "作业:zuòyè", "弟弟:dìdi", "做:zuò"),
+        correctAnswer = "晚上,作业",
+        audioToSpeak = "晚上爸爸经常耐心地辅导弟弟做作业。"
+    ),
+    Exercise(
+        id = "u256_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下周学校举办一场教育创新研讨会",
+        targetPinyin = "Xiàzhōu xuéxiào jǔbàn yìchǎng jiàoyù chuàngxīn yántǎohuì",
+        targetTranslation = "Minggu depan sekolah mengadakan seminar inovasi pendidikan.",
+        sentenceWithBlank = "____ 学校 举办 一场 教育 创新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下周:Xiàzhōu", "研讨会:yántǎohuì", "学校:xuéxiào", "教育:jiàoyù"),
+        correctAnswer = "下周,研讨会",
+        audioToSpeak = "下周学校举办一场教育创新研讨会。"
+    ),
+    Exercise(
         id = "u256_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

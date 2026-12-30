@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u92_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥周末去打工。",
+        targetPinyin = "Gēge zhōumò qù dǎgōng.",
+        targetTranslation = "Kakak laki-laki pergi bekerja paruh waktu di akhir pekan.",
+        dialogueSpeakerText = "爸爸每天都很辛苦。",
+        dialogueSpeakerPinyin = "Bàba měitiān dōu hěn xīnkǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("哥哥:Gēge", "打工。:dǎgōng.", "去:qù", "周末:zhōumò"),
+        correctAnswer = "哥哥,周末,去,打工。",
+        audioToSpeak = "哥哥周末去打工。"
+    ),
+    Exercise(
+        id = "u92_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸每天都很辛苦。",
+        targetPinyin = "Bàba měitiān dōu hěn xīnkǔ.",
+        targetTranslation = "Ayah setiap hari bekerja sangat keras.",
+        dialogueSpeakerText = "哥哥周末去打工。",
+        dialogueSpeakerPinyin = "Gēge zhōumò qù dǎgōng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爸爸:Bàba", "每天:měitiān", "辛苦。:xīnkǔ.", "很:hěn", "都:dōu"),
+        correctAnswer = "爸爸,每天,都,很,辛苦。",
+        audioToSpeak = "爸爸每天都很辛苦。"
+    ),
+    Exercise(
+        id = "u92_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥周末去打工。",
+        targetPinyin = "Gēge zhōumò qù dǎgōng.",
+        targetTranslation = "Kakak laki-laki pergi bekerja paruh waktu di akhir pekan.",
+        sentenceWithBlank = "____ 周末 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "打工。:dǎgōng.", "去:qù", "周末:zhōumò"),
+        correctAnswer = "哥哥,打工。",
+        audioToSpeak = "哥哥周末去打工。"
+    ),
+    Exercise(
+        id = "u92_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸每天都很辛苦。",
+        targetPinyin = "Bàba měitiān dōu hěn xīnkǔ.",
+        targetTranslation = "Ayah setiap hari bekerja sangat keras.",
+        sentenceWithBlank = "____ 每天 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "辛苦。:xīnkǔ.", "每天:měitiān", "很:hěn"),
+        correctAnswer = "爸爸,辛苦。",
+        audioToSpeak = "爸爸每天都很辛苦。"
+    ),
+    Exercise(
         id = "u92_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u233_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上摆了五样家常菜",
+        targetPinyin = "Zhuōzishàng bǎi le wǔ yàng jiāchángcài",
+        targetTranslation = "Di atas meja tersaji lima macam masakan rumahan.",
+        dialogueSpeakerText = "弟弟从小就喜欢练习各种乐器",
+        dialogueSpeakerPinyin = "Dìdi cóngxiǎo jiù xǐhuan liànxí gèzhǒng yuèqì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("五:wǔ", "了:le", "桌子上:Zhuōzishàng", "家常菜:jiāchángcài", "样:yàng", "摆:bǎi"),
+        correctAnswer = "桌子上,摆,了,五,样,家常菜",
+        audioToSpeak = "桌子上摆了五样家常菜。"
+    ),
+    Exercise(
+        id = "u233_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟从小就喜欢练习各种乐器",
+        targetPinyin = "Dìdi cóngxiǎo jiù xǐhuan liànxí gèzhǒng yuèqì",
+        targetTranslation = "Adik laki-laki sejak kecil suka berlatih berbagai alat musik.",
+        dialogueSpeakerText = "桌子上摆了五样家常菜",
+        dialogueSpeakerPinyin = "Zhuōzishàng bǎi le wǔ yàng jiāchángcài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("从小:cóngxiǎo", "练习:liànxí", "弟弟:Dìdi", "各种:gèzhǒng", "喜欢:xǐhuan", "乐器:yuèqì", "就:jiù"),
+        correctAnswer = "弟弟,从小,就,喜欢,练习,各种,乐器",
+        audioToSpeak = "弟弟从小就喜欢练习各种乐器。"
+    ),
+    Exercise(
+        id = "u233_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上摆了五样家常菜",
+        targetPinyin = "Zhuōzishàng bǎi le wǔ yàng jiāchángcài",
+        targetTranslation = "Di atas meja tersaji lima macam masakan rumahan.",
+        sentenceWithBlank = "____ 摆 了 五 样 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子上:Zhuōzishàng", "家常菜:jiāchángcài", "五:wǔ", "了:le"),
+        correctAnswer = "桌子上,家常菜",
+        audioToSpeak = "桌子上摆了五样家常菜。"
+    ),
+    Exercise(
+        id = "u233_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟从小就喜欢练习各种乐器",
+        targetPinyin = "Dìdi cóngxiǎo jiù xǐhuan liànxí gèzhǒng yuèqì",
+        targetTranslation = "Adik laki-laki sejak kecil suka berlatih berbagai alat musik.",
+        sentenceWithBlank = "____ 从小 就 喜欢 练习 各种 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "乐器:yuèqì", "从小:cóngxiǎo", "练习:liànxí"),
+        correctAnswer = "弟弟,乐器",
+        audioToSpeak = "弟弟从小就喜欢练习各种乐器。"
+    ),
+    Exercise(
         id = "u233_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

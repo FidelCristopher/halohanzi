@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u74_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个质量很好。",
+        targetPinyin = "Zhège zhìliàng hěn hǎo.",
+        targetTranslation = "Kualitas ini sangat bagus.",
+        dialogueSpeakerText = "我保证按时完成。",
+        dialogueSpeakerPinyin = "Wǒ bǎozhèng ànshí wánchéng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("质量:zhìliàng", "好。:hǎo.", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,质量,很,好。",
+        audioToSpeak = "这个质量很好。"
+    ),
+    Exercise(
+        id = "u74_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我保证按时完成。",
+        targetPinyin = "Wǒ bǎozhèng ànshí wánchéng.",
+        targetTranslation = "Saya menjamin selesai tepat waktu.",
+        dialogueSpeakerText = "这个质量很好。",
+        dialogueSpeakerPinyin = "Zhège zhìliàng hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("保证:bǎozhèng", "我:Wǒ", "完成。:wánchéng.", "按时:ànshí"),
+        correctAnswer = "我,保证,按时,完成。",
+        audioToSpeak = "我保证按时完成。"
+    ),
+    Exercise(
+        id = "u74_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个质量很好。",
+        targetPinyin = "Zhège zhìliàng hěn hǎo.",
+        targetTranslation = "Kualitas ini sangat bagus.",
+        sentenceWithBlank = "____ 质量 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好。:hǎo.", "质量:zhìliàng", "很:hěn"),
+        correctAnswer = "这个,好。",
+        audioToSpeak = "这个质量很好。"
+    ),
+    Exercise(
+        id = "u74_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我保证按时完成。",
+        targetPinyin = "Wǒ bǎozhèng ànshí wánchéng.",
+        targetTranslation = "Saya menjamin selesai tepat waktu.",
+        sentenceWithBlank = "____ 保证 按时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "完成。:wánchéng.", "保证:bǎozhèng", "按时:ànshí"),
+        correctAnswer = "我,完成。",
+        audioToSpeak = "我保证按时完成。"
+    ),
+    Exercise(
         id = "u74_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u145_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有灰。",
+        targetPinyin = "Zhuōzi shàng yǒu huī.",
+        targetTranslation = "Di atas meja ada debu.",
+        dialogueSpeakerText = "你今天脸色不好。",
+        dialogueSpeakerPinyin = "Nǐ jīntiān liǎnsè bù hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("桌子:Zhuōzi", "有:yǒu", "灰。:huī.", "上:shàng"),
+        correctAnswer = "桌子,上,有,灰。",
+        audioToSpeak = "桌子上有灰。"
+    ),
+    Exercise(
+        id = "u145_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你今天脸色不好。",
+        targetPinyin = "Nǐ jīntiān liǎnsè bù hǎo.",
+        targetTranslation = "Rona wajahmu hari ini kurang baik.",
+        dialogueSpeakerText = "桌子上有灰。",
+        dialogueSpeakerPinyin = "Zhuōzi shàng yǒu huī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好。:hǎo.", "今天:jīntiān", "不:bù", "脸色:liǎnsè", "你:Nǐ"),
+        correctAnswer = "你,今天,脸色,不,好。",
+        audioToSpeak = "你今天脸色不好。"
+    ),
+    Exercise(
+        id = "u145_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有灰。",
+        targetPinyin = "Zhuōzi shàng yǒu huī.",
+        targetTranslation = "Di atas meja ada debu.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "灰。:huī.", "有:yǒu", "上:shàng"),
+        correctAnswer = "桌子,灰。",
+        audioToSpeak = "桌子上有灰。"
+    ),
+    Exercise(
+        id = "u145_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你今天脸色不好。",
+        targetPinyin = "Nǐ jīntiān liǎnsè bù hǎo.",
+        targetTranslation = "Rona wajahmu hari ini kurang baik.",
+        sentenceWithBlank = "____ 今天 脸色 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "好。:hǎo.", "今天:jīntiān", "不:bù"),
+        correctAnswer = "你,好。",
+        audioToSpeak = "你今天脸色不好。"
+    ),
+    Exercise(
         id = "u145_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u115_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快阻止他！",
+        targetPinyin = "Kuài zǔzhǐ tā!",
+        targetTranslation = "Cepat hentikan dia!",
+        dialogueSpeakerText = "流血已经止住了。",
+        dialogueSpeakerPinyin = "Liúxuè yǐjīng zhǐzhù le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("阻止:zǔzhǐ", "他！:tā!", "快:Kuài"),
+        correctAnswer = "快,阻止,他！",
+        audioToSpeak = "快阻止他！"
+    ),
+    Exercise(
+        id = "u115_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "流血已经止住了。",
+        targetPinyin = "Liúxuè yǐjīng zhǐzhù le.",
+        targetTranslation = "Pendarahannya sudah berhenti.",
+        dialogueSpeakerText = "快阻止他！",
+        dialogueSpeakerPinyin = "Kuài zǔzhǐ tā!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("流血:Liúxuè", "止住:zhǐzhù", "已经:yǐjīng", "了。:le."),
+        correctAnswer = "流血,已经,止住,了。",
+        audioToSpeak = "流血已经止住了。"
+    ),
+    Exercise(
+        id = "u115_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快阻止他！",
+        targetPinyin = "Kuài zǔzhǐ tā!",
+        targetTranslation = "Cepat hentikan dia!",
+        sentenceWithBlank = "____ 阻止 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "他！:tā!", "阻止:zǔzhǐ", "流血:Liúxuè"),
+        correctAnswer = "快,他！",
+        audioToSpeak = "快阻止他！"
+    ),
+    Exercise(
+        id = "u115_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "流血已经止住了。",
+        targetPinyin = "Liúxuè yǐjīng zhǐzhù le.",
+        targetTranslation = "Pendarahannya sudah berhenti.",
+        sentenceWithBlank = "____ 已经 止住 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("流血:Liúxuè", "了。:le.", "止住:zhǐzhù", "已经:yǐjīng"),
+        correctAnswer = "流血,了。",
+        audioToSpeak = "流血已经止住了。"
+    ),
+    Exercise(
         id = "u115_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

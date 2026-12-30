@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u122_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里消费很方便。",
+        targetPinyin = "Zhèlǐ xiāofèi hěn fāngbiàn.",
+        targetTranslation = "Berbelanja di sini sangat praktis.",
+        dialogueSpeakerText = "消费者喜欢好产品。",
+        dialogueSpeakerPinyin = "Xiāofèizhě xǐhuan hǎo chǎnpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("方便。:fāngbiàn.", "很:hěn", "消费:xiāofèi", "这里:Zhèlǐ"),
+        correctAnswer = "这里,消费,很,方便。",
+        audioToSpeak = "这里消费很方便。"
+    ),
+    Exercise(
+        id = "u122_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "消费者喜欢好产品。",
+        targetPinyin = "Xiāofèizhě xǐhuan hǎo chǎnpǐn.",
+        targetTranslation = "Konsumen menyukai produk yang bagus.",
+        dialogueSpeakerText = "这里消费很方便。",
+        dialogueSpeakerPinyin = "Zhèlǐ xiāofèi hěn fāngbiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "好:hǎo", "消费者:Xiāofèizhě", "产品。:chǎnpǐn."),
+        correctAnswer = "消费者,喜欢,好,产品。",
+        audioToSpeak = "消费者喜欢好产品。"
+    ),
+    Exercise(
+        id = "u122_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里消费很方便。",
+        targetPinyin = "Zhèlǐ xiāofèi hěn fāngbiàn.",
+        targetTranslation = "Berbelanja di sini sangat praktis.",
+        sentenceWithBlank = "____ 消费 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "方便。:fāngbiàn.", "很:hěn", "消费:xiāofèi"),
+        correctAnswer = "这里,方便。",
+        audioToSpeak = "这里消费很方便。"
+    ),
+    Exercise(
+        id = "u122_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "消费者喜欢好产品。",
+        targetPinyin = "Xiāofèizhě xǐhuan hǎo chǎnpǐn.",
+        targetTranslation = "Konsumen menyukai produk yang bagus.",
+        sentenceWithBlank = "____ 喜欢 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("消费者:Xiāofèizhě", "产品。:chǎnpǐn.", "喜欢:xǐhuan", "好:hǎo"),
+        correctAnswer = "消费者,产品。",
+        audioToSpeak = "消费者喜欢好产品。"
+    ),
+    Exercise(
         id = "u122_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

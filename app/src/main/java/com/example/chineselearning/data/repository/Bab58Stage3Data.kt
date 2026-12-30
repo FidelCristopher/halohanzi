@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u58_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很羡慕你。",
+        targetPinyin = "Wǒ hěn xiànmù nǐ.",
+        targetTranslation = "Saya sangat mengagumimu.",
+        dialogueSpeakerText = "不要太骄傲。",
+        dialogueSpeakerPinyin = "Búyào tài jiāo'ào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "你。:nǐ.", "我:Wǒ", "羡慕:xiànmù"),
+        correctAnswer = "我,很,羡慕,你。",
+        audioToSpeak = "我很羡慕你。"
+    ),
+    Exercise(
+        id = "u58_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要太骄傲。",
+        targetPinyin = "Búyào tài jiāo'ào.",
+        targetTranslation = "Jangan terlalu sombong.",
+        dialogueSpeakerText = "我很羡慕你。",
+        dialogueSpeakerPinyin = "Wǒ hěn xiànmù nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要:Búyào", "太:tài", "骄傲。:jiāo'ào."),
+        correctAnswer = "不要,太,骄傲。",
+        audioToSpeak = "不要太骄傲。"
+    ),
+    Exercise(
+        id = "u58_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很羡慕你。",
+        targetPinyin = "Wǒ hěn xiànmù nǐ.",
+        targetTranslation = "Saya sangat mengagumimu.",
+        sentenceWithBlank = "____ 很 羡慕 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "很:hěn", "羡慕:xiànmù"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我很羡慕你。"
+    ),
+    Exercise(
+        id = "u58_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要太骄傲。",
+        targetPinyin = "Búyào tài jiāo'ào.",
+        targetTranslation = "Jangan terlalu sombong.",
+        sentenceWithBlank = "____ 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "骄傲。:jiāo'ào.", "太:tài", "很:hěn"),
+        correctAnswer = "不要,骄傲。",
+        audioToSpeak = "不要太骄傲。"
+    ),
+    Exercise(
         id = "u58_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

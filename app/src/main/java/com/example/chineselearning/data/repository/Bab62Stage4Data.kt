@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab62Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u62_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请出示学生证。",
+        targetPinyin = "Qǐng chūshì xuésheng zhèng.",
+        targetTranslation = "Tolong tunjukkan kartu pelajar.",
+        dialogueSpeakerText = "事实证明他对了。",
+        dialogueSpeakerPinyin = "Shìshí zhèngmíng tā duì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "出示:chūshì", "学生:xuésheng", "证。:zhèng."),
+        correctAnswer = "请,出示,学生,证。",
+        audioToSpeak = "请出示学生证。"
+    ),
+    Exercise(
+        id = "u62_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "事实证明他对了。",
+        targetPinyin = "Shìshí zhèngmíng tā duì le.",
+        targetTranslation = "Fakta membuktikan dia benar.",
+        dialogueSpeakerText = "请出示学生证。",
+        dialogueSpeakerPinyin = "Qǐng chūshì xuésheng zhèng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("证明:zhèngmíng", "对:duì", "事实:Shìshí", "他:tā", "了。:le."),
+        correctAnswer = "事实,证明,他,对,了。",
+        audioToSpeak = "事实证明他对了。"
+    ),
+    Exercise(
+        id = "u62_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请出示学生证。",
+        targetPinyin = "Qǐng chūshì xuésheng zhèng.",
+        targetTranslation = "Tolong tunjukkan kartu pelajar.",
+        sentenceWithBlank = "____ 出示 学生 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "证。:zhèng.", "出示:chūshì", "学生:xuésheng"),
+        correctAnswer = "请,证。",
+        audioToSpeak = "请出示学生证。"
+    ),
+    Exercise(
+        id = "u62_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "事实证明他对了。",
+        targetPinyin = "Shìshí zhèngmíng tā duì le.",
+        targetTranslation = "Fakta membuktikan dia benar.",
+        sentenceWithBlank = "____ 证明 他 对 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("事实:Shìshí", "了。:le.", "证明:zhèngmíng", "对:duì"),
+        correctAnswer = "事实,了。",
+        audioToSpeak = "事实证明他对了。"
+    ),
+    Exercise(
         id = "u62_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

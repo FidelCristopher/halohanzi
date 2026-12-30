@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u88_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "少吃一点零食。",
+        targetPinyin = "Shǎo chī yìdiǎn língshí.",
+        targetTranslation = "Kurangi makan camilan sedikit.",
+        dialogueSpeakerText = "这碗汤很热。",
+        dialogueSpeakerPinyin = "Zhè wǎn tāng hěn rè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("零食。:língshí.", "吃:chī", "少:Shǎo", "一点:yìdiǎn"),
+        correctAnswer = "少,吃,一点,零食。",
+        audioToSpeak = "少吃一点零食。"
+    ),
+    Exercise(
+        id = "u88_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这碗汤很热。",
+        targetPinyin = "Zhè wǎn tāng hěn rè.",
+        targetTranslation = "Semangkuk sup ini sangat panas.",
+        dialogueSpeakerText = "少吃一点零食。",
+        dialogueSpeakerPinyin = "Shǎo chī yìdiǎn língshí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "汤:tāng", "这:Zhè", "碗:wǎn", "热。:rè."),
+        correctAnswer = "这,碗,汤,很,热。",
+        audioToSpeak = "这碗汤很热。"
+    ),
+    Exercise(
+        id = "u88_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "少吃一点零食。",
+        targetPinyin = "Shǎo chī yìdiǎn língshí.",
+        targetTranslation = "Kurangi makan camilan sedikit.",
+        sentenceWithBlank = "____ 吃 一点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("少:Shǎo", "零食。:língshí.", "吃:chī", "一点:yìdiǎn"),
+        correctAnswer = "少,零食。",
+        audioToSpeak = "少吃一点零食。"
+    ),
+    Exercise(
+        id = "u88_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这碗汤很热。",
+        targetPinyin = "Zhè wǎn tāng hěn rè.",
+        targetTranslation = "Semangkuk sup ini sangat panas.",
+        sentenceWithBlank = "____ 碗 汤 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "热。:rè.", "很:hěn", "汤:tāng"),
+        correctAnswer = "这,热。",
+        audioToSpeak = "这碗汤很热。"
+    ),
+    Exercise(
         id = "u88_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u69_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去办理签证。",
+        targetPinyin = "Wǒ qù bànlǐ qiānzhèng.",
+        targetTranslation = "Saya pergi mengurus visa.",
+        dialogueSpeakerText = "她办事很认真。",
+        dialogueSpeakerPinyin = "Tā bànshì hěn rènzhēn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("签证。:qiānzhèng.", "去:qù", "办理:bànlǐ", "我:Wǒ"),
+        correctAnswer = "我,去,办理,签证。",
+        audioToSpeak = "我去办理签证。"
+    ),
+    Exercise(
+        id = "u69_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她办事很认真。",
+        targetPinyin = "Tā bànshì hěn rènzhēn.",
+        targetTranslation = "Dia mengurus pekerjaan dengan sangat serius.",
+        dialogueSpeakerText = "我去办理签证。",
+        dialogueSpeakerPinyin = "Wǒ qù bànlǐ qiānzhèng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("认真。:rènzhēn.", "她:Tā", "很:hěn", "办事:bànshì"),
+        correctAnswer = "她,办事,很,认真。",
+        audioToSpeak = "她办事很认真。"
+    ),
+    Exercise(
+        id = "u69_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去办理签证。",
+        targetPinyin = "Wǒ qù bànlǐ qiānzhèng.",
+        targetTranslation = "Saya pergi mengurus visa.",
+        sentenceWithBlank = "____ 去 办理 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "签证。:qiānzhèng.", "去:qù", "办理:bànlǐ"),
+        correctAnswer = "我,签证。",
+        audioToSpeak = "我去办理签证。"
+    ),
+    Exercise(
+        id = "u69_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她办事很认真。",
+        targetPinyin = "Tā bànshì hěn rènzhēn.",
+        targetTranslation = "Dia mengurus pekerjaan dengan sangat serius.",
+        sentenceWithBlank = "____ 办事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "认真。:rènzhēn.", "很:hěn", "办事:bànshì"),
+        correctAnswer = "她,认真。",
+        audioToSpeak = "她办事很认真。"
+    ),
+    Exercise(
         id = "u69_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

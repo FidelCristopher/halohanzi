@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab199Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u199_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们应该理性地看待失败",
+        targetPinyin = "Wǒmen yīnggāi lǐxìng de kàndài shībài",
+        targetTranslation = "Kita harus menyikapi kegagalan secara rasional.",
+        dialogueSpeakerText = "真正的强者不断超越自己",
+        dialogueSpeakerPinyin = "Zhēnzhèng de qiángzhě búduàn chāoyuè zìjǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地:de", "失败:shībài", "理性:lǐxìng", "看待:kàndài", "应该:yīnggāi", "我们:Wǒmen"),
+        correctAnswer = "我们,应该,理性,地,看待,失败",
+        audioToSpeak = "我们应该理性地看待失败"
+    ),
+    Exercise(
+        id = "u199_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真正的强者不断超越自己",
+        targetPinyin = "Zhēnzhèng de qiángzhě búduàn chāoyuè zìjǐ",
+        targetTranslation = "Orang kuat sejati terus melampaui dirinya sendiri.",
+        dialogueSpeakerText = "我们应该理性地看待失败",
+        dialogueSpeakerPinyin = "Wǒmen yīnggāi lǐxìng de kàndài shībài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("超越:chāoyuè", "的:de", "强者:qiángzhě", "真正:Zhēnzhèng", "自己:zìjǐ", "不断:búduàn"),
+        correctAnswer = "真正,的,强者,不断,超越,自己",
+        audioToSpeak = "真正的强者不断超越自己"
+    ),
+    Exercise(
+        id = "u199_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们应该理性地看待失败",
+        targetPinyin = "Wǒmen yīnggāi lǐxìng de kàndài shībài",
+        targetTranslation = "Kita harus menyikapi kegagalan secara rasional.",
+        sentenceWithBlank = "____ 应该 理性 地 看待 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "失败:shībài", "地:de", "理性:lǐxìng"),
+        correctAnswer = "我们,失败",
+        audioToSpeak = "我们应该理性地看待失败"
+    ),
+    Exercise(
+        id = "u199_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真正的强者不断超越自己",
+        targetPinyin = "Zhēnzhèng de qiángzhě búduàn chāoyuè zìjǐ",
+        targetTranslation = "Orang kuat sejati terus melampaui dirinya sendiri.",
+        sentenceWithBlank = "____ 的 强者 不断 超越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真正:Zhēnzhèng", "自己:zìjǐ", "超越:chāoyuè", "的:de"),
+        correctAnswer = "真正,自己",
+        audioToSpeak = "真正的强者不断超越自己"
+    ),
+    Exercise(
         id = "u199_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

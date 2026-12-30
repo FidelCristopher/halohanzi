@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u107_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢看纪录片。",
+        targetPinyin = "Wǒ xǐhuan kàn jìlùpiàn.",
+        targetTranslation = "Aku suka menonton film dokumenter.",
+        dialogueSpeakerText = "这座城市很繁荣。",
+        dialogueSpeakerPinyin = "Zhè zuò chéngshì hěn fánróng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看:kàn", "纪录片。:jìlùpiàn.", "喜欢:xǐhuan", "我:Wǒ"),
+        correctAnswer = "我,喜欢,看,纪录片。",
+        audioToSpeak = "我喜欢看纪录片。"
+    ),
+    Exercise(
+        id = "u107_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市很繁荣。",
+        targetPinyin = "Zhè zuò chéngshì hěn fánróng.",
+        targetTranslation = "Kota ini sangat makmur.",
+        dialogueSpeakerText = "我喜欢看纪录片。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan kàn jìlùpiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("繁荣。:fánróng.", "很:hěn", "城市:chéngshì", "这:Zhè", "座:zuò"),
+        correctAnswer = "这,座,城市,很,繁荣。",
+        audioToSpeak = "这座城市很繁荣。"
+    ),
+    Exercise(
+        id = "u107_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢看纪录片。",
+        targetPinyin = "Wǒ xǐhuan kàn jìlùpiàn.",
+        targetTranslation = "Aku suka menonton film dokumenter.",
+        sentenceWithBlank = "____ 喜欢 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "纪录片。:jìlùpiàn.", "看:kàn", "喜欢:xǐhuan"),
+        correctAnswer = "我,纪录片。",
+        audioToSpeak = "我喜欢看纪录片。"
+    ),
+    Exercise(
+        id = "u107_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市很繁荣。",
+        targetPinyin = "Zhè zuò chéngshì hěn fánróng.",
+        targetTranslation = "Kota ini sangat makmur.",
+        sentenceWithBlank = "____ 座 城市 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "繁荣。:fánróng.", "很:hěn", "城市:chéngshì"),
+        correctAnswer = "这,繁荣。",
+        audioToSpeak = "这座城市很繁荣。"
+    ),
+    Exercise(
         id = "u107_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

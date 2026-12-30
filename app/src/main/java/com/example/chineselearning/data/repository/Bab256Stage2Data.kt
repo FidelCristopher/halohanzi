@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u256_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本教材非常适合初等水平的学习者",
+        targetPinyin = "Zhèběn jiàocái fēicháng shìhé chūděng shuǐpíng de xuéxízhě",
+        targetTranslation = "Buku ajar ini sangat cocok bagi pembelajar tingkat dasar.",
+        dialogueSpeakerText = "大一学生每天都要上高等数学课",
+        dialogueSpeakerPinyin = "Dàyī xuésheng měitiān dōu yào shàng gāoděng shùxuékè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这本:Zhèběn", "学习者:xuéxízhě", "水平:shuǐpíng", "初等:chūděng", "教材:jiàocái", "的:de", "适合:shìhé", "非常:fēicháng"),
+        correctAnswer = "这本,教材,非常,适合,初等,水平,的,学习者",
+        audioToSpeak = "这本教材非常适合初等水平的学习者。"
+    ),
+    Exercise(
+        id = "u256_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大一学生每天都要上高等数学课",
+        targetPinyin = "Dàyī xuésheng měitiān dōu yào shàng gāoděng shùxuékè",
+        targetTranslation = "Mahasiswa tahun pertama harus mengikuti kelas matematika tingkat lanjut.",
+        dialogueSpeakerText = "这本教材非常适合初等水平的学习者",
+        dialogueSpeakerPinyin = "Zhèběn jiàocái fēicháng shìhé chūděng shuǐpíng de xuéxízhě",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大一:Dàyī", "都:dōu", "要:yào", "上:shàng", "学生:xuésheng", "每天:měitiān", "高等:gāoděng", "数学课:shùxuékè"),
+        correctAnswer = "大一,学生,每天,都,要,上,高等,数学课",
+        audioToSpeak = "大一学生每天都要上高等数学课。"
+    ),
+    Exercise(
+        id = "u256_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本教材非常适合初等水平的学习者",
+        targetPinyin = "Zhèběn jiàocái fēicháng shìhé chūděng shuǐpíng de xuéxízhě",
+        targetTranslation = "Buku ajar ini sangat cocok bagi pembelajar tingkat dasar.",
+        sentenceWithBlank = "____ 教材 非常 适合 初等 水平 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "学习者:xuéxízhě", "水平:shuǐpíng", "初等:chūděng"),
+        correctAnswer = "这本,学习者",
+        audioToSpeak = "这本教材非常适合初等水平的学习者。"
+    ),
+    Exercise(
+        id = "u256_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大一学生每天都要上高等数学课",
+        targetPinyin = "Dàyī xuésheng měitiān dōu yào shàng gāoděng shùxuékè",
+        targetTranslation = "Mahasiswa tahun pertama harus mengikuti kelas matematika tingkat lanjut.",
+        sentenceWithBlank = "____ 学生 每天 都 要 上 高等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大一:Dàyī", "数学课:shùxuékè", "都:dōu", "要:yào"),
+        correctAnswer = "大一,数学课",
+        audioToSpeak = "大一学生每天都要上高等数学课。"
+    ),
+    Exercise(
         id = "u256_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

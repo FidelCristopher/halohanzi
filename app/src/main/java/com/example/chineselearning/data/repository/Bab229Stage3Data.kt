@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u229_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议资料已经放在邮件的附件里了",
+        targetPinyin = "Huìyì zīliào yǐjīng fàngzài yóujiàn de fùjiàn lǐ le",
+        targetTranslation = "Materi rapat sudah dilampirkan di dalam lampiran email.",
+        dialogueSpeakerText = "看外语电影时打开双语字幕很有帮助",
+        dialogueSpeakerPinyin = "Kàn wàiyǔ diànyǐng shí dǎkāi shuāngyǔ zìmù hěn yǒu bāngzhù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "资料:zīliào", "附件:fùjiàn", "的:de", "放在:fàngzài", "会议:Huìyì", "里:lǐ", "邮件:yóujiàn", "已经:yǐjīng"),
+        correctAnswer = "会议,资料,已经,放在,邮件,的,附件,里,了",
+        audioToSpeak = "会议资料已经放在邮件的附件里了"
+    ),
+    Exercise(
+        id = "u229_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看外语电影时打开双语字幕很有帮助",
+        targetPinyin = "Kàn wàiyǔ diànyǐng shí dǎkāi shuāngyǔ zìmù hěn yǒu bāngzhù",
+        targetTranslation = "Menonton film asing sambil menyalakan subtitle dwibahasa sangat membantu.",
+        dialogueSpeakerText = "会议资料已经放在邮件的附件里了",
+        dialogueSpeakerPinyin = "Huìyì zīliào yǐjīng fàngzài yóujiàn de fùjiàn lǐ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("双语:shuāngyǔ", "看:Kàn", "帮助:bāngzhù", "有:yǒu", "字幕:zìmù", "时:shí", "很:hěn", "外语:wàiyǔ", "电影:diànyǐng", "打开:dǎkāi"),
+        correctAnswer = "看,外语,电影,时,打开,双语,字幕,很,有,帮助",
+        audioToSpeak = "看外语电影时打开双语字幕很有帮助"
+    ),
+    Exercise(
+        id = "u229_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议资料已经放在邮件的附件里了",
+        targetPinyin = "Huìyì zīliào yǐjīng fàngzài yóujiàn de fùjiàn lǐ le",
+        targetTranslation = "Materi rapat sudah dilampirkan di dalam lampiran email.",
+        sentenceWithBlank = "____ 资料 已经 放在 邮件 的 附件 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "了:le", "资料:zīliào", "附件:fùjiàn"),
+        correctAnswer = "会议,了",
+        audioToSpeak = "会议资料已经放在邮件的附件里了"
+    ),
+    Exercise(
+        id = "u229_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看外语电影时打开双语字幕很有帮助",
+        targetPinyin = "Kàn wàiyǔ diànyǐng shí dǎkāi shuāngyǔ zìmù hěn yǒu bāngzhù",
+        targetTranslation = "Menonton film asing sambil menyalakan subtitle dwibahasa sangat membantu.",
+        sentenceWithBlank = "____ 外语 电影 时 打开 双语 字幕 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看:Kàn", "帮助:bāngzhù", "双语:shuāngyǔ", "有:yǒu"),
+        correctAnswer = "看,帮助",
+        audioToSpeak = "看外语电影时打开双语字幕很有帮助"
+    ),
+    Exercise(
         id = "u229_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

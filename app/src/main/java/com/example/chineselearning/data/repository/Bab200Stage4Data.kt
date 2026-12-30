@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u200_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她性格开朗总是很会活跃气氛",
+        targetPinyin = "Tā xìnggé kāilǎng zǒngshì hěn huì huóyuè qìfēn",
+        targetTranslation = "Sifatnya ceria dan selalu pandai menghidupkan suasana.",
+        dialogueSpeakerText = "导航软件可以实时显示路况",
+        dialogueSpeakerPinyin = "Dǎoháng ruǎnjiàn kěyǐ shíshí xiǎnshì lùkuàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("活跃:huóyuè", "总是:zǒngshì", "气氛:qìfēn", "会:huì", "开朗:kāilǎng", "性格:xìnggé", "很:hěn", "她:Tā"),
+        correctAnswer = "她,性格,开朗,总是,很,会,活跃,气氛",
+        audioToSpeak = "她性格开朗总是很会活跃气氛"
+    ),
+    Exercise(
+        id = "u200_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "导航软件可以实时显示路况",
+        targetPinyin = "Dǎoháng ruǎnjiàn kěyǐ shíshí xiǎnshì lùkuàng",
+        targetTranslation = "Aplikasi navigasi bisa menampilkan kondisi jalan secara real-time.",
+        dialogueSpeakerText = "她性格开朗总是很会活跃气氛",
+        dialogueSpeakerPinyin = "Tā xìnggé kāilǎng zǒngshì hěn huì huóyuè qìfēn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("实时:shíshí", "软件:ruǎnjiàn", "显示:xiǎnshì", "路况:lùkuàng", "导航:Dǎoháng", "可以:kěyǐ"),
+        correctAnswer = "导航,软件,可以,实时,显示,路况",
+        audioToSpeak = "导航软件可以实时显示路况"
+    ),
+    Exercise(
+        id = "u200_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她性格开朗总是很会活跃气氛",
+        targetPinyin = "Tā xìnggé kāilǎng zǒngshì hěn huì huóyuè qìfēn",
+        targetTranslation = "Sifatnya ceria dan selalu pandai menghidupkan suasana.",
+        sentenceWithBlank = "____ 性格 开朗 总是 很 会 活跃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "气氛:qìfēn", "活跃:huóyuè", "总是:zǒngshì"),
+        correctAnswer = "她,气氛",
+        audioToSpeak = "她性格开朗总是很会活跃气氛"
+    ),
+    Exercise(
+        id = "u200_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "导航软件可以实时显示路况",
+        targetPinyin = "Dǎoháng ruǎnjiàn kěyǐ shíshí xiǎnshì lùkuàng",
+        targetTranslation = "Aplikasi navigasi bisa menampilkan kondisi jalan secara real-time.",
+        sentenceWithBlank = "____ 软件 可以 实时 显示 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("导航:Dǎoháng", "路况:lùkuàng", "实时:shíshí", "软件:ruǎnjiàn"),
+        correctAnswer = "导航,路况",
+        audioToSpeak = "导航软件可以实时显示路况"
+    ),
+    Exercise(
         id = "u200_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u253_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中午写字楼附近有很多白领买咖啡",
+        targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
+        targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+        dialogueSpeakerText = "酒店的浴室干净宽敞热水很充足",
+        dialogueSpeakerPinyin = "Jiǔdiàn de yùshì gānjìng kuānchang rèshuǐ hěn chōngzú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("附近:fùjìn", "咖啡:kāfēi", "有:yǒu", "白领:báilǐng", "很多:hěnduō", "买:mǎi", "写字楼:xiězìlóu", "中午:Zhōngwǔ"),
+        correctAnswer = "中午,写字楼,附近,有,很多,白领,买,咖啡",
+        audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "酒店的浴室干净宽敞热水很充足",
+        targetPinyin = "Jiǔdiàn de yùshì gānjìng kuānchang rèshuǐ hěn chōngzú",
+        targetTranslation = "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
+        dialogueSpeakerText = "中午写字楼附近有很多白领买咖啡",
+        dialogueSpeakerPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("宽敞:kuānchang", "很:hěn", "的:de", "充足:chōngzú", "浴室:yùshì", "热水:rèshuǐ", "酒店:Jiǔdiàn", "干净:gānjìng"),
+        correctAnswer = "酒店,的,浴室,干净,宽敞,热水,很,充足",
+        audioToSpeak = "酒店的浴室干净宽敞热水很充足。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中午写字楼附近有很多白领买咖啡",
+        targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
+        targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
+        sentenceWithBlank = "____ 写字楼 附近 有 很多 白领 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中午:Zhōngwǔ", "咖啡:kāfēi", "附近:fùjìn", "有:yǒu"),
+        correctAnswer = "中午,咖啡",
+        audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
+    ),
+    Exercise(
+        id = "u253_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "酒店的浴室干净宽敞热水很充足",
+        targetPinyin = "Jiǔdiàn de yùshì gānjìng kuānchang rèshuǐ hěn chōngzú",
+        targetTranslation = "Kamar mandi hotel bersih, luas, dan air panasnya melimpah.",
+        sentenceWithBlank = "____ 的 浴室 干净 宽敞 热水 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("酒店:Jiǔdiàn", "充足:chōngzú", "宽敞:kuānchang", "很:hěn"),
+        correctAnswer = "酒店,充足",
+        audioToSpeak = "酒店的浴室干净宽敞热水很充足。"
+    ),
+    Exercise(
         id = "u253_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

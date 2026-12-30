@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u82_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚安，明天见！",
+        targetPinyin = "Wǎn’ān, míngtiān jiàn!",
+        targetTranslation = "Selamat malam, sampai jumpa besok!",
+        dialogueSpeakerText = "我中午吃了快餐。",
+        dialogueSpeakerPinyin = "Wǒ zhōngwǔ chīle kuàicān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("见！:jiàn!", "晚安，:Wǎn’ān,", "明天:míngtiān"),
+        correctAnswer = "晚安，,明天,见！",
+        audioToSpeak = "晚安，明天见！"
+    ),
+    Exercise(
+        id = "u82_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我中午吃了快餐。",
+        targetPinyin = "Wǒ zhōngwǔ chīle kuàicān.",
+        targetTranslation = "Siang ini saya makan makanan cepat saji.",
+        dialogueSpeakerText = "晚安，明天见！",
+        dialogueSpeakerPinyin = "Wǎn’ān, míngtiān jiàn!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中午:zhōngwǔ", "吃了:chīle", "快餐。:kuàicān.", "我:Wǒ"),
+        correctAnswer = "我,中午,吃了,快餐。",
+        audioToSpeak = "我中午吃了快餐。"
+    ),
+    Exercise(
+        id = "u82_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚安，明天见！",
+        targetPinyin = "Wǎn’ān, míngtiān jiàn!",
+        targetTranslation = "Selamat malam, sampai jumpa besok!",
+        sentenceWithBlank = "____ 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚安，:Wǎn’ān,", "见！:jiàn!", "明天:míngtiān", "中午:zhōngwǔ"),
+        correctAnswer = "晚安，,见！",
+        audioToSpeak = "晚安，明天见！"
+    ),
+    Exercise(
+        id = "u82_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我中午吃了快餐。",
+        targetPinyin = "Wǒ zhōngwǔ chīle kuàicān.",
+        targetTranslation = "Siang ini saya makan makanan cepat saji.",
+        sentenceWithBlank = "____ 中午 吃了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "快餐。:kuàicān.", "中午:zhōngwǔ", "吃了:chīle"),
+        correctAnswer = "我,快餐。",
+        audioToSpeak = "我中午吃了快餐。"
+    ),
+    Exercise(
         id = "u82_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

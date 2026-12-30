@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u54_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "为了健康我开始坚持早睡",
+        targetPinyin = "Wèile jiànkāngwǒ kāishǐ jiānchí zǎoshuì",
+        targetTranslation = "Demi kesehatan saya mulai rutin tidur lebih awal.",
+        dialogueSpeakerText = "请根据实际情况灵活安排",
+        dialogueSpeakerPinyin = "Qǐnggēnjù shíjì qíngkuàng línghuó ānpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开始:kāishǐ", "健康我:jiànkāngwǒ", "为了:Wèile", "坚持:jiānchí", "早睡:zǎoshuì"),
+        correctAnswer = "为了,健康我,开始,坚持,早睡",
+        audioToSpeak = "为了健康我开始坚持早睡。"
+    ),
+    Exercise(
+        id = "u54_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请根据实际情况灵活安排",
+        targetPinyin = "Qǐnggēnjù shíjì qíngkuàng línghuó ānpái",
+        targetTranslation = "Harap atur secara fleksibel berdasarkan situasi nyata.",
+        dialogueSpeakerText = "为了健康我开始坚持早睡",
+        dialogueSpeakerPinyin = "Wèile jiànkāngwǒ kāishǐ jiānchí zǎoshuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("灵活:línghuó", "实际:shíjì", "安排:ānpái", "情况:qíngkuàng", "请根据:Qǐnggēnjù"),
+        correctAnswer = "请根据,实际,情况,灵活,安排",
+        audioToSpeak = "请根据实际情况灵活安排。"
+    ),
+    Exercise(
+        id = "u54_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "为了健康我开始坚持早睡",
+        targetPinyin = "Wèile jiànkāngwǒ kāishǐ jiānchí zǎoshuì",
+        targetTranslation = "Demi kesehatan saya mulai rutin tidur lebih awal.",
+        sentenceWithBlank = "____ 健康我 开始 坚持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("为了:Wèile", "早睡:zǎoshuì", "开始:kāishǐ", "健康我:jiànkāngwǒ"),
+        correctAnswer = "为了,早睡",
+        audioToSpeak = "为了健康我开始坚持早睡。"
+    ),
+    Exercise(
+        id = "u54_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请根据实际情况灵活安排",
+        targetPinyin = "Qǐnggēnjù shíjì qíngkuàng línghuó ānpái",
+        targetTranslation = "Harap atur secara fleksibel berdasarkan situasi nyata.",
+        sentenceWithBlank = "____ 实际 情况 灵活 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请根据:Qǐnggēnjù", "安排:ānpái", "灵活:línghuó", "实际:shíjì"),
+        correctAnswer = "请根据,安排",
+        audioToSpeak = "请根据实际情况灵活安排。"
+    ),
+    Exercise(
         id = "u54_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

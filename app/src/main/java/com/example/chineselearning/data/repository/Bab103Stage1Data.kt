@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u103_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事由我来做。",
+        targetPinyin = "Zhèjiànshì yóu wǒ lái zuò.",
+        targetTranslation = "Urusan ini biar aku yang kerjakan.",
+        dialogueSpeakerText = "下雨了，于是我们回家。",
+        dialogueSpeakerPinyin = "Xiàyǔle, yúshì wǒmen huíjiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("做。:zuò.", "来:lái", "由:yóu", "这件事:Zhèjiànshì", "我:wǒ"),
+        correctAnswer = "这件事,由,我,来,做。",
+        audioToSpeak = "这件事由我来做。"
+    ),
+    Exercise(
+        id = "u103_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下雨了，于是我们回家。",
+        targetPinyin = "Xiàyǔle, yúshì wǒmen huíjiā.",
+        targetTranslation = "Hujan turun, maka kami pulang.",
+        dialogueSpeakerText = "这件事由我来做。",
+        dialogueSpeakerPinyin = "Zhèjiànshì yóu wǒ lái zuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下雨了，:Xiàyǔle,", "于是:yúshì", "我们:wǒmen", "回家。:huíjiā."),
+        correctAnswer = "下雨了，,于是,我们,回家。",
+        audioToSpeak = "下雨了，于是我们回家。"
+    ),
+    Exercise(
+        id = "u103_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事由我来做。",
+        targetPinyin = "Zhèjiànshì yóu wǒ lái zuò.",
+        targetTranslation = "Urusan ini biar aku yang kerjakan.",
+        sentenceWithBlank = "____ 由 我 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件事:Zhèjiànshì", "做。:zuò.", "来:lái", "由:yóu"),
+        correctAnswer = "这件事,做。",
+        audioToSpeak = "这件事由我来做。"
+    ),
+    Exercise(
+        id = "u103_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下雨了，于是我们回家。",
+        targetPinyin = "Xiàyǔle, yúshì wǒmen huíjiā.",
+        targetTranslation = "Hujan turun, maka kami pulang.",
+        sentenceWithBlank = "____ 于是 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下雨了，:Xiàyǔle,", "回家。:huíjiā.", "于是:yúshì", "我们:wǒmen"),
+        correctAnswer = "下雨了，,回家。",
+        audioToSpeak = "下雨了，于是我们回家。"
+    ),
+    Exercise(
         id = "u103_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

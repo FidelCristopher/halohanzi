@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u198_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们凌晨四点就出发去看日出",
+        targetPinyin = "Tāmen língchén sì diǎn jiù chūfā qù kàn rìchū",
+        targetTranslation = "Mereka berangkat pukul empat dini hari untuk melihat matahari terbit.",
+        dialogueSpeakerText = "她的记忆力简直惊人",
+        dialogueSpeakerPinyin = "Tā de jìyìlì jiǎnzhí jīngrén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出发:chūfā", "凌晨:língchén", "就:jiù", "他们:Tāmen", "去:qù", "点:diǎn", "四:sì", "日出:rìchū", "看:kàn"),
+        correctAnswer = "他们,凌晨,四,点,就,出发,去,看,日出",
+        audioToSpeak = "他们凌晨四点就出发去看日出"
+    ),
+    Exercise(
+        id = "u198_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的记忆力简直惊人",
+        targetPinyin = "Tā de jìyìlì jiǎnzhí jīngrén",
+        targetTranslation = "Daya ingatnya sungguh menakjubkan.",
+        dialogueSpeakerText = "他们凌晨四点就出发去看日出",
+        dialogueSpeakerPinyin = "Tāmen língchén sì diǎn jiù chūfā qù kàn rìchū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "简直:jiǎnzhí", "记忆力:jìyìlì", "惊人:jīngrén", "她:Tā"),
+        correctAnswer = "她,的,记忆力,简直,惊人",
+        audioToSpeak = "她的记忆力简直惊人"
+    ),
+    Exercise(
+        id = "u198_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们凌晨四点就出发去看日出",
+        targetPinyin = "Tāmen língchén sì diǎn jiù chūfā qù kàn rìchū",
+        targetTranslation = "Mereka berangkat pukul empat dini hari untuk melihat matahari terbit.",
+        sentenceWithBlank = "____ 凌晨 四 点 就 出发 去 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "日出:rìchū", "出发:chūfā", "凌晨:língchén"),
+        correctAnswer = "他们,日出",
+        audioToSpeak = "他们凌晨四点就出发去看日出"
+    ),
+    Exercise(
+        id = "u198_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的记忆力简直惊人",
+        targetPinyin = "Tā de jìyìlì jiǎnzhí jīngrén",
+        targetTranslation = "Daya ingatnya sungguh menakjubkan.",
+        sentenceWithBlank = "____ 的 记忆力 简直 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "惊人:jīngrén", "的:de", "简直:jiǎnzhí"),
+        correctAnswer = "她,惊人",
+        audioToSpeak = "她的记忆力简直惊人"
+    ),
+    Exercise(
         id = "u198_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

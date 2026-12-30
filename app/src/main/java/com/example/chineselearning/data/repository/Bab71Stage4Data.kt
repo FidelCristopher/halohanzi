@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u71_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "服务员，请结账。",
+        targetPinyin = "Fúwùyuán, qǐng jiézhàng.",
+        targetTranslation = "Pelayan, tolong bayar tagihannya.",
+        dialogueSpeakerText = "我付现金。",
+        dialogueSpeakerPinyin = "Wǒ fù xiànjīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("服务员，:Fúwùyuán,", "结账。:jiézhàng.", "请:qǐng"),
+        correctAnswer = "服务员，,请,结账。",
+        audioToSpeak = "服务员，请结账。"
+    ),
+    Exercise(
+        id = "u71_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我付现金。",
+        targetPinyin = "Wǒ fù xiànjīn.",
+        targetTranslation = "Saya bayar tunai.",
+        dialogueSpeakerText = "服务员，请结账。",
+        dialogueSpeakerPinyin = "Fúwùyuán, qǐng jiézhàng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("现金。:xiànjīn.", "付:fù", "我:Wǒ"),
+        correctAnswer = "我,付,现金。",
+        audioToSpeak = "我付现金。"
+    ),
+    Exercise(
+        id = "u71_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "服务员，请结账。",
+        targetPinyin = "Fúwùyuán, qǐng jiézhàng.",
+        targetTranslation = "Pelayan, tolong bayar tagihannya.",
+        sentenceWithBlank = "____ 请 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("服务员，:Fúwùyuán,", "结账。:jiézhàng.", "请:qǐng", "现金。:xiànjīn."),
+        correctAnswer = "服务员，,结账。",
+        audioToSpeak = "服务员，请结账。"
+    ),
+    Exercise(
+        id = "u71_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我付现金。",
+        targetPinyin = "Wǒ fù xiànjīn.",
+        targetTranslation = "Saya bayar tunai.",
+        sentenceWithBlank = "____ 付 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "现金。:xiànjīn.", "付:fù", "服务员，:Fúwùyuán,"),
+        correctAnswer = "我,现金。",
+        audioToSpeak = "我付现金。"
+    ),
+    Exercise(
         id = "u71_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

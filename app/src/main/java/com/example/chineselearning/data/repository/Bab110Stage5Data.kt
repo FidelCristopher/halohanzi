@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u110_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你好运！",
+        targetPinyin = "Zhù nǐ hǎoyùn!",
+        targetTranslation = "Semoga kamu beruntung!",
+        dialogueSpeakerText = "这习惯很良好。",
+        dialogueSpeakerPinyin = "Zhè xíguàn hěn liánghǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好运！:hǎoyùn!", "祝:Zhù", "你:nǐ"),
+        correctAnswer = "祝,你,好运！",
+        audioToSpeak = "祝你好运！"
+    ),
+    Exercise(
+        id = "u110_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这习惯很良好。",
+        targetPinyin = "Zhè xíguàn hěn liánghǎo.",
+        targetTranslation = "Kebiasaan ini sangat baik.",
+        dialogueSpeakerText = "祝你好运！",
+        dialogueSpeakerPinyin = "Zhù nǐ hǎoyùn!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("良好。:liánghǎo.", "这:Zhè", "很:hěn", "习惯:xíguàn"),
+        correctAnswer = "这,习惯,很,良好。",
+        audioToSpeak = "这习惯很良好。"
+    ),
+    Exercise(
+        id = "u110_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你好运！",
+        targetPinyin = "Zhù nǐ hǎoyùn!",
+        targetTranslation = "Semoga kamu beruntung!",
+        sentenceWithBlank = "____ 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "好运！:hǎoyùn!", "你:nǐ", "良好。:liánghǎo."),
+        correctAnswer = "祝,好运！",
+        audioToSpeak = "祝你好运！"
+    ),
+    Exercise(
+        id = "u110_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这习惯很良好。",
+        targetPinyin = "Zhè xíguàn hěn liánghǎo.",
+        targetTranslation = "Kebiasaan ini sangat baik.",
+        sentenceWithBlank = "____ 习惯 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "良好。:liánghǎo.", "很:hěn", "习惯:xíguàn"),
+        correctAnswer = "这,良好。",
+        audioToSpeak = "这习惯很良好。"
+    ),
+    Exercise(
         id = "u110_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

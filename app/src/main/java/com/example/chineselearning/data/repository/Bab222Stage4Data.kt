@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab222Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u222_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "石油是现代工业非常重要的基础原料",
+        targetPinyin = "Shíyóu shì xiàndài gōngyè fēicháng zhòngyào de jīchǔ yuánliào",
+        targetTranslation = "Minyak bumi adalah bahan baku dasar sangat penting bagi industri modern.",
+        dialogueSpeakerText = "科学家正在研发更环保的航空燃料",
+        dialogueSpeakerPinyin = "Kēxuéjiā zhèngzài yánfā gèng huánbǎo de hángkōng ránliào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "石油:Shíyóu", "原料:yuánliào", "基础:jīchǔ", "是:shì", "的:de", "工业:gōngyè", "现代:xiàndài", "重要:zhòngyào"),
+        correctAnswer = "石油,是,现代,工业,非常,重要,的,基础,原料",
+        audioToSpeak = "石油是现代工业非常重要的基础原料"
+    ),
+    Exercise(
+        id = "u222_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "科学家正在研发更环保的航空燃料",
+        targetPinyin = "Kēxuéjiā zhèngzài yánfā gèng huánbǎo de hángkōng ránliào",
+        targetTranslation = "Ilmuwan sedang mengembangkan bahan bakar pesawat lebih ramah lingkungan.",
+        dialogueSpeakerText = "石油是现代工业非常重要的基础原料",
+        dialogueSpeakerPinyin = "Shíyóu shì xiàndài gōngyè fēicháng zhòngyào de jīchǔ yuánliào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("更:gèng", "研发:yánfā", "科学家:Kēxuéjiā", "航空:hángkōng", "的:de", "正在:zhèngzài", "燃料:ránliào", "环保:huánbǎo"),
+        correctAnswer = "科学家,正在,研发,更,环保,的,航空,燃料",
+        audioToSpeak = "科学家正在研发更环保的航空燃料"
+    ),
+    Exercise(
+        id = "u222_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "石油是现代工业非常重要的基础原料",
+        targetPinyin = "Shíyóu shì xiàndài gōngyè fēicháng zhòngyào de jīchǔ yuánliào",
+        targetTranslation = "Minyak bumi adalah bahan baku dasar sangat penting bagi industri modern.",
+        sentenceWithBlank = "____ 是 现代 工业 非常 重要 的 基础 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("石油:Shíyóu", "原料:yuánliào", "非常:fēicháng", "基础:jīchǔ"),
+        correctAnswer = "石油,原料",
+        audioToSpeak = "石油是现代工业非常重要的基础原料"
+    ),
+    Exercise(
+        id = "u222_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "科学家正在研发更环保的航空燃料",
+        targetPinyin = "Kēxuéjiā zhèngzài yánfā gèng huánbǎo de hángkōng ránliào",
+        targetTranslation = "Ilmuwan sedang mengembangkan bahan bakar pesawat lebih ramah lingkungan.",
+        sentenceWithBlank = "____ 正在 研发 更 环保 的 航空 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("科学家:Kēxuéjiā", "燃料:ránliào", "更:gèng", "研发:yánfā"),
+        correctAnswer = "科学家,燃料",
+        audioToSpeak = "科学家正在研发更环保的航空燃料"
+    ),
+    Exercise(
         id = "u222_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

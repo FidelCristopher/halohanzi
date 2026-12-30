@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u273_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "积累常用成语能让中文表达更地道",
+        targetPinyin = "Jīlěi chángyòng chéngyǔ néngràng Zhōngwén biǎodá gèng dìdào",
+        targetTranslation = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami.",
+        dialogueSpeakerText = "祝你在新的工作岗位上一帆风顺",
+        dialogueSpeakerPinyin = "Zhùnǐ zài xīn de gōngzuò gǎngwèi shàng yīfānfēngshùn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("成语:chéngyǔ", "常用:chángyòng", "积累:Jīlěi", "能让:néngràng", "地道:dìdào", "更:gèng", "表达:biǎodá", "中文:Zhōngwén"),
+        correctAnswer = "积累,常用,成语,能让,中文,表达,更,地道",
+        audioToSpeak = "积累常用成语能让中文表达更地道。"
+    ),
+    Exercise(
+        id = "u273_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你在新的工作岗位上一帆风顺",
+        targetPinyin = "Zhùnǐ zài xīn de gōngzuò gǎngwèi shàng yīfānfēngshùn",
+        targetTranslation = "Semoga kariermu di posisi kerja baru lancar jaya tanpa hambatan.",
+        dialogueSpeakerText = "积累常用成语能让中文表达更地道",
+        dialogueSpeakerPinyin = "Jīlěi chángyòng chéngyǔ néngràng Zhōngwén biǎodá gèng dìdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一帆风顺:yīfānfēngshùn", "上:shàng", "岗位:gǎngwèi", "新:xīn", "工作:gōngzuò", "的:de", "在:zài", "祝你:Zhùnǐ"),
+        correctAnswer = "祝你,在,新,的,工作,岗位,上,一帆风顺",
+        audioToSpeak = "祝你在新的工作岗位上一帆风顺。"
+    ),
+    Exercise(
+        id = "u273_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "积累常用成语能让中文表达更地道",
+        targetPinyin = "Jīlěi chángyòng chéngyǔ néngràng Zhōngwén biǎodá gèng dìdào",
+        targetTranslation = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami.",
+        sentenceWithBlank = "____ 常用 成语 能让 中文 表达 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("积累:Jīlěi", "地道:dìdào", "成语:chéngyǔ", "常用:chángyòng"),
+        correctAnswer = "积累,地道",
+        audioToSpeak = "积累常用成语能让中文表达更地道。"
+    ),
+    Exercise(
+        id = "u273_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你在新的工作岗位上一帆风顺",
+        targetPinyin = "Zhùnǐ zài xīn de gōngzuò gǎngwèi shàng yīfānfēngshùn",
+        targetTranslation = "Semoga kariermu di posisi kerja baru lancar jaya tanpa hambatan.",
+        sentenceWithBlank = "____ 在 新 的 工作 岗位 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝你:Zhùnǐ", "一帆风顺:yīfānfēngshùn", "上:shàng", "岗位:gǎngwèi"),
+        correctAnswer = "祝你,一帆风顺",
+        audioToSpeak = "祝你在新的工作岗位上一帆风顺。"
+    ),
+    Exercise(
         id = "u273_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

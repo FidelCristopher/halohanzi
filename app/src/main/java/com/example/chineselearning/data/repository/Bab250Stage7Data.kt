@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u250_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "站在山顶放眼望去眼前是广阔的草原",
+        targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
+        targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+        dialogueSpeakerText = "知识是我们改变命运最有力的武器",
+        dialogueSpeakerPinyin = "Zhīshi shì wǒmen gǎibiàn mìngyùn zuì yǒulìde wǔqì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("望去:wàngqù", "放眼:fàngyǎn", "广阔的:guǎngkuòde", "站在:Zhànzài", "是:shì", "山顶:shāndǐng", "草原:cǎoyuán", "眼前:yǎnqián"),
+        correctAnswer = "站在,山顶,放眼,望去,眼前,是,广阔的,草原",
+        audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "知识是我们改变命运最有力的武器",
+        targetPinyin = "Zhīshi shì wǒmen gǎibiàn mìngyùn zuì yǒulìde wǔqì",
+        targetTranslation = "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
+        dialogueSpeakerText = "站在山顶放眼望去眼前是广阔的草原",
+        dialogueSpeakerPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("最:zuì", "武器:wǔqì", "有力的:yǒulìde", "知识:Zhīshi", "改变:gǎibiàn", "是:shì", "命运:mìngyùn", "我们:wǒmen"),
+        correctAnswer = "知识,是,我们,改变,命运,最,有力的,武器",
+        audioToSpeak = "知识是我们改变命运最有力的武器。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "站在山顶放眼望去眼前是广阔的草原",
+        targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
+        targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
+        sentenceWithBlank = "____ 山顶 放眼 望去 眼前 是 广阔的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("站在:Zhànzài", "草原:cǎoyuán", "望去:wàngqù", "放眼:fàngyǎn"),
+        correctAnswer = "站在,草原",
+        audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
+    ),
+    Exercise(
+        id = "u250_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "知识是我们改变命运最有力的武器",
+        targetPinyin = "Zhīshi shì wǒmen gǎibiàn mìngyùn zuì yǒulìde wǔqì",
+        targetTranslation = "Pengetahuan adalah senjata terkuat kita untuk mengubah nasib.",
+        sentenceWithBlank = "____ 是 我们 改变 命运 最 有力的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("知识:Zhīshi", "武器:wǔqì", "最:zuì", "有力的:yǒulìde"),
+        correctAnswer = "知识,武器",
+        audioToSpeak = "知识是我们改变命运最有力的武器。"
+    ),
+    Exercise(
         id = "u250_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

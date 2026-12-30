@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u251_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一致投票他顺利当选为班长",
+        targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
+        targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+        dialogueSpeakerText = "他拍的风景照入选了市级摄影展",
+        dialogueSpeakerPinyin = "Tā pāide fēngjǐngzhào rùxuǎn le shìjí shèyǐngzhǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("当选:dāngxuǎn", "顺利:shùnlì", "他:tā", "投票:tóupiào", "一致:yízhì", "班长:bānzhǎng", "为:wéi", "大家:Dàjiā"),
+        correctAnswer = "大家,一致,投票,他,顺利,当选,为,班长",
+        audioToSpeak = "大家一致投票他顺利当选为班长。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他拍的风景照入选了市级摄影展",
+        targetPinyin = "Tā pāide fēngjǐngzhào rùxuǎn le shìjí shèyǐngzhǎn",
+        targetTranslation = "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
+        dialogueSpeakerText = "大家一致投票他顺利当选为班长",
+        dialogueSpeakerPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("摄影展:shèyǐngzhǎn", "入选:rùxuǎn", "风景照:fēngjǐngzhào", "了:le", "市级:shìjí", "他:Tā", "拍的:pāide"),
+        correctAnswer = "他,拍的,风景照,入选,了,市级,摄影展",
+        audioToSpeak = "他拍的风景照入选了市级摄影展。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一致投票他顺利当选为班长",
+        targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
+        targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
+        sentenceWithBlank = "____ 一致 投票 他 顺利 当选 为 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "班长:bānzhǎng", "当选:dāngxuǎn", "顺利:shùnlì"),
+        correctAnswer = "大家,班长",
+        audioToSpeak = "大家一致投票他顺利当选为班长。"
+    ),
+    Exercise(
+        id = "u251_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他拍的风景照入选了市级摄影展",
+        targetPinyin = "Tā pāide fēngjǐngzhào rùxuǎn le shìjí shèyǐngzhǎn",
+        targetTranslation = "Foto pemandangannya lolos seleksi pameran fotografi tingkat kota.",
+        sentenceWithBlank = "____ 拍的 风景照 入选 了 市级 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "摄影展:shèyǐngzhǎn", "入选:rùxuǎn", "风景照:fēngjǐngzhào"),
+        correctAnswer = "他,摄影展",
+        audioToSpeak = "他拍的风景照入选了市级摄影展。"
+    ),
+    Exercise(
         id = "u251_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u212_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保持好奇心坚持终身学习非常重要",
+        targetPinyin = "Bǎochí hàoqíxīn jiānchí zhōngshēn xuéxí fēicháng zhòngyào",
+        targetTranslation = "Menjaga rasa ingin tahu dan belajar seumur hidup sangat penting.",
+        dialogueSpeakerText = "跑完五公里我出了一身汗很痛快",
+        dialogueSpeakerPinyin = "Pǎo wán wǔ gōnglǐ wǒ chūle yìshēn hàn hěn tòngkuài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坚持:jiānchí", "非常:fēicháng", "终身:zhōngshēn", "好奇心:hàoqíxīn", "保持:Bǎochí", "学习:xuéxí", "重要:zhòngyào"),
+        correctAnswer = "保持,好奇心,坚持,终身,学习,非常,重要",
+        audioToSpeak = "保持好奇心坚持终身学习非常重要"
+    ),
+    Exercise(
+        id = "u212_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "跑完五公里我出了一身汗很痛快",
+        targetPinyin = "Pǎo wán wǔ gōnglǐ wǒ chūle yìshēn hàn hěn tòngkuài",
+        targetTranslation = "Selesai lari lima km saya berkeringat sekujur tubuh, lega sekali.",
+        dialogueSpeakerText = "保持好奇心坚持终身学习非常重要",
+        dialogueSpeakerPinyin = "Bǎochí hàoqíxīn jiānchí zhōngshēn xuéxí fēicháng zhòngyào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("跑:Pǎo", "痛快:tòngkuài", "我:wǒ", "公里:gōnglǐ", "很:hěn", "汗:hàn", "五:wǔ", "一身:yìshēn", "完:wán", "出了:chūle"),
+        correctAnswer = "跑,完,五,公里,我,出了,一身,汗,很,痛快",
+        audioToSpeak = "跑完五公里我出了一身汗很痛快"
+    ),
+    Exercise(
+        id = "u212_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保持好奇心坚持终身学习非常重要",
+        targetPinyin = "Bǎochí hàoqíxīn jiānchí zhōngshēn xuéxí fēicháng zhòngyào",
+        targetTranslation = "Menjaga rasa ingin tahu dan belajar seumur hidup sangat penting.",
+        sentenceWithBlank = "____ 好奇心 坚持 终身 学习 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保持:Bǎochí", "重要:zhòngyào", "坚持:jiānchí", "非常:fēicháng"),
+        correctAnswer = "保持,重要",
+        audioToSpeak = "保持好奇心坚持终身学习非常重要"
+    ),
+    Exercise(
+        id = "u212_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "跑完五公里我出了一身汗很痛快",
+        targetPinyin = "Pǎo wán wǔ gōnglǐ wǒ chūle yìshēn hàn hěn tòngkuài",
+        targetTranslation = "Selesai lari lima km saya berkeringat sekujur tubuh, lega sekali.",
+        sentenceWithBlank = "____ 完 五 公里 我 出了 一身 汗 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("跑:Pǎo", "痛快:tòngkuài", "我:wǒ", "公里:gōnglǐ"),
+        correctAnswer = "跑,痛快",
+        audioToSpeak = "跑完五公里我出了一身汗很痛快"
+    ),
+    Exercise(
         id = "u212_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

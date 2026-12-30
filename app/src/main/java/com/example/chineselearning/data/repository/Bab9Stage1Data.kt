@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u9_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "书在桌子上",
+        targetPinyin = "Shū zài zhuōzi shàng",
+        targetTranslation = "Buku ada di atas meja.",
+        dialogueSpeakerText = "猫在椅子下",
+        dialogueSpeakerPinyin = "Māo zài yǐzi xià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上:shàng", "桌子:zhuōzi", "书:Shū", "在:zài"),
+        correctAnswer = "书,在,桌子,上",
+        audioToSpeak = "书在桌子上。"
+    ),
+    Exercise(
+        id = "u9_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "猫在椅子下",
+        targetPinyin = "Māo zài yǐzi xià",
+        targetTranslation = "Kucing ada di bawah kursi.",
+        dialogueSpeakerText = "书在桌子上",
+        dialogueSpeakerPinyin = "Shū zài zhuōzi shàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下:xià", "在:zài", "椅子:yǐzi", "猫:Māo"),
+        correctAnswer = "猫,在,椅子,下",
+        audioToSpeak = "猫在椅子下。"
+    ),
+    Exercise(
+        id = "u9_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "书在桌子上",
+        targetPinyin = "Shū zài zhuōzi shàng",
+        targetTranslation = "Buku ada di atas meja.",
+        sentenceWithBlank = "____ 在 桌子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("书:Shū", "上:shàng", "桌子:zhuōzi", "在:zài"),
+        correctAnswer = "书,上",
+        audioToSpeak = "书在桌子上。"
+    ),
+    Exercise(
+        id = "u9_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "猫在椅子下",
+        targetPinyin = "Māo zài yǐzi xià",
+        targetTranslation = "Kucing ada di bawah kursi.",
+        sentenceWithBlank = "____ 在 椅子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("猫:Māo", "下:xià", "在:zài", "椅子:yǐzi"),
+        correctAnswer = "猫,下",
+        audioToSpeak = "猫在椅子下。"
+    ),
+    Exercise(
         id = "u9_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

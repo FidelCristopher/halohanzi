@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u35_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "用洗衣机洗衣服很省力",
+        targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
+        targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
+        dialogueSpeakerText = "周末一起打扫房间",
+        dialogueSpeakerPinyin = "Zhōumò yìqǐ dǎsǎo fángjiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("用:Yòng", "很:hěn", "省力:shěnglì", "洗衣服:xǐyīfu", "洗衣机:xǐyījī"),
+        correctAnswer = "用,洗衣机,洗衣服,很,省力",
+        audioToSpeak = "用洗衣机洗衣服很省力。"
+    ),
+    Exercise(
+        id = "u35_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末一起打扫房间",
+        targetPinyin = "Zhōumò yìqǐ dǎsǎo fángjiān",
+        targetTranslation = "Akhir pekan bersihkan kamar bersama-sama.",
+        dialogueSpeakerText = "用洗衣机洗衣服很省力",
+        dialogueSpeakerPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打扫:dǎsǎo", "一起:yìqǐ", "周末:Zhōumò", "房间:fángjiān"),
+        correctAnswer = "周末,一起,打扫,房间",
+        audioToSpeak = "周末一起打扫房间。"
+    ),
+    Exercise(
+        id = "u35_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "用洗衣机洗衣服很省力",
+        targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
+        targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
+        sentenceWithBlank = "____ 洗衣机 洗衣服 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("用:Yòng", "省力:shěnglì", "很:hěn", "洗衣服:xǐyīfu"),
+        correctAnswer = "用,省力",
+        audioToSpeak = "用洗衣机洗衣服很省力。"
+    ),
+    Exercise(
+        id = "u35_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末一起打扫房间",
+        targetPinyin = "Zhōumò yìqǐ dǎsǎo fángjiān",
+        targetTranslation = "Akhir pekan bersihkan kamar bersama-sama.",
+        sentenceWithBlank = "____ 一起 打扫 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "房间:fángjiān", "打扫:dǎsǎo", "一起:yìqǐ"),
+        correctAnswer = "周末,房间",
+        audioToSpeak = "周末一起打扫房间。"
+    ),
+    Exercise(
         id = "u35_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

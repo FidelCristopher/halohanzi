@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u47_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌深受年轻人喜爱",
+        targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
+        targetTranslation = "Lagu ini sangat digemari anak muda.",
+        dialogueSpeakerText = "老朋友见面一起喝茶聊天儿",
+        dialogueSpeakerPinyin = "Lǎopéngyou jiànmiàn yìqǐ hēchá liáotiānr",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("深受:shēnshòu", "年轻人:niánqīngrén", "喜爱:xǐài", "首歌:shǒugē", "这:Zhè"),
+        correctAnswer = "这,首歌,深受,年轻人,喜爱",
+        audioToSpeak = "这首歌深受年轻人喜爱。"
+    ),
+    Exercise(
+        id = "u47_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老朋友见面一起喝茶聊天儿",
+        targetPinyin = "Lǎopéngyou jiànmiàn yìqǐ hēchá liáotiānr",
+        targetTranslation = "Teman lama bertemu minum teh dan ngobrol santai bersama.",
+        dialogueSpeakerText = "这首歌深受年轻人喜爱",
+        dialogueSpeakerPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喝茶:hēchá", "一起:yìqǐ", "老朋友:Lǎopéngyou", "见面:jiànmiàn", "聊天儿:liáotiānr"),
+        correctAnswer = "老朋友,见面,一起,喝茶,聊天儿",
+        audioToSpeak = "老朋友见面一起喝茶聊天儿。"
+    ),
+    Exercise(
+        id = "u47_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌深受年轻人喜爱",
+        targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
+        targetTranslation = "Lagu ini sangat digemari anak muda.",
+        sentenceWithBlank = "____ 首歌 深受 年轻人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "喜爱:xǐài", "深受:shēnshòu", "年轻人:niánqīngrén"),
+        correctAnswer = "这,喜爱",
+        audioToSpeak = "这首歌深受年轻人喜爱。"
+    ),
+    Exercise(
+        id = "u47_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老朋友见面一起喝茶聊天儿",
+        targetPinyin = "Lǎopéngyou jiànmiàn yìqǐ hēchá liáotiānr",
+        targetTranslation = "Teman lama bertemu minum teh dan ngobrol santai bersama.",
+        sentenceWithBlank = "____ 见面 一起 喝茶 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老朋友:Lǎopéngyou", "聊天儿:liáotiānr", "喝茶:hēchá", "一起:yìqǐ"),
+        correctAnswer = "老朋友,聊天儿",
+        audioToSpeak = "老朋友见面一起喝茶聊天儿。"
+    ),
+    Exercise(
         id = "u47_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

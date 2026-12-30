@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u32_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小兔的耳朵长长的",
+        targetPinyin = "Xiǎotù de ěrduo chángchángde",
+        targetTranslation = "Telinga kelinci kecil panjang-panjang.",
+        dialogueSpeakerText = "早晚记得按时刷牙",
+        dialogueSpeakerPinyin = "Zǎowǎn jìde ànshí shuā yá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "小兔:Xiǎotù", "长长的:chángchángde", "耳朵:ěrduo"),
+        correctAnswer = "小兔,的,耳朵,长长的",
+        audioToSpeak = "小兔的耳朵长长的。"
+    ),
+    Exercise(
+        id = "u32_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早晚记得按时刷牙",
+        targetPinyin = "Zǎowǎn jìde ànshí shuā yá",
+        targetTranslation = "Pagi dan malam ingat gosok gigi teratur.",
+        dialogueSpeakerText = "小兔的耳朵长长的",
+        dialogueSpeakerPinyin = "Xiǎotù de ěrduo chángchángde",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("按时:ànshí", "刷:shuā", "记得:jìde", "牙:yá", "早晚:Zǎowǎn"),
+        correctAnswer = "早晚,记得,按时,刷,牙",
+        audioToSpeak = "早晚记得按时刷牙。"
+    ),
+    Exercise(
+        id = "u32_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小兔的耳朵长长的",
+        targetPinyin = "Xiǎotù de ěrduo chángchángde",
+        targetTranslation = "Telinga kelinci kecil panjang-panjang.",
+        sentenceWithBlank = "____ 的 耳朵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小兔:Xiǎotù", "长长的:chángchángde", "的:de", "耳朵:ěrduo"),
+        correctAnswer = "小兔,长长的",
+        audioToSpeak = "小兔的耳朵长长的。"
+    ),
+    Exercise(
+        id = "u32_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早晚记得按时刷牙",
+        targetPinyin = "Zǎowǎn jìde ànshí shuā yá",
+        targetTranslation = "Pagi dan malam ingat gosok gigi teratur.",
+        sentenceWithBlank = "____ 记得 按时 刷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早晚:Zǎowǎn", "牙:yá", "按时:ànshí", "刷:shuā"),
+        correctAnswer = "早晚,牙",
+        audioToSpeak = "早晚记得按时刷牙。"
+    ),
+    Exercise(
         id = "u32_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

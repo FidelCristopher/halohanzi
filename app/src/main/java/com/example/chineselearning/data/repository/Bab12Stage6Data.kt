@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u12_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你在做什么",
+        targetPinyin = "Nǐ zài zuò shénme",
+        targetTranslation = "Kamu sedang mengerjakan apa?",
+        dialogueSpeakerText = "请给我一杯水",
+        dialogueSpeakerPinyin = "Qǐnggěi wǒ yì bēi shuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "什么:shénme", "在:zài", "做:zuò"),
+        correctAnswer = "你,在,做,什么",
+        audioToSpeak = "你在做什么。"
+    ),
+    Exercise(
+        id = "u12_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请给我一杯水",
+        targetPinyin = "Qǐnggěi wǒ yì bēi shuǐ",
+        targetTranslation = "Tolong beri saya segelas air.",
+        dialogueSpeakerText = "你在做什么",
+        dialogueSpeakerPinyin = "Nǐ zài zuò shénme",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水:shuǐ", "我:wǒ", "一:yì", "请给:Qǐnggěi", "杯:bēi"),
+        correctAnswer = "请给,我,一,杯,水",
+        audioToSpeak = "请给我一杯水。"
+    ),
+    Exercise(
+        id = "u12_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你在做什么",
+        targetPinyin = "Nǐ zài zuò shénme",
+        targetTranslation = "Kamu sedang mengerjakan apa?",
+        sentenceWithBlank = "____ 在 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "什么:shénme", "在:zài", "做:zuò"),
+        correctAnswer = "你,什么",
+        audioToSpeak = "你在做什么。"
+    ),
+    Exercise(
+        id = "u12_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请给我一杯水",
+        targetPinyin = "Qǐnggěi wǒ yì bēi shuǐ",
+        targetTranslation = "Tolong beri saya segelas air.",
+        sentenceWithBlank = "____ 我 一 杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请给:Qǐnggěi", "水:shuǐ", "我:wǒ", "一:yì"),
+        correctAnswer = "请给,水",
+        audioToSpeak = "请给我一杯水。"
+    ),
+    Exercise(
         id = "u12_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

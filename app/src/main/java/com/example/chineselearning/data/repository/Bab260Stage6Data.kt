@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u260_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "女儿卷卷的头发是遗传了妈妈",
+        targetPinyin = "Nǚ'ér juǎnjuǎnde tóufa shì yíchuán le māma",
+        targetTranslation = "Rambut keriting putrinya adalah warisan genetik dari ibunya.",
+        dialogueSpeakerText = "走廊新换了感应照明灯晚上很亮",
+        dialogueSpeakerPinyin = "Zǒuláng xīn huànle gǎnyìng zhàomíngdēng wǎnshang hěn liàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("卷卷的:juǎnjuǎnde", "女儿:Nǚ'ér", "头发:tóufa", "了:le", "是:shì", "妈妈:māma", "遗传:yíchuán"),
+        correctAnswer = "女儿,卷卷的,头发,是,遗传,了,妈妈",
+        audioToSpeak = "女儿卷卷的头发是遗传了妈妈。"
+    ),
+    Exercise(
+        id = "u260_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "走廊新换了感应照明灯晚上很亮",
+        targetPinyin = "Zǒuláng xīn huànle gǎnyìng zhàomíngdēng wǎnshang hěn liàng",
+        targetTranslation = "Koridor baru diganti lampu penerangan sensor sehingga malam hari sangat terang.",
+        dialogueSpeakerText = "女儿卷卷的头发是遗传了妈妈",
+        dialogueSpeakerPinyin = "Nǚ'ér juǎnjuǎnde tóufa shì yíchuán le māma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走廊:Zǒuláng", "照明灯:zhàomíngdēng", "感应:gǎnyìng", "换了:huànle", "新:xīn", "很:hěn", "亮:liàng", "晚上:wǎnshang"),
+        correctAnswer = "走廊,新,换了,感应,照明灯,晚上,很,亮",
+        audioToSpeak = "走廊新换了感应照明灯晚上很亮。"
+    ),
+    Exercise(
+        id = "u260_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "女儿卷卷的头发是遗传了妈妈",
+        targetPinyin = "Nǚ'ér juǎnjuǎnde tóufa shì yíchuán le māma",
+        targetTranslation = "Rambut keriting putrinya adalah warisan genetik dari ibunya.",
+        sentenceWithBlank = "____ 卷卷的 头发 是 遗传 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("女儿:Nǚ'ér", "妈妈:māma", "卷卷的:juǎnjuǎnde", "头发:tóufa"),
+        correctAnswer = "女儿,妈妈",
+        audioToSpeak = "女儿卷卷的头发是遗传了妈妈。"
+    ),
+    Exercise(
+        id = "u260_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "走廊新换了感应照明灯晚上很亮",
+        targetPinyin = "Zǒuláng xīn huànle gǎnyìng zhàomíngdēng wǎnshang hěn liàng",
+        targetTranslation = "Koridor baru diganti lampu penerangan sensor sehingga malam hari sangat terang.",
+        sentenceWithBlank = "____ 新 换了 感应 照明灯 晚上 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("走廊:Zǒuláng", "亮:liàng", "照明灯:zhàomíngdēng", "感应:gǎnyìng"),
+        correctAnswer = "走廊,亮",
+        audioToSpeak = "走廊新换了感应照明灯晚上很亮。"
+    ),
+    Exercise(
         id = "u260_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u56_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们很幸福。",
+        targetPinyin = "Wǒmen hěn xìngfú.",
+        targetTranslation = "Kami sangat bahagia.",
+        dialogueSpeakerText = "她有爱心。",
+        dialogueSpeakerPinyin = "Tā yǒu àixīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("幸福。:xìngfú.", "很:hěn", "我们:Wǒmen"),
+        correctAnswer = "我们,很,幸福。",
+        audioToSpeak = "我们很幸福。"
+    ),
+    Exercise(
+        id = "u56_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她有爱心。",
+        targetPinyin = "Tā yǒu àixīn.",
+        targetTranslation = "Dia penuh kasih sayang.",
+        dialogueSpeakerText = "我们很幸福。",
+        dialogueSpeakerPinyin = "Wǒmen hěn xìngfú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爱心。:àixīn.", "她:Tā", "有:yǒu"),
+        correctAnswer = "她,有,爱心。",
+        audioToSpeak = "她有爱心。"
+    ),
+    Exercise(
+        id = "u56_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们很幸福。",
+        targetPinyin = "Wǒmen hěn xìngfú.",
+        targetTranslation = "Kami sangat bahagia.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "幸福。:xìngfú.", "很:hěn", "爱心。:àixīn."),
+        correctAnswer = "我们,幸福。",
+        audioToSpeak = "我们很幸福。"
+    ),
+    Exercise(
+        id = "u56_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她有爱心。",
+        targetPinyin = "Tā yǒu àixīn.",
+        targetTranslation = "Dia penuh kasih sayang.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "爱心。:àixīn.", "有:yǒu", "幸福。:xìngfú."),
+        correctAnswer = "她,爱心。",
+        audioToSpeak = "她有爱心。"
+    ),
+    Exercise(
         id = "u56_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

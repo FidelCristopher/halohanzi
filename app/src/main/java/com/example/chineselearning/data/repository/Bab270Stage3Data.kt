@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u270_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "游乐园的旋转木马亮起了温暖的灯光",
+        targetPinyin = "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng",
+        targetTranslation = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.",
+        dialogueSpeakerText = "风吹过山坡巨大的风车缓缓转动起来",
+        dialogueSpeakerPinyin = "Fēng chuīguò shānpō jùdàde fēngchē huǎnhuǎn zhuàndòng qǐlái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("游乐园:Yóulèyuán", "旋转:xuánzhuǎn", "灯光:dēngguāng", "温暖的:wēnnuǎnde", "亮起了:liàngqǐle", "木马:mùmǎ", "的:de"),
+        correctAnswer = "游乐园,的,旋转,木马,亮起了,温暖的,灯光",
+        audioToSpeak = "游乐园的旋转木马亮起了温暖的灯光。"
+    ),
+    Exercise(
+        id = "u270_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "风吹过山坡巨大的风车缓缓转动起来",
+        targetPinyin = "Fēng chuīguò shānpō jùdàde fēngchē huǎnhuǎn zhuàndòng qǐlái",
+        targetTranslation = "Angin bertiup melewati bukit, kincir angin raksasa berputar pelan.",
+        dialogueSpeakerText = "游乐园的旋转木马亮起了温暖的灯光",
+        dialogueSpeakerPinyin = "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("起来:qǐlái", "风车:fēngchē", "转动:zhuàndòng", "巨大的:jùdàde", "山坡:shānpō", "吹过:chuīguò", "风:Fēng", "缓缓:huǎnhuǎn"),
+        correctAnswer = "风,吹过,山坡,巨大的,风车,缓缓,转动,起来",
+        audioToSpeak = "风吹过山坡巨大的风车缓缓转动起来。"
+    ),
+    Exercise(
+        id = "u270_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "游乐园的旋转木马亮起了温暖的灯光",
+        targetPinyin = "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng",
+        targetTranslation = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.",
+        sentenceWithBlank = "____ 的 旋转 木马 亮起了 温暖的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("游乐园:Yóulèyuán", "灯光:dēngguāng", "旋转:xuánzhuǎn", "温暖的:wēnnuǎnde"),
+        correctAnswer = "游乐园,灯光",
+        audioToSpeak = "游乐园的旋转木马亮起了温暖的灯光。"
+    ),
+    Exercise(
+        id = "u270_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "风吹过山坡巨大的风车缓缓转动起来",
+        targetPinyin = "Fēng chuīguò shānpō jùdàde fēngchē huǎnhuǎn zhuàndòng qǐlái",
+        targetTranslation = "Angin bertiup melewati bukit, kincir angin raksasa berputar pelan.",
+        sentenceWithBlank = "____ 吹过 山坡 巨大的 风车 缓缓 转动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("风:Fēng", "起来:qǐlái", "风车:fēngchē", "转动:zhuàndòng"),
+        correctAnswer = "风,起来",
+        audioToSpeak = "风吹过山坡巨大的风车缓缓转动起来。"
+    ),
+    Exercise(
         id = "u270_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

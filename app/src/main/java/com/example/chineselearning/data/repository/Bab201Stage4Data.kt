@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u201_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你协助我完成了这次活动",
+        targetPinyin = "Xièxie nǐ xiézhù wǒ wánchéng le zhè cì huódòng",
+        targetTranslation = "Terima kasih telah membantuku menyelesaikan acara ini.",
+        dialogueSpeakerText = "我们可以借助词典理解生词",
+        dialogueSpeakerPinyin = "Wǒmen kěyǐ jièzhù cídiǎn lǐjiě shēngcí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("活动:huódòng", "你:nǐ", "次:cì", "这:zhè", "协助:xiézhù", "谢谢:Xièxie", "我:wǒ", "了:le", "完成:wánchéng"),
+        correctAnswer = "谢谢,你,协助,我,完成,了,这,次,活动",
+        audioToSpeak = "谢谢你协助我完成了这次活动"
+    ),
+    Exercise(
+        id = "u201_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们可以借助词典理解生词",
+        targetPinyin = "Wǒmen kěyǐ jièzhù cídiǎn lǐjiě shēngcí",
+        targetTranslation = "Kita bisa memanfaatkan kamus untuk memahami kosakata baru.",
+        dialogueSpeakerText = "谢谢你协助我完成了这次活动",
+        dialogueSpeakerPinyin = "Xièxie nǐ xiézhù wǒ wánchéng le zhè cì huódòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "借助:jièzhù", "我们:Wǒmen", "理解:lǐjiě", "词典:cídiǎn", "生词:shēngcí"),
+        correctAnswer = "我们,可以,借助,词典,理解,生词",
+        audioToSpeak = "我们可以借助词典理解生词"
+    ),
+    Exercise(
+        id = "u201_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你协助我完成了这次活动",
+        targetPinyin = "Xièxie nǐ xiézhù wǒ wánchéng le zhè cì huódòng",
+        targetTranslation = "Terima kasih telah membantuku menyelesaikan acara ini.",
+        sentenceWithBlank = "____ 你 协助 我 完成 了 这 次 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "活动:huódòng", "你:nǐ", "次:cì"),
+        correctAnswer = "谢谢,活动",
+        audioToSpeak = "谢谢你协助我完成了这次活动"
+    ),
+    Exercise(
+        id = "u201_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们可以借助词典理解生词",
+        targetPinyin = "Wǒmen kěyǐ jièzhù cídiǎn lǐjiě shēngcí",
+        targetTranslation = "Kita bisa memanfaatkan kamus untuk memahami kosakata baru.",
+        sentenceWithBlank = "____ 可以 借助 词典 理解 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "生词:shēngcí", "可以:kěyǐ", "借助:jièzhù"),
+        correctAnswer = "我们,生词",
+        audioToSpeak = "我们可以借助词典理解生词"
+    ),
+    Exercise(
         id = "u201_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

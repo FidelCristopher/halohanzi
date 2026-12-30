@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u135_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们全力完成任务。",
+        targetPinyin = "Wǒmen quánlì wánchéng rènwu.",
+        targetTranslation = "Kami menyelesaikan tugas sekuat tenaga.",
+        dialogueSpeakerText = "他的声音坚定有力。",
+        dialogueSpeakerPinyin = "Tāde shēngyīn jiāndìng yǒulì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "全力:quánlì", "任务。:rènwu.", "完成:wánchéng"),
+        correctAnswer = "我们,全力,完成,任务。",
+        audioToSpeak = "我们全力完成任务。"
+    ),
+    Exercise(
+        id = "u135_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的声音坚定有力。",
+        targetPinyin = "Tāde shēngyīn jiāndìng yǒulì.",
+        targetTranslation = "Suaranya tegas dan bertenaga.",
+        dialogueSpeakerText = "我们全力完成任务。",
+        dialogueSpeakerPinyin = "Wǒmen quánlì wánchéng rènwu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他的:Tāde", "声音:shēngyīn", "有力。:yǒulì.", "坚定:jiāndìng"),
+        correctAnswer = "他的,声音,坚定,有力。",
+        audioToSpeak = "他的声音坚定有力。"
+    ),
+    Exercise(
+        id = "u135_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们全力完成任务。",
+        targetPinyin = "Wǒmen quánlì wánchéng rènwu.",
+        targetTranslation = "Kami menyelesaikan tugas sekuat tenaga.",
+        sentenceWithBlank = "____ 全力 完成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "任务。:rènwu.", "全力:quánlì", "完成:wánchéng"),
+        correctAnswer = "我们,任务。",
+        audioToSpeak = "我们全力完成任务。"
+    ),
+    Exercise(
+        id = "u135_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的声音坚定有力。",
+        targetPinyin = "Tāde shēngyīn jiāndìng yǒulì.",
+        targetTranslation = "Suaranya tegas dan bertenaga.",
+        sentenceWithBlank = "____ 声音 坚定 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "有力。:yǒulì.", "声音:shēngyīn", "坚定:jiāndìng"),
+        correctAnswer = "他的,有力。",
+        audioToSpeak = "他的声音坚定有力。"
+    ),
+    Exercise(
         id = "u135_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

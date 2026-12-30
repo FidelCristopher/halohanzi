@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u64_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我昨天晚上做梦了。",
+        targetPinyin = "Wǒ zuótiān wǎnshang zuòmèng le.",
+        targetTranslation = "Tadi malam saya bermimpi.",
+        dialogueSpeakerText = "我有一个梦想。",
+        dialogueSpeakerPinyin = "Wǒ yǒu yígè mèngxiǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "昨天:zuótiān", "我:Wǒ", "做梦:zuòmèng", "晚上:wǎnshang"),
+        correctAnswer = "我,昨天,晚上,做梦,了。",
+        audioToSpeak = "我昨天晚上做梦了。"
+    ),
+    Exercise(
+        id = "u64_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有一个梦想。",
+        targetPinyin = "Wǒ yǒu yígè mèngxiǎng.",
+        targetTranslation = "Saya memiliki sebuah impian.",
+        dialogueSpeakerText = "我昨天晚上做梦了。",
+        dialogueSpeakerPinyin = "Wǒ zuótiān wǎnshang zuòmèng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "一个:yígè", "有:yǒu", "梦想。:mèngxiǎng."),
+        correctAnswer = "我,有,一个,梦想。",
+        audioToSpeak = "我有一个梦想。"
+    ),
+    Exercise(
+        id = "u64_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我昨天晚上做梦了。",
+        targetPinyin = "Wǒ zuótiān wǎnshang zuòmèng le.",
+        targetTranslation = "Tadi malam saya bermimpi.",
+        sentenceWithBlank = "____ 昨天 晚上 做梦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "昨天:zuótiān", "做梦:zuòmèng"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我昨天晚上做梦了。"
+    ),
+    Exercise(
+        id = "u64_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有一个梦想。",
+        targetPinyin = "Wǒ yǒu yígè mèngxiǎng.",
+        targetTranslation = "Saya memiliki sebuah impian.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "梦想。:mèngxiǎng.", "一个:yígè", "有:yǒu"),
+        correctAnswer = "我,梦想。",
+        audioToSpeak = "我有一个梦想。"
+    ),
+    Exercise(
         id = "u64_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

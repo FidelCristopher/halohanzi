@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u104_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天也许会下雨。",
+        targetPinyin = "Míngtiān yěxǔ huì xiàyǔ.",
+        targetTranslation = "Besok mungkin akan turun hujan.",
+        dialogueSpeakerText = "我差点儿迟到了！",
+        dialogueSpeakerPinyin = "Wǒ chàdiǎnr chídào le!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("也许:yěxǔ", "明天:Míngtiān", "会:huì", "下雨。:xiàyǔ."),
+        correctAnswer = "明天,也许,会,下雨。",
+        audioToSpeak = "明天也许会下雨。"
+    ),
+    Exercise(
+        id = "u104_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我差点儿迟到了！",
+        targetPinyin = "Wǒ chàdiǎnr chídào le!",
+        targetTranslation = "Aku hampir saja terlambat!",
+        dialogueSpeakerText = "明天也许会下雨。",
+        dialogueSpeakerPinyin = "Míngtiān yěxǔ huì xiàyǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("迟到:chídào", "我:Wǒ", "差点儿:chàdiǎnr", "了！:le!"),
+        correctAnswer = "我,差点儿,迟到,了！",
+        audioToSpeak = "我差点儿迟到了！"
+    ),
+    Exercise(
+        id = "u104_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天也许会下雨。",
+        targetPinyin = "Míngtiān yěxǔ huì xiàyǔ.",
+        targetTranslation = "Besok mungkin akan turun hujan.",
+        sentenceWithBlank = "____ 也许 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "下雨。:xiàyǔ.", "也许:yěxǔ", "会:huì"),
+        correctAnswer = "明天,下雨。",
+        audioToSpeak = "明天也许会下雨。"
+    ),
+    Exercise(
+        id = "u104_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我差点儿迟到了！",
+        targetPinyin = "Wǒ chàdiǎnr chídào le!",
+        targetTranslation = "Aku hampir saja terlambat!",
+        sentenceWithBlank = "____ 差点儿 迟到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了！:le!", "迟到:chídào", "差点儿:chàdiǎnr"),
+        correctAnswer = "我,了！",
+        audioToSpeak = "我差点儿迟到了！"
+    ),
+    Exercise(
         id = "u104_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

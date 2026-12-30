@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u16_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我会说汉语",
+        targetPinyin = "Wǒ huì shuō Hànyǔ",
+        targetTranslation = "Saya bisa berbicara bahasa Mandarin.",
+        dialogueSpeakerText = "我要一杯热茶",
+        dialogueSpeakerPinyin = "Wǒ yào yì bēi rèchá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("汉语:Hànyǔ", "我:Wǒ", "说:shuō", "会:huì"),
+        correctAnswer = "我,会,说,汉语",
+        audioToSpeak = "我会说汉语。"
+    ),
+    Exercise(
+        id = "u16_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我要一杯热茶",
+        targetPinyin = "Wǒ yào yì bēi rèchá",
+        targetTranslation = "Saya mau secangkir teh hangat.",
+        dialogueSpeakerText = "我会说汉语",
+        dialogueSpeakerPinyin = "Wǒ huì shuō Hànyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:yì", "我:Wǒ", "杯:bēi", "要:yào", "热茶:rèchá"),
+        correctAnswer = "我,要,一,杯,热茶",
+        audioToSpeak = "我要一杯热茶。"
+    ),
+    Exercise(
+        id = "u16_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我会说汉语",
+        targetPinyin = "Wǒ huì shuō Hànyǔ",
+        targetTranslation = "Saya bisa berbicara bahasa Mandarin.",
+        sentenceWithBlank = "____ 会 说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "汉语:Hànyǔ", "说:shuō", "会:huì"),
+        correctAnswer = "我,汉语",
+        audioToSpeak = "我会说汉语。"
+    ),
+    Exercise(
+        id = "u16_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我要一杯热茶",
+        targetPinyin = "Wǒ yào yì bēi rèchá",
+        targetTranslation = "Saya mau secangkir teh hangat.",
+        sentenceWithBlank = "____ 要 一 杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "热茶:rèchá", "一:yì", "杯:bēi"),
+        correctAnswer = "我,热茶",
+        audioToSpeak = "我要一杯热茶。"
+    ),
+    Exercise(
         id = "u16_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

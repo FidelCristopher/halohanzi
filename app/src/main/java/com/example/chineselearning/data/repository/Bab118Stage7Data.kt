@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u118_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他做了很大贡献。",
+        targetPinyin = "Tā zuò le hěndà gòngxiàn.",
+        targetTranslation = "Dia telah memberikan kontribusi yang sangat besar.",
+        dialogueSpeakerText = "我不舍得离开这里。",
+        dialogueSpeakerPinyin = "Wǒ bù shěde líkāi zhèlǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "了:le", "很大:hěndà", "贡献。:gòngxiàn.", "做:zuò"),
+        correctAnswer = "他,做,了,很大,贡献。",
+        audioToSpeak = "他做了很大贡献。"
+    ),
+    Exercise(
+        id = "u118_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我不舍得离开这里。",
+        targetPinyin = "Wǒ bù shěde líkāi zhèlǐ.",
+        targetTranslation = "Saya tidak rela meninggalkan tempat ini.",
+        dialogueSpeakerText = "他做了很大贡献。",
+        dialogueSpeakerPinyin = "Tā zuò le hěndà gòngxiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("舍得:shěde", "离开:líkāi", "不:bù", "我:Wǒ", "这里。:zhèlǐ."),
+        correctAnswer = "我,不,舍得,离开,这里。",
+        audioToSpeak = "我不舍得离开这里。"
+    ),
+    Exercise(
+        id = "u118_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他做了很大贡献。",
+        targetPinyin = "Tā zuò le hěndà gòngxiàn.",
+        targetTranslation = "Dia telah memberikan kontribusi yang sangat besar.",
+        sentenceWithBlank = "____ 做 了 很大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "贡献。:gòngxiàn.", "了:le", "很大:hěndà"),
+        correctAnswer = "他,贡献。",
+        audioToSpeak = "他做了很大贡献。"
+    ),
+    Exercise(
+        id = "u118_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我不舍得离开这里。",
+        targetPinyin = "Wǒ bù shěde líkāi zhèlǐ.",
+        targetTranslation = "Saya tidak rela meninggalkan tempat ini.",
+        sentenceWithBlank = "____ 不 舍得 离开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "这里。:zhèlǐ.", "舍得:shěde", "离开:líkāi"),
+        correctAnswer = "我,这里。",
+        audioToSpeak = "我不舍得离开这里。"
+    ),
+    Exercise(
         id = "u118_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

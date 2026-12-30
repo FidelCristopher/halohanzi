@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u237_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "池塘边有两只小乌龟在晒太阳",
+        targetPinyin = "Chítáng biān yǒu liǎngzhī xiǎo wūguī zài shàitàiyáng",
+        targetTranslation = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur.",
+        dialogueSpeakerText = "暴雨过后河水淹没了低洼的路面",
+        dialogueSpeakerPinyin = "Bàoyǔ guòhòu héshuǐ yānmò le dīwā de lùmiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("乌龟:wūguī", "晒太阳:shàitàiyáng", "池塘:Chítáng", "两只:liǎngzhī", "在:zài", "小:xiǎo", "有:yǒu", "边:biān"),
+        correctAnswer = "池塘,边,有,两只,小,乌龟,在,晒太阳",
+        audioToSpeak = "池塘边有两只小乌龟在晒太阳。"
+    ),
+    Exercise(
+        id = "u237_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "暴雨过后河水淹没了低洼的路面",
+        targetPinyin = "Bàoyǔ guòhòu héshuǐ yānmò le dīwā de lùmiàn",
+        targetTranslation = "Setelah hujan deras, air sungai merendam permukaan jalan yang rendah.",
+        dialogueSpeakerText = "池塘边有两只小乌龟在晒太阳",
+        dialogueSpeakerPinyin = "Chítáng biān yǒu liǎngzhī xiǎo wūguī zài shàitàiyáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("河水:héshuǐ", "路面:lùmiàn", "暴雨:Bàoyǔ", "过后:guòhòu", "低洼:dīwā", "淹没:yānmò", "了:le", "的:de"),
+        correctAnswer = "暴雨,过后,河水,淹没,了,低洼,的,路面",
+        audioToSpeak = "暴雨过后河水淹没了低洼的路面。"
+    ),
+    Exercise(
+        id = "u237_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "池塘边有两只小乌龟在晒太阳",
+        targetPinyin = "Chítáng biān yǒu liǎngzhī xiǎo wūguī zài shàitàiyáng",
+        targetTranslation = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur.",
+        sentenceWithBlank = "____ 边 有 两只 小 乌龟 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("池塘:Chítáng", "晒太阳:shàitàiyáng", "乌龟:wūguī", "两只:liǎngzhī"),
+        correctAnswer = "池塘,晒太阳",
+        audioToSpeak = "池塘边有两只小乌龟在晒太阳。"
+    ),
+    Exercise(
+        id = "u237_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "暴雨过后河水淹没了低洼的路面",
+        targetPinyin = "Bàoyǔ guòhòu héshuǐ yānmò le dīwā de lùmiàn",
+        targetTranslation = "Setelah hujan deras, air sungai merendam permukaan jalan yang rendah.",
+        sentenceWithBlank = "____ 过后 河水 淹没 了 低洼 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("暴雨:Bàoyǔ", "路面:lùmiàn", "河水:héshuǐ", "过后:guòhòu"),
+        correctAnswer = "暴雨,路面",
+        audioToSpeak = "暴雨过后河水淹没了低洼的路面。"
+    ),
+    Exercise(
         id = "u237_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

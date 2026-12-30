@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u126_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们明天前往北京。",
+        targetPinyin = "Wǒmen míngtiān qiánwǎng Běijīng.",
+        targetTranslation = "Kami besok menuju ke Beijing.",
+        dialogueSpeakerText = "我买了往返机票。",
+        dialogueSpeakerPinyin = "Wǒ mǎile wǎngfǎn jīpiào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "明天:míngtiān", "北京。:Běijīng.", "前往:qiánwǎng"),
+        correctAnswer = "我们,明天,前往,北京。",
+        audioToSpeak = "我们明天前往北京。"
+    ),
+    Exercise(
+        id = "u126_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了往返机票。",
+        targetPinyin = "Wǒ mǎile wǎngfǎn jīpiào.",
+        targetTranslation = "Saya membeli tiket pesawat pulang-pergi.",
+        dialogueSpeakerText = "我们明天前往北京。",
+        dialogueSpeakerPinyin = "Wǒmen míngtiān qiánwǎng Běijīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("机票。:jīpiào.", "买了:mǎile", "我:Wǒ", "往返:wǎngfǎn"),
+        correctAnswer = "我,买了,往返,机票。",
+        audioToSpeak = "我买了往返机票。"
+    ),
+    Exercise(
+        id = "u126_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们明天前往北京。",
+        targetPinyin = "Wǒmen míngtiān qiánwǎng Běijīng.",
+        targetTranslation = "Kami besok menuju ke Beijing.",
+        sentenceWithBlank = "____ 明天 前往 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "北京。:Běijīng.", "明天:míngtiān", "前往:qiánwǎng"),
+        correctAnswer = "我们,北京。",
+        audioToSpeak = "我们明天前往北京。"
+    ),
+    Exercise(
+        id = "u126_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了往返机票。",
+        targetPinyin = "Wǒ mǎile wǎngfǎn jīpiào.",
+        targetTranslation = "Saya membeli tiket pesawat pulang-pergi.",
+        sentenceWithBlank = "____ 买了 往返 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "机票。:jīpiào.", "买了:mǎile", "往返:wǎngfǎn"),
+        correctAnswer = "我,机票。",
+        audioToSpeak = "我买了往返机票。"
+    ),
+    Exercise(
         id = "u126_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

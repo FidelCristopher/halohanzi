@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u224_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在大家的帮助下家园很快开始了重建",
+        targetPinyin = "Zài dàjiā de bāngzhù xià jiāyuán hěnkuài kāishǐ le chóngjiàn",
+        targetTranslation = "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai.",
+        dialogueSpeakerText = "多植树造林可以有效防风防灾",
+        dialogueSpeakerPinyin = "Duō zhíshùzàolín kěyǐ yǒuxiào fángfēng fáng zāi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很快:hěnkuài", "家园:jiāyuán", "在:Zài", "大家:dàjiā", "的:de", "开始:kāishǐ", "帮助:bāngzhù", "下:xià", "重建:chóngjiàn", "了:le"),
+        correctAnswer = "在,大家,的,帮助,下,家园,很快,开始,了,重建",
+        audioToSpeak = "在大家的帮助下家园很快开始了重建"
+    ),
+    Exercise(
+        id = "u224_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多植树造林可以有效防风防灾",
+        targetPinyin = "Duō zhíshùzàolín kěyǐ yǒuxiào fángfēng fáng zāi",
+        targetTranslation = "Banyak menanam pohon efektif menahan angin dan mencegah bencana.",
+        dialogueSpeakerText = "在大家的帮助下家园很快开始了重建",
+        dialogueSpeakerPinyin = "Zài dàjiā de bāngzhù xià jiāyuán hěnkuài kāishǐ le chóngjiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("灾:zāi", "植树造林:zhíshùzàolín", "有效:yǒuxiào", "多:Duō", "防风:fángfēng", "可以:kěyǐ", "防:fáng"),
+        correctAnswer = "多,植树造林,可以,有效,防风,防,灾",
+        audioToSpeak = "多植树造林可以有效防风防灾"
+    ),
+    Exercise(
+        id = "u224_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在大家的帮助下家园很快开始了重建",
+        targetPinyin = "Zài dàjiā de bāngzhù xià jiāyuán hěnkuài kāishǐ le chóngjiàn",
+        targetTranslation = "Dengan bantuan semua orang pembangunan kembali kampung segera dimulai.",
+        sentenceWithBlank = "____ 大家 的 帮助 下 家园 很快 开始 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "重建:chóngjiàn", "很快:hěnkuài", "家园:jiāyuán"),
+        correctAnswer = "在,重建",
+        audioToSpeak = "在大家的帮助下家园很快开始了重建"
+    ),
+    Exercise(
+        id = "u224_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多植树造林可以有效防风防灾",
+        targetPinyin = "Duō zhíshùzàolín kěyǐ yǒuxiào fángfēng fáng zāi",
+        targetTranslation = "Banyak menanam pohon efektif menahan angin dan mencegah bencana.",
+        sentenceWithBlank = "____ 植树造林 可以 有效 防风 防 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "灾:zāi", "植树造林:zhíshùzàolín", "有效:yǒuxiào"),
+        correctAnswer = "多,灾",
+        audioToSpeak = "多植树造林可以有效防风防灾"
+    ),
+    Exercise(
         id = "u224_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

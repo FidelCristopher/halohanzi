@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u74_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的背包很重。",
+        targetPinyin = "Wǒde bēibāo hěn zhòng.",
+        targetTranslation = "Tas ransel saya sangat berat.",
+        dialogueSpeakerText = "新年发红包。",
+        dialogueSpeakerPinyin = "Xīnnián fā hóngbāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我的:Wǒde", "重。:zhòng.", "很:hěn", "背包:bēibāo"),
+        correctAnswer = "我的,背包,很,重。",
+        audioToSpeak = "我的背包很重。"
+    ),
+    Exercise(
+        id = "u74_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新年发红包。",
+        targetPinyin = "Xīnnián fā hóngbāo.",
+        targetTranslation = "Tahun baru bagi-bagi angpao.",
+        dialogueSpeakerText = "我的背包很重。",
+        dialogueSpeakerPinyin = "Wǒde bēibāo hěn zhòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("红包。:hóngbāo.", "发:fā", "新年:Xīnnián"),
+        correctAnswer = "新年,发,红包。",
+        audioToSpeak = "新年发红包。"
+    ),
+    Exercise(
+        id = "u74_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的背包很重。",
+        targetPinyin = "Wǒde bēibāo hěn zhòng.",
+        targetTranslation = "Tas ransel saya sangat berat.",
+        sentenceWithBlank = "____ 背包 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "重。:zhòng.", "很:hěn", "背包:bēibāo"),
+        correctAnswer = "我的,重。",
+        audioToSpeak = "我的背包很重。"
+    ),
+    Exercise(
+        id = "u74_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新年发红包。",
+        targetPinyin = "Xīnnián fā hóngbāo.",
+        targetTranslation = "Tahun baru bagi-bagi angpao.",
+        sentenceWithBlank = "____ 发 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新年:Xīnnián", "红包。:hóngbāo.", "发:fā", "我的:Wǒde"),
+        correctAnswer = "新年,红包。",
+        audioToSpeak = "新年发红包。"
+    ),
+    Exercise(
         id = "u74_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

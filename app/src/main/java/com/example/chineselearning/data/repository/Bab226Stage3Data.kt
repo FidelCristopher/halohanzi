@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u226_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "随着春天的来临公园里百花盛开",
+        targetPinyin = "Suízhe chūntiān de láilín gōngyuán lǐ bǎihuā shèngkāi",
+        targetTranslation = "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+        dialogueSpeakerText = "近来工作比较忙我好久没去健身房了",
+        dialogueSpeakerPinyin = "Jìnlái gōngzuò bǐjiào máng wǒ hǎojiǔ méi qù jiànshēnfáng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("随着:Suízhe", "公园:gōngyuán", "里:lǐ", "的:de", "来临:láilín", "盛开:shèngkāi", "春天:chūntiān", "百花:bǎihuā"),
+        correctAnswer = "随着,春天,的,来临,公园,里,百花,盛开",
+        audioToSpeak = "随着春天的来临公园里百花盛开"
+    ),
+    Exercise(
+        id = "u226_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "近来工作比较忙我好久没去健身房了",
+        targetPinyin = "Jìnlái gōngzuò bǐjiào máng wǒ hǎojiǔ méi qù jiànshēnfáng le",
+        targetTranslation = "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+        dialogueSpeakerText = "随着春天的来临公园里百花盛开",
+        dialogueSpeakerPinyin = "Suízhe chūntiān de láilín gōngyuán lǐ bǎihuā shèngkāi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好久:hǎojiǔ", "忙:máng", "没:méi", "比较:bǐjiào", "健身房:jiànshēnfáng", "去:qù", "我:wǒ", "了:le", "工作:gōngzuò", "近来:Jìnlái"),
+        correctAnswer = "近来,工作,比较,忙,我,好久,没,去,健身房,了",
+        audioToSpeak = "近来工作比较忙我好久没去健身房了"
+    ),
+    Exercise(
+        id = "u226_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "随着春天的来临公园里百花盛开",
+        targetPinyin = "Suízhe chūntiān de láilín gōngyuán lǐ bǎihuā shèngkāi",
+        targetTranslation = "Seiring tibanya musim semi bunga-bunga mekar di taman.",
+        sentenceWithBlank = "____ 春天 的 来临 公园 里 百花 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("随着:Suízhe", "盛开:shèngkāi", "公园:gōngyuán", "里:lǐ"),
+        correctAnswer = "随着,盛开",
+        audioToSpeak = "随着春天的来临公园里百花盛开"
+    ),
+    Exercise(
+        id = "u226_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "近来工作比较忙我好久没去健身房了",
+        targetPinyin = "Jìnlái gōngzuò bǐjiào máng wǒ hǎojiǔ méi qù jiànshēnfáng le",
+        targetTranslation = "Belakangan kerja cukup sibuk, saya lama tidak ke gym.",
+        sentenceWithBlank = "____ 工作 比较 忙 我 好久 没 去 健身房 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("近来:Jìnlái", "了:le", "好久:hǎojiǔ", "忙:máng"),
+        correctAnswer = "近来,了",
+        audioToSpeak = "近来工作比较忙我好久没去健身房了"
+    ),
+    Exercise(
         id = "u226_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

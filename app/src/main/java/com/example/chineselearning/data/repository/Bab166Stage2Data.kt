@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u166_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很想故乡。",
+        targetPinyin = "Wǒ hěn xiǎng gùxiāng.",
+        targetTranslation = "Saya sangat merindukan kampung halaman.",
+        dialogueSpeakerText = "这个社区很安静。",
+        dialogueSpeakerPinyin = "Zhège shèqū hěn ānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("想:xiǎng", "很:hěn", "故乡。:gùxiāng.", "我:Wǒ"),
+        correctAnswer = "我,很,想,故乡。",
+        audioToSpeak = "我很想故乡。"
+    ),
+    Exercise(
+        id = "u166_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个社区很安静。",
+        targetPinyin = "Zhège shèqū hěn ānjìng.",
+        targetTranslation = "Lingkungan komunitas ini sangat tenang.",
+        dialogueSpeakerText = "我很想故乡。",
+        dialogueSpeakerPinyin = "Wǒ hěn xiǎng gùxiāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "社区:shèqū", "这个:Zhège", "安静。:ānjìng."),
+        correctAnswer = "这个,社区,很,安静。",
+        audioToSpeak = "这个社区很安静。"
+    ),
+    Exercise(
+        id = "u166_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很想故乡。",
+        targetPinyin = "Wǒ hěn xiǎng gùxiāng.",
+        targetTranslation = "Saya sangat merindukan kampung halaman.",
+        sentenceWithBlank = "____ 很 想 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "故乡。:gùxiāng.", "想:xiǎng", "很:hěn"),
+        correctAnswer = "我,故乡。",
+        audioToSpeak = "我很想故乡。"
+    ),
+    Exercise(
+        id = "u166_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个社区很安静。",
+        targetPinyin = "Zhège shèqū hěn ānjìng.",
+        targetTranslation = "Lingkungan komunitas ini sangat tenang.",
+        sentenceWithBlank = "____ 社区 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "安静。:ānjìng.", "很:hěn", "社区:shèqū"),
+        correctAnswer = "这个,安静。",
+        audioToSpeak = "这个社区很安静。"
+    ),
+    Exercise(
         id = "u166_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

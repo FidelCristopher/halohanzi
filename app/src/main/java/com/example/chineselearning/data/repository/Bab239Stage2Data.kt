@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u239_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "进站时请主动出示您的身份证",
+        targetPinyin = "Jìnzhàn shí qǐng zhǔdòng chūshì nínde shēnfènzhèng",
+        targetTranslation = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif.",
+        dialogueSpeakerText = "周五下午我要向经理汇报进度",
+        dialogueSpeakerPinyin = "Zhōuwǔ xiàwǔ wǒ yào xiàng jīnglǐ huìbào jìndù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "请:qǐng", "身份证:shēnfènzhèng", "进站:Jìnzhàn", "出示:chūshì", "主动:zhǔdòng", "您的:nínde"),
+        correctAnswer = "进站,时,请,主动,出示,您的,身份证",
+        audioToSpeak = "进站时请主动出示您的身份证。"
+    ),
+    Exercise(
+        id = "u239_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周五下午我要向经理汇报进度",
+        targetPinyin = "Zhōuwǔ xiàwǔ wǒ yào xiàng jīnglǐ huìbào jìndù",
+        targetTranslation = "Jumat sore saya harus melaporkan progres kepada manajer.",
+        dialogueSpeakerText = "进站时请主动出示您的身份证",
+        dialogueSpeakerPinyin = "Jìnzhàn shí qǐng zhǔdòng chūshì nínde shēnfènzhèng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("周五:Zhōuwǔ", "下午:xiàwǔ", "进度:jìndù", "经理:jīnglǐ", "汇报:huìbào", "向:xiàng", "要:yào", "我:wǒ"),
+        correctAnswer = "周五,下午,我,要,向,经理,汇报,进度",
+        audioToSpeak = "周五下午我要向经理汇报进度。"
+    ),
+    Exercise(
+        id = "u239_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "进站时请主动出示您的身份证",
+        targetPinyin = "Jìnzhàn shí qǐng zhǔdòng chūshì nínde shēnfènzhèng",
+        targetTranslation = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif.",
+        sentenceWithBlank = "____ 时 请 主动 出示 您的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("进站:Jìnzhàn", "身份证:shēnfènzhèng", "时:shí", "请:qǐng"),
+        correctAnswer = "进站,身份证",
+        audioToSpeak = "进站时请主动出示您的身份证。"
+    ),
+    Exercise(
+        id = "u239_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周五下午我要向经理汇报进度",
+        targetPinyin = "Zhōuwǔ xiàwǔ wǒ yào xiàng jīnglǐ huìbào jìndù",
+        targetTranslation = "Jumat sore saya harus melaporkan progres kepada manajer.",
+        sentenceWithBlank = "____ 下午 我 要 向 经理 汇报 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周五:Zhōuwǔ", "进度:jìndù", "下午:xiàwǔ", "经理:jīnglǐ"),
+        correctAnswer = "周五,进度",
+        audioToSpeak = "周五下午我要向经理汇报进度。"
+    ),
+    Exercise(
         id = "u239_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab156Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u156_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "气温正在上升。",
+        targetPinyin = "Qìwēn zhèngzài shàngshēng.",
+        targetTranslation = "Suhu udara sedang naik.",
+        dialogueSpeakerText = "这个行业很好。",
+        dialogueSpeakerPinyin = "Zhège hángyè hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "上升。:shàngshēng.", "气温:Qìwēn"),
+        correctAnswer = "气温,正在,上升。",
+        audioToSpeak = "气温正在上升。"
+    ),
+    Exercise(
+        id = "u156_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个行业很好。",
+        targetPinyin = "Zhège hángyè hěn hǎo.",
+        targetTranslation = "Industri ini sangat bagus.",
+        dialogueSpeakerText = "气温正在上升。",
+        dialogueSpeakerPinyin = "Qìwēn zhèngzài shàngshēng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "行业:hángyè", "这个:Zhège", "好。:hǎo."),
+        correctAnswer = "这个,行业,很,好。",
+        audioToSpeak = "这个行业很好。"
+    ),
+    Exercise(
+        id = "u156_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "气温正在上升。",
+        targetPinyin = "Qìwēn zhèngzài shàngshēng.",
+        targetTranslation = "Suhu udara sedang naik.",
+        sentenceWithBlank = "____ 正在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("气温:Qìwēn", "上升。:shàngshēng.", "正在:zhèngzài", "很:hěn"),
+        correctAnswer = "气温,上升。",
+        audioToSpeak = "气温正在上升。"
+    ),
+    Exercise(
+        id = "u156_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个行业很好。",
+        targetPinyin = "Zhège hángyè hěn hǎo.",
+        targetTranslation = "Industri ini sangat bagus.",
+        sentenceWithBlank = "____ 行业 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好。:hǎo.", "很:hěn", "行业:hángyè"),
+        correctAnswer = "这个,好。",
+        audioToSpeak = "这个行业很好。"
+    ),
+    Exercise(
         id = "u156_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

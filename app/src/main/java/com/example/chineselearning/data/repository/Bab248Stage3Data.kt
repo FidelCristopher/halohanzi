@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u248_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们正在为公司周年庆策划精彩节目",
+        targetPinyin = "Wǒmen zhèngzài wèi gōngsī zhōuniánqìng cèhuà jīngcǎi jiémù",
+        targetTranslation = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan.",
+        dialogueSpeakerText = "这片老厂房经过改造变成了艺术区",
+        dialogueSpeakerPinyin = "Zhèpiàn lǎo chǎngfáng jīngguò gǎizào biànchéngle yìshùqū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公司:gōngsī", "周年庆:zhōuniánqìng", "节目:jiémù", "为:wèi", "精彩:jīngcǎi", "我们:Wǒmen", "策划:cèhuà", "正在:zhèngzài"),
+        correctAnswer = "我们,正在,为,公司,周年庆,策划,精彩,节目",
+        audioToSpeak = "我们正在为公司周年庆策划精彩节目。"
+    ),
+    Exercise(
+        id = "u248_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这片老厂房经过改造变成了艺术区",
+        targetPinyin = "Zhèpiàn lǎo chǎngfáng jīngguò gǎizào biànchéngle yìshùqū",
+        targetTranslation = "Kawasan pabrik tua ini setelah direnovasi berubah menjadi distrik seni.",
+        dialogueSpeakerText = "我们正在为公司周年庆策划精彩节目",
+        dialogueSpeakerPinyin = "Wǒmen zhèngzài wèi gōngsī zhōuniánqìng cèhuà jīngcǎi jiémù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("改造:gǎizào", "经过:jīngguò", "厂房:chǎngfáng", "老:lǎo", "艺术区:yìshùqū", "变成了:biànchéngle", "这片:Zhèpiàn"),
+        correctAnswer = "这片,老,厂房,经过,改造,变成了,艺术区",
+        audioToSpeak = "这片老厂房经过改造变成了艺术区。"
+    ),
+    Exercise(
+        id = "u248_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们正在为公司周年庆策划精彩节目",
+        targetPinyin = "Wǒmen zhèngzài wèi gōngsī zhōuniánqìng cèhuà jīngcǎi jiémù",
+        targetTranslation = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan.",
+        sentenceWithBlank = "____ 正在 为 公司 周年庆 策划 精彩 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "节目:jiémù", "公司:gōngsī", "周年庆:zhōuniánqìng"),
+        correctAnswer = "我们,节目",
+        audioToSpeak = "我们正在为公司周年庆策划精彩节目。"
+    ),
+    Exercise(
+        id = "u248_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这片老厂房经过改造变成了艺术区",
+        targetPinyin = "Zhèpiàn lǎo chǎngfáng jīngguò gǎizào biànchéngle yìshùqū",
+        targetTranslation = "Kawasan pabrik tua ini setelah direnovasi berubah menjadi distrik seni.",
+        sentenceWithBlank = "____ 老 厂房 经过 改造 变成了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这片:Zhèpiàn", "艺术区:yìshùqū", "改造:gǎizào", "经过:jīngguò"),
+        correctAnswer = "这片,艺术区",
+        audioToSpeak = "这片老厂房经过改造变成了艺术区。"
+    ),
+    Exercise(
         id = "u248_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u235_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最近你的研究有什么新进展吗",
+        targetPinyin = "Zuìjìn nǐde yánjiū yǒu shénme xīn jìnzhǎn ma",
+        targetTranslation = "Belakangan ini apakah penelitianmu ada perkembangan baru?",
+        dialogueSpeakerText = "清洁能源行业的发展前景很好",
+        dialogueSpeakerPinyin = "Qīngjié néngyuán hángyè de fāzhǎn qiánjǐng hěn hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "吗:ma", "你的:nǐde", "什么:shénme", "新:xīn", "进展:jìnzhǎn", "研究:yánjiū", "最近:Zuìjìn"),
+        correctAnswer = "最近,你的,研究,有,什么,新,进展,吗",
+        audioToSpeak = "最近你的研究有什么新进展吗。"
+    ),
+    Exercise(
+        id = "u235_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清洁能源行业的发展前景很好",
+        targetPinyin = "Qīngjié néngyuán hángyè de fāzhǎn qiánjǐng hěn hǎo",
+        targetTranslation = "Prospek perkembangan industri energi bersih sangat bagus.",
+        dialogueSpeakerText = "最近你的研究有什么新进展吗",
+        dialogueSpeakerPinyin = "Zuìjìn nǐde yánjiū yǒu shénme xīn jìnzhǎn ma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "能源:néngyuán", "前景:qiánjǐng", "很:hěn", "发展:fāzhǎn", "的:de", "行业:hángyè", "清洁:Qīngjié"),
+        correctAnswer = "清洁,能源,行业,的,发展,前景,很,好",
+        audioToSpeak = "清洁能源行业的发展前景很好。"
+    ),
+    Exercise(
+        id = "u235_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最近你的研究有什么新进展吗",
+        targetPinyin = "Zuìjìn nǐde yánjiū yǒu shénme xīn jìnzhǎn ma",
+        targetTranslation = "Belakangan ini apakah penelitianmu ada perkembangan baru?",
+        sentenceWithBlank = "____ 你的 研究 有 什么 新 进展 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最近:Zuìjìn", "吗:ma", "有:yǒu", "你的:nǐde"),
+        correctAnswer = "最近,吗",
+        audioToSpeak = "最近你的研究有什么新进展吗。"
+    ),
+    Exercise(
+        id = "u235_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清洁能源行业的发展前景很好",
+        targetPinyin = "Qīngjié néngyuán hángyè de fāzhǎn qiánjǐng hěn hǎo",
+        targetTranslation = "Prospek perkembangan industri energi bersih sangat bagus.",
+        sentenceWithBlank = "____ 能源 行业 的 发展 前景 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清洁:Qīngjié", "好:hǎo", "能源:néngyuán", "前景:qiánjǐng"),
+        correctAnswer = "清洁,好",
+        audioToSpeak = "清洁能源行业的发展前景很好。"
+    ),
+    Exercise(
         id = "u235_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u207_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他卷起袖子开始帮妈妈洗菜",
+        targetPinyin = "Tā juǎn qǐ xiùzi kāishǐ bāng māma xǐcài",
+        targetTranslation = "Dia menggulung lengan baju mulai membantu ibu mencuci sayur.",
+        dialogueSpeakerText = "晚上风凉出门披件外套吧",
+        dialogueSpeakerPinyin = "Wǎnshang fēng liáng chūmén pī jiàn wàitào ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:māma", "洗菜:xǐcài", "开始:kāishǐ", "他:Tā", "起:qǐ", "帮:bāng", "袖子:xiùzi", "卷:juǎn"),
+        correctAnswer = "他,卷,起,袖子,开始,帮,妈妈,洗菜",
+        audioToSpeak = "他卷起袖子开始帮妈妈洗菜"
+    ),
+    Exercise(
+        id = "u207_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚上风凉出门披件外套吧",
+        targetPinyin = "Wǎnshang fēng liáng chūmén pī jiàn wàitào ba",
+        targetTranslation = "Malam hari angin dingin, sampirkan jaket saat keluar.",
+        dialogueSpeakerText = "他卷起袖子开始帮妈妈洗菜",
+        dialogueSpeakerPinyin = "Tā juǎn qǐ xiùzi kāishǐ bāng māma xǐcài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("外套:wàitào", "风:fēng", "件:jiàn", "凉:liáng", "吧:ba", "出门:chūmén", "晚上:Wǎnshang", "披:pī"),
+        correctAnswer = "晚上,风,凉,出门,披,件,外套,吧",
+        audioToSpeak = "晚上风凉出门披件外套吧"
+    ),
+    Exercise(
+        id = "u207_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他卷起袖子开始帮妈妈洗菜",
+        targetPinyin = "Tā juǎn qǐ xiùzi kāishǐ bāng māma xǐcài",
+        targetTranslation = "Dia menggulung lengan baju mulai membantu ibu mencuci sayur.",
+        sentenceWithBlank = "____ 卷 起 袖子 开始 帮 妈妈 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "洗菜:xǐcài", "妈妈:māma", "开始:kāishǐ"),
+        correctAnswer = "他,洗菜",
+        audioToSpeak = "他卷起袖子开始帮妈妈洗菜"
+    ),
+    Exercise(
+        id = "u207_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚上风凉出门披件外套吧",
+        targetPinyin = "Wǎnshang fēng liáng chūmén pī jiàn wàitào ba",
+        targetTranslation = "Malam hari angin dingin, sampirkan jaket saat keluar.",
+        sentenceWithBlank = "____ 风 凉 出门 披 件 外套 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚上:Wǎnshang", "吧:ba", "外套:wàitào", "风:fēng"),
+        correctAnswer = "晚上,吧",
+        audioToSpeak = "晚上风凉出门披件外套吧"
+    ),
+    Exercise(
         id = "u207_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

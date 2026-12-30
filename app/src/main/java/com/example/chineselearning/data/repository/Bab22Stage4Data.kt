@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u22_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢走路去上班",
+        targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
+        targetTranslation = "Saya suka jalan kaki pergi kerja.",
+        dialogueSpeakerText = "这条路很宽敞",
+        dialogueSpeakerPinyin = "Zhè tiáo lù hěn kuānchǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "我:Wǒ", "走路:zǒulù", "上班:shàngbān", "喜欢:xǐhuan"),
+        correctAnswer = "我,喜欢,走路,去,上班",
+        audioToSpeak = "我喜欢走路去上班。"
+    ),
+    Exercise(
+        id = "u22_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条路很宽敞",
+        targetPinyin = "Zhè tiáo lù hěn kuānchǎng",
+        targetTranslation = "Jalan ini sangat lebar.",
+        dialogueSpeakerText = "我喜欢走路去上班",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("条:tiáo", "这:Zhè", "很:hěn", "路:lù", "宽敞:kuānchǎng"),
+        correctAnswer = "这,条,路,很,宽敞",
+        audioToSpeak = "这条路很宽敞。"
+    ),
+    Exercise(
+        id = "u22_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢走路去上班",
+        targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
+        targetTranslation = "Saya suka jalan kaki pergi kerja.",
+        sentenceWithBlank = "____ 喜欢 走路 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上班:shàngbān", "去:qù", "走路:zǒulù"),
+        correctAnswer = "我,上班",
+        audioToSpeak = "我喜欢走路去上班。"
+    ),
+    Exercise(
+        id = "u22_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条路很宽敞",
+        targetPinyin = "Zhè tiáo lù hěn kuānchǎng",
+        targetTranslation = "Jalan ini sangat lebar.",
+        sentenceWithBlank = "____ 条 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "宽敞:kuānchǎng", "条:tiáo", "很:hěn"),
+        correctAnswer = "这,宽敞",
+        audioToSpeak = "这条路很宽敞。"
+    ),
+    Exercise(
         id = "u22_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

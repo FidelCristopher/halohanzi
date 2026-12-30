@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab176Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u176_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家先后到了。",
+        targetPinyin = "Dàjiā xiānhòu dào le.",
+        targetTranslation = "Semua orang tiba berturut-turut.",
+        dialogueSpeakerText = "今年工作很顺。",
+        dialogueSpeakerPinyin = "Jīnnián gōngzuò hěn shùn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家:Dàjiā", "到:dào", "先后:xiānhòu", "了。:le."),
+        correctAnswer = "大家,先后,到,了。",
+        audioToSpeak = "大家先后到了。"
+    ),
+    Exercise(
+        id = "u176_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年工作很顺。",
+        targetPinyin = "Jīnnián gōngzuò hěn shùn.",
+        targetTranslation = "Pekerjaan tahun ini sangat lancar.",
+        dialogueSpeakerText = "大家先后到了。",
+        dialogueSpeakerPinyin = "Dàjiā xiānhòu dào le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "工作:gōngzuò", "顺。:shùn.", "今年:Jīnnián"),
+        correctAnswer = "今年,工作,很,顺。",
+        audioToSpeak = "今年工作很顺。"
+    ),
+    Exercise(
+        id = "u176_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家先后到了。",
+        targetPinyin = "Dàjiā xiānhòu dào le.",
+        targetTranslation = "Semua orang tiba berturut-turut.",
+        sentenceWithBlank = "____ 先后 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "了。:le.", "到:dào", "先后:xiānhòu"),
+        correctAnswer = "大家,了。",
+        audioToSpeak = "大家先后到了。"
+    ),
+    Exercise(
+        id = "u176_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年工作很顺。",
+        targetPinyin = "Jīnnián gōngzuò hěn shùn.",
+        targetTranslation = "Pekerjaan tahun ini sangat lancar.",
+        sentenceWithBlank = "____ 工作 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "顺。:shùn.", "很:hěn", "工作:gōngzuò"),
+        correctAnswer = "今年,顺。",
+        audioToSpeak = "今年工作很顺。"
+    ),
+    Exercise(
         id = "u176_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u247_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "起初我觉得中文很难现在越来越喜欢",
+        targetPinyin = "Qǐchū wǒ juéde Zhōngwén hěnnán xiànzài yuèláiyuè xǐhuan",
+        targetTranslation = "Awalnya saya merasa Mandarin sulit, sekarang makin suka.",
+        dialogueSpeakerText = "运动员们站在起点准备鸣枪起跑",
+        dialogueSpeakerPinyin = "Yùndòngyuánmen zhànzài qǐdiǎn zhǔnbèi míngqiāng qǐpǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很难:hěnnán", "现在:xiànzài", "我:wǒ", "中文:Zhōngwén", "起初:Qǐchū", "越来越:yuèláiyuè", "觉得:juéde", "喜欢:xǐhuan"),
+        correctAnswer = "起初,我,觉得,中文,很难,现在,越来越,喜欢",
+        audioToSpeak = "起初我觉得中文很难现在越来越喜欢。"
+    ),
+    Exercise(
+        id = "u247_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "运动员们站在起点准备鸣枪起跑",
+        targetPinyin = "Yùndòngyuánmen zhànzài qǐdiǎn zhǔnbèi míngqiāng qǐpǎo",
+        targetTranslation = "Para atlet berdiri di garis start bersiap berlari.",
+        dialogueSpeakerText = "起初我觉得中文很难现在越来越喜欢",
+        dialogueSpeakerPinyin = "Qǐchū wǒ juéde Zhōngwén hěnnán xiànzài yuèláiyuè xǐhuan",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("鸣枪:míngqiāng", "站在:zhànzài", "准备:zhǔnbèi", "起跑:qǐpǎo", "运动员们:Yùndòngyuánmen", "起点:qǐdiǎn"),
+        correctAnswer = "运动员们,站在,起点,准备,鸣枪,起跑",
+        audioToSpeak = "运动员们站在起点准备鸣枪起跑。"
+    ),
+    Exercise(
+        id = "u247_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "起初我觉得中文很难现在越来越喜欢",
+        targetPinyin = "Qǐchū wǒ juéde Zhōngwén hěnnán xiànzài yuèláiyuè xǐhuan",
+        targetTranslation = "Awalnya saya merasa Mandarin sulit, sekarang makin suka.",
+        sentenceWithBlank = "____ 我 觉得 中文 很难 现在 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("起初:Qǐchū", "喜欢:xǐhuan", "很难:hěnnán", "现在:xiànzài"),
+        correctAnswer = "起初,喜欢",
+        audioToSpeak = "起初我觉得中文很难现在越来越喜欢。"
+    ),
+    Exercise(
+        id = "u247_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "运动员们站在起点准备鸣枪起跑",
+        targetPinyin = "Yùndòngyuánmen zhànzài qǐdiǎn zhǔnbèi míngqiāng qǐpǎo",
+        targetTranslation = "Para atlet berdiri di garis start bersiap berlari.",
+        sentenceWithBlank = "____ 站在 起点 准备 鸣枪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("运动员们:Yùndòngyuánmen", "起跑:qǐpǎo", "鸣枪:míngqiāng", "站在:zhànzài"),
+        correctAnswer = "运动员们,起跑",
+        audioToSpeak = "运动员们站在起点准备鸣枪起跑。"
+    ),
+    Exercise(
         id = "u247_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

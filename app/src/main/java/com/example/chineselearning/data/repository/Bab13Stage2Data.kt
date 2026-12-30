@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab13Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u13_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天天气怎么样",
+        targetPinyin = "Míngtiān tiānqì zěnmeyàng",
+        targetTranslation = "Besok cuacanya bagaimana?",
+        dialogueSpeakerText = "今天中午真热",
+        dialogueSpeakerPinyin = "Jīntiān zhōngwǔ zhēn rè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明天:Míngtiān", "怎么样:zěnmeyàng", "天气:tiānqì"),
+        correctAnswer = "明天,天气,怎么样",
+        audioToSpeak = "明天天气怎么样。"
+    ),
+    Exercise(
+        id = "u13_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天中午真热",
+        targetPinyin = "Jīntiān zhōngwǔ zhēn rè",
+        targetTranslation = "Siang hari ini panas sekali.",
+        dialogueSpeakerText = "明天天气怎么样",
+        dialogueSpeakerPinyin = "Míngtiān tiānqì zěnmeyàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "热:rè", "中午:zhōngwǔ", "今天:Jīntiān"),
+        correctAnswer = "今天,中午,真,热",
+        audioToSpeak = "今天中午真热。"
+    ),
+    Exercise(
+        id = "u13_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天天气怎么样",
+        targetPinyin = "Míngtiān tiānqì zěnmeyàng",
+        targetTranslation = "Besok cuacanya bagaimana?",
+        sentenceWithBlank = "____ 天气 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "怎么样:zěnmeyàng", "天气:tiānqì", "真:zhēn"),
+        correctAnswer = "明天,怎么样",
+        audioToSpeak = "明天天气怎么样。"
+    ),
+    Exercise(
+        id = "u13_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天中午真热",
+        targetPinyin = "Jīntiān zhōngwǔ zhēn rè",
+        targetTranslation = "Siang hari ini panas sekali.",
+        sentenceWithBlank = "____ 中午 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "热:rè", "真:zhēn", "中午:zhōngwǔ"),
+        correctAnswer = "今天,热",
+        audioToSpeak = "今天中午真热。"
+    ),
+    Exercise(
         id = "u13_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

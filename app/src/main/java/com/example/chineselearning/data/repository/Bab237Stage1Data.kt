@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u237_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这两家公司决定明年正式合并",
+        targetPinyin = "Zhè liǎngjiā gōngsī juédìng míngnián zhèngshì hébìng",
+        targetTranslation = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan.",
+        dialogueSpeakerText = "他毕业后进入一家大型集团工作",
+        dialogueSpeakerPinyin = "Tā bìyè hòu jìnrù yìjiā dàxíng jítuán gōngzuò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正式:zhèngshì", "这:Zhè", "决定:juédìng", "合并:hébìng", "明年:míngnián", "公司:gōngsī", "两家:liǎngjiā"),
+        correctAnswer = "这,两家,公司,决定,明年,正式,合并",
+        audioToSpeak = "这两家公司决定明年正式合并。"
+    ),
+    Exercise(
+        id = "u237_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他毕业后进入一家大型集团工作",
+        targetPinyin = "Tā bìyè hòu jìnrù yìjiā dàxíng jítuán gōngzuò",
+        targetTranslation = "Setelah lulus, dia masuk bekerja di sebuah grup perusahaan besar.",
+        dialogueSpeakerText = "这两家公司决定明年正式合并",
+        dialogueSpeakerPinyin = "Zhè liǎngjiā gōngsī juédìng míngnián zhèngshì hébìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大型:dàxíng", "毕业:bìyè", "一家:yìjiā", "集团:jítuán", "工作:gōngzuò", "后:hòu", "进入:jìnrù", "他:Tā"),
+        correctAnswer = "他,毕业,后,进入,一家,大型,集团,工作",
+        audioToSpeak = "他毕业后进入一家大型集团工作。"
+    ),
+    Exercise(
+        id = "u237_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这两家公司决定明年正式合并",
+        targetPinyin = "Zhè liǎngjiā gōngsī juédìng míngnián zhèngshì hébìng",
+        targetTranslation = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan.",
+        sentenceWithBlank = "____ 两家 公司 决定 明年 正式 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "合并:hébìng", "正式:zhèngshì", "决定:juédìng"),
+        correctAnswer = "这,合并",
+        audioToSpeak = "这两家公司决定明年正式合并。"
+    ),
+    Exercise(
+        id = "u237_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他毕业后进入一家大型集团工作",
+        targetPinyin = "Tā bìyè hòu jìnrù yìjiā dàxíng jítuán gōngzuò",
+        targetTranslation = "Setelah lulus, dia masuk bekerja di sebuah grup perusahaan besar.",
+        sentenceWithBlank = "____ 毕业 后 进入 一家 大型 集团 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工作:gōngzuò", "大型:dàxíng", "毕业:bìyè"),
+        correctAnswer = "他,工作",
+        audioToSpeak = "他毕业后进入一家大型集团工作。"
+    ),
+    Exercise(
         id = "u237_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

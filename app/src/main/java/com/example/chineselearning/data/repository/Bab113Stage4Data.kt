@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u113_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是一件大事。",
+        targetPinyin = "Zhè shì yī jiàn dàshì.",
+        targetTranslation = "Ini adalah urusan besar.",
+        dialogueSpeakerText = "你搞错了。",
+        dialogueSpeakerPinyin = "Nǐ gǎo cuò le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大事。:dàshì.", "一:yī", "件:jiàn", "是:shì", "这:Zhè"),
+        correctAnswer = "这,是,一,件,大事。",
+        audioToSpeak = "这是一件大事。"
+    ),
+    Exercise(
+        id = "u113_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你搞错了。",
+        targetPinyin = "Nǐ gǎo cuò le.",
+        targetTranslation = "Kamu salah mengerti.",
+        dialogueSpeakerText = "这是一件大事。",
+        dialogueSpeakerPinyin = "Zhè shì yī jiàn dàshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("错:cuò", "搞:gǎo", "了。:le.", "你:Nǐ"),
+        correctAnswer = "你,搞,错,了。",
+        audioToSpeak = "你搞错了。"
+    ),
+    Exercise(
+        id = "u113_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是一件大事。",
+        targetPinyin = "Zhè shì yī jiàn dàshì.",
+        targetTranslation = "Ini adalah urusan besar.",
+        sentenceWithBlank = "____ 是 一 件 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "大事。:dàshì.", "一:yī", "件:jiàn"),
+        correctAnswer = "这,大事。",
+        audioToSpeak = "这是一件大事。"
+    ),
+    Exercise(
+        id = "u113_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你搞错了。",
+        targetPinyin = "Nǐ gǎo cuò le.",
+        targetTranslation = "Kamu salah mengerti.",
+        sentenceWithBlank = "____ 搞 错 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了。:le.", "错:cuò", "搞:gǎo"),
+        correctAnswer = "你,了。",
+        audioToSpeak = "你搞错了。"
+    ),
+    Exercise(
         id = "u113_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

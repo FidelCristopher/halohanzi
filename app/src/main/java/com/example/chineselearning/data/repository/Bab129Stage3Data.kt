@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u129_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请妥善保管药品。",
+        targetPinyin = "Qǐng tuǒshàn bǎoguǎn yàopǐn.",
+        targetTranslation = "Harap simpan obat-obatan dengan baik.",
+        dialogueSpeakerText = "水果含有丰富维生素。",
+        dialogueSpeakerPinyin = "Shuǐguǒ hányǒu fēngfù wéishēngsù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("保管:bǎoguǎn", "请:Qǐng", "妥善:tuǒshàn", "药品。:yàopǐn."),
+        correctAnswer = "请,妥善,保管,药品。",
+        audioToSpeak = "请妥善保管药品。"
+    ),
+    Exercise(
+        id = "u129_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水果含有丰富维生素。",
+        targetPinyin = "Shuǐguǒ hányǒu fēngfù wéishēngsù.",
+        targetTranslation = "Buah mengandung banyak vitamin.",
+        dialogueSpeakerText = "请妥善保管药品。",
+        dialogueSpeakerPinyin = "Qǐng tuǒshàn bǎoguǎn yàopǐn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("维生素。:wéishēngsù.", "丰富:fēngfù", "水果:Shuǐguǒ", "含有:hányǒu"),
+        correctAnswer = "水果,含有,丰富,维生素。",
+        audioToSpeak = "水果含有丰富维生素。"
+    ),
+    Exercise(
+        id = "u129_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请妥善保管药品。",
+        targetPinyin = "Qǐng tuǒshàn bǎoguǎn yàopǐn.",
+        targetTranslation = "Harap simpan obat-obatan dengan baik.",
+        sentenceWithBlank = "____ 妥善 保管 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "药品。:yàopǐn.", "保管:bǎoguǎn", "妥善:tuǒshàn"),
+        correctAnswer = "请,药品。",
+        audioToSpeak = "请妥善保管药品。"
+    ),
+    Exercise(
+        id = "u129_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水果含有丰富维生素。",
+        targetPinyin = "Shuǐguǒ hányǒu fēngfù wéishēngsù.",
+        targetTranslation = "Buah mengandung banyak vitamin.",
+        sentenceWithBlank = "____ 含有 丰富 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水果:Shuǐguǒ", "维生素。:wéishēngsù.", "丰富:fēngfù", "含有:hányǒu"),
+        correctAnswer = "水果,维生素。",
+        audioToSpeak = "水果含有丰富维生素。"
+    ),
+    Exercise(
         id = "u129_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

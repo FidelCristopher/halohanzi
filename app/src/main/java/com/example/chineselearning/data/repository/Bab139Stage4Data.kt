@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u139_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个问题一直存在。",
+        targetPinyin = "Zhège wèntí yīzhí cúnzài.",
+        targetTranslation = "Masalah ini selalu ada.",
+        dialogueSpeakerText = "她讲得很生动。",
+        dialogueSpeakerPinyin = "Tā jiǎng de hěn shēngdòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "存在。:cúnzài.", "问题:wèntí", "一直:yīzhí"),
+        correctAnswer = "这个,问题,一直,存在。",
+        audioToSpeak = "这个问题一直存在。"
+    ),
+    Exercise(
+        id = "u139_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她讲得很生动。",
+        targetPinyin = "Tā jiǎng de hěn shēngdòng.",
+        targetTranslation = "Dia bercerita dengan sangat hidup.",
+        dialogueSpeakerText = "这个问题一直存在。",
+        dialogueSpeakerPinyin = "Zhège wèntí yīzhí cúnzài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生动。:shēngdòng.", "得:de", "她:Tā", "很:hěn", "讲:jiǎng"),
+        correctAnswer = "她,讲,得,很,生动。",
+        audioToSpeak = "她讲得很生动。"
+    ),
+    Exercise(
+        id = "u139_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个问题一直存在。",
+        targetPinyin = "Zhège wèntí yīzhí cúnzài.",
+        targetTranslation = "Masalah ini selalu ada.",
+        sentenceWithBlank = "____ 问题 一直 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "存在。:cúnzài.", "问题:wèntí", "一直:yīzhí"),
+        correctAnswer = "这个,存在。",
+        audioToSpeak = "这个问题一直存在。"
+    ),
+    Exercise(
+        id = "u139_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她讲得很生动。",
+        targetPinyin = "Tā jiǎng de hěn shēngdòng.",
+        targetTranslation = "Dia bercerita dengan sangat hidup.",
+        sentenceWithBlank = "____ 讲 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "生动。:shēngdòng.", "得:de", "很:hěn"),
+        correctAnswer = "她,生动。",
+        audioToSpeak = "她讲得很生动。"
+    ),
+    Exercise(
         id = "u139_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

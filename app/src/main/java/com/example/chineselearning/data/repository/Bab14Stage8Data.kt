@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u14_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "树上有两只小鸟",
+        targetPinyin = "Shùshàng yǒu liǎng zhī xiǎoniǎo",
+        targetTranslation = "Di atas pohon ada dua ekor burung kecil.",
+        dialogueSpeakerText = "这朵花真漂亮",
+        dialogueSpeakerPinyin = "Zhè duǒ huā zhēn piàoliang",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "两:liǎng", "小鸟:xiǎoniǎo", "树上:Shùshàng", "只:zhī"),
+        correctAnswer = "树上,有,两,只,小鸟",
+        audioToSpeak = "树上有两只小鸟。"
+    ),
+    Exercise(
+        id = "u14_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这朵花真漂亮",
+        targetPinyin = "Zhè duǒ huā zhēn piàoliang",
+        targetTranslation = "Bunga ini benar-benar indah.",
+        dialogueSpeakerText = "树上有两只小鸟",
+        dialogueSpeakerPinyin = "Shùshàng yǒu liǎng zhī xiǎoniǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "花:huā", "真:zhēn", "朵:duǒ", "漂亮:piàoliang"),
+        correctAnswer = "这,朵,花,真,漂亮",
+        audioToSpeak = "这朵花真漂亮。"
+    ),
+    Exercise(
+        id = "u14_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "树上有两只小鸟",
+        targetPinyin = "Shùshàng yǒu liǎng zhī xiǎoniǎo",
+        targetTranslation = "Di atas pohon ada dua ekor burung kecil.",
+        sentenceWithBlank = "____ 有 两 只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("树上:Shùshàng", "小鸟:xiǎoniǎo", "有:yǒu", "两:liǎng"),
+        correctAnswer = "树上,小鸟",
+        audioToSpeak = "树上有两只小鸟。"
+    ),
+    Exercise(
+        id = "u14_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这朵花真漂亮",
+        targetPinyin = "Zhè duǒ huā zhēn piàoliang",
+        targetTranslation = "Bunga ini benar-benar indah.",
+        sentenceWithBlank = "____ 朵 花 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "漂亮:piàoliang", "花:huā", "真:zhēn"),
+        correctAnswer = "这,漂亮",
+        audioToSpeak = "这朵花真漂亮。"
+    ),
+    Exercise(
         id = "u14_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

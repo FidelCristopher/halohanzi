@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u173_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只小猫很胆小。",
+        targetPinyin = "Zhèzhī xiǎomāo hěn dǎnxiǎo.",
+        targetTranslation = "Kucing kecil ini sangat penakut.",
+        dialogueSpeakerText = "三小于五。",
+        dialogueSpeakerPinyin = "Sān xiǎoyú wǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这只:Zhèzhī", "胆小。:dǎnxiǎo.", "小猫:xiǎomāo", "很:hěn"),
+        correctAnswer = "这只,小猫,很,胆小。",
+        audioToSpeak = "这只小猫很胆小。"
+    ),
+    Exercise(
+        id = "u173_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "三小于五。",
+        targetPinyin = "Sān xiǎoyú wǔ.",
+        targetTranslation = "Tiga kurang dari lima.",
+        dialogueSpeakerText = "这只小猫很胆小。",
+        dialogueSpeakerPinyin = "Zhèzhī xiǎomāo hěn dǎnxiǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("三:Sān", "五。:wǔ.", "小于:xiǎoyú"),
+        correctAnswer = "三,小于,五。",
+        audioToSpeak = "三小于五。"
+    ),
+    Exercise(
+        id = "u173_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只小猫很胆小。",
+        targetPinyin = "Zhèzhī xiǎomāo hěn dǎnxiǎo.",
+        targetTranslation = "Kucing kecil ini sangat penakut.",
+        sentenceWithBlank = "____ 小猫 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这只:Zhèzhī", "胆小。:dǎnxiǎo.", "小猫:xiǎomāo", "很:hěn"),
+        correctAnswer = "这只,胆小。",
+        audioToSpeak = "这只小猫很胆小。"
+    ),
+    Exercise(
+        id = "u173_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "三小于五。",
+        targetPinyin = "Sān xiǎoyú wǔ.",
+        targetTranslation = "Tiga kurang dari lima.",
+        sentenceWithBlank = "____ 小于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("三:Sān", "五。:wǔ.", "小于:xiǎoyú", "这只:Zhèzhī"),
+        correctAnswer = "三,五。",
+        audioToSpeak = "三小于五。"
+    ),
+    Exercise(
         id = "u173_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

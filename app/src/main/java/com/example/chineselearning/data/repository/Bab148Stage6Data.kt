@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u148_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这车装了两吨。",
+        targetPinyin = "Zhèchē zhuāng le liǎng dūn.",
+        targetTranslation = "Truk ini memuat dua ton.",
+        dialogueSpeakerText = "吹来一阵凉风。",
+        dialogueSpeakerPinyin = "Chuī lái yí zhèn liángfēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这车:Zhèchē", "两:liǎng", "吨。:dūn.", "装:zhuāng", "了:le"),
+        correctAnswer = "这车,装,了,两,吨。",
+        audioToSpeak = "这车装了两吨。"
+    ),
+    Exercise(
+        id = "u148_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吹来一阵凉风。",
+        targetPinyin = "Chuī lái yí zhèn liángfēng.",
+        targetTranslation = "Berembus sejenak angin sejuk.",
+        dialogueSpeakerText = "这车装了两吨。",
+        dialogueSpeakerPinyin = "Zhèchē zhuāng le liǎng dūn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吹:Chuī", "凉风。:liángfēng.", "阵:zhèn", "一:yí", "来:lái"),
+        correctAnswer = "吹,来,一,阵,凉风。",
+        audioToSpeak = "吹来一阵凉风。"
+    ),
+    Exercise(
+        id = "u148_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这车装了两吨。",
+        targetPinyin = "Zhèchē zhuāng le liǎng dūn.",
+        targetTranslation = "Truk ini memuat dua ton.",
+        sentenceWithBlank = "____ 装 了 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这车:Zhèchē", "吨。:dūn.", "两:liǎng", "装:zhuāng"),
+        correctAnswer = "这车,吨。",
+        audioToSpeak = "这车装了两吨。"
+    ),
+    Exercise(
+        id = "u148_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吹来一阵凉风。",
+        targetPinyin = "Chuī lái yí zhèn liángfēng.",
+        targetTranslation = "Berembus sejenak angin sejuk.",
+        sentenceWithBlank = "____ 来 一 阵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吹:Chuī", "凉风。:liángfēng.", "阵:zhèn", "一:yí"),
+        correctAnswer = "吹,凉风。",
+        audioToSpeak = "吹来一阵凉风。"
+    ),
+    Exercise(
         id = "u148_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

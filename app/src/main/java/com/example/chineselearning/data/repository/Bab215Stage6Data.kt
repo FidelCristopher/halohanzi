@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u215_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "院子里那棵苹果树今年结了很多果子",
+        targetPinyin = "Yuànzi lǐ nà kē píngguǒshù jīnnián jiē le hěnduō guǒzi",
+        targetTranslation = "Pohon apel di halaman tahun ini berbuah sangat banyak.",
+        dialogueSpeakerText = "任何物体在地球上都会受到重力作用",
+        dialogueSpeakerPinyin = "Rènhé wùtǐ zài dìqiú shàng dōu huì shòudào zhònglì zuòyòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很多:hěnduō", "里:lǐ", "院子:Yuànzi", "棵:kē", "结:jiē", "果子:guǒzi", "那:nà", "苹果树:píngguǒshù", "今年:jīnnián", "了:le"),
+        correctAnswer = "院子,里,那,棵,苹果树,今年,结,了,很多,果子",
+        audioToSpeak = "院子里那棵苹果树今年结了很多果子"
+    ),
+    Exercise(
+        id = "u215_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "任何物体在地球上都会受到重力作用",
+        targetPinyin = "Rènhé wùtǐ zài dìqiú shàng dōu huì shòudào zhònglì zuòyòng",
+        targetTranslation = "Benda apa pun di bumi akan mengalami gaya gravitasi.",
+        dialogueSpeakerText = "院子里那棵苹果树今年结了很多果子",
+        dialogueSpeakerPinyin = "Yuànzi lǐ nà kē píngguǒshù jīnnián jiē le hěnduō guǒzi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("地球:dìqiú", "重力:zhònglì", "作用:zuòyòng", "任何:Rènhé", "会:huì", "都:dōu", "上:shàng", "物体:wùtǐ", "受到:shòudào", "在:zài"),
+        correctAnswer = "任何,物体,在,地球,上,都,会,受到,重力,作用",
+        audioToSpeak = "任何物体在地球上都会受到重力作用"
+    ),
+    Exercise(
+        id = "u215_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "院子里那棵苹果树今年结了很多果子",
+        targetPinyin = "Yuànzi lǐ nà kē píngguǒshù jīnnián jiē le hěnduō guǒzi",
+        targetTranslation = "Pohon apel di halaman tahun ini berbuah sangat banyak.",
+        sentenceWithBlank = "____ 里 那 棵 苹果树 今年 结 了 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("院子:Yuànzi", "果子:guǒzi", "很多:hěnduō", "里:lǐ"),
+        correctAnswer = "院子,果子",
+        audioToSpeak = "院子里那棵苹果树今年结了很多果子"
+    ),
+    Exercise(
+        id = "u215_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "任何物体在地球上都会受到重力作用",
+        targetPinyin = "Rènhé wùtǐ zài dìqiú shàng dōu huì shòudào zhònglì zuòyòng",
+        targetTranslation = "Benda apa pun di bumi akan mengalami gaya gravitasi.",
+        sentenceWithBlank = "____ 物体 在 地球 上 都 会 受到 重力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("任何:Rènhé", "作用:zuòyòng", "地球:dìqiú", "重力:zhònglì"),
+        correctAnswer = "任何,作用",
+        audioToSpeak = "任何物体在地球上都会受到重力作用"
+    ),
+    Exercise(
         id = "u215_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

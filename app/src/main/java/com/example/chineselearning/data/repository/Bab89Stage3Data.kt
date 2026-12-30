@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u89_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我忘带钥匙了！",
+        targetPinyin = "Wǒ wàng dài yàoshi le!",
+        targetTranslation = "Saya lupa membawa kunci!",
+        dialogueSpeakerText = "盒子里是什么？",
+        dialogueSpeakerPinyin = "Hézi lǐ shì shénme?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "了！:le!", "钥匙:yàoshi", "带:dài", "忘:wàng"),
+        correctAnswer = "我,忘,带,钥匙,了！",
+        audioToSpeak = "我忘带钥匙了！"
+    ),
+    Exercise(
+        id = "u89_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "盒子里是什么？",
+        targetPinyin = "Hézi lǐ shì shénme?",
+        targetTranslation = "Di dalam kotak ada apa?",
+        dialogueSpeakerText = "我忘带钥匙了！",
+        dialogueSpeakerPinyin = "Wǒ wàng dài yàoshi le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "盒子:Hézi", "里:lǐ", "什么？:shénme?"),
+        correctAnswer = "盒子,里,是,什么？",
+        audioToSpeak = "盒子里是什么？"
+    ),
+    Exercise(
+        id = "u89_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我忘带钥匙了！",
+        targetPinyin = "Wǒ wàng dài yàoshi le!",
+        targetTranslation = "Saya lupa membawa kunci!",
+        sentenceWithBlank = "____ 忘 带 钥匙 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了！:le!", "钥匙:yàoshi", "带:dài"),
+        correctAnswer = "我,了！",
+        audioToSpeak = "我忘带钥匙了！"
+    ),
+    Exercise(
+        id = "u89_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "盒子里是什么？",
+        targetPinyin = "Hézi lǐ shì shénme?",
+        targetTranslation = "Di dalam kotak ada apa?",
+        sentenceWithBlank = "____ 里 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("盒子:Hézi", "什么？:shénme?", "是:shì", "里:lǐ"),
+        correctAnswer = "盒子,什么？",
+        audioToSpeak = "盒子里是什么？"
+    ),
+    Exercise(
         id = "u89_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

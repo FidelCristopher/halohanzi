@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u88_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个菜太辣了。",
+        targetPinyin = "Zhège cài tài là le.",
+        targetTranslation = "Masakan ini terlalu pedas.",
+        dialogueSpeakerText = "这杯咖啡有点苦。",
+        dialogueSpeakerPinyin = "Zhè bēi kāfēi yǒudiǎn kǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "这个:Zhège", "太:tài", "辣:là", "菜:cài"),
+        correctAnswer = "这个,菜,太,辣,了。",
+        audioToSpeak = "这个菜太辣了。"
+    ),
+    Exercise(
+        id = "u88_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这杯咖啡有点苦。",
+        targetPinyin = "Zhè bēi kāfēi yǒudiǎn kǔ.",
+        targetTranslation = "Secangkir kopi ini agak pahit.",
+        dialogueSpeakerText = "这个菜太辣了。",
+        dialogueSpeakerPinyin = "Zhège cài tài là le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "咖啡:kāfēi", "杯:bēi", "有点:yǒudiǎn", "苦。:kǔ."),
+        correctAnswer = "这,杯,咖啡,有点,苦。",
+        audioToSpeak = "这杯咖啡有点苦。"
+    ),
+    Exercise(
+        id = "u88_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个菜太辣了。",
+        targetPinyin = "Zhège cài tài là le.",
+        targetTranslation = "Masakan ini terlalu pedas.",
+        sentenceWithBlank = "____ 菜 太 辣 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "了。:le.", "太:tài", "辣:là"),
+        correctAnswer = "这个,了。",
+        audioToSpeak = "这个菜太辣了。"
+    ),
+    Exercise(
+        id = "u88_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这杯咖啡有点苦。",
+        targetPinyin = "Zhè bēi kāfēi yǒudiǎn kǔ.",
+        targetTranslation = "Secangkir kopi ini agak pahit.",
+        sentenceWithBlank = "____ 杯 咖啡 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "苦。:kǔ.", "咖啡:kāfēi", "杯:bēi"),
+        correctAnswer = "这,苦。",
+        audioToSpeak = "这杯咖啡有点苦。"
+    ),
+    Exercise(
         id = "u88_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

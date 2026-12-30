@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u195_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我们一同去机场接他吧",
+        targetPinyin = "Míngtiān wǒmen yìtóng qù jīchǎng jiē tā ba",
+        targetTranslation = "Besok ayo kita bersama-sama menjemputnya di bandara.",
+        dialogueSpeakerText = "那是一个遥远而美丽的小镇",
+        dialogueSpeakerPinyin = "Nà shì yí gè yáoyuǎn ér měilì de xiǎozhèn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:tā", "明天:Míngtiān", "机场:jīchǎng", "吧:ba", "我们:wǒmen", "一同:yìtóng", "接:jiē", "去:qù"),
+        correctAnswer = "明天,我们,一同,去,机场,接,他,吧",
+        audioToSpeak = "明天我们一同去机场接他吧"
+    ),
+    Exercise(
+        id = "u195_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那是一个遥远而美丽的小镇",
+        targetPinyin = "Nà shì yí gè yáoyuǎn ér měilì de xiǎozhèn",
+        targetTranslation = "Itu adalah kota kecil yang jauh namun indah.",
+        dialogueSpeakerText = "明天我们一同去机场接他吧",
+        dialogueSpeakerPinyin = "Míngtiān wǒmen yìtóng qù jīchǎng jiē tā ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小镇:xiǎozhèn", "美丽:měilì", "一:yí", "那:Nà", "的:de", "遥远:yáoyuǎn", "是:shì", "而:ér", "个:gè"),
+        correctAnswer = "那,是,一,个,遥远,而,美丽,的,小镇",
+        audioToSpeak = "那是一个遥远而美丽的小镇"
+    ),
+    Exercise(
+        id = "u195_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我们一同去机场接他吧",
+        targetPinyin = "Míngtiān wǒmen yìtóng qù jīchǎng jiē tā ba",
+        targetTranslation = "Besok ayo kita bersama-sama menjemputnya di bandara.",
+        sentenceWithBlank = "____ 我们 一同 去 机场 接 他 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "吧:ba", "他:tā", "机场:jīchǎng"),
+        correctAnswer = "明天,吧",
+        audioToSpeak = "明天我们一同去机场接他吧"
+    ),
+    Exercise(
+        id = "u195_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那是一个遥远而美丽的小镇",
+        targetPinyin = "Nà shì yí gè yáoyuǎn ér měilì de xiǎozhèn",
+        targetTranslation = "Itu adalah kota kecil yang jauh namun indah.",
+        sentenceWithBlank = "____ 是 一 个 遥远 而 美丽 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "小镇:xiǎozhèn", "美丽:měilì", "一:yí"),
+        correctAnswer = "那,小镇",
+        audioToSpeak = "那是一个遥远而美丽的小镇"
+    ),
+    Exercise(
         id = "u195_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

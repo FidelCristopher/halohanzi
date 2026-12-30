@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u224_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "连日暴雨导致河水上涨引发了洪水",
+        targetPinyin = "Liánrì bàoyǔ dǎozhì héshuǐ shàngzhǎng yǐnfā le hóngshuǐ",
+        targetTranslation = "Hujan deras berhari-hari membuat air sungai naik dan memicu banjir.",
+        dialogueSpeakerText = "冬季干燥家里要注意用电安全预防火灾",
+        dialogueSpeakerPinyin = "Dōngjì gānzào jiālǐ yào zhùyì yòngdiàn ānquán yùfáng huǒzāi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("连日:Liánrì", "导致:dǎozhì", "了:le", "上涨:shàngzhǎng", "洪水:hóngshuǐ", "引发:yǐnfā", "河水:héshuǐ", "暴雨:bàoyǔ"),
+        correctAnswer = "连日,暴雨,导致,河水,上涨,引发,了,洪水",
+        audioToSpeak = "连日暴雨导致河水上涨引发了洪水"
+    ),
+    Exercise(
+        id = "u224_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬季干燥家里要注意用电安全预防火灾",
+        targetPinyin = "Dōngjì gānzào jiālǐ yào zhùyì yòngdiàn ānquán yùfáng huǒzāi",
+        targetTranslation = "Musim dingin kering, di rumah harus jaga keamanan listrik cegah kebakaran.",
+        dialogueSpeakerText = "连日暴雨导致河水上涨引发了洪水",
+        dialogueSpeakerPinyin = "Liánrì bàoyǔ dǎozhì héshuǐ shàngzhǎng yǐnfā le hóngshuǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("火灾:huǒzāi", "预防:yùfáng", "用电:yòngdiàn", "家里:jiālǐ", "冬季:Dōngjì", "要:yào", "干燥:gānzào", "注意:zhùyì", "安全:ānquán"),
+        correctAnswer = "冬季,干燥,家里,要,注意,用电,安全,预防,火灾",
+        audioToSpeak = "冬季干燥家里要注意用电安全预防火灾"
+    ),
+    Exercise(
+        id = "u224_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "连日暴雨导致河水上涨引发了洪水",
+        targetPinyin = "Liánrì bàoyǔ dǎozhì héshuǐ shàngzhǎng yǐnfā le hóngshuǐ",
+        targetTranslation = "Hujan deras berhari-hari membuat air sungai naik dan memicu banjir.",
+        sentenceWithBlank = "____ 暴雨 导致 河水 上涨 引发 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("连日:Liánrì", "洪水:hóngshuǐ", "导致:dǎozhì", "了:le"),
+        correctAnswer = "连日,洪水",
+        audioToSpeak = "连日暴雨导致河水上涨引发了洪水"
+    ),
+    Exercise(
+        id = "u224_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬季干燥家里要注意用电安全预防火灾",
+        targetPinyin = "Dōngjì gānzào jiālǐ yào zhùyì yòngdiàn ānquán yùfáng huǒzāi",
+        targetTranslation = "Musim dingin kering, di rumah harus jaga keamanan listrik cegah kebakaran.",
+        sentenceWithBlank = "____ 干燥 家里 要 注意 用电 安全 预防 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬季:Dōngjì", "火灾:huǒzāi", "预防:yùfáng", "用电:yòngdiàn"),
+        correctAnswer = "冬季,火灾",
+        audioToSpeak = "冬季干燥家里要注意用电安全预防火灾"
+    ),
+    Exercise(
         id = "u224_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

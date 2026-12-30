@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u56_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我孙子。",
+        targetPinyin = "Tā shì wǒ sūnzi.",
+        targetTranslation = "Dia adalah cucu laki-laki saya.",
+        dialogueSpeakerText = "孙女很喜欢读书。",
+        dialogueSpeakerPinyin = "Sūnnǚ hěn xǐhuan dúshū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "是:shì", "孙子。:sūnzi.", "我:wǒ"),
+        correctAnswer = "他,是,我,孙子。",
+        audioToSpeak = "他是我孙子。"
+    ),
+    Exercise(
+        id = "u56_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孙女很喜欢读书。",
+        targetPinyin = "Sūnnǚ hěn xǐhuan dúshū.",
+        targetTranslation = "Cucu perempuan sangat suka membaca buku.",
+        dialogueSpeakerText = "他是我孙子。",
+        dialogueSpeakerPinyin = "Tā shì wǒ sūnzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "读书。:dúshū.", "孙女:Sūnnǚ", "喜欢:xǐhuan"),
+        correctAnswer = "孙女,很,喜欢,读书。",
+        audioToSpeak = "孙女很喜欢读书。"
+    ),
+    Exercise(
+        id = "u56_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我孙子。",
+        targetPinyin = "Tā shì wǒ sūnzi.",
+        targetTranslation = "Dia adalah cucu laki-laki saya.",
+        sentenceWithBlank = "____ 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "孙子。:sūnzi.", "是:shì", "我:wǒ"),
+        correctAnswer = "他,孙子。",
+        audioToSpeak = "他是我孙子。"
+    ),
+    Exercise(
+        id = "u56_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孙女很喜欢读书。",
+        targetPinyin = "Sūnnǚ hěn xǐhuan dúshū.",
+        targetTranslation = "Cucu perempuan sangat suka membaca buku.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孙女:Sūnnǚ", "读书。:dúshū.", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "孙女,读书。",
+        audioToSpeak = "孙女很喜欢读书。"
+    ),
+    Exercise(
         id = "u56_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

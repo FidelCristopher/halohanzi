@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u187_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "图书馆内不得大声喧哗",
+        targetPinyin = "Túshūguǎn nèi bùdé dàshēng xuānhuá",
+        targetTranslation = "Di dalam perpustakaan dilarang berbicara keras.",
+        dialogueSpeakerText = "妈妈不许我晚上吃太多甜食",
+        dialogueSpeakerPinyin = "Māma bùxǔ wǒ wǎnshang chī tài duō tiánshí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不得:bùdé", "大声:dàshēng", "喧哗:xuānhuá", "图书馆:Túshūguǎn", "内:nèi"),
+        correctAnswer = "图书馆,内,不得,大声,喧哗",
+        audioToSpeak = "图书馆内不得大声喧哗"
+    ),
+    Exercise(
+        id = "u187_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈不许我晚上吃太多甜食",
+        targetPinyin = "Māma bùxǔ wǒ wǎnshang chī tài duō tiánshí",
+        targetTranslation = "Ibu tidak mengizinkanku makan terlalu banyak makanan manis malam hari.",
+        dialogueSpeakerText = "图书馆内不得大声喧哗",
+        dialogueSpeakerPinyin = "Túshūguǎn nèi bùdé dàshēng xuānhuá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不许:bùxǔ", "吃:chī", "晚上:wǎnshang", "太:tài", "甜食:tiánshí", "我:wǒ", "多:duō", "妈妈:Māma"),
+        correctAnswer = "妈妈,不许,我,晚上,吃,太,多,甜食",
+        audioToSpeak = "妈妈不许我晚上吃太多甜食"
+    ),
+    Exercise(
+        id = "u187_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "图书馆内不得大声喧哗",
+        targetPinyin = "Túshūguǎn nèi bùdé dàshēng xuānhuá",
+        targetTranslation = "Di dalam perpustakaan dilarang berbicara keras.",
+        sentenceWithBlank = "____ 内 不得 大声 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("图书馆:Túshūguǎn", "喧哗:xuānhuá", "不得:bùdé", "大声:dàshēng"),
+        correctAnswer = "图书馆,喧哗",
+        audioToSpeak = "图书馆内不得大声喧哗"
+    ),
+    Exercise(
+        id = "u187_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈不许我晚上吃太多甜食",
+        targetPinyin = "Māma bùxǔ wǒ wǎnshang chī tài duō tiánshí",
+        targetTranslation = "Ibu tidak mengizinkanku makan terlalu banyak makanan manis malam hari.",
+        sentenceWithBlank = "____ 不许 我 晚上 吃 太 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "甜食:tiánshí", "不许:bùxǔ", "吃:chī"),
+        correctAnswer = "妈妈,甜食",
+        audioToSpeak = "妈妈不许我晚上吃太多甜食"
+    ),
+    Exercise(
         id = "u187_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

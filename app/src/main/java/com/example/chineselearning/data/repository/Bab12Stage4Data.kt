@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u12_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我用电脑办公",
+        targetPinyin = "Wǒ yòng diànnǎo bàngōng",
+        targetTranslation = "Saya bekerja menggunakan komputer.",
+        dialogueSpeakerText = "王先生您好",
+        dialogueSpeakerPinyin = "Wáng xiānsheng nín hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "电脑:diànnǎo", "办公:bàngōng", "用:yòng"),
+        correctAnswer = "我,用,电脑,办公",
+        audioToSpeak = "我用电脑办公。"
+    ),
+    Exercise(
+        id = "u12_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "王先生您好",
+        targetPinyin = "Wáng xiānsheng nín hǎo",
+        targetTranslation = "Halo, Bapak Wang.",
+        dialogueSpeakerText = "我用电脑办公",
+        dialogueSpeakerPinyin = "Wǒ yòng diànnǎo bàngōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("王:Wáng", "您:nín", "先生:xiānsheng", "好:hǎo"),
+        correctAnswer = "王,先生,您,好",
+        audioToSpeak = "王先生您好。"
+    ),
+    Exercise(
+        id = "u12_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我用电脑办公",
+        targetPinyin = "Wǒ yòng diànnǎo bàngōng",
+        targetTranslation = "Saya bekerja menggunakan komputer.",
+        sentenceWithBlank = "____ 用 电脑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "办公:bàngōng", "电脑:diànnǎo", "用:yòng"),
+        correctAnswer = "我,办公",
+        audioToSpeak = "我用电脑办公。"
+    ),
+    Exercise(
+        id = "u12_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "王先生您好",
+        targetPinyin = "Wáng xiānsheng nín hǎo",
+        targetTranslation = "Halo, Bapak Wang.",
+        sentenceWithBlank = "____ 先生 您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("王:Wáng", "好:hǎo", "您:nín", "先生:xiānsheng"),
+        correctAnswer = "王,好",
+        audioToSpeak = "王先生您好。"
+    ),
+    Exercise(
         id = "u12_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

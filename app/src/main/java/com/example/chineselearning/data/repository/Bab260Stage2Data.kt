@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u260_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "唐朝是中国历史上文化繁荣的朝代",
+        targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
+        targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+        dialogueSpeakerText = "古人留下了许多充满智慧的成语故事",
+        dialogueSpeakerPinyin = "Gǔrén liúxiàle xǔduō chōngmǎn zhìhuì de chéngyǔ gùshi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中国:Zhōngguó", "繁荣:fánróng", "朝代:cháodài", "历史:lìshǐ", "的:de", "文化:wénhuà", "上:shàng", "唐朝是:Tángcháoshì"),
+        correctAnswer = "唐朝是,中国,历史,上,文化,繁荣,的,朝代",
+        audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "古人留下了许多充满智慧的成语故事",
+        targetPinyin = "Gǔrén liúxiàle xǔduō chōngmǎn zhìhuì de chéngyǔ gùshi",
+        targetTranslation = "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
+        dialogueSpeakerText = "唐朝是中国历史上文化繁荣的朝代",
+        dialogueSpeakerPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("留下了:liúxiàle", "故事:gùshi", "成语:chéngyǔ", "充满:chōngmǎn", "古人:Gǔrén", "的:de", "智慧:zhìhuì", "许多:xǔduō"),
+        correctAnswer = "古人,留下了,许多,充满,智慧,的,成语,故事",
+        audioToSpeak = "古人留下了许多充满智慧的成语故事。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "唐朝是中国历史上文化繁荣的朝代",
+        targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
+        targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
+        sentenceWithBlank = "____ 中国 历史 上 文化 繁荣 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("唐朝是:Tángcháoshì", "朝代:cháodài", "中国:Zhōngguó", "繁荣:fánróng"),
+        correctAnswer = "唐朝是,朝代",
+        audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
+    ),
+    Exercise(
+        id = "u260_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "古人留下了许多充满智慧的成语故事",
+        targetPinyin = "Gǔrén liúxiàle xǔduō chōngmǎn zhìhuì de chéngyǔ gùshi",
+        targetTranslation = "Orang zaman kuno mewariskan banyak kisah peribahasa penuh kebijaksanaan.",
+        sentenceWithBlank = "____ 留下了 许多 充满 智慧 的 成语 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("古人:Gǔrén", "故事:gùshi", "留下了:liúxiàle", "成语:chéngyǔ"),
+        correctAnswer = "古人,故事",
+        audioToSpeak = "古人留下了许多充满智慧的成语故事。"
+    ),
+    Exercise(
         id = "u260_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

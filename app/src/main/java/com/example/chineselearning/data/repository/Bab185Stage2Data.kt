@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u185_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你一路顺风！",
+        targetPinyin = "Zhù nǐ yīlùshùnfēng!",
+        targetTranslation = "Semoga kamu selamat di perjalanan!",
+        dialogueSpeakerText = "前面禁止通行。",
+        dialogueSpeakerPinyin = "Qiánmiàn jìnzhǐ tōngxíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("祝:Zhù", "一路顺风！:yīlùshùnfēng!", "你:nǐ"),
+        correctAnswer = "祝,你,一路顺风！",
+        audioToSpeak = "祝你一路顺风！"
+    ),
+    Exercise(
+        id = "u185_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面禁止通行。",
+        targetPinyin = "Qiánmiàn jìnzhǐ tōngxíng.",
+        targetTranslation = "Di depan dilarang melintas.",
+        dialogueSpeakerText = "祝你一路顺风！",
+        dialogueSpeakerPinyin = "Zhù nǐ yīlùshùnfēng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("通行。:tōngxíng.", "前面:Qiánmiàn", "禁止:jìnzhǐ"),
+        correctAnswer = "前面,禁止,通行。",
+        audioToSpeak = "前面禁止通行。"
+    ),
+    Exercise(
+        id = "u185_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你一路顺风！",
+        targetPinyin = "Zhù nǐ yīlùshùnfēng!",
+        targetTranslation = "Semoga kamu selamat di perjalanan!",
+        sentenceWithBlank = "____ 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "一路顺风！:yīlùshùnfēng!", "你:nǐ", "通行。:tōngxíng."),
+        correctAnswer = "祝,一路顺风！",
+        audioToSpeak = "祝你一路顺风！"
+    ),
+    Exercise(
+        id = "u185_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面禁止通行。",
+        targetPinyin = "Qiánmiàn jìnzhǐ tōngxíng.",
+        targetTranslation = "Di depan dilarang melintas.",
+        sentenceWithBlank = "____ 禁止 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "通行。:tōngxíng.", "禁止:jìnzhǐ", "祝:Zhù"),
+        correctAnswer = "前面,通行。",
+        audioToSpeak = "前面禁止通行。"
+    ),
+    Exercise(
         id = "u185_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

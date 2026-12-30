@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u85_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你到底想去哪儿？",
+        targetPinyin = "Nǐ dàodǐ xiǎng qù nǎr?",
+        targetTranslation = "Kamu sebenarnya ingin pergi ke mana?",
+        dialogueSpeakerText = "他这方面很强。",
+        dialogueSpeakerPinyin = "Tā zhè fāngmiàn hěn qiáng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("想:xiǎng", "到底:dàodǐ", "去:qù", "哪儿？:nǎr?", "你:Nǐ"),
+        correctAnswer = "你,到底,想,去,哪儿？",
+        audioToSpeak = "你到底想去哪儿？"
+    ),
+    Exercise(
+        id = "u85_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他这方面很强。",
+        targetPinyin = "Tā zhè fāngmiàn hěn qiáng.",
+        targetTranslation = "Dia sangat kuat di aspek ini.",
+        dialogueSpeakerText = "你到底想去哪儿？",
+        dialogueSpeakerPinyin = "Nǐ dàodǐ xiǎng qù nǎr?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "强。:qiáng.", "方面:fāngmiàn", "这:zhè", "很:hěn"),
+        correctAnswer = "他,这,方面,很,强。",
+        audioToSpeak = "他这方面很强。"
+    ),
+    Exercise(
+        id = "u85_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你到底想去哪儿？",
+        targetPinyin = "Nǐ dàodǐ xiǎng qù nǎr?",
+        targetTranslation = "Kamu sebenarnya ingin pergi ke mana?",
+        sentenceWithBlank = "____ 到底 想 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "哪儿？:nǎr?", "想:xiǎng", "到底:dàodǐ"),
+        correctAnswer = "你,哪儿？",
+        audioToSpeak = "你到底想去哪儿？"
+    ),
+    Exercise(
+        id = "u85_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他这方面很强。",
+        targetPinyin = "Tā zhè fāngmiàn hěn qiáng.",
+        targetTranslation = "Dia sangat kuat di aspek ini.",
+        sentenceWithBlank = "____ 这 方面 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "强。:qiáng.", "方面:fāngmiàn", "这:zhè"),
+        correctAnswer = "他,强。",
+        audioToSpeak = "他这方面很强。"
+    ),
+    Exercise(
         id = "u85_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

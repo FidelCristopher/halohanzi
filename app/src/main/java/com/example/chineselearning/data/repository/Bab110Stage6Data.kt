@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u110_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们在同一学校。",
+        targetPinyin = "Wǒmen zài tóngyī xuéxiào.",
+        targetTranslation = "Kami berada di sekolah yang sama.",
+        dialogueSpeakerText = "他们如同亲兄弟。",
+        dialogueSpeakerPinyin = "Tāmen rútóng qīn xiōngdì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "学校。:xuéxiào.", "同一:tóngyī", "在:zài"),
+        correctAnswer = "我们,在,同一,学校。",
+        audioToSpeak = "我们在同一学校。"
+    ),
+    Exercise(
+        id = "u110_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们如同亲兄弟。",
+        targetPinyin = "Tāmen rútóng qīn xiōngdì.",
+        targetTranslation = "Mereka bagaikan saudara kandung.",
+        dialogueSpeakerText = "我们在同一学校。",
+        dialogueSpeakerPinyin = "Wǒmen zài tóngyī xuéxiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("亲:qīn", "他们:Tāmen", "如同:rútóng", "兄弟。:xiōngdì."),
+        correctAnswer = "他们,如同,亲,兄弟。",
+        audioToSpeak = "他们如同亲兄弟。"
+    ),
+    Exercise(
+        id = "u110_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们在同一学校。",
+        targetPinyin = "Wǒmen zài tóngyī xuéxiào.",
+        targetTranslation = "Kami berada di sekolah yang sama.",
+        sentenceWithBlank = "____ 在 同一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "学校。:xuéxiào.", "同一:tóngyī", "在:zài"),
+        correctAnswer = "我们,学校。",
+        audioToSpeak = "我们在同一学校。"
+    ),
+    Exercise(
+        id = "u110_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们如同亲兄弟。",
+        targetPinyin = "Tāmen rútóng qīn xiōngdì.",
+        targetTranslation = "Mereka bagaikan saudara kandung.",
+        sentenceWithBlank = "____ 如同 亲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "兄弟。:xiōngdì.", "亲:qīn", "如同:rútóng"),
+        correctAnswer = "他们,兄弟。",
+        audioToSpeak = "他们如同亲兄弟。"
+    ),
+    Exercise(
         id = "u110_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

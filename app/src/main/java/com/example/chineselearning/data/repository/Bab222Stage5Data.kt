@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab222Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u222_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节前超市正在大量采购年货",
+        targetPinyin = "Chūnjié qián chāoshì zhèngzài dàliàng cǎigòu niánhuò",
+        targetTranslation = "Menjelang Imlek supermarket melakukan pengadaan barang besar-besaran.",
+        dialogueSpeakerText = "经理采纳了我们团队提出的优化建议",
+        dialogueSpeakerPinyin = "Jīnglǐ cǎinà le wǒmen tuánduì tíchū de yōuhuà jiànyì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大量:dàliàng", "超市:chāoshì", "采购:cǎigòu", "前:qián", "正在:zhèngzài", "春节:Chūnjié", "年货:niánhuò"),
+        correctAnswer = "春节,前,超市,正在,大量,采购,年货",
+        audioToSpeak = "春节前超市正在大量采购年货"
+    ),
+    Exercise(
+        id = "u222_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经理采纳了我们团队提出的优化建议",
+        targetPinyin = "Jīnglǐ cǎinà le wǒmen tuánduì tíchū de yōuhuà jiànyì",
+        targetTranslation = "Manajer menerima saran perbaikan yang diajukan tim kami.",
+        dialogueSpeakerText = "春节前超市正在大量采购年货",
+        dialogueSpeakerPinyin = "Chūnjié qián chāoshì zhèngzài dàliàng cǎigòu niánhuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "建议:jiànyì", "优化:yōuhuà", "的:de", "了:le", "团队:tuánduì", "提出:tíchū", "采纳:cǎinà", "经理:Jīnglǐ"),
+        correctAnswer = "经理,采纳,了,我们,团队,提出,的,优化,建议",
+        audioToSpeak = "经理采纳了我们团队提出的优化建议"
+    ),
+    Exercise(
+        id = "u222_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节前超市正在大量采购年货",
+        targetPinyin = "Chūnjié qián chāoshì zhèngzài dàliàng cǎigòu niánhuò",
+        targetTranslation = "Menjelang Imlek supermarket melakukan pengadaan barang besar-besaran.",
+        sentenceWithBlank = "____ 前 超市 正在 大量 采购 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节:Chūnjié", "年货:niánhuò", "大量:dàliàng", "超市:chāoshì"),
+        correctAnswer = "春节,年货",
+        audioToSpeak = "春节前超市正在大量采购年货"
+    ),
+    Exercise(
+        id = "u222_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经理采纳了我们团队提出的优化建议",
+        targetPinyin = "Jīnglǐ cǎinà le wǒmen tuánduì tíchū de yōuhuà jiànyì",
+        targetTranslation = "Manajer menerima saran perbaikan yang diajukan tim kami.",
+        sentenceWithBlank = "____ 采纳 了 我们 团队 提出 的 优化 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经理:Jīnglǐ", "建议:jiànyì", "我们:wǒmen", "优化:yōuhuà"),
+        correctAnswer = "经理,建议",
+        audioToSpeak = "经理采纳了我们团队提出的优化建议"
+    ),
+    Exercise(
         id = "u222_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

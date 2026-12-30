@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab223Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u223_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多做思考题可以让脑子保持灵活",
+        targetPinyin = "Duō zuò sīkǎotí kěyǐ ràng nǎozi bǎochí línghuó",
+        targetTranslation = "Sering mengerjakan soal logika membuat otak tetap gesit.",
+        dialogueSpeakerText = "爱护公共环境体现了市民的文明素质",
+        dialogueSpeakerPinyin = "Àihù gōnggòng huánjìng tǐxiàn le shìmín de wénmíng sùzhì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("灵活:línghuó", "保持:bǎochí", "做:zuò", "思考题:sīkǎotí", "让:ràng", "多:Duō", "可以:kěyǐ", "脑子:nǎozi"),
+        correctAnswer = "多,做,思考题,可以,让,脑子,保持,灵活",
+        audioToSpeak = "多做思考题可以让脑子保持灵活"
+    ),
+    Exercise(
+        id = "u223_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爱护公共环境体现了市民的文明素质",
+        targetPinyin = "Àihù gōnggòng huánjìng tǐxiàn le shìmín de wénmíng sùzhì",
+        targetTranslation = "Menjaga lingkungan umum mencerminkan kualitas budi warga.",
+        dialogueSpeakerText = "多做思考题可以让脑子保持灵活",
+        dialogueSpeakerPinyin = "Duō zuò sīkǎotí kěyǐ ràng nǎozi bǎochí línghuó",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("素质:sùzhì", "爱护:Àihù", "的:de", "公共:gōnggòng", "环境:huánjìng", "体现:tǐxiàn", "了:le", "市民:shìmín", "文明:wénmíng"),
+        correctAnswer = "爱护,公共,环境,体现,了,市民,的,文明,素质",
+        audioToSpeak = "爱护公共环境体现了市民的文明素质"
+    ),
+    Exercise(
+        id = "u223_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多做思考题可以让脑子保持灵活",
+        targetPinyin = "Duō zuò sīkǎotí kěyǐ ràng nǎozi bǎochí línghuó",
+        targetTranslation = "Sering mengerjakan soal logika membuat otak tetap gesit.",
+        sentenceWithBlank = "____ 做 思考题 可以 让 脑子 保持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "灵活:línghuó", "保持:bǎochí", "做:zuò"),
+        correctAnswer = "多,灵活",
+        audioToSpeak = "多做思考题可以让脑子保持灵活"
+    ),
+    Exercise(
+        id = "u223_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爱护公共环境体现了市民的文明素质",
+        targetPinyin = "Àihù gōnggòng huánjìng tǐxiàn le shìmín de wénmíng sùzhì",
+        targetTranslation = "Menjaga lingkungan umum mencerminkan kualitas budi warga.",
+        sentenceWithBlank = "____ 公共 环境 体现 了 市民 的 文明 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爱护:Àihù", "素质:sùzhì", "的:de", "公共:gōnggòng"),
+        correctAnswer = "爱护,素质",
+        audioToSpeak = "爱护公共环境体现了市民的文明素质"
+    ),
+    Exercise(
         id = "u223_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

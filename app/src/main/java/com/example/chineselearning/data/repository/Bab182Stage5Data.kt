@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u182_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请保留这张票。",
+        targetPinyin = "Qǐng bǎoliú zhè zhāng piào.",
+        targetTranslation = "Tolong simpan tiket ini.",
+        dialogueSpeakerText = "我反复听这首歌。",
+        dialogueSpeakerPinyin = "Wǒ fǎnfù tīng zhè shǒugē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("保留:bǎoliú", "票。:piào.", "张:zhāng", "请:Qǐng", "这:zhè"),
+        correctAnswer = "请,保留,这,张,票。",
+        audioToSpeak = "请保留这张票。"
+    ),
+    Exercise(
+        id = "u182_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我反复听这首歌。",
+        targetPinyin = "Wǒ fǎnfù tīng zhè shǒugē.",
+        targetTranslation = "Saya mendengarkan lagu ini berulang kali.",
+        dialogueSpeakerText = "请保留这张票。",
+        dialogueSpeakerPinyin = "Qǐng bǎoliú zhè zhāng piào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("听:tīng", "反复:fǎnfù", "我:Wǒ", "这:zhè", "首歌。:shǒugē."),
+        correctAnswer = "我,反复,听,这,首歌。",
+        audioToSpeak = "我反复听这首歌。"
+    ),
+    Exercise(
+        id = "u182_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请保留这张票。",
+        targetPinyin = "Qǐng bǎoliú zhè zhāng piào.",
+        targetTranslation = "Tolong simpan tiket ini.",
+        sentenceWithBlank = "____ 保留 这 张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "票。:piào.", "保留:bǎoliú", "张:zhāng"),
+        correctAnswer = "请,票。",
+        audioToSpeak = "请保留这张票。"
+    ),
+    Exercise(
+        id = "u182_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我反复听这首歌。",
+        targetPinyin = "Wǒ fǎnfù tīng zhè shǒugē.",
+        targetTranslation = "Saya mendengarkan lagu ini berulang kali.",
+        sentenceWithBlank = "____ 反复 听 这 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "首歌。:shǒugē.", "听:tīng", "反复:fǎnfù"),
+        correctAnswer = "我,首歌。",
+        audioToSpeak = "我反复听这首歌。"
+    ),
+    Exercise(
         id = "u182_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

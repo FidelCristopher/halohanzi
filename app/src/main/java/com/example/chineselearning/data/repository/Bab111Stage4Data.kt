@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u111_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "父母很爱儿女。",
+        targetPinyin = "Fùmǔ hěn ài érnǚ.",
+        targetTranslation = "Orang tua sangat menyayangi putra-putrinya.",
+        dialogueSpeakerText = "子女要照顾父母。",
+        dialogueSpeakerPinyin = "Zǐnǚ yào zhàogu fùmǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爱:ài", "父母:Fùmǔ", "儿女。:érnǚ.", "很:hěn"),
+        correctAnswer = "父母,很,爱,儿女。",
+        audioToSpeak = "父母很爱儿女。"
+    ),
+    Exercise(
+        id = "u111_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "子女要照顾父母。",
+        targetPinyin = "Zǐnǚ yào zhàogu fùmǔ.",
+        targetTranslation = "Anak-anak harus merawat orang tua.",
+        dialogueSpeakerText = "父母很爱儿女。",
+        dialogueSpeakerPinyin = "Fùmǔ hěn ài érnǚ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "子女:Zǐnǚ", "父母。:fùmǔ.", "照顾:zhàogu"),
+        correctAnswer = "子女,要,照顾,父母。",
+        audioToSpeak = "子女要照顾父母。"
+    ),
+    Exercise(
+        id = "u111_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "父母很爱儿女。",
+        targetPinyin = "Fùmǔ hěn ài érnǚ.",
+        targetTranslation = "Orang tua sangat menyayangi putra-putrinya.",
+        sentenceWithBlank = "____ 很 爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("父母:Fùmǔ", "儿女。:érnǚ.", "爱:ài", "很:hěn"),
+        correctAnswer = "父母,儿女。",
+        audioToSpeak = "父母很爱儿女。"
+    ),
+    Exercise(
+        id = "u111_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "子女要照顾父母。",
+        targetPinyin = "Zǐnǚ yào zhàogu fùmǔ.",
+        targetTranslation = "Anak-anak harus merawat orang tua.",
+        sentenceWithBlank = "____ 要 照顾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("子女:Zǐnǚ", "父母。:fùmǔ.", "要:yào", "照顾:zhàogu"),
+        correctAnswer = "子女,父母。",
+        audioToSpeak = "子女要照顾父母。"
+    ),
+    Exercise(
         id = "u111_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

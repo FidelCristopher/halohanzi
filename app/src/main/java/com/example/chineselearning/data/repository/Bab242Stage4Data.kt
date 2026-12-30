@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u242_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们夫妻申请了银行贷款买新房",
+        targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
+        targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+        dialogueSpeakerText = "通过手机银行汇款几秒钟就到账",
+        dialogueSpeakerPinyin = "Tōngguò shǒujī yínháng huìkuǎn jǐmiǎozhōng jiù dàozhàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("贷款:dàikuǎn", "了:le", "夫妻:fūqī", "银行:yínháng", "他们:Tāmen", "新房:xīnfáng", "申请:shēnqǐng", "买:mǎi"),
+        correctAnswer = "他们,夫妻,申请,了,银行,贷款,买,新房",
+        audioToSpeak = "他们夫妻申请了银行贷款买新房。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "通过手机银行汇款几秒钟就到账",
+        targetPinyin = "Tōngguò shǒujī yínháng huìkuǎn jǐmiǎozhōng jiù dàozhàng",
+        targetTranslation = "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
+        dialogueSpeakerText = "他们夫妻申请了银行贷款买新房",
+        dialogueSpeakerPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("就:jiù", "手机:shǒujī", "银行:yínháng", "汇款:huìkuǎn", "通过:Tōngguò", "到账:dàozhàng", "几秒钟:jǐmiǎozhōng"),
+        correctAnswer = "通过,手机,银行,汇款,几秒钟,就,到账",
+        audioToSpeak = "通过手机银行汇款几秒钟就到账。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们夫妻申请了银行贷款买新房",
+        targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
+        targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
+        sentenceWithBlank = "____ 夫妻 申请 了 银行 贷款 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "新房:xīnfáng", "贷款:dàikuǎn", "了:le"),
+        correctAnswer = "他们,新房",
+        audioToSpeak = "他们夫妻申请了银行贷款买新房。"
+    ),
+    Exercise(
+        id = "u242_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "通过手机银行汇款几秒钟就到账",
+        targetPinyin = "Tōngguò shǒujī yínháng huìkuǎn jǐmiǎozhōng jiù dàozhàng",
+        targetTranslation = "Transfer uang lewat mobile banking masuk hanya dalam beberapa detik.",
+        sentenceWithBlank = "____ 手机 银行 汇款 几秒钟 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("通过:Tōngguò", "到账:dàozhàng", "就:jiù", "手机:shǒujī"),
+        correctAnswer = "通过,到账",
+        audioToSpeak = "通过手机银行汇款几秒钟就到账。"
+    ),
+    Exercise(
         id = "u242_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u235_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "网购给传统商店带来了很大冲击",
+        targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
+        targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
+        dialogueSpeakerText = "我很喜欢看有趣的科普短视频",
+        dialogueSpeakerPinyin = "Wǒ hěn xǐhuan kàn yǒuqù de kēpǔ duǎnshìpín",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "网购:Wǎnggòu", "冲击:chōngjī", "商店:shāngdiàn", "很大:hěndà", "带来:dàilái", "给:gěi", "传统:chuántǒng"),
+        correctAnswer = "网购,给,传统,商店,带来,了,很大,冲击",
+        audioToSpeak = "网购给传统商店带来了很大冲击。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢看有趣的科普短视频",
+        targetPinyin = "Wǒ hěn xǐhuan kàn yǒuqù de kēpǔ duǎnshìpín",
+        targetTranslation = "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
+        dialogueSpeakerText = "网购给传统商店带来了很大冲击",
+        dialogueSpeakerPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有趣:yǒuqù", "科普:kēpǔ", "短视频:duǎnshìpín", "喜欢:xǐhuan", "的:de", "看:kàn", "我:Wǒ", "很:hěn"),
+        correctAnswer = "我,很,喜欢,看,有趣,的,科普,短视频",
+        audioToSpeak = "我很喜欢看有趣的科普短视频。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "网购给传统商店带来了很大冲击",
+        targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
+        targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
+        sentenceWithBlank = "____ 给 传统 商店 带来 了 很大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("网购:Wǎnggòu", "冲击:chōngjī", "了:le", "商店:shāngdiàn"),
+        correctAnswer = "网购,冲击",
+        audioToSpeak = "网购给传统商店带来了很大冲击。"
+    ),
+    Exercise(
+        id = "u235_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢看有趣的科普短视频",
+        targetPinyin = "Wǒ hěn xǐhuan kàn yǒuqù de kēpǔ duǎnshìpín",
+        targetTranslation = "Saya sangat suka menonton video pendek edukasi sains yang menarik.",
+        sentenceWithBlank = "____ 很 喜欢 看 有趣 的 科普 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "短视频:duǎnshìpín", "有趣:yǒuqù", "科普:kēpǔ"),
+        correctAnswer = "我,短视频",
+        audioToSpeak = "我很喜欢看有趣的科普短视频。"
+    ),
+    Exercise(
         id = "u235_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

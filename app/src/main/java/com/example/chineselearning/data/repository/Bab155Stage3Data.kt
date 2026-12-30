@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u155_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我曾经去过上海。",
+        targetPinyin = "Wǒ céngjīng qùguò Shànghǎi.",
+        targetTranslation = "Saya pernah pergi ke Shanghai.",
+        dialogueSpeakerText = "他始终坚持锻炼。",
+        dialogueSpeakerPinyin = "Tā shǐzhōng jiānchí duànliàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("曾经:céngjīng", "上海。:Shànghǎi.", "我:Wǒ", "去过:qùguò"),
+        correctAnswer = "我,曾经,去过,上海。",
+        audioToSpeak = "我曾经去过上海。"
+    ),
+    Exercise(
+        id = "u155_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他始终坚持锻炼。",
+        targetPinyin = "Tā shǐzhōng jiānchí duànliàn.",
+        targetTranslation = "Dia selalu konsisten berolahraga.",
+        dialogueSpeakerText = "我曾经去过上海。",
+        dialogueSpeakerPinyin = "Wǒ céngjīng qùguò Shànghǎi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "坚持:jiānchí", "始终:shǐzhōng", "锻炼。:duànliàn."),
+        correctAnswer = "他,始终,坚持,锻炼。",
+        audioToSpeak = "他始终坚持锻炼。"
+    ),
+    Exercise(
+        id = "u155_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我曾经去过上海。",
+        targetPinyin = "Wǒ céngjīng qùguò Shànghǎi.",
+        targetTranslation = "Saya pernah pergi ke Shanghai.",
+        sentenceWithBlank = "____ 曾经 去过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上海。:Shànghǎi.", "曾经:céngjīng", "去过:qùguò"),
+        correctAnswer = "我,上海。",
+        audioToSpeak = "我曾经去过上海。"
+    ),
+    Exercise(
+        id = "u155_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他始终坚持锻炼。",
+        targetPinyin = "Tā shǐzhōng jiānchí duànliàn.",
+        targetTranslation = "Dia selalu konsisten berolahraga.",
+        sentenceWithBlank = "____ 始终 坚持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "锻炼。:duànliàn.", "坚持:jiānchí", "始终:shǐzhōng"),
+        correctAnswer = "他,锻炼。",
+        audioToSpeak = "他始终坚持锻炼。"
+    ),
+    Exercise(
         id = "u155_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

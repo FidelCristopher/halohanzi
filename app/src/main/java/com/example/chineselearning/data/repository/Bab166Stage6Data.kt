@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u166_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个范围很大。",
+        targetPinyin = "Zhège fànwéi hěn dà.",
+        targetTranslation = "Cakupan ini sangat besar.",
+        dialogueSpeakerText = "他的兴趣很广泛。",
+        dialogueSpeakerPinyin = "Tā de xìngqù hěnguǎngfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("范围:fànwéi", "这个:Zhège", "大。:dà.", "很:hěn"),
+        correctAnswer = "这个,范围,很,大。",
+        audioToSpeak = "这个范围很大。"
+    ),
+    Exercise(
+        id = "u166_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的兴趣很广泛。",
+        targetPinyin = "Tā de xìngqù hěnguǎngfàn.",
+        targetTranslation = "Minatnya sangat luas.",
+        dialogueSpeakerText = "这个范围很大。",
+        dialogueSpeakerPinyin = "Zhège fànwéi hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很广泛。:hěnguǎngfàn.", "兴趣:xìngqù", "的:de", "他:Tā"),
+        correctAnswer = "他,的,兴趣,很广泛。",
+        audioToSpeak = "他的兴趣很广泛。"
+    ),
+    Exercise(
+        id = "u166_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个范围很大。",
+        targetPinyin = "Zhège fànwéi hěn dà.",
+        targetTranslation = "Cakupan ini sangat besar.",
+        sentenceWithBlank = "____ 范围 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "大。:dà.", "范围:fànwéi", "很:hěn"),
+        correctAnswer = "这个,大。",
+        audioToSpeak = "这个范围很大。"
+    ),
+    Exercise(
+        id = "u166_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的兴趣很广泛。",
+        targetPinyin = "Tā de xìngqù hěnguǎngfàn.",
+        targetTranslation = "Minatnya sangat luas.",
+        sentenceWithBlank = "____ 的 兴趣 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "很广泛。:hěnguǎngfàn.", "兴趣:xìngqù", "的:de"),
+        correctAnswer = "他,很广泛。",
+        audioToSpeak = "他的兴趣很广泛。"
+    ),
+    Exercise(
         id = "u166_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

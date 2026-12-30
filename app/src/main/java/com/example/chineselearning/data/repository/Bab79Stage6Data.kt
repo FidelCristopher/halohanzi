@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u79_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天阳光很好。",
+        targetPinyin = "Jīntiān yángguāng hěn hǎo.",
+        targetTranslation = "Hari ini sinar mataharinya sangat bagus.",
+        dialogueSpeakerText = "墙上挂着一幅画。",
+        dialogueSpeakerPinyin = "Qiángshang guà zhe yìfú huà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "阳光:yángguāng", "很:hěn", "好。:hǎo."),
+        correctAnswer = "今天,阳光,很,好。",
+        audioToSpeak = "今天阳光很好。"
+    ),
+    Exercise(
+        id = "u79_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "墙上挂着一幅画。",
+        targetPinyin = "Qiángshang guà zhe yìfú huà.",
+        targetTranslation = "Di dinding tergantung sebuah lukisan.",
+        dialogueSpeakerText = "今天阳光很好。",
+        dialogueSpeakerPinyin = "Jīntiān yángguāng hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("着:zhe", "一幅:yìfú", "墙上:Qiángshang", "挂:guà", "画。:huà."),
+        correctAnswer = "墙上,挂,着,一幅,画。",
+        audioToSpeak = "墙上挂着一幅画。"
+    ),
+    Exercise(
+        id = "u79_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天阳光很好。",
+        targetPinyin = "Jīntiān yángguāng hěn hǎo.",
+        targetTranslation = "Hari ini sinar mataharinya sangat bagus.",
+        sentenceWithBlank = "____ 阳光 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "好。:hǎo.", "阳光:yángguāng", "很:hěn"),
+        correctAnswer = "今天,好。",
+        audioToSpeak = "今天阳光很好。"
+    ),
+    Exercise(
+        id = "u79_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "墙上挂着一幅画。",
+        targetPinyin = "Qiángshang guà zhe yìfú huà.",
+        targetTranslation = "Di dinding tergantung sebuah lukisan.",
+        sentenceWithBlank = "____ 挂 着 一幅 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("墙上:Qiángshang", "画。:huà.", "着:zhe", "一幅:yìfú"),
+        correctAnswer = "墙上,画。",
+        audioToSpeak = "墙上挂着一幅画。"
+    ),
+    Exercise(
         id = "u79_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u31_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "好久没见面了",
+        targetPinyin = "Hǎojiǔ méi jiànmiàn le",
+        targetTranslation = "Sudah lama sekali tidak bertemu.",
+        dialogueSpeakerText = "请照顾好自己",
+        dialogueSpeakerPinyin = "Qǐng zhàogù hǎo zìjǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "好久:Hǎojiǔ", "见面:jiànmiàn", "没:méi"),
+        correctAnswer = "好久,没,见面,了",
+        audioToSpeak = "好久没见面了。"
+    ),
+    Exercise(
+        id = "u31_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请照顾好自己",
+        targetPinyin = "Qǐng zhàogù hǎo zìjǐ",
+        targetTranslation = "Tolong jaga dirimu baik-baik.",
+        dialogueSpeakerText = "好久没见面了",
+        dialogueSpeakerPinyin = "Hǎojiǔ méi jiànmiàn le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("照顾:zhàogù", "好:hǎo", "请:Qǐng", "自己:zìjǐ"),
+        correctAnswer = "请,照顾,好,自己",
+        audioToSpeak = "请照顾好自己。"
+    ),
+    Exercise(
+        id = "u31_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "好久没见面了",
+        targetPinyin = "Hǎojiǔ méi jiànmiàn le",
+        targetTranslation = "Sudah lama sekali tidak bertemu.",
+        sentenceWithBlank = "____ 没 见面 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("好久:Hǎojiǔ", "了:le", "见面:jiànmiàn", "没:méi"),
+        correctAnswer = "好久,了",
+        audioToSpeak = "好久没见面了。"
+    ),
+    Exercise(
+        id = "u31_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请照顾好自己",
+        targetPinyin = "Qǐng zhàogù hǎo zìjǐ",
+        targetTranslation = "Tolong jaga dirimu baik-baik.",
+        sentenceWithBlank = "____ 照顾 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "自己:zìjǐ", "照顾:zhàogù", "好:hǎo"),
+        correctAnswer = "请,自己",
+        audioToSpeak = "请照顾好自己。"
+    ),
+    Exercise(
         id = "u31_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

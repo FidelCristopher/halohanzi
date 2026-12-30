@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u192_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年的气候条件较为温和",
+        targetPinyin = "Jīnnián de qìhòu tiáojiàn jiàowéi wēnhé",
+        targetTranslation = "Kondisi iklim tahun ini relatif sejuk.",
+        dialogueSpeakerText = "这项计划面临着诸多挑战",
+        dialogueSpeakerPinyin = "Zhè xiàng jìhuà miànlín zhe zhūduō tiǎozhàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "条件:tiáojiàn", "今年:Jīnnián", "温和:wēnhé", "较为:jiàowéi", "气候:qìhòu"),
+        correctAnswer = "今年,的,气候,条件,较为,温和",
+        audioToSpeak = "今年的气候条件较为温和"
+    ),
+    Exercise(
+        id = "u192_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这项计划面临着诸多挑战",
+        targetPinyin = "Zhè xiàng jìhuà miànlín zhe zhūduō tiǎozhàn",
+        targetTranslation = "Rencana ini menghadapi berbagai tantangan.",
+        dialogueSpeakerText = "今年的气候条件较为温和",
+        dialogueSpeakerPinyin = "Jīnnián de qìhòu tiáojiàn jiàowéi wēnhé",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("计划:jìhuà", "项:xiàng", "诸多:zhūduō", "面临:miànlín", "挑战:tiǎozhàn", "着:zhe", "这:Zhè"),
+        correctAnswer = "这,项,计划,面临,着,诸多,挑战",
+        audioToSpeak = "这项计划面临着诸多挑战"
+    ),
+    Exercise(
+        id = "u192_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年的气候条件较为温和",
+        targetPinyin = "Jīnnián de qìhòu tiáojiàn jiàowéi wēnhé",
+        targetTranslation = "Kondisi iklim tahun ini relatif sejuk.",
+        sentenceWithBlank = "____ 的 气候 条件 较为 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "温和:wēnhé", "的:de", "条件:tiáojiàn"),
+        correctAnswer = "今年,温和",
+        audioToSpeak = "今年的气候条件较为温和"
+    ),
+    Exercise(
+        id = "u192_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这项计划面临着诸多挑战",
+        targetPinyin = "Zhè xiàng jìhuà miànlín zhe zhūduō tiǎozhàn",
+        targetTranslation = "Rencana ini menghadapi berbagai tantangan.",
+        sentenceWithBlank = "____ 项 计划 面临 着 诸多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "挑战:tiǎozhàn", "计划:jìhuà", "项:xiàng"),
+        correctAnswer = "这,挑战",
+        audioToSpeak = "这项计划面临着诸多挑战"
+    ),
+    Exercise(
         id = "u192_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

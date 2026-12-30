@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u83_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的风景真美！",
+        targetPinyin = "Zhèlǐ de fēngjǐng zhēn měi!",
+        targetTranslation = "Pemandangan di sini sungguh indah!",
+        dialogueSpeakerText = "秋天的景色很漂亮。",
+        dialogueSpeakerPinyin = "Qiūtiān de jǐngsè hěn piàoliang.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("美！:měi!", "真:zhēn", "风景:fēngjǐng", "这里:Zhèlǐ", "的:de"),
+        correctAnswer = "这里,的,风景,真,美！",
+        audioToSpeak = "这里的风景真美！"
+    ),
+    Exercise(
+        id = "u83_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天的景色很漂亮。",
+        targetPinyin = "Qiūtiān de jǐngsè hěn piàoliang.",
+        targetTranslation = "Panorama musim gugur sangat cantik.",
+        dialogueSpeakerText = "这里的风景真美！",
+        dialogueSpeakerPinyin = "Zhèlǐ de fēngjǐng zhēn měi!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "的:de", "景色:jǐngsè", "秋天:Qiūtiān", "漂亮。:piàoliang."),
+        correctAnswer = "秋天,的,景色,很,漂亮。",
+        audioToSpeak = "秋天的景色很漂亮。"
+    ),
+    Exercise(
+        id = "u83_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的风景真美！",
+        targetPinyin = "Zhèlǐ de fēngjǐng zhēn měi!",
+        targetTranslation = "Pemandangan di sini sungguh indah!",
+        sentenceWithBlank = "____ 的 风景 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "美！:měi!", "真:zhēn", "风景:fēngjǐng"),
+        correctAnswer = "这里,美！",
+        audioToSpeak = "这里的风景真美！"
+    ),
+    Exercise(
+        id = "u83_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天的景色很漂亮。",
+        targetPinyin = "Qiūtiān de jǐngsè hěn piàoliang.",
+        targetTranslation = "Panorama musim gugur sangat cantik.",
+        sentenceWithBlank = "____ 的 景色 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "漂亮。:piàoliang.", "很:hěn", "的:de"),
+        correctAnswer = "秋天,漂亮。",
+        audioToSpeak = "秋天的景色很漂亮。"
+    ),
+    Exercise(
         id = "u83_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

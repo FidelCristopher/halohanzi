@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u125_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你有一个新包裹。",
+        targetPinyin = "Nǐ yǒu yígè xīn bāoguǒ.",
+        targetTranslation = "Kamu punya sebuah paket baru.",
+        dialogueSpeakerText = "这个礼物包装很漂亮。",
+        dialogueSpeakerPinyin = "Zhège lǐwù bāozhuāng hěn piàoliang.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "一个:yígè", "新:xīn", "包裹。:bāoguǒ.", "有:yǒu"),
+        correctAnswer = "你,有,一个,新,包裹。",
+        audioToSpeak = "你有一个新包裹。"
+    ),
+    Exercise(
+        id = "u125_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个礼物包装很漂亮。",
+        targetPinyin = "Zhège lǐwù bāozhuāng hěn piàoliang.",
+        targetTranslation = "Kemasan hadiah ini sangat indah.",
+        dialogueSpeakerText = "你有一个新包裹。",
+        dialogueSpeakerPinyin = "Nǐ yǒu yígè xīn bāoguǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("包装:bāozhuāng", "这个:Zhège", "漂亮。:piàoliang.", "礼物:lǐwù", "很:hěn"),
+        correctAnswer = "这个,礼物,包装,很,漂亮。",
+        audioToSpeak = "这个礼物包装很漂亮。"
+    ),
+    Exercise(
+        id = "u125_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你有一个新包裹。",
+        targetPinyin = "Nǐ yǒu yígè xīn bāoguǒ.",
+        targetTranslation = "Kamu punya sebuah paket baru.",
+        sentenceWithBlank = "____ 有 一个 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "包裹。:bāoguǒ.", "一个:yígè", "新:xīn"),
+        correctAnswer = "你,包裹。",
+        audioToSpeak = "你有一个新包裹。"
+    ),
+    Exercise(
+        id = "u125_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个礼物包装很漂亮。",
+        targetPinyin = "Zhège lǐwù bāozhuāng hěn piàoliang.",
+        targetTranslation = "Kemasan hadiah ini sangat indah.",
+        sentenceWithBlank = "____ 礼物 包装 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "漂亮。:piàoliang.", "包装:bāozhuāng", "礼物:lǐwù"),
+        correctAnswer = "这个,漂亮。",
+        audioToSpeak = "这个礼物包装很漂亮。"
+    ),
+    Exercise(
         id = "u125_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

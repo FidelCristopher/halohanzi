@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u160_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是重要客户。",
+        targetPinyin = "Tā shì zhòngyào kèhù.",
+        targetTranslation = "Dia adalah klien penting.",
+        dialogueSpeakerText = "晚上去逛夜市。",
+        dialogueSpeakerPinyin = "Wǎnshang qù guàng yèshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "他:Tā", "客户。:kèhù.", "重要:zhòngyào"),
+        correctAnswer = "他,是,重要,客户。",
+        audioToSpeak = "他是重要客户。"
+    ),
+    Exercise(
+        id = "u160_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚上去逛夜市。",
+        targetPinyin = "Wǎnshang qù guàng yèshì.",
+        targetTranslation = "Malam hari pergi jalan-jalan ke pasar malam.",
+        dialogueSpeakerText = "他是重要客户。",
+        dialogueSpeakerPinyin = "Tā shì zhòngyào kèhù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("夜市。:yèshì.", "去:qù", "逛:guàng", "晚上:Wǎnshang"),
+        correctAnswer = "晚上,去,逛,夜市。",
+        audioToSpeak = "晚上去逛夜市。"
+    ),
+    Exercise(
+        id = "u160_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是重要客户。",
+        targetPinyin = "Tā shì zhòngyào kèhù.",
+        targetTranslation = "Dia adalah klien penting.",
+        sentenceWithBlank = "____ 是 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "客户。:kèhù.", "是:shì", "重要:zhòngyào"),
+        correctAnswer = "他,客户。",
+        audioToSpeak = "他是重要客户。"
+    ),
+    Exercise(
+        id = "u160_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚上去逛夜市。",
+        targetPinyin = "Wǎnshang qù guàng yèshì.",
+        targetTranslation = "Malam hari pergi jalan-jalan ke pasar malam.",
+        sentenceWithBlank = "____ 去 逛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚上:Wǎnshang", "夜市。:yèshì.", "去:qù", "逛:guàng"),
+        correctAnswer = "晚上,夜市。",
+        audioToSpeak = "晚上去逛夜市。"
+    ),
+    Exercise(
         id = "u160_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

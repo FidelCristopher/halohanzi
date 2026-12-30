@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u177_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我对花粉过敏。",
+        targetPinyin = "Wǒ duì huāfěn guòmǐn.",
+        targetTranslation = "Saya alergi terhadap serbuk sari.",
+        dialogueSpeakerText = "这瓶牛奶过期了。",
+        dialogueSpeakerPinyin = "Zhè píng niúnǎi guòqī le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对:duì", "过敏。:guòmǐn.", "花粉:huāfěn", "我:Wǒ"),
+        correctAnswer = "我,对,花粉,过敏。",
+        audioToSpeak = "我对花粉过敏。"
+    ),
+    Exercise(
+        id = "u177_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这瓶牛奶过期了。",
+        targetPinyin = "Zhè píng niúnǎi guòqī le.",
+        targetTranslation = "Susu botol ini sudah kedaluwarsa.",
+        dialogueSpeakerText = "我对花粉过敏。",
+        dialogueSpeakerPinyin = "Wǒ duì huāfěn guòmǐn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("过期:guòqī", "牛奶:niúnǎi", "瓶:píng", "这:Zhè", "了。:le."),
+        correctAnswer = "这,瓶,牛奶,过期,了。",
+        audioToSpeak = "这瓶牛奶过期了。"
+    ),
+    Exercise(
+        id = "u177_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我对花粉过敏。",
+        targetPinyin = "Wǒ duì huāfěn guòmǐn.",
+        targetTranslation = "Saya alergi terhadap serbuk sari.",
+        sentenceWithBlank = "____ 对 花粉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "过敏。:guòmǐn.", "对:duì", "花粉:huāfěn"),
+        correctAnswer = "我,过敏。",
+        audioToSpeak = "我对花粉过敏。"
+    ),
+    Exercise(
+        id = "u177_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这瓶牛奶过期了。",
+        targetPinyin = "Zhè píng niúnǎi guòqī le.",
+        targetTranslation = "Susu botol ini sudah kedaluwarsa.",
+        sentenceWithBlank = "____ 瓶 牛奶 过期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "了。:le.", "过期:guòqī", "牛奶:niúnǎi"),
+        correctAnswer = "这,了。",
+        audioToSpeak = "这瓶牛奶过期了。"
+    ),
+    Exercise(
         id = "u177_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

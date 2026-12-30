@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u89_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你房间太乱了。",
+        targetPinyin = "Nǐ fángjiān tài luàn le.",
+        targetTranslation = "Kamarmu terlalu berantakan.",
+        dialogueSpeakerText = "我在收拾行李。",
+        dialogueSpeakerPinyin = "Wǒ zài shōushi xíngli.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("房间:fángjiān", "乱:luàn", "你:Nǐ", "了。:le.", "太:tài"),
+        correctAnswer = "你,房间,太,乱,了。",
+        audioToSpeak = "你房间太乱了。"
+    ),
+    Exercise(
+        id = "u89_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在收拾行李。",
+        targetPinyin = "Wǒ zài shōushi xíngli.",
+        targetTranslation = "Saya sedang mengemas koper.",
+        dialogueSpeakerText = "你房间太乱了。",
+        dialogueSpeakerPinyin = "Nǐ fángjiān tài luàn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "我:Wǒ", "收拾:shōushi", "行李。:xíngli."),
+        correctAnswer = "我,在,收拾,行李。",
+        audioToSpeak = "我在收拾行李。"
+    ),
+    Exercise(
+        id = "u89_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你房间太乱了。",
+        targetPinyin = "Nǐ fángjiān tài luàn le.",
+        targetTranslation = "Kamarmu terlalu berantakan.",
+        sentenceWithBlank = "____ 房间 太 乱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了。:le.", "房间:fángjiān", "乱:luàn"),
+        correctAnswer = "你,了。",
+        audioToSpeak = "你房间太乱了。"
+    ),
+    Exercise(
+        id = "u89_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在收拾行李。",
+        targetPinyin = "Wǒ zài shōushi xíngli.",
+        targetTranslation = "Saya sedang mengemas koper.",
+        sentenceWithBlank = "____ 在 收拾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "行李。:xíngli.", "在:zài", "收拾:shōushi"),
+        correctAnswer = "我,行李。",
+        audioToSpeak = "我在收拾行李。"
+    ),
+    Exercise(
         id = "u89_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

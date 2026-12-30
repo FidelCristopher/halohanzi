@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab175Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u175_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢户外运动。",
+        targetPinyin = "Wǒ xǐhuan hùwài yùndòng.",
+        targetTranslation = "Saya suka olahraga luar ruangan.",
+        dialogueSpeakerText = "这家饭店很高档。",
+        dialogueSpeakerPinyin = "Zhèjiā fàndiàn hěn gāodàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("户外:hùwài", "我:Wǒ", "喜欢:xǐhuan", "运动。:yùndòng."),
+        correctAnswer = "我,喜欢,户外,运动。",
+        audioToSpeak = "我喜欢户外运动。"
+    ),
+    Exercise(
+        id = "u175_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家饭店很高档。",
+        targetPinyin = "Zhèjiā fàndiàn hěn gāodàng.",
+        targetTranslation = "Restoran ini sangat mewah.",
+        dialogueSpeakerText = "我喜欢户外运动。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan hùwài yùndòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这家:Zhèjiā", "高档。:gāodàng.", "很:hěn", "饭店:fàndiàn"),
+        correctAnswer = "这家,饭店,很,高档。",
+        audioToSpeak = "这家饭店很高档。"
+    ),
+    Exercise(
+        id = "u175_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢户外运动。",
+        targetPinyin = "Wǒ xǐhuan hùwài yùndòng.",
+        targetTranslation = "Saya suka olahraga luar ruangan.",
+        sentenceWithBlank = "____ 喜欢 户外 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "运动。:yùndòng.", "户外:hùwài", "喜欢:xǐhuan"),
+        correctAnswer = "我,运动。",
+        audioToSpeak = "我喜欢户外运动。"
+    ),
+    Exercise(
+        id = "u175_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家饭店很高档。",
+        targetPinyin = "Zhèjiā fàndiàn hěn gāodàng.",
+        targetTranslation = "Restoran ini sangat mewah.",
+        sentenceWithBlank = "____ 饭店 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "高档。:gāodàng.", "很:hěn", "饭店:fàndiàn"),
+        correctAnswer = "这家,高档。",
+        audioToSpeak = "这家饭店很高档。"
+    ),
+    Exercise(
         id = "u175_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

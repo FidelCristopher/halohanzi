@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u57_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我们去聚餐。",
+        targetPinyin = "Míngtiān wǒmen qù jùcān.",
+        targetTranslation = "Besok kita pergi makan bersama.",
+        dialogueSpeakerText = "大家聚在一起。",
+        dialogueSpeakerPinyin = "Dàjiā jù zài yìqǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "明天:Míngtiān", "聚餐。:jùcān.", "我们:wǒmen"),
+        correctAnswer = "明天,我们,去,聚餐。",
+        audioToSpeak = "明天我们去聚餐。"
+    ),
+    Exercise(
+        id = "u57_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家聚在一起。",
+        targetPinyin = "Dàjiā jù zài yìqǐ.",
+        targetTranslation = "Semua orang berkumpul bersama.",
+        dialogueSpeakerText = "明天我们去聚餐。",
+        dialogueSpeakerPinyin = "Míngtiān wǒmen qù jùcān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "一起。:yìqǐ.", "大家:Dàjiā", "聚:jù"),
+        correctAnswer = "大家,聚,在,一起。",
+        audioToSpeak = "大家聚在一起。"
+    ),
+    Exercise(
+        id = "u57_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我们去聚餐。",
+        targetPinyin = "Míngtiān wǒmen qù jùcān.",
+        targetTranslation = "Besok kita pergi makan bersama.",
+        sentenceWithBlank = "____ 我们 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "聚餐。:jùcān.", "去:qù", "我们:wǒmen"),
+        correctAnswer = "明天,聚餐。",
+        audioToSpeak = "明天我们去聚餐。"
+    ),
+    Exercise(
+        id = "u57_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家聚在一起。",
+        targetPinyin = "Dàjiā jù zài yìqǐ.",
+        targetTranslation = "Semua orang berkumpul bersama.",
+        sentenceWithBlank = "____ 聚 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "一起。:yìqǐ.", "在:zài", "聚:jù"),
+        correctAnswer = "大家,一起。",
+        audioToSpeak = "大家聚在一起。"
+    ),
+    Exercise(
         id = "u57_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

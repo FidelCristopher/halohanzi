@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u162_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请描述你的家乡。",
+        targetPinyin = "Qǐng miáoshù nǐ de jiāxiāng.",
+        targetTranslation = "Tolong gambarkan kampung halamanmu.",
+        dialogueSpeakerText = "这里有禁止吸烟标志。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu jìnzhǐ xīyān biāozhì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "你:nǐ", "家乡。:jiāxiāng.", "描述:miáoshù", "请:Qǐng"),
+        correctAnswer = "请,描述,你,的,家乡。",
+        audioToSpeak = "请描述你的家乡。"
+    ),
+    Exercise(
+        id = "u162_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有禁止吸烟标志。",
+        targetPinyin = "Zhèlǐ yǒu jìnzhǐ xīyān biāozhì.",
+        targetTranslation = "Di sini ada tanda dilarang merokok.",
+        dialogueSpeakerText = "请描述你的家乡。",
+        dialogueSpeakerPinyin = "Qǐng miáoshù nǐ de jiāxiāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "标志。:biāozhì.", "吸烟:xīyān", "这里:Zhèlǐ", "禁止:jìnzhǐ"),
+        correctAnswer = "这里,有,禁止,吸烟,标志。",
+        audioToSpeak = "这里有禁止吸烟标志。"
+    ),
+    Exercise(
+        id = "u162_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请描述你的家乡。",
+        targetPinyin = "Qǐng miáoshù nǐ de jiāxiāng.",
+        targetTranslation = "Tolong gambarkan kampung halamanmu.",
+        sentenceWithBlank = "____ 描述 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "家乡。:jiāxiāng.", "的:de", "你:nǐ"),
+        correctAnswer = "请,家乡。",
+        audioToSpeak = "请描述你的家乡。"
+    ),
+    Exercise(
+        id = "u162_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有禁止吸烟标志。",
+        targetPinyin = "Zhèlǐ yǒu jìnzhǐ xīyān biāozhì.",
+        targetTranslation = "Di sini ada tanda dilarang merokok.",
+        sentenceWithBlank = "____ 有 禁止 吸烟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "标志。:biāozhì.", "有:yǒu", "吸烟:xīyān"),
+        correctAnswer = "这里,标志。",
+        audioToSpeak = "这里有禁止吸烟标志。"
+    ),
+    Exercise(
         id = "u162_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

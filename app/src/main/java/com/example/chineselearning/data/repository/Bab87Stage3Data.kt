@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u87_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们队很团结。",
+        targetPinyin = "Wǒmen duì hěn tuánjié.",
+        targetTranslation = "Tim kami sangat kompak.",
+        dialogueSpeakerText = "他是足球队员。",
+        dialogueSpeakerPinyin = "Tā shì zúqiú duìyuán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("团结。:tuánjié.", "队:duì", "我们:Wǒmen", "很:hěn"),
+        correctAnswer = "我们,队,很,团结。",
+        audioToSpeak = "我们队很团结。"
+    ),
+    Exercise(
+        id = "u87_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是足球队员。",
+        targetPinyin = "Tā shì zúqiú duìyuán.",
+        targetTranslation = "Dia adalah anggota tim sepak bola.",
+        dialogueSpeakerText = "我们队很团结。",
+        dialogueSpeakerPinyin = "Wǒmen duì hěn tuánjié.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "队员。:duìyuán.", "足球:zúqiú", "是:shì"),
+        correctAnswer = "他,是,足球,队员。",
+        audioToSpeak = "他是足球队员。"
+    ),
+    Exercise(
+        id = "u87_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们队很团结。",
+        targetPinyin = "Wǒmen duì hěn tuánjié.",
+        targetTranslation = "Tim kami sangat kompak.",
+        sentenceWithBlank = "____ 队 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "团结。:tuánjié.", "队:duì", "很:hěn"),
+        correctAnswer = "我们,团结。",
+        audioToSpeak = "我们队很团结。"
+    ),
+    Exercise(
+        id = "u87_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是足球队员。",
+        targetPinyin = "Tā shì zúqiú duìyuán.",
+        targetTranslation = "Dia adalah anggota tim sepak bola.",
+        sentenceWithBlank = "____ 是 足球 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "队员。:duìyuán.", "足球:zúqiú", "是:shì"),
+        correctAnswer = "他,队员。",
+        audioToSpeak = "他是足球队员。"
+    ),
+    Exercise(
         id = "u87_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u109_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶非常善良。",
+        targetPinyin = "Nǎinai fēicháng shànliáng.",
+        targetTranslation = "Nenek sangat baik hati.",
+        dialogueSpeakerText = "老师说话很亲切。",
+        dialogueSpeakerPinyin = "Lǎoshī shuōhuà hěn qīnqiè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("善良。:shànliáng.", "非常:fēicháng", "奶奶:Nǎinai"),
+        correctAnswer = "奶奶,非常,善良。",
+        audioToSpeak = "奶奶非常善良。"
+    ),
+    Exercise(
+        id = "u109_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师说话很亲切。",
+        targetPinyin = "Lǎoshī shuōhuà hěn qīnqiè.",
+        targetTranslation = "Guru berbicara dengan sangat ramah.",
+        dialogueSpeakerText = "奶奶非常善良。",
+        dialogueSpeakerPinyin = "Nǎinai fēicháng shànliáng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("说话:shuōhuà", "亲切。:qīnqiè.", "老师:Lǎoshī", "很:hěn"),
+        correctAnswer = "老师,说话,很,亲切。",
+        audioToSpeak = "老师说话很亲切。"
+    ),
+    Exercise(
+        id = "u109_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶非常善良。",
+        targetPinyin = "Nǎinai fēicháng shànliáng.",
+        targetTranslation = "Nenek sangat baik hati.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "善良。:shànliáng.", "非常:fēicháng", "说话:shuōhuà"),
+        correctAnswer = "奶奶,善良。",
+        audioToSpeak = "奶奶非常善良。"
+    ),
+    Exercise(
+        id = "u109_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师说话很亲切。",
+        targetPinyin = "Lǎoshī shuōhuà hěn qīnqiè.",
+        targetTranslation = "Guru berbicara dengan sangat ramah.",
+        sentenceWithBlank = "____ 说话 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "亲切。:qīnqiè.", "说话:shuōhuà", "很:hěn"),
+        correctAnswer = "老师,亲切。",
+        audioToSpeak = "老师说话很亲切。"
+    ),
+    Exercise(
         id = "u109_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

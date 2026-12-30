@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u230_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "进入施工工地必须戴好安全帽",
+        targetPinyin = "Jìnrù shīgōng gōngdì bìxū dài hǎo ānquánmào",
+        targetTranslation = "Masuk lokasi proyek konstruksi wajib mengenakan helm pengaman.",
+        dialogueSpeakerText = "工人们正在用水泥修补破损的路面",
+        dialogueSpeakerPinyin = "Gōngrén men zhèngzài yòng shuǐní xiūbǔ pòsǔn de lùmiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("戴:dài", "必须:bìxū", "好:hǎo", "安全帽:ānquánmào", "施工:shīgōng", "进入:Jìnrù", "工地:gōngdì"),
+        correctAnswer = "进入,施工,工地,必须,戴,好,安全帽",
+        audioToSpeak = "进入施工工地必须戴好安全帽"
+    ),
+    Exercise(
+        id = "u230_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工人们正在用水泥修补破损的路面",
+        targetPinyin = "Gōngrén men zhèngzài yòng shuǐní xiūbǔ pòsǔn de lùmiàn",
+        targetTranslation = "Para pekerja sedang menambal permukaan jalan rusak dengan semen.",
+        dialogueSpeakerText = "进入施工工地必须戴好安全帽",
+        dialogueSpeakerPinyin = "Jìnrù shīgōng gōngdì bìxū dài hǎo ānquánmào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("用:yòng", "正在:zhèngzài", "修补:xiūbǔ", "们:men", "路面:lùmiàn", "水泥:shuǐní", "工人:Gōngrén", "破损:pòsǔn", "的:de"),
+        correctAnswer = "工人,们,正在,用,水泥,修补,破损,的,路面",
+        audioToSpeak = "工人们正在用水泥修补破损的路面"
+    ),
+    Exercise(
+        id = "u230_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "进入施工工地必须戴好安全帽",
+        targetPinyin = "Jìnrù shīgōng gōngdì bìxū dài hǎo ānquánmào",
+        targetTranslation = "Masuk lokasi proyek konstruksi wajib mengenakan helm pengaman.",
+        sentenceWithBlank = "____ 施工 工地 必须 戴 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("进入:Jìnrù", "安全帽:ānquánmào", "戴:dài", "必须:bìxū"),
+        correctAnswer = "进入,安全帽",
+        audioToSpeak = "进入施工工地必须戴好安全帽"
+    ),
+    Exercise(
+        id = "u230_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工人们正在用水泥修补破损的路面",
+        targetPinyin = "Gōngrén men zhèngzài yòng shuǐní xiūbǔ pòsǔn de lùmiàn",
+        targetTranslation = "Para pekerja sedang menambal permukaan jalan rusak dengan semen.",
+        sentenceWithBlank = "____ 们 正在 用 水泥 修补 破损 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工人:Gōngrén", "路面:lùmiàn", "用:yòng", "正在:zhèngzài"),
+        correctAnswer = "工人,路面",
+        audioToSpeak = "工人们正在用水泥修补破损的路面"
+    ),
+    Exercise(
         id = "u230_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

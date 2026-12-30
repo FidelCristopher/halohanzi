@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u43_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快递今天上午收到了",
+        targetPinyin = "Kuàidì jīntiān shàngwǔ shōudào le",
+        targetTranslation = "Paket kurir sudah diterima pagi ini.",
+        dialogueSpeakerText = "这部电影受到大家欢迎",
+        dialogueSpeakerPinyin = "Zhèbù diànyǐng shòudào dàjiā huānyíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:jīntiān", "收到:shōudào", "上午:shàngwǔ", "快递:Kuàidì", "了:le"),
+        correctAnswer = "快递,今天,上午,收到,了",
+        audioToSpeak = "快递今天上午收到了。"
+    ),
+    Exercise(
+        id = "u43_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影受到大家欢迎",
+        targetPinyin = "Zhèbù diànyǐng shòudào dàjiā huānyíng",
+        targetTranslation = "Film ini mendapat sambutan hangat dari semua orang.",
+        dialogueSpeakerText = "快递今天上午收到了",
+        dialogueSpeakerPinyin = "Kuàidì jīntiān shàngwǔ shōudào le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这部:Zhèbù", "欢迎:huānyíng", "受到:shòudào", "大家:dàjiā", "电影:diànyǐng"),
+        correctAnswer = "这部,电影,受到,大家,欢迎",
+        audioToSpeak = "这部电影受到大家欢迎。"
+    ),
+    Exercise(
+        id = "u43_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快递今天上午收到了",
+        targetPinyin = "Kuàidì jīntiān shàngwǔ shōudào le",
+        targetTranslation = "Paket kurir sudah diterima pagi ini.",
+        sentenceWithBlank = "____ 今天 上午 收到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快递:Kuàidì", "了:le", "今天:jīntiān", "收到:shōudào"),
+        correctAnswer = "快递,了",
+        audioToSpeak = "快递今天上午收到了。"
+    ),
+    Exercise(
+        id = "u43_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影受到大家欢迎",
+        targetPinyin = "Zhèbù diànyǐng shòudào dàjiā huānyíng",
+        targetTranslation = "Film ini mendapat sambutan hangat dari semua orang.",
+        sentenceWithBlank = "____ 电影 受到 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "欢迎:huānyíng", "受到:shòudào", "大家:dàjiā"),
+        correctAnswer = "这部,欢迎",
+        audioToSpeak = "这部电影受到大家欢迎。"
+    ),
+    Exercise(
         id = "u43_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

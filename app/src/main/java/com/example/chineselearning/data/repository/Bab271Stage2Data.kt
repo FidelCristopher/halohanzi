@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u271_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做决定前我们要虚心听取大家建议",
+        targetPinyin = "Zuòjuédìng qián wǒmen yào xūxīn tīngqǔ dàjiā jiànyì",
+        targetTranslation = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang.",
+        dialogueSpeakerText = "这家公园免费开放不收取任何门票费",
+        dialogueSpeakerPinyin = "Zhèjiā gōngyuán miǎnfèi kāifàng bù shōuqǔ rènhé ménpiàofèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前:qián", "要:yào", "建议:jiànyì", "大家:dàjiā", "虚心:xūxīn", "我们:wǒmen", "做决定:Zuòjuédìng", "听取:tīngqǔ"),
+        correctAnswer = "做决定,前,我们,要,虚心,听取,大家,建议",
+        audioToSpeak = "做决定前我们要虚心听取大家建议。"
+    ),
+    Exercise(
+        id = "u271_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家公园免费开放不收取任何门票费",
+        targetPinyin = "Zhèjiā gōngyuán miǎnfèi kāifàng bù shōuqǔ rènhé ménpiàofèi",
+        targetTranslation = "Taman ini dibuka gratis tanpa memungut biaya tiket masuk.",
+        dialogueSpeakerText = "做决定前我们要虚心听取大家建议",
+        dialogueSpeakerPinyin = "Zuòjuédìng qián wǒmen yào xūxīn tīngqǔ dàjiā jiànyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开放:kāifàng", "这家:Zhèjiā", "免费:miǎnfèi", "公园:gōngyuán", "任何:rènhé", "不:bù", "门票费:ménpiàofèi", "收取:shōuqǔ"),
+        correctAnswer = "这家,公园,免费,开放,不,收取,任何,门票费",
+        audioToSpeak = "这家公园免费开放不收取任何门票费。"
+    ),
+    Exercise(
+        id = "u271_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做决定前我们要虚心听取大家建议",
+        targetPinyin = "Zuòjuédìng qián wǒmen yào xūxīn tīngqǔ dàjiā jiànyì",
+        targetTranslation = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang.",
+        sentenceWithBlank = "____ 前 我们 要 虚心 听取 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做决定:Zuòjuédìng", "建议:jiànyì", "前:qián", "要:yào"),
+        correctAnswer = "做决定,建议",
+        audioToSpeak = "做决定前我们要虚心听取大家建议。"
+    ),
+    Exercise(
+        id = "u271_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家公园免费开放不收取任何门票费",
+        targetPinyin = "Zhèjiā gōngyuán miǎnfèi kāifàng bù shōuqǔ rènhé ménpiàofèi",
+        targetTranslation = "Taman ini dibuka gratis tanpa memungut biaya tiket masuk.",
+        sentenceWithBlank = "____ 公园 免费 开放 不 收取 任何 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "门票费:ménpiàofèi", "开放:kāifàng", "免费:miǎnfèi"),
+        correctAnswer = "这家,门票费",
+        audioToSpeak = "这家公园免费开放不收取任何门票费。"
+    ),
+    Exercise(
         id = "u271_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

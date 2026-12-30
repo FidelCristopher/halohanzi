@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u109_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷喜欢品茶。",
+        targetPinyin = "Yéye xǐhuan pǐn chá.",
+        targetTranslation = "Kakek suka menikmati teh.",
+        dialogueSpeakerText = "这是一次性杯子。",
+        dialogueSpeakerPinyin = "Zhè shì yícìxìng bēizi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("茶。:chá.", "喜欢:xǐhuan", "品:pǐn", "爷爷:Yéye"),
+        correctAnswer = "爷爷,喜欢,品,茶。",
+        audioToSpeak = "爷爷喜欢品茶。"
+    ),
+    Exercise(
+        id = "u109_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是一次性杯子。",
+        targetPinyin = "Zhè shì yícìxìng bēizi.",
+        targetTranslation = "Ini adalah gelas sekali pakai.",
+        dialogueSpeakerText = "爷爷喜欢品茶。",
+        dialogueSpeakerPinyin = "Yéye xǐhuan pǐn chá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "是:shì", "一次性:yícìxìng", "杯子。:bēizi."),
+        correctAnswer = "这,是,一次性,杯子。",
+        audioToSpeak = "这是一次性杯子。"
+    ),
+    Exercise(
+        id = "u109_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷喜欢品茶。",
+        targetPinyin = "Yéye xǐhuan pǐn chá.",
+        targetTranslation = "Kakek suka menikmati teh.",
+        sentenceWithBlank = "____ 喜欢 品 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "茶。:chá.", "喜欢:xǐhuan", "品:pǐn"),
+        correctAnswer = "爷爷,茶。",
+        audioToSpeak = "爷爷喜欢品茶。"
+    ),
+    Exercise(
+        id = "u109_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是一次性杯子。",
+        targetPinyin = "Zhè shì yícìxìng bēizi.",
+        targetTranslation = "Ini adalah gelas sekali pakai.",
+        sentenceWithBlank = "____ 是 一次性 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "杯子。:bēizi.", "是:shì", "一次性:yícìxìng"),
+        correctAnswer = "这,杯子。",
+        audioToSpeak = "这是一次性杯子。"
+    ),
+    Exercise(
         id = "u109_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

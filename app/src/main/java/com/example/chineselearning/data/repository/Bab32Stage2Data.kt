@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u32_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他身高一米八",
+        targetPinyin = "Tā shēngāo yìmǐ bā",
+        targetTranslation = "Tinggi badannya satu meter delapan puluh.",
+        dialogueSpeakerText = "洗完脸很清爽",
+        dialogueSpeakerPinyin = "Xǐ wán liǎn hěn qīngshuǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("八:bā", "一米:yìmǐ", "身高:shēngāo", "他:Tā"),
+        correctAnswer = "他,身高,一米,八",
+        audioToSpeak = "他身高一米八。"
+    ),
+    Exercise(
+        id = "u32_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "洗完脸很清爽",
+        targetPinyin = "Xǐ wán liǎn hěn qīngshuǎng",
+        targetTranslation = "Setelah cuci muka terasa sangat segar.",
+        dialogueSpeakerText = "他身高一米八",
+        dialogueSpeakerPinyin = "Tā shēngāo yìmǐ bā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("清爽:qīngshuǎng", "脸:liǎn", "完:wán", "洗:Xǐ", "很:hěn"),
+        correctAnswer = "洗,完,脸,很,清爽",
+        audioToSpeak = "洗完脸很清爽。"
+    ),
+    Exercise(
+        id = "u32_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他身高一米八",
+        targetPinyin = "Tā shēngāo yìmǐ bā",
+        targetTranslation = "Tinggi badannya satu meter delapan puluh.",
+        sentenceWithBlank = "____ 身高 一米 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "八:bā", "一米:yìmǐ", "身高:shēngāo"),
+        correctAnswer = "他,八",
+        audioToSpeak = "他身高一米八。"
+    ),
+    Exercise(
+        id = "u32_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "洗完脸很清爽",
+        targetPinyin = "Xǐ wán liǎn hěn qīngshuǎng",
+        targetTranslation = "Setelah cuci muka terasa sangat segar.",
+        sentenceWithBlank = "____ 完 脸 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("洗:Xǐ", "清爽:qīngshuǎng", "脸:liǎn", "完:wán"),
+        correctAnswer = "洗,清爽",
+        audioToSpeak = "洗完脸很清爽。"
+    ),
+    Exercise(
         id = "u32_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

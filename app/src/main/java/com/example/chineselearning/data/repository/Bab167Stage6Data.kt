@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u167_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他在旅行社工作。",
+        targetPinyin = "Tā zài lǚxíngshè gōngzuò.",
+        targetTranslation = "Dia bekerja di biro perjalanan.",
+        dialogueSpeakerText = "老师现在在线吗？",
+        dialogueSpeakerPinyin = "Lǎoshī xiànzài zàixiàn ma?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作。:gōngzuò.", "在:zài", "旅行社:lǚxíngshè", "他:Tā"),
+        correctAnswer = "他,在,旅行社,工作。",
+        audioToSpeak = "他在旅行社工作。"
+    ),
+    Exercise(
+        id = "u167_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师现在在线吗？",
+        targetPinyin = "Lǎoshī xiànzài zàixiàn ma?",
+        targetTranslation = "Apakah guru sedang online sekarang?",
+        dialogueSpeakerText = "他在旅行社工作。",
+        dialogueSpeakerPinyin = "Tā zài lǚxíngshè gōngzuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吗？:ma?", "现在:xiànzài", "老师:Lǎoshī", "在线:zàixiàn"),
+        correctAnswer = "老师,现在,在线,吗？",
+        audioToSpeak = "老师现在在线吗？"
+    ),
+    Exercise(
+        id = "u167_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他在旅行社工作。",
+        targetPinyin = "Tā zài lǚxíngshè gōngzuò.",
+        targetTranslation = "Dia bekerja di biro perjalanan.",
+        sentenceWithBlank = "____ 在 旅行社 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工作。:gōngzuò.", "在:zài", "旅行社:lǚxíngshè"),
+        correctAnswer = "他,工作。",
+        audioToSpeak = "他在旅行社工作。"
+    ),
+    Exercise(
+        id = "u167_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师现在在线吗？",
+        targetPinyin = "Lǎoshī xiànzài zàixiàn ma?",
+        targetTranslation = "Apakah guru sedang online sekarang?",
+        sentenceWithBlank = "____ 现在 在线 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "吗？:ma?", "现在:xiànzài", "在线:zàixiàn"),
+        correctAnswer = "老师,吗？",
+        audioToSpeak = "老师现在在线吗？"
+    ),
+    Exercise(
         id = "u167_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

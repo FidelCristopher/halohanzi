@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u151_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他领我们参观。",
+        targetPinyin = "Tā lǐng wǒmen cānguān.",
+        targetTranslation = "Dia memimpin kami berkeliling.",
+        dialogueSpeakerText = "我们队暂时领先。",
+        dialogueSpeakerPinyin = "Wǒmen duì zànshí lǐngxiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("领:lǐng", "他:Tā", "我们:wǒmen", "参观。:cānguān."),
+        correctAnswer = "他,领,我们,参观。",
+        audioToSpeak = "他领我们参观。"
+    ),
+    Exercise(
+        id = "u151_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们队暂时领先。",
+        targetPinyin = "Wǒmen duì zànshí lǐngxiān.",
+        targetTranslation = "Tim kami sementara unggul.",
+        dialogueSpeakerText = "他领我们参观。",
+        dialogueSpeakerPinyin = "Tā lǐng wǒmen cānguān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "暂时:zànshí", "队:duì", "领先。:lǐngxiān."),
+        correctAnswer = "我们,队,暂时,领先。",
+        audioToSpeak = "我们队暂时领先。"
+    ),
+    Exercise(
+        id = "u151_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他领我们参观。",
+        targetPinyin = "Tā lǐng wǒmen cānguān.",
+        targetTranslation = "Dia memimpin kami berkeliling.",
+        sentenceWithBlank = "____ 领 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "参观。:cānguān.", "领:lǐng", "我们:wǒmen"),
+        correctAnswer = "他,参观。",
+        audioToSpeak = "他领我们参观。"
+    ),
+    Exercise(
+        id = "u151_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们队暂时领先。",
+        targetPinyin = "Wǒmen duì zànshí lǐngxiān.",
+        targetTranslation = "Tim kami sementara unggul.",
+        sentenceWithBlank = "____ 队 暂时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "领先。:lǐngxiān.", "暂时:zànshí", "队:duì"),
+        correctAnswer = "我们,领先。",
+        audioToSpeak = "我们队暂时领先。"
+    ),
+    Exercise(
         id = "u151_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

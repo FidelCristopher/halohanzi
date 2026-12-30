@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u272_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "为了这次婚礼他们提前半年开始筹备",
+        targetPinyin = "Wèile zhècì hūnlǐ tāmen tíqián bànnián kāishǐ chóubèi",
+        targetTranslation = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu.",
+        dialogueSpeakerText = "小区推行垃圾分类后环境整洁多了",
+        dialogueSpeakerPinyin = "Xiǎoqū tuīxíng lājī fēnlèi hòu huánjìng zhěngjié duōle",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("提前:tíqián", "婚礼:hūnlǐ", "为了:Wèile", "他们:tāmen", "筹备:chóubèi", "这次:zhècì", "半年:bànnián", "开始:kāishǐ"),
+        correctAnswer = "为了,这次,婚礼,他们,提前,半年,开始,筹备",
+        audioToSpeak = "为了这次婚礼他们提前半年开始筹备。"
+    ),
+    Exercise(
+        id = "u272_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小区推行垃圾分类后环境整洁多了",
+        targetPinyin = "Xiǎoqū tuīxíng lājī fēnlèi hòu huánjìng zhěngjié duōle",
+        targetTranslation = "Setelah kompleks menerapkan pemilahan sampah, lingkungan jauh lebih bersih.",
+        dialogueSpeakerText = "为了这次婚礼他们提前半年开始筹备",
+        dialogueSpeakerPinyin = "Wèile zhècì hūnlǐ tāmen tíqián bànnián kāishǐ chóubèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("环境:huánjìng", "推行:tuīxíng", "小区:Xiǎoqū", "垃圾:lājī", "整洁:zhěngjié", "多了:duōle", "后:hòu", "分类:fēnlèi"),
+        correctAnswer = "小区,推行,垃圾,分类,后,环境,整洁,多了",
+        audioToSpeak = "小区推行垃圾分类后环境整洁多了。"
+    ),
+    Exercise(
+        id = "u272_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "为了这次婚礼他们提前半年开始筹备",
+        targetPinyin = "Wèile zhècì hūnlǐ tāmen tíqián bànnián kāishǐ chóubèi",
+        targetTranslation = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu.",
+        sentenceWithBlank = "____ 这次 婚礼 他们 提前 半年 开始 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("为了:Wèile", "筹备:chóubèi", "提前:tíqián", "婚礼:hūnlǐ"),
+        correctAnswer = "为了,筹备",
+        audioToSpeak = "为了这次婚礼他们提前半年开始筹备。"
+    ),
+    Exercise(
+        id = "u272_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小区推行垃圾分类后环境整洁多了",
+        targetPinyin = "Xiǎoqū tuīxíng lājī fēnlèi hòu huánjìng zhěngjié duōle",
+        targetTranslation = "Setelah kompleks menerapkan pemilahan sampah, lingkungan jauh lebih bersih.",
+        sentenceWithBlank = "____ 推行 垃圾 分类 后 环境 整洁 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小区:Xiǎoqū", "多了:duōle", "环境:huánjìng", "推行:tuīxíng"),
+        correctAnswer = "小区,多了",
+        audioToSpeak = "小区推行垃圾分类后环境整洁多了。"
+    ),
+    Exercise(
         id = "u272_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

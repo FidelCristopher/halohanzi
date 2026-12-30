@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u20_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下个路口往右拐",
+        targetPinyin = "Xiàgè lùkǒu wǎng yòu guǎi",
+        targetTranslation = "Persimpangan berikutnya belok kanan.",
+        dialogueSpeakerText = "药店在超市右边",
+        dialogueSpeakerPinyin = "Yàodiàn zài chāoshì yòubian",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("右:yòu", "拐:guǎi", "往:wǎng", "路口:lùkǒu", "下个:Xiàgè"),
+        correctAnswer = "下个,路口,往,右,拐",
+        audioToSpeak = "下个路口往右拐。"
+    ),
+    Exercise(
+        id = "u20_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "药店在超市右边",
+        targetPinyin = "Yàodiàn zài chāoshì yòubian",
+        targetTranslation = "Apotek ada di sebelah kanan supermarket.",
+        dialogueSpeakerText = "下个路口往右拐",
+        dialogueSpeakerPinyin = "Xiàgè lùkǒu wǎng yòu guǎi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("药店:Yàodiàn", "右边:yòubian", "超市:chāoshì", "在:zài"),
+        correctAnswer = "药店,在,超市,右边",
+        audioToSpeak = "药店在超市右边。"
+    ),
+    Exercise(
+        id = "u20_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下个路口往右拐",
+        targetPinyin = "Xiàgè lùkǒu wǎng yòu guǎi",
+        targetTranslation = "Persimpangan berikutnya belok kanan.",
+        sentenceWithBlank = "____ 路口 往 右 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下个:Xiàgè", "拐:guǎi", "右:yòu", "往:wǎng"),
+        correctAnswer = "下个,拐",
+        audioToSpeak = "下个路口往右拐。"
+    ),
+    Exercise(
+        id = "u20_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "药店在超市右边",
+        targetPinyin = "Yàodiàn zài chāoshì yòubian",
+        targetTranslation = "Apotek ada di sebelah kanan supermarket.",
+        sentenceWithBlank = "____ 在 超市 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("药店:Yàodiàn", "右边:yòubian", "超市:chāoshì", "在:zài"),
+        correctAnswer = "药店,右边",
+        audioToSpeak = "药店在超市右边。"
+    ),
+    Exercise(
         id = "u20_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u192_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别为难他了他也做不了主",
+        targetPinyin = "Bié wéinán tā le tā yě zuò bù liǎo zhǔ",
+        targetTranslation = "Jangan mempersulit dia, dia juga tidak bisa memutuskan.",
+        dialogueSpeakerText = "我们参加了为期三天的培训",
+        dialogueSpeakerPinyin = "Wǒmen cānjiā le wéiqī sān tiān de péixùn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:tā", "做:zuò", "了:le", "别:Bié", "为难:wéinán", "了:liǎo", "主:zhǔ", "不:bù", "他:tā", "也:yě"),
+        correctAnswer = "别,为难,他,了,他,也,做,不,了,主",
+        audioToSpeak = "别为难他了他也做不了主"
+    ),
+    Exercise(
+        id = "u192_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们参加了为期三天的培训",
+        targetPinyin = "Wǒmen cānjiā le wéiqī sān tiān de péixùn",
+        targetTranslation = "Kami mengikuti pelatihan selama tiga hari.",
+        dialogueSpeakerText = "别为难他了他也做不了主",
+        dialogueSpeakerPinyin = "Bié wéinán tā le tā yě zuò bù liǎo zhǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("培训:péixùn", "参加:cānjiā", "了:le", "三:sān", "的:de", "为期:wéiqī", "我们:Wǒmen", "天:tiān"),
+        correctAnswer = "我们,参加,了,为期,三,天,的,培训",
+        audioToSpeak = "我们参加了为期三天的培训"
+    ),
+    Exercise(
+        id = "u192_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别为难他了他也做不了主",
+        targetPinyin = "Bié wéinán tā le tā yě zuò bù liǎo zhǔ",
+        targetTranslation = "Jangan mempersulit dia, dia juga tidak bisa memutuskan.",
+        sentenceWithBlank = "____ 为难 他 了 他 也 做 不 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "主:zhǔ", "他:tā", "做:zuò"),
+        correctAnswer = "别,主",
+        audioToSpeak = "别为难他了他也做不了主"
+    ),
+    Exercise(
+        id = "u192_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们参加了为期三天的培训",
+        targetPinyin = "Wǒmen cānjiā le wéiqī sān tiān de péixùn",
+        targetTranslation = "Kami mengikuti pelatihan selama tiga hari.",
+        sentenceWithBlank = "____ 参加 了 为期 三 天 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "培训:péixùn", "参加:cānjiā", "了:le"),
+        correctAnswer = "我们,培训",
+        audioToSpeak = "我们参加了为期三天的培训"
+    ),
+    Exercise(
         id = "u192_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

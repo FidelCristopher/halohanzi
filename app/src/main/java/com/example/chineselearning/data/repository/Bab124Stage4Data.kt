@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u124_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "如今生活越来越好。",
+        targetPinyin = "Rújīn shēnghuó yuèláiyuè hǎo.",
+        targetTranslation = "Saat ini kehidupan semakin baik.",
+        dialogueSpeakerText = "我时刻记得你的话。",
+        dialogueSpeakerPinyin = "Wǒ shíkè jìde nǐde huà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("越来越:yuèláiyuè", "如今:Rújīn", "生活:shēnghuó", "好。:hǎo."),
+        correctAnswer = "如今,生活,越来越,好。",
+        audioToSpeak = "如今生活越来越好。"
+    ),
+    Exercise(
+        id = "u124_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我时刻记得你的话。",
+        targetPinyin = "Wǒ shíkè jìde nǐde huà.",
+        targetTranslation = "Saya selalu mengingat perkataanmu.",
+        dialogueSpeakerText = "如今生活越来越好。",
+        dialogueSpeakerPinyin = "Rújīn shēnghuó yuèláiyuè hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("记得:jìde", "时刻:shíkè", "你的:nǐde", "话。:huà.", "我:Wǒ"),
+        correctAnswer = "我,时刻,记得,你的,话。",
+        audioToSpeak = "我时刻记得你的话。"
+    ),
+    Exercise(
+        id = "u124_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "如今生活越来越好。",
+        targetPinyin = "Rújīn shēnghuó yuèláiyuè hǎo.",
+        targetTranslation = "Saat ini kehidupan semakin baik.",
+        sentenceWithBlank = "____ 生活 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("如今:Rújīn", "好。:hǎo.", "越来越:yuèláiyuè", "生活:shēnghuó"),
+        correctAnswer = "如今,好。",
+        audioToSpeak = "如今生活越来越好。"
+    ),
+    Exercise(
+        id = "u124_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我时刻记得你的话。",
+        targetPinyin = "Wǒ shíkè jìde nǐde huà.",
+        targetTranslation = "Saya selalu mengingat perkataanmu.",
+        sentenceWithBlank = "____ 时刻 记得 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "话。:huà.", "记得:jìde", "时刻:shíkè"),
+        correctAnswer = "我,话。",
+        audioToSpeak = "我时刻记得你的话。"
+    ),
+    Exercise(
         id = "u124_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

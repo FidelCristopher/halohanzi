@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u260_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这处古城遗址见证了千年前的繁华",
+        targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
+        targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+        dialogueSpeakerText = "雪地上留着一串小动物走过的痕迹",
+        dialogueSpeakerPinyin = "Xuědì shàng liúzhe yíchuàn xiǎodòngwù zǒuguò de hénjì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "千年前:qiānniánqián", "见证:jiànzhèng", "这处:Zhèchù", "古城:gǔchéng", "遗址:yízhǐ", "了:le", "繁华:fánhuá"),
+        correctAnswer = "这处,古城,遗址,见证,了,千年前,的,繁华",
+        audioToSpeak = "这处古城遗址见证了千年前的繁华。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雪地上留着一串小动物走过的痕迹",
+        targetPinyin = "Xuědì shàng liúzhe yíchuàn xiǎodòngwù zǒuguò de hénjì",
+        targetTranslation = "Di atas salju tertinggal jejak langkah hewan kecil.",
+        dialogueSpeakerText = "这处古城遗址见证了千年前的繁华",
+        dialogueSpeakerPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("痕迹:hénjì", "走过:zǒuguò", "雪地:Xuědì", "小动物:xiǎodòngwù", "的:de", "上:shàng", "留着:liúzhe", "一串:yíchuàn"),
+        correctAnswer = "雪地,上,留着,一串,小动物,走过,的,痕迹",
+        audioToSpeak = "雪地上留着一串小动物走过的痕迹。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这处古城遗址见证了千年前的繁华",
+        targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
+        targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
+        sentenceWithBlank = "____ 古城 遗址 见证 了 千年前 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这处:Zhèchù", "繁华:fánhuá", "的:de", "千年前:qiānniánqián"),
+        correctAnswer = "这处,繁华",
+        audioToSpeak = "这处古城遗址见证了千年前的繁华。"
+    ),
+    Exercise(
+        id = "u260_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雪地上留着一串小动物走过的痕迹",
+        targetPinyin = "Xuědì shàng liúzhe yíchuàn xiǎodòngwù zǒuguò de hénjì",
+        targetTranslation = "Di atas salju tertinggal jejak langkah hewan kecil.",
+        sentenceWithBlank = "____ 上 留着 一串 小动物 走过 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雪地:Xuědì", "痕迹:hénjì", "走过:zǒuguò", "小动物:xiǎodòngwù"),
+        correctAnswer = "雪地,痕迹",
+        audioToSpeak = "雪地上留着一串小动物走过的痕迹。"
+    ),
+    Exercise(
         id = "u260_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

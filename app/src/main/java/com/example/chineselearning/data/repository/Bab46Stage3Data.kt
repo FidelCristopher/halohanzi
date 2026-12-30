@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u46_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天坚持锻炼半小时",
+        targetPinyin = "Měitiān jiānchí duànliàn bàn xiǎoshí",
+        targetTranslation = "Setiap hari rutin berolahraga setengah jam.",
+        dialogueSpeakerText = "新建的体育馆设施很全",
+        dialogueSpeakerPinyin = "Xīnjiàn de tǐyùguǎn shèshī hěnquán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小时:xiǎoshí", "半:bàn", "每天:Měitiān", "锻炼:duànliàn", "坚持:jiānchí"),
+        correctAnswer = "每天,坚持,锻炼,半,小时",
+        audioToSpeak = "每天坚持锻炼半小时。"
+    ),
+    Exercise(
+        id = "u46_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新建的体育馆设施很全",
+        targetPinyin = "Xīnjiàn de tǐyùguǎn shèshī hěnquán",
+        targetTranslation = "Gedung olahraga yang baru dibangun fasilitasnya sangat lengkap.",
+        dialogueSpeakerText = "每天坚持锻炼半小时",
+        dialogueSpeakerPinyin = "Měitiān jiānchí duànliàn bàn xiǎoshí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新建:Xīnjiàn", "设施:shèshī", "很全:hěnquán", "体育馆:tǐyùguǎn", "的:de"),
+        correctAnswer = "新建,的,体育馆,设施,很全",
+        audioToSpeak = "新建的体育馆设施很全。"
+    ),
+    Exercise(
+        id = "u46_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天坚持锻炼半小时",
+        targetPinyin = "Měitiān jiānchí duànliàn bàn xiǎoshí",
+        targetTranslation = "Setiap hari rutin berolahraga setengah jam.",
+        sentenceWithBlank = "____ 坚持 锻炼 半 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "小时:xiǎoshí", "半:bàn", "锻炼:duànliàn"),
+        correctAnswer = "每天,小时",
+        audioToSpeak = "每天坚持锻炼半小时。"
+    ),
+    Exercise(
+        id = "u46_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新建的体育馆设施很全",
+        targetPinyin = "Xīnjiàn de tǐyùguǎn shèshī hěnquán",
+        targetTranslation = "Gedung olahraga yang baru dibangun fasilitasnya sangat lengkap.",
+        sentenceWithBlank = "____ 的 体育馆 设施 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新建:Xīnjiàn", "很全:hěnquán", "设施:shèshī", "体育馆:tǐyùguǎn"),
+        correctAnswer = "新建,很全",
+        audioToSpeak = "新建的体育馆设施很全。"
+    ),
+    Exercise(
         id = "u46_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

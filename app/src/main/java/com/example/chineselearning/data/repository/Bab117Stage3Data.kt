@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u117_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "家里有很多电器。",
+        targetPinyin = "Jiālǐ yǒu hěnduō diànqì.",
+        targetTranslation = "Di rumah ada banyak peralatan listrik.",
+        dialogueSpeakerText = "奶奶正在收看新闻。",
+        dialogueSpeakerPinyin = "Nǎinai zhèngzài shōukàn xīnwén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很多:hěnduō", "电器。:diànqì.", "家里:Jiālǐ", "有:yǒu"),
+        correctAnswer = "家里,有,很多,电器。",
+        audioToSpeak = "家里有很多电器。"
+    ),
+    Exercise(
+        id = "u117_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶正在收看新闻。",
+        targetPinyin = "Nǎinai zhèngzài shōukàn xīnwén.",
+        targetTranslation = "Nenek sedang menonton berita di TV.",
+        dialogueSpeakerText = "家里有很多电器。",
+        dialogueSpeakerPinyin = "Jiālǐ yǒu hěnduō diànqì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "收看:shōukàn", "新闻。:xīnwén.", "奶奶:Nǎinai"),
+        correctAnswer = "奶奶,正在,收看,新闻。",
+        audioToSpeak = "奶奶正在收看新闻。"
+    ),
+    Exercise(
+        id = "u117_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "家里有很多电器。",
+        targetPinyin = "Jiālǐ yǒu hěnduō diànqì.",
+        targetTranslation = "Di rumah ada banyak peralatan listrik.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("家里:Jiālǐ", "电器。:diànqì.", "很多:hěnduō", "有:yǒu"),
+        correctAnswer = "家里,电器。",
+        audioToSpeak = "家里有很多电器。"
+    ),
+    Exercise(
+        id = "u117_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶正在收看新闻。",
+        targetPinyin = "Nǎinai zhèngzài shōukàn xīnwén.",
+        targetTranslation = "Nenek sedang menonton berita di TV.",
+        sentenceWithBlank = "____ 正在 收看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "新闻。:xīnwén.", "正在:zhèngzài", "收看:shōukàn"),
+        correctAnswer = "奶奶,新闻。",
+        audioToSpeak = "奶奶正在收看新闻。"
+    ),
+    Exercise(
         id = "u117_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

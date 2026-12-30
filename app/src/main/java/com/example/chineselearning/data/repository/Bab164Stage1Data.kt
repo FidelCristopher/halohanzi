@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u164_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个项目很重要。",
+        targetPinyin = "Zhège xiàngmù hěn zhòngyào.",
+        targetTranslation = "Proyek ini sangat penting.",
+        dialogueSpeakerText = "公司去年成立了。",
+        dialogueSpeakerPinyin = "Gōngsī qùnián chénglì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("项目:xiàngmù", "重要。:zhòngyào.", "这个:Zhège", "很:hěn"),
+        correctAnswer = "这个,项目,很,重要。",
+        audioToSpeak = "这个项目很重要。"
+    ),
+    Exercise(
+        id = "u164_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司去年成立了。",
+        targetPinyin = "Gōngsī qùnián chénglì le.",
+        targetTranslation = "Perusahaan didirikan tahun lalu.",
+        dialogueSpeakerText = "这个项目很重要。",
+        dialogueSpeakerPinyin = "Zhège xiàngmù hěn zhòngyào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "成立:chénglì", "去年:qùnián", "公司:Gōngsī"),
+        correctAnswer = "公司,去年,成立,了。",
+        audioToSpeak = "公司去年成立了。"
+    ),
+    Exercise(
+        id = "u164_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个项目很重要。",
+        targetPinyin = "Zhège xiàngmù hěn zhòngyào.",
+        targetTranslation = "Proyek ini sangat penting.",
+        sentenceWithBlank = "____ 项目 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "重要。:zhòngyào.", "项目:xiàngmù", "很:hěn"),
+        correctAnswer = "这个,重要。",
+        audioToSpeak = "这个项目很重要。"
+    ),
+    Exercise(
+        id = "u164_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司去年成立了。",
+        targetPinyin = "Gōngsī qùnián chénglì le.",
+        targetTranslation = "Perusahaan didirikan tahun lalu.",
+        sentenceWithBlank = "____ 去年 成立 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "了。:le.", "成立:chénglì", "去年:qùnián"),
+        correctAnswer = "公司,了。",
+        audioToSpeak = "公司去年成立了。"
+    ),
+    Exercise(
         id = "u164_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

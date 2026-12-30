@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u218_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教书育人是老师最神圣的职责",
+        targetPinyin = "Jiāoshū yùrén shì lǎoshī zuì shénshèng de zhízé",
+        targetTranslation = "Mengajar dan mendidik adalah tugas paling mulia seorang guru.",
+        dialogueSpeakerText = "做错事主动认错是勇敢的表现",
+        dialogueSpeakerPinyin = "Zuò cuò shì zhǔdòng rèncuò shì yǒnggǎn de biǎoxiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("职责:zhízé", "神圣:shénshèng", "教书:Jiāoshū", "最:zuì", "的:de", "育人:yùrén", "老师:lǎoshī", "是:shì"),
+        correctAnswer = "教书,育人,是,老师,最,神圣,的,职责",
+        audioToSpeak = "教书育人是老师最神圣的职责"
+    ),
+    Exercise(
+        id = "u218_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做错事主动认错是勇敢的表现",
+        targetPinyin = "Zuò cuò shì zhǔdòng rèncuò shì yǒnggǎn de biǎoxiàn",
+        targetTranslation = "Berinisiatif mengakui kesalahan saat salah adalah tanda keberanian.",
+        dialogueSpeakerText = "教书育人是老师最神圣的职责",
+        dialogueSpeakerPinyin = "Jiāoshū yùrén shì lǎoshī zuì shénshèng de zhízé",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("错:cuò", "的:de", "做:Zuò", "事:shì", "是:shì", "表现:biǎoxiàn", "勇敢:yǒnggǎn", "认错:rèncuò", "主动:zhǔdòng"),
+        correctAnswer = "做,错,事,主动,认错,是,勇敢,的,表现",
+        audioToSpeak = "做错事主动认错是勇敢的表现"
+    ),
+    Exercise(
+        id = "u218_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教书育人是老师最神圣的职责",
+        targetPinyin = "Jiāoshū yùrén shì lǎoshī zuì shénshèng de zhízé",
+        targetTranslation = "Mengajar dan mendidik adalah tugas paling mulia seorang guru.",
+        sentenceWithBlank = "____ 育人 是 老师 最 神圣 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教书:Jiāoshū", "职责:zhízé", "神圣:shénshèng", "最:zuì"),
+        correctAnswer = "教书,职责",
+        audioToSpeak = "教书育人是老师最神圣的职责"
+    ),
+    Exercise(
+        id = "u218_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做错事主动认错是勇敢的表现",
+        targetPinyin = "Zuò cuò shì zhǔdòng rèncuò shì yǒnggǎn de biǎoxiàn",
+        targetTranslation = "Berinisiatif mengakui kesalahan saat salah adalah tanda keberanian.",
+        sentenceWithBlank = "____ 错 事 主动 认错 是 勇敢 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做:Zuò", "表现:biǎoxiàn", "错:cuò", "的:de"),
+        correctAnswer = "做,表现",
+        audioToSpeak = "做错事主动认错是勇敢的表现"
+    ),
+    Exercise(
         id = "u218_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

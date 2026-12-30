@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u174_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥非常高大。",
+        targetPinyin = "Gēge fēicháng gāodà.",
+        targetTranslation = "Kakak laki-laki sangat tinggi besar.",
+        dialogueSpeakerText = "他悄悄地进来。",
+        dialogueSpeakerPinyin = "Tā qiāoqiāo de jìnlái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "高大。:gāodà.", "哥哥:Gēge"),
+        correctAnswer = "哥哥,非常,高大。",
+        audioToSpeak = "哥哥非常高大。"
+    ),
+    Exercise(
+        id = "u174_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他悄悄地进来。",
+        targetPinyin = "Tā qiāoqiāo de jìnlái.",
+        targetTranslation = "Dia masuk dengan diam-diam.",
+        dialogueSpeakerText = "哥哥非常高大。",
+        dialogueSpeakerPinyin = "Gēge fēicháng gāodà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "悄悄:qiāoqiāo", "进来。:jìnlái.", "地:de"),
+        correctAnswer = "他,悄悄,地,进来。",
+        audioToSpeak = "他悄悄地进来。"
+    ),
+    Exercise(
+        id = "u174_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥非常高大。",
+        targetPinyin = "Gēge fēicháng gāodà.",
+        targetTranslation = "Kakak laki-laki sangat tinggi besar.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "高大。:gāodà.", "非常:fēicháng", "他:Tā"),
+        correctAnswer = "哥哥,高大。",
+        audioToSpeak = "哥哥非常高大。"
+    ),
+    Exercise(
+        id = "u174_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他悄悄地进来。",
+        targetPinyin = "Tā qiāoqiāo de jìnlái.",
+        targetTranslation = "Dia masuk dengan diam-diam.",
+        sentenceWithBlank = "____ 悄悄 地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "进来。:jìnlái.", "悄悄:qiāoqiāo", "地:de"),
+        correctAnswer = "他,进来。",
+        audioToSpeak = "他悄悄地进来。"
+    ),
+    Exercise(
         id = "u174_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

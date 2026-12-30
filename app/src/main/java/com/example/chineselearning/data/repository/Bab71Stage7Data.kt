@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u71_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "赶快走吧！",
+        targetPinyin = "Gǎnkuài zǒu ba!",
+        targetTranslation = "Ayo cepat berangkat!",
+        dialogueSpeakerText = "我们很重视质量。",
+        dialogueSpeakerPinyin = "Wǒmen hěn zhòngshì zhìliàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("赶快:Gǎnkuài", "吧！:ba!", "走:zǒu"),
+        correctAnswer = "赶快,走,吧！",
+        audioToSpeak = "赶快走吧！"
+    ),
+    Exercise(
+        id = "u71_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们很重视质量。",
+        targetPinyin = "Wǒmen hěn zhòngshì zhìliàng.",
+        targetTranslation = "Kami sangat mementingkan kualitas.",
+        dialogueSpeakerText = "赶快走吧！",
+        dialogueSpeakerPinyin = "Gǎnkuài zǒu ba!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "我们:Wǒmen", "质量。:zhìliàng.", "重视:zhòngshì"),
+        correctAnswer = "我们,很,重视,质量。",
+        audioToSpeak = "我们很重视质量。"
+    ),
+    Exercise(
+        id = "u71_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "赶快走吧！",
+        targetPinyin = "Gǎnkuài zǒu ba!",
+        targetTranslation = "Ayo cepat berangkat!",
+        sentenceWithBlank = "____ 走 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("赶快:Gǎnkuài", "吧！:ba!", "走:zǒu", "很:hěn"),
+        correctAnswer = "赶快,吧！",
+        audioToSpeak = "赶快走吧！"
+    ),
+    Exercise(
+        id = "u71_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们很重视质量。",
+        targetPinyin = "Wǒmen hěn zhòngshì zhìliàng.",
+        targetTranslation = "Kami sangat mementingkan kualitas.",
+        sentenceWithBlank = "____ 很 重视 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "质量。:zhìliàng.", "很:hěn", "重视:zhòngshì"),
+        correctAnswer = "我们,质量。",
+        audioToSpeak = "我们很重视质量。"
+    ),
+    Exercise(
         id = "u71_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

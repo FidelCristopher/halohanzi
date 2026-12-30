@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u149_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们来分析问题。",
+        targetPinyin = "Wǒmen lái fēnxī wèntí.",
+        targetTranslation = "Mari kita analisis masalahnya.",
+        dialogueSpeakerText = "你的逻辑很清楚。",
+        dialogueSpeakerPinyin = "Nǐ de luójí hěn qīngchu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("问题。:wèntí.", "我们:Wǒmen", "来:lái", "分析:fēnxī"),
+        correctAnswer = "我们,来,分析,问题。",
+        audioToSpeak = "我们来分析问题。"
+    ),
+    Exercise(
+        id = "u149_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的逻辑很清楚。",
+        targetPinyin = "Nǐ de luójí hěn qīngchu.",
+        targetTranslation = "Logikamu sangat jelas.",
+        dialogueSpeakerText = "我们来分析问题。",
+        dialogueSpeakerPinyin = "Wǒmen lái fēnxī wèntí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:Nǐ", "逻辑:luójí", "很:hěn", "的:de", "清楚。:qīngchu."),
+        correctAnswer = "你,的,逻辑,很,清楚。",
+        audioToSpeak = "你的逻辑很清楚。"
+    ),
+    Exercise(
+        id = "u149_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们来分析问题。",
+        targetPinyin = "Wǒmen lái fēnxī wèntí.",
+        targetTranslation = "Mari kita analisis masalahnya.",
+        sentenceWithBlank = "____ 来 分析 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "问题。:wèntí.", "来:lái", "分析:fēnxī"),
+        correctAnswer = "我们,问题。",
+        audioToSpeak = "我们来分析问题。"
+    ),
+    Exercise(
+        id = "u149_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的逻辑很清楚。",
+        targetPinyin = "Nǐ de luójí hěn qīngchu.",
+        targetTranslation = "Logikamu sangat jelas.",
+        sentenceWithBlank = "____ 的 逻辑 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "清楚。:qīngchu.", "逻辑:luójí", "很:hěn"),
+        correctAnswer = "你,清楚。",
+        audioToSpeak = "你的逻辑很清楚。"
+    ),
+    Exercise(
         id = "u149_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

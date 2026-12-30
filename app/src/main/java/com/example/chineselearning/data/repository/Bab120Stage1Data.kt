@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u120_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家服装店很大。",
+        targetPinyin = "Zhèjiā fúzhuāng diàn hěn dà.",
+        targetTranslation = "Toko pakaian ini sangat besar.",
+        dialogueSpeakerText = "进门请换拖鞋。",
+        dialogueSpeakerPinyin = "Jìn mén qǐng huàn tuōxié.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("服装:fúzhuāng", "大。:dà.", "很:hěn", "这家:Zhèjiā", "店:diàn"),
+        correctAnswer = "这家,服装,店,很,大。",
+        audioToSpeak = "这家服装店很大。"
+    ),
+    Exercise(
+        id = "u120_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "进门请换拖鞋。",
+        targetPinyin = "Jìn mén qǐng huàn tuōxié.",
+        targetTranslation = "Masuk pintu tolong ganti sandal rumah.",
+        dialogueSpeakerText = "这家服装店很大。",
+        dialogueSpeakerPinyin = "Zhèjiā fúzhuāng diàn hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("换:huàn", "请:qǐng", "门:mén", "进:Jìn", "拖鞋。:tuōxié."),
+        correctAnswer = "进,门,请,换,拖鞋。",
+        audioToSpeak = "进门请换拖鞋。"
+    ),
+    Exercise(
+        id = "u120_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家服装店很大。",
+        targetPinyin = "Zhèjiā fúzhuāng diàn hěn dà.",
+        targetTranslation = "Toko pakaian ini sangat besar.",
+        sentenceWithBlank = "____ 服装 店 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "大。:dà.", "服装:fúzhuāng", "很:hěn"),
+        correctAnswer = "这家,大。",
+        audioToSpeak = "这家服装店很大。"
+    ),
+    Exercise(
+        id = "u120_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "进门请换拖鞋。",
+        targetPinyin = "Jìn mén qǐng huàn tuōxié.",
+        targetTranslation = "Masuk pintu tolong ganti sandal rumah.",
+        sentenceWithBlank = "____ 门 请 换 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("进:Jìn", "拖鞋。:tuōxié.", "换:huàn", "请:qǐng"),
+        correctAnswer = "进,拖鞋。",
+        audioToSpeak = "进门请换拖鞋。"
+    ),
+    Exercise(
         id = "u120_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

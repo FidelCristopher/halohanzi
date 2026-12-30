@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab213Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u213_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年夏天有许多精彩的国际体育赛事",
+        targetPinyin = "Jīnnián xiàtiān yǒu xǔduō jīngcǎi de guójì tǐyù sàishì",
+        targetTranslation = "Musim panas ini ada banyak turnamen olahraga internasional seru.",
+        dialogueSpeakerText = "他代表学校参加了全国数学竞赛",
+        dialogueSpeakerPinyin = "Tā dàibiǎo xuéxiào cānjiā le quánguó shùxué jìngsài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("夏天:xiàtiān", "许多:xǔduō", "体育:tǐyù", "有:yǒu", "的:de", "国际:guójì", "精彩:jīngcǎi", "赛事:sàishì", "今年:Jīnnián"),
+        correctAnswer = "今年,夏天,有,许多,精彩,的,国际,体育,赛事",
+        audioToSpeak = "今年夏天有许多精彩的国际体育赛事"
+    ),
+    Exercise(
+        id = "u213_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他代表学校参加了全国数学竞赛",
+        targetPinyin = "Tā dàibiǎo xuéxiào cānjiā le quánguó shùxué jìngsài",
+        targetTranslation = "Dia mewakili sekolah mengikuti kompetisi matematika nasional.",
+        dialogueSpeakerText = "今年夏天有许多精彩的国际体育赛事",
+        dialogueSpeakerPinyin = "Jīnnián xiàtiān yǒu xǔduō jīngcǎi de guójì tǐyù sàishì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "他:Tā", "全国:quánguó", "学校:xuéxiào", "竞赛:jìngsài", "数学:shùxué", "代表:dàibiǎo", "参加:cānjiā"),
+        correctAnswer = "他,代表,学校,参加,了,全国,数学,竞赛",
+        audioToSpeak = "他代表学校参加了全国数学竞赛"
+    ),
+    Exercise(
+        id = "u213_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年夏天有许多精彩的国际体育赛事",
+        targetPinyin = "Jīnnián xiàtiān yǒu xǔduō jīngcǎi de guójì tǐyù sàishì",
+        targetTranslation = "Musim panas ini ada banyak turnamen olahraga internasional seru.",
+        sentenceWithBlank = "____ 夏天 有 许多 精彩 的 国际 体育 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "赛事:sàishì", "夏天:xiàtiān", "许多:xǔduō"),
+        correctAnswer = "今年,赛事",
+        audioToSpeak = "今年夏天有许多精彩的国际体育赛事"
+    ),
+    Exercise(
+        id = "u213_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他代表学校参加了全国数学竞赛",
+        targetPinyin = "Tā dàibiǎo xuéxiào cānjiā le quánguó shùxué jìngsài",
+        targetTranslation = "Dia mewakili sekolah mengikuti kompetisi matematika nasional.",
+        sentenceWithBlank = "____ 代表 学校 参加 了 全国 数学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "竞赛:jìngsài", "了:le", "全国:quánguó"),
+        correctAnswer = "他,竞赛",
+        audioToSpeak = "他代表学校参加了全国数学竞赛"
+    ),
+    Exercise(
         id = "u213_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u19_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "苹果已经洗干净了",
+        targetPinyin = "Píngguǒ yǐjīng xǐ gānjìng le",
+        targetTranslation = "Apelnya sudah dicuci bersih.",
+        dialogueSpeakerText = "请问洗手间在哪边",
+        dialogueSpeakerPinyin = "Qǐngwèn xǐshǒujiān zài nǎbiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "干净:gānjìng", "洗:xǐ", "苹果:Píngguǒ", "已经:yǐjīng"),
+        correctAnswer = "苹果,已经,洗,干净,了",
+        audioToSpeak = "苹果已经洗干净了。"
+    ),
+    Exercise(
+        id = "u19_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问洗手间在哪边",
+        targetPinyin = "Qǐngwèn xǐshǒujiān zài nǎbiān",
+        targetTranslation = "Permisi, toilet ada di sebelah mana?",
+        dialogueSpeakerText = "苹果已经洗干净了",
+        dialogueSpeakerPinyin = "Píngguǒ yǐjīng xǐ gānjìng le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "洗手间:xǐshǒujiān", "请问:Qǐngwèn", "哪边:nǎbiān"),
+        correctAnswer = "请问,洗手间,在,哪边",
+        audioToSpeak = "请问洗手间在哪边。"
+    ),
+    Exercise(
+        id = "u19_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "苹果已经洗干净了",
+        targetPinyin = "Píngguǒ yǐjīng xǐ gānjìng le",
+        targetTranslation = "Apelnya sudah dicuci bersih.",
+        sentenceWithBlank = "____ 已经 洗 干净 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("苹果:Píngguǒ", "了:le", "干净:gānjìng", "洗:xǐ"),
+        correctAnswer = "苹果,了",
+        audioToSpeak = "苹果已经洗干净了。"
+    ),
+    Exercise(
+        id = "u19_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问洗手间在哪边",
+        targetPinyin = "Qǐngwèn xǐshǒujiān zài nǎbiān",
+        targetTranslation = "Permisi, toilet ada di sebelah mana?",
+        sentenceWithBlank = "____ 洗手间 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "哪边:nǎbiān", "在:zài", "洗手间:xǐshǒujiān"),
+        correctAnswer = "请问,哪边",
+        audioToSpeak = "请问洗手间在哪边。"
+    ),
+    Exercise(
         id = "u19_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

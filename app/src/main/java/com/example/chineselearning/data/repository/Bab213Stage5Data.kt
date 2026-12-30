@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab213Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u213_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司年会上最激动人心的就是抽奖环节",
+        targetPinyin = "Gōngsī niánhuì shàng zuì jīdòngrénxīn de jiùshì chōujiǎng huánjié",
+        targetTranslation = "Di acara tahunan kantor sesi paling seru adalah undian berhadiah.",
+        dialogueSpeakerText = "真幸运我今天抽奖居然中奖了",
+        dialogueSpeakerPinyin = "Zhēn xìngyùn wǒ jīntiān chōujiǎng jūrán zhòngjiǎng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公司:Gōngsī", "最:zuì", "就是:jiùshì", "环节:huánjié", "激动人心:jīdòngrénxīn", "年会:niánhuì", "上:shàng", "抽奖:chōujiǎng", "的:de"),
+        correctAnswer = "公司,年会,上,最,激动人心,的,就是,抽奖,环节",
+        audioToSpeak = "公司年会上最激动人心的就是抽奖环节"
+    ),
+    Exercise(
+        id = "u213_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真幸运我今天抽奖居然中奖了",
+        targetPinyin = "Zhēn xìngyùn wǒ jīntiān chōujiǎng jūrán zhòngjiǎng le",
+        targetTranslation = "Sungguh beruntung hari ini saya ikut undian ternyata menang.",
+        dialogueSpeakerText = "公司年会上最激动人心的就是抽奖环节",
+        dialogueSpeakerPinyin = "Gōngsī niánhuì shàng zuì jīdòngrénxīn de jiùshì chōujiǎng huánjié",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("幸运:xìngyùn", "今天:jīntiān", "中奖:zhòngjiǎng", "了:le", "居然:jūrán", "抽奖:chōujiǎng", "我:wǒ", "真:Zhēn"),
+        correctAnswer = "真,幸运,我,今天,抽奖,居然,中奖,了",
+        audioToSpeak = "真幸运我今天抽奖居然中奖了"
+    ),
+    Exercise(
+        id = "u213_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司年会上最激动人心的就是抽奖环节",
+        targetPinyin = "Gōngsī niánhuì shàng zuì jīdòngrénxīn de jiùshì chōujiǎng huánjié",
+        targetTranslation = "Di acara tahunan kantor sesi paling seru adalah undian berhadiah.",
+        sentenceWithBlank = "____ 年会 上 最 激动人心 的 就是 抽奖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "环节:huánjié", "最:zuì", "就是:jiùshì"),
+        correctAnswer = "公司,环节",
+        audioToSpeak = "公司年会上最激动人心的就是抽奖环节"
+    ),
+    Exercise(
+        id = "u213_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真幸运我今天抽奖居然中奖了",
+        targetPinyin = "Zhēn xìngyùn wǒ jīntiān chōujiǎng jūrán zhòngjiǎng le",
+        targetTranslation = "Sungguh beruntung hari ini saya ikut undian ternyata menang.",
+        sentenceWithBlank = "____ 幸运 我 今天 抽奖 居然 中奖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真:Zhēn", "了:le", "幸运:xìngyùn", "今天:jīntiān"),
+        correctAnswer = "真,了",
+        audioToSpeak = "真幸运我今天抽奖居然中奖了"
+    ),
+    Exercise(
         id = "u213_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

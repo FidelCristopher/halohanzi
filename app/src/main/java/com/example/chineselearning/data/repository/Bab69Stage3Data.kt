@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u69_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "结果很满意。",
+        targetPinyin = "Jiéguǒ hěn mǎnyì.",
+        targetTranslation = "Hasilnya sangat memuaskan.",
+        dialogueSpeakerText = "这个方法很有效。",
+        dialogueSpeakerPinyin = "Zhège fāngfǎ hěn yǒuxiào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("结果:Jiéguǒ", "满意。:mǎnyì.", "很:hěn"),
+        correctAnswer = "结果,很,满意。",
+        audioToSpeak = "结果很满意。"
+    ),
+    Exercise(
+        id = "u69_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个方法很有效。",
+        targetPinyin = "Zhège fāngfǎ hěn yǒuxiào.",
+        targetTranslation = "Metode ini sangat efektif.",
+        dialogueSpeakerText = "结果很满意。",
+        dialogueSpeakerPinyin = "Jiéguǒ hěn mǎnyì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "方法:fāngfǎ", "很:hěn", "有效。:yǒuxiào."),
+        correctAnswer = "这个,方法,很,有效。",
+        audioToSpeak = "这个方法很有效。"
+    ),
+    Exercise(
+        id = "u69_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "结果很满意。",
+        targetPinyin = "Jiéguǒ hěn mǎnyì.",
+        targetTranslation = "Hasilnya sangat memuaskan.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("结果:Jiéguǒ", "满意。:mǎnyì.", "很:hěn", "这个:Zhège"),
+        correctAnswer = "结果,满意。",
+        audioToSpeak = "结果很满意。"
+    ),
+    Exercise(
+        id = "u69_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个方法很有效。",
+        targetPinyin = "Zhège fāngfǎ hěn yǒuxiào.",
+        targetTranslation = "Metode ini sangat efektif.",
+        sentenceWithBlank = "____ 方法 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "有效。:yǒuxiào.", "方法:fāngfǎ", "很:hěn"),
+        correctAnswer = "这个,有效。",
+        audioToSpeak = "这个方法很有效。"
+    ),
+    Exercise(
         id = "u69_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u116_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们正在装修房子。",
+        targetPinyin = "Wǒmen zhèngzài zhuāngxiū fángzi.",
+        targetTranslation = "Kami sedang merenovasi rumah.",
+        dialogueSpeakerText = "房间装饰很好看。",
+        dialogueSpeakerPinyin = "Fángjiān zhuāngshì hěn hǎokàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("房子。:fángzi.", "装修:zhuāngxiū", "我们:Wǒmen", "正在:zhèngzài"),
+        correctAnswer = "我们,正在,装修,房子。",
+        audioToSpeak = "我们正在装修房子。"
+    ),
+    Exercise(
+        id = "u116_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间装饰很好看。",
+        targetPinyin = "Fángjiān zhuāngshì hěn hǎokàn.",
+        targetTranslation = "Dekorasi kamar sangat bagus.",
+        dialogueSpeakerText = "我们正在装修房子。",
+        dialogueSpeakerPinyin = "Wǒmen zhèngzài zhuāngxiū fángzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("装饰:zhuāngshì", "很:hěn", "房间:Fángjiān", "好看。:hǎokàn."),
+        correctAnswer = "房间,装饰,很,好看。",
+        audioToSpeak = "房间装饰很好看。"
+    ),
+    Exercise(
+        id = "u116_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们正在装修房子。",
+        targetPinyin = "Wǒmen zhèngzài zhuāngxiū fángzi.",
+        targetTranslation = "Kami sedang merenovasi rumah.",
+        sentenceWithBlank = "____ 正在 装修 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "房子。:fángzi.", "装修:zhuāngxiū", "正在:zhèngzài"),
+        correctAnswer = "我们,房子。",
+        audioToSpeak = "我们正在装修房子。"
+    ),
+    Exercise(
+        id = "u116_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间装饰很好看。",
+        targetPinyin = "Fángjiān zhuāngshì hěn hǎokàn.",
+        targetTranslation = "Dekorasi kamar sangat bagus.",
+        sentenceWithBlank = "____ 装饰 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间:Fángjiān", "好看。:hǎokàn.", "装饰:zhuāngshì", "很:hěn"),
+        correctAnswer = "房间,好看。",
+        audioToSpeak = "房间装饰很好看。"
+    ),
+    Exercise(
         id = "u116_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

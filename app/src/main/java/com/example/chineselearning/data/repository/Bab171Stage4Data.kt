@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab171Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u171_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我用智能手机。",
+        targetPinyin = "Wǒ yòng zhìnéng shǒujī.",
+        targetTranslation = "Saya memakai ponsel pintar.",
+        dialogueSpeakerText = "这是高科技产品。",
+        dialogueSpeakerPinyin = "Zhè shì gāokējì chǎnpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("用:yòng", "智能:zhìnéng", "我:Wǒ", "手机。:shǒujī."),
+        correctAnswer = "我,用,智能,手机。",
+        audioToSpeak = "我用智能手机。"
+    ),
+    Exercise(
+        id = "u171_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是高科技产品。",
+        targetPinyin = "Zhè shì gāokējì chǎnpǐn.",
+        targetTranslation = "Ini adalah produk teknologi tinggi.",
+        dialogueSpeakerText = "我用智能手机。",
+        dialogueSpeakerPinyin = "Wǒ yòng zhìnéng shǒujī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("产品。:chǎnpǐn.", "这:Zhè", "高科技:gāokējì", "是:shì"),
+        correctAnswer = "这,是,高科技,产品。",
+        audioToSpeak = "这是高科技产品。"
+    ),
+    Exercise(
+        id = "u171_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我用智能手机。",
+        targetPinyin = "Wǒ yòng zhìnéng shǒujī.",
+        targetTranslation = "Saya memakai ponsel pintar.",
+        sentenceWithBlank = "____ 用 智能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "手机。:shǒujī.", "用:yòng", "智能:zhìnéng"),
+        correctAnswer = "我,手机。",
+        audioToSpeak = "我用智能手机。"
+    ),
+    Exercise(
+        id = "u171_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是高科技产品。",
+        targetPinyin = "Zhè shì gāokējì chǎnpǐn.",
+        targetTranslation = "Ini adalah produk teknologi tinggi.",
+        sentenceWithBlank = "____ 是 高科技 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "产品。:chǎnpǐn.", "高科技:gāokējì", "是:shì"),
+        correctAnswer = "这,产品。",
+        audioToSpeak = "这是高科技产品。"
+    ),
+    Exercise(
         id = "u171_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

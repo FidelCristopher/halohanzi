@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u258_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部科幻大片的视觉效果非常震撼",
+        targetPinyin = "Zhèbù kēhuàn dàpiàn de shìjué xiàoguǒ fēicháng zhènhàn",
+        targetTranslation = "Efek visual film fiksi ilmiah ini sangat memukau.",
+        dialogueSpeakerText = "现场交响乐演奏是一场绝佳的听觉盛宴",
+        dialogueSpeakerPinyin = "Xiànchǎng jiāoxiǎngyuè yǎnzòu shì yìchǎng juéjiāde tīngjué shèngyàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("视觉:shìjué", "大片:dàpiàn", "非常:fēicháng", "科幻:kēhuàn", "震撼:zhènhàn", "这部:Zhèbù", "效果:xiàoguǒ", "的:de"),
+        correctAnswer = "这部,科幻,大片,的,视觉,效果,非常,震撼",
+        audioToSpeak = "这部科幻大片的视觉效果非常震撼。"
+    ),
+    Exercise(
+        id = "u258_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现场交响乐演奏是一场绝佳的听觉盛宴",
+        targetPinyin = "Xiànchǎng jiāoxiǎngyuè yǎnzòu shì yìchǎng juéjiāde tīngjué shèngyàn",
+        targetTranslation = "Konser orkestra langsung adalah suguhan pendengaran yang luar biasa.",
+        dialogueSpeakerText = "这部科幻大片的视觉效果非常震撼",
+        dialogueSpeakerPinyin = "Zhèbù kēhuàn dàpiàn de shìjué xiàoguǒ fēicháng zhènhàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "盛宴:shèngyàn", "现场:Xiànchǎng", "绝佳的:juéjiāde", "听觉:tīngjué", "演奏:yǎnzòu", "一场:yìchǎng", "交响乐:jiāoxiǎngyuè"),
+        correctAnswer = "现场,交响乐,演奏,是,一场,绝佳的,听觉,盛宴",
+        audioToSpeak = "现场交响乐演奏是一场绝佳的听觉盛宴。"
+    ),
+    Exercise(
+        id = "u258_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部科幻大片的视觉效果非常震撼",
+        targetPinyin = "Zhèbù kēhuàn dàpiàn de shìjué xiàoguǒ fēicháng zhènhàn",
+        targetTranslation = "Efek visual film fiksi ilmiah ini sangat memukau.",
+        sentenceWithBlank = "____ 科幻 大片 的 视觉 效果 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "震撼:zhènhàn", "视觉:shìjué", "大片:dàpiàn"),
+        correctAnswer = "这部,震撼",
+        audioToSpeak = "这部科幻大片的视觉效果非常震撼。"
+    ),
+    Exercise(
+        id = "u258_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现场交响乐演奏是一场绝佳的听觉盛宴",
+        targetPinyin = "Xiànchǎng jiāoxiǎngyuè yǎnzòu shì yìchǎng juéjiāde tīngjué shèngyàn",
+        targetTranslation = "Konser orkestra langsung adalah suguhan pendengaran yang luar biasa.",
+        sentenceWithBlank = "____ 交响乐 演奏 是 一场 绝佳的 听觉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现场:Xiànchǎng", "盛宴:shèngyàn", "是:shì", "绝佳的:juéjiāde"),
+        correctAnswer = "现场,盛宴",
+        audioToSpeak = "现场交响乐演奏是一场绝佳的听觉盛宴。"
+    ),
+    Exercise(
         id = "u258_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

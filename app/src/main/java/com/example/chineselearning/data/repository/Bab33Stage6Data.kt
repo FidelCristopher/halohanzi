@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u33_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天空非常蓝",
+        targetPinyin = "Jīntiān tiānkōng fēicháng lán",
+        targetTranslation = "Langit hari ini sangat biru.",
+        dialogueSpeakerText = "我已经收拾好行李了",
+        dialogueSpeakerPinyin = "Wǒyǐjīng shōushi hǎo xíngli le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "蓝:lán", "天空:tiānkōng", "今天:Jīntiān"),
+        correctAnswer = "今天,天空,非常,蓝",
+        audioToSpeak = "今天天空非常蓝。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经收拾好行李了",
+        targetPinyin = "Wǒyǐjīng shōushi hǎo xíngli le",
+        targetTranslation = "Saya sudah selesai mengemas barang bawaan.",
+        dialogueSpeakerText = "今天天空非常蓝",
+        dialogueSpeakerPinyin = "Jīntiān tiānkōng fēicháng lán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "行李:xíngli", "我已经:Wǒyǐjīng", "收拾:shōushi", "了:le"),
+        correctAnswer = "我已经,收拾,好,行李,了",
+        audioToSpeak = "我已经收拾好行李了。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天空非常蓝",
+        targetPinyin = "Jīntiān tiānkōng fēicháng lán",
+        targetTranslation = "Langit hari ini sangat biru.",
+        sentenceWithBlank = "____ 天空 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "蓝:lán", "非常:fēicháng", "天空:tiānkōng"),
+        correctAnswer = "今天,蓝",
+        audioToSpeak = "今天天空非常蓝。"
+    ),
+    Exercise(
+        id = "u33_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经收拾好行李了",
+        targetPinyin = "Wǒyǐjīng shōushi hǎo xíngli le",
+        targetTranslation = "Saya sudah selesai mengemas barang bawaan.",
+        sentenceWithBlank = "____ 收拾 好 行李 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我已经:Wǒyǐjīng", "了:le", "好:hǎo", "行李:xíngli"),
+        correctAnswer = "我已经,了",
+        audioToSpeak = "我已经收拾好行李了。"
+    ),
+    Exercise(
         id = "u33_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

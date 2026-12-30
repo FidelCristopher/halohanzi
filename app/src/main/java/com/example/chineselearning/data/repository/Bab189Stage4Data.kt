@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u189_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年冬天的这场大雪非常罕见",
+        targetPinyin = "Jīnnián dōngtiān de zhè chǎng dàxuě fēicháng hǎnjiàn",
+        targetTranslation = "Salju lebat musim dingin tahun ini sangat langka.",
+        dialogueSpeakerText = "校长明天将会见来访的客人",
+        dialogueSpeakerPinyin = "Xiàozhǎng míngtiān jiāng huìjiàn láifǎng de kèrén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大雪:dàxuě", "场:chǎng", "的:de", "非常:fēicháng", "冬天:dōngtiān", "这:zhè", "罕见:hǎnjiàn", "今年:Jīnnián"),
+        correctAnswer = "今年,冬天,的,这,场,大雪,非常,罕见",
+        audioToSpeak = "今年冬天的这场大雪非常罕见"
+    ),
+    Exercise(
+        id = "u189_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "校长明天将会见来访的客人",
+        targetPinyin = "Xiàozhǎng míngtiān jiāng huìjiàn láifǎng de kèrén",
+        targetTranslation = "Kepala sekolah besok akan menemui tamu yang berkunjung.",
+        dialogueSpeakerText = "今年冬天的这场大雪非常罕见",
+        dialogueSpeakerPinyin = "Jīnnián dōngtiān de zhè chǎng dàxuě fēicháng hǎnjiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("将:jiāng", "校长:Xiàozhǎng", "会见:huìjiàn", "客人:kèrén", "来访:láifǎng", "明天:míngtiān", "的:de"),
+        correctAnswer = "校长,明天,将,会见,来访,的,客人",
+        audioToSpeak = "校长明天将会见来访的客人"
+    ),
+    Exercise(
+        id = "u189_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年冬天的这场大雪非常罕见",
+        targetPinyin = "Jīnnián dōngtiān de zhè chǎng dàxuě fēicháng hǎnjiàn",
+        targetTranslation = "Salju lebat musim dingin tahun ini sangat langka.",
+        sentenceWithBlank = "____ 冬天 的 这 场 大雪 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "罕见:hǎnjiàn", "大雪:dàxuě", "场:chǎng"),
+        correctAnswer = "今年,罕见",
+        audioToSpeak = "今年冬天的这场大雪非常罕见"
+    ),
+    Exercise(
+        id = "u189_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "校长明天将会见来访的客人",
+        targetPinyin = "Xiàozhǎng míngtiān jiāng huìjiàn láifǎng de kèrén",
+        targetTranslation = "Kepala sekolah besok akan menemui tamu yang berkunjung.",
+        sentenceWithBlank = "____ 明天 将 会见 来访 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("校长:Xiàozhǎng", "客人:kèrén", "将:jiāng", "会见:huìjiàn"),
+        correctAnswer = "校长,客人",
+        audioToSpeak = "校长明天将会见来访的客人"
+    ),
+    Exercise(
         id = "u189_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

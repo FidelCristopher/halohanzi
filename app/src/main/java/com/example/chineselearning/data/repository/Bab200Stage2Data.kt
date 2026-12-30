@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u200_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当代年轻人更注重生活品质",
+        targetPinyin = "Dāngdài niánqīngrén gèng zhùzhòng shēnghuó pǐnzhì",
+        targetTranslation = "Anak muda masa kini lebih memperhatikan kualitas hidup.",
+        dialogueSpeakerText = "经典的音乐永远不会过时",
+        dialogueSpeakerPinyin = "Jīngdiǎn de yīnyuè yǒngyuǎn búhuì guòshí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("更:gèng", "品质:pǐnzhì", "生活:shēnghuó", "当代:Dāngdài", "注重:zhùzhòng", "年轻人:niánqīngrén"),
+        correctAnswer = "当代,年轻人,更,注重,生活,品质",
+        audioToSpeak = "当代年轻人更注重生活品质"
+    ),
+    Exercise(
+        id = "u200_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经典的音乐永远不会过时",
+        targetPinyin = "Jīngdiǎn de yīnyuè yǒngyuǎn búhuì guòshí",
+        targetTranslation = "Musik klasik tidak akan pernah ketinggalan zaman.",
+        dialogueSpeakerText = "当代年轻人更注重生活品质",
+        dialogueSpeakerPinyin = "Dāngdài niánqīngrén gèng zhùzhòng shēnghuó pǐnzhì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("永远:yǒngyuǎn", "过时:guòshí", "的:de", "经典:Jīngdiǎn", "不会:búhuì", "音乐:yīnyuè"),
+        correctAnswer = "经典,的,音乐,永远,不会,过时",
+        audioToSpeak = "经典的音乐永远不会过时"
+    ),
+    Exercise(
+        id = "u200_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当代年轻人更注重生活品质",
+        targetPinyin = "Dāngdài niánqīngrén gèng zhùzhòng shēnghuó pǐnzhì",
+        targetTranslation = "Anak muda masa kini lebih memperhatikan kualitas hidup.",
+        sentenceWithBlank = "____ 年轻人 更 注重 生活 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当代:Dāngdài", "品质:pǐnzhì", "更:gèng", "生活:shēnghuó"),
+        correctAnswer = "当代,品质",
+        audioToSpeak = "当代年轻人更注重生活品质"
+    ),
+    Exercise(
+        id = "u200_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经典的音乐永远不会过时",
+        targetPinyin = "Jīngdiǎn de yīnyuè yǒngyuǎn búhuì guòshí",
+        targetTranslation = "Musik klasik tidak akan pernah ketinggalan zaman.",
+        sentenceWithBlank = "____ 的 音乐 永远 不会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经典:Jīngdiǎn", "过时:guòshí", "永远:yǒngyuǎn", "的:de"),
+        correctAnswer = "经典,过时",
+        audioToSpeak = "经典的音乐永远不会过时"
+    ),
+    Exercise(
         id = "u200_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u191_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "要学会控制自己的消费欲望",
+        targetPinyin = "Yào xuéhuì kòngzhì zìjǐ de xiāofèi yùwàng",
+        targetTranslation = "Harus belajar mengendalikan hasrat belanja sendiri.",
+        dialogueSpeakerText = "他急切地想知道面试结果",
+        dialogueSpeakerPinyin = "Tā jíqiè de xiǎng zhīdào miànshì jiéguǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("自己:zìjǐ", "要:Yào", "学会:xuéhuì", "的:de", "控制:kòngzhì", "欲望:yùwàng", "消费:xiāofèi"),
+        correctAnswer = "要,学会,控制,自己,的,消费,欲望",
+        audioToSpeak = "要学会控制自己的消费欲望"
+    ),
+    Exercise(
+        id = "u191_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他急切地想知道面试结果",
+        targetPinyin = "Tā jíqiè de xiǎng zhīdào miànshì jiéguǒ",
+        targetTranslation = "Dia tidak sabar ingin tahu hasil wawancara.",
+        dialogueSpeakerText = "要学会控制自己的消费欲望",
+        dialogueSpeakerPinyin = "Yào xuéhuì kòngzhì zìjǐ de xiāofèi yùwàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("面试:miànshì", "地:de", "急切:jíqiè", "想:xiǎng", "结果:jiéguǒ", "他:Tā", "知道:zhīdào"),
+        correctAnswer = "他,急切,地,想,知道,面试,结果",
+        audioToSpeak = "他急切地想知道面试结果"
+    ),
+    Exercise(
+        id = "u191_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "要学会控制自己的消费欲望",
+        targetPinyin = "Yào xuéhuì kòngzhì zìjǐ de xiāofèi yùwàng",
+        targetTranslation = "Harus belajar mengendalikan hasrat belanja sendiri.",
+        sentenceWithBlank = "____ 学会 控制 自己 的 消费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("要:Yào", "欲望:yùwàng", "自己:zìjǐ", "学会:xuéhuì"),
+        correctAnswer = "要,欲望",
+        audioToSpeak = "要学会控制自己的消费欲望"
+    ),
+    Exercise(
+        id = "u191_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他急切地想知道面试结果",
+        targetPinyin = "Tā jíqiè de xiǎng zhīdào miànshì jiéguǒ",
+        targetTranslation = "Dia tidak sabar ingin tahu hasil wawancara.",
+        sentenceWithBlank = "____ 急切 地 想 知道 面试 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "结果:jiéguǒ", "面试:miànshì", "地:de"),
+        correctAnswer = "他,结果",
+        audioToSpeak = "他急切地想知道面试结果"
+    ),
+    Exercise(
         id = "u191_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

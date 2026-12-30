@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab26Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u26_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喝杯热茶很舒服",
+        targetPinyin = "Hē bēi rèchá hěn shūfu",
+        targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
+        dialogueSpeakerText = "记得按时吃药",
+        dialogueSpeakerPinyin = "Jìde ànshí chī yào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("舒服:shūfu", "喝:Hē", "杯:bēi", "热茶:rèchá", "很:hěn"),
+        correctAnswer = "喝,杯,热茶,很,舒服",
+        audioToSpeak = "喝杯热茶很舒服。"
+    ),
+    Exercise(
+        id = "u26_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "记得按时吃药",
+        targetPinyin = "Jìde ànshí chī yào",
+        targetTranslation = "Ingat minum obat tepat waktu.",
+        dialogueSpeakerText = "喝杯热茶很舒服",
+        dialogueSpeakerPinyin = "Hē bēi rèchá hěn shūfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "按时:ànshí", "记得:Jìde", "药:yào"),
+        correctAnswer = "记得,按时,吃,药",
+        audioToSpeak = "记得按时吃药。"
+    ),
+    Exercise(
+        id = "u26_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喝杯热茶很舒服",
+        targetPinyin = "Hē bēi rèchá hěn shūfu",
+        targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
+        sentenceWithBlank = "____ 杯 热茶 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喝:Hē", "舒服:shūfu", "杯:bēi", "热茶:rèchá"),
+        correctAnswer = "喝,舒服",
+        audioToSpeak = "喝杯热茶很舒服。"
+    ),
+    Exercise(
+        id = "u26_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "记得按时吃药",
+        targetPinyin = "Jìde ànshí chī yào",
+        targetTranslation = "Ingat minum obat tepat waktu.",
+        sentenceWithBlank = "____ 按时 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("记得:Jìde", "药:yào", "吃:chī", "按时:ànshí"),
+        correctAnswer = "记得,药",
+        audioToSpeak = "记得按时吃药。"
+    ),
+    Exercise(
         id = "u26_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

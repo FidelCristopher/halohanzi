@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab78Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u78_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥正在读本科。",
+        targetPinyin = "Gēge zhèngzài dú běnkē.",
+        targetTranslation = "Kakak laki-laki sedang kuliah S1.",
+        dialogueSpeakerText = "那位男士是谁？",
+        dialogueSpeakerPinyin = "Nàwèi nánshì shì shéi?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "读:dú", "本科。:běnkē.", "哥哥:Gēge"),
+        correctAnswer = "哥哥,正在,读,本科。",
+        audioToSpeak = "哥哥正在读本科。"
+    ),
+    Exercise(
+        id = "u78_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那位男士是谁？",
+        targetPinyin = "Nàwèi nánshì shì shéi?",
+        targetTranslation = "Siapa pria itu?",
+        dialogueSpeakerText = "哥哥正在读本科。",
+        dialogueSpeakerPinyin = "Gēge zhèngzài dú běnkē.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("谁？:shéi?", "是:shì", "男士:nánshì", "那位:Nàwèi"),
+        correctAnswer = "那位,男士,是,谁？",
+        audioToSpeak = "那位男士是谁？"
+    ),
+    Exercise(
+        id = "u78_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥正在读本科。",
+        targetPinyin = "Gēge zhèngzài dú běnkē.",
+        targetTranslation = "Kakak laki-laki sedang kuliah S1.",
+        sentenceWithBlank = "____ 正在 读 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "本科。:běnkē.", "正在:zhèngzài", "读:dú"),
+        correctAnswer = "哥哥,本科。",
+        audioToSpeak = "哥哥正在读本科。"
+    ),
+    Exercise(
+        id = "u78_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那位男士是谁？",
+        targetPinyin = "Nàwèi nánshì shì shéi?",
+        targetTranslation = "Siapa pria itu?",
+        sentenceWithBlank = "____ 男士 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那位:Nàwèi", "谁？:shéi?", "是:shì", "男士:nánshì"),
+        correctAnswer = "那位,谁？",
+        audioToSpeak = "那位男士是谁？"
+    ),
+    Exercise(
         id = "u78_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

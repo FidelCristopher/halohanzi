@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u114_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我心里很安。",
+        targetPinyin = "Wǒ xīnlǐ hěn ān.",
+        targetTranslation = "Hatiku sangat tenang.",
+        dialogueSpeakerText = "大家都很同情他。",
+        dialogueSpeakerPinyin = "Dàjiā dōu hěn tóngqíng tā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("心里:xīnlǐ", "安。:ān.", "很:hěn", "我:Wǒ"),
+        correctAnswer = "我,心里,很,安。",
+        audioToSpeak = "我心里很安。"
+    ),
+    Exercise(
+        id = "u114_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都很同情他。",
+        targetPinyin = "Dàjiā dōu hěn tóngqíng tā.",
+        targetTranslation = "Semua orang sangat bersimpati padanya.",
+        dialogueSpeakerText = "我心里很安。",
+        dialogueSpeakerPinyin = "Wǒ xīnlǐ hěn ān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "大家:Dàjiā", "都:dōu", "他。:tā.", "同情:tóngqíng"),
+        correctAnswer = "大家,都,很,同情,他。",
+        audioToSpeak = "大家都很同情他。"
+    ),
+    Exercise(
+        id = "u114_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我心里很安。",
+        targetPinyin = "Wǒ xīnlǐ hěn ān.",
+        targetTranslation = "Hatiku sangat tenang.",
+        sentenceWithBlank = "____ 心里 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "安。:ān.", "心里:xīnlǐ", "很:hěn"),
+        correctAnswer = "我,安。",
+        audioToSpeak = "我心里很安。"
+    ),
+    Exercise(
+        id = "u114_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都很同情他。",
+        targetPinyin = "Dàjiā dōu hěn tóngqíng tā.",
+        targetTranslation = "Semua orang sangat bersimpati padanya.",
+        sentenceWithBlank = "____ 都 很 同情 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "他。:tā.", "很:hěn", "都:dōu"),
+        correctAnswer = "大家,他。",
+        audioToSpeak = "大家都很同情他。"
+    ),
+    Exercise(
         id = "u114_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

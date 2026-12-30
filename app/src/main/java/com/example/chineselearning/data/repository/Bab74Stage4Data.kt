@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u74_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书很厚。",
+        targetPinyin = "Zhèběn shū hěn hòu.",
+        targetTranslation = "Buku ini sangat tebal.",
+        dialogueSpeakerText = "先量一下体温。",
+        dialogueSpeakerPinyin = "Xiān liáng yīxià tǐwēn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("厚。:hòu.", "这本:Zhèběn", "书:shū", "很:hěn"),
+        correctAnswer = "这本,书,很,厚。",
+        audioToSpeak = "这本书很厚。"
+    ),
+    Exercise(
+        id = "u74_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "先量一下体温。",
+        targetPinyin = "Xiān liáng yīxià tǐwēn.",
+        targetTranslation = "Ukur suhu tubuh dulu ya.",
+        dialogueSpeakerText = "这本书很厚。",
+        dialogueSpeakerPinyin = "Zhèběn shū hěn hòu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("先:Xiān", "一下:yīxià", "量:liáng", "体温。:tǐwēn."),
+        correctAnswer = "先,量,一下,体温。",
+        audioToSpeak = "先量一下体温。"
+    ),
+    Exercise(
+        id = "u74_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书很厚。",
+        targetPinyin = "Zhèběn shū hěn hòu.",
+        targetTranslation = "Buku ini sangat tebal.",
+        sentenceWithBlank = "____ 书 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "厚。:hòu.", "书:shū", "很:hěn"),
+        correctAnswer = "这本,厚。",
+        audioToSpeak = "这本书很厚。"
+    ),
+    Exercise(
+        id = "u74_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "先量一下体温。",
+        targetPinyin = "Xiān liáng yīxià tǐwēn.",
+        targetTranslation = "Ukur suhu tubuh dulu ya.",
+        sentenceWithBlank = "____ 量 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("先:Xiān", "体温。:tǐwēn.", "一下:yīxià", "量:liáng"),
+        correctAnswer = "先,体温。",
+        audioToSpeak = "先量一下体温。"
+    ),
+    Exercise(
         id = "u74_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u103_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他不光说，还写。",
+        targetPinyin = "Tā bùguāng shuō, hái xiě.",
+        targetTranslation = "Dia tidak hanya bicara, juga menulis.",
+        dialogueSpeakerText = "水果既便宜又好吃。",
+        dialogueSpeakerPinyin = "Shuǐguǒ jì piányi yòu hǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不光:bùguāng", "写。:xiě.", "还:hái", "说，:shuō,", "他:Tā"),
+        correctAnswer = "他,不光,说，,还,写。",
+        audioToSpeak = "他不光说，还写。"
+    ),
+    Exercise(
+        id = "u103_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水果既便宜又好吃。",
+        targetPinyin = "Shuǐguǒ jì piányi yòu hǎochī.",
+        targetTranslation = "Buahnya murah sekaligus enak.",
+        dialogueSpeakerText = "他不光说，还写。",
+        dialogueSpeakerPinyin = "Tā bùguāng shuō, hái xiě.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("便宜:piányi", "水果:Shuǐguǒ", "又:yòu", "好吃。:hǎochī.", "既:jì"),
+        correctAnswer = "水果,既,便宜,又,好吃。",
+        audioToSpeak = "水果既便宜又好吃。"
+    ),
+    Exercise(
+        id = "u103_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他不光说，还写。",
+        targetPinyin = "Tā bùguāng shuō, hái xiě.",
+        targetTranslation = "Dia tidak hanya bicara, juga menulis.",
+        sentenceWithBlank = "____ 不光 说， 还 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "写。:xiě.", "不光:bùguāng", "还:hái"),
+        correctAnswer = "他,写。",
+        audioToSpeak = "他不光说，还写。"
+    ),
+    Exercise(
+        id = "u103_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水果既便宜又好吃。",
+        targetPinyin = "Shuǐguǒ jì piányi yòu hǎochī.",
+        targetTranslation = "Buahnya murah sekaligus enak.",
+        sentenceWithBlank = "____ 既 便宜 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水果:Shuǐguǒ", "好吃。:hǎochī.", "便宜:piányi", "又:yòu"),
+        correctAnswer = "水果,好吃。",
+        audioToSpeak = "水果既便宜又好吃。"
+    ),
+    Exercise(
         id = "u103_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

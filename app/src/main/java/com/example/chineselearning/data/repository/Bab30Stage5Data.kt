@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab30Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u30_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "门开着呢请进",
+        targetPinyin = "Ménkāi zhe ne qǐng jìn",
+        targetTranslation = "Pintunya terbuka, silakan masuk.",
+        dialogueSpeakerText = "下雨时走路小心滑",
+        dialogueSpeakerPinyin = "Xiàyǔ shí zǒulù xiǎoxīn huá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("门开:Ménkāi", "呢:ne", "进:jìn", "请:qǐng", "着:zhe"),
+        correctAnswer = "门开,着,呢,请,进",
+        audioToSpeak = "门开着呢请进。"
+    ),
+    Exercise(
+        id = "u30_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下雨时走路小心滑",
+        targetPinyin = "Xiàyǔ shí zǒulù xiǎoxīn huá",
+        targetTranslation = "Saat hujan berjalanlah hati-hati licin.",
+        dialogueSpeakerText = "门开着呢请进",
+        dialogueSpeakerPinyin = "Ménkāi zhe ne qǐng jìn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走路:zǒulù", "滑:huá", "小心:xiǎoxīn", "下雨:Xiàyǔ", "时:shí"),
+        correctAnswer = "下雨,时,走路,小心,滑",
+        audioToSpeak = "下雨时走路小心滑。"
+    ),
+    Exercise(
+        id = "u30_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "门开着呢请进",
+        targetPinyin = "Ménkāi zhe ne qǐng jìn",
+        targetTranslation = "Pintunya terbuka, silakan masuk.",
+        sentenceWithBlank = "____ 着 呢 请 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("门开:Ménkāi", "进:jìn", "呢:ne", "请:qǐng"),
+        correctAnswer = "门开,进",
+        audioToSpeak = "门开着呢请进。"
+    ),
+    Exercise(
+        id = "u30_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下雨时走路小心滑",
+        targetPinyin = "Xiàyǔ shí zǒulù xiǎoxīn huá",
+        targetTranslation = "Saat hujan berjalanlah hati-hati licin.",
+        sentenceWithBlank = "____ 时 走路 小心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下雨:Xiàyǔ", "滑:huá", "走路:zǒulù", "小心:xiǎoxīn"),
+        correctAnswer = "下雨,滑",
+        audioToSpeak = "下雨时走路小心滑。"
+    ),
+    Exercise(
         id = "u30_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

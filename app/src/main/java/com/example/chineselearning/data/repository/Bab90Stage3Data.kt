@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u90_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的风景真美！",
+        targetPinyin = "Zhèlǐ de fēngjǐng zhēn měi!",
+        targetTranslation = "Pemandangan di sini sungguh indah!",
+        dialogueSpeakerText = "她是美丽的女孩。",
+        dialogueSpeakerPinyin = "Tā shì měilì de nǚhái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("风景:fēngjǐng", "的:de", "美！:měi!", "这里:Zhèlǐ", "真:zhēn"),
+        correctAnswer = "这里,的,风景,真,美！",
+        audioToSpeak = "这里的风景真美！"
+    ),
+    Exercise(
+        id = "u90_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是美丽的女孩。",
+        targetPinyin = "Tā shì měilì de nǚhái.",
+        targetTranslation = "Dia adalah gadis yang cantik.",
+        dialogueSpeakerText = "这里的风景真美！",
+        dialogueSpeakerPinyin = "Zhèlǐ de fēngjǐng zhēn měi!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("她:Tā", "的:de", "是:shì", "美丽:měilì", "女孩。:nǚhái."),
+        correctAnswer = "她,是,美丽,的,女孩。",
+        audioToSpeak = "她是美丽的女孩。"
+    ),
+    Exercise(
+        id = "u90_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的风景真美！",
+        targetPinyin = "Zhèlǐ de fēngjǐng zhēn měi!",
+        targetTranslation = "Pemandangan di sini sungguh indah!",
+        sentenceWithBlank = "____ 的 风景 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "美！:měi!", "风景:fēngjǐng", "的:de"),
+        correctAnswer = "这里,美！",
+        audioToSpeak = "这里的风景真美！"
+    ),
+    Exercise(
+        id = "u90_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是美丽的女孩。",
+        targetPinyin = "Tā shì měilì de nǚhái.",
+        targetTranslation = "Dia adalah gadis yang cantik.",
+        sentenceWithBlank = "____ 是 美丽 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "女孩。:nǚhái.", "的:de", "是:shì"),
+        correctAnswer = "她,女孩。",
+        audioToSpeak = "她是美丽的女孩。"
+    ),
+    Exercise(
         id = "u90_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

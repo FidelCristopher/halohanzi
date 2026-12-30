@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u219_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐勤奋好学是我心目中的好榜样",
+        targetPinyin = "Jiějie qínfèn hàoxué shì wǒ xīnmù zhōng de hǎo bǎngyàng",
+        targetTranslation = "Kakak rajin belajar, dia panutan baik di mata saya.",
+        dialogueSpeakerText = "学习要主动思考不能总是被动接受",
+        dialogueSpeakerPinyin = "Xuéxí yào zhǔdòng sīkǎo bùnéng zǒngshì bèidòng jiēshòu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("勤奋:qínfèn", "心目:xīnmù", "好:hǎo", "我:wǒ", "榜样:bǎngyàng", "的:de", "姐姐:Jiějie", "好学:hàoxué", "是:shì", "中:zhōng"),
+        correctAnswer = "姐姐,勤奋,好学,是,我,心目,中,的,好,榜样",
+        audioToSpeak = "姐姐勤奋好学是我心目中的好榜样"
+    ),
+    Exercise(
+        id = "u219_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学习要主动思考不能总是被动接受",
+        targetPinyin = "Xuéxí yào zhǔdòng sīkǎo bùnéng zǒngshì bèidòng jiēshòu",
+        targetTranslation = "Belajar harus aktif berpikir, jangan selalu pasif menerima.",
+        dialogueSpeakerText = "姐姐勤奋好学是我心目中的好榜样",
+        dialogueSpeakerPinyin = "Jiějie qínfèn hàoxué shì wǒ xīnmù zhōng de hǎo bǎngyàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("总是:zǒngshì", "主动:zhǔdòng", "学习:Xuéxí", "接受:jiēshòu", "思考:sīkǎo", "被动:bèidòng", "要:yào", "不能:bùnéng"),
+        correctAnswer = "学习,要,主动,思考,不能,总是,被动,接受",
+        audioToSpeak = "学习要主动思考不能总是被动接受"
+    ),
+    Exercise(
+        id = "u219_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐勤奋好学是我心目中的好榜样",
+        targetPinyin = "Jiějie qínfèn hàoxué shì wǒ xīnmù zhōng de hǎo bǎngyàng",
+        targetTranslation = "Kakak rajin belajar, dia panutan baik di mata saya.",
+        sentenceWithBlank = "____ 勤奋 好学 是 我 心目 中 的 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "榜样:bǎngyàng", "勤奋:qínfèn", "心目:xīnmù"),
+        correctAnswer = "姐姐,榜样",
+        audioToSpeak = "姐姐勤奋好学是我心目中的好榜样"
+    ),
+    Exercise(
+        id = "u219_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学习要主动思考不能总是被动接受",
+        targetPinyin = "Xuéxí yào zhǔdòng sīkǎo bùnéng zǒngshì bèidòng jiēshòu",
+        targetTranslation = "Belajar harus aktif berpikir, jangan selalu pasif menerima.",
+        sentenceWithBlank = "____ 要 主动 思考 不能 总是 被动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学习:Xuéxí", "接受:jiēshòu", "总是:zǒngshì", "主动:zhǔdòng"),
+        correctAnswer = "学习,接受",
+        audioToSpeak = "学习要主动思考不能总是被动接受"
+    ),
+    Exercise(
         id = "u219_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

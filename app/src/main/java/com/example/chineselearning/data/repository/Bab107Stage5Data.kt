@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u107_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请加热牛奶。",
+        targetPinyin = "Qǐng jiārè niúnǎi.",
+        targetTranslation = "Tolong panaskan susu.",
+        dialogueSpeakerText = "蛋糕热量很高。",
+        dialogueSpeakerPinyin = "Dàngāo rèliàng hěn gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "加热:jiārè", "牛奶。:niúnǎi."),
+        correctAnswer = "请,加热,牛奶。",
+        audioToSpeak = "请加热牛奶。"
+    ),
+    Exercise(
+        id = "u107_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "蛋糕热量很高。",
+        targetPinyin = "Dàngāo rèliàng hěn gāo.",
+        targetTranslation = "Kalori kue sangat tinggi.",
+        dialogueSpeakerText = "请加热牛奶。",
+        dialogueSpeakerPinyin = "Qǐng jiārè niúnǎi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("蛋糕:Dàngāo", "热量:rèliàng", "很:hěn", "高。:gāo."),
+        correctAnswer = "蛋糕,热量,很,高。",
+        audioToSpeak = "蛋糕热量很高。"
+    ),
+    Exercise(
+        id = "u107_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请加热牛奶。",
+        targetPinyin = "Qǐng jiārè niúnǎi.",
+        targetTranslation = "Tolong panaskan susu.",
+        sentenceWithBlank = "____ 加热 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "牛奶。:niúnǎi.", "加热:jiārè", "蛋糕:Dàngāo"),
+        correctAnswer = "请,牛奶。",
+        audioToSpeak = "请加热牛奶。"
+    ),
+    Exercise(
+        id = "u107_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "蛋糕热量很高。",
+        targetPinyin = "Dàngāo rèliàng hěn gāo.",
+        targetTranslation = "Kalori kue sangat tinggi.",
+        sentenceWithBlank = "____ 热量 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("蛋糕:Dàngāo", "高。:gāo.", "热量:rèliàng", "很:hěn"),
+        correctAnswer = "蛋糕,高。",
+        audioToSpeak = "蛋糕热量很高。"
+    ),
+    Exercise(
         id = "u107_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u272_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我给妈妈定制了一个专属生日蛋糕",
+        targetPinyin = "Wǒgěi māma dìngzhì le yígè zhuānshǔ shēngrì dàngāo",
+        targetTranslation = "Saya memesan khusus sebuah kue ulang tahun spesial untuk Ibu.",
+        dialogueSpeakerText = "飞机平安落地后我立刻给家人报平安",
+        dialogueSpeakerPinyin = "Fēijī píng'ān luòdì hòuwǒ lìkè gěi jiārén bàopíng'ān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我给:Wǒgěi", "生日:shēngrì", "专属:zhuānshǔ", "了:le", "一个:yígè", "妈妈:māma", "定制:dìngzhì", "蛋糕:dàngāo"),
+        correctAnswer = "我给,妈妈,定制,了,一个,专属,生日,蛋糕",
+        audioToSpeak = "我给妈妈定制了一个专属生日蛋糕。"
+    ),
+    Exercise(
+        id = "u272_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机平安落地后我立刻给家人报平安",
+        targetPinyin = "Fēijī píng'ān luòdì hòuwǒ lìkè gěi jiārén bàopíng'ān",
+        targetTranslation = "Setelah pesawat mendarat selamat, saya langsung mengabari keluarga.",
+        dialogueSpeakerText = "我给妈妈定制了一个专属生日蛋糕",
+        dialogueSpeakerPinyin = "Wǒgěi māma dìngzhì le yígè zhuānshǔ shēngrì dàngāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("立刻:lìkè", "给:gěi", "后我:hòuwǒ", "报平安:bàopíng'ān", "落地:luòdì", "家人:jiārén", "飞机:Fēijī", "平安:píng'ān"),
+        correctAnswer = "飞机,平安,落地,后我,立刻,给,家人,报平安",
+        audioToSpeak = "飞机平安落地后我立刻给家人报平安。"
+    ),
+    Exercise(
+        id = "u272_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我给妈妈定制了一个专属生日蛋糕",
+        targetPinyin = "Wǒgěi māma dìngzhì le yígè zhuānshǔ shēngrì dàngāo",
+        targetTranslation = "Saya memesan khusus sebuah kue ulang tahun spesial untuk Ibu.",
+        sentenceWithBlank = "____ 妈妈 定制 了 一个 专属 生日 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我给:Wǒgěi", "蛋糕:dàngāo", "生日:shēngrì", "专属:zhuānshǔ"),
+        correctAnswer = "我给,蛋糕",
+        audioToSpeak = "我给妈妈定制了一个专属生日蛋糕。"
+    ),
+    Exercise(
+        id = "u272_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机平安落地后我立刻给家人报平安",
+        targetPinyin = "Fēijī píng'ān luòdì hòuwǒ lìkè gěi jiārén bàopíng'ān",
+        targetTranslation = "Setelah pesawat mendarat selamat, saya langsung mengabari keluarga.",
+        sentenceWithBlank = "____ 平安 落地 后我 立刻 给 家人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "报平安:bàopíng'ān", "立刻:lìkè", "给:gěi"),
+        correctAnswer = "飞机,报平安",
+        audioToSpeak = "飞机平安落地后我立刻给家人报平安。"
+    ),
+    Exercise(
         id = "u272_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

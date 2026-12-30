@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u132_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我今天真幸运。",
+        targetPinyin = "Wǒ jīntiān zhēn xìngyùn.",
+        targetTranslation = "Saya hari ini sungguh beruntung.",
+        dialogueSpeakerText = "这些桃又大又甜。",
+        dialogueSpeakerPinyin = "Zhèxiē táo yòudà yòutián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "真:zhēn", "今天:jīntiān", "幸运。:xìngyùn."),
+        correctAnswer = "我,今天,真,幸运。",
+        audioToSpeak = "我今天真幸运。"
+    ),
+    Exercise(
+        id = "u132_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些桃又大又甜。",
+        targetPinyin = "Zhèxiē táo yòudà yòutián.",
+        targetTranslation = "Buah persik ini besar dan manis.",
+        dialogueSpeakerText = "我今天真幸运。",
+        dialogueSpeakerPinyin = "Wǒ jīntiān zhēn xìngyùn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("又大:yòudà", "这些:Zhèxiē", "桃:táo", "又甜。:yòutián."),
+        correctAnswer = "这些,桃,又大,又甜。",
+        audioToSpeak = "这些桃又大又甜。"
+    ),
+    Exercise(
+        id = "u132_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我今天真幸运。",
+        targetPinyin = "Wǒ jīntiān zhēn xìngyùn.",
+        targetTranslation = "Saya hari ini sungguh beruntung.",
+        sentenceWithBlank = "____ 今天 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "幸运。:xìngyùn.", "真:zhēn", "今天:jīntiān"),
+        correctAnswer = "我,幸运。",
+        audioToSpeak = "我今天真幸运。"
+    ),
+    Exercise(
+        id = "u132_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些桃又大又甜。",
+        targetPinyin = "Zhèxiē táo yòudà yòutián.",
+        targetTranslation = "Buah persik ini besar dan manis.",
+        sentenceWithBlank = "____ 桃 又大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "又甜。:yòutián.", "又大:yòudà", "桃:táo"),
+        correctAnswer = "这些,又甜。",
+        audioToSpeak = "这些桃又大又甜。"
+    ),
+    Exercise(
         id = "u132_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u142_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请保存好照片。",
+        targetPinyin = "Qǐng bǎocún hǎo zhàopiàn.",
+        targetTranslation = "Tolong simpan foto dengan baik.",
+        dialogueSpeakerText = "我们要确保安全。",
+        dialogueSpeakerPinyin = "Wǒmen yào quèbǎo ānquán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "好:hǎo", "保存:bǎocún", "照片。:zhàopiàn."),
+        correctAnswer = "请,保存,好,照片。",
+        audioToSpeak = "请保存好照片。"
+    ),
+    Exercise(
+        id = "u142_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要确保安全。",
+        targetPinyin = "Wǒmen yào quèbǎo ānquán.",
+        targetTranslation = "Kita harus memastikan keselamatan.",
+        dialogueSpeakerText = "请保存好照片。",
+        dialogueSpeakerPinyin = "Qǐng bǎocún hǎo zhàopiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("安全。:ānquán.", "确保:quèbǎo", "我们:Wǒmen", "要:yào"),
+        correctAnswer = "我们,要,确保,安全。",
+        audioToSpeak = "我们要确保安全。"
+    ),
+    Exercise(
+        id = "u142_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请保存好照片。",
+        targetPinyin = "Qǐng bǎocún hǎo zhàopiàn.",
+        targetTranslation = "Tolong simpan foto dengan baik.",
+        sentenceWithBlank = "____ 保存 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "照片。:zhàopiàn.", "好:hǎo", "保存:bǎocún"),
+        correctAnswer = "请,照片。",
+        audioToSpeak = "请保存好照片。"
+    ),
+    Exercise(
+        id = "u142_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要确保安全。",
+        targetPinyin = "Wǒmen yào quèbǎo ānquán.",
+        targetTranslation = "Kita harus memastikan keselamatan.",
+        sentenceWithBlank = "____ 要 确保 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "安全。:ānquán.", "确保:quèbǎo", "要:yào"),
+        correctAnswer = "我们,安全。",
+        audioToSpeak = "我们要确保安全。"
+    ),
+    Exercise(
         id = "u142_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

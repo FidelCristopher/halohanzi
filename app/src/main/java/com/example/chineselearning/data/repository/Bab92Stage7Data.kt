@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u92_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "所有人都来了。",
+        targetPinyin = "Suǒyǒu rén dōu lái le.",
+        targetTranslation = "Semua orang sudah datang.",
+        dialogueSpeakerText = "这里卖很多食品。",
+        dialogueSpeakerPinyin = "Zhèlǐ mài hěnduō shípǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "所有:Suǒyǒu", "人:rén", "都:dōu", "了。:le."),
+        correctAnswer = "所有,人,都,来,了。",
+        audioToSpeak = "所有人都来了。"
+    ),
+    Exercise(
+        id = "u92_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里卖很多食品。",
+        targetPinyin = "Zhèlǐ mài hěnduō shípǐn.",
+        targetTranslation = "Di sini menjual banyak makanan.",
+        dialogueSpeakerText = "所有人都来了。",
+        dialogueSpeakerPinyin = "Suǒyǒu rén dōu lái le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("食品。:shípǐn.", "这里:Zhèlǐ", "卖:mài", "很多:hěnduō"),
+        correctAnswer = "这里,卖,很多,食品。",
+        audioToSpeak = "这里卖很多食品。"
+    ),
+    Exercise(
+        id = "u92_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "所有人都来了。",
+        targetPinyin = "Suǒyǒu rén dōu lái le.",
+        targetTranslation = "Semua orang sudah datang.",
+        sentenceWithBlank = "____ 人 都 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("所有:Suǒyǒu", "了。:le.", "来:lái", "人:rén"),
+        correctAnswer = "所有,了。",
+        audioToSpeak = "所有人都来了。"
+    ),
+    Exercise(
+        id = "u92_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里卖很多食品。",
+        targetPinyin = "Zhèlǐ mài hěnduō shípǐn.",
+        targetTranslation = "Di sini menjual banyak makanan.",
+        sentenceWithBlank = "____ 卖 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "食品。:shípǐn.", "卖:mài", "很多:hěnduō"),
+        correctAnswer = "这里,食品。",
+        audioToSpeak = "这里卖很多食品。"
+    ),
+    Exercise(
         id = "u92_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u187_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她毫不犹豫地答应了请求",
+        targetPinyin = "Tā háobù yóuyù de dāying le qǐngqiú",
+        targetTranslation = "Dia menyetujui permintaan itu tanpa ragu sedikit pun.",
+        dialogueSpeakerText = "节日的广场上好不热闹",
+        dialogueSpeakerPinyin = "Jiérì de guǎngchǎng shàng hǎobù rènao",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("犹豫:yóuyù", "答应:dāying", "毫不:háobù", "她:Tā", "请求:qǐngqiú", "地:de", "了:le"),
+        correctAnswer = "她,毫不,犹豫,地,答应,了,请求",
+        audioToSpeak = "她毫不犹豫地答应了请求"
+    ),
+    Exercise(
+        id = "u187_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "节日的广场上好不热闹",
+        targetPinyin = "Jiérì de guǎngchǎng shàng hǎobù rènao",
+        targetTranslation = "Alun-alun pada hari raya sungguh sangat ramai.",
+        dialogueSpeakerText = "她毫不犹豫地答应了请求",
+        dialogueSpeakerPinyin = "Tā háobù yóuyù de dāying le qǐngqiú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上:shàng", "广场:guǎngchǎng", "好不:hǎobù", "节日:Jiérì", "热闹:rènao", "的:de"),
+        correctAnswer = "节日,的,广场,上,好不,热闹",
+        audioToSpeak = "节日的广场上好不热闹"
+    ),
+    Exercise(
+        id = "u187_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她毫不犹豫地答应了请求",
+        targetPinyin = "Tā háobù yóuyù de dāying le qǐngqiú",
+        targetTranslation = "Dia menyetujui permintaan itu tanpa ragu sedikit pun.",
+        sentenceWithBlank = "____ 毫不 犹豫 地 答应 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "请求:qǐngqiú", "犹豫:yóuyù", "答应:dāying"),
+        correctAnswer = "她,请求",
+        audioToSpeak = "她毫不犹豫地答应了请求"
+    ),
+    Exercise(
+        id = "u187_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "节日的广场上好不热闹",
+        targetPinyin = "Jiérì de guǎngchǎng shàng hǎobù rènao",
+        targetTranslation = "Alun-alun pada hari raya sungguh sangat ramai.",
+        sentenceWithBlank = "____ 的 广场 上 好不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("节日:Jiérì", "热闹:rènao", "上:shàng", "广场:guǎngchǎng"),
+        correctAnswer = "节日,热闹",
+        audioToSpeak = "节日的广场上好不热闹"
+    ),
+    Exercise(
         id = "u187_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

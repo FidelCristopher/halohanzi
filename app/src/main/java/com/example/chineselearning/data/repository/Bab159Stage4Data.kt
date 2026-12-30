@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u159_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个产品很好。",
+        targetPinyin = "Zhège chǎnpǐn hěn hǎo.",
+        targetTranslation = "Produk ini sangat bagus.",
+        dialogueSpeakerText = "我们提供优质服务。",
+        dialogueSpeakerPinyin = "Wǒmen tígōng yōuzhì fúwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("产品:chǎnpǐn", "这个:Zhège", "好。:hǎo.", "很:hěn"),
+        correctAnswer = "这个,产品,很,好。",
+        audioToSpeak = "这个产品很好。"
+    ),
+    Exercise(
+        id = "u159_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们提供优质服务。",
+        targetPinyin = "Wǒmen tígōng yōuzhì fúwù.",
+        targetTranslation = "Kami menyediakan layanan bermutu tinggi.",
+        dialogueSpeakerText = "这个产品很好。",
+        dialogueSpeakerPinyin = "Zhège chǎnpǐn hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("优质:yōuzhì", "我们:Wǒmen", "提供:tígōng", "服务。:fúwù."),
+        correctAnswer = "我们,提供,优质,服务。",
+        audioToSpeak = "我们提供优质服务。"
+    ),
+    Exercise(
+        id = "u159_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个产品很好。",
+        targetPinyin = "Zhège chǎnpǐn hěn hǎo.",
+        targetTranslation = "Produk ini sangat bagus.",
+        sentenceWithBlank = "____ 产品 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好。:hǎo.", "产品:chǎnpǐn", "很:hěn"),
+        correctAnswer = "这个,好。",
+        audioToSpeak = "这个产品很好。"
+    ),
+    Exercise(
+        id = "u159_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们提供优质服务。",
+        targetPinyin = "Wǒmen tígōng yōuzhì fúwù.",
+        targetTranslation = "Kami menyediakan layanan bermutu tinggi.",
+        sentenceWithBlank = "____ 提供 优质 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "服务。:fúwù.", "优质:yōuzhì", "提供:tígōng"),
+        correctAnswer = "我们,服务。",
+        audioToSpeak = "我们提供优质服务。"
+    ),
+    Exercise(
         id = "u159_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u97_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气很暖和。",
+        targetPinyin = "Jīntiān tiānqì hěn nuǎnhuo.",
+        targetTranslation = "Cuaca hari ini sangat hangat.",
+        dialogueSpeakerText = "请脱鞋进来。",
+        dialogueSpeakerPinyin = "Qǐng tuō xié jìnlái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("暖和。:nuǎnhuo.", "很:hěn", "天气:tiānqì", "今天:Jīntiān"),
+        correctAnswer = "今天,天气,很,暖和。",
+        audioToSpeak = "今天天气很暖和。"
+    ),
+    Exercise(
+        id = "u97_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请脱鞋进来。",
+        targetPinyin = "Qǐng tuō xié jìnlái.",
+        targetTranslation = "Silakan lepas sepatu lalu masuk.",
+        dialogueSpeakerText = "今天天气很暖和。",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì hěn nuǎnhuo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("进来。:jìnlái.", "请:Qǐng", "鞋:xié", "脱:tuō"),
+        correctAnswer = "请,脱,鞋,进来。",
+        audioToSpeak = "请脱鞋进来。"
+    ),
+    Exercise(
+        id = "u97_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气很暖和。",
+        targetPinyin = "Jīntiān tiānqì hěn nuǎnhuo.",
+        targetTranslation = "Cuaca hari ini sangat hangat.",
+        sentenceWithBlank = "____ 天气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "暖和。:nuǎnhuo.", "很:hěn", "天气:tiānqì"),
+        correctAnswer = "今天,暖和。",
+        audioToSpeak = "今天天气很暖和。"
+    ),
+    Exercise(
+        id = "u97_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请脱鞋进来。",
+        targetPinyin = "Qǐng tuō xié jìnlái.",
+        targetTranslation = "Silakan lepas sepatu lalu masuk.",
+        sentenceWithBlank = "____ 脱 鞋 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "进来。:jìnlái.", "鞋:xié", "脱:tuō"),
+        correctAnswer = "请,进来。",
+        audioToSpeak = "请脱鞋进来。"
+    ),
+    Exercise(
         id = "u97_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u251_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小女孩穿着粉色裙子像童话公主",
+        targetPinyin = "Xiǎonǚhái chuānzhe fěnsè qúnzi xiàng tónghuà gōngzhǔ",
+        targetTranslation = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng.",
+        dialogueSpeakerText = "突然响起的雷声吓了小猫一跳",
+        dialogueSpeakerPinyin = "Tūrán xiǎngqǐ de léishēng xià le xiǎomāo yítiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("裙子:qúnzi", "穿着:chuānzhe", "粉色:fěnsè", "童话:tónghuà", "小女孩:Xiǎonǚhái", "像:xiàng", "公主:gōngzhǔ"),
+        correctAnswer = "小女孩,穿着,粉色,裙子,像,童话,公主",
+        audioToSpeak = "小女孩穿着粉色裙子像童话公主。"
+    ),
+    Exercise(
+        id = "u251_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "突然响起的雷声吓了小猫一跳",
+        targetPinyin = "Tūrán xiǎngqǐ de léishēng xià le xiǎomāo yítiào",
+        targetTranslation = "Suara petir mendadak mengagetkan anak kucing itu.",
+        dialogueSpeakerText = "小女孩穿着粉色裙子像童话公主",
+        dialogueSpeakerPinyin = "Xiǎonǚhái chuānzhe fěnsè qúnzi xiàng tónghuà gōngzhǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一跳:yítiào", "突然:Tūrán", "小猫:xiǎomāo", "响起:xiǎngqǐ", "的:de", "吓:xià", "雷声:léishēng", "了:le"),
+        correctAnswer = "突然,响起,的,雷声,吓,了,小猫,一跳",
+        audioToSpeak = "突然响起的雷声吓了小猫一跳。"
+    ),
+    Exercise(
+        id = "u251_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小女孩穿着粉色裙子像童话公主",
+        targetPinyin = "Xiǎonǚhái chuānzhe fěnsè qúnzi xiàng tónghuà gōngzhǔ",
+        targetTranslation = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng.",
+        sentenceWithBlank = "____ 穿着 粉色 裙子 像 童话 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小女孩:Xiǎonǚhái", "公主:gōngzhǔ", "裙子:qúnzi", "穿着:chuānzhe"),
+        correctAnswer = "小女孩,公主",
+        audioToSpeak = "小女孩穿着粉色裙子像童话公主。"
+    ),
+    Exercise(
+        id = "u251_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "突然响起的雷声吓了小猫一跳",
+        targetPinyin = "Tūrán xiǎngqǐ de léishēng xià le xiǎomāo yítiào",
+        targetTranslation = "Suara petir mendadak mengagetkan anak kucing itu.",
+        sentenceWithBlank = "____ 响起 的 雷声 吓 了 小猫 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("突然:Tūrán", "一跳:yítiào", "小猫:xiǎomāo", "响起:xiǎngqǐ"),
+        correctAnswer = "突然,一跳",
+        audioToSpeak = "突然响起的雷声吓了小猫一跳。"
+    ),
+    Exercise(
         id = "u251_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

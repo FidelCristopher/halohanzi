@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u225_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天农民伯伯忙着在稻田里插秧",
+        targetPinyin = "Chūntiān nóngmín bóbo mángzhe zài dào tián lǐ chāyāng",
+        targetTranslation = "Musim semi pak tani sibuk menanam bibit padi di sawah.",
+        dialogueSpeakerText = "哥哥大学时是校田径队的短跑冠军",
+        dialogueSpeakerPinyin = "Gēge dàxué shí shì xiào tiánjìng duì de duǎnpǎo guànjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("忙着:mángzhe", "田:tián", "伯伯:bóbo", "春天:Chūntiān", "农民:nóngmín", "插秧:chāyāng", "在:zài", "里:lǐ", "稻:dào"),
+        correctAnswer = "春天,农民,伯伯,忙着,在,稻,田,里,插秧",
+        audioToSpeak = "春天农民伯伯忙着在稻田里插秧"
+    ),
+    Exercise(
+        id = "u225_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥大学时是校田径队的短跑冠军",
+        targetPinyin = "Gēge dàxué shí shì xiào tiánjìng duì de duǎnpǎo guànjūn",
+        targetTranslation = "Kakak saat kuliah adalah juara lari cepat tim atletik kampus.",
+        dialogueSpeakerText = "春天农民伯伯忙着在稻田里插秧",
+        dialogueSpeakerPinyin = "Chūntiān nóngmín bóbo mángzhe zài dào tián lǐ chāyāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "是:shì", "校:xiào", "冠军:guànjūn", "田径:tiánjìng", "时:shí", "队:duì", "哥哥:Gēge", "短跑:duǎnpǎo", "大学:dàxué"),
+        correctAnswer = "哥哥,大学,时,是,校,田径,队,的,短跑,冠军",
+        audioToSpeak = "哥哥大学时是校田径队的短跑冠军"
+    ),
+    Exercise(
+        id = "u225_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天农民伯伯忙着在稻田里插秧",
+        targetPinyin = "Chūntiān nóngmín bóbo mángzhe zài dào tián lǐ chāyāng",
+        targetTranslation = "Musim semi pak tani sibuk menanam bibit padi di sawah.",
+        sentenceWithBlank = "____ 农民 伯伯 忙着 在 稻 田 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "插秧:chāyāng", "忙着:mángzhe", "田:tián"),
+        correctAnswer = "春天,插秧",
+        audioToSpeak = "春天农民伯伯忙着在稻田里插秧"
+    ),
+    Exercise(
+        id = "u225_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥大学时是校田径队的短跑冠军",
+        targetPinyin = "Gēge dàxué shí shì xiào tiánjìng duì de duǎnpǎo guànjūn",
+        targetTranslation = "Kakak saat kuliah adalah juara lari cepat tim atletik kampus.",
+        sentenceWithBlank = "____ 大学 时 是 校 田径 队 的 短跑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "冠军:guànjūn", "的:de", "是:shì"),
+        correctAnswer = "哥哥,冠军",
+        audioToSpeak = "哥哥大学时是校田径队的短跑冠军"
+    ),
+    Exercise(
         id = "u225_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

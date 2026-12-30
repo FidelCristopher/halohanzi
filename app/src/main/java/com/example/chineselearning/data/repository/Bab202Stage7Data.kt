@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u202_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "一群蚂蚁正在搬运一块面包屑",
+        targetPinyin = "Yì qún mǎyǐ zhèngzài bānyùn yí kuài miànbāo xiè",
+        targetTranslation = "Sekelompok semut sedang mengangkut remah roti.",
+        dialogueSpeakerText = "他一口气爬上了十楼",
+        dialogueSpeakerPinyin = "Tā yìkǒuqì pá shàng le shí lóu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:Yì", "蚂蚁:mǎyǐ", "面包:miànbāo", "正在:zhèngzài", "一:yí", "搬运:bānyùn", "屑:xiè", "块:kuài", "群:qún"),
+        correctAnswer = "一,群,蚂蚁,正在,搬运,一,块,面包,屑",
+        audioToSpeak = "一群蚂蚁正在搬运一块面包屑"
+    ),
+    Exercise(
+        id = "u202_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他一口气爬上了十楼",
+        targetPinyin = "Tā yìkǒuqì pá shàng le shí lóu",
+        targetTranslation = "Dia naik sampai lantai sepuluh sekaligus tanpa berhenti.",
+        dialogueSpeakerText = "一群蚂蚁正在搬运一块面包屑",
+        dialogueSpeakerPinyin = "Yì qún mǎyǐ zhèngzài bānyùn yí kuài miànbāo xiè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爬:pá", "了:le", "楼:lóu", "上:shàng", "他:Tā", "一口气:yìkǒuqì", "十:shí"),
+        correctAnswer = "他,一口气,爬,上,了,十,楼",
+        audioToSpeak = "他一口气爬上了十楼"
+    ),
+    Exercise(
+        id = "u202_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "一群蚂蚁正在搬运一块面包屑",
+        targetPinyin = "Yì qún mǎyǐ zhèngzài bānyùn yí kuài miànbāo xiè",
+        targetTranslation = "Sekelompok semut sedang mengangkut remah roti.",
+        sentenceWithBlank = "____ 群 蚂蚁 正在 搬运 一 块 面包 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("一:Yì", "屑:xiè", "蚂蚁:mǎyǐ", "面包:miànbāo"),
+        correctAnswer = "一,屑",
+        audioToSpeak = "一群蚂蚁正在搬运一块面包屑"
+    ),
+    Exercise(
+        id = "u202_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他一口气爬上了十楼",
+        targetPinyin = "Tā yìkǒuqì pá shàng le shí lóu",
+        targetTranslation = "Dia naik sampai lantai sepuluh sekaligus tanpa berhenti.",
+        sentenceWithBlank = "____ 一口气 爬 上 了 十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "楼:lóu", "爬:pá", "了:le"),
+        correctAnswer = "他,楼",
+        audioToSpeak = "他一口气爬上了十楼"
+    ),
+    Exercise(
         id = "u202_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

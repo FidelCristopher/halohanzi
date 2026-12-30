@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u106_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哦，我明白了。",
+        targetPinyin = "Ò, wǒ míngbai le.",
+        targetTranslation = "Oh, aku mengerti.",
+        dialogueSpeakerText = "呀，这猫真可爱！",
+        dialogueSpeakerPinyin = "Yā, zhè māo zhēn kě'ài!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明白:míngbai", "了。:le.", "我:wǒ", "哦，:Ò,"),
+        correctAnswer = "哦，,我,明白,了。",
+        audioToSpeak = "哦，我明白了。"
+    ),
+    Exercise(
+        id = "u106_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "呀，这猫真可爱！",
+        targetPinyin = "Yā, zhè māo zhēn kě'ài!",
+        targetTranslation = "Wah, kucing ini lucu sekali!",
+        dialogueSpeakerText = "哦，我明白了。",
+        dialogueSpeakerPinyin = "Ò, wǒ míngbai le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "呀，:Yā,", "猫:māo", "可爱！:kě'ài!", "这:zhè"),
+        correctAnswer = "呀，,这,猫,真,可爱！",
+        audioToSpeak = "呀，这猫真可爱！"
+    ),
+    Exercise(
+        id = "u106_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哦，我明白了。",
+        targetPinyin = "Ò, wǒ míngbai le.",
+        targetTranslation = "Oh, aku mengerti.",
+        sentenceWithBlank = "____ 我 明白 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哦，:Ò,", "了。:le.", "明白:míngbai", "我:wǒ"),
+        correctAnswer = "哦，,了。",
+        audioToSpeak = "哦，我明白了。"
+    ),
+    Exercise(
+        id = "u106_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "呀，这猫真可爱！",
+        targetPinyin = "Yā, zhè māo zhēn kě'ài!",
+        targetTranslation = "Wah, kucing ini lucu sekali!",
+        sentenceWithBlank = "____ 这 猫 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("呀，:Yā,", "可爱！:kě'ài!", "真:zhēn", "猫:māo"),
+        correctAnswer = "呀，,可爱！",
+        audioToSpeak = "呀，这猫真可爱！"
+    ),
+    Exercise(
         id = "u106_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

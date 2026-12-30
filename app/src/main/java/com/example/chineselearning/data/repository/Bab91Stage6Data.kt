@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab91Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u91_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他今天表现很好。",
+        targetPinyin = "Tā jīntiān biǎoxiàn hěn hǎo.",
+        targetTranslation = "Penampilannya hari ini sangat baik.",
+        dialogueSpeakerText = "我们要不断学习。",
+        dialogueSpeakerPinyin = "Wǒmen yào búduàn xuéxí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:jīntiān", "他:Tā", "好。:hǎo.", "表现:biǎoxiàn", "很:hěn"),
+        correctAnswer = "他,今天,表现,很,好。",
+        audioToSpeak = "他今天表现很好。"
+    ),
+    Exercise(
+        id = "u91_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要不断学习。",
+        targetPinyin = "Wǒmen yào búduàn xuéxí.",
+        targetTranslation = "Kita harus belajar terus-menerus.",
+        dialogueSpeakerText = "他今天表现很好。",
+        dialogueSpeakerPinyin = "Tā jīntiān biǎoxiàn hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学习。:xuéxí.", "不断:búduàn", "要:yào", "我们:Wǒmen"),
+        correctAnswer = "我们,要,不断,学习。",
+        audioToSpeak = "我们要不断学习。"
+    ),
+    Exercise(
+        id = "u91_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他今天表现很好。",
+        targetPinyin = "Tā jīntiān biǎoxiàn hěn hǎo.",
+        targetTranslation = "Penampilannya hari ini sangat baik.",
+        sentenceWithBlank = "____ 今天 表现 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "好。:hǎo.", "今天:jīntiān", "表现:biǎoxiàn"),
+        correctAnswer = "他,好。",
+        audioToSpeak = "他今天表现很好。"
+    ),
+    Exercise(
+        id = "u91_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要不断学习。",
+        targetPinyin = "Wǒmen yào búduàn xuéxí.",
+        targetTranslation = "Kita harus belajar terus-menerus.",
+        sentenceWithBlank = "____ 要 不断 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "学习。:xuéxí.", "不断:búduàn", "要:yào"),
+        correctAnswer = "我们,学习。",
+        audioToSpeak = "我们要不断学习。"
+    ),
+    Exercise(
         id = "u91_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

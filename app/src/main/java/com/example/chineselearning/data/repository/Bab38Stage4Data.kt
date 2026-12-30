@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u38_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们明早八点出发",
+        targetPinyin = "Wǒmen míngzǎo bādiǎn chūfā",
+        targetTranslation = "Kita berangkat besok pagi jam delapan.",
+        dialogueSpeakerText = "开会千万别迟到",
+        dialogueSpeakerPinyin = "Kāihuì qiānwàn bié chídào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "明早:míngzǎo", "八点:bādiǎn", "出发:chūfā"),
+        correctAnswer = "我们,明早,八点,出发",
+        audioToSpeak = "我们明早八点出发。"
+    ),
+    Exercise(
+        id = "u38_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开会千万别迟到",
+        targetPinyin = "Kāihuì qiānwàn bié chídào",
+        targetTranslation = "Saat rapat jangan sampai terlambat.",
+        dialogueSpeakerText = "我们明早八点出发",
+        dialogueSpeakerPinyin = "Wǒmen míngzǎo bādiǎn chūfā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("迟到:chídào", "千万:qiānwàn", "别:bié", "开会:Kāihuì"),
+        correctAnswer = "开会,千万,别,迟到",
+        audioToSpeak = "开会千万别迟到。"
+    ),
+    Exercise(
+        id = "u38_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们明早八点出发",
+        targetPinyin = "Wǒmen míngzǎo bādiǎn chūfā",
+        targetTranslation = "Kita berangkat besok pagi jam delapan.",
+        sentenceWithBlank = "____ 明早 八点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "出发:chūfā", "明早:míngzǎo", "八点:bādiǎn"),
+        correctAnswer = "我们,出发",
+        audioToSpeak = "我们明早八点出发。"
+    ),
+    Exercise(
+        id = "u38_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开会千万别迟到",
+        targetPinyin = "Kāihuì qiānwàn bié chídào",
+        targetTranslation = "Saat rapat jangan sampai terlambat.",
+        sentenceWithBlank = "____ 千万 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开会:Kāihuì", "迟到:chídào", "千万:qiānwàn", "别:bié"),
+        correctAnswer = "开会,迟到",
+        audioToSpeak = "开会千万别迟到。"
+    ),
+    Exercise(
         id = "u38_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

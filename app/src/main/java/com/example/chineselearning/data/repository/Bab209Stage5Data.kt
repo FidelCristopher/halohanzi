@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u209_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个不合理的提议遭到了大家的反对",
+        targetPinyin = "Zhège bù hélǐ de tíyì zāodào le dàjiā de fǎnduì",
+        targetTranslation = "Usulan yang tidak masuk akal ini mendapat penolakan semua orang.",
+        dialogueSpeakerText = "机会难得千万别白白错过了",
+        dialogueSpeakerPinyin = "Jīhuì nándé qiānwàn bié báibái cuòguò le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不:bù", "的:de", "大家:dàjiā", "合理:hélǐ", "提议:tíyì", "了:le", "反对:fǎnduì", "这个:Zhège", "的:de", "遭到:zāodào"),
+        correctAnswer = "这个,不,合理,的,提议,遭到,了,大家,的,反对",
+        audioToSpeak = "这个不合理的提议遭到了大家的反对"
+    ),
+    Exercise(
+        id = "u209_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "机会难得千万别白白错过了",
+        targetPinyin = "Jīhuì nándé qiānwàn bié báibái cuòguò le",
+        targetTranslation = "Kesempatan langka jangan sampai terlewat sia-sia.",
+        dialogueSpeakerText = "这个不合理的提议遭到了大家的反对",
+        dialogueSpeakerPinyin = "Zhège bù hélǐ de tíyì zāodào le dàjiā de fǎnduì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("千万:qiānwàn", "错过:cuòguò", "别:bié", "难得:nándé", "了:le", "白白:báibái", "机会:Jīhuì"),
+        correctAnswer = "机会,难得,千万,别,白白,错过,了",
+        audioToSpeak = "机会难得千万别白白错过了"
+    ),
+    Exercise(
+        id = "u209_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个不合理的提议遭到了大家的反对",
+        targetPinyin = "Zhège bù hélǐ de tíyì zāodào le dàjiā de fǎnduì",
+        targetTranslation = "Usulan yang tidak masuk akal ini mendapat penolakan semua orang.",
+        sentenceWithBlank = "____ 不 合理 的 提议 遭到 了 大家 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "反对:fǎnduì", "不:bù", "的:de"),
+        correctAnswer = "这个,反对",
+        audioToSpeak = "这个不合理的提议遭到了大家的反对"
+    ),
+    Exercise(
+        id = "u209_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "机会难得千万别白白错过了",
+        targetPinyin = "Jīhuì nándé qiānwàn bié báibái cuòguò le",
+        targetTranslation = "Kesempatan langka jangan sampai terlewat sia-sia.",
+        sentenceWithBlank = "____ 难得 千万 别 白白 错过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("机会:Jīhuì", "了:le", "千万:qiānwàn", "错过:cuòguò"),
+        correctAnswer = "机会,了",
+        audioToSpeak = "机会难得千万别白白错过了"
+    ),
+    Exercise(
         id = "u209_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

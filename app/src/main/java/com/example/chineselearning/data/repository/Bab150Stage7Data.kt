@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u150_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别轻易放弃。",
+        targetPinyin = "Bié qīngyì fàngqì.",
+        targetTranslation = "Jangan menyerah dengan mudah.",
+        dialogueSpeakerText = "这条路很窄。",
+        dialogueSpeakerPinyin = "Zhètiáo lù hěn zhǎi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("轻易:qīngyì", "别:Bié", "放弃。:fàngqì."),
+        correctAnswer = "别,轻易,放弃。",
+        audioToSpeak = "别轻易放弃。"
+    ),
+    Exercise(
+        id = "u150_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条路很窄。",
+        targetPinyin = "Zhètiáo lù hěn zhǎi.",
+        targetTranslation = "Jalan ini sangat sempit.",
+        dialogueSpeakerText = "别轻易放弃。",
+        dialogueSpeakerPinyin = "Bié qīngyì fàngqì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "路:lù", "窄。:zhǎi.", "这条:Zhètiáo"),
+        correctAnswer = "这条,路,很,窄。",
+        audioToSpeak = "这条路很窄。"
+    ),
+    Exercise(
+        id = "u150_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别轻易放弃。",
+        targetPinyin = "Bié qīngyì fàngqì.",
+        targetTranslation = "Jangan menyerah dengan mudah.",
+        sentenceWithBlank = "____ 轻易 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "放弃。:fàngqì.", "轻易:qīngyì", "很:hěn"),
+        correctAnswer = "别,放弃。",
+        audioToSpeak = "别轻易放弃。"
+    ),
+    Exercise(
+        id = "u150_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条路很窄。",
+        targetPinyin = "Zhètiáo lù hěn zhǎi.",
+        targetTranslation = "Jalan ini sangat sempit.",
+        sentenceWithBlank = "____ 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "窄。:zhǎi.", "很:hěn", "路:lù"),
+        correctAnswer = "这条,窄。",
+        audioToSpeak = "这条路很窄。"
+    ),
+    Exercise(
         id = "u150_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

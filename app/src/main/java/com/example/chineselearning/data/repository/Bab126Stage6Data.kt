@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u126_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地上有很多石头。",
+        targetPinyin = "Dìshàng yǒu hěnduō shítou.",
+        targetTranslation = "Di tanah ada banyak batu.",
+        dialogueSpeakerText = "你别说傻话。",
+        dialogueSpeakerPinyin = "Nǐ bié shuō shǎ huà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "很多:hěnduō", "石头。:shítou.", "地上:Dìshàng"),
+        correctAnswer = "地上,有,很多,石头。",
+        audioToSpeak = "地上有很多石头。"
+    ),
+    Exercise(
+        id = "u126_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你别说傻话。",
+        targetPinyin = "Nǐ bié shuō shǎ huà.",
+        targetTranslation = "Kamu jangan bicara hal bodoh.",
+        dialogueSpeakerText = "地上有很多石头。",
+        dialogueSpeakerPinyin = "Dìshàng yǒu hěnduō shítou.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别:bié", "你:Nǐ", "傻:shǎ", "话。:huà.", "说:shuō"),
+        correctAnswer = "你,别,说,傻,话。",
+        audioToSpeak = "你别说傻话。"
+    ),
+    Exercise(
+        id = "u126_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地上有很多石头。",
+        targetPinyin = "Dìshàng yǒu hěnduō shítou.",
+        targetTranslation = "Di tanah ada banyak batu.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地上:Dìshàng", "石头。:shítou.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "地上,石头。",
+        audioToSpeak = "地上有很多石头。"
+    ),
+    Exercise(
+        id = "u126_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你别说傻话。",
+        targetPinyin = "Nǐ bié shuō shǎ huà.",
+        targetTranslation = "Kamu jangan bicara hal bodoh.",
+        sentenceWithBlank = "____ 别 说 傻 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "话。:huà.", "别:bié", "傻:shǎ"),
+        correctAnswer = "你,话。",
+        audioToSpeak = "你别说傻话。"
+    ),
+    Exercise(
         id = "u126_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

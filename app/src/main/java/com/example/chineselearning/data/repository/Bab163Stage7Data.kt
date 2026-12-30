@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u163_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新郎今天很帅。",
+        targetPinyin = "Xīnláng jīntiān hěn shuài.",
+        targetTranslation = "Pengantin pria hari ini sangat tampan.",
+        dialogueSpeakerText = "新娘真漂亮啊！",
+        dialogueSpeakerPinyin = "Xīnniáng zhēn piàoliang a!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "帅。:shuài.", "新郎:Xīnláng", "今天:jīntiān"),
+        correctAnswer = "新郎,今天,很,帅。",
+        audioToSpeak = "新郎今天很帅。"
+    ),
+    Exercise(
+        id = "u163_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新娘真漂亮啊！",
+        targetPinyin = "Xīnniáng zhēn piàoliang a!",
+        targetTranslation = "Pengantin wanita sungguh cantik!",
+        dialogueSpeakerText = "新郎今天很帅。",
+        dialogueSpeakerPinyin = "Xīnláng jīntiān hěn shuài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("啊！:a!", "新娘:Xīnniáng", "漂亮:piàoliang", "真:zhēn"),
+        correctAnswer = "新娘,真,漂亮,啊！",
+        audioToSpeak = "新娘真漂亮啊！"
+    ),
+    Exercise(
+        id = "u163_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新郎今天很帅。",
+        targetPinyin = "Xīnláng jīntiān hěn shuài.",
+        targetTranslation = "Pengantin pria hari ini sangat tampan.",
+        sentenceWithBlank = "____ 今天 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新郎:Xīnláng", "帅。:shuài.", "很:hěn", "今天:jīntiān"),
+        correctAnswer = "新郎,帅。",
+        audioToSpeak = "新郎今天很帅。"
+    ),
+    Exercise(
+        id = "u163_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新娘真漂亮啊！",
+        targetPinyin = "Xīnniáng zhēn piàoliang a!",
+        targetTranslation = "Pengantin wanita sungguh cantik!",
+        sentenceWithBlank = "____ 真 漂亮 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新娘:Xīnniáng", "啊！:a!", "漂亮:piàoliang", "真:zhēn"),
+        correctAnswer = "新娘,啊！",
+        audioToSpeak = "新娘真漂亮啊！"
+    ),
+    Exercise(
         id = "u163_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

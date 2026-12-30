@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u195_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我好容易才抢到演唱会门票",
+        targetPinyin = "Wǒ hǎoróngyì cái qiǎng dào yǎnchànghuì ménpiào",
+        targetTranslation = "Dengan susah payah akhirnya saya dapat tiket konser.",
+        dialogueSpeakerText = "这篇报告涉及多个领域的内容",
+        dialogueSpeakerPinyin = "Zhè piān bàogào shèjí duōgè lǐngyù de nèiróng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("演唱会:yǎnchànghuì", "门票:ménpiào", "好容易:hǎoróngyì", "抢:qiǎng", "才:cái", "我:Wǒ", "到:dào"),
+        correctAnswer = "我,好容易,才,抢,到,演唱会,门票",
+        audioToSpeak = "我好容易才抢到演唱会门票"
+    ),
+    Exercise(
+        id = "u195_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这篇报告涉及多个领域的内容",
+        targetPinyin = "Zhè piān bàogào shèjí duōgè lǐngyù de nèiróng",
+        targetTranslation = "Laporan ini menyangkut isi dari berbagai bidang.",
+        dialogueSpeakerText = "我好容易才抢到演唱会门票",
+        dialogueSpeakerPinyin = "Wǒ hǎoróngyì cái qiǎng dào yǎnchànghuì ménpiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "涉及:shèjí", "的:de", "内容:nèiróng", "报告:bàogào", "领域:lǐngyù", "多个:duōgè", "篇:piān"),
+        correctAnswer = "这,篇,报告,涉及,多个,领域,的,内容",
+        audioToSpeak = "这篇报告涉及多个领域的内容"
+    ),
+    Exercise(
+        id = "u195_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我好容易才抢到演唱会门票",
+        targetPinyin = "Wǒ hǎoróngyì cái qiǎng dào yǎnchànghuì ménpiào",
+        targetTranslation = "Dengan susah payah akhirnya saya dapat tiket konser.",
+        sentenceWithBlank = "____ 好容易 才 抢 到 演唱会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "门票:ménpiào", "演唱会:yǎnchànghuì", "好容易:hǎoróngyì"),
+        correctAnswer = "我,门票",
+        audioToSpeak = "我好容易才抢到演唱会门票"
+    ),
+    Exercise(
+        id = "u195_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这篇报告涉及多个领域的内容",
+        targetPinyin = "Zhè piān bàogào shèjí duōgè lǐngyù de nèiróng",
+        targetTranslation = "Laporan ini menyangkut isi dari berbagai bidang.",
+        sentenceWithBlank = "____ 篇 报告 涉及 多个 领域 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "内容:nèiróng", "涉及:shèjí", "的:de"),
+        correctAnswer = "这,内容",
+        audioToSpeak = "这篇报告涉及多个领域的内容"
+    ),
+    Exercise(
         id = "u195_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

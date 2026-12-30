@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u188_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "失眠问题已经困扰他很久了",
+        targetPinyin = "Shīmián wèntí yǐjīng kùnrǎo tā hěn jiǔ le",
+        targetTranslation = "Masalah insomnia sudah lama mengganggunya.",
+        dialogueSpeakerText = "老师耐心解答了我的疑惑",
+        dialogueSpeakerPinyin = "Lǎoshī nàixīn jiědá le wǒ de yíhuò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "久:jiǔ", "了:le", "困扰:kùnrǎo", "失眠:Shīmián", "他:tā", "问题:wèntí", "已经:yǐjīng"),
+        correctAnswer = "失眠,问题,已经,困扰,他,很,久,了",
+        audioToSpeak = "失眠问题已经困扰他很久了"
+    ),
+    Exercise(
+        id = "u188_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师耐心解答了我的疑惑",
+        targetPinyin = "Lǎoshī nàixīn jiědá le wǒ de yíhuò",
+        targetTranslation = "Guru dengan sabar menjawab keraguan saya.",
+        dialogueSpeakerText = "失眠问题已经困扰他很久了",
+        dialogueSpeakerPinyin = "Shīmián wèntí yǐjīng kùnrǎo tā hěn jiǔ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("疑惑:yíhuò", "解答:jiědá", "老师:Lǎoshī", "我:wǒ", "了:le", "耐心:nàixīn", "的:de"),
+        correctAnswer = "老师,耐心,解答,了,我,的,疑惑",
+        audioToSpeak = "老师耐心解答了我的疑惑"
+    ),
+    Exercise(
+        id = "u188_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "失眠问题已经困扰他很久了",
+        targetPinyin = "Shīmián wèntí yǐjīng kùnrǎo tā hěn jiǔ le",
+        targetTranslation = "Masalah insomnia sudah lama mengganggunya.",
+        sentenceWithBlank = "____ 问题 已经 困扰 他 很 久 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("失眠:Shīmián", "了:le", "很:hěn", "久:jiǔ"),
+        correctAnswer = "失眠,了",
+        audioToSpeak = "失眠问题已经困扰他很久了"
+    ),
+    Exercise(
+        id = "u188_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师耐心解答了我的疑惑",
+        targetPinyin = "Lǎoshī nàixīn jiědá le wǒ de yíhuò",
+        targetTranslation = "Guru dengan sabar menjawab keraguan saya.",
+        sentenceWithBlank = "____ 耐心 解答 了 我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "疑惑:yíhuò", "解答:jiědá", "我:wǒ"),
+        correctAnswer = "老师,疑惑",
+        audioToSpeak = "老师耐心解答了我的疑惑"
+    ),
+    Exercise(
         id = "u188_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

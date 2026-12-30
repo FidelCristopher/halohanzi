@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u274_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "得知好友结婚的好消息我立刻送上祝福",
+        targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
+        targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+        dialogueSpeakerText = "年底回顾这一年我收获了很多成长",
+        dialogueSpeakerPinyin = "Niándǐ huígù zhèyìnián wǒ shōuhuò le hěnduō chéngzhǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好消息:hǎoxiāoxi", "好友:hǎoyǒu", "得知:Dézhī", "送上:sòngshàng", "我:wǒ", "祝福:zhùfú", "结婚的:jiéhūnde", "立刻:lìkè"),
+        correctAnswer = "得知,好友,结婚的,好消息,我,立刻,送上,祝福",
+        audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年底回顾这一年我收获了很多成长",
+        targetPinyin = "Niándǐ huígù zhèyìnián wǒ shōuhuò le hěnduō chéngzhǎng",
+        targetTranslation = "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
+        dialogueSpeakerText = "得知好友结婚的好消息我立刻送上祝福",
+        dialogueSpeakerPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("收获:shōuhuò", "成长:chéngzhǎng", "年底:Niándǐ", "这一年:zhèyìnián", "了:le", "我:wǒ", "回顾:huígù", "很多:hěnduō"),
+        correctAnswer = "年底,回顾,这一年,我,收获,了,很多,成长",
+        audioToSpeak = "年底回顾这一年我收获了很多成长。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "得知好友结婚的好消息我立刻送上祝福",
+        targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
+        targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
+        sentenceWithBlank = "____ 好友 结婚的 好消息 我 立刻 送上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("得知:Dézhī", "祝福:zhùfú", "好消息:hǎoxiāoxi", "好友:hǎoyǒu"),
+        correctAnswer = "得知,祝福",
+        audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
+    ),
+    Exercise(
+        id = "u274_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年底回顾这一年我收获了很多成长",
+        targetPinyin = "Niándǐ huígù zhèyìnián wǒ shōuhuò le hěnduō chéngzhǎng",
+        targetTranslation = "Di akhir tahun meninjau kembali setahun ini, saya meraih banyak pertumbuhan.",
+        sentenceWithBlank = "____ 回顾 这一年 我 收获 了 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年底:Niándǐ", "成长:chéngzhǎng", "收获:shōuhuò", "这一年:zhèyìnián"),
+        correctAnswer = "年底,成长",
+        audioToSpeak = "年底回顾这一年我收获了很多成长。"
+    ),
+    Exercise(
         id = "u274_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

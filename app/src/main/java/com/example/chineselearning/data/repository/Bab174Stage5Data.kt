@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u174_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有很多特产。",
+        targetPinyin = "Zhèlǐ yǒu hěnduō tèchǎn.",
+        targetTranslation = "Di sini ada banyak produk khas daerah.",
+        dialogueSpeakerText = "请用人民币付款。",
+        dialogueSpeakerPinyin = "Qǐng yòng rénmínbì fùkuǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("特产。:tèchǎn.", "有:yǒu", "很多:hěnduō", "这里:Zhèlǐ"),
+        correctAnswer = "这里,有,很多,特产。",
+        audioToSpeak = "这里有很多特产。"
+    ),
+    Exercise(
+        id = "u174_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请用人民币付款。",
+        targetPinyin = "Qǐng yòng rénmínbì fùkuǎn.",
+        targetTranslation = "Silakan bayar menggunakan Renminbi.",
+        dialogueSpeakerText = "这里有很多特产。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu hěnduō tèchǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人民币:rénmínbì", "用:yòng", "付款。:fùkuǎn.", "请:Qǐng"),
+        correctAnswer = "请,用,人民币,付款。",
+        audioToSpeak = "请用人民币付款。"
+    ),
+    Exercise(
+        id = "u174_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有很多特产。",
+        targetPinyin = "Zhèlǐ yǒu hěnduō tèchǎn.",
+        targetTranslation = "Di sini ada banyak produk khas daerah.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "特产。:tèchǎn.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "这里,特产。",
+        audioToSpeak = "这里有很多特产。"
+    ),
+    Exercise(
+        id = "u174_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请用人民币付款。",
+        targetPinyin = "Qǐng yòng rénmínbì fùkuǎn.",
+        targetTranslation = "Silakan bayar menggunakan Renminbi.",
+        sentenceWithBlank = "____ 用 人民币 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "付款。:fùkuǎn.", "人民币:rénmínbì", "用:yòng"),
+        correctAnswer = "请,付款。",
+        audioToSpeak = "请用人民币付款。"
+    ),
+    Exercise(
         id = "u174_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

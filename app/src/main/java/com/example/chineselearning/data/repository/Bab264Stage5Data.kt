@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u264_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夜晚我们躺在草地上仰望满天繁星",
+        targetPinyin = "Yèwǎn wǒmen tǎngzài cǎodì shàngyǎng wàng mǎntiān fánxīng",
+        targetTranslation = "Malam hari kami berbaring di rumput menengadah memandang bintang.",
+        dialogueSpeakerText = "海边湿润的沙滩上留下了一串脚印",
+        dialogueSpeakerPinyin = "Hǎibiān shīrùnde shātān shàng liúxiàle yíchuàn jiǎoyìn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("望:wàng", "上仰:shàngyǎng", "草地:cǎodì", "夜晚:Yèwǎn", "满天:mǎntiān", "躺在:tǎngzài", "我们:wǒmen", "繁星:fánxīng"),
+        correctAnswer = "夜晚,我们,躺在,草地,上仰,望,满天,繁星",
+        audioToSpeak = "夜晚我们躺在草地上仰望满天繁星。"
+    ),
+    Exercise(
+        id = "u264_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "海边湿润的沙滩上留下了一串脚印",
+        targetPinyin = "Hǎibiān shīrùnde shātān shàng liúxiàle yíchuàn jiǎoyìn",
+        targetTranslation = "Di pasir pantai yang basah tertinggal serangkaian jejak kaki.",
+        dialogueSpeakerText = "夜晚我们躺在草地上仰望满天繁星",
+        dialogueSpeakerPinyin = "Yèwǎn wǒmen tǎngzài cǎodì shàngyǎng wàng mǎntiān fánxīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("留下了:liúxiàle", "沙滩:shātān", "脚印:jiǎoyìn", "海边:Hǎibiān", "湿润的:shīrùnde", "上:shàng", "一串:yíchuàn"),
+        correctAnswer = "海边,湿润的,沙滩,上,留下了,一串,脚印",
+        audioToSpeak = "海边湿润的沙滩上留下了一串脚印。"
+    ),
+    Exercise(
+        id = "u264_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夜晚我们躺在草地上仰望满天繁星",
+        targetPinyin = "Yèwǎn wǒmen tǎngzài cǎodì shàngyǎng wàng mǎntiān fánxīng",
+        targetTranslation = "Malam hari kami berbaring di rumput menengadah memandang bintang.",
+        sentenceWithBlank = "____ 我们 躺在 草地 上仰 望 满天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夜晚:Yèwǎn", "繁星:fánxīng", "望:wàng", "上仰:shàngyǎng"),
+        correctAnswer = "夜晚,繁星",
+        audioToSpeak = "夜晚我们躺在草地上仰望满天繁星。"
+    ),
+    Exercise(
+        id = "u264_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "海边湿润的沙滩上留下了一串脚印",
+        targetPinyin = "Hǎibiān shīrùnde shātān shàng liúxiàle yíchuàn jiǎoyìn",
+        targetTranslation = "Di pasir pantai yang basah tertinggal serangkaian jejak kaki.",
+        sentenceWithBlank = "____ 湿润的 沙滩 上 留下了 一串 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("海边:Hǎibiān", "脚印:jiǎoyìn", "留下了:liúxiàle", "沙滩:shātān"),
+        correctAnswer = "海边,脚印",
+        audioToSpeak = "海边湿润的沙滩上留下了一串脚印。"
+    ),
+    Exercise(
         id = "u264_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

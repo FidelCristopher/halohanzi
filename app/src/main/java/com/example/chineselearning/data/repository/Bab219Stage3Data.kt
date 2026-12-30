@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u219_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天辛勤播种秋天才能收获果实",
+        targetPinyin = "Chūntiān xīnqín bōzhǒng qiūtiān cáinéng shōuhuò guǒshí",
+        targetTranslation = "Rajin menabur benih di musim semi agar memanen di musim gugur.",
+        dialogueSpeakerText = "现在很多农村都用机械帮忙种地了",
+        dialogueSpeakerPinyin = "Xiànzài hěnduō nóngcūn dōu yòng jīxiè bāngmáng zhòngdì le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("才能:cáinéng", "播种:bōzhǒng", "收获:shōuhuò", "春天:Chūntiān", "辛勤:xīnqín", "秋天:qiūtiān", "果实:guǒshí"),
+        correctAnswer = "春天,辛勤,播种,秋天,才能,收获,果实",
+        audioToSpeak = "春天辛勤播种秋天才能收获果实"
+    ),
+    Exercise(
+        id = "u219_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在很多农村都用机械帮忙种地了",
+        targetPinyin = "Xiànzài hěnduō nóngcūn dōu yòng jīxiè bāngmáng zhòngdì le",
+        targetTranslation = "Sekarang banyak desa sudah memakai mesin membantu bertani.",
+        dialogueSpeakerText = "春天辛勤播种秋天才能收获果实",
+        dialogueSpeakerPinyin = "Chūntiān xīnqín bōzhǒng qiūtiān cáinéng shōuhuò guǒshí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("帮忙:bāngmáng", "用:yòng", "农村:nóngcūn", "种地:zhòngdì", "现在:Xiànzài", "机械:jīxiè", "都:dōu", "了:le", "很多:hěnduō"),
+        correctAnswer = "现在,很多,农村,都,用,机械,帮忙,种地,了",
+        audioToSpeak = "现在很多农村都用机械帮忙种地了"
+    ),
+    Exercise(
+        id = "u219_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天辛勤播种秋天才能收获果实",
+        targetPinyin = "Chūntiān xīnqín bōzhǒng qiūtiān cáinéng shōuhuò guǒshí",
+        targetTranslation = "Rajin menabur benih di musim semi agar memanen di musim gugur.",
+        sentenceWithBlank = "____ 辛勤 播种 秋天 才能 收获 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "果实:guǒshí", "才能:cáinéng", "播种:bōzhǒng"),
+        correctAnswer = "春天,果实",
+        audioToSpeak = "春天辛勤播种秋天才能收获果实"
+    ),
+    Exercise(
+        id = "u219_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在很多农村都用机械帮忙种地了",
+        targetPinyin = "Xiànzài hěnduō nóngcūn dōu yòng jīxiè bāngmáng zhòngdì le",
+        targetTranslation = "Sekarang banyak desa sudah memakai mesin membantu bertani.",
+        sentenceWithBlank = "____ 很多 农村 都 用 机械 帮忙 种地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "了:le", "帮忙:bāngmáng", "用:yòng"),
+        correctAnswer = "现在,了",
+        audioToSpeak = "现在很多农村都用机械帮忙种地了"
+    ),
+    Exercise(
         id = "u219_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

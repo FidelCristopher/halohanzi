@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u169_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要改进方法。",
+        targetPinyin = "Wǒmen yào gǎijìn fāngfǎ.",
+        targetTranslation = "Kita harus menyempurnakan metode.",
+        dialogueSpeakerText = "这里环境改善了。",
+        dialogueSpeakerPinyin = "Zhèlǐ huánjìng gǎishàn le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("改进:gǎijìn", "我们:Wǒmen", "方法。:fāngfǎ.", "要:yào"),
+        correctAnswer = "我们,要,改进,方法。",
+        audioToSpeak = "我们要改进方法。"
+    ),
+    Exercise(
+        id = "u169_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里环境改善了。",
+        targetPinyin = "Zhèlǐ huánjìng gǎishàn le.",
+        targetTranslation = "Lingkungan di sini sudah membaik.",
+        dialogueSpeakerText = "我们要改进方法。",
+        dialogueSpeakerPinyin = "Wǒmen yào gǎijìn fāngfǎ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "这里:Zhèlǐ", "环境:huánjìng", "改善:gǎishàn"),
+        correctAnswer = "这里,环境,改善,了。",
+        audioToSpeak = "这里环境改善了。"
+    ),
+    Exercise(
+        id = "u169_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要改进方法。",
+        targetPinyin = "Wǒmen yào gǎijìn fāngfǎ.",
+        targetTranslation = "Kita harus menyempurnakan metode.",
+        sentenceWithBlank = "____ 要 改进 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "方法。:fāngfǎ.", "改进:gǎijìn", "要:yào"),
+        correctAnswer = "我们,方法。",
+        audioToSpeak = "我们要改进方法。"
+    ),
+    Exercise(
+        id = "u169_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里环境改善了。",
+        targetPinyin = "Zhèlǐ huánjìng gǎishàn le.",
+        targetTranslation = "Lingkungan di sini sudah membaik.",
+        sentenceWithBlank = "____ 环境 改善 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "了。:le.", "环境:huánjìng", "改善:gǎishàn"),
+        correctAnswer = "这里,了。",
+        audioToSpeak = "这里环境改善了。"
+    ),
+    Exercise(
         id = "u169_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

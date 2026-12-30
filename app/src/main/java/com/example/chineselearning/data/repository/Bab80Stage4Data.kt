@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u80_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山上的空气很好。",
+        targetPinyin = "Shānshàng de kōngqì hěn hǎo.",
+        targetTranslation = "Udara di atas gunung sangat segar.",
+        dialogueSpeakerText = "这里的污染很严重。",
+        dialogueSpeakerPinyin = "Zhèlǐ de wūrǎn hěn yánzhòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "的:de", "山上:Shānshàng", "好。:hǎo.", "空气:kōngqì"),
+        correctAnswer = "山上,的,空气,很,好。",
+        audioToSpeak = "山上的空气很好。"
+    ),
+    Exercise(
+        id = "u80_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的污染很严重。",
+        targetPinyin = "Zhèlǐ de wūrǎn hěn yánzhòng.",
+        targetTranslation = "Polusi di sini sangat parah.",
+        dialogueSpeakerText = "山上的空气很好。",
+        dialogueSpeakerPinyin = "Shānshàng de kōngqì hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "很:hěn", "这里:Zhèlǐ", "严重。:yánzhòng.", "污染:wūrǎn"),
+        correctAnswer = "这里,的,污染,很,严重。",
+        audioToSpeak = "这里的污染很严重。"
+    ),
+    Exercise(
+        id = "u80_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山上的空气很好。",
+        targetPinyin = "Shānshàng de kōngqì hěn hǎo.",
+        targetTranslation = "Udara di atas gunung sangat segar.",
+        sentenceWithBlank = "____ 的 空气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山上:Shānshàng", "好。:hǎo.", "很:hěn", "的:de"),
+        correctAnswer = "山上,好。",
+        audioToSpeak = "山上的空气很好。"
+    ),
+    Exercise(
+        id = "u80_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的污染很严重。",
+        targetPinyin = "Zhèlǐ de wūrǎn hěn yánzhòng.",
+        targetTranslation = "Polusi di sini sangat parah.",
+        sentenceWithBlank = "____ 的 污染 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "严重。:yánzhòng.", "的:de", "很:hěn"),
+        correctAnswer = "这里,严重。",
+        audioToSpeak = "这里的污染很严重。"
+    ),
+    Exercise(
         id = "u80_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u36_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路边种满了大树",
+        targetPinyin = "Lùbiān zhòngmǎn le dà shù",
+        targetTranslation = "Di pinggir jalan ditanami banyak pohon besar.",
+        dialogueSpeakerText = "别急总会有办法的",
+        dialogueSpeakerPinyin = "Biéjí zǒnghuì yǒu bànfǎ de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("路边:Lùbiān", "了:le", "种满:zhòngmǎn", "大:dà", "树:shù"),
+        correctAnswer = "路边,种满,了,大,树",
+        audioToSpeak = "路边种满了大树。"
+    ),
+    Exercise(
+        id = "u36_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别急总会有办法的",
+        targetPinyin = "Biéjí zǒnghuì yǒu bànfǎ de",
+        targetTranslation = "Jangan panik, pasti ada jalan keluarnya.",
+        dialogueSpeakerText = "路边种满了大树",
+        dialogueSpeakerPinyin = "Lùbiān zhòngmǎn le dà shù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "别急:Biéjí", "办法:bànfǎ", "有:yǒu", "总会:zǒnghuì"),
+        correctAnswer = "别急,总会,有,办法,的",
+        audioToSpeak = "别急总会有办法的。"
+    ),
+    Exercise(
+        id = "u36_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路边种满了大树",
+        targetPinyin = "Lùbiān zhòngmǎn le dà shù",
+        targetTranslation = "Di pinggir jalan ditanami banyak pohon besar.",
+        sentenceWithBlank = "____ 种满 了 大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路边:Lùbiān", "树:shù", "了:le", "种满:zhòngmǎn"),
+        correctAnswer = "路边,树",
+        audioToSpeak = "路边种满了大树。"
+    ),
+    Exercise(
+        id = "u36_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别急总会有办法的",
+        targetPinyin = "Biéjí zǒnghuì yǒu bànfǎ de",
+        targetTranslation = "Jangan panik, pasti ada jalan keluarnya.",
+        sentenceWithBlank = "____ 总会 有 办法 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别急:Biéjí", "的:de", "办法:bànfǎ", "有:yǒu"),
+        correctAnswer = "别急,的",
+        audioToSpeak = "别急总会有办法的。"
+    ),
+    Exercise(
         id = "u36_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

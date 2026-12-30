@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u170_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他决定退出比赛。",
+        targetPinyin = "Tā juédìng tuìchū bǐsài.",
+        targetTranslation = "Dia memutuskan mundur dari lomba.",
+        dialogueSpeakerText = "妈妈付出了很多。",
+        dialogueSpeakerPinyin = "Māma fùchū le hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("退出:tuìchū", "决定:juédìng", "比赛。:bǐsài.", "他:Tā"),
+        correctAnswer = "他,决定,退出,比赛。",
+        audioToSpeak = "他决定退出比赛。"
+    ),
+    Exercise(
+        id = "u170_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈付出了很多。",
+        targetPinyin = "Māma fùchū le hěnduō.",
+        targetTranslation = "Ibu telah mencurahkan banyak hal.",
+        dialogueSpeakerText = "他决定退出比赛。",
+        dialogueSpeakerPinyin = "Tā juédìng tuìchū bǐsài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("付出:fùchū", "了:le", "妈妈:Māma", "很多。:hěnduō."),
+        correctAnswer = "妈妈,付出,了,很多。",
+        audioToSpeak = "妈妈付出了很多。"
+    ),
+    Exercise(
+        id = "u170_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他决定退出比赛。",
+        targetPinyin = "Tā juédìng tuìchū bǐsài.",
+        targetTranslation = "Dia memutuskan mundur dari lomba.",
+        sentenceWithBlank = "____ 决定 退出 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "比赛。:bǐsài.", "退出:tuìchū", "决定:juédìng"),
+        correctAnswer = "他,比赛。",
+        audioToSpeak = "他决定退出比赛。"
+    ),
+    Exercise(
+        id = "u170_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈付出了很多。",
+        targetPinyin = "Māma fùchū le hěnduō.",
+        targetTranslation = "Ibu telah mencurahkan banyak hal.",
+        sentenceWithBlank = "____ 付出 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "很多。:hěnduō.", "付出:fùchū", "了:le"),
+        correctAnswer = "妈妈,很多。",
+        audioToSpeak = "妈妈付出了很多。"
+    ),
+    Exercise(
         id = "u170_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

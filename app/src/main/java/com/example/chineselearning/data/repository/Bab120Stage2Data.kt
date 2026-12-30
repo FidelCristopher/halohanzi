@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u120_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请拨打这个号码。",
+        targetPinyin = "Qǐng bōdǎ zhège hàomǎ.",
+        targetTranslation = "Silakan hubungi nomor ini.",
+        dialogueSpeakerText = "这些菜请帮我打包。",
+        dialogueSpeakerPinyin = "Zhèxiē cài qǐng bāng wǒdǎbāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("拨打:bōdǎ", "号码。:hàomǎ.", "这个:zhège", "请:Qǐng"),
+        correctAnswer = "请,拨打,这个,号码。",
+        audioToSpeak = "请拨打这个号码。"
+    ),
+    Exercise(
+        id = "u120_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些菜请帮我打包。",
+        targetPinyin = "Zhèxiē cài qǐng bāng wǒdǎbāo.",
+        targetTranslation = "Tolong bungkuskan makanan ini untuk saya.",
+        dialogueSpeakerText = "请拨打这个号码。",
+        dialogueSpeakerPinyin = "Qǐng bōdǎ zhège hàomǎ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我打包。:wǒdǎbāo.", "菜:cài", "这些:Zhèxiē", "请:qǐng", "帮:bāng"),
+        correctAnswer = "这些,菜,请,帮,我打包。",
+        audioToSpeak = "这些菜请帮我打包。"
+    ),
+    Exercise(
+        id = "u120_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请拨打这个号码。",
+        targetPinyin = "Qǐng bōdǎ zhège hàomǎ.",
+        targetTranslation = "Silakan hubungi nomor ini.",
+        sentenceWithBlank = "____ 拨打 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "号码。:hàomǎ.", "拨打:bōdǎ", "这个:zhège"),
+        correctAnswer = "请,号码。",
+        audioToSpeak = "请拨打这个号码。"
+    ),
+    Exercise(
+        id = "u120_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些菜请帮我打包。",
+        targetPinyin = "Zhèxiē cài qǐng bāng wǒdǎbāo.",
+        targetTranslation = "Tolong bungkuskan makanan ini untuk saya.",
+        sentenceWithBlank = "____ 菜 请 帮 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "我打包。:wǒdǎbāo.", "菜:cài", "请:qǐng"),
+        correctAnswer = "这些,我打包。",
+        audioToSpeak = "这些菜请帮我打包。"
+    ),
+    Exercise(
         id = "u120_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u120_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电影画面很美。",
+        targetPinyin = "Diànyǐng huàmiàn hěn měi.",
+        targetTranslation = "Gambar filmnya sangat indah.",
+        dialogueSpeakerText = "这个房间面积很大。",
+        dialogueSpeakerPinyin = "Zhège fángjiān miànjī hěn dà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电影:Diànyǐng", "画面:huàmiàn", "很:hěn", "美。:měi."),
+        correctAnswer = "电影,画面,很,美。",
+        audioToSpeak = "电影画面很美。"
+    ),
+    Exercise(
+        id = "u120_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个房间面积很大。",
+        targetPinyin = "Zhège fángjiān miànjī hěn dà.",
+        targetTranslation = "Luas kamar ini sangat besar.",
+        dialogueSpeakerText = "电影画面很美。",
+        dialogueSpeakerPinyin = "Diànyǐng huàmiàn hěn měi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "房间:fángjiān", "面积:miànjī", "很:hěn", "大。:dà."),
+        correctAnswer = "这个,房间,面积,很,大。",
+        audioToSpeak = "这个房间面积很大。"
+    ),
+    Exercise(
+        id = "u120_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电影画面很美。",
+        targetPinyin = "Diànyǐng huàmiàn hěn měi.",
+        targetTranslation = "Gambar filmnya sangat indah.",
+        sentenceWithBlank = "____ 画面 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电影:Diànyǐng", "美。:měi.", "画面:huàmiàn", "很:hěn"),
+        correctAnswer = "电影,美。",
+        audioToSpeak = "电影画面很美。"
+    ),
+    Exercise(
+        id = "u120_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个房间面积很大。",
+        targetPinyin = "Zhège fángjiān miànjī hěn dà.",
+        targetTranslation = "Luas kamar ini sangat besar.",
+        sentenceWithBlank = "____ 房间 面积 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "大。:dà.", "房间:fángjiān", "面积:miànjī"),
+        correctAnswer = "这个,大。",
+        audioToSpeak = "这个房间面积很大。"
+    ),
+    Exercise(
         id = "u120_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u105_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我偶尔去游泳。",
+        targetPinyin = "Wǒ ǒu'ěr qù yóuyǒng.",
+        targetTranslation = "Aku sesekali pergi berenang.",
+        dialogueSpeakerText = "这根线太细了。",
+        dialogueSpeakerPinyin = "Zhè gēn xiàn tài xìle.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "游泳。:yóuyǒng.", "我:Wǒ", "偶尔:ǒu'ěr"),
+        correctAnswer = "我,偶尔,去,游泳。",
+        audioToSpeak = "我偶尔去游泳。"
+    ),
+    Exercise(
+        id = "u105_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这根线太细了。",
+        targetPinyin = "Zhè gēn xiàn tài xìle.",
+        targetTranslation = "Benang ini terlalu tipis.",
+        dialogueSpeakerText = "我偶尔去游泳。",
+        dialogueSpeakerPinyin = "Wǒ ǒu'ěr qù yóuyǒng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("细了。:xìle.", "根:gēn", "这:Zhè", "线:xiàn", "太:tài"),
+        correctAnswer = "这,根,线,太,细了。",
+        audioToSpeak = "这根线太细了。"
+    ),
+    Exercise(
+        id = "u105_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我偶尔去游泳。",
+        targetPinyin = "Wǒ ǒu'ěr qù yóuyǒng.",
+        targetTranslation = "Aku sesekali pergi berenang.",
+        sentenceWithBlank = "____ 偶尔 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "游泳。:yóuyǒng.", "去:qù", "偶尔:ǒu'ěr"),
+        correctAnswer = "我,游泳。",
+        audioToSpeak = "我偶尔去游泳。"
+    ),
+    Exercise(
+        id = "u105_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这根线太细了。",
+        targetPinyin = "Zhè gēn xiàn tài xìle.",
+        targetTranslation = "Benang ini terlalu tipis.",
+        sentenceWithBlank = "____ 根 线 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "细了。:xìle.", "根:gēn", "线:xiàn"),
+        correctAnswer = "这,细了。",
+        audioToSpeak = "这根线太细了。"
+    ),
+    Exercise(
         id = "u105_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

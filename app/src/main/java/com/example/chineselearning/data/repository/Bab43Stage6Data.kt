@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u43_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家很关注环保问题",
+        targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
+        targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
+        dialogueSpeakerText = "这本书是关于历史的",
+        dialogueSpeakerPinyin = "Zhèběn shūshì guānyú lìshǐ de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "问题:wèntí", "关注:guānzhù", "环保:huánbǎo", "大家:Dàjiā"),
+        correctAnswer = "大家,很,关注,环保,问题",
+        audioToSpeak = "大家很关注环保问题。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书是关于历史的",
+        targetPinyin = "Zhèběn shūshì guānyú lìshǐ de",
+        targetTranslation = "Buku ini adalah tentang sejarah.",
+        dialogueSpeakerText = "大家很关注环保问题",
+        dialogueSpeakerPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("关于:guānyú", "历史:lìshǐ", "的:de", "书是:shūshì", "这本:Zhèběn"),
+        correctAnswer = "这本,书是,关于,历史,的",
+        audioToSpeak = "这本书是关于历史的。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家很关注环保问题",
+        targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
+        targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
+        sentenceWithBlank = "____ 很 关注 环保 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "问题:wèntí", "很:hěn", "关注:guānzhù"),
+        correctAnswer = "大家,问题",
+        audioToSpeak = "大家很关注环保问题。"
+    ),
+    Exercise(
+        id = "u43_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书是关于历史的",
+        targetPinyin = "Zhèběn shūshì guānyú lìshǐ de",
+        targetTranslation = "Buku ini adalah tentang sejarah.",
+        sentenceWithBlank = "____ 书是 关于 历史 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "的:de", "关于:guānyú", "历史:lìshǐ"),
+        correctAnswer = "这本,的",
+        audioToSpeak = "这本书是关于历史的。"
+    ),
+    Exercise(
         id = "u43_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

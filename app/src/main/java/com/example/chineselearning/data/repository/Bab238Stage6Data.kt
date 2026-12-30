@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u238_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "朋友托我在机场免税店买香水",
+        targetPinyin = "Péngyou tuōwǒ zài jīchǎng miǎnshuìdiàn mǎi xiāngshuǐ",
+        targetTranslation = "Teman menitip saya membeli parfum di toko bebas bea bandara.",
+        dialogueSpeakerText = "在机场办理退税需要出示发票",
+        dialogueSpeakerPinyin = "Zài jīchǎng bànlǐ tuìshuì xūyào chūshì fāpiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "机场:jīchǎng", "香水:xiāngshuǐ", "朋友:Péngyou", "买:mǎi", "免税店:miǎnshuìdiàn", "托我:tuōwǒ"),
+        correctAnswer = "朋友,托我,在,机场,免税店,买,香水",
+        audioToSpeak = "朋友托我在机场免税店买香水。"
+    ),
+    Exercise(
+        id = "u238_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在机场办理退税需要出示发票",
+        targetPinyin = "Zài jīchǎng bànlǐ tuìshuì xūyào chūshì fāpiào",
+        targetTranslation = "Mengurus pengembalian pajak di bandara perlu menunjukkan struk.",
+        dialogueSpeakerText = "朋友托我在机场免税店买香水",
+        dialogueSpeakerPinyin = "Péngyou tuōwǒ zài jīchǎng miǎnshuìdiàn mǎi xiāngshuǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("退税:tuìshuì", "需要:xūyào", "机场:jīchǎng", "办理:bànlǐ", "发票:fāpiào", "在:Zài", "出示:chūshì"),
+        correctAnswer = "在,机场,办理,退税,需要,出示,发票",
+        audioToSpeak = "在机场办理退税需要出示发票。"
+    ),
+    Exercise(
+        id = "u238_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "朋友托我在机场免税店买香水",
+        targetPinyin = "Péngyou tuōwǒ zài jīchǎng miǎnshuìdiàn mǎi xiāngshuǐ",
+        targetTranslation = "Teman menitip saya membeli parfum di toko bebas bea bandara.",
+        sentenceWithBlank = "____ 托我 在 机场 免税店 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("朋友:Péngyou", "香水:xiāngshuǐ", "在:zài", "机场:jīchǎng"),
+        correctAnswer = "朋友,香水",
+        audioToSpeak = "朋友托我在机场免税店买香水。"
+    ),
+    Exercise(
+        id = "u238_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在机场办理退税需要出示发票",
+        targetPinyin = "Zài jīchǎng bànlǐ tuìshuì xūyào chūshì fāpiào",
+        targetTranslation = "Mengurus pengembalian pajak di bandara perlu menunjukkan struk.",
+        sentenceWithBlank = "____ 机场 办理 退税 需要 出示 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "发票:fāpiào", "退税:tuìshuì", "需要:xūyào"),
+        correctAnswer = "在,发票",
+        audioToSpeak = "在机场办理退税需要出示发票。"
+    ),
+    Exercise(
         id = "u238_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

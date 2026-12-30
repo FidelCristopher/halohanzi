@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u48_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门郊游记得带水壶",
+        targetPinyin = "Chūmén jiāoyóu jìde dài shuǐhú",
+        targetTranslation = "Saat piknik ke luar kota ingat bawa botol air.",
+        dialogueSpeakerText = "这些茶叶来自福建山区",
+        dialogueSpeakerPinyin = "Zhèxiē cháyè láizì Fújiàn shānqū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("记得:jìde", "带:dài", "水壶:shuǐhú", "出门:Chūmén", "郊游:jiāoyóu"),
+        correctAnswer = "出门,郊游,记得,带,水壶",
+        audioToSpeak = "出门郊游记得带水壶。"
+    ),
+    Exercise(
+        id = "u48_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些茶叶来自福建山区",
+        targetPinyin = "Zhèxiē cháyè láizì Fújiàn shānqū",
+        targetTranslation = "Daun teh ini berasal dari pegunungan Fujian.",
+        dialogueSpeakerText = "出门郊游记得带水壶",
+        dialogueSpeakerPinyin = "Chūmén jiāoyóu jìde dài shuǐhú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("来自:láizì", "茶叶:cháyè", "福建:Fújiàn", "山区:shānqū", "这些:Zhèxiē"),
+        correctAnswer = "这些,茶叶,来自,福建,山区",
+        audioToSpeak = "这些茶叶来自福建山区。"
+    ),
+    Exercise(
+        id = "u48_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门郊游记得带水壶",
+        targetPinyin = "Chūmén jiāoyóu jìde dài shuǐhú",
+        targetTranslation = "Saat piknik ke luar kota ingat bawa botol air.",
+        sentenceWithBlank = "____ 郊游 记得 带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "水壶:shuǐhú", "记得:jìde", "带:dài"),
+        correctAnswer = "出门,水壶",
+        audioToSpeak = "出门郊游记得带水壶。"
+    ),
+    Exercise(
+        id = "u48_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些茶叶来自福建山区",
+        targetPinyin = "Zhèxiē cháyè láizì Fújiàn shānqū",
+        targetTranslation = "Daun teh ini berasal dari pegunungan Fujian.",
+        sentenceWithBlank = "____ 茶叶 来自 福建 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "山区:shānqū", "来自:láizì", "茶叶:cháyè"),
+        correctAnswer = "这些,山区",
+        audioToSpeak = "这些茶叶来自福建山区。"
+    ),
+    Exercise(
         id = "u48_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

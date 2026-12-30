@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u207_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水烧开以后会变成气体蒸发",
+        targetPinyin = "Shuǐ shāokāi yǐhòu huì biànchéng qìtǐ zhēngfā",
+        targetTranslation = "Air setelah mendidih akan berubah menjadi gas dan menguap.",
+        dialogueSpeakerText = "这款便携音箱体积小巧方便携带",
+        dialogueSpeakerPinyin = "Zhèkuǎn biànxié yīnxiāng tǐjī xiǎoqiǎo fāngbiàn xiédài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("会:huì", "变成:biànchéng", "以后:yǐhòu", "气体:qìtǐ", "烧开:shāokāi", "水:Shuǐ", "蒸发:zhēngfā"),
+        correctAnswer = "水,烧开,以后,会,变成,气体,蒸发",
+        audioToSpeak = "水烧开以后会变成气体蒸发"
+    ),
+    Exercise(
+        id = "u207_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款便携音箱体积小巧方便携带",
+        targetPinyin = "Zhèkuǎn biànxié yīnxiāng tǐjī xiǎoqiǎo fāngbiàn xiédài",
+        targetTranslation = "Speaker portabel ini volumenya kecil dan praktis dibawa.",
+        dialogueSpeakerText = "水烧开以后会变成气体蒸发",
+        dialogueSpeakerPinyin = "Shuǐ shāokāi yǐhòu huì biànchéng qìtǐ zhēngfā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("方便:fāngbiàn", "携带:xiédài", "便携:biànxié", "体积:tǐjī", "这款:Zhèkuǎn", "音箱:yīnxiāng", "小巧:xiǎoqiǎo"),
+        correctAnswer = "这款,便携,音箱,体积,小巧,方便,携带",
+        audioToSpeak = "这款便携音箱体积小巧方便携带"
+    ),
+    Exercise(
+        id = "u207_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水烧开以后会变成气体蒸发",
+        targetPinyin = "Shuǐ shāokāi yǐhòu huì biànchéng qìtǐ zhēngfā",
+        targetTranslation = "Air setelah mendidih akan berubah menjadi gas dan menguap.",
+        sentenceWithBlank = "____ 烧开 以后 会 变成 气体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "蒸发:zhēngfā", "会:huì", "变成:biànchéng"),
+        correctAnswer = "水,蒸发",
+        audioToSpeak = "水烧开以后会变成气体蒸发"
+    ),
+    Exercise(
+        id = "u207_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款便携音箱体积小巧方便携带",
+        targetPinyin = "Zhèkuǎn biànxié yīnxiāng tǐjī xiǎoqiǎo fāngbiàn xiédài",
+        targetTranslation = "Speaker portabel ini volumenya kecil dan praktis dibawa.",
+        sentenceWithBlank = "____ 便携 音箱 体积 小巧 方便 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "携带:xiédài", "方便:fāngbiàn", "便携:biànxié"),
+        correctAnswer = "这款,携带",
+        audioToSpeak = "这款便携音箱体积小巧方便携带"
+    ),
+    Exercise(
         id = "u207_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

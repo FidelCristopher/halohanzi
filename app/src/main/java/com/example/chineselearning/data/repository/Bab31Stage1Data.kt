@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u31_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我爱人",
+        targetPinyin = "Tā shì wǒ àiren",
+        targetTranslation = "Dia adalah pasangan hidup saya.",
+        dialogueSpeakerText = "他们去年结婚了",
+        dialogueSpeakerPinyin = "Tāmen qùnián jiéhūn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "爱人:àiren", "是:shì", "他:Tā"),
+        correctAnswer = "他,是,我,爱人",
+        audioToSpeak = "他是我爱人。"
+    ),
+    Exercise(
+        id = "u31_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们去年结婚了",
+        targetPinyin = "Tāmen qùnián jiéhūn le",
+        targetTranslation = "Mereka menikah tahun lalu.",
+        dialogueSpeakerText = "他是我爱人",
+        dialogueSpeakerPinyin = "Tā shì wǒ àiren",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去年:qùnián", "了:le", "他们:Tāmen", "结婚:jiéhūn"),
+        correctAnswer = "他们,去年,结婚,了",
+        audioToSpeak = "他们去年结婚了。"
+    ),
+    Exercise(
+        id = "u31_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我爱人",
+        targetPinyin = "Tā shì wǒ àiren",
+        targetTranslation = "Dia adalah pasangan hidup saya.",
+        sentenceWithBlank = "____ 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "爱人:àiren", "我:wǒ", "是:shì"),
+        correctAnswer = "他,爱人",
+        audioToSpeak = "他是我爱人。"
+    ),
+    Exercise(
+        id = "u31_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们去年结婚了",
+        targetPinyin = "Tāmen qùnián jiéhūn le",
+        targetTranslation = "Mereka menikah tahun lalu.",
+        sentenceWithBlank = "____ 去年 结婚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "了:le", "去年:qùnián", "结婚:jiéhūn"),
+        correctAnswer = "他们,了",
+        audioToSpeak = "他们去年结婚了。"
+    ),
+    Exercise(
         id = "u31_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

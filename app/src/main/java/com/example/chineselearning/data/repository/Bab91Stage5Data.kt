@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab91Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u91_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去公园游玩。",
+        targetPinyin = "Wǒmen qù gōngyuán yóuwán.",
+        targetTranslation = "Kami pergi berekreasi ke taman.",
+        dialogueSpeakerText = "晚上有很多星星。",
+        dialogueSpeakerPinyin = "Wǎnshang yǒu hěnduō xīngxing.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "游玩。:yóuwán.", "我们:Wǒmen", "公园:gōngyuán"),
+        correctAnswer = "我们,去,公园,游玩。",
+        audioToSpeak = "我们去公园游玩。"
+    ),
+    Exercise(
+        id = "u91_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚上有很多星星。",
+        targetPinyin = "Wǎnshang yǒu hěnduō xīngxing.",
+        targetTranslation = "Di malam hari ada banyak bintang.",
+        dialogueSpeakerText = "我们去公园游玩。",
+        dialogueSpeakerPinyin = "Wǒmen qù gōngyuán yóuwán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "晚上:Wǎnshang", "很多:hěnduō", "星星。:xīngxing."),
+        correctAnswer = "晚上,有,很多,星星。",
+        audioToSpeak = "晚上有很多星星。"
+    ),
+    Exercise(
+        id = "u91_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去公园游玩。",
+        targetPinyin = "Wǒmen qù gōngyuán yóuwán.",
+        targetTranslation = "Kami pergi berekreasi ke taman.",
+        sentenceWithBlank = "____ 去 公园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "游玩。:yóuwán.", "去:qù", "公园:gōngyuán"),
+        correctAnswer = "我们,游玩。",
+        audioToSpeak = "我们去公园游玩。"
+    ),
+    Exercise(
+        id = "u91_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚上有很多星星。",
+        targetPinyin = "Wǎnshang yǒu hěnduō xīngxing.",
+        targetTranslation = "Di malam hari ada banyak bintang.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚上:Wǎnshang", "星星。:xīngxing.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "晚上,星星。",
+        audioToSpeak = "晚上有很多星星。"
+    ),
+    Exercise(
         id = "u91_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u228_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电梯出现了一点小故障工人正在维修",
+        targetPinyin = "Diàntī chūxiàn le yìdiǎn xiǎo gùzhàng gōngrén zhèngzài wéixiū",
+        targetTranslation = "Lift mengalami sedikit gangguan kecil, teknisi sedang memperbaiki.",
+        dialogueSpeakerText = "新版本已经修复了之前的闪退问题",
+        dialogueSpeakerPinyin = "Xīn bǎnběn yǐjīng xiūfù le zhīqián de shǎntuì wèntí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "一点:yìdiǎn", "电梯:Diàntī", "了:le", "小:xiǎo", "工人:gōngrén", "维修:wéixiū", "故障:gùzhàng", "出现:chūxiàn"),
+        correctAnswer = "电梯,出现,了,一点,小,故障,工人,正在,维修",
+        audioToSpeak = "电梯出现了一点小故障工人正在维修"
+    ),
+    Exercise(
+        id = "u228_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新版本已经修复了之前的闪退问题",
+        targetPinyin = "Xīn bǎnběn yǐjīng xiūfù le zhīqián de shǎntuì wèntí",
+        targetTranslation = "Versi baru sudah memperbaiki masalah aplikasi keluar sendiri.",
+        dialogueSpeakerText = "电梯出现了一点小故障工人正在维修",
+        dialogueSpeakerPinyin = "Diàntī chūxiàn le yìdiǎn xiǎo gùzhàng gōngrén zhèngzài wéixiū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("修复:xiūfù", "已经:yǐjīng", "的:de", "问题:wèntí", "闪退:shǎntuì", "之前:zhīqián", "版本:bǎnběn", "新:Xīn", "了:le"),
+        correctAnswer = "新,版本,已经,修复,了,之前,的,闪退,问题",
+        audioToSpeak = "新版本已经修复了之前的闪退问题"
+    ),
+    Exercise(
+        id = "u228_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电梯出现了一点小故障工人正在维修",
+        targetPinyin = "Diàntī chūxiàn le yìdiǎn xiǎo gùzhàng gōngrén zhèngzài wéixiū",
+        targetTranslation = "Lift mengalami sedikit gangguan kecil, teknisi sedang memperbaiki.",
+        sentenceWithBlank = "____ 出现 了 一点 小 故障 工人 正在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电梯:Diàntī", "维修:wéixiū", "正在:zhèngzài", "一点:yìdiǎn"),
+        correctAnswer = "电梯,维修",
+        audioToSpeak = "电梯出现了一点小故障工人正在维修"
+    ),
+    Exercise(
+        id = "u228_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新版本已经修复了之前的闪退问题",
+        targetPinyin = "Xīn bǎnběn yǐjīng xiūfù le zhīqián de shǎntuì wèntí",
+        targetTranslation = "Versi baru sudah memperbaiki masalah aplikasi keluar sendiri.",
+        sentenceWithBlank = "____ 版本 已经 修复 了 之前 的 闪退 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "问题:wèntí", "修复:xiūfù", "已经:yǐjīng"),
+        correctAnswer = "新,问题",
+        audioToSpeak = "新版本已经修复了之前的闪退问题"
+    ),
+    Exercise(
         id = "u228_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

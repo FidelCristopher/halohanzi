@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u148_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事很有意义。",
+        targetPinyin = "Zhèjiànshì hěn yǒu yìyì.",
+        targetTranslation = "Hal ini sangat bermakna.",
+        dialogueSpeakerText = "我最喜欢语文课。",
+        dialogueSpeakerPinyin = "Wǒ zuì xǐhuan yǔwén kè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("意义。:yìyì.", "很:hěn", "这件事:Zhèjiànshì", "有:yǒu"),
+        correctAnswer = "这件事,很,有,意义。",
+        audioToSpeak = "这件事很有意义。"
+    ),
+    Exercise(
+        id = "u148_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我最喜欢语文课。",
+        targetPinyin = "Wǒ zuì xǐhuan yǔwén kè.",
+        targetTranslation = "Saya paling suka pelajaran bahasa dan sastra.",
+        dialogueSpeakerText = "这件事很有意义。",
+        dialogueSpeakerPinyin = "Zhèjiànshì hěn yǒu yìyì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "我:Wǒ", "课。:kè.", "语文:yǔwén", "最:zuì"),
+        correctAnswer = "我,最,喜欢,语文,课。",
+        audioToSpeak = "我最喜欢语文课。"
+    ),
+    Exercise(
+        id = "u148_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事很有意义。",
+        targetPinyin = "Zhèjiànshì hěn yǒu yìyì.",
+        targetTranslation = "Hal ini sangat bermakna.",
+        sentenceWithBlank = "____ 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件事:Zhèjiànshì", "意义。:yìyì.", "很:hěn", "有:yǒu"),
+        correctAnswer = "这件事,意义。",
+        audioToSpeak = "这件事很有意义。"
+    ),
+    Exercise(
+        id = "u148_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我最喜欢语文课。",
+        targetPinyin = "Wǒ zuì xǐhuan yǔwén kè.",
+        targetTranslation = "Saya paling suka pelajaran bahasa dan sastra.",
+        sentenceWithBlank = "____ 最 喜欢 语文 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "课。:kè.", "喜欢:xǐhuan", "语文:yǔwén"),
+        correctAnswer = "我,课。",
+        audioToSpeak = "我最喜欢语文课。"
+    ),
+    Exercise(
         id = "u148_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

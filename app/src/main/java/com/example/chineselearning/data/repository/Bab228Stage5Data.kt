@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u228_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "暑假期间她在咖啡店做兼职锻炼自己",
+        targetPinyin = "Shǔjià qījiān tā zài kāfēidiàn zuò jiānzhí duànliàn zìjǐ",
+        targetTranslation = "Selama liburan musim panas dia kerja paruh waktu di kafe melatih diri.",
+        dialogueSpeakerText = "为了校庆晚会大家每天晚上都在认真排练",
+        dialogueSpeakerPinyin = "Wèile xiàoqìng wǎnhuì dàjiā měitiān wǎnshang dōu zài rènzhēn páiliàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("咖啡店:kāfēidiàn", "兼职:jiānzhí", "期间:qījiān", "做:zuò", "在:zài", "她:tā", "自己:zìjǐ", "暑假:Shǔjià", "锻炼:duànliàn"),
+        correctAnswer = "暑假,期间,她,在,咖啡店,做,兼职,锻炼,自己",
+        audioToSpeak = "暑假期间她在咖啡店做兼职锻炼自己"
+    ),
+    Exercise(
+        id = "u228_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "为了校庆晚会大家每天晚上都在认真排练",
+        targetPinyin = "Wèile xiàoqìng wǎnhuì dàjiā měitiān wǎnshang dōu zài rènzhēn páiliàn",
+        targetTranslation = "Demi malam perayaan kampus semua rajin latihan setiap malam.",
+        dialogueSpeakerText = "暑假期间她在咖啡店做兼职锻炼自己",
+        dialogueSpeakerPinyin = "Shǔjià qījiān tā zài kāfēidiàn zuò jiānzhí duànliàn zìjǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "为了:Wèile", "校庆:xiàoqìng", "大家:dàjiā", "每天:měitiān", "排练:páiliàn", "认真:rènzhēn", "晚会:wǎnhuì", "晚上:wǎnshang", "在:zài"),
+        correctAnswer = "为了,校庆,晚会,大家,每天,晚上,都,在,认真,排练",
+        audioToSpeak = "为了校庆晚会大家每天晚上都在认真排练"
+    ),
+    Exercise(
+        id = "u228_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "暑假期间她在咖啡店做兼职锻炼自己",
+        targetPinyin = "Shǔjià qījiān tā zài kāfēidiàn zuò jiānzhí duànliàn zìjǐ",
+        targetTranslation = "Selama liburan musim panas dia kerja paruh waktu di kafe melatih diri.",
+        sentenceWithBlank = "____ 期间 她 在 咖啡店 做 兼职 锻炼 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("暑假:Shǔjià", "自己:zìjǐ", "咖啡店:kāfēidiàn", "兼职:jiānzhí"),
+        correctAnswer = "暑假,自己",
+        audioToSpeak = "暑假期间她在咖啡店做兼职锻炼自己"
+    ),
+    Exercise(
+        id = "u228_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "为了校庆晚会大家每天晚上都在认真排练",
+        targetPinyin = "Wèile xiàoqìng wǎnhuì dàjiā měitiān wǎnshang dōu zài rènzhēn páiliàn",
+        targetTranslation = "Demi malam perayaan kampus semua rajin latihan setiap malam.",
+        sentenceWithBlank = "____ 校庆 晚会 大家 每天 晚上 都 在 认真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("为了:Wèile", "排练:páiliàn", "都:dōu", "校庆:xiàoqìng"),
+        correctAnswer = "为了,排练",
+        audioToSpeak = "为了校庆晚会大家每天晚上都在认真排练"
+    ),
+    Exercise(
         id = "u228_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

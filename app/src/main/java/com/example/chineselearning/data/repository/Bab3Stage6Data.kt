@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u3_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你家有几口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        targetTranslation = "Di keluargamu ada berapa orang?",
+        dialogueSpeakerText = "这个多少钱",
+        dialogueSpeakerPinyin = "Zhè gè duōshao qián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("几:jǐ", "你:Nǐ", "家:jiā", "口人:kǒurén", "有:yǒu"),
+        correctAnswer = "你,家,有,几,口人",
+        audioToSpeak = "你家有几口人。"
+    ),
+    Exercise(
+        id = "u3_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个多少钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
+        dialogueSpeakerText = "你家有几口人",
+        dialogueSpeakerPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("个:gè", "多少:duōshao", "钱:qián", "这:Zhè"),
+        correctAnswer = "这,个,多少,钱",
+        audioToSpeak = "这个多少钱。"
+    ),
+    Exercise(
+        id = "u3_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你家有几口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        targetTranslation = "Di keluargamu ada berapa orang?",
+        sentenceWithBlank = "____ 家 有 几 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "口人:kǒurén", "几:jǐ", "家:jiā"),
+        correctAnswer = "你,口人",
+        audioToSpeak = "你家有几口人。"
+    ),
+    Exercise(
+        id = "u3_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个多少钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
+        sentenceWithBlank = "____ 个 多少 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "钱:qián", "个:gè", "多少:duōshao"),
+        correctAnswer = "这,钱",
+        audioToSpeak = "这个多少钱。"
+    ),
+    Exercise(
         id = "u3_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

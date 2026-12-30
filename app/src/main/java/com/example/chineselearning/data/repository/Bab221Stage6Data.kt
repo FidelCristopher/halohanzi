@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u221_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过再三考虑他决定接受这份新工作",
+        targetPinyin = "Jīngguò zàisān kǎolǜ tā juédìng jiēshòu zhè fèn xīn gōngzuò",
+        targetTranslation = "Setelah mempertimbangkan berkali-kali dia memutuskan menerima kerja baru ini.",
+        dialogueSpeakerText = "堵车耽误了我们半个小时的时间",
+        dialogueSpeakerPinyin = "Dǔchē dānwu le wǒmen bàn gè xiǎoshí de shíjiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作:gōngzuò", "新:xīn", "经过:Jīngguò", "决定:juédìng", "这:zhè", "再三:zàisān", "考虑:kǎolǜ", "他:tā", "接受:jiēshòu", "份:fèn"),
+        correctAnswer = "经过,再三,考虑,他,决定,接受,这,份,新,工作",
+        audioToSpeak = "经过再三考虑他决定接受这份新工作"
+    ),
+    Exercise(
+        id = "u221_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "堵车耽误了我们半个小时的时间",
+        targetPinyin = "Dǔchē dānwu le wǒmen bàn gè xiǎoshí de shíjiān",
+        targetTranslation = "Kemacetan menghambat waktu kami selama setengah jam.",
+        dialogueSpeakerText = "经过再三考虑他决定接受这份新工作",
+        dialogueSpeakerPinyin = "Jīngguò zàisān kǎolǜ tā juédìng jiēshòu zhè fèn xīn gōngzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("耽误:dānwu", "了:le", "的:de", "半:bàn", "时间:shíjiān", "个:gè", "我们:wǒmen", "堵车:Dǔchē", "小时:xiǎoshí"),
+        correctAnswer = "堵车,耽误,了,我们,半,个,小时,的,时间",
+        audioToSpeak = "堵车耽误了我们半个小时的时间"
+    ),
+    Exercise(
+        id = "u221_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过再三考虑他决定接受这份新工作",
+        targetPinyin = "Jīngguò zàisān kǎolǜ tā juédìng jiēshòu zhè fèn xīn gōngzuò",
+        targetTranslation = "Setelah mempertimbangkan berkali-kali dia memutuskan menerima kerja baru ini.",
+        sentenceWithBlank = "____ 再三 考虑 他 决定 接受 这 份 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "工作:gōngzuò", "新:xīn", "决定:juédìng"),
+        correctAnswer = "经过,工作",
+        audioToSpeak = "经过再三考虑他决定接受这份新工作"
+    ),
+    Exercise(
+        id = "u221_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "堵车耽误了我们半个小时的时间",
+        targetPinyin = "Dǔchē dānwu le wǒmen bàn gè xiǎoshí de shíjiān",
+        targetTranslation = "Kemacetan menghambat waktu kami selama setengah jam.",
+        sentenceWithBlank = "____ 耽误 了 我们 半 个 小时 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("堵车:Dǔchē", "时间:shíjiān", "耽误:dānwu", "了:le"),
+        correctAnswer = "堵车,时间",
+        audioToSpeak = "堵车耽误了我们半个小时的时间"
+    ),
+    Exercise(
         id = "u221_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

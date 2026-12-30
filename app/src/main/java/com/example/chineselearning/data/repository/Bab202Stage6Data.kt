@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u202_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这顿午餐虽然简单但非常可口",
+        targetPinyin = "Zhè dùn wǔcān suīrán jiǎndān dàn fēicháng kěkǒu",
+        targetTranslation = "Makan siang ini meski sederhana tetapi sangat lezat.",
+        dialogueSpeakerText = "早晚刷牙能保持口腔健康",
+        dialogueSpeakerPinyin = "Zǎowǎn shuāyá néng bǎochí kǒuqiāng jiànkāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("午餐:wǔcān", "顿:dùn", "虽然:suīrán", "但:dàn", "可口:kěkǒu", "这:Zhè", "非常:fēicháng", "简单:jiǎndān"),
+        correctAnswer = "这,顿,午餐,虽然,简单,但,非常,可口",
+        audioToSpeak = "这顿午餐虽然简单但非常可口"
+    ),
+    Exercise(
+        id = "u202_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早晚刷牙能保持口腔健康",
+        targetPinyin = "Zǎowǎn shuāyá néng bǎochí kǒuqiāng jiànkāng",
+        targetTranslation = "Sikat gigi pagi malam bisa menjaga kesehatan rongga mulut.",
+        dialogueSpeakerText = "这顿午餐虽然简单但非常可口",
+        dialogueSpeakerPinyin = "Zhè dùn wǔcān suīrán jiǎndān dàn fēicháng kěkǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("刷牙:shuāyá", "能:néng", "保持:bǎochí", "口腔:kǒuqiāng", "早晚:Zǎowǎn", "健康:jiànkāng"),
+        correctAnswer = "早晚,刷牙,能,保持,口腔,健康",
+        audioToSpeak = "早晚刷牙能保持口腔健康"
+    ),
+    Exercise(
+        id = "u202_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这顿午餐虽然简单但非常可口",
+        targetPinyin = "Zhè dùn wǔcān suīrán jiǎndān dàn fēicháng kěkǒu",
+        targetTranslation = "Makan siang ini meski sederhana tetapi sangat lezat.",
+        sentenceWithBlank = "____ 顿 午餐 虽然 简单 但 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "可口:kěkǒu", "午餐:wǔcān", "顿:dùn"),
+        correctAnswer = "这,可口",
+        audioToSpeak = "这顿午餐虽然简单但非常可口"
+    ),
+    Exercise(
+        id = "u202_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早晚刷牙能保持口腔健康",
+        targetPinyin = "Zǎowǎn shuāyá néng bǎochí kǒuqiāng jiànkāng",
+        targetTranslation = "Sikat gigi pagi malam bisa menjaga kesehatan rongga mulut.",
+        sentenceWithBlank = "____ 刷牙 能 保持 口腔 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早晚:Zǎowǎn", "健康:jiànkāng", "刷牙:shuāyá", "能:néng"),
+        correctAnswer = "早晚,健康",
+        audioToSpeak = "早晚刷牙能保持口腔健康"
+    ),
+    Exercise(
         id = "u202_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

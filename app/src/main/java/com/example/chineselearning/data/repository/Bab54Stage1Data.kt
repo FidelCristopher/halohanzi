@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u54_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开车必须系好安全带",
+        targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
+        targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+        dialogueSpeakerText = "时间不早了我们该走了",
+        dialogueSpeakerPinyin = "Shíjiān bùzǎole wǒmen gāizǒu le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开车:Kāichē", "必须:bìxū", "安全带:ānquándài", "好:hǎo", "系:jì"),
+        correctAnswer = "开车,必须,系,好,安全带",
+        audioToSpeak = "开车必须系好安全带。"
+    ),
+    Exercise(
+        id = "u54_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间不早了我们该走了",
+        targetPinyin = "Shíjiān bùzǎole wǒmen gāizǒu le",
+        targetTranslation = "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
+        dialogueSpeakerText = "开车必须系好安全带",
+        dialogueSpeakerPinyin = "Kāichē bìxū jì hǎo ānquándài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("该走:gāizǒu", "时间:Shíjiān", "了:le", "我们:wǒmen", "不早了:bùzǎole"),
+        correctAnswer = "时间,不早了,我们,该走,了",
+        audioToSpeak = "时间不早了我们该走了。"
+    ),
+    Exercise(
+        id = "u54_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开车必须系好安全带",
+        targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
+        targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
+        sentenceWithBlank = "____ 必须 系 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开车:Kāichē", "安全带:ānquándài", "必须:bìxū", "好:hǎo"),
+        correctAnswer = "开车,安全带",
+        audioToSpeak = "开车必须系好安全带。"
+    ),
+    Exercise(
+        id = "u54_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间不早了我们该走了",
+        targetPinyin = "Shíjiān bùzǎole wǒmen gāizǒu le",
+        targetTranslation = "Waktu sudah tidak pagi lagi, kita seharusnya berangkat.",
+        sentenceWithBlank = "____ 不早了 我们 该走 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了:le", "该走:gāizǒu", "我们:wǒmen"),
+        correctAnswer = "时间,了",
+        audioToSpeak = "时间不早了我们该走了。"
+    ),
+    Exercise(
         id = "u54_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

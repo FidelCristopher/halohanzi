@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u146_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他在中文系。",
+        targetPinyin = "Tā zài Zhōngwén xì.",
+        targetTranslation = "Dia di jurusan Bahasa Mandarin.",
+        dialogueSpeakerText = "新学年开始了。",
+        dialogueSpeakerPinyin = "Xīn xuénián kāishǐ le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "中文:Zhōngwén", "系。:xì.", "他:Tā"),
+        correctAnswer = "他,在,中文,系。",
+        audioToSpeak = "他在中文系。"
+    ),
+    Exercise(
+        id = "u146_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新学年开始了。",
+        targetPinyin = "Xīn xuénián kāishǐ le.",
+        targetTranslation = "Tahun akademik baru sudah dimulai.",
+        dialogueSpeakerText = "他在中文系。",
+        dialogueSpeakerPinyin = "Tā zài Zhōngwén xì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开始:kāishǐ", "新:Xīn", "了。:le.", "学年:xuénián"),
+        correctAnswer = "新,学年,开始,了。",
+        audioToSpeak = "新学年开始了。"
+    ),
+    Exercise(
+        id = "u146_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他在中文系。",
+        targetPinyin = "Tā zài Zhōngwén xì.",
+        targetTranslation = "Dia di jurusan Bahasa Mandarin.",
+        sentenceWithBlank = "____ 在 中文 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "系。:xì.", "在:zài", "中文:Zhōngwén"),
+        correctAnswer = "他,系。",
+        audioToSpeak = "他在中文系。"
+    ),
+    Exercise(
+        id = "u146_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新学年开始了。",
+        targetPinyin = "Xīn xuénián kāishǐ le.",
+        targetTranslation = "Tahun akademik baru sudah dimulai.",
+        sentenceWithBlank = "____ 学年 开始 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "了。:le.", "开始:kāishǐ", "学年:xuénián"),
+        correctAnswer = "新,了。",
+        audioToSpeak = "新学年开始了。"
+    ),
+    Exercise(
         id = "u146_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

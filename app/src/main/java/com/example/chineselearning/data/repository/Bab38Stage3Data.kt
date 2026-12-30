@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u38_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去机场接朋友",
+        targetPinyin = "Wǒ qù jīchǎng jiē péngyou",
+        targetTranslation = "Saya pergi ke bandara menjemput teman.",
+        dialogueSpeakerText = "飞机准时起飞了",
+        dialogueSpeakerPinyin = "Fēijī zhǔnshí qǐfēi le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "朋友:péngyou", "我:Wǒ", "机场:jīchǎng", "接:jiē"),
+        correctAnswer = "我,去,机场,接,朋友",
+        audioToSpeak = "我去机场接朋友。"
+    ),
+    Exercise(
+        id = "u38_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机准时起飞了",
+        targetPinyin = "Fēijī zhǔnshí qǐfēi le",
+        targetTranslation = "Pesawat lepas landas tepat waktu.",
+        dialogueSpeakerText = "我去机场接朋友",
+        dialogueSpeakerPinyin = "Wǒ qù jīchǎng jiē péngyou",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("飞机:Fēijī", "了:le", "起飞:qǐfēi", "准时:zhǔnshí"),
+        correctAnswer = "飞机,准时,起飞,了",
+        audioToSpeak = "飞机准时起飞了。"
+    ),
+    Exercise(
+        id = "u38_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去机场接朋友",
+        targetPinyin = "Wǒ qù jīchǎng jiē péngyou",
+        targetTranslation = "Saya pergi ke bandara menjemput teman.",
+        sentenceWithBlank = "____ 去 机场 接 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "朋友:péngyou", "去:qù", "机场:jīchǎng"),
+        correctAnswer = "我,朋友",
+        audioToSpeak = "我去机场接朋友。"
+    ),
+    Exercise(
+        id = "u38_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机准时起飞了",
+        targetPinyin = "Fēijī zhǔnshí qǐfēi le",
+        targetTranslation = "Pesawat lepas landas tepat waktu.",
+        sentenceWithBlank = "____ 准时 起飞 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "了:le", "起飞:qǐfēi", "准时:zhǔnshí"),
+        correctAnswer = "飞机,了",
+        audioToSpeak = "飞机准时起飞了。"
+    ),
+    Exercise(
         id = "u38_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

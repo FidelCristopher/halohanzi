@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u29_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "因为下雨所以没去",
+        targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
+        targetTranslation = "Karena hujan jadi tidak jadi pergi.",
+        dialogueSpeakerText = "所以我们要早点出发",
+        dialogueSpeakerPinyin = "Suǒyǐ wǒmen yào zǎodiǎn chūfā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下雨:xiàyǔ", "因为:Yīnwèi", "没:méi", "去:qù", "所以:suǒyǐ"),
+        correctAnswer = "因为,下雨,所以,没,去",
+        audioToSpeak = "因为下雨所以没去。"
+    ),
+    Exercise(
+        id = "u29_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "所以我们要早点出发",
+        targetPinyin = "Suǒyǐ wǒmen yào zǎodiǎn chūfā",
+        targetTranslation = "Jadi kita harus berangkat lebih awal.",
+        dialogueSpeakerText = "因为下雨所以没去",
+        dialogueSpeakerPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "出发:chūfā", "要:yào", "所以:Suǒyǐ", "早点:zǎodiǎn"),
+        correctAnswer = "所以,我们,要,早点,出发",
+        audioToSpeak = "所以我们要早点出发。"
+    ),
+    Exercise(
+        id = "u29_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "因为下雨所以没去",
+        targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
+        targetTranslation = "Karena hujan jadi tidak jadi pergi.",
+        sentenceWithBlank = "____ 下雨 所以 没 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("因为:Yīnwèi", "去:qù", "下雨:xiàyǔ", "没:méi"),
+        correctAnswer = "因为,去",
+        audioToSpeak = "因为下雨所以没去。"
+    ),
+    Exercise(
+        id = "u29_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "所以我们要早点出发",
+        targetPinyin = "Suǒyǐ wǒmen yào zǎodiǎn chūfā",
+        targetTranslation = "Jadi kita harus berangkat lebih awal.",
+        sentenceWithBlank = "____ 我们 要 早点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("所以:Suǒyǐ", "出发:chūfā", "我们:wǒmen", "要:yào"),
+        correctAnswer = "所以,出发",
+        audioToSpeak = "所以我们要早点出发。"
+    ),
+    Exercise(
         id = "u29_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

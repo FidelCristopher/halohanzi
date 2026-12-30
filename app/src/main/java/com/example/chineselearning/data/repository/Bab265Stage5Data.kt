@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u265_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天去野外露营呼吸新鲜空气真惬意",
+        targetPinyin = "Chūntiānqù yěwài lùyíng hūxī xīnxiān kōngqì zhēn qièyì",
+        targetTranslation = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat.",
+        dialogueSpeakerText = "山坡上开满了各种五颜六色的野花",
+        dialogueSpeakerPinyin = "Shānpō shàng kāimǎnle gèzhǒng wǔyánliùsède yě huā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新鲜:xīnxiān", "空气:kōngqì", "露营:lùyíng", "呼吸:hūxī", "野外:yěwài", "春天去:Chūntiānqù", "惬意:qièyì", "真:zhēn"),
+        correctAnswer = "春天去,野外,露营,呼吸,新鲜,空气,真,惬意",
+        audioToSpeak = "春天去野外露营呼吸新鲜空气真惬意。"
+    ),
+    Exercise(
+        id = "u265_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山坡上开满了各种五颜六色的野花",
+        targetPinyin = "Shānpō shàng kāimǎnle gèzhǒng wǔyánliùsède yě huā",
+        targetTranslation = "Di lereng bukit bermekaran berbagai bunga liar warna-warni.",
+        dialogueSpeakerText = "春天去野外露营呼吸新鲜空气真惬意",
+        dialogueSpeakerPinyin = "Chūntiānqù yěwài lùyíng hūxī xīnxiān kōngqì zhēn qièyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("山坡:Shānpō", "开满了:kāimǎnle", "野:yě", "各种:gèzhǒng", "五颜六色的:wǔyánliùsède", "花:huā", "上:shàng"),
+        correctAnswer = "山坡,上,开满了,各种,五颜六色的,野,花",
+        audioToSpeak = "山坡上开满了各种五颜六色的野花。"
+    ),
+    Exercise(
+        id = "u265_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天去野外露营呼吸新鲜空气真惬意",
+        targetPinyin = "Chūntiānqù yěwài lùyíng hūxī xīnxiān kōngqì zhēn qièyì",
+        targetTranslation = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat.",
+        sentenceWithBlank = "____ 野外 露营 呼吸 新鲜 空气 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天去:Chūntiānqù", "惬意:qièyì", "新鲜:xīnxiān", "空气:kōngqì"),
+        correctAnswer = "春天去,惬意",
+        audioToSpeak = "春天去野外露营呼吸新鲜空气真惬意。"
+    ),
+    Exercise(
+        id = "u265_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山坡上开满了各种五颜六色的野花",
+        targetPinyin = "Shānpō shàng kāimǎnle gèzhǒng wǔyánliùsède yě huā",
+        targetTranslation = "Di lereng bukit bermekaran berbagai bunga liar warna-warni.",
+        sentenceWithBlank = "____ 上 开满了 各种 五颜六色的 野 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山坡:Shānpō", "花:huā", "开满了:kāimǎnle", "野:yě"),
+        correctAnswer = "山坡,花",
+        audioToSpeak = "山坡上开满了各种五颜六色的野花。"
+    ),
+    Exercise(
         id = "u265_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

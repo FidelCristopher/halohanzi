@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u67_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请大家排队。",
+        targetPinyin = "Qǐng dàjiā páiduì.",
+        targetTranslation = "Mohon semuanya mengantre.",
+        dialogueSpeakerText = "我晚上有约会。",
+        dialogueSpeakerPinyin = "Wǒ wǎnshang yǒu yuēhuì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家:dàjiā", "请:Qǐng", "排队。:páiduì."),
+        correctAnswer = "请,大家,排队。",
+        audioToSpeak = "请大家排队。"
+    ),
+    Exercise(
+        id = "u67_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我晚上有约会。",
+        targetPinyin = "Wǒ wǎnshang yǒu yuēhuì.",
+        targetTranslation = "Saya ada janji temu malam ini.",
+        dialogueSpeakerText = "请大家排队。",
+        dialogueSpeakerPinyin = "Qǐng dàjiā páiduì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("晚上:wǎnshang", "有:yǒu", "我:Wǒ", "约会。:yuēhuì."),
+        correctAnswer = "我,晚上,有,约会。",
+        audioToSpeak = "我晚上有约会。"
+    ),
+    Exercise(
+        id = "u67_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请大家排队。",
+        targetPinyin = "Qǐng dàjiā páiduì.",
+        targetTranslation = "Mohon semuanya mengantre.",
+        sentenceWithBlank = "____ 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "排队。:páiduì.", "大家:dàjiā", "晚上:wǎnshang"),
+        correctAnswer = "请,排队。",
+        audioToSpeak = "请大家排队。"
+    ),
+    Exercise(
+        id = "u67_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我晚上有约会。",
+        targetPinyin = "Wǒ wǎnshang yǒu yuēhuì.",
+        targetTranslation = "Saya ada janji temu malam ini.",
+        sentenceWithBlank = "____ 晚上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "约会。:yuēhuì.", "晚上:wǎnshang", "有:yǒu"),
+        correctAnswer = "我,约会。",
+        audioToSpeak = "我晚上有约会。"
+    ),
+    Exercise(
         id = "u67_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

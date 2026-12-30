@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u32_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的声音非常温柔",
+        targetPinyin = "Tāde shēngyīn fēicháng wēnróu",
+        targetTranslation = "Suaranya sangat lembut.",
+        dialogueSpeakerText = "这件颜色不难看",
+        dialogueSpeakerPinyin = "Zhè jiàn yánsè bù nánkàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她的:Tāde", "非常:fēicháng", "温柔:wēnróu", "声音:shēngyīn"),
+        correctAnswer = "她的,声音,非常,温柔",
+        audioToSpeak = "她的声音非常温柔。"
+    ),
+    Exercise(
+        id = "u32_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件颜色不难看",
+        targetPinyin = "Zhè jiàn yánsè bù nánkàn",
+        targetTranslation = "Warna baju ini tidak jelek kok.",
+        dialogueSpeakerText = "她的声音非常温柔",
+        dialogueSpeakerPinyin = "Tāde shēngyīn fēicháng wēnróu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("件:jiàn", "颜色:yánsè", "不:bù", "这:Zhè", "难看:nánkàn"),
+        correctAnswer = "这,件,颜色,不,难看",
+        audioToSpeak = "这件颜色不难看。"
+    ),
+    Exercise(
+        id = "u32_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的声音非常温柔",
+        targetPinyin = "Tāde shēngyīn fēicháng wēnróu",
+        targetTranslation = "Suaranya sangat lembut.",
+        sentenceWithBlank = "____ 声音 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她的:Tāde", "温柔:wēnróu", "非常:fēicháng", "声音:shēngyīn"),
+        correctAnswer = "她的,温柔",
+        audioToSpeak = "她的声音非常温柔。"
+    ),
+    Exercise(
+        id = "u32_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件颜色不难看",
+        targetPinyin = "Zhè jiàn yánsè bù nánkàn",
+        targetTranslation = "Warna baju ini tidak jelek kok.",
+        sentenceWithBlank = "____ 件 颜色 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "难看:nánkàn", "件:jiàn", "颜色:yánsè"),
+        correctAnswer = "这,难看",
+        audioToSpeak = "这件颜色不难看。"
+    ),
+    Exercise(
         id = "u32_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

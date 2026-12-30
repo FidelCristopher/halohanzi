@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u139_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要避免错误。",
+        targetPinyin = "Wǒmen yào bìmiǎn cuòwù.",
+        targetTranslation = "Kita harus menghindari kesalahan.",
+        dialogueSpeakerText = "愿你每天开心。",
+        dialogueSpeakerPinyin = "Yuàn nǐ měitiān kāixīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "避免:bìmiǎn", "要:yào", "错误。:cuòwù."),
+        correctAnswer = "我们,要,避免,错误。",
+        audioToSpeak = "我们要避免错误。"
+    ),
+    Exercise(
+        id = "u139_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "愿你每天开心。",
+        targetPinyin = "Yuàn nǐ měitiān kāixīn.",
+        targetTranslation = "Semoga kamu bahagia setiap hari.",
+        dialogueSpeakerText = "我们要避免错误。",
+        dialogueSpeakerPinyin = "Wǒmen yào bìmiǎn cuòwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("每天:měitiān", "开心。:kāixīn.", "你:nǐ", "愿:Yuàn"),
+        correctAnswer = "愿,你,每天,开心。",
+        audioToSpeak = "愿你每天开心。"
+    ),
+    Exercise(
+        id = "u139_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要避免错误。",
+        targetPinyin = "Wǒmen yào bìmiǎn cuòwù.",
+        targetTranslation = "Kita harus menghindari kesalahan.",
+        sentenceWithBlank = "____ 要 避免 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "错误。:cuòwù.", "避免:bìmiǎn", "要:yào"),
+        correctAnswer = "我们,错误。",
+        audioToSpeak = "我们要避免错误。"
+    ),
+    Exercise(
+        id = "u139_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "愿你每天开心。",
+        targetPinyin = "Yuàn nǐ měitiān kāixīn.",
+        targetTranslation = "Semoga kamu bahagia setiap hari.",
+        sentenceWithBlank = "____ 你 每天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("愿:Yuàn", "开心。:kāixīn.", "每天:měitiān", "你:nǐ"),
+        correctAnswer = "愿,开心。",
+        audioToSpeak = "愿你每天开心。"
+    ),
+    Exercise(
         id = "u139_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

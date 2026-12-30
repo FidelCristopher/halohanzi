@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u227_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做事情时保持专注效率会高很多",
+        targetPinyin = "Zuò shìqing shí bǎochí zhuānzhù xiàolǜ huì gāo hěnduō",
+        targetTranslation = "Menjaga fokus saat bekerja membuat efisiensi jauh lebih tinggi.",
+        dialogueSpeakerText = "教授带领我们一起研究这个环保课题",
+        dialogueSpeakerPinyin = "Jiàoshòu dàilǐng wǒmen yìqǐ yánjiū zhège huánbǎo kètí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "效率:xiàolǜ", "做:Zuò", "高:gāo", "事情:shìqing", "很多:hěnduō", "专注:zhuānzhù", "会:huì", "保持:bǎochí"),
+        correctAnswer = "做,事情,时,保持,专注,效率,会,高,很多",
+        audioToSpeak = "做事情时保持专注效率会高很多"
+    ),
+    Exercise(
+        id = "u227_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教授带领我们一起研究这个环保课题",
+        targetPinyin = "Jiàoshòu dàilǐng wǒmen yìqǐ yánjiū zhège huánbǎo kètí",
+        targetTranslation = "Profesor memimpin kami meneliti topik lingkungan ini bersama.",
+        dialogueSpeakerText = "做事情时保持专注效率会高很多",
+        dialogueSpeakerPinyin = "Zuò shìqing shí bǎochí zhuānzhù xiàolǜ huì gāo hěnduō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("带领:dàilǐng", "我们:wǒmen", "课题:kètí", "研究:yánjiū", "一起:yìqǐ", "这个:zhège", "教授:Jiàoshòu", "环保:huánbǎo"),
+        correctAnswer = "教授,带领,我们,一起,研究,这个,环保,课题",
+        audioToSpeak = "教授带领我们一起研究这个环保课题"
+    ),
+    Exercise(
+        id = "u227_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做事情时保持专注效率会高很多",
+        targetPinyin = "Zuò shìqing shí bǎochí zhuānzhù xiàolǜ huì gāo hěnduō",
+        targetTranslation = "Menjaga fokus saat bekerja membuat efisiensi jauh lebih tinggi.",
+        sentenceWithBlank = "____ 事情 时 保持 专注 效率 会 高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做:Zuò", "很多:hěnduō", "时:shí", "效率:xiàolǜ"),
+        correctAnswer = "做,很多",
+        audioToSpeak = "做事情时保持专注效率会高很多"
+    ),
+    Exercise(
+        id = "u227_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教授带领我们一起研究这个环保课题",
+        targetPinyin = "Jiàoshòu dàilǐng wǒmen yìqǐ yánjiū zhège huánbǎo kètí",
+        targetTranslation = "Profesor memimpin kami meneliti topik lingkungan ini bersama.",
+        sentenceWithBlank = "____ 带领 我们 一起 研究 这个 环保 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教授:Jiàoshòu", "课题:kètí", "带领:dàilǐng", "我们:wǒmen"),
+        correctAnswer = "教授,课题",
+        audioToSpeak = "教授带领我们一起研究这个环保课题"
+    ),
+    Exercise(
         id = "u227_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab213Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u213_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她在游泳决赛中夺得了金牌",
+        targetPinyin = "Tā zài yóuyǒng juésài zhōng duódé le jīnpái",
+        targetTranslation = "Dia meraih medali emas di final renang.",
+        dialogueSpeakerText = "虽然只拿到银牌但他已经发挥得很好了",
+        dialogueSpeakerPinyin = "Suīrán zhǐ ná dào yínpái dàn tā yǐjīng fāhuī de hěn hǎo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("夺得:duódé", "决赛:juésài", "游泳:yóuyǒng", "在:zài", "金牌:jīnpái", "了:le", "中:zhōng", "她:Tā"),
+        correctAnswer = "她,在,游泳,决赛,中,夺得,了,金牌",
+        audioToSpeak = "她在游泳决赛中夺得了金牌"
+    ),
+    Exercise(
+        id = "u213_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然只拿到银牌但他已经发挥得很好了",
+        targetPinyin = "Suīrán zhǐ ná dào yínpái dàn tā yǐjīng fāhuī de hěn hǎo le",
+        targetTranslation = "Meski hanya meraih perak dia sudah tampil sangat baik.",
+        dialogueSpeakerText = "她在游泳决赛中夺得了金牌",
+        dialogueSpeakerPinyin = "Tā zài yóuyǒng juésài zhōng duódé le jīnpái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("得:de", "到:dào", "发挥:fāhuī", "好:hǎo", "只:zhǐ", "了:le", "虽然:Suīrán", "已经:yǐjīng", "银牌:yínpái", "拿:ná", "但:dàn", "他:tā", "很:hěn"),
+        correctAnswer = "虽然,只,拿,到,银牌,但,他,已经,发挥,得,很,好,了",
+        audioToSpeak = "虽然只拿到银牌但他已经发挥得很好了"
+    ),
+    Exercise(
+        id = "u213_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她在游泳决赛中夺得了金牌",
+        targetPinyin = "Tā zài yóuyǒng juésài zhōng duódé le jīnpái",
+        targetTranslation = "Dia meraih medali emas di final renang.",
+        sentenceWithBlank = "____ 在 游泳 决赛 中 夺得 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "金牌:jīnpái", "夺得:duódé", "决赛:juésài"),
+        correctAnswer = "她,金牌",
+        audioToSpeak = "她在游泳决赛中夺得了金牌"
+    ),
+    Exercise(
+        id = "u213_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然只拿到银牌但他已经发挥得很好了",
+        targetPinyin = "Suīrán zhǐ ná dào yínpái dàn tā yǐjīng fāhuī de hěn hǎo le",
+        targetTranslation = "Meski hanya meraih perak dia sudah tampil sangat baik.",
+        sentenceWithBlank = "____ 只 拿 到 银牌 但 他 已经 发挥 得 很 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "了:le", "得:de", "到:dào"),
+        correctAnswer = "虽然,了",
+        audioToSpeak = "虽然只拿到银牌但他已经发挥得很好了"
+    ),
+    Exercise(
         id = "u213_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

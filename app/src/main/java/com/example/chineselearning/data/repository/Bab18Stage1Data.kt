@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u18_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你喜欢什么颜色",
+        targetPinyin = "Nǐ xǐhuan shénme yánsè",
+        targetTranslation = "Kamu suka warna apa?",
+        dialogueSpeakerText = "红色显得很喜庆",
+        dialogueSpeakerPinyin = "Hóngsè xiǎnde hěn xǐqìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("什么:shénme", "颜色:yánsè", "你:Nǐ", "喜欢:xǐhuan"),
+        correctAnswer = "你,喜欢,什么,颜色",
+        audioToSpeak = "你喜欢什么颜色。"
+    ),
+    Exercise(
+        id = "u18_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "红色显得很喜庆",
+        targetPinyin = "Hóngsè xiǎnde hěn xǐqìng",
+        targetTranslation = "Warna merah terlihat sangat meriah.",
+        dialogueSpeakerText = "你喜欢什么颜色",
+        dialogueSpeakerPinyin = "Nǐ xǐhuan shénme yánsè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "红色:Hóngsè", "显得:xiǎnde", "喜庆:xǐqìng"),
+        correctAnswer = "红色,显得,很,喜庆",
+        audioToSpeak = "红色显得很喜庆。"
+    ),
+    Exercise(
+        id = "u18_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你喜欢什么颜色",
+        targetPinyin = "Nǐ xǐhuan shénme yánsè",
+        targetTranslation = "Kamu suka warna apa?",
+        sentenceWithBlank = "____ 喜欢 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "颜色:yánsè", "什么:shénme", "喜欢:xǐhuan"),
+        correctAnswer = "你,颜色",
+        audioToSpeak = "你喜欢什么颜色。"
+    ),
+    Exercise(
+        id = "u18_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "红色显得很喜庆",
+        targetPinyin = "Hóngsè xiǎnde hěn xǐqìng",
+        targetTranslation = "Warna merah terlihat sangat meriah.",
+        sentenceWithBlank = "____ 显得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("红色:Hóngsè", "喜庆:xǐqìng", "很:hěn", "显得:xiǎnde"),
+        correctAnswer = "红色,喜庆",
+        audioToSpeak = "红色显得很喜庆。"
+    ),
+    Exercise(
         id = "u18_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u157_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家早上八点集合。",
+        targetPinyin = "Dàjiā zǎoshang bādiǎn jíhé.",
+        targetTranslation = "Semuanya berkumpul pukul delapan pagi.",
+        dialogueSpeakerText = "我们一起合影吧！",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ héyǐng ba!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家:Dàjiā", "八点:bādiǎn", "早上:zǎoshang", "集合。:jíhé."),
+        correctAnswer = "大家,早上,八点,集合。",
+        audioToSpeak = "大家早上八点集合。"
+    ),
+    Exercise(
+        id = "u157_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起合影吧！",
+        targetPinyin = "Wǒmen yìqǐ héyǐng ba!",
+        targetTranslation = "Ayo kita foto bersama!",
+        dialogueSpeakerText = "大家早上八点集合。",
+        dialogueSpeakerPinyin = "Dàjiā zǎoshang bādiǎn jíhé.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("合影:héyǐng", "我们:Wǒmen", "吧！:ba!", "一起:yìqǐ"),
+        correctAnswer = "我们,一起,合影,吧！",
+        audioToSpeak = "我们一起合影吧！"
+    ),
+    Exercise(
+        id = "u157_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家早上八点集合。",
+        targetPinyin = "Dàjiā zǎoshang bādiǎn jíhé.",
+        targetTranslation = "Semuanya berkumpul pukul delapan pagi.",
+        sentenceWithBlank = "____ 早上 八点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "集合。:jíhé.", "八点:bādiǎn", "早上:zǎoshang"),
+        correctAnswer = "大家,集合。",
+        audioToSpeak = "大家早上八点集合。"
+    ),
+    Exercise(
+        id = "u157_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起合影吧！",
+        targetPinyin = "Wǒmen yìqǐ héyǐng ba!",
+        targetTranslation = "Ayo kita foto bersama!",
+        sentenceWithBlank = "____ 一起 合影 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧！:ba!", "合影:héyǐng", "一起:yìqǐ"),
+        correctAnswer = "我们,吧！",
+        audioToSpeak = "我们一起合影吧！"
+    ),
+    Exercise(
         id = "u157_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

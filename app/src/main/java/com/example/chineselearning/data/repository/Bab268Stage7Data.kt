@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u268_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "换了一个记忆棉枕头昨晚睡得特别香",
+        targetPinyin = "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng",
+        targetTranslation = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.",
+        dialogueSpeakerText = "汤太烫喝得太急不小心烫到舌头了",
+        dialogueSpeakerPinyin = "Tāng tàitàng hēde tàijí bùxiǎoxīn tàngdào shétou le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("香:xiāng", "特别:tèbié", "枕头:zhěntou", "记忆棉:jìyìmián", "一个:yígè", "换了:Huànle", "睡得:shuìde", "昨晚:zuówǎn"),
+        correctAnswer = "换了,一个,记忆棉,枕头,昨晚,睡得,特别,香",
+        audioToSpeak = "换了一个记忆棉枕头昨晚睡得特别香。"
+    ),
+    Exercise(
+        id = "u268_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "汤太烫喝得太急不小心烫到舌头了",
+        targetPinyin = "Tāng tàitàng hēde tàijí bùxiǎoxīn tàngdào shétou le",
+        targetTranslation = "Supnya terlalu panas, diminum terburu-buru jadi lidah kepanasan.",
+        dialogueSpeakerText = "换了一个记忆棉枕头昨晚睡得特别香",
+        dialogueSpeakerPinyin = "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不小心:bùxiǎoxīn", "舌头:shétou", "汤:Tāng", "太急:tàijí", "喝得:hēde", "烫到:tàngdào", "太烫:tàitàng", "了:le"),
+        correctAnswer = "汤,太烫,喝得,太急,不小心,烫到,舌头,了",
+        audioToSpeak = "汤太烫喝得太急不小心烫到舌头了。"
+    ),
+    Exercise(
+        id = "u268_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "换了一个记忆棉枕头昨晚睡得特别香",
+        targetPinyin = "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng",
+        targetTranslation = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.",
+        sentenceWithBlank = "____ 一个 记忆棉 枕头 昨晚 睡得 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("换了:Huànle", "香:xiāng", "特别:tèbié", "枕头:zhěntou"),
+        correctAnswer = "换了,香",
+        audioToSpeak = "换了一个记忆棉枕头昨晚睡得特别香。"
+    ),
+    Exercise(
+        id = "u268_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "汤太烫喝得太急不小心烫到舌头了",
+        targetPinyin = "Tāng tàitàng hēde tàijí bùxiǎoxīn tàngdào shétou le",
+        targetTranslation = "Supnya terlalu panas, diminum terburu-buru jadi lidah kepanasan.",
+        sentenceWithBlank = "____ 太烫 喝得 太急 不小心 烫到 舌头 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("汤:Tāng", "了:le", "不小心:bùxiǎoxīn", "舌头:shétou"),
+        correctAnswer = "汤,了",
+        audioToSpeak = "汤太烫喝得太急不小心烫到舌头了。"
+    ),
+    Exercise(
         id = "u268_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

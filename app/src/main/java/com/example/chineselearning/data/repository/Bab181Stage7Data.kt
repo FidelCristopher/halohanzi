@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab181Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u181_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水是生活必需的。",
+        targetPinyin = "Shuǐ shì shēnghuó bìxū de.",
+        targetTranslation = "Air sangat diperlukan dalam kehidupan.",
+        dialogueSpeakerText = "我们制定了计划。",
+        dialogueSpeakerPinyin = "Wǒmen zhìdìng le jìhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("生活:shēnghuó", "水:Shuǐ", "是:shì", "必需:bìxū", "的。:de."),
+        correctAnswer = "水,是,生活,必需,的。",
+        audioToSpeak = "水是生活必需的。"
+    ),
+    Exercise(
+        id = "u181_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们制定了计划。",
+        targetPinyin = "Wǒmen zhìdìng le jìhuà.",
+        targetTranslation = "Kami telah menyusun rencana.",
+        dialogueSpeakerText = "水是生活必需的。",
+        dialogueSpeakerPinyin = "Shuǐ shì shēnghuó bìxū de.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "制定:zhìdìng", "我们:Wǒmen", "计划。:jìhuà."),
+        correctAnswer = "我们,制定,了,计划。",
+        audioToSpeak = "我们制定了计划。"
+    ),
+    Exercise(
+        id = "u181_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水是生活必需的。",
+        targetPinyin = "Shuǐ shì shēnghuó bìxū de.",
+        targetTranslation = "Air sangat diperlukan dalam kehidupan.",
+        sentenceWithBlank = "____ 是 生活 必需 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "的。:de.", "生活:shēnghuó", "是:shì"),
+        correctAnswer = "水,的。",
+        audioToSpeak = "水是生活必需的。"
+    ),
+    Exercise(
+        id = "u181_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们制定了计划。",
+        targetPinyin = "Wǒmen zhìdìng le jìhuà.",
+        targetTranslation = "Kami telah menyusun rencana.",
+        sentenceWithBlank = "____ 制定 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "计划。:jìhuà.", "了:le", "制定:zhìdìng"),
+        correctAnswer = "我们,计划。",
+        audioToSpeak = "我们制定了计划。"
+    ),
+    Exercise(
         id = "u181_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

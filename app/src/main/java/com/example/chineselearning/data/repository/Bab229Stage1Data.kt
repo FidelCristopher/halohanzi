@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u229_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这台新打印机可以直接联网无线打印",
+        targetPinyin = "Zhè tái xīn dǎyìnjī kěyǐ zhíjiē liánwǎng wúxiàn dǎyìn",
+        targetTranslation = "Printer baru ini bisa langsung terhubung internet cetak nirkabel.",
+        dialogueSpeakerText = "现在很多科技公司都支持远程办公",
+        dialogueSpeakerPinyin = "Xiànzài hěnduō kējì gōngsī dōu zhīchí yuǎnchéng bàngōng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:xīn", "直接:zhíjiē", "台:tái", "可以:kěyǐ", "打印:dǎyìn", "这:Zhè", "联网:liánwǎng", "无线:wúxiàn", "打印机:dǎyìnjī"),
+        correctAnswer = "这,台,新,打印机,可以,直接,联网,无线,打印",
+        audioToSpeak = "这台新打印机可以直接联网无线打印"
+    ),
+    Exercise(
+        id = "u229_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在很多科技公司都支持远程办公",
+        targetPinyin = "Xiànzài hěnduō kējì gōngsī dōu zhīchí yuǎnchéng bàngōng",
+        targetTranslation = "Sekarang banyak perusahaan teknologi mendukung kerja jarak jauh.",
+        dialogueSpeakerText = "这台新打印机可以直接联网无线打印",
+        dialogueSpeakerPinyin = "Zhè tái xīn dǎyìnjī kěyǐ zhíjiē liánwǎng wúxiàn dǎyìn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "支持:zhīchí", "远程:yuǎnchéng", "现在:Xiànzài", "科技:kējì", "办公:bàngōng", "很多:hěnduō", "公司:gōngsī"),
+        correctAnswer = "现在,很多,科技,公司,都,支持,远程,办公",
+        audioToSpeak = "现在很多科技公司都支持远程办公"
+    ),
+    Exercise(
+        id = "u229_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这台新打印机可以直接联网无线打印",
+        targetPinyin = "Zhè tái xīn dǎyìnjī kěyǐ zhíjiē liánwǎng wúxiàn dǎyìn",
+        targetTranslation = "Printer baru ini bisa langsung terhubung internet cetak nirkabel.",
+        sentenceWithBlank = "____ 台 新 打印机 可以 直接 联网 无线 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "打印:dǎyìn", "新:xīn", "直接:zhíjiē"),
+        correctAnswer = "这,打印",
+        audioToSpeak = "这台新打印机可以直接联网无线打印"
+    ),
+    Exercise(
+        id = "u229_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在很多科技公司都支持远程办公",
+        targetPinyin = "Xiànzài hěnduō kējì gōngsī dōu zhīchí yuǎnchéng bàngōng",
+        targetTranslation = "Sekarang banyak perusahaan teknologi mendukung kerja jarak jauh.",
+        sentenceWithBlank = "____ 很多 科技 公司 都 支持 远程 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "办公:bàngōng", "都:dōu", "支持:zhīchí"),
+        correctAnswer = "现在,办公",
+        audioToSpeak = "现在很多科技公司都支持远程办公"
+    ),
+    Exercise(
         id = "u229_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u188_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "独居的老人常常感到孤独",
+        targetPinyin = "Dújū de lǎorén chángcháng gǎndào gūdú",
+        targetTranslation = "Lansia yang tinggal sendiri sering merasa kesepian.",
+        dialogueSpeakerText = "有书陪伴我一点也不寂寞",
+        dialogueSpeakerPinyin = "Yǒu shū péibàn wǒ yìdiǎn yě bù jìmò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "老人:lǎorén", "感到:gǎndào", "孤独:gūdú", "独居:Dújū", "常常:chángcháng"),
+        correctAnswer = "独居,的,老人,常常,感到,孤独",
+        audioToSpeak = "独居的老人常常感到孤独"
+    ),
+    Exercise(
+        id = "u188_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有书陪伴我一点也不寂寞",
+        targetPinyin = "Yǒu shū péibàn wǒ yìdiǎn yě bù jìmò",
+        targetTranslation = "Ditemani buku saya sama sekali tidak merasa sepi.",
+        dialogueSpeakerText = "独居的老人常常感到孤独",
+        dialogueSpeakerPinyin = "Dújū de lǎorén chángcháng gǎndào gūdú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:Yǒu", "寂寞:jìmò", "我:wǒ", "一点:yìdiǎn", "陪伴:péibàn", "不:bù", "书:shū", "也:yě"),
+        correctAnswer = "有,书,陪伴,我,一点,也,不,寂寞",
+        audioToSpeak = "有书陪伴我一点也不寂寞"
+    ),
+    Exercise(
+        id = "u188_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "独居的老人常常感到孤独",
+        targetPinyin = "Dújū de lǎorén chángcháng gǎndào gūdú",
+        targetTranslation = "Lansia yang tinggal sendiri sering merasa kesepian.",
+        sentenceWithBlank = "____ 的 老人 常常 感到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("独居:Dújū", "孤独:gūdú", "的:de", "老人:lǎorén"),
+        correctAnswer = "独居,孤独",
+        audioToSpeak = "独居的老人常常感到孤独"
+    ),
+    Exercise(
+        id = "u188_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有书陪伴我一点也不寂寞",
+        targetPinyin = "Yǒu shū péibàn wǒ yìdiǎn yě bù jìmò",
+        targetTranslation = "Ditemani buku saya sama sekali tidak merasa sepi.",
+        sentenceWithBlank = "____ 书 陪伴 我 一点 也 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "寂寞:jìmò", "我:wǒ", "一点:yìdiǎn"),
+        correctAnswer = "有,寂寞",
+        audioToSpeak = "有书陪伴我一点也不寂寞"
+    ),
+    Exercise(
         id = "u188_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

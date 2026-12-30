@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u130_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早起呼吸新鲜空气。",
+        targetPinyin = "Zǎoqǐ hūxī xīnxiān kōngqì.",
+        targetTranslation = "Bangun pagi menghirup udara segar.",
+        dialogueSpeakerText = "请给我一根吸管。",
+        dialogueSpeakerPinyin = "Qǐng gěiwǒ yìgēn xīguǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早起:Zǎoqǐ", "呼吸:hūxī", "新鲜:xīnxiān", "空气。:kōngqì."),
+        correctAnswer = "早起,呼吸,新鲜,空气。",
+        audioToSpeak = "早起呼吸新鲜空气。"
+    ),
+    Exercise(
+        id = "u130_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请给我一根吸管。",
+        targetPinyin = "Qǐng gěiwǒ yìgēn xīguǎn.",
+        targetTranslation = "Tolong beri saya satu sedotan.",
+        dialogueSpeakerText = "早起呼吸新鲜空气。",
+        dialogueSpeakerPinyin = "Zǎoqǐ hūxī xīnxiān kōngqì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "给我:gěiwǒ", "一根:yìgēn", "吸管。:xīguǎn."),
+        correctAnswer = "请,给我,一根,吸管。",
+        audioToSpeak = "请给我一根吸管。"
+    ),
+    Exercise(
+        id = "u130_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早起呼吸新鲜空气。",
+        targetPinyin = "Zǎoqǐ hūxī xīnxiān kōngqì.",
+        targetTranslation = "Bangun pagi menghirup udara segar.",
+        sentenceWithBlank = "____ 呼吸 新鲜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早起:Zǎoqǐ", "空气。:kōngqì.", "呼吸:hūxī", "新鲜:xīnxiān"),
+        correctAnswer = "早起,空气。",
+        audioToSpeak = "早起呼吸新鲜空气。"
+    ),
+    Exercise(
+        id = "u130_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请给我一根吸管。",
+        targetPinyin = "Qǐng gěiwǒ yìgēn xīguǎn.",
+        targetTranslation = "Tolong beri saya satu sedotan.",
+        sentenceWithBlank = "____ 给我 一根 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "吸管。:xīguǎn.", "给我:gěiwǒ", "一根:yìgēn"),
+        correctAnswer = "请,吸管。",
+        audioToSpeak = "请给我一根吸管。"
+    ),
+    Exercise(
         id = "u130_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

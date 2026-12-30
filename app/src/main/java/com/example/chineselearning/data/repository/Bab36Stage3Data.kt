@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u36_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "图书馆里非常安静",
+        targetPinyin = "Túshūguǎn lǐ fēicháng ānjìng",
+        targetTranslation = "Di dalam perpustakaan sangat tenang.",
+        dialogueSpeakerText = "这个地方环境真好",
+        dialogueSpeakerPinyin = "Zhège dìfang huánjìng zhēn hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("里:lǐ", "安静:ānjìng", "非常:fēicháng", "图书馆:Túshūguǎn"),
+        correctAnswer = "图书馆,里,非常,安静",
+        audioToSpeak = "图书馆里非常安静。"
+    ),
+    Exercise(
+        id = "u36_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个地方环境真好",
+        targetPinyin = "Zhège dìfang huánjìng zhēn hǎo",
+        targetTranslation = "Lingkungan tempat ini sungguh asri.",
+        dialogueSpeakerText = "图书馆里非常安静",
+        dialogueSpeakerPinyin = "Túshūguǎn lǐ fēicháng ānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("环境:huánjìng", "地方:dìfang", "好:hǎo", "这个:Zhège", "真:zhēn"),
+        correctAnswer = "这个,地方,环境,真,好",
+        audioToSpeak = "这个地方环境真好。"
+    ),
+    Exercise(
+        id = "u36_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "图书馆里非常安静",
+        targetPinyin = "Túshūguǎn lǐ fēicháng ānjìng",
+        targetTranslation = "Di dalam perpustakaan sangat tenang.",
+        sentenceWithBlank = "____ 里 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("图书馆:Túshūguǎn", "安静:ānjìng", "里:lǐ", "非常:fēicháng"),
+        correctAnswer = "图书馆,安静",
+        audioToSpeak = "图书馆里非常安静。"
+    ),
+    Exercise(
+        id = "u36_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个地方环境真好",
+        targetPinyin = "Zhège dìfang huánjìng zhēn hǎo",
+        targetTranslation = "Lingkungan tempat ini sungguh asri.",
+        sentenceWithBlank = "____ 地方 环境 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好:hǎo", "环境:huánjìng", "地方:dìfang"),
+        correctAnswer = "这个,好",
+        audioToSpeak = "这个地方环境真好。"
+    ),
+    Exercise(
         id = "u36_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

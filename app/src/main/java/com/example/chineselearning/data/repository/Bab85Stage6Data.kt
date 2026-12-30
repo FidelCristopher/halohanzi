@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u85_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校对面是公园。",
+        targetPinyin = "Xuéxiào duìmiàn shì gōngyuán.",
+        targetTranslation = "Di seberang sekolah adalah taman.",
+        dialogueSpeakerText = "请注意前方车辆。",
+        dialogueSpeakerPinyin = "Qǐng zhùyì qiánfāng chēliàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学校:Xuéxiào", "是:shì", "对面:duìmiàn", "公园。:gōngyuán."),
+        correctAnswer = "学校,对面,是,公园。",
+        audioToSpeak = "学校对面是公园。"
+    ),
+    Exercise(
+        id = "u85_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请注意前方车辆。",
+        targetPinyin = "Qǐng zhùyì qiánfāng chēliàng.",
+        targetTranslation = "Harap perhatikan kendaraan di depan.",
+        dialogueSpeakerText = "学校对面是公园。",
+        dialogueSpeakerPinyin = "Xuéxiào duìmiàn shì gōngyuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("车辆。:chēliàng.", "请:Qǐng", "前方:qiánfāng", "注意:zhùyì"),
+        correctAnswer = "请,注意,前方,车辆。",
+        audioToSpeak = "请注意前方车辆。"
+    ),
+    Exercise(
+        id = "u85_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校对面是公园。",
+        targetPinyin = "Xuéxiào duìmiàn shì gōngyuán.",
+        targetTranslation = "Di seberang sekolah adalah taman.",
+        sentenceWithBlank = "____ 对面 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "公园。:gōngyuán.", "是:shì", "对面:duìmiàn"),
+        correctAnswer = "学校,公园。",
+        audioToSpeak = "学校对面是公园。"
+    ),
+    Exercise(
+        id = "u85_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请注意前方车辆。",
+        targetPinyin = "Qǐng zhùyì qiánfāng chēliàng.",
+        targetTranslation = "Harap perhatikan kendaraan di depan.",
+        sentenceWithBlank = "____ 注意 前方 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "车辆。:chēliàng.", "前方:qiánfāng", "注意:zhùyì"),
+        correctAnswer = "请,车辆。",
+        audioToSpeak = "请注意前方车辆。"
+    ),
+    Exercise(
         id = "u85_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

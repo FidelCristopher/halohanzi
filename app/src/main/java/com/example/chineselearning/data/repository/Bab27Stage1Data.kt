@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab27Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u27_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的业余爱好是什么",
+        targetPinyin = "Nǐde yèyú àihào shì shénme",
+        targetTranslation = "Apa hobimu di waktu luang?",
+        dialogueSpeakerText = "这幅画真好看",
+        dialogueSpeakerPinyin = "Zhè fú huà zhēn hǎokàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("业余:yèyú", "爱好:àihào", "你的:Nǐde", "什么:shénme", "是:shì"),
+        correctAnswer = "你的,业余,爱好,是,什么",
+        audioToSpeak = "你的业余爱好是什么。"
+    ),
+    Exercise(
+        id = "u27_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这幅画真好看",
+        targetPinyin = "Zhè fú huà zhēn hǎokàn",
+        targetTranslation = "Lukisan ini benar-benar bagus.",
+        dialogueSpeakerText = "你的业余爱好是什么",
+        dialogueSpeakerPinyin = "Nǐde yèyú àihào shì shénme",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好看:hǎokàn", "真:zhēn", "画:huà", "这:Zhè", "幅:fú"),
+        correctAnswer = "这,幅,画,真,好看",
+        audioToSpeak = "这幅画真好看。"
+    ),
+    Exercise(
+        id = "u27_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的业余爱好是什么",
+        targetPinyin = "Nǐde yèyú àihào shì shénme",
+        targetTranslation = "Apa hobimu di waktu luang?",
+        sentenceWithBlank = "____ 业余 爱好 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "什么:shénme", "业余:yèyú", "爱好:àihào"),
+        correctAnswer = "你的,什么",
+        audioToSpeak = "你的业余爱好是什么。"
+    ),
+    Exercise(
+        id = "u27_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这幅画真好看",
+        targetPinyin = "Zhè fú huà zhēn hǎokàn",
+        targetTranslation = "Lukisan ini benar-benar bagus.",
+        sentenceWithBlank = "____ 幅 画 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好看:hǎokàn", "真:zhēn", "画:huà"),
+        correctAnswer = "这,好看",
+        audioToSpeak = "这幅画真好看。"
+    ),
+    Exercise(
         id = "u27_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

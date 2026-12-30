@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u97_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请写你的性别。",
+        targetPinyin = "Qǐng xiě nǐde xìngbié.",
+        targetTranslation = "Silakan tulis jenis kelaminmu.",
+        dialogueSpeakerText = "这里女性很多。",
+        dialogueSpeakerPinyin = "Zhèlǐ nǚxìng hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你的:nǐde", "写:xiě", "性别。:xìngbié.", "请:Qǐng"),
+        correctAnswer = "请,写,你的,性别。",
+        audioToSpeak = "请写你的性别。"
+    ),
+    Exercise(
+        id = "u97_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里女性很多。",
+        targetPinyin = "Zhèlǐ nǚxìng hěnduō.",
+        targetTranslation = "Di sini ada banyak wanita.",
+        dialogueSpeakerText = "请写你的性别。",
+        dialogueSpeakerPinyin = "Qǐng xiě nǐde xìngbié.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很多。:hěnduō.", "女性:nǚxìng", "这里:Zhèlǐ"),
+        correctAnswer = "这里,女性,很多。",
+        audioToSpeak = "这里女性很多。"
+    ),
+    Exercise(
+        id = "u97_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请写你的性别。",
+        targetPinyin = "Qǐng xiě nǐde xìngbié.",
+        targetTranslation = "Silakan tulis jenis kelaminmu.",
+        sentenceWithBlank = "____ 写 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "性别。:xìngbié.", "你的:nǐde", "写:xiě"),
+        correctAnswer = "请,性别。",
+        audioToSpeak = "请写你的性别。"
+    ),
+    Exercise(
+        id = "u97_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里女性很多。",
+        targetPinyin = "Zhèlǐ nǚxìng hěnduō.",
+        targetTranslation = "Di sini ada banyak wanita.",
+        sentenceWithBlank = "____ 女性 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "很多。:hěnduō.", "女性:nǚxìng", "你的:nǐde"),
+        correctAnswer = "这里,很多。",
+        audioToSpeak = "这里女性很多。"
+    ),
+    Exercise(
         id = "u97_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

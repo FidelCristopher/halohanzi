@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u273_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "客厅茶几上摆着一盆新鲜的向日葵",
+        targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
+        targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+        dialogueSpeakerText = "早上我习惯冲一杯黑咖啡提提神",
+        dialogueSpeakerPinyin = "Zǎoshang wǒ xíguàn chōng yìbēi hēikāfēi títíshén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("着:zhe", "上:shàng", "新鲜的:xīnxiānde", "一盆:yìpén", "客厅:Kètīng", "摆:bǎi", "茶几:chájī", "向日葵:xiàngrìkuí"),
+        correctAnswer = "客厅,茶几,上,摆,着,一盆,新鲜的,向日葵",
+        audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上我习惯冲一杯黑咖啡提提神",
+        targetPinyin = "Zǎoshang wǒ xíguàn chōng yìbēi hēikāfēi títíshén",
+        targetTranslation = "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
+        dialogueSpeakerText = "客厅茶几上摆着一盆新鲜的向日葵",
+        dialogueSpeakerPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早上:Zǎoshang", "我:wǒ", "黑咖啡:hēikāfēi", "提提神:títíshén", "一杯:yìbēi", "习惯:xíguàn", "冲:chōng"),
+        correctAnswer = "早上,我,习惯,冲,一杯,黑咖啡,提提神",
+        audioToSpeak = "早上我习惯冲一杯黑咖啡提提神。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "客厅茶几上摆着一盆新鲜的向日葵",
+        targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
+        targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
+        sentenceWithBlank = "____ 茶几 上 摆 着 一盆 新鲜的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("客厅:Kètīng", "向日葵:xiàngrìkuí", "着:zhe", "上:shàng"),
+        correctAnswer = "客厅,向日葵",
+        audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
+    ),
+    Exercise(
+        id = "u273_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上我习惯冲一杯黑咖啡提提神",
+        targetPinyin = "Zǎoshang wǒ xíguàn chōng yìbēi hēikāfēi títíshén",
+        targetTranslation = "Pagi hari saya terbiasa menyeduh secangkir kopi hitam biar segar.",
+        sentenceWithBlank = "____ 我 习惯 冲 一杯 黑咖啡 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "提提神:títíshén", "我:wǒ", "黑咖啡:hēikāfēi"),
+        correctAnswer = "早上,提提神",
+        audioToSpeak = "早上我习惯冲一杯黑咖啡提提神。"
+    ),
+    Exercise(
         id = "u273_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

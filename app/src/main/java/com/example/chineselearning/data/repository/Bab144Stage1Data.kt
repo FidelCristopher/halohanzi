@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u144_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "云的形状很美。",
+        targetPinyin = "Yún de xíngzhuàng hěn měi.",
+        targetTranslation = "Bentuk awan sangat indah.",
+        dialogueSpeakerText = "这辆车外形很好看。",
+        dialogueSpeakerPinyin = "Zhèliàng chē wàixíng hěn hǎokàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "云:Yún", "的:de", "美。:měi.", "形状:xíngzhuàng"),
+        correctAnswer = "云,的,形状,很,美。",
+        audioToSpeak = "云的形状很美。"
+    ),
+    Exercise(
+        id = "u144_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这辆车外形很好看。",
+        targetPinyin = "Zhèliàng chē wàixíng hěn hǎokàn.",
+        targetTranslation = "Tampilan luar mobil ini sangat bagus.",
+        dialogueSpeakerText = "云的形状很美。",
+        dialogueSpeakerPinyin = "Yún de xíngzhuàng hěn měi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这辆:Zhèliàng", "外形:wàixíng", "车:chē", "很:hěn", "好看。:hǎokàn."),
+        correctAnswer = "这辆,车,外形,很,好看。",
+        audioToSpeak = "这辆车外形很好看。"
+    ),
+    Exercise(
+        id = "u144_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "云的形状很美。",
+        targetPinyin = "Yún de xíngzhuàng hěn měi.",
+        targetTranslation = "Bentuk awan sangat indah.",
+        sentenceWithBlank = "____ 的 形状 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("云:Yún", "美。:měi.", "很:hěn", "的:de"),
+        correctAnswer = "云,美。",
+        audioToSpeak = "云的形状很美。"
+    ),
+    Exercise(
+        id = "u144_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这辆车外形很好看。",
+        targetPinyin = "Zhèliàng chē wàixíng hěn hǎokàn.",
+        targetTranslation = "Tampilan luar mobil ini sangat bagus.",
+        sentenceWithBlank = "____ 车 外形 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这辆:Zhèliàng", "好看。:hǎokàn.", "外形:wàixíng", "车:chē"),
+        correctAnswer = "这辆,好看。",
+        audioToSpeak = "这辆车外形很好看。"
+    ),
+    Exercise(
         id = "u144_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

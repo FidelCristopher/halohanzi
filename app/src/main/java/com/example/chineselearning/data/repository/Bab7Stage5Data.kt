@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u7_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天吃个鸡蛋",
+        targetPinyin = "Wǒ měitiān chī gè jīdàn",
+        targetTranslation = "Saya setiap hari makan sebutir telur.",
+        dialogueSpeakerText = "今天的菜真丰富",
+        dialogueSpeakerPinyin = "Jīntiān de cài zhēn fēngfù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("每天:měitiān", "鸡蛋:jīdàn", "个:gè", "我:Wǒ", "吃:chī"),
+        correctAnswer = "我,每天,吃,个,鸡蛋",
+        audioToSpeak = "我每天吃个鸡蛋。"
+    ),
+    Exercise(
+        id = "u7_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的菜真丰富",
+        targetPinyin = "Jīntiān de cài zhēn fēngfù",
+        targetTranslation = "Masakan hari ini benar-benar beragam.",
+        dialogueSpeakerText = "我每天吃个鸡蛋",
+        dialogueSpeakerPinyin = "Wǒ měitiān chī gè jīdàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "菜:cài", "丰富:fēngfù", "今天:Jīntiān", "真:zhēn"),
+        correctAnswer = "今天,的,菜,真,丰富",
+        audioToSpeak = "今天的菜真丰富。"
+    ),
+    Exercise(
+        id = "u7_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天吃个鸡蛋",
+        targetPinyin = "Wǒ měitiān chī gè jīdàn",
+        targetTranslation = "Saya setiap hari makan sebutir telur.",
+        sentenceWithBlank = "____ 每天 吃 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "鸡蛋:jīdàn", "每天:měitiān", "个:gè"),
+        correctAnswer = "我,鸡蛋",
+        audioToSpeak = "我每天吃个鸡蛋。"
+    ),
+    Exercise(
+        id = "u7_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的菜真丰富",
+        targetPinyin = "Jīntiān de cài zhēn fēngfù",
+        targetTranslation = "Masakan hari ini benar-benar beragam.",
+        sentenceWithBlank = "____ 的 菜 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "丰富:fēngfù", "的:de", "菜:cài"),
+        correctAnswer = "今天,丰富",
+        audioToSpeak = "今天的菜真丰富。"
+    ),
+    Exercise(
         id = "u7_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

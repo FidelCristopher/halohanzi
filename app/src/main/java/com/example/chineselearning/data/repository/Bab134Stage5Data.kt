@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u134_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老百姓的生活越过越好。",
+        targetPinyin = "Lǎobǎixìng de shēnghuó yuèguò yuèhǎo.",
+        targetTranslation = "Kehidupan masyarakat biasa makin lama makin baik.",
+        dialogueSpeakerText = "努力能改变命运。",
+        dialogueSpeakerPinyin = "Nǔlì néng gǎibiàn mìngyùn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("生活:shēnghuó", "的:de", "越过:yuèguò", "老百姓:Lǎobǎixìng", "越好。:yuèhǎo."),
+        correctAnswer = "老百姓,的,生活,越过,越好。",
+        audioToSpeak = "老百姓的生活越过越好。"
+    ),
+    Exercise(
+        id = "u134_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "努力能改变命运。",
+        targetPinyin = "Nǔlì néng gǎibiàn mìngyùn.",
+        targetTranslation = "Usaha keras bisa mengubah takdir.",
+        dialogueSpeakerText = "老百姓的生活越过越好。",
+        dialogueSpeakerPinyin = "Lǎobǎixìng de shēnghuó yuèguò yuèhǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("改变:gǎibiàn", "努力:Nǔlì", "命运。:mìngyùn.", "能:néng"),
+        correctAnswer = "努力,能,改变,命运。",
+        audioToSpeak = "努力能改变命运。"
+    ),
+    Exercise(
+        id = "u134_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老百姓的生活越过越好。",
+        targetPinyin = "Lǎobǎixìng de shēnghuó yuèguò yuèhǎo.",
+        targetTranslation = "Kehidupan masyarakat biasa makin lama makin baik.",
+        sentenceWithBlank = "____ 的 生活 越过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老百姓:Lǎobǎixìng", "越好。:yuèhǎo.", "生活:shēnghuó", "的:de"),
+        correctAnswer = "老百姓,越好。",
+        audioToSpeak = "老百姓的生活越过越好。"
+    ),
+    Exercise(
+        id = "u134_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "努力能改变命运。",
+        targetPinyin = "Nǔlì néng gǎibiàn mìngyùn.",
+        targetTranslation = "Usaha keras bisa mengubah takdir.",
+        sentenceWithBlank = "____ 能 改变 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("努力:Nǔlì", "命运。:mìngyùn.", "改变:gǎibiàn", "能:néng"),
+        correctAnswer = "努力,命运。",
+        audioToSpeak = "努力能改变命运。"
+    ),
+    Exercise(
         id = "u134_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

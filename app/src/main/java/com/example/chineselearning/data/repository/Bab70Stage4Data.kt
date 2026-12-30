@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u70_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爸爸是厨师。",
+        targetPinyin = "Wǒ bàba shì chúshī.",
+        targetTranslation = "Ayah saya seorang koki.",
+        dialogueSpeakerText = "我们去食堂吃饭。",
+        dialogueSpeakerPinyin = "Wǒmen qù shítáng chīfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "爸爸:bàba", "厨师。:chúshī.", "是:shì"),
+        correctAnswer = "我,爸爸,是,厨师。",
+        audioToSpeak = "我爸爸是厨师。"
+    ),
+    Exercise(
+        id = "u70_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去食堂吃饭。",
+        targetPinyin = "Wǒmen qù shítáng chīfàn.",
+        targetTranslation = "Kita pergi makan ke kantin.",
+        dialogueSpeakerText = "我爸爸是厨师。",
+        dialogueSpeakerPinyin = "Wǒ bàba shì chúshī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("食堂:shítáng", "我们:Wǒmen", "去:qù", "吃饭。:chīfàn."),
+        correctAnswer = "我们,去,食堂,吃饭。",
+        audioToSpeak = "我们去食堂吃饭。"
+    ),
+    Exercise(
+        id = "u70_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爸爸是厨师。",
+        targetPinyin = "Wǒ bàba shì chúshī.",
+        targetTranslation = "Ayah saya seorang koki.",
+        sentenceWithBlank = "____ 爸爸 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "厨师。:chúshī.", "爸爸:bàba", "是:shì"),
+        correctAnswer = "我,厨师。",
+        audioToSpeak = "我爸爸是厨师。"
+    ),
+    Exercise(
+        id = "u70_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去食堂吃饭。",
+        targetPinyin = "Wǒmen qù shítáng chīfàn.",
+        targetTranslation = "Kita pergi makan ke kantin.",
+        sentenceWithBlank = "____ 去 食堂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吃饭。:chīfàn.", "食堂:shítáng", "去:qù"),
+        correctAnswer = "我们,吃饭。",
+        audioToSpeak = "我们去食堂吃饭。"
+    ),
+    Exercise(
         id = "u70_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

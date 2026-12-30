@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u9_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前边是公园",
+        targetPinyin = "Qián biān shì gōngyuán",
+        targetTranslation = "Di depan adalah taman.",
+        dialogueSpeakerText = "前面有个超市",
+        dialogueSpeakerPinyin = "Qiánmiàn yǒu gè chāoshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "前:Qián", "边:biān", "公园:gōngyuán"),
+        correctAnswer = "前,边,是,公园",
+        audioToSpeak = "前边是公园。"
+    ),
+    Exercise(
+        id = "u9_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面有个超市",
+        targetPinyin = "Qiánmiàn yǒu gè chāoshì",
+        targetTranslation = "Di depan ada sebuah supermarket.",
+        dialogueSpeakerText = "前边是公园",
+        dialogueSpeakerPinyin = "Qián biān shì gōngyuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "前面:Qiánmiàn", "个:gè", "超市:chāoshì"),
+        correctAnswer = "前面,有,个,超市",
+        audioToSpeak = "前面有个超市。"
+    ),
+    Exercise(
+        id = "u9_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前边是公园",
+        targetPinyin = "Qián biān shì gōngyuán",
+        targetTranslation = "Di depan adalah taman.",
+        sentenceWithBlank = "____ 边 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前:Qián", "公园:gōngyuán", "是:shì", "边:biān"),
+        correctAnswer = "前,公园",
+        audioToSpeak = "前边是公园。"
+    ),
+    Exercise(
+        id = "u9_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面有个超市",
+        targetPinyin = "Qiánmiàn yǒu gè chāoshì",
+        targetTranslation = "Di depan ada sebuah supermarket.",
+        sentenceWithBlank = "____ 有 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "超市:chāoshì", "有:yǒu", "个:gè"),
+        correctAnswer = "前面,超市",
+        audioToSpeak = "前面有个超市。"
+    ),
+    Exercise(
         id = "u9_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

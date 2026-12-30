@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u99_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他从来不迟到。",
+        targetPinyin = "Tā cónglái bù chídào.",
+        targetTranslation = "Dia sejak dulu tidak pernah terlambat.",
+        dialogueSpeakerText = "春节前后很热闹。",
+        dialogueSpeakerPinyin = "Chūnjié qiánhòu hěn rènao.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不:bù", "从来:cónglái", "他:Tā", "迟到。:chídào."),
+        correctAnswer = "他,从来,不,迟到。",
+        audioToSpeak = "他从来不迟到。"
+    ),
+    Exercise(
+        id = "u99_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节前后很热闹。",
+        targetPinyin = "Chūnjié qiánhòu hěn rènao.",
+        targetTranslation = "Sekitar Imlek sangat ramai.",
+        dialogueSpeakerText = "他从来不迟到。",
+        dialogueSpeakerPinyin = "Tā cónglái bù chídào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("热闹。:rènao.", "很:hěn", "前后:qiánhòu", "春节:Chūnjié"),
+        correctAnswer = "春节,前后,很,热闹。",
+        audioToSpeak = "春节前后很热闹。"
+    ),
+    Exercise(
+        id = "u99_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他从来不迟到。",
+        targetPinyin = "Tā cónglái bù chídào.",
+        targetTranslation = "Dia sejak dulu tidak pernah terlambat.",
+        sentenceWithBlank = "____ 从来 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "迟到。:chídào.", "不:bù", "从来:cónglái"),
+        correctAnswer = "他,迟到。",
+        audioToSpeak = "他从来不迟到。"
+    ),
+    Exercise(
+        id = "u99_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节前后很热闹。",
+        targetPinyin = "Chūnjié qiánhòu hěn rènao.",
+        targetTranslation = "Sekitar Imlek sangat ramai.",
+        sentenceWithBlank = "____ 前后 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节:Chūnjié", "热闹。:rènao.", "很:hěn", "前后:qiánhòu"),
+        correctAnswer = "春节,热闹。",
+        audioToSpeak = "春节前后很热闹。"
+    ),
+    Exercise(
         id = "u99_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

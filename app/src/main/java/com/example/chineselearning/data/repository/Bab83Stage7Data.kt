@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u83_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张图片很好看。",
+        targetPinyin = "Zhèzhāng túpiàn hěn hǎokàn.",
+        targetTranslation = "Gambar ini sangat bagus.",
+        dialogueSpeakerText = "爷爷喜欢喝白酒。",
+        dialogueSpeakerPinyin = "Yéye xǐhuan hē báijiǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("图片:túpiàn", "好看。:hǎokàn.", "这张:Zhèzhāng", "很:hěn"),
+        correctAnswer = "这张,图片,很,好看。",
+        audioToSpeak = "这张图片很好看。"
+    ),
+    Exercise(
+        id = "u83_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷喜欢喝白酒。",
+        targetPinyin = "Yéye xǐhuan hē báijiǔ.",
+        targetTranslation = "Kakek suka minum arak putih tradisional.",
+        dialogueSpeakerText = "这张图片很好看。",
+        dialogueSpeakerPinyin = "Zhèzhāng túpiàn hěn hǎokàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喝:hē", "爷爷:Yéye", "白酒。:báijiǔ.", "喜欢:xǐhuan"),
+        correctAnswer = "爷爷,喜欢,喝,白酒。",
+        audioToSpeak = "爷爷喜欢喝白酒。"
+    ),
+    Exercise(
+        id = "u83_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张图片很好看。",
+        targetPinyin = "Zhèzhāng túpiàn hěn hǎokàn.",
+        targetTranslation = "Gambar ini sangat bagus.",
+        sentenceWithBlank = "____ 图片 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这张:Zhèzhāng", "好看。:hǎokàn.", "图片:túpiàn", "很:hěn"),
+        correctAnswer = "这张,好看。",
+        audioToSpeak = "这张图片很好看。"
+    ),
+    Exercise(
+        id = "u83_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷喜欢喝白酒。",
+        targetPinyin = "Yéye xǐhuan hē báijiǔ.",
+        targetTranslation = "Kakek suka minum arak putih tradisional.",
+        sentenceWithBlank = "____ 喜欢 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "白酒。:báijiǔ.", "喝:hē", "喜欢:xǐhuan"),
+        correctAnswer = "爷爷,白酒。",
+        audioToSpeak = "爷爷喜欢喝白酒。"
+    ),
+    Exercise(
         id = "u83_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

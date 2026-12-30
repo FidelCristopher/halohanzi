@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u77_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里一切都好。",
+        targetPinyin = "Zhèlǐ yíqiè dōu hǎo.",
+        targetTranslation = "Di sini semuanya baik-baik saja.",
+        dialogueSpeakerText = "这个例子很清楚。",
+        dialogueSpeakerPinyin = "Zhège lìzi hěn qīngchu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "都:dōu", "这里:Zhèlǐ", "一切:yíqiè"),
+        correctAnswer = "这里,一切,都,好。",
+        audioToSpeak = "这里一切都好。"
+    ),
+    Exercise(
+        id = "u77_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个例子很清楚。",
+        targetPinyin = "Zhège lìzi hěn qīngchu.",
+        targetTranslation = "Contoh ini sangat jelas.",
+        dialogueSpeakerText = "这里一切都好。",
+        dialogueSpeakerPinyin = "Zhèlǐ yíqiè dōu hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("例子:lìzi", "这个:Zhège", "清楚。:qīngchu.", "很:hěn"),
+        correctAnswer = "这个,例子,很,清楚。",
+        audioToSpeak = "这个例子很清楚。"
+    ),
+    Exercise(
+        id = "u77_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里一切都好。",
+        targetPinyin = "Zhèlǐ yíqiè dōu hǎo.",
+        targetTranslation = "Di sini semuanya baik-baik saja.",
+        sentenceWithBlank = "____ 一切 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "好。:hǎo.", "都:dōu", "一切:yíqiè"),
+        correctAnswer = "这里,好。",
+        audioToSpeak = "这里一切都好。"
+    ),
+    Exercise(
+        id = "u77_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个例子很清楚。",
+        targetPinyin = "Zhège lìzi hěn qīngchu.",
+        targetTranslation = "Contoh ini sangat jelas.",
+        sentenceWithBlank = "____ 例子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "清楚。:qīngchu.", "例子:lìzi", "很:hěn"),
+        correctAnswer = "这个,清楚。",
+        audioToSpeak = "这个例子很清楚。"
+    ),
+    Exercise(
         id = "u77_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

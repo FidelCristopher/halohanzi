@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u33_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条裤子有点儿短",
+        targetPinyin = "Zhètiáo kùzi yǒudiǎnr duǎn",
+        targetTranslation = "Celana ini agak kependekan.",
+        dialogueSpeakerText = "夏天穿短裤很凉快",
+        dialogueSpeakerPinyin = "Xiàtiān chuān duǎnkù hěn liángkuai",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有点儿:yǒudiǎnr", "裤子:kùzi", "这条:Zhètiáo", "短:duǎn"),
+        correctAnswer = "这条,裤子,有点儿,短",
+        audioToSpeak = "这条裤子有点儿短。"
+    ),
+    Exercise(
+        id = "u33_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天穿短裤很凉快",
+        targetPinyin = "Xiàtiān chuān duǎnkù hěn liángkuai",
+        targetTranslation = "Musim panas memakai celana pendek sangat sejuk.",
+        dialogueSpeakerText = "这条裤子有点儿短",
+        dialogueSpeakerPinyin = "Zhètiáo kùzi yǒudiǎnr duǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("夏天:Xiàtiān", "很:hěn", "短裤:duǎnkù", "凉快:liángkuai", "穿:chuān"),
+        correctAnswer = "夏天,穿,短裤,很,凉快",
+        audioToSpeak = "夏天穿短裤很凉快。"
+    ),
+    Exercise(
+        id = "u33_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条裤子有点儿短",
+        targetPinyin = "Zhètiáo kùzi yǒudiǎnr duǎn",
+        targetTranslation = "Celana ini agak kependekan.",
+        sentenceWithBlank = "____ 裤子 有点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "短:duǎn", "有点儿:yǒudiǎnr", "裤子:kùzi"),
+        correctAnswer = "这条,短",
+        audioToSpeak = "这条裤子有点儿短。"
+    ),
+    Exercise(
+        id = "u33_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天穿短裤很凉快",
+        targetPinyin = "Xiàtiān chuān duǎnkù hěn liángkuai",
+        targetTranslation = "Musim panas memakai celana pendek sangat sejuk.",
+        sentenceWithBlank = "____ 穿 短裤 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "凉快:liángkuai", "很:hěn", "短裤:duǎnkù"),
+        correctAnswer = "夏天,凉快",
+        audioToSpeak = "夏天穿短裤很凉快。"
+    ),
+    Exercise(
         id = "u33_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

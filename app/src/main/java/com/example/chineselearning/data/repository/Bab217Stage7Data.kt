@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u217_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门锁好自行车防止被小偷偷走",
+        targetPinyin = "Chūmén suǒ hǎo zìxíngchē fángzhǐ bèi xiǎotōu tōu zǒu",
+        targetTranslation = "Keluar rumah kunci sepeda baik-baik cegah dicuri pencuri.",
+        dialogueSpeakerText = "高温度煮沸可以杀死水中的细菌",
+        dialogueSpeakerPinyin = "Gāo wēndù zhǔfèi kěyǐ shā sǐ shuǐzhōng de xìjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("被:bèi", "防止:fángzhǐ", "偷:tōu", "锁:suǒ", "好:hǎo", "走:zǒu", "自行车:zìxíngchē", "小偷:xiǎotōu", "出门:Chūmén"),
+        correctAnswer = "出门,锁,好,自行车,防止,被,小偷,偷,走",
+        audioToSpeak = "出门锁好自行车防止被小偷偷走"
+    ),
+    Exercise(
+        id = "u217_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "高温度煮沸可以杀死水中的细菌",
+        targetPinyin = "Gāo wēndù zhǔfèi kěyǐ shā sǐ shuǐzhōng de xìjūn",
+        targetTranslation = "Merebus suhu tinggi bisa membunuh bakteri di dalam air.",
+        dialogueSpeakerText = "出门锁好自行车防止被小偷偷走",
+        dialogueSpeakerPinyin = "Chūmén suǒ hǎo zìxíngchē fángzhǐ bèi xiǎotōu tōu zǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("死:sǐ", "水中:shuǐzhōng", "温度:wēndù", "煮沸:zhǔfèi", "高:Gāo", "细菌:xìjūn", "杀:shā", "的:de", "可以:kěyǐ"),
+        correctAnswer = "高,温度,煮沸,可以,杀,死,水中,的,细菌",
+        audioToSpeak = "高温度煮沸可以杀死水中的细菌"
+    ),
+    Exercise(
+        id = "u217_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门锁好自行车防止被小偷偷走",
+        targetPinyin = "Chūmén suǒ hǎo zìxíngchē fángzhǐ bèi xiǎotōu tōu zǒu",
+        targetTranslation = "Keluar rumah kunci sepeda baik-baik cegah dicuri pencuri.",
+        sentenceWithBlank = "____ 锁 好 自行车 防止 被 小偷 偷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "走:zǒu", "被:bèi", "防止:fángzhǐ"),
+        correctAnswer = "出门,走",
+        audioToSpeak = "出门锁好自行车防止被小偷偷走"
+    ),
+    Exercise(
+        id = "u217_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "高温度煮沸可以杀死水中的细菌",
+        targetPinyin = "Gāo wēndù zhǔfèi kěyǐ shā sǐ shuǐzhōng de xìjūn",
+        targetTranslation = "Merebus suhu tinggi bisa membunuh bakteri di dalam air.",
+        sentenceWithBlank = "____ 温度 煮沸 可以 杀 死 水中 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("高:Gāo", "细菌:xìjūn", "死:sǐ", "水中:shuǐzhōng"),
+        correctAnswer = "高,细菌",
+        audioToSpeak = "高温度煮沸可以杀死水中的细菌"
+    ),
+    Exercise(
         id = "u217_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

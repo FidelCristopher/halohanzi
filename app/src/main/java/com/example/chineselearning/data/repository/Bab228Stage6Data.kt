@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u228_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天早晨朗读十分钟课文对语感很有帮助",
+        targetPinyin = "Měitiān zǎochén lǎngdú shífēnzhōng kèwén duì yǔgǎn hěn yǒu bāngzhù",
+        targetTranslation = "Membaca nyaring teks sepuluh menit tiap pagi sangat membantu rasa bahasa.",
+        dialogueSpeakerText = "她们从小学起就是亲密无间的好朋友",
+        dialogueSpeakerPinyin = "Tāmen cóng xiǎoxué qǐ jiùshì qīnmì wújiàn de hǎo péngyou",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("语感:yǔgǎn", "早晨:zǎochén", "有:yǒu", "帮助:bāngzhù", "每天:Měitiān", "朗读:lǎngdú", "十分钟:shífēnzhōng", "课文:kèwén", "很:hěn", "对:duì"),
+        correctAnswer = "每天,早晨,朗读,十分钟,课文,对,语感,很,有,帮助",
+        audioToSpeak = "每天早晨朗读十分钟课文对语感很有帮助"
+    ),
+    Exercise(
+        id = "u228_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她们从小学起就是亲密无间的好朋友",
+        targetPinyin = "Tāmen cóng xiǎoxué qǐ jiùshì qīnmì wújiàn de hǎo péngyou",
+        targetTranslation = "Mereka sejak SD adalah sahabat yang sangat akrab.",
+        dialogueSpeakerText = "每天早晨朗读十分钟课文对语感很有帮助",
+        dialogueSpeakerPinyin = "Měitiān zǎochén lǎngdú shífēnzhōng kèwén duì yǔgǎn hěn yǒu bāngzhù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "就是:jiùshì", "她们:Tāmen", "朋友:péngyou", "无间:wújiàn", "起:qǐ", "好:hǎo", "小学:xiǎoxué", "从:cóng", "亲密:qīnmì"),
+        correctAnswer = "她们,从,小学,起,就是,亲密,无间,的,好,朋友",
+        audioToSpeak = "她们从小学起就是亲密无间的好朋友"
+    ),
+    Exercise(
+        id = "u228_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天早晨朗读十分钟课文对语感很有帮助",
+        targetPinyin = "Měitiān zǎochén lǎngdú shífēnzhōng kèwén duì yǔgǎn hěn yǒu bāngzhù",
+        targetTranslation = "Membaca nyaring teks sepuluh menit tiap pagi sangat membantu rasa bahasa.",
+        sentenceWithBlank = "____ 早晨 朗读 十分钟 课文 对 语感 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "帮助:bāngzhù", "语感:yǔgǎn", "早晨:zǎochén"),
+        correctAnswer = "每天,帮助",
+        audioToSpeak = "每天早晨朗读十分钟课文对语感很有帮助"
+    ),
+    Exercise(
+        id = "u228_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她们从小学起就是亲密无间的好朋友",
+        targetPinyin = "Tāmen cóng xiǎoxué qǐ jiùshì qīnmì wújiàn de hǎo péngyou",
+        targetTranslation = "Mereka sejak SD adalah sahabat yang sangat akrab.",
+        sentenceWithBlank = "____ 从 小学 起 就是 亲密 无间 的 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她们:Tāmen", "朋友:péngyou", "的:de", "就是:jiùshì"),
+        correctAnswer = "她们,朋友",
+        audioToSpeak = "她们从小学起就是亲密无间的好朋友"
+    ),
+    Exercise(
         id = "u228_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

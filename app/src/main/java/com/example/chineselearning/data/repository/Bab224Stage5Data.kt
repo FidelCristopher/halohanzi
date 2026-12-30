@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u224_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "暴雨过后空气格外清新凉爽",
+        targetPinyin = "Bàoyǔ guòhòu kōngqì géwài qīngxīn liángshuǎng",
+        targetTranslation = "Setelah hujan badai udara luar biasa segar dan sejuk.",
+        dialogueSpeakerText = "这部电影已经拍完正在做后期剪辑",
+        dialogueSpeakerPinyin = "Zhèbù diànyǐng yǐjīng pāiwán zhèngzài zuò hòuqī jiǎnjí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("空气:kōngqì", "过后:guòhòu", "暴雨:Bàoyǔ", "清新:qīngxīn", "格外:géwài", "凉爽:liángshuǎng"),
+        correctAnswer = "暴雨,过后,空气,格外,清新,凉爽",
+        audioToSpeak = "暴雨过后空气格外清新凉爽"
+    ),
+    Exercise(
+        id = "u224_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影已经拍完正在做后期剪辑",
+        targetPinyin = "Zhèbù diànyǐng yǐjīng pāiwán zhèngzài zuò hòuqī jiǎnjí",
+        targetTranslation = "Film ini sudah selesai syuting, sedang tahap penyuntingan akhir.",
+        dialogueSpeakerText = "暴雨过后空气格外清新凉爽",
+        dialogueSpeakerPinyin = "Bàoyǔ guòhòu kōngqì géwài qīngxīn liángshuǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("做:zuò", "已经:yǐjīng", "后期:hòuqī", "正在:zhèngzài", "电影:diànyǐng", "拍完:pāiwán", "这部:Zhèbù", "剪辑:jiǎnjí"),
+        correctAnswer = "这部,电影,已经,拍完,正在,做,后期,剪辑",
+        audioToSpeak = "这部电影已经拍完正在做后期剪辑"
+    ),
+    Exercise(
+        id = "u224_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "暴雨过后空气格外清新凉爽",
+        targetPinyin = "Bàoyǔ guòhòu kōngqì géwài qīngxīn liángshuǎng",
+        targetTranslation = "Setelah hujan badai udara luar biasa segar dan sejuk.",
+        sentenceWithBlank = "____ 过后 空气 格外 清新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("暴雨:Bàoyǔ", "凉爽:liángshuǎng", "空气:kōngqì", "过后:guòhòu"),
+        correctAnswer = "暴雨,凉爽",
+        audioToSpeak = "暴雨过后空气格外清新凉爽"
+    ),
+    Exercise(
+        id = "u224_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影已经拍完正在做后期剪辑",
+        targetPinyin = "Zhèbù diànyǐng yǐjīng pāiwán zhèngzài zuò hòuqī jiǎnjí",
+        targetTranslation = "Film ini sudah selesai syuting, sedang tahap penyuntingan akhir.",
+        sentenceWithBlank = "____ 电影 已经 拍完 正在 做 后期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "剪辑:jiǎnjí", "做:zuò", "已经:yǐjīng"),
+        correctAnswer = "这部,剪辑",
+        audioToSpeak = "这部电影已经拍完正在做后期剪辑"
+    ),
+    Exercise(
         id = "u224_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

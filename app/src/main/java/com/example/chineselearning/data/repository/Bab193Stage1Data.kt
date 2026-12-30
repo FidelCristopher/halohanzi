@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab193Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u193_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "高度自律让她每天都很高效",
+        targetPinyin = "Gāodù zìlǜ ràng tā měitiān dōu hěn gāoxiào",
+        targetTranslation = "Disiplin diri yang tinggi membuatnya efisien setiap hari.",
+        dialogueSpeakerText = "大家都应该遵守课堂纪律",
+        dialogueSpeakerPinyin = "Dàjiā dōu yīnggāi zūnshǒu kètáng jìlǜ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "高度:Gāodù", "都:dōu", "高效:gāoxiào", "让:ràng", "她:tā", "每天:měitiān", "自律:zìlǜ"),
+        correctAnswer = "高度,自律,让,她,每天,都,很,高效",
+        audioToSpeak = "高度自律让她每天都很高效"
+    ),
+    Exercise(
+        id = "u193_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都应该遵守课堂纪律",
+        targetPinyin = "Dàjiā dōu yīnggāi zūnshǒu kètáng jìlǜ",
+        targetTranslation = "Semua orang harus mematuhi tata tertib kelas.",
+        dialogueSpeakerText = "高度自律让她每天都很高效",
+        dialogueSpeakerPinyin = "Gāodù zìlǜ ràng tā měitiān dōu hěn gāoxiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("应该:yīnggāi", "遵守:zūnshǒu", "大家:Dàjiā", "课堂:kètáng", "都:dōu", "纪律:jìlǜ"),
+        correctAnswer = "大家,都,应该,遵守,课堂,纪律",
+        audioToSpeak = "大家都应该遵守课堂纪律"
+    ),
+    Exercise(
+        id = "u193_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "高度自律让她每天都很高效",
+        targetPinyin = "Gāodù zìlǜ ràng tā měitiān dōu hěn gāoxiào",
+        targetTranslation = "Disiplin diri yang tinggi membuatnya efisien setiap hari.",
+        sentenceWithBlank = "____ 自律 让 她 每天 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("高度:Gāodù", "高效:gāoxiào", "很:hěn", "都:dōu"),
+        correctAnswer = "高度,高效",
+        audioToSpeak = "高度自律让她每天都很高效"
+    ),
+    Exercise(
+        id = "u193_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都应该遵守课堂纪律",
+        targetPinyin = "Dàjiā dōu yīnggāi zūnshǒu kètáng jìlǜ",
+        targetTranslation = "Semua orang harus mematuhi tata tertib kelas.",
+        sentenceWithBlank = "____ 都 应该 遵守 课堂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "纪律:jìlǜ", "应该:yīnggāi", "遵守:zūnshǒu"),
+        correctAnswer = "大家,纪律",
+        audioToSpeak = "大家都应该遵守课堂纪律"
+    ),
+    Exercise(
         id = "u193_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

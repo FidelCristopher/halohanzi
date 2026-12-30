@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u264_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下雪后的小镇美得像童话世界一样",
+        targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
+        targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+        dialogueSpeakerText = "相传这棵千年古树是当地居民种下的",
+        dialogueSpeakerPinyin = "Xiāngchuán zhèkē qiānnián gǔshù shì dāngdì jūmín zhòngxiàde",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小镇:xiǎozhèn", "后的:hòude", "世界:shìjiè", "像:xiàng", "童话:tónghuà", "一样:yíyàng", "下雪:Xiàxuě", "美得:měide"),
+        correctAnswer = "下雪,后的,小镇,美得,像,童话,世界,一样",
+        audioToSpeak = "下雪后的小镇美得像童话世界一样。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "相传这棵千年古树是当地居民种下的",
+        targetPinyin = "Xiāngchuán zhèkē qiānnián gǔshù shì dāngdì jūmín zhòngxiàde",
+        targetTranslation = "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
+        dialogueSpeakerText = "下雪后的小镇美得像童话世界一样",
+        dialogueSpeakerPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("当地:dāngdì", "种下的:zhòngxiàde", "这棵:zhèkē", "古树:gǔshù", "相传:Xiāngchuán", "居民:jūmín", "是:shì", "千年:qiānnián"),
+        correctAnswer = "相传,这棵,千年,古树,是,当地,居民,种下的",
+        audioToSpeak = "相传这棵千年古树是当地居民种下的。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下雪后的小镇美得像童话世界一样",
+        targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
+        targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
+        sentenceWithBlank = "____ 后的 小镇 美得 像 童话 世界 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下雪:Xiàxuě", "一样:yíyàng", "小镇:xiǎozhèn", "后的:hòude"),
+        correctAnswer = "下雪,一样",
+        audioToSpeak = "下雪后的小镇美得像童话世界一样。"
+    ),
+    Exercise(
+        id = "u264_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "相传这棵千年古树是当地居民种下的",
+        targetPinyin = "Xiāngchuán zhèkē qiānnián gǔshù shì dāngdì jūmín zhòngxiàde",
+        targetTranslation = "Menurut cerita turun-temurun, pohon kuno ini ditanam warga setempat.",
+        sentenceWithBlank = "____ 这棵 千年 古树 是 当地 居民 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("相传:Xiāngchuán", "种下的:zhòngxiàde", "当地:dāngdì", "这棵:zhèkē"),
+        correctAnswer = "相传,种下的",
+        audioToSpeak = "相传这棵千年古树是当地居民种下的。"
+    ),
+    Exercise(
         id = "u264_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

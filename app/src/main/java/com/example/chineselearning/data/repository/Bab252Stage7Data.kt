@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab252Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u252_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "刚煮好的汤非常烫喝的时候小心点",
+        targetPinyin = "Gāng zhǔhǎode tāng fēicháng tàng hēdeshíhou xiǎoxīndiǎn",
+        targetTranslation = "Sup yang baru matang sangat panas, hati-hati saat meminumnya.",
+        dialogueSpeakerText = "我在公园看到老人练武术耍木棍",
+        dialogueSpeakerPinyin = "Wǒzài gōngyuán kàndào lǎorén liàn wǔshù shuǎmù gùn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("煮好的:zhǔhǎode", "小心点:xiǎoxīndiǎn", "烫:tàng", "汤:tāng", "喝的时候:hēdeshíhou", "非常:fēicháng", "刚:Gāng"),
+        correctAnswer = "刚,煮好的,汤,非常,烫,喝的时候,小心点",
+        audioToSpeak = "刚煮好的汤非常烫喝的时候小心点。"
+    ),
+    Exercise(
+        id = "u252_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在公园看到老人练武术耍木棍",
+        targetPinyin = "Wǒzài gōngyuán kàndào lǎorén liàn wǔshù shuǎmù gùn",
+        targetTranslation = "Saya melihat lansia berlatih bela diri memainkan tongkat kayu di taman.",
+        dialogueSpeakerText = "刚煮好的汤非常烫喝的时候小心点",
+        dialogueSpeakerPinyin = "Gāng zhǔhǎode tāng fēicháng tàng hēdeshíhou xiǎoxīndiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("棍:gùn", "老人:lǎorén", "耍木:shuǎmù", "公园:gōngyuán", "看到:kàndào", "武术:wǔshù", "我在:Wǒzài", "练:liàn"),
+        correctAnswer = "我在,公园,看到,老人,练,武术,耍木,棍",
+        audioToSpeak = "我在公园看到老人练武术耍木棍。"
+    ),
+    Exercise(
+        id = "u252_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "刚煮好的汤非常烫喝的时候小心点",
+        targetPinyin = "Gāng zhǔhǎode tāng fēicháng tàng hēdeshíhou xiǎoxīndiǎn",
+        targetTranslation = "Sup yang baru matang sangat panas, hati-hati saat meminumnya.",
+        sentenceWithBlank = "____ 煮好的 汤 非常 烫 喝的时候 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("刚:Gāng", "小心点:xiǎoxīndiǎn", "煮好的:zhǔhǎode", "烫:tàng"),
+        correctAnswer = "刚,小心点",
+        audioToSpeak = "刚煮好的汤非常烫喝的时候小心点。"
+    ),
+    Exercise(
+        id = "u252_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在公园看到老人练武术耍木棍",
+        targetPinyin = "Wǒzài gōngyuán kàndào lǎorén liàn wǔshù shuǎmù gùn",
+        targetTranslation = "Saya melihat lansia berlatih bela diri memainkan tongkat kayu di taman.",
+        sentenceWithBlank = "____ 公园 看到 老人 练 武术 耍木 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我在:Wǒzài", "棍:gùn", "老人:lǎorén", "耍木:shuǎmù"),
+        correctAnswer = "我在,棍",
+        audioToSpeak = "我在公园看到老人练武术耍木棍。"
+    ),
+    Exercise(
         id = "u252_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

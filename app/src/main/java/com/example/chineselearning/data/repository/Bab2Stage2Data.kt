@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab2Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u2_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "同学们早上好",
+        targetPinyin = "Tóngxué men zǎoshang hǎo",
+        targetTranslation = "Selamat pagi teman-teman sekelas.",
+        dialogueSpeakerText = "他是她男朋友",
+        dialogueSpeakerPinyin = "Tā shì tā nánpéngyou",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("们:men", "同学:Tóngxué", "早上:zǎoshang", "好:hǎo"),
+        correctAnswer = "同学,们,早上,好",
+        audioToSpeak = "同学们早上好。"
+    ),
+    Exercise(
+        id = "u2_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是她男朋友",
+        targetPinyin = "Tā shì tā nánpéngyou",
+        targetTranslation = "Dia adalah pacar laki-lakinya.",
+        dialogueSpeakerText = "同学们早上好",
+        dialogueSpeakerPinyin = "Tóngxué men zǎoshang hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "男朋友:nánpéngyou", "是:shì", "她:tā"),
+        correctAnswer = "他,是,她,男朋友",
+        audioToSpeak = "他是她男朋友。"
+    ),
+    Exercise(
+        id = "u2_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "同学们早上好",
+        targetPinyin = "Tóngxué men zǎoshang hǎo",
+        targetTranslation = "Selamat pagi teman-teman sekelas.",
+        sentenceWithBlank = "____ 们 早上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("同学:Tóngxué", "好:hǎo", "们:men", "早上:zǎoshang"),
+        correctAnswer = "同学,好",
+        audioToSpeak = "同学们早上好。"
+    ),
+    Exercise(
+        id = "u2_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是她男朋友",
+        targetPinyin = "Tā shì tā nánpéngyou",
+        targetTranslation = "Dia adalah pacar laki-lakinya.",
+        sentenceWithBlank = "____ 是 她 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "男朋友:nánpéngyou", "是:shì", "她:tā"),
+        correctAnswer = "他,男朋友",
+        audioToSpeak = "他是她男朋友。"
+    ),
+    Exercise(
         id = "u2_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

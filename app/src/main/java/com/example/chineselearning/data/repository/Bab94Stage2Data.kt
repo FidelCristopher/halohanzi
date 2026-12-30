@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u94_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天要降温了。",
+        targetPinyin = "Míngtiān yào jiàngwēn le.",
+        targetTranslation = "Besok suhu akan turun.",
+        dialogueSpeakerText = "夏天经常有高温。",
+        dialogueSpeakerPinyin = "Xiàtiān jīngcháng yǒu gāowēn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "要:yào", "明天:Míngtiān", "降温:jiàngwēn"),
+        correctAnswer = "明天,要,降温,了。",
+        audioToSpeak = "明天要降温了。"
+    ),
+    Exercise(
+        id = "u94_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天经常有高温。",
+        targetPinyin = "Xiàtiān jīngcháng yǒu gāowēn.",
+        targetTranslation = "Musim panas sering bersuhu tinggi.",
+        dialogueSpeakerText = "明天要降温了。",
+        dialogueSpeakerPinyin = "Míngtiān yào jiàngwēn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("夏天:Xiàtiān", "高温。:gāowēn.", "有:yǒu", "经常:jīngcháng"),
+        correctAnswer = "夏天,经常,有,高温。",
+        audioToSpeak = "夏天经常有高温。"
+    ),
+    Exercise(
+        id = "u94_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天要降温了。",
+        targetPinyin = "Míngtiān yào jiàngwēn le.",
+        targetTranslation = "Besok suhu akan turun.",
+        sentenceWithBlank = "____ 要 降温 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "了。:le.", "要:yào", "降温:jiàngwēn"),
+        correctAnswer = "明天,了。",
+        audioToSpeak = "明天要降温了。"
+    ),
+    Exercise(
+        id = "u94_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天经常有高温。",
+        targetPinyin = "Xiàtiān jīngcháng yǒu gāowēn.",
+        targetTranslation = "Musim panas sering bersuhu tinggi.",
+        sentenceWithBlank = "____ 经常 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "高温。:gāowēn.", "有:yǒu", "经常:jīngcháng"),
+        correctAnswer = "夏天,高温。",
+        audioToSpeak = "夏天经常有高温。"
+    ),
+    Exercise(
         id = "u94_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

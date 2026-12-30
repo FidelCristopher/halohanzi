@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u177_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气开始好转了。",
+        targetPinyin = "Tiānqì kāishǐ hǎozhuǎn le.",
+        targetTranslation = "Cuaca mulai membaik.",
+        dialogueSpeakerText = "现在形势很好。",
+        dialogueSpeakerPinyin = "Xiànzài xíngshì hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "好转:hǎozhuǎn", "天气:Tiānqì", "开始:kāishǐ"),
+        correctAnswer = "天气,开始,好转,了。",
+        audioToSpeak = "天气开始好转了。"
+    ),
+    Exercise(
+        id = "u177_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在形势很好。",
+        targetPinyin = "Xiànzài xíngshì hěn hǎo.",
+        targetTranslation = "Situasi sekarang sangat baik.",
+        dialogueSpeakerText = "天气开始好转了。",
+        dialogueSpeakerPinyin = "Tiānqì kāishǐ hǎozhuǎn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("形势:xíngshì", "很:hěn", "好。:hǎo.", "现在:Xiànzài"),
+        correctAnswer = "现在,形势,很,好。",
+        audioToSpeak = "现在形势很好。"
+    ),
+    Exercise(
+        id = "u177_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气开始好转了。",
+        targetPinyin = "Tiānqì kāishǐ hǎozhuǎn le.",
+        targetTranslation = "Cuaca mulai membaik.",
+        sentenceWithBlank = "____ 开始 好转 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "了。:le.", "好转:hǎozhuǎn", "开始:kāishǐ"),
+        correctAnswer = "天气,了。",
+        audioToSpeak = "天气开始好转了。"
+    ),
+    Exercise(
+        id = "u177_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在形势很好。",
+        targetPinyin = "Xiànzài xíngshì hěn hǎo.",
+        targetTranslation = "Situasi sekarang sangat baik.",
+        sentenceWithBlank = "____ 形势 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "好。:hǎo.", "形势:xíngshì", "很:hěn"),
+        correctAnswer = "现在,好。",
+        audioToSpeak = "现在形势很好。"
+    ),
+    Exercise(
         id = "u177_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

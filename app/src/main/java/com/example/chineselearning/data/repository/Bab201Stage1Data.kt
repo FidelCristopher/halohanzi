@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u201_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她周末经常参加社区公益活动",
+        targetPinyin = "Tā zhōumò jīngcháng cānjiā shèqū gōngyì huódòng",
+        targetTranslation = "Dia akhir pekan sering ikut kegiatan sosial komunitas.",
+        dialogueSpeakerText = "许多爱心人士为灾区积极捐款",
+        dialogueSpeakerPinyin = "Xǔduō àixīn rénshì wèi zāiqū jījí juānkuǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("周末:zhōumò", "社区:shèqū", "参加:cānjiā", "公益:gōngyì", "她:Tā", "活动:huódòng", "经常:jīngcháng"),
+        correctAnswer = "她,周末,经常,参加,社区,公益,活动",
+        audioToSpeak = "她周末经常参加社区公益活动"
+    ),
+    Exercise(
+        id = "u201_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "许多爱心人士为灾区积极捐款",
+        targetPinyin = "Xǔduō àixīn rénshì wèi zāiqū jījí juānkuǎn",
+        targetTranslation = "Banyak dermawan aktif menyumbang dana untuk daerah bencana.",
+        dialogueSpeakerText = "她周末经常参加社区公益活动",
+        dialogueSpeakerPinyin = "Tā zhōumò jīngcháng cānjiā shèqū gōngyì huódòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("为:wèi", "捐款:juānkuǎn", "积极:jījí", "灾区:zāiqū", "许多:Xǔduō", "人士:rénshì", "爱心:àixīn"),
+        correctAnswer = "许多,爱心,人士,为,灾区,积极,捐款",
+        audioToSpeak = "许多爱心人士为灾区积极捐款"
+    ),
+    Exercise(
+        id = "u201_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她周末经常参加社区公益活动",
+        targetPinyin = "Tā zhōumò jīngcháng cānjiā shèqū gōngyì huódòng",
+        targetTranslation = "Dia akhir pekan sering ikut kegiatan sosial komunitas.",
+        sentenceWithBlank = "____ 周末 经常 参加 社区 公益 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "活动:huódòng", "周末:zhōumò", "社区:shèqū"),
+        correctAnswer = "她,活动",
+        audioToSpeak = "她周末经常参加社区公益活动"
+    ),
+    Exercise(
+        id = "u201_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "许多爱心人士为灾区积极捐款",
+        targetPinyin = "Xǔduō àixīn rénshì wèi zāiqū jījí juānkuǎn",
+        targetTranslation = "Banyak dermawan aktif menyumbang dana untuk daerah bencana.",
+        sentenceWithBlank = "____ 爱心 人士 为 灾区 积极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("许多:Xǔduō", "捐款:juānkuǎn", "为:wèi", "积极:jījí"),
+        correctAnswer = "许多,捐款",
+        audioToSpeak = "许多爱心人士为灾区积极捐款"
+    ),
+    Exercise(
         id = "u201_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

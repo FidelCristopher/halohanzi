@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u148_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的发音很标准。",
+        targetPinyin = "Nǐ de fāyīn hěn biāozhǔn.",
+        targetTranslation = "Pengucapanmu sangat standar.",
+        dialogueSpeakerText = "这首歌歌词真美。",
+        dialogueSpeakerPinyin = "Zhè shǒu gē gēcí zhēnměi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("发音:fāyīn", "很:hěn", "你:Nǐ", "的:de", "标准。:biāozhǔn."),
+        correctAnswer = "你,的,发音,很,标准。",
+        audioToSpeak = "你的发音很标准。"
+    ),
+    Exercise(
+        id = "u148_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌歌词真美。",
+        targetPinyin = "Zhè shǒu gē gēcí zhēnměi.",
+        targetTranslation = "Lirik lagu ini sungguh indah.",
+        dialogueSpeakerText = "你的发音很标准。",
+        dialogueSpeakerPinyin = "Nǐ de fāyīn hěn biāozhǔn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("歌词:gēcí", "这:Zhè", "歌:gē", "真美。:zhēnměi.", "首:shǒu"),
+        correctAnswer = "这,首,歌,歌词,真美。",
+        audioToSpeak = "这首歌歌词真美。"
+    ),
+    Exercise(
+        id = "u148_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的发音很标准。",
+        targetPinyin = "Nǐ de fāyīn hěn biāozhǔn.",
+        targetTranslation = "Pengucapanmu sangat standar.",
+        sentenceWithBlank = "____ 的 发音 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "标准。:biāozhǔn.", "发音:fāyīn", "很:hěn"),
+        correctAnswer = "你,标准。",
+        audioToSpeak = "你的发音很标准。"
+    ),
+    Exercise(
+        id = "u148_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌歌词真美。",
+        targetPinyin = "Zhè shǒu gē gēcí zhēnměi.",
+        targetTranslation = "Lirik lagu ini sungguh indah.",
+        sentenceWithBlank = "____ 首 歌 歌词 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "真美。:zhēnměi.", "歌词:gēcí", "歌:gē"),
+        correctAnswer = "这,真美。",
+        audioToSpeak = "这首歌歌词真美。"
+    ),
+    Exercise(
         id = "u148_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

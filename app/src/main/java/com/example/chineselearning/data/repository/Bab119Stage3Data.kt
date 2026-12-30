@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u119_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "米饭是我们的主食。",
+        targetPinyin = "Mǐfàn shì wǒmende zhǔshí.",
+        targetTranslation = "Nasi adalah makanan pokok kami.",
+        dialogueSpeakerText = "我们要节约粮食。",
+        dialogueSpeakerPinyin = "Wǒmen yào jiéyuē liángshi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("主食。:zhǔshí.", "是:shì", "米饭:Mǐfàn", "我们的:wǒmende"),
+        correctAnswer = "米饭,是,我们的,主食。",
+        audioToSpeak = "米饭是我们的主食。"
+    ),
+    Exercise(
+        id = "u119_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要节约粮食。",
+        targetPinyin = "Wǒmen yào jiéyuē liángshi.",
+        targetTranslation = "Kita harus menghemat bahan pangan.",
+        dialogueSpeakerText = "米饭是我们的主食。",
+        dialogueSpeakerPinyin = "Mǐfàn shì wǒmende zhǔshí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("节约:jiéyuē", "要:yào", "粮食。:liángshi.", "我们:Wǒmen"),
+        correctAnswer = "我们,要,节约,粮食。",
+        audioToSpeak = "我们要节约粮食。"
+    ),
+    Exercise(
+        id = "u119_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "米饭是我们的主食。",
+        targetPinyin = "Mǐfàn shì wǒmende zhǔshí.",
+        targetTranslation = "Nasi adalah makanan pokok kami.",
+        sentenceWithBlank = "____ 是 我们的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("米饭:Mǐfàn", "主食。:zhǔshí.", "是:shì", "我们的:wǒmende"),
+        correctAnswer = "米饭,主食。",
+        audioToSpeak = "米饭是我们的主食。"
+    ),
+    Exercise(
+        id = "u119_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要节约粮食。",
+        targetPinyin = "Wǒmen yào jiéyuē liángshi.",
+        targetTranslation = "Kita harus menghemat bahan pangan.",
+        sentenceWithBlank = "____ 要 节约 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "粮食。:liángshi.", "节约:jiéyuē", "要:yào"),
+        correctAnswer = "我们,粮食。",
+        audioToSpeak = "我们要节约粮食。"
+    ),
+    Exercise(
         id = "u119_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

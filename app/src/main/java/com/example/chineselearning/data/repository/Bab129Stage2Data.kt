@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u129_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹在学医学。",
+        targetPinyin = "Mèimei zài xué yīxué.",
+        targetTranslation = "Adik perempuan sedang belajar ilmu kedokteran.",
+        dialogueSpeakerText = "这药能治感冒。",
+        dialogueSpeakerPinyin = "Zhèyào néng zhì gǎnmào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "妹妹:Mèimei", "学:xué", "医学。:yīxué."),
+        correctAnswer = "妹妹,在,学,医学。",
+        audioToSpeak = "妹妹在学医学。"
+    ),
+    Exercise(
+        id = "u129_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这药能治感冒。",
+        targetPinyin = "Zhèyào néng zhì gǎnmào.",
+        targetTranslation = "Obat ini bisa menyembuhkan flu.",
+        dialogueSpeakerText = "妹妹在学医学。",
+        dialogueSpeakerPinyin = "Mèimei zài xué yīxué.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("感冒。:gǎnmào.", "治:zhì", "这药:Zhèyào", "能:néng"),
+        correctAnswer = "这药,能,治,感冒。",
+        audioToSpeak = "这药能治感冒。"
+    ),
+    Exercise(
+        id = "u129_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹在学医学。",
+        targetPinyin = "Mèimei zài xué yīxué.",
+        targetTranslation = "Adik perempuan sedang belajar ilmu kedokteran.",
+        sentenceWithBlank = "____ 在 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "医学。:yīxué.", "在:zài", "学:xué"),
+        correctAnswer = "妹妹,医学。",
+        audioToSpeak = "妹妹在学医学。"
+    ),
+    Exercise(
+        id = "u129_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这药能治感冒。",
+        targetPinyin = "Zhèyào néng zhì gǎnmào.",
+        targetTranslation = "Obat ini bisa menyembuhkan flu.",
+        sentenceWithBlank = "____ 能 治 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这药:Zhèyào", "感冒。:gǎnmào.", "治:zhì", "能:néng"),
+        correctAnswer = "这药,感冒。",
+        audioToSpeak = "这药能治感冒。"
+    ),
+    Exercise(
         id = "u129_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

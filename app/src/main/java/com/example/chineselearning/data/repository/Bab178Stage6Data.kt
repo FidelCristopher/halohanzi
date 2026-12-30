@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u178_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张照片很模糊。",
+        targetPinyin = "Zhè zhāng zhàopiàn hěn móhu.",
+        targetTranslation = "Foto ini sangat buram.",
+        dialogueSpeakerText = "他像孩子似的。",
+        dialogueSpeakerPinyin = "Tā xiàng háizi shìde.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("张:zhāng", "这:Zhè", "很:hěn", "照片:zhàopiàn", "模糊。:móhu."),
+        correctAnswer = "这,张,照片,很,模糊。",
+        audioToSpeak = "这张照片很模糊。"
+    ),
+    Exercise(
+        id = "u178_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他像孩子似的。",
+        targetPinyin = "Tā xiàng háizi shìde.",
+        targetTranslation = "Ia seperti anak kecil.",
+        dialogueSpeakerText = "这张照片很模糊。",
+        dialogueSpeakerPinyin = "Zhè zhāng zhàopiàn hěn móhu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("孩子:háizi", "他:Tā", "像:xiàng", "似的。:shìde."),
+        correctAnswer = "他,像,孩子,似的。",
+        audioToSpeak = "他像孩子似的。"
+    ),
+    Exercise(
+        id = "u178_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张照片很模糊。",
+        targetPinyin = "Zhè zhāng zhàopiàn hěn móhu.",
+        targetTranslation = "Foto ini sangat buram.",
+        sentenceWithBlank = "____ 张 照片 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "模糊。:móhu.", "张:zhāng", "很:hěn"),
+        correctAnswer = "这,模糊。",
+        audioToSpeak = "这张照片很模糊。"
+    ),
+    Exercise(
+        id = "u178_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他像孩子似的。",
+        targetPinyin = "Tā xiàng háizi shìde.",
+        targetTranslation = "Ia seperti anak kecil.",
+        sentenceWithBlank = "____ 像 孩子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "似的。:shìde.", "孩子:háizi", "像:xiàng"),
+        correctAnswer = "他,似的。",
+        audioToSpeak = "他像孩子似的。"
+    ),
+    Exercise(
         id = "u178_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

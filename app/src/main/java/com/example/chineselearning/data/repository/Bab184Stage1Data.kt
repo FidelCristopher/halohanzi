@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u184_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影好评很多。",
+        targetPinyin = "Zhè bù diànyǐng hǎopíng hěnduō.",
+        targetTranslation = "Film ini mendapat banyak ulasan positif.",
+        dialogueSpeakerText = "大家对他评价高。",
+        dialogueSpeakerPinyin = "Dàjiā duì tā píngjià gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "部:bù", "好评:hǎopíng", "电影:diànyǐng", "很多。:hěnduō."),
+        correctAnswer = "这,部,电影,好评,很多。",
+        audioToSpeak = "这部电影好评很多。"
+    ),
+    Exercise(
+        id = "u184_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家对他评价高。",
+        targetPinyin = "Dàjiā duì tā píngjià gāo.",
+        targetTranslation = "Penilaian semua orang terhadapnya tinggi.",
+        dialogueSpeakerText = "这部电影好评很多。",
+        dialogueSpeakerPinyin = "Zhè bù diànyǐng hǎopíng hěnduō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:tā", "高。:gāo.", "大家:Dàjiā", "对:duì", "评价:píngjià"),
+        correctAnswer = "大家,对,他,评价,高。",
+        audioToSpeak = "大家对他评价高。"
+    ),
+    Exercise(
+        id = "u184_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影好评很多。",
+        targetPinyin = "Zhè bù diànyǐng hǎopíng hěnduō.",
+        targetTranslation = "Film ini mendapat banyak ulasan positif.",
+        sentenceWithBlank = "____ 部 电影 好评 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "很多。:hěnduō.", "部:bù", "好评:hǎopíng"),
+        correctAnswer = "这,很多。",
+        audioToSpeak = "这部电影好评很多。"
+    ),
+    Exercise(
+        id = "u184_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家对他评价高。",
+        targetPinyin = "Dàjiā duì tā píngjià gāo.",
+        targetTranslation = "Penilaian semua orang terhadapnya tinggi.",
+        sentenceWithBlank = "____ 对 他 评价 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "高。:gāo.", "他:tā", "对:duì"),
+        correctAnswer = "大家,高。",
+        audioToSpeak = "大家对他评价高。"
+    ),
+    Exercise(
         id = "u184_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

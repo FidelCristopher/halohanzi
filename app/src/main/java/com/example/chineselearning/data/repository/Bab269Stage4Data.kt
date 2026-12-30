@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u269_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新能源汽车是今年车展的关注热点",
+        targetPinyin = "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn",
+        targetTranslation = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.",
+        dialogueSpeakerText = "老师重点讲解了这篇课文的语法难点",
+        dialogueSpeakerPinyin = "Lǎoshī zhòngdiǎn jiǎngjiěle zhèpiān kèwén de yǔfǎ nándiǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("车展:chēzhǎn", "热点:rèdiǎn", "的:de", "新能源汽车:Xīnnéngyuánqìchē", "关注:guānzhù", "今年:jīnnián", "是:shì"),
+        correctAnswer = "新能源汽车,是,今年,车展,的,关注,热点",
+        audioToSpeak = "新能源汽车是今年车展的关注热点。"
+    ),
+    Exercise(
+        id = "u269_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师重点讲解了这篇课文的语法难点",
+        targetPinyin = "Lǎoshī zhòngdiǎn jiǎngjiěle zhèpiān kèwén de yǔfǎ nándiǎn",
+        targetTranslation = "Guru menjelaskan secara khusus bagian tata bahasa yang sulit di teks ini.",
+        dialogueSpeakerText = "新能源汽车是今年车展的关注热点",
+        dialogueSpeakerPinyin = "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:Lǎoshī", "课文:kèwén", "难点:nándiǎn", "这篇:zhèpiān", "重点:zhòngdiǎn", "的:de", "语法:yǔfǎ", "讲解了:jiǎngjiěle"),
+        correctAnswer = "老师,重点,讲解了,这篇,课文,的,语法,难点",
+        audioToSpeak = "老师重点讲解了这篇课文的语法难点。"
+    ),
+    Exercise(
+        id = "u269_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新能源汽车是今年车展的关注热点",
+        targetPinyin = "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn",
+        targetTranslation = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.",
+        sentenceWithBlank = "____ 是 今年 车展 的 关注 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新能源汽车:Xīnnéngyuánqìchē", "热点:rèdiǎn", "车展:chēzhǎn", "的:de"),
+        correctAnswer = "新能源汽车,热点",
+        audioToSpeak = "新能源汽车是今年车展的关注热点。"
+    ),
+    Exercise(
+        id = "u269_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师重点讲解了这篇课文的语法难点",
+        targetPinyin = "Lǎoshī zhòngdiǎn jiǎngjiěle zhèpiān kèwén de yǔfǎ nándiǎn",
+        targetTranslation = "Guru menjelaskan secara khusus bagian tata bahasa yang sulit di teks ini.",
+        sentenceWithBlank = "____ 重点 讲解了 这篇 课文 的 语法 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "难点:nándiǎn", "课文:kèwén", "这篇:zhèpiān"),
+        correctAnswer = "老师,难点",
+        audioToSpeak = "老师重点讲解了这篇课文的语法难点。"
+    ),
+    Exercise(
         id = "u269_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

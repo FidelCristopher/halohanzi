@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab76Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u76_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师开始点名了。",
+        targetPinyin = "Lǎoshī kāishǐ diǎnmíng le.",
+        targetTranslation = "Guru mulai memanggil absen.",
+        dialogueSpeakerText = "我专门来看你。",
+        dialogueSpeakerPinyin = "Wǒ zhuānmén lái kàn nǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老师:Lǎoshī", "开始:kāishǐ", "了。:le.", "点名:diǎnmíng"),
+        correctAnswer = "老师,开始,点名,了。",
+        audioToSpeak = "老师开始点名了。"
+    ),
+    Exercise(
+        id = "u76_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我专门来看你。",
+        targetPinyin = "Wǒ zhuānmén lái kàn nǐ.",
+        targetTranslation = "Saya datang khusus untuk menemuimu.",
+        dialogueSpeakerText = "老师开始点名了。",
+        dialogueSpeakerPinyin = "Lǎoshī kāishǐ diǎnmíng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("来:lái", "我:Wǒ", "专门:zhuānmén", "看:kàn", "你。:nǐ."),
+        correctAnswer = "我,专门,来,看,你。",
+        audioToSpeak = "我专门来看你。"
+    ),
+    Exercise(
+        id = "u76_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师开始点名了。",
+        targetPinyin = "Lǎoshī kāishǐ diǎnmíng le.",
+        targetTranslation = "Guru mulai memanggil absen.",
+        sentenceWithBlank = "____ 开始 点名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "了。:le.", "开始:kāishǐ", "点名:diǎnmíng"),
+        correctAnswer = "老师,了。",
+        audioToSpeak = "老师开始点名了。"
+    ),
+    Exercise(
+        id = "u76_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我专门来看你。",
+        targetPinyin = "Wǒ zhuānmén lái kàn nǐ.",
+        targetTranslation = "Saya datang khusus untuk menemuimu.",
+        sentenceWithBlank = "____ 专门 来 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "来:lái", "专门:zhuānmén"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我专门来看你。"
+    ),
+    Exercise(
         id = "u76_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

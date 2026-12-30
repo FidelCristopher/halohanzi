@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u237_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小区门口贴了一张寻物启事",
+        targetPinyin = "Xiǎoqū ménkǒu tiēle yìzhāng xúnwù qǐshì",
+        targetTranslation = "Di gerbang kompleks ditempel selembar pengumuman barang hilang.",
+        dialogueSpeakerText = "出发前请仔细阅读注意事项",
+        dialogueSpeakerPinyin = "Chūfā qián qǐng zǐxì yuèdú zhùyì shìxiàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小区:Xiǎoqū", "一张:yìzhāng", "贴了:tiēle", "启事:qǐshì", "门口:ménkǒu", "寻物:xúnwù"),
+        correctAnswer = "小区,门口,贴了,一张,寻物,启事",
+        audioToSpeak = "小区门口贴了一张寻物启事。"
+    ),
+    Exercise(
+        id = "u237_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出发前请仔细阅读注意事项",
+        targetPinyin = "Chūfā qián qǐng zǐxì yuèdú zhùyì shìxiàng",
+        targetTranslation = "Sebelum berangkat, harap baca poin-poin penting dengan saksama.",
+        dialogueSpeakerText = "小区门口贴了一张寻物启事",
+        dialogueSpeakerPinyin = "Xiǎoqū ménkǒu tiēle yìzhāng xúnwù qǐshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("注意:zhùyì", "前:qián", "阅读:yuèdú", "出发:Chūfā", "请:qǐng", "仔细:zǐxì", "事项:shìxiàng"),
+        correctAnswer = "出发,前,请,仔细,阅读,注意,事项",
+        audioToSpeak = "出发前请仔细阅读注意事项。"
+    ),
+    Exercise(
+        id = "u237_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小区门口贴了一张寻物启事",
+        targetPinyin = "Xiǎoqū ménkǒu tiēle yìzhāng xúnwù qǐshì",
+        targetTranslation = "Di gerbang kompleks ditempel selembar pengumuman barang hilang.",
+        sentenceWithBlank = "____ 门口 贴了 一张 寻物 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小区:Xiǎoqū", "启事:qǐshì", "一张:yìzhāng", "贴了:tiēle"),
+        correctAnswer = "小区,启事",
+        audioToSpeak = "小区门口贴了一张寻物启事。"
+    ),
+    Exercise(
+        id = "u237_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出发前请仔细阅读注意事项",
+        targetPinyin = "Chūfā qián qǐng zǐxì yuèdú zhùyì shìxiàng",
+        targetTranslation = "Sebelum berangkat, harap baca poin-poin penting dengan saksama.",
+        sentenceWithBlank = "____ 前 请 仔细 阅读 注意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出发:Chūfā", "事项:shìxiàng", "注意:zhùyì", "前:qián"),
+        correctAnswer = "出发,事项",
+        audioToSpeak = "出发前请仔细阅读注意事项。"
+    ),
+    Exercise(
         id = "u237_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u247_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路边有一条排水沟走路小心别踩空",
+        targetPinyin = "Lùbiānyǒu yìtiáo páishuǐ gōu zǒulù xiǎoxīn bié cǎikōng",
+        targetTranslation = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok.",
+        dialogueSpeakerText = "及时抢救有效降低了事故的死亡率",
+        dialogueSpeakerPinyin = "Jíshí qiǎngjiù yǒuxiào jiàngdīle shìgù de sǐwáng lǜ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("路边有:Lùbiānyǒu", "小心:xiǎoxīn", "沟:gōu", "别:bié", "踩空:cǎikōng", "排水:páishuǐ", "走路:zǒulù", "一条:yìtiáo"),
+        correctAnswer = "路边有,一条,排水,沟,走路,小心,别,踩空",
+        audioToSpeak = "路边有一条排水沟走路小心别踩空。"
+    ),
+    Exercise(
+        id = "u247_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "及时抢救有效降低了事故的死亡率",
+        targetPinyin = "Jíshí qiǎngjiù yǒuxiào jiàngdīle shìgù de sǐwáng lǜ",
+        targetTranslation = "Pertolongan cepat efektif menurunkan tingkat kematian akibat kecelakaan.",
+        dialogueSpeakerText = "路边有一条排水沟走路小心别踩空",
+        dialogueSpeakerPinyin = "Lùbiānyǒu yìtiáo páishuǐ gōu zǒulù xiǎoxīn bié cǎikōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("死亡:sǐwáng", "有效:yǒuxiào", "事故:shìgù", "的:de", "率:lǜ", "抢救:qiǎngjiù", "及时:Jíshí", "降低了:jiàngdīle"),
+        correctAnswer = "及时,抢救,有效,降低了,事故,的,死亡,率",
+        audioToSpeak = "及时抢救有效降低了事故的死亡率。"
+    ),
+    Exercise(
+        id = "u247_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路边有一条排水沟走路小心别踩空",
+        targetPinyin = "Lùbiānyǒu yìtiáo páishuǐ gōu zǒulù xiǎoxīn bié cǎikōng",
+        targetTranslation = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok.",
+        sentenceWithBlank = "____ 一条 排水 沟 走路 小心 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路边有:Lùbiānyǒu", "踩空:cǎikōng", "小心:xiǎoxīn", "沟:gōu"),
+        correctAnswer = "路边有,踩空",
+        audioToSpeak = "路边有一条排水沟走路小心别踩空。"
+    ),
+    Exercise(
+        id = "u247_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "及时抢救有效降低了事故的死亡率",
+        targetPinyin = "Jíshí qiǎngjiù yǒuxiào jiàngdīle shìgù de sǐwáng lǜ",
+        targetTranslation = "Pertolongan cepat efektif menurunkan tingkat kematian akibat kecelakaan.",
+        sentenceWithBlank = "____ 抢救 有效 降低了 事故 的 死亡 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("及时:Jíshí", "率:lǜ", "死亡:sǐwáng", "有效:yǒuxiào"),
+        correctAnswer = "及时,率",
+        audioToSpeak = "及时抢救有效降低了事故的死亡率。"
+    ),
+    Exercise(
         id = "u247_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

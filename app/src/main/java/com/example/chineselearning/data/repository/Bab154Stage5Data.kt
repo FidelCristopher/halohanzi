@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u154_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我拿到了毕业证书。",
+        targetPinyin = "Wǒ nádào le bìyè zhèngshū.",
+        targetTranslation = "Saya sudah mendapat sertifikat kelulusan.",
+        dialogueSpeakerText = "三加二等于五。",
+        dialogueSpeakerPinyin = "Sān jiā èr děngyú wǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("证书。:zhèngshū.", "了:le", "我:Wǒ", "毕业:bìyè", "拿到:nádào"),
+        correctAnswer = "我,拿到,了,毕业,证书。",
+        audioToSpeak = "我拿到了毕业证书。"
+    ),
+    Exercise(
+        id = "u154_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "三加二等于五。",
+        targetPinyin = "Sān jiā èr děngyú wǔ.",
+        targetTranslation = "Tiga tambah dua sama dengan lima.",
+        dialogueSpeakerText = "我拿到了毕业证书。",
+        dialogueSpeakerPinyin = "Wǒ nádào le bìyè zhèngshū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("二:èr", "加:jiā", "等于:děngyú", "三:Sān", "五。:wǔ."),
+        correctAnswer = "三,加,二,等于,五。",
+        audioToSpeak = "三加二等于五。"
+    ),
+    Exercise(
+        id = "u154_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我拿到了毕业证书。",
+        targetPinyin = "Wǒ nádào le bìyè zhèngshū.",
+        targetTranslation = "Saya sudah mendapat sertifikat kelulusan.",
+        sentenceWithBlank = "____ 拿到 了 毕业 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "证书。:zhèngshū.", "了:le", "毕业:bìyè"),
+        correctAnswer = "我,证书。",
+        audioToSpeak = "我拿到了毕业证书。"
+    ),
+    Exercise(
+        id = "u154_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "三加二等于五。",
+        targetPinyin = "Sān jiā èr děngyú wǔ.",
+        targetTranslation = "Tiga tambah dua sama dengan lima.",
+        sentenceWithBlank = "____ 加 二 等于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("三:Sān", "五。:wǔ.", "二:èr", "加:jiā"),
+        correctAnswer = "三,五。",
+        audioToSpeak = "三加二等于五。"
+    ),
+    Exercise(
         id = "u154_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

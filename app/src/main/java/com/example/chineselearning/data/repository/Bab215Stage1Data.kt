@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u215_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "长途开车切忌疲劳驾驶一定要休息",
+        targetPinyin = "Chángtú kāichē qièjì píláo jiàshǐ yídìng yào xiūxi",
+        targetTranslation = "Menyetir jarak jauh pantang mengemudi lelah, wajib istirahat.",
+        dialogueSpeakerText = "如果身体感到任何不适请立刻告诉老师",
+        dialogueSpeakerPinyin = "Rúguǒ shēntǐ gǎndào rènhé búshì qǐng lìkè gàosu lǎoshī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("驾驶:jiàshǐ", "开车:kāichē", "要:yào", "休息:xiūxi", "疲劳:píláo", "一定:yídìng", "长途:Chángtú", "切忌:qièjì"),
+        correctAnswer = "长途,开车,切忌,疲劳,驾驶,一定,要,休息",
+        audioToSpeak = "长途开车切忌疲劳驾驶一定要休息"
+    ),
+    Exercise(
+        id = "u215_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "如果身体感到任何不适请立刻告诉老师",
+        targetPinyin = "Rúguǒ shēntǐ gǎndào rènhé búshì qǐng lìkè gàosu lǎoshī",
+        targetTranslation = "Jika badan merasa tidak nyaman harap segera beri tahu guru.",
+        dialogueSpeakerText = "长途开车切忌疲劳驾驶一定要休息",
+        dialogueSpeakerPinyin = "Chángtú kāichē qièjì píláo jiàshǐ yídìng yào xiūxi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:lǎoshī", "不适:búshì", "立刻:lìkè", "请:qǐng", "如果:Rúguǒ", "感到:gǎndào", "身体:shēntǐ", "告诉:gàosu", "任何:rènhé"),
+        correctAnswer = "如果,身体,感到,任何,不适,请,立刻,告诉,老师",
+        audioToSpeak = "如果身体感到任何不适请立刻告诉老师"
+    ),
+    Exercise(
+        id = "u215_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "长途开车切忌疲劳驾驶一定要休息",
+        targetPinyin = "Chángtú kāichē qièjì píláo jiàshǐ yídìng yào xiūxi",
+        targetTranslation = "Menyetir jarak jauh pantang mengemudi lelah, wajib istirahat.",
+        sentenceWithBlank = "____ 开车 切忌 疲劳 驾驶 一定 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("长途:Chángtú", "休息:xiūxi", "驾驶:jiàshǐ", "开车:kāichē"),
+        correctAnswer = "长途,休息",
+        audioToSpeak = "长途开车切忌疲劳驾驶一定要休息"
+    ),
+    Exercise(
+        id = "u215_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "如果身体感到任何不适请立刻告诉老师",
+        targetPinyin = "Rúguǒ shēntǐ gǎndào rènhé búshì qǐng lìkè gàosu lǎoshī",
+        targetTranslation = "Jika badan merasa tidak nyaman harap segera beri tahu guru.",
+        sentenceWithBlank = "____ 身体 感到 任何 不适 请 立刻 告诉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("如果:Rúguǒ", "老师:lǎoshī", "不适:búshì", "立刻:lìkè"),
+        correctAnswer = "如果,老师",
+        audioToSpeak = "如果身体感到任何不适请立刻告诉老师"
+    ),
+    Exercise(
         id = "u215_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

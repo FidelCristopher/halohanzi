@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u212_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工作累了去做个肩颈按摩真舒服",
+        targetPinyin = "Gōngzuò lèi le qù zuò ge jiānjǐng ànmó zhēn shūfu",
+        targetTranslation = "Lelah bekerja pergi pijat bahu dan leher sungguh nyaman.",
+        dialogueSpeakerText = "周末去郊外散步能很好地放松身心",
+        dialogueSpeakerPinyin = "Zhōumò qù jiāowài sànbù néng hěnhǎode fàngsōng shēnxīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("肩颈:jiānjǐng", "了:le", "做:zuò", "真:zhēn", "按摩:ànmó", "舒服:shūfu", "累:lèi", "工作:Gōngzuò", "个:ge", "去:qù"),
+        correctAnswer = "工作,累,了,去,做,个,肩颈,按摩,真,舒服",
+        audioToSpeak = "工作累了去做个肩颈按摩真舒服"
+    ),
+    Exercise(
+        id = "u212_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末去郊外散步能很好地放松身心",
+        targetPinyin = "Zhōumò qù jiāowài sànbù néng hěnhǎode fàngsōng shēnxīn",
+        targetTranslation = "Akhir pekan jalan-jalan ke pinggiran kota sangat merilekskan raga dan jiwa.",
+        dialogueSpeakerText = "工作累了去做个肩颈按摩真舒服",
+        dialogueSpeakerPinyin = "Gōngzuò lèi le qù zuò ge jiānjǐng ànmó zhēn shūfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("能:néng", "放松:fàngsōng", "散步:sànbù", "周末:Zhōumò", "去:qù", "身心:shēnxīn", "郊外:jiāowài", "很好地:hěnhǎode"),
+        correctAnswer = "周末,去,郊外,散步,能,很好地,放松,身心",
+        audioToSpeak = "周末去郊外散步能很好地放松身心"
+    ),
+    Exercise(
+        id = "u212_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工作累了去做个肩颈按摩真舒服",
+        targetPinyin = "Gōngzuò lèi le qù zuò ge jiānjǐng ànmó zhēn shūfu",
+        targetTranslation = "Lelah bekerja pergi pijat bahu dan leher sungguh nyaman.",
+        sentenceWithBlank = "____ 累 了 去 做 个 肩颈 按摩 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工作:Gōngzuò", "舒服:shūfu", "肩颈:jiānjǐng", "了:le"),
+        correctAnswer = "工作,舒服",
+        audioToSpeak = "工作累了去做个肩颈按摩真舒服"
+    ),
+    Exercise(
+        id = "u212_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末去郊外散步能很好地放松身心",
+        targetPinyin = "Zhōumò qù jiāowài sànbù néng hěnhǎode fàngsōng shēnxīn",
+        targetTranslation = "Akhir pekan jalan-jalan ke pinggiran kota sangat merilekskan raga dan jiwa.",
+        sentenceWithBlank = "____ 去 郊外 散步 能 很好地 放松 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "身心:shēnxīn", "能:néng", "放松:fàngsōng"),
+        correctAnswer = "周末,身心",
+        audioToSpeak = "周末去郊外散步能很好地放松身心"
+    ),
+    Exercise(
         id = "u212_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

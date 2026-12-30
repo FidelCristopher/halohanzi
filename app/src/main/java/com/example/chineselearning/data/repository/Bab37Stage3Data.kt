@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u37_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大门朝北开着",
+        targetPinyin = "Dàmén cháo běi kāizhe",
+        targetTranslation = "Pintu gerbang utama menghadap ke utara.",
+        dialogueSpeakerText = "北方冬天经常下雪",
+        dialogueSpeakerPinyin = "Běifāng dōngtiān jīngcháng xiàxuě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("北:běi", "大门:Dàmén", "朝:cháo", "开着:kāizhe"),
+        correctAnswer = "大门,朝,北,开着",
+        audioToSpeak = "大门朝北开着。"
+    ),
+    Exercise(
+        id = "u37_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北方冬天经常下雪",
+        targetPinyin = "Běifāng dōngtiān jīngcháng xiàxuě",
+        targetTranslation = "Musim dingin di utara sering turun salju.",
+        dialogueSpeakerText = "大门朝北开着",
+        dialogueSpeakerPinyin = "Dàmén cháo běi kāizhe",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("经常:jīngcháng", "冬天:dōngtiān", "下雪:xiàxuě", "北方:Běifāng"),
+        correctAnswer = "北方,冬天,经常,下雪",
+        audioToSpeak = "北方冬天经常下雪。"
+    ),
+    Exercise(
+        id = "u37_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大门朝北开着",
+        targetPinyin = "Dàmén cháo běi kāizhe",
+        targetTranslation = "Pintu gerbang utama menghadap ke utara.",
+        sentenceWithBlank = "____ 朝 北 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大门:Dàmén", "开着:kāizhe", "北:běi", "朝:cháo"),
+        correctAnswer = "大门,开着",
+        audioToSpeak = "大门朝北开着。"
+    ),
+    Exercise(
+        id = "u37_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北方冬天经常下雪",
+        targetPinyin = "Běifāng dōngtiān jīngcháng xiàxuě",
+        targetTranslation = "Musim dingin di utara sering turun salju.",
+        sentenceWithBlank = "____ 冬天 经常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北方:Běifāng", "下雪:xiàxuě", "经常:jīngcháng", "冬天:dōngtiān"),
+        correctAnswer = "北方,下雪",
+        audioToSpeak = "北方冬天经常下雪。"
+    ),
+    Exercise(
         id = "u37_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

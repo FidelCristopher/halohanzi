@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u169_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的人民很热情。",
+        targetPinyin = "Zhèlǐ de rénmín hěnrèqíng.",
+        targetTranslation = "Rakyat di sini sangat ramah.",
+        dialogueSpeakerText = "很多市民来公园。",
+        dialogueSpeakerPinyin = "Hěnduō shìmín lái gōngyuán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "人民:rénmín", "很热情。:hěnrèqíng.", "这里:Zhèlǐ"),
+        correctAnswer = "这里,的,人民,很热情。",
+        audioToSpeak = "这里的人民很热情。"
+    ),
+    Exercise(
+        id = "u169_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "很多市民来公园。",
+        targetPinyin = "Hěnduō shìmín lái gōngyuán.",
+        targetTranslation = "Banyak warga kota datang ke taman.",
+        dialogueSpeakerText = "这里的人民很热情。",
+        dialogueSpeakerPinyin = "Zhèlǐ de rénmín hěnrèqíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("来:lái", "市民:shìmín", "很多:Hěnduō", "公园。:gōngyuán."),
+        correctAnswer = "很多,市民,来,公园。",
+        audioToSpeak = "很多市民来公园。"
+    ),
+    Exercise(
+        id = "u169_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的人民很热情。",
+        targetPinyin = "Zhèlǐ de rénmín hěnrèqíng.",
+        targetTranslation = "Rakyat di sini sangat ramah.",
+        sentenceWithBlank = "____ 的 人民 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "很热情。:hěnrèqíng.", "的:de", "人民:rénmín"),
+        correctAnswer = "这里,很热情。",
+        audioToSpeak = "这里的人民很热情。"
+    ),
+    Exercise(
+        id = "u169_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "很多市民来公园。",
+        targetPinyin = "Hěnduō shìmín lái gōngyuán.",
+        targetTranslation = "Banyak warga kota datang ke taman.",
+        sentenceWithBlank = "____ 市民 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("很多:Hěnduō", "公园。:gōngyuán.", "来:lái", "市民:shìmín"),
+        correctAnswer = "很多,公园。",
+        audioToSpeak = "很多市民来公园。"
+    ),
+    Exercise(
         id = "u169_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

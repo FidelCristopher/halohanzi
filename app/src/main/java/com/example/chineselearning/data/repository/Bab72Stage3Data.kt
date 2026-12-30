@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u72_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她取得了好成绩。",
+        targetPinyin = "Tā qǔdé le hǎo chéngjì.",
+        targetTranslation = "Dia meraih nilai yang bagus.",
+        dialogueSpeakerText = "请加快速度。",
+        dialogueSpeakerPinyin = "Qǐng jiākuài sùdù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "取得:qǔdé", "好:hǎo", "她:Tā", "成绩。:chéngjì."),
+        correctAnswer = "她,取得,了,好,成绩。",
+        audioToSpeak = "她取得了好成绩。"
+    ),
+    Exercise(
+        id = "u72_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请加快速度。",
+        targetPinyin = "Qǐng jiākuài sùdù.",
+        targetTranslation = "Tolong percepat kecepatannya.",
+        dialogueSpeakerText = "她取得了好成绩。",
+        dialogueSpeakerPinyin = "Tā qǔdé le hǎo chéngjì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("加快:jiākuài", "速度。:sùdù.", "请:Qǐng"),
+        correctAnswer = "请,加快,速度。",
+        audioToSpeak = "请加快速度。"
+    ),
+    Exercise(
+        id = "u72_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她取得了好成绩。",
+        targetPinyin = "Tā qǔdé le hǎo chéngjì.",
+        targetTranslation = "Dia meraih nilai yang bagus.",
+        sentenceWithBlank = "____ 取得 了 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "成绩。:chéngjì.", "了:le", "取得:qǔdé"),
+        correctAnswer = "她,成绩。",
+        audioToSpeak = "她取得了好成绩。"
+    ),
+    Exercise(
+        id = "u72_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请加快速度。",
+        targetPinyin = "Qǐng jiākuài sùdù.",
+        targetTranslation = "Tolong percepat kecepatannya.",
+        sentenceWithBlank = "____ 加快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "速度。:sùdù.", "加快:jiākuài", "了:le"),
+        correctAnswer = "请,速度。",
+        audioToSpeak = "请加快速度。"
+    ),
+    Exercise(
         id = "u72_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

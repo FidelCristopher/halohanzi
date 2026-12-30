@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u34_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这块蛋糕真香",
+        targetPinyin = "Zhè kuài dàngāo zhēn xiāng",
+        targetTranslation = "Potongan kue ini harum sekali.",
+        dialogueSpeakerText = "我已经吃饱了",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng chī bǎo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("香:xiāng", "块:kuài", "真:zhēn", "这:Zhè", "蛋糕:dàngāo"),
+        correctAnswer = "这,块,蛋糕,真,香",
+        audioToSpeak = "这块蛋糕真香。"
+    ),
+    Exercise(
+        id = "u34_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经吃饱了",
+        targetPinyin = "Wǒ yǐjīng chī bǎo le",
+        targetTranslation = "Saya sudah kenyang.",
+        dialogueSpeakerText = "这块蛋糕真香",
+        dialogueSpeakerPinyin = "Zhè kuài dàngāo zhēn xiāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "了:le", "已经:yǐjīng", "饱:bǎo", "我:Wǒ"),
+        correctAnswer = "我,已经,吃,饱,了",
+        audioToSpeak = "我已经吃饱了。"
+    ),
+    Exercise(
+        id = "u34_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这块蛋糕真香",
+        targetPinyin = "Zhè kuài dàngāo zhēn xiāng",
+        targetTranslation = "Potongan kue ini harum sekali.",
+        sentenceWithBlank = "____ 块 蛋糕 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "香:xiāng", "块:kuài", "真:zhēn"),
+        correctAnswer = "这,香",
+        audioToSpeak = "这块蛋糕真香。"
+    ),
+    Exercise(
+        id = "u34_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经吃饱了",
+        targetPinyin = "Wǒ yǐjīng chī bǎo le",
+        targetTranslation = "Saya sudah kenyang.",
+        sentenceWithBlank = "____ 已经 吃 饱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "吃:chī", "已经:yǐjīng"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我已经吃饱了。"
+    ),
+    Exercise(
         id = "u34_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

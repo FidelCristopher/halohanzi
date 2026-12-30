@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab1Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u1_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是一名医生",
+        targetPinyin = "Tā shì yìmíng yīshēng",
+        targetTranslation = "Dia adalah seorang dokter.",
+        dialogueSpeakerText = "老师明天再见吧",
+        dialogueSpeakerPinyin = "Lǎoshī míngtiān zàijiàn ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "一名:yìmíng", "医生:yīshēng", "是:shì"),
+        correctAnswer = "他,是,一名,医生",
+        audioToSpeak = "他是一名医生。"
+    ),
+    Exercise(
+        id = "u1_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师明天再见吧",
+        targetPinyin = "Lǎoshī míngtiān zàijiàn ba",
+        targetTranslation = "Guru, sampai jumpa besok ya.",
+        dialogueSpeakerText = "他是一名医生",
+        dialogueSpeakerPinyin = "Tā shì yìmíng yīshēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:Lǎoshī", "明天:míngtiān", "再见:zàijiàn", "吧:ba"),
+        correctAnswer = "老师,明天,再见,吧",
+        audioToSpeak = "老师明天再见吧。"
+    ),
+    Exercise(
+        id = "u1_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是一名医生",
+        targetPinyin = "Tā shì yìmíng yīshēng",
+        targetTranslation = "Dia adalah seorang dokter.",
+        sentenceWithBlank = "____ 是 一名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "医生:yīshēng", "一名:yìmíng", "是:shì"),
+        correctAnswer = "他,医生",
+        audioToSpeak = "他是一名医生。"
+    ),
+    Exercise(
+        id = "u1_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师明天再见吧",
+        targetPinyin = "Lǎoshī míngtiān zàijiàn ba",
+        targetTranslation = "Guru, sampai jumpa besok ya.",
+        sentenceWithBlank = "____ 明天 再见 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "吧:ba", "明天:míngtiān", "再见:zàijiàn"),
+        correctAnswer = "老师,吧",
+        audioToSpeak = "老师明天再见吧。"
+    ),
+    Exercise(
         id = "u1_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

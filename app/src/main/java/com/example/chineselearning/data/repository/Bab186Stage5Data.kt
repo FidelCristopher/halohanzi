@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u186_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天和老朋友聊得真痛快",
+        targetPinyin = "Jīntiān hé lǎopéngyou liáo de zhēn tòngkuài",
+        targetTranslation = "Hari ini mengobrol dengan teman lama sungguh puas.",
+        dialogueSpeakerText = "周末我们一起去看喜剧吧",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen yìqǐ qù kàn xǐjù ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("得:de", "今天:Jīntiān", "和:hé", "老朋友:lǎopéngyou", "痛快:tòngkuài", "真:zhēn", "聊:liáo"),
+        correctAnswer = "今天,和,老朋友,聊,得,真,痛快",
+        audioToSpeak = "今天和老朋友聊得真痛快"
+    ),
+    Exercise(
+        id = "u186_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们一起去看喜剧吧",
+        targetPinyin = "Zhōumò wǒmen yìqǐ qù kàn xǐjù ba",
+        targetTranslation = "Akhir pekan ayo kita nonton komedi bersama.",
+        dialogueSpeakerText = "今天和老朋友聊得真痛快",
+        dialogueSpeakerPinyin = "Jīntiān hé lǎopéngyou liáo de zhēn tòngkuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看:kàn", "我们:wǒmen", "周末:Zhōumò", "吧:ba", "喜剧:xǐjù", "一起:yìqǐ", "去:qù"),
+        correctAnswer = "周末,我们,一起,去,看,喜剧,吧",
+        audioToSpeak = "周末我们一起去看喜剧吧"
+    ),
+    Exercise(
+        id = "u186_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天和老朋友聊得真痛快",
+        targetPinyin = "Jīntiān hé lǎopéngyou liáo de zhēn tòngkuài",
+        targetTranslation = "Hari ini mengobrol dengan teman lama sungguh puas.",
+        sentenceWithBlank = "____ 和 老朋友 聊 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "痛快:tòngkuài", "得:de", "和:hé"),
+        correctAnswer = "今天,痛快",
+        audioToSpeak = "今天和老朋友聊得真痛快"
+    ),
+    Exercise(
+        id = "u186_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们一起去看喜剧吧",
+        targetPinyin = "Zhōumò wǒmen yìqǐ qù kàn xǐjù ba",
+        targetTranslation = "Akhir pekan ayo kita nonton komedi bersama.",
+        sentenceWithBlank = "____ 我们 一起 去 看 喜剧 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "吧:ba", "看:kàn", "我们:wǒmen"),
+        correctAnswer = "周末,吧",
+        audioToSpeak = "周末我们一起去看喜剧吧"
+    ),
+    Exercise(
         id = "u186_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

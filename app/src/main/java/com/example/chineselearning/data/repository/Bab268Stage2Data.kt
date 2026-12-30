@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u268_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "充分准备之后他上台时信心十足",
+        targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
+        targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+        dialogueSpeakerText = "这杯鲜榨橙汁分量很足喝着很过瘾",
+        dialogueSpeakerPinyin = "Zhèbēi xiānzhà chéngzhī fènliàng hěnzú hēzhe hěn guòyǐn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("之后:zhīhòu", "上台:shàngtái", "时:shí", "充分:Chōngfèn", "信心:xìnxīn", "十足:shízú", "他:tā", "准备:zhǔnbèi"),
+        correctAnswer = "充分,准备,之后,他,上台,时,信心,十足",
+        audioToSpeak = "充分准备之后他上台时信心十足。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这杯鲜榨橙汁分量很足喝着很过瘾",
+        targetPinyin = "Zhèbēi xiānzhà chéngzhī fènliàng hěnzú hēzhe hěn guòyǐn",
+        targetTranslation = "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
+        dialogueSpeakerText = "充分准备之后他上台时信心十足",
+        dialogueSpeakerPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喝着:hēzhe", "橙汁:chéngzhī", "鲜榨:xiānzhà", "分量:fènliàng", "很足:hěnzú", "这杯:Zhèbēi", "过瘾:guòyǐn", "很:hěn"),
+        correctAnswer = "这杯,鲜榨,橙汁,分量,很足,喝着,很,过瘾",
+        audioToSpeak = "这杯鲜榨橙汁分量很足喝着很过瘾。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "充分准备之后他上台时信心十足",
+        targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
+        targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
+        sentenceWithBlank = "____ 准备 之后 他 上台 时 信心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("充分:Chōngfèn", "十足:shízú", "之后:zhīhòu", "上台:shàngtái"),
+        correctAnswer = "充分,十足",
+        audioToSpeak = "充分准备之后他上台时信心十足。"
+    ),
+    Exercise(
+        id = "u268_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这杯鲜榨橙汁分量很足喝着很过瘾",
+        targetPinyin = "Zhèbēi xiānzhà chéngzhī fènliàng hěnzú hēzhe hěn guòyǐn",
+        targetTranslation = "Porsi jus jeruk peras ini sangat penuh dan nikmat diminum.",
+        sentenceWithBlank = "____ 鲜榨 橙汁 分量 很足 喝着 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这杯:Zhèbēi", "过瘾:guòyǐn", "喝着:hēzhe", "橙汁:chéngzhī"),
+        correctAnswer = "这杯,过瘾",
+        audioToSpeak = "这杯鲜榨橙汁分量很足喝着很过瘾。"
+    ),
+    Exercise(
         id = "u268_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u81_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我订了机票。",
+        targetPinyin = "Wǒ dìng le jīpiào.",
+        targetTranslation = "Saya sudah memesan tiket pesawat.",
+        dialogueSpeakerText = "机票今天降价了。",
+        dialogueSpeakerPinyin = "Jīpiào jīntiān jiàngjià le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "订:dìng", "机票。:jīpiào.", "我:Wǒ"),
+        correctAnswer = "我,订,了,机票。",
+        audioToSpeak = "我订了机票。"
+    ),
+    Exercise(
+        id = "u81_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "机票今天降价了。",
+        targetPinyin = "Jīpiào jīntiān jiàngjià le.",
+        targetTranslation = "Tiket pesawat hari ini turun harga.",
+        dialogueSpeakerText = "我订了机票。",
+        dialogueSpeakerPinyin = "Wǒ dìng le jīpiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "机票:Jīpiào", "降价:jiàngjià", "今天:jīntiān"),
+        correctAnswer = "机票,今天,降价,了。",
+        audioToSpeak = "机票今天降价了。"
+    ),
+    Exercise(
+        id = "u81_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我订了机票。",
+        targetPinyin = "Wǒ dìng le jīpiào.",
+        targetTranslation = "Saya sudah memesan tiket pesawat.",
+        sentenceWithBlank = "____ 订 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "机票。:jīpiào.", "了:le", "订:dìng"),
+        correctAnswer = "我,机票。",
+        audioToSpeak = "我订了机票。"
+    ),
+    Exercise(
+        id = "u81_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "机票今天降价了。",
+        targetPinyin = "Jīpiào jīntiān jiàngjià le.",
+        targetTranslation = "Tiket pesawat hari ini turun harga.",
+        sentenceWithBlank = "____ 今天 降价 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("机票:Jīpiào", "了。:le.", "降价:jiàngjià", "今天:jīntiān"),
+        correctAnswer = "机票,了。",
+        audioToSpeak = "机票今天降价了。"
+    ),
+    Exercise(
         id = "u81_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

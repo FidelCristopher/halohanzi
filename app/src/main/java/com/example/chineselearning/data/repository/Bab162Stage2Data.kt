@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u162_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请在这里签字。",
+        targetPinyin = "Qǐng zài zhèlǐ qiānzì.",
+        targetTranslation = "Silakan tanda tangan di sini.",
+        dialogueSpeakerText = "我们签了合同。",
+        dialogueSpeakerPinyin = "Wǒmen qiān le hétóng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:zhèlǐ", "签字。:qiānzì.", "在:zài", "请:Qǐng"),
+        correctAnswer = "请,在,这里,签字。",
+        audioToSpeak = "请在这里签字。"
+    ),
+    Exercise(
+        id = "u162_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们签了合同。",
+        targetPinyin = "Wǒmen qiān le hétóng.",
+        targetTranslation = "Kami sudah menandatangani kontrak.",
+        dialogueSpeakerText = "请在这里签字。",
+        dialogueSpeakerPinyin = "Qǐng zài zhèlǐ qiānzì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "我们:Wǒmen", "签:qiān", "合同。:hétóng."),
+        correctAnswer = "我们,签,了,合同。",
+        audioToSpeak = "我们签了合同。"
+    ),
+    Exercise(
+        id = "u162_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请在这里签字。",
+        targetPinyin = "Qǐng zài zhèlǐ qiānzì.",
+        targetTranslation = "Silakan tanda tangan di sini.",
+        sentenceWithBlank = "____ 在 这里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "签字。:qiānzì.", "这里:zhèlǐ", "在:zài"),
+        correctAnswer = "请,签字。",
+        audioToSpeak = "请在这里签字。"
+    ),
+    Exercise(
+        id = "u162_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们签了合同。",
+        targetPinyin = "Wǒmen qiān le hétóng.",
+        targetTranslation = "Kami sudah menandatangani kontrak.",
+        sentenceWithBlank = "____ 签 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "合同。:hétóng.", "了:le", "签:qiān"),
+        correctAnswer = "我们,合同。",
+        audioToSpeak = "我们签了合同。"
+    ),
+    Exercise(
         id = "u162_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

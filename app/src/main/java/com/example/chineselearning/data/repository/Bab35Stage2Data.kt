@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u35_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张沙发非常软",
+        targetPinyin = "Zhè zhāng shāfā fēicháng ruǎn",
+        targetTranslation = "Sofa ini sangat empuk.",
+        dialogueSpeakerText = "离开房间记得关灯",
+        dialogueSpeakerPinyin = "Líkāi fángjiān jìde guān dēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "沙发:shāfā", "张:zhāng", "非常:fēicháng", "软:ruǎn"),
+        correctAnswer = "这,张,沙发,非常,软",
+        audioToSpeak = "这张沙发非常软。"
+    ),
+    Exercise(
+        id = "u35_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "离开房间记得关灯",
+        targetPinyin = "Líkāi fángjiān jìde guān dēng",
+        targetTranslation = "Meninggalkan kamar ingat matikan lampu.",
+        dialogueSpeakerText = "这张沙发非常软",
+        dialogueSpeakerPinyin = "Zhè zhāng shāfā fēicháng ruǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("灯:dēng", "离开:Líkāi", "房间:fángjiān", "记得:jìde", "关:guān"),
+        correctAnswer = "离开,房间,记得,关,灯",
+        audioToSpeak = "离开房间记得关灯。"
+    ),
+    Exercise(
+        id = "u35_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张沙发非常软",
+        targetPinyin = "Zhè zhāng shāfā fēicháng ruǎn",
+        targetTranslation = "Sofa ini sangat empuk.",
+        sentenceWithBlank = "____ 张 沙发 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "软:ruǎn", "沙发:shāfā", "张:zhāng"),
+        correctAnswer = "这,软",
+        audioToSpeak = "这张沙发非常软。"
+    ),
+    Exercise(
+        id = "u35_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "离开房间记得关灯",
+        targetPinyin = "Líkāi fángjiān jìde guān dēng",
+        targetTranslation = "Meninggalkan kamar ingat matikan lampu.",
+        sentenceWithBlank = "____ 房间 记得 关 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("离开:Líkāi", "灯:dēng", "房间:fángjiān", "记得:jìde"),
+        correctAnswer = "离开,灯",
+        audioToSpeak = "离开房间记得关灯。"
+    ),
+    Exercise(
         id = "u35_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

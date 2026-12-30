@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u135_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她正在寻找钥匙。",
+        targetPinyin = "Tā zhèngzài xúnzhǎo yàoshi.",
+        targetTranslation = "Dia sedang mencari kunci.",
+        dialogueSpeakerText = "请说得更具体。",
+        dialogueSpeakerPinyin = "Qǐng shuōde gèng jùtǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "钥匙。:yàoshi.", "她:Tā", "寻找:xúnzhǎo"),
+        correctAnswer = "她,正在,寻找,钥匙。",
+        audioToSpeak = "她正在寻找钥匙。"
+    ),
+    Exercise(
+        id = "u135_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请说得更具体。",
+        targetPinyin = "Qǐng shuōde gèng jùtǐ.",
+        targetTranslation = "Tolong jelaskan lebih spesifik.",
+        dialogueSpeakerText = "她正在寻找钥匙。",
+        dialogueSpeakerPinyin = "Tā zhèngzài xúnzhǎo yàoshi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("具体。:jùtǐ.", "更:gèng", "请:Qǐng", "说得:shuōde"),
+        correctAnswer = "请,说得,更,具体。",
+        audioToSpeak = "请说得更具体。"
+    ),
+    Exercise(
+        id = "u135_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她正在寻找钥匙。",
+        targetPinyin = "Tā zhèngzài xúnzhǎo yàoshi.",
+        targetTranslation = "Dia sedang mencari kunci.",
+        sentenceWithBlank = "____ 正在 寻找 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "钥匙。:yàoshi.", "正在:zhèngzài", "寻找:xúnzhǎo"),
+        correctAnswer = "她,钥匙。",
+        audioToSpeak = "她正在寻找钥匙。"
+    ),
+    Exercise(
+        id = "u135_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请说得更具体。",
+        targetPinyin = "Qǐng shuōde gèng jùtǐ.",
+        targetTranslation = "Tolong jelaskan lebih spesifik.",
+        sentenceWithBlank = "____ 说得 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "具体。:jùtǐ.", "更:gèng", "说得:shuōde"),
+        correctAnswer = "请,具体。",
+        audioToSpeak = "请说得更具体。"
+    ),
+    Exercise(
         id = "u135_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

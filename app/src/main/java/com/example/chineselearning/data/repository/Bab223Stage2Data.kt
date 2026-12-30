@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab223Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u223_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气转暖山上的积雪开始慢慢融化",
+        targetPinyin = "Tiānqì zhuǎnnuǎn shānshàng de jīxuě kāishǐ mànmàn rónghuà",
+        targetTranslation = "Cuaca menghangat, salju di gunung mulai perlahan mencair.",
+        dialogueSpeakerText = "请给我一瓶常温的矿泉水谢谢",
+        dialogueSpeakerPinyin = "Qǐng gěi wǒ yì píng chángwēn de kuàngquánshuǐ xièxie",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("转暖:zhuǎnnuǎn", "融化:rónghuà", "慢慢:mànmàn", "天气:Tiānqì", "的:de", "山上:shānshàng", "积雪:jīxuě", "开始:kāishǐ"),
+        correctAnswer = "天气,转暖,山上,的,积雪,开始,慢慢,融化",
+        audioToSpeak = "天气转暖山上的积雪开始慢慢融化"
+    ),
+    Exercise(
+        id = "u223_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请给我一瓶常温的矿泉水谢谢",
+        targetPinyin = "Qǐng gěi wǒ yì píng chángwēn de kuàngquánshuǐ xièxie",
+        targetTranslation = "Tolong beri saya sebotol air mineral suhu ruang, terima kasih.",
+        dialogueSpeakerText = "天气转暖山上的积雪开始慢慢融化",
+        dialogueSpeakerPinyin = "Tiānqì zhuǎnnuǎn shānshàng de jīxuě kāishǐ mànmàn rónghuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("瓶:píng", "请:Qǐng", "常温:chángwēn", "的:de", "我:wǒ", "谢谢:xièxie", "一:yì", "矿泉水:kuàngquánshuǐ", "给:gěi"),
+        correctAnswer = "请,给,我,一,瓶,常温,的,矿泉水,谢谢",
+        audioToSpeak = "请给我一瓶常温的矿泉水谢谢"
+    ),
+    Exercise(
+        id = "u223_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气转暖山上的积雪开始慢慢融化",
+        targetPinyin = "Tiānqì zhuǎnnuǎn shānshàng de jīxuě kāishǐ mànmàn rónghuà",
+        targetTranslation = "Cuaca menghangat, salju di gunung mulai perlahan mencair.",
+        sentenceWithBlank = "____ 转暖 山上 的 积雪 开始 慢慢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "融化:rónghuà", "转暖:zhuǎnnuǎn", "慢慢:mànmàn"),
+        correctAnswer = "天气,融化",
+        audioToSpeak = "天气转暖山上的积雪开始慢慢融化"
+    ),
+    Exercise(
+        id = "u223_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请给我一瓶常温的矿泉水谢谢",
+        targetPinyin = "Qǐng gěi wǒ yì píng chángwēn de kuàngquánshuǐ xièxie",
+        targetTranslation = "Tolong beri saya sebotol air mineral suhu ruang, terima kasih.",
+        sentenceWithBlank = "____ 给 我 一 瓶 常温 的 矿泉水 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "谢谢:xièxie", "瓶:píng", "常温:chángwēn"),
+        correctAnswer = "请,谢谢",
+        audioToSpeak = "请给我一瓶常温的矿泉水谢谢"
+    ),
+    Exercise(
         id = "u223_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

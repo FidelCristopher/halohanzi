@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u229_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "发送邮件前请再编辑检查一遍文字",
+        targetPinyin = "Fāsòng yóujiàn qián qǐng zài biānjí jiǎnchá yí biàn wénzì",
+        targetTranslation = "Sebelum kirim email tolong edit dan cek teks sekali lagi.",
+        dialogueSpeakerText = "他正在用电脑编写一个实用的小程序",
+        dialogueSpeakerPinyin = "Tā zhèngzài yòng diànnǎo biānxiě yí gè shíyòng de xiǎo chéngxù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("编辑:biānjí", "请:qǐng", "一:yí", "再:zài", "检查:jiǎnchá", "发送:Fāsòng", "邮件:yóujiàn", "遍:biàn", "文字:wénzì", "前:qián"),
+        correctAnswer = "发送,邮件,前,请,再,编辑,检查,一,遍,文字",
+        audioToSpeak = "发送邮件前请再编辑检查一遍文字"
+    ),
+    Exercise(
+        id = "u229_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他正在用电脑编写一个实用的小程序",
+        targetPinyin = "Tā zhèngzài yòng diànnǎo biānxiě yí gè shíyòng de xiǎo chéngxù",
+        targetTranslation = "Dia sedang menulis program kecil yang praktis di komputer.",
+        dialogueSpeakerText = "发送邮件前请再编辑检查一遍文字",
+        dialogueSpeakerPinyin = "Fāsòng yóujiàn qián qǐng zài biānjí jiǎnchá yí biàn wénzì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("个:gè", "用:yòng", "的:de", "电脑:diànnǎo", "程序:chéngxù", "他:Tā", "编写:biānxiě", "正在:zhèngzài", "一:yí", "小:xiǎo", "实用:shíyòng"),
+        correctAnswer = "他,正在,用,电脑,编写,一,个,实用,的,小,程序",
+        audioToSpeak = "他正在用电脑编写一个实用的小程序"
+    ),
+    Exercise(
+        id = "u229_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "发送邮件前请再编辑检查一遍文字",
+        targetPinyin = "Fāsòng yóujiàn qián qǐng zài biānjí jiǎnchá yí biàn wénzì",
+        targetTranslation = "Sebelum kirim email tolong edit dan cek teks sekali lagi.",
+        sentenceWithBlank = "____ 邮件 前 请 再 编辑 检查 一 遍 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("发送:Fāsòng", "文字:wénzì", "编辑:biānjí", "请:qǐng"),
+        correctAnswer = "发送,文字",
+        audioToSpeak = "发送邮件前请再编辑检查一遍文字"
+    ),
+    Exercise(
+        id = "u229_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他正在用电脑编写一个实用的小程序",
+        targetPinyin = "Tā zhèngzài yòng diànnǎo biānxiě yí gè shíyòng de xiǎo chéngxù",
+        targetTranslation = "Dia sedang menulis program kecil yang praktis di komputer.",
+        sentenceWithBlank = "____ 正在 用 电脑 编写 一 个 实用 的 小 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "程序:chéngxù", "个:gè", "用:yòng"),
+        correctAnswer = "他,程序",
+        audioToSpeak = "他正在用电脑编写一个实用的小程序"
+    ),
+    Exercise(
         id = "u229_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

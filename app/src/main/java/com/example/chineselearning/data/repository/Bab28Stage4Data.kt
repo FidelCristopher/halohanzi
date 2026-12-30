@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u28_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气这么好",
+        targetPinyin = "Jīntiān tiānqì zhème hǎo",
+        targetTranslation = "Cuaca hari ini secerah ini.",
+        dialogueSpeakerText = "这样写汉字更整齐",
+        dialogueSpeakerPinyin = "Zhèyàng xiě Hànzì gèng zhěngqí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "好:hǎo", "天气:tiānqì", "这么:zhème"),
+        correctAnswer = "今天,天气,这么,好",
+        audioToSpeak = "今天天气这么好。"
+    ),
+    Exercise(
+        id = "u28_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这样写汉字更整齐",
+        targetPinyin = "Zhèyàng xiě Hànzì gèng zhěngqí",
+        targetTranslation = "Menulis Hanzi seperti ini lebih rapi.",
+        dialogueSpeakerText = "今天天气这么好",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì zhème hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("写:xiě", "这样:Zhèyàng", "更:gèng", "整齐:zhěngqí", "汉字:Hànzì"),
+        correctAnswer = "这样,写,汉字,更,整齐",
+        audioToSpeak = "这样写汉字更整齐。"
+    ),
+    Exercise(
+        id = "u28_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气这么好",
+        targetPinyin = "Jīntiān tiānqì zhème hǎo",
+        targetTranslation = "Cuaca hari ini secerah ini.",
+        sentenceWithBlank = "____ 天气 这么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "好:hǎo", "天气:tiānqì", "这么:zhème"),
+        correctAnswer = "今天,好",
+        audioToSpeak = "今天天气这么好。"
+    ),
+    Exercise(
+        id = "u28_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这样写汉字更整齐",
+        targetPinyin = "Zhèyàng xiě Hànzì gèng zhěngqí",
+        targetTranslation = "Menulis Hanzi seperti ini lebih rapi.",
+        sentenceWithBlank = "____ 写 汉字 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这样:Zhèyàng", "整齐:zhěngqí", "写:xiě", "更:gèng"),
+        correctAnswer = "这样,整齐",
+        audioToSpeak = "这样写汉字更整齐。"
+    ),
+    Exercise(
         id = "u28_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

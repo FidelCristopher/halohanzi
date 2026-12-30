@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u124_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我立刻就回来。",
+        targetPinyin = "Wǒ lìkè jiù huílái.",
+        targetTranslation = "Saya akan segera kembali.",
+        dialogueSpeakerText = "墙上的画挂斜了。",
+        dialogueSpeakerPinyin = "Qiángshàng de huà guà xiéle.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "回来。:huílái.", "我:Wǒ", "立刻:lìkè"),
+        correctAnswer = "我,立刻,就,回来。",
+        audioToSpeak = "我立刻就回来。"
+    ),
+    Exercise(
+        id = "u124_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "墙上的画挂斜了。",
+        targetPinyin = "Qiángshàng de huà guà xiéle.",
+        targetTranslation = "Lukisan di dinding tergantung miring.",
+        dialogueSpeakerText = "我立刻就回来。",
+        dialogueSpeakerPinyin = "Wǒ lìkè jiù huílái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("画:huà", "挂:guà", "墙上:Qiángshàng", "斜了。:xiéle.", "的:de"),
+        correctAnswer = "墙上,的,画,挂,斜了。",
+        audioToSpeak = "墙上的画挂斜了。"
+    ),
+    Exercise(
+        id = "u124_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我立刻就回来。",
+        targetPinyin = "Wǒ lìkè jiù huílái.",
+        targetTranslation = "Saya akan segera kembali.",
+        sentenceWithBlank = "____ 立刻 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "回来。:huílái.", "就:jiù", "立刻:lìkè"),
+        correctAnswer = "我,回来。",
+        audioToSpeak = "我立刻就回来。"
+    ),
+    Exercise(
+        id = "u124_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "墙上的画挂斜了。",
+        targetPinyin = "Qiángshàng de huà guà xiéle.",
+        targetTranslation = "Lukisan di dinding tergantung miring.",
+        sentenceWithBlank = "____ 的 画 挂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("墙上:Qiángshàng", "斜了。:xiéle.", "画:huà", "挂:guà"),
+        correctAnswer = "墙上,斜了。",
+        audioToSpeak = "墙上的画挂斜了。"
+    ),
+    Exercise(
         id = "u124_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

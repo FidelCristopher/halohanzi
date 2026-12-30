@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u152_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是事实。",
+        targetPinyin = "Zhè shì shìshí.",
+        targetTranslation = "Ini adalah fakta.",
+        dialogueSpeakerText = "记者赶到了现场。",
+        dialogueSpeakerPinyin = "Jìzhě gǎndào le xiànchǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("事实。:shìshí.", "是:shì", "这:Zhè"),
+        correctAnswer = "这,是,事实。",
+        audioToSpeak = "这是事实。"
+    ),
+    Exercise(
+        id = "u152_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "记者赶到了现场。",
+        targetPinyin = "Jìzhě gǎndào le xiànchǎng.",
+        targetTranslation = "Wartawan segera tiba di lokasi kejadian.",
+        dialogueSpeakerText = "这是事实。",
+        dialogueSpeakerPinyin = "Zhè shì shìshí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("赶到:gǎndào", "现场。:xiànchǎng.", "记者:Jìzhě", "了:le"),
+        correctAnswer = "记者,赶到,了,现场。",
+        audioToSpeak = "记者赶到了现场。"
+    ),
+    Exercise(
+        id = "u152_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是事实。",
+        targetPinyin = "Zhè shì shìshí.",
+        targetTranslation = "Ini adalah fakta.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "事实。:shìshí.", "是:shì", "赶到:gǎndào"),
+        correctAnswer = "这,事实。",
+        audioToSpeak = "这是事实。"
+    ),
+    Exercise(
+        id = "u152_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "记者赶到了现场。",
+        targetPinyin = "Jìzhě gǎndào le xiànchǎng.",
+        targetTranslation = "Wartawan segera tiba di lokasi kejadian.",
+        sentenceWithBlank = "____ 赶到 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("记者:Jìzhě", "现场。:xiànchǎng.", "赶到:gǎndào", "了:le"),
+        correctAnswer = "记者,现场。",
+        audioToSpeak = "记者赶到了现场。"
+    ),
+    Exercise(
         id = "u152_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

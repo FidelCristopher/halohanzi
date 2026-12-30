@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u190_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "累了就闭上眼睛休息一会儿",
+        targetPinyin = "Lèi le jiù bì shàng yǎnjing xiūxi yíhuìr",
+        targetTranslation = "Kalau lelah tutuplah mata dan istirahat sebentar.",
+        dialogueSpeakerText = "他的脚踝扭伤后肿了起来",
+        dialogueSpeakerPinyin = "Tā de jiǎohuái niǔshāng hòu zhǒng le qǐlái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("休息:xiūxi", "闭:bì", "上:shàng", "眼睛:yǎnjing", "就:jiù", "了:le", "累:Lèi", "一会儿:yíhuìr"),
+        correctAnswer = "累,了,就,闭,上,眼睛,休息,一会儿",
+        audioToSpeak = "累了就闭上眼睛休息一会儿"
+    ),
+    Exercise(
+        id = "u190_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的脚踝扭伤后肿了起来",
+        targetPinyin = "Tā de jiǎohuái niǔshāng hòu zhǒng le qǐlái",
+        targetTranslation = "Pergelangan kakinya bengkak setelah terkilir.",
+        dialogueSpeakerText = "累了就闭上眼睛休息一会儿",
+        dialogueSpeakerPinyin = "Lèi le jiù bì shàng yǎnjing xiūxi yíhuìr",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("脚踝:jiǎohuái", "起来:qǐlái", "的:de", "他:Tā", "后:hòu", "扭伤:niǔshāng", "肿:zhǒng", "了:le"),
+        correctAnswer = "他,的,脚踝,扭伤,后,肿,了,起来",
+        audioToSpeak = "他的脚踝扭伤后肿了起来"
+    ),
+    Exercise(
+        id = "u190_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "累了就闭上眼睛休息一会儿",
+        targetPinyin = "Lèi le jiù bì shàng yǎnjing xiūxi yíhuìr",
+        targetTranslation = "Kalau lelah tutuplah mata dan istirahat sebentar.",
+        sentenceWithBlank = "____ 了 就 闭 上 眼睛 休息 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("累:Lèi", "一会儿:yíhuìr", "休息:xiūxi", "闭:bì"),
+        correctAnswer = "累,一会儿",
+        audioToSpeak = "累了就闭上眼睛休息一会儿"
+    ),
+    Exercise(
+        id = "u190_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的脚踝扭伤后肿了起来",
+        targetPinyin = "Tā de jiǎohuái niǔshāng hòu zhǒng le qǐlái",
+        targetTranslation = "Pergelangan kakinya bengkak setelah terkilir.",
+        sentenceWithBlank = "____ 的 脚踝 扭伤 后 肿 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "起来:qǐlái", "脚踝:jiǎohuái", "的:de"),
+        correctAnswer = "他,起来",
+        audioToSpeak = "他的脚踝扭伤后肿了起来"
+    ),
+    Exercise(
         id = "u190_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

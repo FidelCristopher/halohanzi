@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u136_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是一个奇迹。",
+        targetPinyin = "Zhè shì yīgè qíjì.",
+        targetTranslation = "Ini adalah sebuah keajaiban.",
+        dialogueSpeakerText = "她很伟大。",
+        dialogueSpeakerPinyin = "Tā hěn wěidà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "是:shì", "一个:yīgè", "奇迹。:qíjì."),
+        correctAnswer = "这,是,一个,奇迹。",
+        audioToSpeak = "这是一个奇迹。"
+    ),
+    Exercise(
+        id = "u136_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很伟大。",
+        targetPinyin = "Tā hěn wěidà.",
+        targetTranslation = "Dia sangat hebat.",
+        dialogueSpeakerText = "这是一个奇迹。",
+        dialogueSpeakerPinyin = "Zhè shì yīgè qíjì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("她:Tā", "很:hěn", "伟大。:wěidà."),
+        correctAnswer = "她,很,伟大。",
+        audioToSpeak = "她很伟大。"
+    ),
+    Exercise(
+        id = "u136_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是一个奇迹。",
+        targetPinyin = "Zhè shì yīgè qíjì.",
+        targetTranslation = "Ini adalah sebuah keajaiban.",
+        sentenceWithBlank = "____ 是 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "奇迹。:qíjì.", "是:shì", "一个:yīgè"),
+        correctAnswer = "这,奇迹。",
+        audioToSpeak = "这是一个奇迹。"
+    ),
+    Exercise(
+        id = "u136_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很伟大。",
+        targetPinyin = "Tā hěn wěidà.",
+        targetTranslation = "Dia sangat hebat.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "伟大。:wěidà.", "很:hěn", "这:Zhè"),
+        correctAnswer = "她,伟大。",
+        audioToSpeak = "她很伟大。"
+    ),
+    Exercise(
         id = "u136_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u129_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "门诊在一楼。",
+        targetPinyin = "Ménzhěn zài yī lóu.",
+        targetTranslation = "Klinik rawat jalan di lantai satu.",
+        dialogueSpeakerText = "医生正在诊断病情。",
+        dialogueSpeakerPinyin = "Yīshēng zhèngzài zhěnduàn bìngqíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "楼。:lóu.", "一:yī", "门诊:Ménzhěn"),
+        correctAnswer = "门诊,在,一,楼。",
+        audioToSpeak = "门诊在一楼。"
+    ),
+    Exercise(
+        id = "u129_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "医生正在诊断病情。",
+        targetPinyin = "Yīshēng zhèngzài zhěnduàn bìngqíng.",
+        targetTranslation = "Dokter sedang mendiagnosis penyakit.",
+        dialogueSpeakerText = "门诊在一楼。",
+        dialogueSpeakerPinyin = "Ménzhěn zài yī lóu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("医生:Yīshēng", "病情。:bìngqíng.", "正在:zhèngzài", "诊断:zhěnduàn"),
+        correctAnswer = "医生,正在,诊断,病情。",
+        audioToSpeak = "医生正在诊断病情。"
+    ),
+    Exercise(
+        id = "u129_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "门诊在一楼。",
+        targetPinyin = "Ménzhěn zài yī lóu.",
+        targetTranslation = "Klinik rawat jalan di lantai satu.",
+        sentenceWithBlank = "____ 在 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("门诊:Ménzhěn", "楼。:lóu.", "在:zài", "一:yī"),
+        correctAnswer = "门诊,楼。",
+        audioToSpeak = "门诊在一楼。"
+    ),
+    Exercise(
+        id = "u129_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "医生正在诊断病情。",
+        targetPinyin = "Yīshēng zhèngzài zhěnduàn bìngqíng.",
+        targetTranslation = "Dokter sedang mendiagnosis penyakit.",
+        sentenceWithBlank = "____ 正在 诊断 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("医生:Yīshēng", "病情。:bìngqíng.", "正在:zhèngzài", "诊断:zhěnduàn"),
+        correctAnswer = "医生,病情。",
+        audioToSpeak = "医生正在诊断病情。"
+    ),
+    Exercise(
         id = "u129_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

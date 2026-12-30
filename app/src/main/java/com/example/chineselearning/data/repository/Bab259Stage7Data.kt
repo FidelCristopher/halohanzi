@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab259Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u259_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "书架很久没擦上面落了一层灰尘",
+        targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
+        targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+        dialogueSpeakerText = "傍晚夕阳把我们的影子拉得很长",
+        dialogueSpeakerPinyin = "Bàngwǎn xīyáng bǎ wǒmende yǐngzi lāde hěn cháng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("书架:Shūjià", "很久:hěnjiǔ", "没:méi", "上面:shàngmiàn", "擦:cā", "落了:luòle", "灰尘:huīchén", "一层:yìcéng"),
+        correctAnswer = "书架,很久,没,擦,上面,落了,一层,灰尘",
+        audioToSpeak = "书架很久没擦上面落了一层灰尘。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚夕阳把我们的影子拉得很长",
+        targetPinyin = "Bàngwǎn xīyáng bǎ wǒmende yǐngzi lāde hěn cháng",
+        targetTranslation = "Matahari senja membuat bayangan kami memanjang jauh.",
+        dialogueSpeakerText = "书架很久没擦上面落了一层灰尘",
+        dialogueSpeakerPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("影子:yǐngzi", "长:cháng", "我们的:wǒmende", "拉得:lāde", "把:bǎ", "很:hěn", "傍晚:Bàngwǎn", "夕阳:xīyáng"),
+        correctAnswer = "傍晚,夕阳,把,我们的,影子,拉得,很,长",
+        audioToSpeak = "傍晚夕阳把我们的影子拉得很长。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "书架很久没擦上面落了一层灰尘",
+        targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
+        targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
+        sentenceWithBlank = "____ 很久 没 擦 上面 落了 一层 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("书架:Shūjià", "灰尘:huīchén", "很久:hěnjiǔ", "没:méi"),
+        correctAnswer = "书架,灰尘",
+        audioToSpeak = "书架很久没擦上面落了一层灰尘。"
+    ),
+    Exercise(
+        id = "u259_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚夕阳把我们的影子拉得很长",
+        targetPinyin = "Bàngwǎn xīyáng bǎ wǒmende yǐngzi lāde hěn cháng",
+        targetTranslation = "Matahari senja membuat bayangan kami memanjang jauh.",
+        sentenceWithBlank = "____ 夕阳 把 我们的 影子 拉得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "长:cháng", "影子:yǐngzi", "我们的:wǒmende"),
+        correctAnswer = "傍晚,长",
+        audioToSpeak = "傍晚夕阳把我们的影子拉得很长。"
+    ),
+    Exercise(
         id = "u259_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

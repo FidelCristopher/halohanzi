@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u192_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个孩子都有无限的潜力",
+        targetPinyin = "Měige háizi dōu yǒu wúxiàn de qiánlì",
+        targetTranslation = "Setiap anak memiliki potensi tak terbatas.",
+        dialogueSpeakerText = "学好一门语言需要下工夫",
+        dialogueSpeakerPinyin = "Xué hǎo yì mén yǔyán xūyào xià gōngfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("孩子:háizi", "潜力:qiánlì", "的:de", "都:dōu", "无限:wúxiàn", "有:yǒu", "每个:Měige"),
+        correctAnswer = "每个,孩子,都,有,无限,的,潜力",
+        audioToSpeak = "每个孩子都有无限的潜力"
+    ),
+    Exercise(
+        id = "u192_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学好一门语言需要下工夫",
+        targetPinyin = "Xué hǎo yì mén yǔyán xūyào xià gōngfu",
+        targetTranslation = "Menguasai sebuah bahasa butuh usaha tekun.",
+        dialogueSpeakerText = "每个孩子都有无限的潜力",
+        dialogueSpeakerPinyin = "Měige háizi dōu yǒu wúxiàn de qiánlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学:Xué", "下:xià", "一:yì", "门:mén", "好:hǎo", "语言:yǔyán", "工夫:gōngfu", "需要:xūyào"),
+        correctAnswer = "学,好,一,门,语言,需要,下,工夫",
+        audioToSpeak = "学好一门语言需要下工夫"
+    ),
+    Exercise(
+        id = "u192_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个孩子都有无限的潜力",
+        targetPinyin = "Měige háizi dōu yǒu wúxiàn de qiánlì",
+        targetTranslation = "Setiap anak memiliki potensi tak terbatas.",
+        sentenceWithBlank = "____ 孩子 都 有 无限 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měige", "潜力:qiánlì", "孩子:háizi", "的:de"),
+        correctAnswer = "每个,潜力",
+        audioToSpeak = "每个孩子都有无限的潜力"
+    ),
+    Exercise(
+        id = "u192_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学好一门语言需要下工夫",
+        targetPinyin = "Xué hǎo yì mén yǔyán xūyào xià gōngfu",
+        targetTranslation = "Menguasai sebuah bahasa butuh usaha tekun.",
+        sentenceWithBlank = "____ 好 一 门 语言 需要 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学:Xué", "工夫:gōngfu", "下:xià", "一:yì"),
+        correctAnswer = "学,工夫",
+        audioToSpeak = "学好一门语言需要下工夫"
+    ),
+    Exercise(
         id = "u192_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

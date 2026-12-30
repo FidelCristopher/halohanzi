@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u164_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我赞成你的意见。",
+        targetPinyin = "Wǒ zànchéng nǐ de yìjiàn.",
+        targetTranslation = "Saya setuju dengan pendapatmu.",
+        dialogueSpeakerText = "这个课针对初学者。",
+        dialogueSpeakerPinyin = "Zhège kè zhēnduì chūxuézhě.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "我:Wǒ", "意见。:yìjiàn.", "赞成:zànchéng", "的:de"),
+        correctAnswer = "我,赞成,你,的,意见。",
+        audioToSpeak = "我赞成你的意见。"
+    ),
+    Exercise(
+        id = "u164_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个课针对初学者。",
+        targetPinyin = "Zhège kè zhēnduì chūxuézhě.",
+        targetTranslation = "Kelas ini ditujukan untuk pemula.",
+        dialogueSpeakerText = "我赞成你的意见。",
+        dialogueSpeakerPinyin = "Wǒ zànchéng nǐ de yìjiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("课:kè", "初学者。:chūxuézhě.", "针对:zhēnduì", "这个:Zhège"),
+        correctAnswer = "这个,课,针对,初学者。",
+        audioToSpeak = "这个课针对初学者。"
+    ),
+    Exercise(
+        id = "u164_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我赞成你的意见。",
+        targetPinyin = "Wǒ zànchéng nǐ de yìjiàn.",
+        targetTranslation = "Saya setuju dengan pendapatmu.",
+        sentenceWithBlank = "____ 赞成 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "意见。:yìjiàn.", "你:nǐ", "赞成:zànchéng"),
+        correctAnswer = "我,意见。",
+        audioToSpeak = "我赞成你的意见。"
+    ),
+    Exercise(
+        id = "u164_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个课针对初学者。",
+        targetPinyin = "Zhège kè zhēnduì chūxuézhě.",
+        targetTranslation = "Kelas ini ditujukan untuk pemula.",
+        sentenceWithBlank = "____ 课 针对 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "初学者。:chūxuézhě.", "课:kè", "针对:zhēnduì"),
+        correctAnswer = "这个,初学者。",
+        audioToSpeak = "这个课针对初学者。"
+    ),
+    Exercise(
         id = "u164_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

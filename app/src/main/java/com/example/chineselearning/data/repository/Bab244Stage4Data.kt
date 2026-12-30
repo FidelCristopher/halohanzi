@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u244_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学外语时多模仿母语者的发音",
+        targetPinyin = "Xué wàiyǔ shí duō mófǎng mǔyǔzhě de fāyīn",
+        targetTranslation = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli.",
+        dialogueSpeakerText = "时装周舞台上的模特儿走得很有自信",
+        dialogueSpeakerPinyin = "Shízhuāngzhōu wǔtái shàng de mótèr zǒude hěnyǒu zìxìn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "模仿:mófǎng", "母语者:mǔyǔzhě", "外语:wàiyǔ", "发音:fāyīn", "的:de", "学:Xué", "多:duō"),
+        correctAnswer = "学,外语,时,多,模仿,母语者,的,发音",
+        audioToSpeak = "学外语时多模仿母语者的发音。"
+    ),
+    Exercise(
+        id = "u244_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时装周舞台上的模特儿走得很有自信",
+        targetPinyin = "Shízhuāngzhōu wǔtái shàng de mótèr zǒude hěnyǒu zìxìn",
+        targetTranslation = "Model di panggung pekan mode berjalan dengan sangat percaya diri.",
+        dialogueSpeakerText = "学外语时多模仿母语者的发音",
+        dialogueSpeakerPinyin = "Xué wàiyǔ shí duō mófǎng mǔyǔzhě de fāyīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上:shàng", "时装周:Shízhuāngzhōu", "舞台:wǔtái", "的:de", "模特儿:mótèr", "走得:zǒude", "很有:hěnyǒu", "自信:zìxìn"),
+        correctAnswer = "时装周,舞台,上,的,模特儿,走得,很有,自信",
+        audioToSpeak = "时装周舞台上的模特儿走得很有自信。"
+    ),
+    Exercise(
+        id = "u244_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学外语时多模仿母语者的发音",
+        targetPinyin = "Xué wàiyǔ shí duō mófǎng mǔyǔzhě de fāyīn",
+        targetTranslation = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli.",
+        sentenceWithBlank = "____ 外语 时 多 模仿 母语者 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学:Xué", "发音:fāyīn", "时:shí", "模仿:mófǎng"),
+        correctAnswer = "学,发音",
+        audioToSpeak = "学外语时多模仿母语者的发音。"
+    ),
+    Exercise(
+        id = "u244_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时装周舞台上的模特儿走得很有自信",
+        targetPinyin = "Shízhuāngzhōu wǔtái shàng de mótèr zǒude hěnyǒu zìxìn",
+        targetTranslation = "Model di panggung pekan mode berjalan dengan sangat percaya diri.",
+        sentenceWithBlank = "____ 舞台 上 的 模特儿 走得 很有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时装周:Shízhuāngzhōu", "自信:zìxìn", "上:shàng", "舞台:wǔtái"),
+        correctAnswer = "时装周,自信",
+        audioToSpeak = "时装周舞台上的模特儿走得很有自信。"
+    ),
+    Exercise(
         id = "u244_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

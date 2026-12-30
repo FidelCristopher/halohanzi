@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u82_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里可以停车吗？",
+        targetPinyin = "Zhèlǐ kěyǐ tíngchē ma?",
+        targetTranslation = "Apakah di sini boleh parkir?",
+        dialogueSpeakerText = "前面有一个停车场。",
+        dialogueSpeakerPinyin = "Qiánmiàn yǒu yígè tíngchēchǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吗？:ma?", "可以:kěyǐ", "这里:Zhèlǐ", "停车:tíngchē"),
+        correctAnswer = "这里,可以,停车,吗？",
+        audioToSpeak = "这里可以停车吗？"
+    ),
+    Exercise(
+        id = "u82_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面有一个停车场。",
+        targetPinyin = "Qiánmiàn yǒu yígè tíngchēchǎng.",
+        targetTranslation = "Di depan ada sebuah area parkir.",
+        dialogueSpeakerText = "这里可以停车吗？",
+        dialogueSpeakerPinyin = "Zhèlǐ kěyǐ tíngchē ma?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("前面:Qiánmiàn", "一个:yígè", "停车场。:tíngchēchǎng.", "有:yǒu"),
+        correctAnswer = "前面,有,一个,停车场。",
+        audioToSpeak = "前面有一个停车场。"
+    ),
+    Exercise(
+        id = "u82_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里可以停车吗？",
+        targetPinyin = "Zhèlǐ kěyǐ tíngchē ma?",
+        targetTranslation = "Apakah di sini boleh parkir?",
+        sentenceWithBlank = "____ 可以 停车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "吗？:ma?", "可以:kěyǐ", "停车:tíngchē"),
+        correctAnswer = "这里,吗？",
+        audioToSpeak = "这里可以停车吗？"
+    ),
+    Exercise(
+        id = "u82_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面有一个停车场。",
+        targetPinyin = "Qiánmiàn yǒu yígè tíngchēchǎng.",
+        targetTranslation = "Di depan ada sebuah area parkir.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "停车场。:tíngchēchǎng.", "一个:yígè", "有:yǒu"),
+        correctAnswer = "前面,停车场。",
+        audioToSpeak = "前面有一个停车场。"
+    ),
+    Exercise(
         id = "u82_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

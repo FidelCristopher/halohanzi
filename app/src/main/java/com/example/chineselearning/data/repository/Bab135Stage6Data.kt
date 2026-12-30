@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u135_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗摇着尾巴。",
+        targetPinyin = "Xiǎogǒu yáozhe wěiba.",
+        targetTranslation = "Anjing kecil menggoyangkan ekornya.",
+        dialogueSpeakerText = "这个地方非常神秘。",
+        dialogueSpeakerPinyin = "Zhègè dìfang fēicháng shénmì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小狗:Xiǎogǒu", "摇着:yáozhe", "尾巴。:wěiba."),
+        correctAnswer = "小狗,摇着,尾巴。",
+        audioToSpeak = "小狗摇着尾巴。"
+    ),
+    Exercise(
+        id = "u135_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个地方非常神秘。",
+        targetPinyin = "Zhègè dìfang fēicháng shénmì.",
+        targetTranslation = "Tempat ini sangat misterius.",
+        dialogueSpeakerText = "小狗摇着尾巴。",
+        dialogueSpeakerPinyin = "Xiǎogǒu yáozhe wěiba.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhègè", "地方:dìfang", "非常:fēicháng", "神秘。:shénmì."),
+        correctAnswer = "这个,地方,非常,神秘。",
+        audioToSpeak = "这个地方非常神秘。"
+    ),
+    Exercise(
+        id = "u135_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗摇着尾巴。",
+        targetPinyin = "Xiǎogǒu yáozhe wěiba.",
+        targetTranslation = "Anjing kecil menggoyangkan ekornya.",
+        sentenceWithBlank = "____ 摇着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "尾巴。:wěiba.", "摇着:yáozhe", "这个:Zhègè"),
+        correctAnswer = "小狗,尾巴。",
+        audioToSpeak = "小狗摇着尾巴。"
+    ),
+    Exercise(
+        id = "u135_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个地方非常神秘。",
+        targetPinyin = "Zhègè dìfang fēicháng shénmì.",
+        targetTranslation = "Tempat ini sangat misterius.",
+        sentenceWithBlank = "____ 地方 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "神秘。:shénmì.", "地方:dìfang", "非常:fēicháng"),
+        correctAnswer = "这个,神秘。",
+        audioToSpeak = "这个地方非常神秘。"
+    ),
+    Exercise(
         id = "u135_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

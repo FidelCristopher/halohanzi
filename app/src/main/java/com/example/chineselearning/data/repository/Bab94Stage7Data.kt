@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u94_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面忽然下雨了。",
+        targetPinyin = "Wàimiàn hūrán xià yǔ le.",
+        targetTranslation = "Di luar tiba-tiba turun hujan.",
+        dialogueSpeakerText = "今天倒很凉快。",
+        dialogueSpeakerPinyin = "Jīntiān dào hěn liángkuai.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("雨:yǔ", "忽然:hūrán", "外面:Wàimiàn", "下:xià", "了。:le."),
+        correctAnswer = "外面,忽然,下,雨,了。",
+        audioToSpeak = "外面忽然下雨了。"
+    ),
+    Exercise(
+        id = "u94_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天倒很凉快。",
+        targetPinyin = "Jīntiān dào hěn liángkuai.",
+        targetTranslation = "Hari ini justru sangat sejuk.",
+        dialogueSpeakerText = "外面忽然下雨了。",
+        dialogueSpeakerPinyin = "Wàimiàn hūrán xià yǔ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("凉快。:liángkuai.", "倒:dào", "很:hěn", "今天:Jīntiān"),
+        correctAnswer = "今天,倒,很,凉快。",
+        audioToSpeak = "今天倒很凉快。"
+    ),
+    Exercise(
+        id = "u94_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面忽然下雨了。",
+        targetPinyin = "Wàimiàn hūrán xià yǔ le.",
+        targetTranslation = "Di luar tiba-tiba turun hujan.",
+        sentenceWithBlank = "____ 忽然 下 雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了。:le.", "雨:yǔ", "忽然:hūrán"),
+        correctAnswer = "外面,了。",
+        audioToSpeak = "外面忽然下雨了。"
+    ),
+    Exercise(
+        id = "u94_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天倒很凉快。",
+        targetPinyin = "Jīntiān dào hěn liángkuai.",
+        targetTranslation = "Hari ini justru sangat sejuk.",
+        sentenceWithBlank = "____ 倒 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "凉快。:liángkuai.", "倒:dào", "很:hěn"),
+        correctAnswer = "今天,凉快。",
+        audioToSpeak = "今天倒很凉快。"
+    ),
+    Exercise(
         id = "u94_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

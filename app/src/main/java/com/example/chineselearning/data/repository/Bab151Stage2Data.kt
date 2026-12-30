@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u151_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我记忆很深刻。",
+        targetPinyin = "Wǒ jìyì hěn shēnkè.",
+        targetTranslation = "Ingatan saya sangat mendalam.",
+        dialogueSpeakerText = "我体会你的心情。",
+        dialogueSpeakerPinyin = "Wǒ tǐhuì nǐ de xīnqíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "深刻。:shēnkè.", "记忆:jìyì", "我:Wǒ"),
+        correctAnswer = "我,记忆,很,深刻。",
+        audioToSpeak = "我记忆很深刻。"
+    ),
+    Exercise(
+        id = "u151_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我体会你的心情。",
+        targetPinyin = "Wǒ tǐhuì nǐ de xīnqíng.",
+        targetTranslation = "Saya memahami perasaanmu.",
+        dialogueSpeakerText = "我记忆很深刻。",
+        dialogueSpeakerPinyin = "Wǒ jìyì hěn shēnkè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "你:nǐ", "我:Wǒ", "心情。:xīnqíng.", "体会:tǐhuì"),
+        correctAnswer = "我,体会,你,的,心情。",
+        audioToSpeak = "我体会你的心情。"
+    ),
+    Exercise(
+        id = "u151_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我记忆很深刻。",
+        targetPinyin = "Wǒ jìyì hěn shēnkè.",
+        targetTranslation = "Ingatan saya sangat mendalam.",
+        sentenceWithBlank = "____ 记忆 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "深刻。:shēnkè.", "很:hěn", "记忆:jìyì"),
+        correctAnswer = "我,深刻。",
+        audioToSpeak = "我记忆很深刻。"
+    ),
+    Exercise(
+        id = "u151_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我体会你的心情。",
+        targetPinyin = "Wǒ tǐhuì nǐ de xīnqíng.",
+        targetTranslation = "Saya memahami perasaanmu.",
+        sentenceWithBlank = "____ 体会 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "心情。:xīnqíng.", "的:de", "你:nǐ"),
+        correctAnswer = "我,心情。",
+        audioToSpeak = "我体会你的心情。"
+    ),
+    Exercise(
         id = "u151_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

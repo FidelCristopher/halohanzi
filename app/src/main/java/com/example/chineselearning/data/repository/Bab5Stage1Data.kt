@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u5_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上好精神真好",
+        targetPinyin = "Zǎoshang hǎo jīngshen zhēn hǎo",
+        targetTranslation = "Selamat pagi, kelihatan segar sekali.",
+        dialogueSpeakerText = "今天你来得真早",
+        dialogueSpeakerPinyin = "Jīntiān nǐ láide zhēn zǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("真:zhēn", "早上:Zǎoshang", "精神:jīngshen", "好:hǎo", "好:hǎo"),
+        correctAnswer = "早上,好,精神,真,好",
+        audioToSpeak = "早上好精神真好。"
+    ),
+    Exercise(
+        id = "u5_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天你来得真早",
+        targetPinyin = "Jīntiān nǐ láide zhēn zǎo",
+        targetTranslation = "Hari ini kamu datang pagi sekali.",
+        dialogueSpeakerText = "早上好精神真好",
+        dialogueSpeakerPinyin = "Zǎoshang hǎo jīngshen zhēn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "真:zhēn", "来得:láide", "今天:Jīntiān", "早:zǎo"),
+        correctAnswer = "今天,你,来得,真,早",
+        audioToSpeak = "今天你来得真早。"
+    ),
+    Exercise(
+        id = "u5_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上好精神真好",
+        targetPinyin = "Zǎoshang hǎo jīngshen zhēn hǎo",
+        targetTranslation = "Selamat pagi, kelihatan segar sekali.",
+        sentenceWithBlank = "____ 好 精神 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "好:hǎo", "真:zhēn", "精神:jīngshen"),
+        correctAnswer = "早上,好",
+        audioToSpeak = "早上好精神真好。"
+    ),
+    Exercise(
+        id = "u5_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天你来得真早",
+        targetPinyin = "Jīntiān nǐ láide zhēn zǎo",
+        targetTranslation = "Hari ini kamu datang pagi sekali.",
+        sentenceWithBlank = "____ 你 来得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "早:zǎo", "你:nǐ", "真:zhēn"),
+        correctAnswer = "今天,早",
+        audioToSpeak = "今天你来得真早。"
+    ),
+    Exercise(
         id = "u5_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

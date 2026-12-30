@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u148_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个词汇很常用。",
+        targetPinyin = "Zhège cíhuì hěn chángyòng.",
+        targetTranslation = "Kosakata ini sangat sering dipakai.",
+        dialogueSpeakerText = "这个字怎么读音？",
+        dialogueSpeakerPinyin = "Zhège zì zěnme dúyīn?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "常用。:chángyòng.", "词汇:cíhuì", "这个:Zhège"),
+        correctAnswer = "这个,词汇,很,常用。",
+        audioToSpeak = "这个词汇很常用。"
+    ),
+    Exercise(
+        id = "u148_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个字怎么读音？",
+        targetPinyin = "Zhège zì zěnme dúyīn?",
+        targetTranslation = "Bagaimana pelafalan huruf ini?",
+        dialogueSpeakerText = "这个词汇很常用。",
+        dialogueSpeakerPinyin = "Zhège cíhuì hěn chángyòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("怎么:zěnme", "字:zì", "读音？:dúyīn?", "这个:Zhège"),
+        correctAnswer = "这个,字,怎么,读音？",
+        audioToSpeak = "这个字怎么读音？"
+    ),
+    Exercise(
+        id = "u148_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个词汇很常用。",
+        targetPinyin = "Zhège cíhuì hěn chángyòng.",
+        targetTranslation = "Kosakata ini sangat sering dipakai.",
+        sentenceWithBlank = "____ 词汇 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "常用。:chángyòng.", "很:hěn", "词汇:cíhuì"),
+        correctAnswer = "这个,常用。",
+        audioToSpeak = "这个词汇很常用。"
+    ),
+    Exercise(
+        id = "u148_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个字怎么读音？",
+        targetPinyin = "Zhège zì zěnme dúyīn?",
+        targetTranslation = "Bagaimana pelafalan huruf ini?",
+        sentenceWithBlank = "____ 字 怎么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "读音？:dúyīn?", "怎么:zěnme", "字:zì"),
+        correctAnswer = "这个,读音？",
+        audioToSpeak = "这个字怎么读音？"
+    ),
+    Exercise(
         id = "u148_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

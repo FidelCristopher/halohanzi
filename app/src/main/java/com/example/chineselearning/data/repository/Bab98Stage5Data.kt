@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u98_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们应该互相帮助。",
+        targetPinyin = "Wǒmen yīnggāi hùxiāng bāngzhù.",
+        targetTranslation = "Kita seharusnya saling membantu.",
+        dialogueSpeakerText = "你将来想做什么？",
+        dialogueSpeakerPinyin = "Nǐ jiānglái xiǎng zuò shénme?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮助。:bāngzhù.", "我们:Wǒmen", "互相:hùxiāng", "应该:yīnggāi"),
+        correctAnswer = "我们,应该,互相,帮助。",
+        audioToSpeak = "我们应该互相帮助。"
+    ),
+    Exercise(
+        id = "u98_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你将来想做什么？",
+        targetPinyin = "Nǐ jiānglái xiǎng zuò shénme?",
+        targetTranslation = "Di masa depan kamu ingin melakukan apa?",
+        dialogueSpeakerText = "我们应该互相帮助。",
+        dialogueSpeakerPinyin = "Wǒmen yīnggāi hùxiāng bāngzhù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("什么？:shénme?", "做:zuò", "想:xiǎng", "将来:jiānglái", "你:Nǐ"),
+        correctAnswer = "你,将来,想,做,什么？",
+        audioToSpeak = "你将来想做什么？"
+    ),
+    Exercise(
+        id = "u98_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们应该互相帮助。",
+        targetPinyin = "Wǒmen yīnggāi hùxiāng bāngzhù.",
+        targetTranslation = "Kita seharusnya saling membantu.",
+        sentenceWithBlank = "____ 应该 互相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "帮助。:bāngzhù.", "互相:hùxiāng", "应该:yīnggāi"),
+        correctAnswer = "我们,帮助。",
+        audioToSpeak = "我们应该互相帮助。"
+    ),
+    Exercise(
+        id = "u98_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你将来想做什么？",
+        targetPinyin = "Nǐ jiānglái xiǎng zuò shénme?",
+        targetTranslation = "Di masa depan kamu ingin melakukan apa?",
+        sentenceWithBlank = "____ 将来 想 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "什么？:shénme?", "做:zuò", "想:xiǎng"),
+        correctAnswer = "你,什么？",
+        audioToSpeak = "你将来想做什么？"
+    ),
+    Exercise(
         id = "u98_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

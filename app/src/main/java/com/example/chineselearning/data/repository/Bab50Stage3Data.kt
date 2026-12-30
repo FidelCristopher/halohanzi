@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u50_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你新年快乐万事如意",
+        targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
+        targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
+        dialogueSpeakerText = "现在已经八点一刻了",
+        dialogueSpeakerPinyin = "Xiànzài yǐjīng bādiǎn yíkè le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("祝:Zhù", "你:nǐ", "快乐:kuàilè", "万事如意:wànshìrúyì", "新年:xīnnián"),
+        correctAnswer = "祝,你,新年,快乐,万事如意",
+        audioToSpeak = "祝你新年快乐万事如意。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在已经八点一刻了",
+        targetPinyin = "Xiànzài yǐjīng bādiǎn yíkè le",
+        targetTranslation = "Sekarang sudah pukul delapan lewat seperempat.",
+        dialogueSpeakerText = "祝你新年快乐万事如意",
+        dialogueSpeakerPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一刻:yíkè", "了:le", "已经:yǐjīng", "现在:Xiànzài", "八点:bādiǎn"),
+        correctAnswer = "现在,已经,八点,一刻,了",
+        audioToSpeak = "现在已经八点一刻了。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你新年快乐万事如意",
+        targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
+        targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
+        sentenceWithBlank = "____ 你 新年 快乐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "万事如意:wànshìrúyì", "你:nǐ", "快乐:kuàilè"),
+        correctAnswer = "祝,万事如意",
+        audioToSpeak = "祝你新年快乐万事如意。"
+    ),
+    Exercise(
+        id = "u50_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在已经八点一刻了",
+        targetPinyin = "Xiànzài yǐjīng bādiǎn yíkè le",
+        targetTranslation = "Sekarang sudah pukul delapan lewat seperempat.",
+        sentenceWithBlank = "____ 已经 八点 一刻 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "了:le", "一刻:yíkè", "已经:yǐjīng"),
+        correctAnswer = "现在,了",
+        audioToSpeak = "现在已经八点一刻了。"
+    ),
+    Exercise(
         id = "u50_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

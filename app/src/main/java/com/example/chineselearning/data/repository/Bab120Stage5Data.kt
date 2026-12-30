@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u120_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷会用毛笔写字。",
+        targetPinyin = "Yéye huì yòng máobǐ xiězì.",
+        targetTranslation = "Kakek bisa menulis menggunakan kuas kaligrafi.",
+        dialogueSpeakerText = "请借我一块橡皮。",
+        dialogueSpeakerPinyin = "Qǐng jiè wǒ yíkuài xiàngpí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爷爷:Yéye", "毛笔:máobǐ", "会:huì", "写字。:xiězì.", "用:yòng"),
+        correctAnswer = "爷爷,会,用,毛笔,写字。",
+        audioToSpeak = "爷爷会用毛笔写字。"
+    ),
+    Exercise(
+        id = "u120_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请借我一块橡皮。",
+        targetPinyin = "Qǐng jiè wǒ yíkuài xiàngpí.",
+        targetTranslation = "Tolong pinjami saya sebuah penghapus.",
+        dialogueSpeakerText = "爷爷会用毛笔写字。",
+        dialogueSpeakerPinyin = "Yéye huì yòng máobǐ xiězì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "借:jiè", "一块:yíkuài", "橡皮。:xiàngpí.", "请:Qǐng"),
+        correctAnswer = "请,借,我,一块,橡皮。",
+        audioToSpeak = "请借我一块橡皮。"
+    ),
+    Exercise(
+        id = "u120_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷会用毛笔写字。",
+        targetPinyin = "Yéye huì yòng máobǐ xiězì.",
+        targetTranslation = "Kakek bisa menulis menggunakan kuas kaligrafi.",
+        sentenceWithBlank = "____ 会 用 毛笔 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "写字。:xiězì.", "毛笔:máobǐ", "会:huì"),
+        correctAnswer = "爷爷,写字。",
+        audioToSpeak = "爷爷会用毛笔写字。"
+    ),
+    Exercise(
+        id = "u120_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请借我一块橡皮。",
+        targetPinyin = "Qǐng jiè wǒ yíkuài xiàngpí.",
+        targetTranslation = "Tolong pinjami saya sebuah penghapus.",
+        sentenceWithBlank = "____ 借 我 一块 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "橡皮。:xiàngpí.", "我:wǒ", "借:jiè"),
+        correctAnswer = "请,橡皮。",
+        audioToSpeak = "请借我一块橡皮。"
+    ),
+    Exercise(
         id = "u120_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u44_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末你打算去哪儿玩",
+        targetPinyin = "Zhōumònǐ dǎsuàn qù nǎr wán",
+        targetTranslation = "Akhir pekan kamu berencana jalan-jalan ke mana?",
+        dialogueSpeakerText = "夏天吃冰西瓜真解渴",
+        dialogueSpeakerPinyin = "Xiàtiān chībīng xīguā zhēn jiěkě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "玩:wán", "哪儿:nǎr", "打算:dǎsuàn", "周末你:Zhōumònǐ"),
+        correctAnswer = "周末你,打算,去,哪儿,玩",
+        audioToSpeak = "周末你打算去哪儿玩。"
+    ),
+    Exercise(
+        id = "u44_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天吃冰西瓜真解渴",
+        targetPinyin = "Xiàtiān chībīng xīguā zhēn jiěkě",
+        targetTranslation = "Musim panas makan semangka dingin sungguh melepas dahaga.",
+        dialogueSpeakerText = "周末你打算去哪儿玩",
+        dialogueSpeakerPinyin = "Zhōumònǐ dǎsuàn qù nǎr wán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃冰:chībīng", "夏天:Xiàtiān", "西瓜:xīguā", "解渴:jiěkě", "真:zhēn"),
+        correctAnswer = "夏天,吃冰,西瓜,真,解渴",
+        audioToSpeak = "夏天吃冰西瓜真解渴。"
+    ),
+    Exercise(
+        id = "u44_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末你打算去哪儿玩",
+        targetPinyin = "Zhōumònǐ dǎsuàn qù nǎr wán",
+        targetTranslation = "Akhir pekan kamu berencana jalan-jalan ke mana?",
+        sentenceWithBlank = "____ 打算 去 哪儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末你:Zhōumònǐ", "玩:wán", "去:qù", "哪儿:nǎr"),
+        correctAnswer = "周末你,玩",
+        audioToSpeak = "周末你打算去哪儿玩。"
+    ),
+    Exercise(
+        id = "u44_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天吃冰西瓜真解渴",
+        targetPinyin = "Xiàtiān chībīng xīguā zhēn jiěkě",
+        targetTranslation = "Musim panas makan semangka dingin sungguh melepas dahaga.",
+        sentenceWithBlank = "____ 吃冰 西瓜 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "解渴:jiěkě", "吃冰:chībīng", "西瓜:xīguā"),
+        correctAnswer = "夏天,解渴",
+        audioToSpeak = "夏天吃冰西瓜真解渴。"
+    ),
+    Exercise(
         id = "u44_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u126_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我今天腰疼。",
+        targetPinyin = "Wǒ jīntiān yāo téng.",
+        targetTranslation = "Pinggang saya sakit hari ini.",
+        dialogueSpeakerText = "爸爸背着孩子。",
+        dialogueSpeakerPinyin = "Bàba bèi zhe háizi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:jīntiān", "疼。:téng.", "我:Wǒ", "腰:yāo"),
+        correctAnswer = "我,今天,腰,疼。",
+        audioToSpeak = "我今天腰疼。"
+    ),
+    Exercise(
+        id = "u126_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸背着孩子。",
+        targetPinyin = "Bàba bèi zhe háizi.",
+        targetTranslation = "Ayah sedang menggendong anak.",
+        dialogueSpeakerText = "我今天腰疼。",
+        dialogueSpeakerPinyin = "Wǒ jīntiān yāo téng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("着:zhe", "孩子。:háizi.", "爸爸:Bàba", "背:bèi"),
+        correctAnswer = "爸爸,背,着,孩子。",
+        audioToSpeak = "爸爸背着孩子。"
+    ),
+    Exercise(
+        id = "u126_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我今天腰疼。",
+        targetPinyin = "Wǒ jīntiān yāo téng.",
+        targetTranslation = "Pinggang saya sakit hari ini.",
+        sentenceWithBlank = "____ 今天 腰 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "疼。:téng.", "今天:jīntiān", "腰:yāo"),
+        correctAnswer = "我,疼。",
+        audioToSpeak = "我今天腰疼。"
+    ),
+    Exercise(
+        id = "u126_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸背着孩子。",
+        targetPinyin = "Bàba bèi zhe háizi.",
+        targetTranslation = "Ayah sedang menggendong anak.",
+        sentenceWithBlank = "____ 背 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "孩子。:háizi.", "着:zhe", "背:bèi"),
+        correctAnswer = "爸爸,孩子。",
+        audioToSpeak = "爸爸背着孩子。"
+    ),
+    Exercise(
         id = "u126_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

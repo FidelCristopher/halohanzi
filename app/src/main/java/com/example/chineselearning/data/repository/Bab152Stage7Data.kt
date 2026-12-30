@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u152_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这份工作看重学历。",
+        targetPinyin = "Zhèfèn gōngzuò kànzhòng xuélì.",
+        targetTranslation = "Pekerjaan ini mementingkan latar pendidikan.",
+        dialogueSpeakerText = "妈妈做了葱油饼。",
+        dialogueSpeakerPinyin = "Māma zuò le cōngyóu bǐng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作:gōngzuò", "这份:Zhèfèn", "看重:kànzhòng", "学历。:xuélì."),
+        correctAnswer = "这份,工作,看重,学历。",
+        audioToSpeak = "这份工作看重学历。"
+    ),
+    Exercise(
+        id = "u152_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈做了葱油饼。",
+        targetPinyin = "Māma zuò le cōngyóu bǐng.",
+        targetTranslation = "Ibu membuat kue pipih daun bawang.",
+        dialogueSpeakerText = "这份工作看重学历。",
+        dialogueSpeakerPinyin = "Zhèfèn gōngzuò kànzhòng xuélì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "妈妈:Māma", "饼。:bǐng.", "葱油:cōngyóu", "做:zuò"),
+        correctAnswer = "妈妈,做,了,葱油,饼。",
+        audioToSpeak = "妈妈做了葱油饼。"
+    ),
+    Exercise(
+        id = "u152_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这份工作看重学历。",
+        targetPinyin = "Zhèfèn gōngzuò kànzhòng xuélì.",
+        targetTranslation = "Pekerjaan ini mementingkan latar pendidikan.",
+        sentenceWithBlank = "____ 工作 看重 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这份:Zhèfèn", "学历。:xuélì.", "工作:gōngzuò", "看重:kànzhòng"),
+        correctAnswer = "这份,学历。",
+        audioToSpeak = "这份工作看重学历。"
+    ),
+    Exercise(
+        id = "u152_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈做了葱油饼。",
+        targetPinyin = "Māma zuò le cōngyóu bǐng.",
+        targetTranslation = "Ibu membuat kue pipih daun bawang.",
+        sentenceWithBlank = "____ 做 了 葱油 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "饼。:bǐng.", "了:le", "葱油:cōngyóu"),
+        correctAnswer = "妈妈,饼。",
+        audioToSpeak = "妈妈做了葱油饼。"
+    ),
+    Exercise(
         id = "u152_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

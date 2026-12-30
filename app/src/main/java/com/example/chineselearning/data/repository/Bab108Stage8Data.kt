@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u108_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要深入了解。",
+        targetPinyin = "Wǒmen yào shēnrù liǎojiě.",
+        targetTranslation = "Kita harus memahami secara mendalam.",
+        dialogueSpeakerText = "手机已经很普及。",
+        dialogueSpeakerPinyin = "Shǒujī yǐjīng hěn pǔjí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了解。:liǎojiě.", "深入:shēnrù", "要:yào", "我们:Wǒmen"),
+        correctAnswer = "我们,要,深入,了解。",
+        audioToSpeak = "我们要深入了解。"
+    ),
+    Exercise(
+        id = "u108_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机已经很普及。",
+        targetPinyin = "Shǒujī yǐjīng hěn pǔjí.",
+        targetTranslation = "Ponsel sudah sangat meluas.",
+        dialogueSpeakerText = "我们要深入了解。",
+        dialogueSpeakerPinyin = "Wǒmen yào shēnrù liǎojiě.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "普及。:pǔjí.", "手机:Shǒujī", "已经:yǐjīng"),
+        correctAnswer = "手机,已经,很,普及。",
+        audioToSpeak = "手机已经很普及。"
+    ),
+    Exercise(
+        id = "u108_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要深入了解。",
+        targetPinyin = "Wǒmen yào shēnrù liǎojiě.",
+        targetTranslation = "Kita harus memahami secara mendalam.",
+        sentenceWithBlank = "____ 要 深入 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "了解。:liǎojiě.", "深入:shēnrù", "要:yào"),
+        correctAnswer = "我们,了解。",
+        audioToSpeak = "我们要深入了解。"
+    ),
+    Exercise(
+        id = "u108_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机已经很普及。",
+        targetPinyin = "Shǒujī yǐjīng hěn pǔjí.",
+        targetTranslation = "Ponsel sudah sangat meluas.",
+        sentenceWithBlank = "____ 已经 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "普及。:pǔjí.", "很:hěn", "已经:yǐjīng"),
+        correctAnswer = "手机,普及。",
+        audioToSpeak = "手机已经很普及。"
+    ),
+    Exercise(
         id = "u108_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

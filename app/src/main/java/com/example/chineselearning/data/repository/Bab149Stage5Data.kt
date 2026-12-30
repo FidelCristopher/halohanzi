@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u149_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人口分布不均匀。",
+        targetPinyin = "Rénkǒu fēnbù bù jūnyún.",
+        targetTranslation = "Distribusi penduduk tidak merata.",
+        dialogueSpeakerText = "我回到了原单位。",
+        dialogueSpeakerPinyin = "Wǒ huídào le yuán dānwèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("人口:Rénkǒu", "均匀。:jūnyún.", "不:bù", "分布:fēnbù"),
+        correctAnswer = "人口,分布,不,均匀。",
+        audioToSpeak = "人口分布不均匀。"
+    ),
+    Exercise(
+        id = "u149_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我回到了原单位。",
+        targetPinyin = "Wǒ huídào le yuán dānwèi.",
+        targetTranslation = "Saya kembali ke kantor semula.",
+        dialogueSpeakerText = "人口分布不均匀。",
+        dialogueSpeakerPinyin = "Rénkǒu fēnbù bù jūnyún.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("原:yuán", "了:le", "我:Wǒ", "单位。:dānwèi.", "回到:huídào"),
+        correctAnswer = "我,回到,了,原,单位。",
+        audioToSpeak = "我回到了原单位。"
+    ),
+    Exercise(
+        id = "u149_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人口分布不均匀。",
+        targetPinyin = "Rénkǒu fēnbù bù jūnyún.",
+        targetTranslation = "Distribusi penduduk tidak merata.",
+        sentenceWithBlank = "____ 分布 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人口:Rénkǒu", "均匀。:jūnyún.", "不:bù", "分布:fēnbù"),
+        correctAnswer = "人口,均匀。",
+        audioToSpeak = "人口分布不均匀。"
+    ),
+    Exercise(
+        id = "u149_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我回到了原单位。",
+        targetPinyin = "Wǒ huídào le yuán dānwèi.",
+        targetTranslation = "Saya kembali ke kantor semula.",
+        sentenceWithBlank = "____ 回到 了 原 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "单位。:dānwèi.", "原:yuán", "了:le"),
+        correctAnswer = "我,单位。",
+        audioToSpeak = "我回到了原单位。"
+    ),
+    Exercise(
         id = "u149_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

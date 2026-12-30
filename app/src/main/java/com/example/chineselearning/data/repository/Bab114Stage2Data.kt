@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u114_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请爱护公园花草。",
+        targetPinyin = "Qǐng àihù gōngyuán huācǎo.",
+        targetTranslation = "Tolong rawat tanaman di taman.",
+        dialogueSpeakerText = "我们要珍惜时间。",
+        dialogueSpeakerPinyin = "Wǒmen yào zhēnxī shíjiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "爱护:àihù", "公园:gōngyuán", "花草。:huācǎo."),
+        correctAnswer = "请,爱护,公园,花草。",
+        audioToSpeak = "请爱护公园花草。"
+    ),
+    Exercise(
+        id = "u114_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要珍惜时间。",
+        targetPinyin = "Wǒmen yào zhēnxī shíjiān.",
+        targetTranslation = "Kita harus menghargai waktu.",
+        dialogueSpeakerText = "请爱护公园花草。",
+        dialogueSpeakerPinyin = "Qǐng àihù gōngyuán huācǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时间。:shíjiān.", "我们:Wǒmen", "要:yào", "珍惜:zhēnxī"),
+        correctAnswer = "我们,要,珍惜,时间。",
+        audioToSpeak = "我们要珍惜时间。"
+    ),
+    Exercise(
+        id = "u114_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请爱护公园花草。",
+        targetPinyin = "Qǐng àihù gōngyuán huācǎo.",
+        targetTranslation = "Tolong rawat tanaman di taman.",
+        sentenceWithBlank = "____ 爱护 公园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "花草。:huācǎo.", "爱护:àihù", "公园:gōngyuán"),
+        correctAnswer = "请,花草。",
+        audioToSpeak = "请爱护公园花草。"
+    ),
+    Exercise(
+        id = "u114_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要珍惜时间。",
+        targetPinyin = "Wǒmen yào zhēnxī shíjiān.",
+        targetTranslation = "Kita harus menghargai waktu.",
+        sentenceWithBlank = "____ 要 珍惜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "时间。:shíjiān.", "要:yào", "珍惜:zhēnxī"),
+        correctAnswer = "我们,时间。",
+        audioToSpeak = "我们要珍惜时间。"
+    ),
+    Exercise(
         id = "u114_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u226_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两家公司的业务往来一直非常顺利",
+        targetPinyin = "Liǎng jiā gōngsī de yèwù wǎnglái yìzhí fēicháng shùnlì",
+        targetTranslation = "Hubungan bisnis kedua perusahaan selalu berjalan sangat lancar.",
+        dialogueSpeakerText = "由于天气原因航班暂未公布起飞时间",
+        dialogueSpeakerPinyin = "Yóuyú tiānqì yuányīn hángbān zàn wèi gōngbù qǐfēi shíjiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "的:de", "两:Liǎng", "往来:wǎnglái", "公司:gōngsī", "业务:yèwù", "一直:yìzhí", "家:jiā", "顺利:shùnlì"),
+        correctAnswer = "两,家,公司,的,业务,往来,一直,非常,顺利",
+        audioToSpeak = "两家公司的业务往来一直非常顺利"
+    ),
+    Exercise(
+        id = "u226_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "由于天气原因航班暂未公布起飞时间",
+        targetPinyin = "Yóuyú tiānqì yuányīn hángbān zàn wèi gōngbù qǐfēi shíjiān",
+        targetTranslation = "Karena cuaca jadwal keberangkatan pesawat belum diumumkan.",
+        dialogueSpeakerText = "两家公司的业务往来一直非常顺利",
+        dialogueSpeakerPinyin = "Liǎng jiā gōngsī de yèwù wǎnglái yìzhí fēicháng shùnlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("由于:Yóuyú", "公布:gōngbù", "航班:hángbān", "原因:yuányīn", "天气:tiānqì", "起飞:qǐfēi", "时间:shíjiān", "暂:zàn", "未:wèi"),
+        correctAnswer = "由于,天气,原因,航班,暂,未,公布,起飞,时间",
+        audioToSpeak = "由于天气原因航班暂未公布起飞时间"
+    ),
+    Exercise(
+        id = "u226_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两家公司的业务往来一直非常顺利",
+        targetPinyin = "Liǎng jiā gōngsī de yèwù wǎnglái yìzhí fēicháng shùnlì",
+        targetTranslation = "Hubungan bisnis kedua perusahaan selalu berjalan sangat lancar.",
+        sentenceWithBlank = "____ 家 公司 的 业务 往来 一直 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两:Liǎng", "顺利:shùnlì", "非常:fēicháng", "的:de"),
+        correctAnswer = "两,顺利",
+        audioToSpeak = "两家公司的业务往来一直非常顺利"
+    ),
+    Exercise(
+        id = "u226_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "由于天气原因航班暂未公布起飞时间",
+        targetPinyin = "Yóuyú tiānqì yuányīn hángbān zàn wèi gōngbù qǐfēi shíjiān",
+        targetTranslation = "Karena cuaca jadwal keberangkatan pesawat belum diumumkan.",
+        sentenceWithBlank = "____ 天气 原因 航班 暂 未 公布 起飞 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("由于:Yóuyú", "时间:shíjiān", "公布:gōngbù", "航班:hángbān"),
+        correctAnswer = "由于,时间",
+        audioToSpeak = "由于天气原因航班暂未公布起飞时间"
+    ),
+    Exercise(
         id = "u226_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

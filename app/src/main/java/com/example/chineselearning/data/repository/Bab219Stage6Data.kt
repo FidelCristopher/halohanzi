@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u219_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这所大学的秋季招生简章已经公布了",
+        targetPinyin = "Zhè suǒ dàxué de qiūjì zhāoshēng jiǎnzhāng yǐjīng gōngbù le",
+        targetTranslation = "Panduan penerimaan mahasiswa musim gugur kampus ini sudah diumumkan.",
+        dialogueSpeakerText = "为了提高英语口语他报了周末补习班",
+        dialogueSpeakerPinyin = "Wèile tígāo Yīngyǔ kǒuyǔ tā bào le zhōumò bǔxí bān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("招生:zhāoshēng", "秋季:qiūjì", "所:suǒ", "这:Zhè", "了:le", "的:de", "已经:yǐjīng", "简章:jiǎnzhāng", "大学:dàxué", "公布:gōngbù"),
+        correctAnswer = "这,所,大学,的,秋季,招生,简章,已经,公布,了",
+        audioToSpeak = "这所大学的秋季招生简章已经公布了"
+    ),
+    Exercise(
+        id = "u219_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "为了提高英语口语他报了周末补习班",
+        targetPinyin = "Wèile tígāo Yīngyǔ kǒuyǔ tā bào le zhōumò bǔxí bān",
+        targetTranslation = "Demi meningkatkan speaking Inggris dia ikut kelas les akhir pekan.",
+        dialogueSpeakerText = "这所大学的秋季招生简章已经公布了",
+        dialogueSpeakerPinyin = "Zhè suǒ dàxué de qiūjì zhāoshēng jiǎnzhāng yǐjīng gōngbù le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "班:bān", "他:tā", "周末:zhōumò", "补习:bǔxí", "口语:kǒuyǔ", "英语:Yīngyǔ", "报:bào", "提高:tígāo", "为了:Wèile"),
+        correctAnswer = "为了,提高,英语,口语,他,报,了,周末,补习,班",
+        audioToSpeak = "为了提高英语口语他报了周末补习班"
+    ),
+    Exercise(
+        id = "u219_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这所大学的秋季招生简章已经公布了",
+        targetPinyin = "Zhè suǒ dàxué de qiūjì zhāoshēng jiǎnzhāng yǐjīng gōngbù le",
+        targetTranslation = "Panduan penerimaan mahasiswa musim gugur kampus ini sudah diumumkan.",
+        sentenceWithBlank = "____ 所 大学 的 秋季 招生 简章 已经 公布 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "了:le", "招生:zhāoshēng", "秋季:qiūjì"),
+        correctAnswer = "这,了",
+        audioToSpeak = "这所大学的秋季招生简章已经公布了"
+    ),
+    Exercise(
+        id = "u219_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "为了提高英语口语他报了周末补习班",
+        targetPinyin = "Wèile tígāo Yīngyǔ kǒuyǔ tā bào le zhōumò bǔxí bān",
+        targetTranslation = "Demi meningkatkan speaking Inggris dia ikut kelas les akhir pekan.",
+        sentenceWithBlank = "____ 提高 英语 口语 他 报 了 周末 补习 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("为了:Wèile", "班:bān", "了:le", "他:tā"),
+        correctAnswer = "为了,班",
+        audioToSpeak = "为了提高英语口语他报了周末补习班"
+    ),
+    Exercise(
         id = "u219_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u66_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的工资很高。",
+        targetPinyin = "Tāde gōngzī hěn gāo.",
+        targetTranslation = "Gajinya sangat tinggi.",
+        dialogueSpeakerText = "请支付费用。",
+        dialogueSpeakerPinyin = "Qǐng zhīfù fèiyong.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工资:gōngzī", "高。:gāo.", "很:hěn", "他的:Tāde"),
+        correctAnswer = "他的,工资,很,高。",
+        audioToSpeak = "他的工资很高。"
+    ),
+    Exercise(
+        id = "u66_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请支付费用。",
+        targetPinyin = "Qǐng zhīfù fèiyong.",
+        targetTranslation = "Silakan bayar biayanya.",
+        dialogueSpeakerText = "他的工资很高。",
+        dialogueSpeakerPinyin = "Tāde gōngzī hěn gāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "费用。:fèiyong.", "支付:zhīfù"),
+        correctAnswer = "请,支付,费用。",
+        audioToSpeak = "请支付费用。"
+    ),
+    Exercise(
+        id = "u66_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的工资很高。",
+        targetPinyin = "Tāde gōngzī hěn gāo.",
+        targetTranslation = "Gajinya sangat tinggi.",
+        sentenceWithBlank = "____ 工资 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "高。:gāo.", "工资:gōngzī", "很:hěn"),
+        correctAnswer = "他的,高。",
+        audioToSpeak = "他的工资很高。"
+    ),
+    Exercise(
+        id = "u66_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请支付费用。",
+        targetPinyin = "Qǐng zhīfù fèiyong.",
+        targetTranslation = "Silakan bayar biayanya.",
+        sentenceWithBlank = "____ 支付 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "费用。:fèiyong.", "支付:zhīfù", "工资:gōngzī"),
+        correctAnswer = "请,费用。",
+        audioToSpeak = "请支付费用。"
+    ),
+    Exercise(
         id = "u66_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

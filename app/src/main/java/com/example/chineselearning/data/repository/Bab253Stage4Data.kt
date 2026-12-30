@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u253_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过大家努力终于打开了新局面",
+        targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
+        targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+        dialogueSpeakerText = "晚饭后爸爸和我下了两局象棋",
+        dialogueSpeakerPinyin = "Wǎnfàn hòu bàba héwǒ xiàle liǎng jú xiàngqí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:xīn", "大家:dàjiā", "了:le", "经过:Jīngguò", "局面:júmiàn", "终于:zhōngyú", "努力:nǔlì", "打开:dǎkāi"),
+        correctAnswer = "经过,大家,努力,终于,打开,了,新,局面",
+        audioToSpeak = "经过大家努力终于打开了新局面。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚饭后爸爸和我下了两局象棋",
+        targetPinyin = "Wǎnfàn hòu bàba héwǒ xiàle liǎng jú xiàngqí",
+        targetTranslation = "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
+        dialogueSpeakerText = "经过大家努力终于打开了新局面",
+        dialogueSpeakerPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("晚饭:Wǎnfàn", "爸爸:bàba", "象棋:xiàngqí", "下了:xiàle", "两:liǎng", "和我:héwǒ", "局:jú", "后:hòu"),
+        correctAnswer = "晚饭,后,爸爸,和我,下了,两,局,象棋",
+        audioToSpeak = "晚饭后爸爸和我下了两局象棋。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过大家努力终于打开了新局面",
+        targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
+        targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
+        sentenceWithBlank = "____ 大家 努力 终于 打开 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "局面:júmiàn", "新:xīn", "大家:dàjiā"),
+        correctAnswer = "经过,局面",
+        audioToSpeak = "经过大家努力终于打开了新局面。"
+    ),
+    Exercise(
+        id = "u253_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚饭后爸爸和我下了两局象棋",
+        targetPinyin = "Wǎnfàn hòu bàba héwǒ xiàle liǎng jú xiàngqí",
+        targetTranslation = "Setelah makan malam, Ayah dan saya bermain dua babak catur Tiongkok.",
+        sentenceWithBlank = "____ 后 爸爸 和我 下了 两 局 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚饭:Wǎnfàn", "象棋:xiàngqí", "爸爸:bàba", "下了:xiàle"),
+        correctAnswer = "晚饭,象棋",
+        audioToSpeak = "晚饭后爸爸和我下了两局象棋。"
+    ),
+    Exercise(
         id = "u253_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

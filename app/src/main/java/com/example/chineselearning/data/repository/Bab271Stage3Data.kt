@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u271_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "社区志愿者经常去关爱独居的老人",
+        targetPinyin = "Shèqū zhìyuànzhě jīngcháng qù guān'ài dújū de lǎorén",
+        targetTranslation = "Relawan komunitas sering mengunjungi dan peduli pada lansia.",
+        dialogueSpeakerText = "这里的居民非常热情好客让人很温暖",
+        dialogueSpeakerPinyin = "Zhèlǐde jūmín fēicháng rèqíng hàokè ràngrén hěn wēnnuǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "独居:dújū", "社区:Shèqū", "关爱:guān'ài", "的:de", "志愿者:zhìyuànzhě", "老人:lǎorén", "经常:jīngcháng"),
+        correctAnswer = "社区,志愿者,经常,去,关爱,独居,的,老人",
+        audioToSpeak = "社区志愿者经常去关爱独居的老人。"
+    ),
+    Exercise(
+        id = "u271_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的居民非常热情好客让人很温暖",
+        targetPinyin = "Zhèlǐde jūmín fēicháng rèqíng hàokè ràngrén hěn wēnnuǎn",
+        targetTranslation = "Penduduk di sini sangat ramah menyambut tamu sehingga terasa hangat.",
+        dialogueSpeakerText = "社区志愿者经常去关爱独居的老人",
+        dialogueSpeakerPinyin = "Shèqū zhìyuànzhě jīngcháng qù guān'ài dújū de lǎorén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("让人:ràngrén", "居民:jūmín", "这里的:Zhèlǐde", "温暖:wēnnuǎn", "好客:hàokè", "很:hěn", "热情:rèqíng", "非常:fēicháng"),
+        correctAnswer = "这里的,居民,非常,热情,好客,让人,很,温暖",
+        audioToSpeak = "这里的居民非常热情好客让人很温暖。"
+    ),
+    Exercise(
+        id = "u271_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "社区志愿者经常去关爱独居的老人",
+        targetPinyin = "Shèqū zhìyuànzhě jīngcháng qù guān'ài dújū de lǎorén",
+        targetTranslation = "Relawan komunitas sering mengunjungi dan peduli pada lansia.",
+        sentenceWithBlank = "____ 志愿者 经常 去 关爱 独居 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("社区:Shèqū", "老人:lǎorén", "去:qù", "独居:dújū"),
+        correctAnswer = "社区,老人",
+        audioToSpeak = "社区志愿者经常去关爱独居的老人。"
+    ),
+    Exercise(
+        id = "u271_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的居民非常热情好客让人很温暖",
+        targetPinyin = "Zhèlǐde jūmín fēicháng rèqíng hàokè ràngrén hěn wēnnuǎn",
+        targetTranslation = "Penduduk di sini sangat ramah menyambut tamu sehingga terasa hangat.",
+        sentenceWithBlank = "____ 居民 非常 热情 好客 让人 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里的:Zhèlǐde", "温暖:wēnnuǎn", "让人:ràngrén", "居民:jūmín"),
+        correctAnswer = "这里的,温暖",
+        audioToSpeak = "这里的居民非常热情好客让人很温暖。"
+    ),
+    Exercise(
         id = "u271_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

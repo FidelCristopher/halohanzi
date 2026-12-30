@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u54_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最后祝大家旅途愉快",
+        targetPinyin = "Zuìhòu zhù dàjiā lǚtú yúkuài",
+        targetTranslation = "Terakhir, semoga perjalanan semuanya menyenangkan.",
+        dialogueSpeakerText = "不用客气咱们都是老朋友",
+        dialogueSpeakerPinyin = "Búyòng kèqi zánmen dōushì lǎopéngyou",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("祝:zhù", "愉快:yúkuài", "最后:Zuìhòu", "大家:dàjiā", "旅途:lǚtú"),
+        correctAnswer = "最后,祝,大家,旅途,愉快",
+        audioToSpeak = "最后祝大家旅途愉快。"
+    ),
+    Exercise(
+        id = "u54_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不用客气咱们都是老朋友",
+        targetPinyin = "Búyòng kèqi zánmen dōushì lǎopéngyou",
+        targetTranslation = "Tidak perlu sungkan, kita semua teman lama.",
+        dialogueSpeakerText = "最后祝大家旅途愉快",
+        dialogueSpeakerPinyin = "Zuìhòu zhù dàjiā lǚtú yúkuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都是:dōushì", "老朋友:lǎopéngyou", "咱们:zánmen", "客气:kèqi", "不用:Búyòng"),
+        correctAnswer = "不用,客气,咱们,都是,老朋友",
+        audioToSpeak = "不用客气咱们都是老朋友。"
+    ),
+    Exercise(
+        id = "u54_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最后祝大家旅途愉快",
+        targetPinyin = "Zuìhòu zhù dàjiā lǚtú yúkuài",
+        targetTranslation = "Terakhir, semoga perjalanan semuanya menyenangkan.",
+        sentenceWithBlank = "____ 祝 大家 旅途 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最后:Zuìhòu", "愉快:yúkuài", "祝:zhù", "大家:dàjiā"),
+        correctAnswer = "最后,愉快",
+        audioToSpeak = "最后祝大家旅途愉快。"
+    ),
+    Exercise(
+        id = "u54_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不用客气咱们都是老朋友",
+        targetPinyin = "Búyòng kèqi zánmen dōushì lǎopéngyou",
+        targetTranslation = "Tidak perlu sungkan, kita semua teman lama.",
+        sentenceWithBlank = "____ 客气 咱们 都是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不用:Búyòng", "老朋友:lǎopéngyou", "都是:dōushì", "咱们:zánmen"),
+        correctAnswer = "不用,老朋友",
+        audioToSpeak = "不用客气咱们都是老朋友。"
+    ),
+    Exercise(
         id = "u54_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u22_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路上请注意安全",
+        targetPinyin = "Lùshang qǐng zhùyì ānquán",
+        targetTranslation = "Hati-hati di jalan ya.",
+        dialogueSpeakerText = "学校离我家很近",
+        dialogueSpeakerPinyin = "Xuéxiào lí wǒjiā hěn jìn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:qǐng", "路上:Lùshang", "安全:ānquán", "注意:zhùyì"),
+        correctAnswer = "路上,请,注意,安全",
+        audioToSpeak = "路上请注意安全。"
+    ),
+    Exercise(
+        id = "u22_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校离我家很近",
+        targetPinyin = "Xuéxiào lí wǒjiā hěn jìn",
+        targetTranslation = "Sekolah sangat dekat dari rumah saya.",
+        dialogueSpeakerText = "路上请注意安全",
+        dialogueSpeakerPinyin = "Lùshang qǐng zhùyì ānquán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我家:wǒjiā", "学校:Xuéxiào", "离:lí", "很:hěn", "近:jìn"),
+        correctAnswer = "学校,离,我家,很,近",
+        audioToSpeak = "学校离我家很近。"
+    ),
+    Exercise(
+        id = "u22_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路上请注意安全",
+        targetPinyin = "Lùshang qǐng zhùyì ānquán",
+        targetTranslation = "Hati-hati di jalan ya.",
+        sentenceWithBlank = "____ 请 注意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路上:Lùshang", "安全:ānquán", "请:qǐng", "注意:zhùyì"),
+        correctAnswer = "路上,安全",
+        audioToSpeak = "路上请注意安全。"
+    ),
+    Exercise(
+        id = "u22_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校离我家很近",
+        targetPinyin = "Xuéxiào lí wǒjiā hěn jìn",
+        targetTranslation = "Sekolah sangat dekat dari rumah saya.",
+        sentenceWithBlank = "____ 离 我家 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "近:jìn", "我家:wǒjiā", "离:lí"),
+        correctAnswer = "学校,近",
+        audioToSpeak = "学校离我家很近。"
+    ),
+    Exercise(
         id = "u22_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

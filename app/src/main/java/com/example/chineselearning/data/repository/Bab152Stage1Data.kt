@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u152_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们在做实验。",
+        targetPinyin = "Wǒmen zài zuò shíyàn.",
+        targetTranslation = "Kami sedang melakukan eksperimen.",
+        dialogueSpeakerText = "他去了实验室。",
+        dialogueSpeakerPinyin = "Tā qù le shíyànshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "实验。:shíyàn.", "做:zuò", "我们:Wǒmen"),
+        correctAnswer = "我们,在,做,实验。",
+        audioToSpeak = "我们在做实验。"
+    ),
+    Exercise(
+        id = "u152_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他去了实验室。",
+        targetPinyin = "Tā qù le shíyànshì.",
+        targetTranslation = "Dia pergi ke laboratorium.",
+        dialogueSpeakerText = "我们在做实验。",
+        dialogueSpeakerPinyin = "Wǒmen zài zuò shíyàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "了:le", "去:qù", "实验室。:shíyànshì."),
+        correctAnswer = "他,去,了,实验室。",
+        audioToSpeak = "他去了实验室。"
+    ),
+    Exercise(
+        id = "u152_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们在做实验。",
+        targetPinyin = "Wǒmen zài zuò shíyàn.",
+        targetTranslation = "Kami sedang melakukan eksperimen.",
+        sentenceWithBlank = "____ 在 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "实验。:shíyàn.", "在:zài", "做:zuò"),
+        correctAnswer = "我们,实验。",
+        audioToSpeak = "我们在做实验。"
+    ),
+    Exercise(
+        id = "u152_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他去了实验室。",
+        targetPinyin = "Tā qù le shíyànshì.",
+        targetTranslation = "Dia pergi ke laboratorium.",
+        sentenceWithBlank = "____ 去 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "实验室。:shíyànshì.", "了:le", "去:qù"),
+        correctAnswer = "他,实验室。",
+        audioToSpeak = "他去了实验室。"
+    ),
+    Exercise(
         id = "u152_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

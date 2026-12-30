@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab13Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u13_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天早上很冷",
+        targetPinyin = "Jīntiān zǎoshang hěn lěng",
+        targetTranslation = "Pagi hari ini sangat dingin.",
+        dialogueSpeakerText = "外面的雨停了",
+        dialogueSpeakerPinyin = "Wàimiàn de yǔ tíng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早上:zǎoshang", "冷:lěng", "今天:Jīntiān", "很:hěn"),
+        correctAnswer = "今天,早上,很,冷",
+        audioToSpeak = "今天早上很冷。"
+    ),
+    Exercise(
+        id = "u13_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面的雨停了",
+        targetPinyin = "Wàimiàn de yǔ tíng le",
+        targetTranslation = "Hujan di luar sudah berhenti.",
+        dialogueSpeakerText = "今天早上很冷",
+        dialogueSpeakerPinyin = "Jīntiān zǎoshang hěn lěng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "外面:Wàimiàn", "停:tíng", "雨:yǔ", "了:le"),
+        correctAnswer = "外面,的,雨,停,了",
+        audioToSpeak = "外面的雨停了。"
+    ),
+    Exercise(
+        id = "u13_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天早上很冷",
+        targetPinyin = "Jīntiān zǎoshang hěn lěng",
+        targetTranslation = "Pagi hari ini sangat dingin.",
+        sentenceWithBlank = "____ 早上 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "冷:lěng", "早上:zǎoshang", "很:hěn"),
+        correctAnswer = "今天,冷",
+        audioToSpeak = "今天早上很冷。"
+    ),
+    Exercise(
+        id = "u13_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面的雨停了",
+        targetPinyin = "Wàimiàn de yǔ tíng le",
+        targetTranslation = "Hujan di luar sudah berhenti.",
+        sentenceWithBlank = "____ 的 雨 停 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了:le", "的:de", "停:tíng"),
+        correctAnswer = "外面,了",
+        audioToSpeak = "外面的雨停了。"
+    ),
+    Exercise(
         id = "u13_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

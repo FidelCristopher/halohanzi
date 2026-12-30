@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u61_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我今天去报名。",
+        targetPinyin = "Wǒ jīntiān qù bàomíng.",
+        targetTranslation = "Hari ini saya pergi mendaftar.",
+        dialogueSpeakerText = "请带身份证。",
+        dialogueSpeakerPinyin = "Qǐng dài shēnfènzhèng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "报名。:bàomíng.", "去:qù", "今天:jīntiān"),
+        correctAnswer = "我,今天,去,报名。",
+        audioToSpeak = "我今天去报名。"
+    ),
+    Exercise(
+        id = "u61_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请带身份证。",
+        targetPinyin = "Qǐng dài shēnfènzhèng.",
+        targetTranslation = "Tolong bawa kartu identitas.",
+        dialogueSpeakerText = "我今天去报名。",
+        dialogueSpeakerPinyin = "Wǒ jīntiān qù bàomíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("身份证。:shēnfènzhèng.", "带:dài", "请:Qǐng"),
+        correctAnswer = "请,带,身份证。",
+        audioToSpeak = "请带身份证。"
+    ),
+    Exercise(
+        id = "u61_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我今天去报名。",
+        targetPinyin = "Wǒ jīntiān qù bàomíng.",
+        targetTranslation = "Hari ini saya pergi mendaftar.",
+        sentenceWithBlank = "____ 今天 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "报名。:bàomíng.", "去:qù", "今天:jīntiān"),
+        correctAnswer = "我,报名。",
+        audioToSpeak = "我今天去报名。"
+    ),
+    Exercise(
+        id = "u61_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请带身份证。",
+        targetPinyin = "Qǐng dài shēnfènzhèng.",
+        targetTranslation = "Tolong bawa kartu identitas.",
+        sentenceWithBlank = "____ 带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "身份证。:shēnfènzhèng.", "带:dài", "我:Wǒ"),
+        correctAnswer = "请,身份证。",
+        audioToSpeak = "请带身份证。"
+    ),
+    Exercise(
         id = "u61_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u234_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间不早了我先下线休息了",
+        targetPinyin = "Shíjiān bùzǎo le wǒ xiān xiàxiàn xiūxi le",
+        targetTranslation = "Sudah larut, saya offline dulu untuk beristirahat.",
+        dialogueSpeakerText = "我找不到手机充电线了",
+        dialogueSpeakerPinyin = "Wǒ zhǎobudào shǒujī chōngdiàn xiàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下线:xiàxiàn", "了:le", "时间:Shíjiān", "先:xiān", "不早:bùzǎo", "我:wǒ", "休息:xiūxi", "了:le"),
+        correctAnswer = "时间,不早,了,我,先,下线,休息,了",
+        audioToSpeak = "时间不早了我先下线休息了。"
+    ),
+    Exercise(
+        id = "u234_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我找不到手机充电线了",
+        targetPinyin = "Wǒ zhǎobudào shǒujī chōngdiàn xiàn le",
+        targetTranslation = "Saya tidak menemukan kabel pengisi daya ponsel.",
+        dialogueSpeakerText = "时间不早了我先下线休息了",
+        dialogueSpeakerPinyin = "Shíjiān bùzǎo le wǒ xiān xiàxiàn xiūxi le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "找不到:zhǎobudào", "手机:shǒujī", "我:Wǒ", "充电:chōngdiàn", "线:xiàn"),
+        correctAnswer = "我,找不到,手机,充电,线,了",
+        audioToSpeak = "我找不到手机充电线了。"
+    ),
+    Exercise(
+        id = "u234_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间不早了我先下线休息了",
+        targetPinyin = "Shíjiān bùzǎo le wǒ xiān xiàxiàn xiūxi le",
+        targetTranslation = "Sudah larut, saya offline dulu untuk beristirahat.",
+        sentenceWithBlank = "____ 不早 了 我 先 下线 休息 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了:le", "下线:xiàxiàn", "先:xiān"),
+        correctAnswer = "时间,了",
+        audioToSpeak = "时间不早了我先下线休息了。"
+    ),
+    Exercise(
+        id = "u234_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我找不到手机充电线了",
+        targetPinyin = "Wǒ zhǎobudào shǒujī chōngdiàn xiàn le",
+        targetTranslation = "Saya tidak menemukan kabel pengisi daya ponsel.",
+        sentenceWithBlank = "____ 找不到 手机 充电 线 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "找不到:zhǎobudào", "手机:shǒujī"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我找不到手机充电线了。"
+    ),
+    Exercise(
         id = "u234_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u51_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "客户对方案非常满意",
+        targetPinyin = "Kèhù duì fāngàn fēicháng mǎnyì",
+        targetTranslation = "Klien sangat puas dengan rencana tersebut.",
+        dialogueSpeakerText = "感人的电影看得她哭了",
+        dialogueSpeakerPinyin = "Gǎnrénde diànyǐng kànde tākū le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对:duì", "方案:fāngàn", "客户:Kèhù", "满意:mǎnyì", "非常:fēicháng"),
+        correctAnswer = "客户,对,方案,非常,满意",
+        audioToSpeak = "客户对方案非常满意。"
+    ),
+    Exercise(
+        id = "u51_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "感人的电影看得她哭了",
+        targetPinyin = "Gǎnrénde diànyǐng kànde tākū le",
+        targetTranslation = "Film yang mengharukan membuatnya menangis.",
+        dialogueSpeakerText = "客户对方案非常满意",
+        dialogueSpeakerPinyin = "Kèhù duì fāngàn fēicháng mǎnyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看得:kànde", "电影:diànyǐng", "感人的:Gǎnrénde", "她哭:tākū", "了:le"),
+        correctAnswer = "感人的,电影,看得,她哭,了",
+        audioToSpeak = "感人的电影看得她哭了。"
+    ),
+    Exercise(
+        id = "u51_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "客户对方案非常满意",
+        targetPinyin = "Kèhù duì fāngàn fēicháng mǎnyì",
+        targetTranslation = "Klien sangat puas dengan rencana tersebut.",
+        sentenceWithBlank = "____ 对 方案 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("客户:Kèhù", "满意:mǎnyì", "对:duì", "方案:fāngàn"),
+        correctAnswer = "客户,满意",
+        audioToSpeak = "客户对方案非常满意。"
+    ),
+    Exercise(
+        id = "u51_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "感人的电影看得她哭了",
+        targetPinyin = "Gǎnrénde diànyǐng kànde tākū le",
+        targetTranslation = "Film yang mengharukan membuatnya menangis.",
+        sentenceWithBlank = "____ 电影 看得 她哭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("感人的:Gǎnrénde", "了:le", "看得:kànde", "电影:diànyǐng"),
+        correctAnswer = "感人的,了",
+        audioToSpeak = "感人的电影看得她哭了。"
+    ),
+    Exercise(
         id = "u51_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

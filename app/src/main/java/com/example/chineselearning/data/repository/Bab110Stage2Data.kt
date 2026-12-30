@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u110_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你陪伴我。",
+        targetPinyin = "Xièxie nǐ péibàn wǒ.",
+        targetTranslation = "Terima kasih sudah menemaniku.",
+        dialogueSpeakerText = "他们关系很密切。",
+        dialogueSpeakerPinyin = "Tāmen guānxi hěn mìqiè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("谢谢:Xièxie", "陪伴:péibàn", "你:nǐ", "我。:wǒ."),
+        correctAnswer = "谢谢,你,陪伴,我。",
+        audioToSpeak = "谢谢你陪伴我。"
+    ),
+    Exercise(
+        id = "u110_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们关系很密切。",
+        targetPinyin = "Tāmen guānxi hěn mìqiè.",
+        targetTranslation = "Hubungan mereka sangat erat.",
+        dialogueSpeakerText = "谢谢你陪伴我。",
+        dialogueSpeakerPinyin = "Xièxie nǐ péibàn wǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("密切。:mìqiè.", "他们:Tāmen", "关系:guānxi", "很:hěn"),
+        correctAnswer = "他们,关系,很,密切。",
+        audioToSpeak = "他们关系很密切。"
+    ),
+    Exercise(
+        id = "u110_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你陪伴我。",
+        targetPinyin = "Xièxie nǐ péibàn wǒ.",
+        targetTranslation = "Terima kasih sudah menemaniku.",
+        sentenceWithBlank = "____ 你 陪伴 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "我。:wǒ.", "陪伴:péibàn", "你:nǐ"),
+        correctAnswer = "谢谢,我。",
+        audioToSpeak = "谢谢你陪伴我。"
+    ),
+    Exercise(
+        id = "u110_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们关系很密切。",
+        targetPinyin = "Tāmen guānxi hěn mìqiè.",
+        targetTranslation = "Hubungan mereka sangat erat.",
+        sentenceWithBlank = "____ 关系 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "密切。:mìqiè.", "关系:guānxi", "很:hěn"),
+        correctAnswer = "他们,密切。",
+        audioToSpeak = "他们关系很密切。"
+    ),
+    Exercise(
         id = "u110_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

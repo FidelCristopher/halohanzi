@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u5_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下午我去图书馆",
+        targetPinyin = "Xiàwǔ wǒ qù túshūguǎn",
+        targetTranslation = "Sore ini saya pergi ke perpustakaan.",
+        dialogueSpeakerText = "晚上好吃饭了吗",
+        dialogueSpeakerPinyin = "Wǎnshang hǎochī fàn le ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "下午:Xiàwǔ", "图书馆:túshūguǎn", "我:wǒ"),
+        correctAnswer = "下午,我,去,图书馆",
+        audioToSpeak = "下午我去图书馆。"
+    ),
+    Exercise(
+        id = "u5_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚上好吃饭了吗",
+        targetPinyin = "Wǎnshang hǎochī fàn le ma",
+        targetTranslation = "Selamat malam, sudah makan?",
+        dialogueSpeakerText = "下午我去图书馆",
+        dialogueSpeakerPinyin = "Xiàwǔ wǒ qù túshūguǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("晚上:Wǎnshang", "饭:fàn", "好吃:hǎochī", "吗:ma", "了:le"),
+        correctAnswer = "晚上,好吃,饭,了,吗",
+        audioToSpeak = "晚上好吃饭了吗。"
+    ),
+    Exercise(
+        id = "u5_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下午我去图书馆",
+        targetPinyin = "Xiàwǔ wǒ qù túshūguǎn",
+        targetTranslation = "Sore ini saya pergi ke perpustakaan.",
+        sentenceWithBlank = "____ 我 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下午:Xiàwǔ", "图书馆:túshūguǎn", "去:qù", "我:wǒ"),
+        correctAnswer = "下午,图书馆",
+        audioToSpeak = "下午我去图书馆。"
+    ),
+    Exercise(
+        id = "u5_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚上好吃饭了吗",
+        targetPinyin = "Wǎnshang hǎochī fàn le ma",
+        targetTranslation = "Selamat malam, sudah makan?",
+        sentenceWithBlank = "____ 好吃 饭 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚上:Wǎnshang", "吗:ma", "饭:fàn", "好吃:hǎochī"),
+        correctAnswer = "晚上,吗",
+        audioToSpeak = "晚上好吃饭了吗。"
+    ),
+    Exercise(
         id = "u5_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

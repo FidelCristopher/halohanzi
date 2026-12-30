@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u18_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她眼睛又大又亮",
+        targetPinyin = "Tā yǎnjing yòudà yòu liàng",
+        targetTranslation = "Matanya besar dan berbinar.",
+        dialogueSpeakerText = "饭前记得先洗手",
+        dialogueSpeakerPinyin = "Fànqián jìde xiān xǐ shǒu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("又:yòu", "又大:yòudà", "她:Tā", "亮:liàng", "眼睛:yǎnjing"),
+        correctAnswer = "她,眼睛,又大,又,亮",
+        audioToSpeak = "她眼睛又大又亮。"
+    ),
+    Exercise(
+        id = "u18_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "饭前记得先洗手",
+        targetPinyin = "Fànqián jìde xiān xǐ shǒu",
+        targetTranslation = "Sebelum makan ingat cuci tangan dulu.",
+        dialogueSpeakerText = "她眼睛又大又亮",
+        dialogueSpeakerPinyin = "Tā yǎnjing yòudà yòu liàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("记得:jìde", "手:shǒu", "饭前:Fànqián", "先:xiān", "洗:xǐ"),
+        correctAnswer = "饭前,记得,先,洗,手",
+        audioToSpeak = "饭前记得先洗手。"
+    ),
+    Exercise(
+        id = "u18_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她眼睛又大又亮",
+        targetPinyin = "Tā yǎnjing yòudà yòu liàng",
+        targetTranslation = "Matanya besar dan berbinar.",
+        sentenceWithBlank = "____ 眼睛 又大 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "亮:liàng", "又:yòu", "又大:yòudà"),
+        correctAnswer = "她,亮",
+        audioToSpeak = "她眼睛又大又亮。"
+    ),
+    Exercise(
+        id = "u18_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "饭前记得先洗手",
+        targetPinyin = "Fànqián jìde xiān xǐ shǒu",
+        targetTranslation = "Sebelum makan ingat cuci tangan dulu.",
+        sentenceWithBlank = "____ 记得 先 洗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("饭前:Fànqián", "手:shǒu", "记得:jìde", "先:xiān"),
+        correctAnswer = "饭前,手",
+        audioToSpeak = "饭前记得先洗手。"
+    ),
+    Exercise(
         id = "u18_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

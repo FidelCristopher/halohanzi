@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u7_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爱吃米饭",
+        targetPinyin = "Wǒ ài chī mǐfàn",
+        targetTranslation = "Saya suka makan nasi.",
+        dialogueSpeakerText = "早饭我吃面包",
+        dialogueSpeakerPinyin = "Zǎofàn wǒ chī miànbāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "吃:chī", "爱:ài", "米饭:mǐfàn"),
+        correctAnswer = "我,爱,吃,米饭",
+        audioToSpeak = "我爱吃米饭。"
+    ),
+    Exercise(
+        id = "u7_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早饭我吃面包",
+        targetPinyin = "Zǎofàn wǒ chī miànbāo",
+        targetTranslation = "Sarapan saya makan roti.",
+        dialogueSpeakerText = "我爱吃米饭",
+        dialogueSpeakerPinyin = "Wǒ ài chī mǐfàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早饭:Zǎofàn", "我:wǒ", "吃:chī", "面包:miànbāo"),
+        correctAnswer = "早饭,我,吃,面包",
+        audioToSpeak = "早饭我吃面包。"
+    ),
+    Exercise(
+        id = "u7_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爱吃米饭",
+        targetPinyin = "Wǒ ài chī mǐfàn",
+        targetTranslation = "Saya suka makan nasi.",
+        sentenceWithBlank = "____ 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "米饭:mǐfàn", "吃:chī", "爱:ài"),
+        correctAnswer = "我,米饭",
+        audioToSpeak = "我爱吃米饭。"
+    ),
+    Exercise(
+        id = "u7_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早饭我吃面包",
+        targetPinyin = "Zǎofàn wǒ chī miànbāo",
+        targetTranslation = "Sarapan saya makan roti.",
+        sentenceWithBlank = "____ 我 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早饭:Zǎofàn", "面包:miànbāo", "我:wǒ", "吃:chī"),
+        correctAnswer = "早饭,面包",
+        audioToSpeak = "早饭我吃面包。"
+    ),
+    Exercise(
         id = "u7_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

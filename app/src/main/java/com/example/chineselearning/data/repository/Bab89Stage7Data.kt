@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u89_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请稍微等一会儿。",
+        targetPinyin = "Qǐng shāowēi děng yí huìr.",
+        targetTranslation = "Tolong tunggu sebentar saja.",
+        dialogueSpeakerText = "这是最关键的。",
+        dialogueSpeakerPinyin = "Zhè shì zuì guānjiàn de.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("等:děng", "稍微:shāowēi", "请:Qǐng", "一:yí", "会儿。:huìr."),
+        correctAnswer = "请,稍微,等,一,会儿。",
+        audioToSpeak = "请稍微等一会儿。"
+    ),
+    Exercise(
+        id = "u89_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是最关键的。",
+        targetPinyin = "Zhè shì zuì guānjiàn de.",
+        targetTranslation = "Ini yang paling krusial.",
+        dialogueSpeakerText = "请稍微等一会儿。",
+        dialogueSpeakerPinyin = "Qǐng shāowēi děng yí huìr.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "是:shì", "最:zuì", "的。:de.", "关键:guānjiàn"),
+        correctAnswer = "这,是,最,关键,的。",
+        audioToSpeak = "这是最关键的。"
+    ),
+    Exercise(
+        id = "u89_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请稍微等一会儿。",
+        targetPinyin = "Qǐng shāowēi děng yí huìr.",
+        targetTranslation = "Tolong tunggu sebentar saja.",
+        sentenceWithBlank = "____ 稍微 等 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "会儿。:huìr.", "等:děng", "稍微:shāowēi"),
+        correctAnswer = "请,会儿。",
+        audioToSpeak = "请稍微等一会儿。"
+    ),
+    Exercise(
+        id = "u89_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是最关键的。",
+        targetPinyin = "Zhè shì zuì guānjiàn de.",
+        targetTranslation = "Ini yang paling krusial.",
+        sentenceWithBlank = "____ 是 最 关键 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的。:de.", "是:shì", "最:zuì"),
+        correctAnswer = "这,的。",
+        audioToSpeak = "这是最关键的。"
+    ),
+    Exercise(
         id = "u89_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u145_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面有响声。",
+        targetPinyin = "Wàimiàn yǒu xiǎngshēng.",
+        targetTranslation = "Di luar ada suara bunyi.",
+        dialogueSpeakerText = "这里太闹了。",
+        dialogueSpeakerPinyin = "Zhèlǐ tài nào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("响声。:xiǎngshēng.", "外面:Wàimiàn", "有:yǒu"),
+        correctAnswer = "外面,有,响声。",
+        audioToSpeak = "外面有响声。"
+    ),
+    Exercise(
+        id = "u145_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里太闹了。",
+        targetPinyin = "Zhèlǐ tài nào le.",
+        targetTranslation = "Di sini terlalu berisik.",
+        dialogueSpeakerText = "外面有响声。",
+        dialogueSpeakerPinyin = "Wàimiàn yǒu xiǎngshēng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "闹:nào", "这里:Zhèlǐ", "太:tài"),
+        correctAnswer = "这里,太,闹,了。",
+        audioToSpeak = "这里太闹了。"
+    ),
+    Exercise(
+        id = "u145_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面有响声。",
+        targetPinyin = "Wàimiàn yǒu xiǎngshēng.",
+        targetTranslation = "Di luar ada suara bunyi.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "响声。:xiǎngshēng.", "有:yǒu", "了。:le."),
+        correctAnswer = "外面,响声。",
+        audioToSpeak = "外面有响声。"
+    ),
+    Exercise(
+        id = "u145_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里太闹了。",
+        targetPinyin = "Zhèlǐ tài nào le.",
+        targetTranslation = "Di sini terlalu berisik.",
+        sentenceWithBlank = "____ 太 闹 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "了。:le.", "闹:nào", "太:tài"),
+        correctAnswer = "这里,了。",
+        audioToSpeak = "这里太闹了。"
+    ),
+    Exercise(
         id = "u145_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

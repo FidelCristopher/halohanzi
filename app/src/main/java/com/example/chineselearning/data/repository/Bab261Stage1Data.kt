@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u261_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家餐厅坚持健康环保的经营理念",
+        targetPinyin = "Zhèjiā cāntīng jiānchí jiànkāng huánbǎo de jīngyíng lǐniàn",
+        targetTranslation = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan.",
+        dialogueSpeakerText = "他说话思路非常清晰大家一听就懂",
+        dialogueSpeakerPinyin = "Tā shuōhuà sīlù fēicháng qīngxī dàjiā yìtīng jiùdǒng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("理念:lǐniàn", "餐厅:cāntīng", "坚持:jiānchí", "经营:jīngyíng", "这家:Zhèjiā", "健康:jiànkāng", "的:de", "环保:huánbǎo"),
+        correctAnswer = "这家,餐厅,坚持,健康,环保,的,经营,理念",
+        audioToSpeak = "这家餐厅坚持健康环保的经营理念。"
+    ),
+    Exercise(
+        id = "u261_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他说话思路非常清晰大家一听就懂",
+        targetPinyin = "Tā shuōhuà sīlù fēicháng qīngxī dàjiā yìtīng jiùdǒng",
+        targetTranslation = "Alur pemikirannya saat bicara sangat jelas sehingga semua langsung paham.",
+        dialogueSpeakerText = "这家餐厅坚持健康环保的经营理念",
+        dialogueSpeakerPinyin = "Zhèjiā cāntīng jiānchí jiànkāng huánbǎo de jīngyíng lǐniàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("说话:shuōhuà", "就懂:jiùdǒng", "非常:fēicháng", "他:Tā", "大家:dàjiā", "一听:yìtīng", "思路:sīlù", "清晰:qīngxī"),
+        correctAnswer = "他,说话,思路,非常,清晰,大家,一听,就懂",
+        audioToSpeak = "他说话思路非常清晰大家一听就懂。"
+    ),
+    Exercise(
+        id = "u261_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家餐厅坚持健康环保的经营理念",
+        targetPinyin = "Zhèjiā cāntīng jiānchí jiànkāng huánbǎo de jīngyíng lǐniàn",
+        targetTranslation = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan.",
+        sentenceWithBlank = "____ 餐厅 坚持 健康 环保 的 经营 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "理念:lǐniàn", "餐厅:cāntīng", "坚持:jiānchí"),
+        correctAnswer = "这家,理念",
+        audioToSpeak = "这家餐厅坚持健康环保的经营理念。"
+    ),
+    Exercise(
+        id = "u261_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他说话思路非常清晰大家一听就懂",
+        targetPinyin = "Tā shuōhuà sīlù fēicháng qīngxī dàjiā yìtīng jiùdǒng",
+        targetTranslation = "Alur pemikirannya saat bicara sangat jelas sehingga semua langsung paham.",
+        sentenceWithBlank = "____ 说话 思路 非常 清晰 大家 一听 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "就懂:jiùdǒng", "说话:shuōhuà", "非常:fēicháng"),
+        correctAnswer = "他,就懂",
+        audioToSpeak = "他说话思路非常清晰大家一听就懂。"
+    ),
+    Exercise(
         id = "u261_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

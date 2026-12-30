@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u71_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你有零钱吗？",
+        targetPinyin = "Nǐ yǒu língqián ma?",
+        targetTranslation = "Apakah kamu punya uang receh?",
+        dialogueSpeakerText = "我的快递到了。",
+        dialogueSpeakerPinyin = "Wǒde kuàidì dào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "零钱:língqián", "吗？:ma?", "你:Nǐ"),
+        correctAnswer = "你,有,零钱,吗？",
+        audioToSpeak = "你有零钱吗？"
+    ),
+    Exercise(
+        id = "u71_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的快递到了。",
+        targetPinyin = "Wǒde kuàidì dào le.",
+        targetTranslation = "Paket ekspres saya sudah sampai.",
+        dialogueSpeakerText = "你有零钱吗？",
+        dialogueSpeakerPinyin = "Nǐ yǒu língqián ma?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("快递:kuàidì", "了。:le.", "我的:Wǒde", "到:dào"),
+        correctAnswer = "我的,快递,到,了。",
+        audioToSpeak = "我的快递到了。"
+    ),
+    Exercise(
+        id = "u71_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你有零钱吗？",
+        targetPinyin = "Nǐ yǒu língqián ma?",
+        targetTranslation = "Apakah kamu punya uang receh?",
+        sentenceWithBlank = "____ 有 零钱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗？:ma?", "有:yǒu", "零钱:língqián"),
+        correctAnswer = "你,吗？",
+        audioToSpeak = "你有零钱吗？"
+    ),
+    Exercise(
+        id = "u71_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的快递到了。",
+        targetPinyin = "Wǒde kuàidì dào le.",
+        targetTranslation = "Paket ekspres saya sudah sampai.",
+        sentenceWithBlank = "____ 快递 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "了。:le.", "快递:kuàidì", "到:dào"),
+        correctAnswer = "我的,了。",
+        audioToSpeak = "我的快递到了。"
+    ),
+    Exercise(
         id = "u71_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

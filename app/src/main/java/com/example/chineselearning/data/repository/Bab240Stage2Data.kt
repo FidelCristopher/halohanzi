@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u240_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天股市行情不错很多板块上涨",
+        targetPinyin = "Jīntiān gǔshì hángqíng búcuò hěnduō bǎnkuài shàngzhǎng",
+        targetTranslation = "Kondisi pasar saham hari ini bagus, banyak sektor naik.",
+        dialogueSpeakerText = "因为计划变更我们撤销了原先的订单",
+        dialogueSpeakerPinyin = "Yīnwèi jìhuà biàngēng wǒmen chèxiāo le yuánxiānde dìngdān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "上涨:shàngzhǎng", "行情:hángqíng", "板块:bǎnkuài", "不错:búcuò", "很多:hěnduō", "股市:gǔshì"),
+        correctAnswer = "今天,股市,行情,不错,很多,板块,上涨",
+        audioToSpeak = "今天股市行情不错很多板块上涨。"
+    ),
+    Exercise(
+        id = "u240_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "因为计划变更我们撤销了原先的订单",
+        targetPinyin = "Yīnwèi jìhuà biàngēng wǒmen chèxiāo le yuánxiānde dìngdān",
+        targetTranslation = "Karena perubahan rencana, kami membatalkan pesanan sebelumnya.",
+        dialogueSpeakerText = "今天股市行情不错很多板块上涨",
+        dialogueSpeakerPinyin = "Jīntiān gǔshì hángqíng búcuò hěnduō bǎnkuài shàngzhǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("因为:Yīnwèi", "原先的:yuánxiānde", "了:le", "变更:biàngēng", "计划:jìhuà", "我们:wǒmen", "订单:dìngdān", "撤销:chèxiāo"),
+        correctAnswer = "因为,计划,变更,我们,撤销,了,原先的,订单",
+        audioToSpeak = "因为计划变更我们撤销了原先的订单。"
+    ),
+    Exercise(
+        id = "u240_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天股市行情不错很多板块上涨",
+        targetPinyin = "Jīntiān gǔshì hángqíng búcuò hěnduō bǎnkuài shàngzhǎng",
+        targetTranslation = "Kondisi pasar saham hari ini bagus, banyak sektor naik.",
+        sentenceWithBlank = "____ 股市 行情 不错 很多 板块 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "上涨:shàngzhǎng", "行情:hángqíng", "板块:bǎnkuài"),
+        correctAnswer = "今天,上涨",
+        audioToSpeak = "今天股市行情不错很多板块上涨。"
+    ),
+    Exercise(
+        id = "u240_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "因为计划变更我们撤销了原先的订单",
+        targetPinyin = "Yīnwèi jìhuà biàngēng wǒmen chèxiāo le yuánxiānde dìngdān",
+        targetTranslation = "Karena perubahan rencana, kami membatalkan pesanan sebelumnya.",
+        sentenceWithBlank = "____ 计划 变更 我们 撤销 了 原先的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("因为:Yīnwèi", "订单:dìngdān", "原先的:yuánxiānde", "了:le"),
+        correctAnswer = "因为,订单",
+        audioToSpeak = "因为计划变更我们撤销了原先的订单。"
+    ),
+    Exercise(
         id = "u240_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

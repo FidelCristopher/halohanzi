@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u164_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是大家的成果。",
+        targetPinyin = "Zhè shì dàjiā de chéngguǒ.",
+        targetTranslation = "Ini adalah hasil kerja semua orang.",
+        dialogueSpeakerText = "树上结了苹果。",
+        dialogueSpeakerPinyin = "Shù shàng jié le píngguǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("成果。:chéngguǒ.", "大家:dàjiā", "这:Zhè", "的:de", "是:shì"),
+        correctAnswer = "这,是,大家,的,成果。",
+        audioToSpeak = "这是大家的成果。"
+    ),
+    Exercise(
+        id = "u164_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "树上结了苹果。",
+        targetPinyin = "Shù shàng jié le píngguǒ.",
+        targetTranslation = "Di pohon berbuah apel.",
+        dialogueSpeakerText = "这是大家的成果。",
+        dialogueSpeakerPinyin = "Zhè shì dàjiā de chéngguǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "上:shàng", "结:jié", "树:Shù", "苹果。:píngguǒ."),
+        correctAnswer = "树,上,结,了,苹果。",
+        audioToSpeak = "树上结了苹果。"
+    ),
+    Exercise(
+        id = "u164_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是大家的成果。",
+        targetPinyin = "Zhè shì dàjiā de chéngguǒ.",
+        targetTranslation = "Ini adalah hasil kerja semua orang.",
+        sentenceWithBlank = "____ 是 大家 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "成果。:chéngguǒ.", "大家:dàjiā", "的:de"),
+        correctAnswer = "这,成果。",
+        audioToSpeak = "这是大家的成果。"
+    ),
+    Exercise(
+        id = "u164_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "树上结了苹果。",
+        targetPinyin = "Shù shàng jié le píngguǒ.",
+        targetTranslation = "Di pohon berbuah apel.",
+        sentenceWithBlank = "____ 上 结 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("树:Shù", "苹果。:píngguǒ.", "了:le", "上:shàng"),
+        correctAnswer = "树,苹果。",
+        audioToSpeak = "树上结了苹果。"
+    ),
+    Exercise(
         id = "u164_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

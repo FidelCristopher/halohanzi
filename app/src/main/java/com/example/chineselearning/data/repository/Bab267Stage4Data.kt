@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab267Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u267_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他之所以进步快是因为每天坚持练习",
+        targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
+        targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+        dialogueSpeakerText = "为了这次演出团队为此排练了两个月",
+        dialogueSpeakerPinyin = "Wèile zhècì yǎnchū tuánduì wèicǐ páiliàn leliǎng gèyuè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坚持:jiānchí", "因为:yīnwèi", "快是:kuàishì", "他:Tā", "之所以:zhīsuǒyǐ", "练习:liànxí", "每天:měitiān", "进步:jìnbù"),
+        correctAnswer = "他,之所以,进步,快是,因为,每天,坚持,练习",
+        audioToSpeak = "他之所以进步快是因为每天坚持练习。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "为了这次演出团队为此排练了两个月",
+        targetPinyin = "Wèile zhècì yǎnchū tuánduì wèicǐ páiliàn leliǎng gèyuè",
+        targetTranslation = "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
+        dialogueSpeakerText = "他之所以进步快是因为每天坚持练习",
+        dialogueSpeakerPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("个月:gèyuè", "了两:leliǎng", "演出:yǎnchū", "为此:wèicǐ", "这次:zhècì", "排练:páiliàn", "为了:Wèile", "团队:tuánduì"),
+        correctAnswer = "为了,这次,演出,团队,为此,排练,了两,个月",
+        audioToSpeak = "为了这次演出团队为此排练了两个月。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他之所以进步快是因为每天坚持练习",
+        targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
+        targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
+        sentenceWithBlank = "____ 之所以 进步 快是 因为 每天 坚持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "练习:liànxí", "坚持:jiānchí", "因为:yīnwèi"),
+        correctAnswer = "他,练习",
+        audioToSpeak = "他之所以进步快是因为每天坚持练习。"
+    ),
+    Exercise(
+        id = "u267_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "为了这次演出团队为此排练了两个月",
+        targetPinyin = "Wèile zhècì yǎnchū tuánduì wèicǐ páiliàn leliǎng gèyuè",
+        targetTranslation = "Demi pertunjukan ini, tim karenanya berlatih selama dua bulan.",
+        sentenceWithBlank = "____ 这次 演出 团队 为此 排练 了两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("为了:Wèile", "个月:gèyuè", "了两:leliǎng", "演出:yǎnchū"),
+        correctAnswer = "为了,个月",
+        audioToSpeak = "为了这次演出团队为此排练了两个月。"
+    ),
+    Exercise(
         id = "u267_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

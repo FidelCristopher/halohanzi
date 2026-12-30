@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u6_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟正在上小学",
+        targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
+        dialogueSpeakerText = "妹妹长得很可爱",
+        dialogueSpeakerPinyin = "Mèimei zhǎngde hěn kěài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "上:shàng", "小学:xiǎoxué", "弟弟:Dìdi"),
+        correctAnswer = "弟弟,正在,上,小学",
+        audioToSpeak = "弟弟正在上小学。"
+    ),
+    Exercise(
+        id = "u6_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹长得很可爱",
+        targetPinyin = "Mèimei zhǎngde hěn kěài",
+        targetTranslation = "Adik perempuan sangat lucu dan manis.",
+        dialogueSpeakerText = "弟弟正在上小学",
+        dialogueSpeakerPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "长得:zhǎngde", "可爱:kěài", "妹妹:Mèimei"),
+        correctAnswer = "妹妹,长得,很,可爱",
+        audioToSpeak = "妹妹长得很可爱。"
+    ),
+    Exercise(
+        id = "u6_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟正在上小学",
+        targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
+        sentenceWithBlank = "____ 正在 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "小学:xiǎoxué", "正在:zhèngzài", "上:shàng"),
+        correctAnswer = "弟弟,小学",
+        audioToSpeak = "弟弟正在上小学。"
+    ),
+    Exercise(
+        id = "u6_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹长得很可爱",
+        targetPinyin = "Mèimei zhǎngde hěn kěài",
+        targetTranslation = "Adik perempuan sangat lucu dan manis.",
+        sentenceWithBlank = "____ 长得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "可爱:kěài", "很:hěn", "长得:zhǎngde"),
+        correctAnswer = "妹妹,可爱",
+        audioToSpeak = "妹妹长得很可爱。"
+    ),
+    Exercise(
         id = "u6_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

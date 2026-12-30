@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u244_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过调整这家店终于扭转了亏损",
+        targetPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
+        targetTranslation = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+        dialogueSpeakerText = "因为经营不善街角那家书店倒闭了",
+        dialogueSpeakerPinyin = "Yīnwèi jīngyíng búshàn jiējiǎo nàjiā shūdiàn dǎobì le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("店:diàn", "调整:tiáozhěng", "终于:zhōngyú", "这家:zhèjiā", "扭转:niǔzhuǎn", "经过:Jīngguò", "了:le", "亏损:kuīsǔn"),
+        correctAnswer = "经过,调整,这家,店,终于,扭转,了,亏损",
+        audioToSpeak = "经过调整这家店终于扭转了亏损。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "因为经营不善街角那家书店倒闭了",
+        targetPinyin = "Yīnwèi jīngyíng búshàn jiējiǎo nàjiā shūdiàn dǎobì le",
+        targetTranslation = "Karena pengelolaan kurang baik, toko buku di sudut jalan tutup.",
+        dialogueSpeakerText = "经过调整这家店终于扭转了亏损",
+        dialogueSpeakerPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("因为:Yīnwèi", "倒闭:dǎobì", "那家:nàjiā", "书店:shūdiàn", "了:le", "不善:búshàn", "街角:jiējiǎo", "经营:jīngyíng"),
+        correctAnswer = "因为,经营,不善,街角,那家,书店,倒闭,了",
+        audioToSpeak = "因为经营不善街角那家书店倒闭了。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过调整这家店终于扭转了亏损",
+        targetPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
+        targetTranslation = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
+        sentenceWithBlank = "____ 调整 这家 店 终于 扭转 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "亏损:kuīsǔn", "店:diàn", "调整:tiáozhěng"),
+        correctAnswer = "经过,亏损",
+        audioToSpeak = "经过调整这家店终于扭转了亏损。"
+    ),
+    Exercise(
+        id = "u244_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "因为经营不善街角那家书店倒闭了",
+        targetPinyin = "Yīnwèi jīngyíng búshàn jiējiǎo nàjiā shūdiàn dǎobì le",
+        targetTranslation = "Karena pengelolaan kurang baik, toko buku di sudut jalan tutup.",
+        sentenceWithBlank = "____ 经营 不善 街角 那家 书店 倒闭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("因为:Yīnwèi", "了:le", "倒闭:dǎobì", "那家:nàjiā"),
+        correctAnswer = "因为,了",
+        audioToSpeak = "因为经营不善街角那家书店倒闭了。"
+    ),
+    Exercise(
         id = "u244_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

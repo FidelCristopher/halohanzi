@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u45_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶心态依然很年轻",
+        targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
+        targetTranslation = "Semangat nenek tetap sangat muda.",
+        dialogueSpeakerText = "今天天气特别凉爽舒服",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì tèbié liángshuǎng shūfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("奶奶:Nǎinai", "年轻:niánqīng", "很:hěn", "依然:yīrán", "心态:xīntài"),
+        correctAnswer = "奶奶,心态,依然,很,年轻",
+        audioToSpeak = "奶奶心态依然很年轻。"
+    ),
+    Exercise(
+        id = "u45_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气特别凉爽舒服",
+        targetPinyin = "Jīntiān tiānqì tèbié liángshuǎng shūfu",
+        targetTranslation = "Cuaca hari ini sangat sejuk dan nyaman.",
+        dialogueSpeakerText = "奶奶心态依然很年轻",
+        dialogueSpeakerPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("天气:tiānqì", "今天:Jīntiān", "特别:tèbié", "舒服:shūfu", "凉爽:liángshuǎng"),
+        correctAnswer = "今天,天气,特别,凉爽,舒服",
+        audioToSpeak = "今天天气特别凉爽舒服。"
+    ),
+    Exercise(
+        id = "u45_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶心态依然很年轻",
+        targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
+        targetTranslation = "Semangat nenek tetap sangat muda.",
+        sentenceWithBlank = "____ 心态 依然 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "年轻:niánqīng", "很:hěn", "依然:yīrán"),
+        correctAnswer = "奶奶,年轻",
+        audioToSpeak = "奶奶心态依然很年轻。"
+    ),
+    Exercise(
+        id = "u45_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气特别凉爽舒服",
+        targetPinyin = "Jīntiān tiānqì tèbié liángshuǎng shūfu",
+        targetTranslation = "Cuaca hari ini sangat sejuk dan nyaman.",
+        sentenceWithBlank = "____ 天气 特别 凉爽 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "舒服:shūfu", "天气:tiānqì", "特别:tèbié"),
+        correctAnswer = "今天,舒服",
+        audioToSpeak = "今天天气特别凉爽舒服。"
+    ),
+    Exercise(
         id = "u45_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

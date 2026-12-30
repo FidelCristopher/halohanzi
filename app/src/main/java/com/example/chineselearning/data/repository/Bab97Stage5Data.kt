@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u97_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我平常很忙。",
+        targetPinyin = "Wǒ píngcháng hěn máng.",
+        targetTranslation = "Aku biasanya sangat sibuk.",
+        dialogueSpeakerText = "他老是迟到。",
+        dialogueSpeakerPinyin = "Tā lǎoshì chídào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "很:hěn", "平常:píngcháng", "忙。:máng."),
+        correctAnswer = "我,平常,很,忙。",
+        audioToSpeak = "我平常很忙。"
+    ),
+    Exercise(
+        id = "u97_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他老是迟到。",
+        targetPinyin = "Tā lǎoshì chídào.",
+        targetTranslation = "Dia selalu datang terlambat.",
+        dialogueSpeakerText = "我平常很忙。",
+        dialogueSpeakerPinyin = "Wǒ píngcháng hěn máng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老是:lǎoshì", "他:Tā", "迟到。:chídào."),
+        correctAnswer = "他,老是,迟到。",
+        audioToSpeak = "他老是迟到。"
+    ),
+    Exercise(
+        id = "u97_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我平常很忙。",
+        targetPinyin = "Wǒ píngcháng hěn máng.",
+        targetTranslation = "Aku biasanya sangat sibuk.",
+        sentenceWithBlank = "____ 平常 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "忙。:máng.", "很:hěn", "平常:píngcháng"),
+        correctAnswer = "我,忙。",
+        audioToSpeak = "我平常很忙。"
+    ),
+    Exercise(
+        id = "u97_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他老是迟到。",
+        targetPinyin = "Tā lǎoshì chídào.",
+        targetTranslation = "Dia selalu datang terlambat.",
+        sentenceWithBlank = "____ 老是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "迟到。:chídào.", "老是:lǎoshì", "我:Wǒ"),
+        correctAnswer = "他,迟到。",
+        audioToSpeak = "他老是迟到。"
+    ),
+    Exercise(
         id = "u97_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

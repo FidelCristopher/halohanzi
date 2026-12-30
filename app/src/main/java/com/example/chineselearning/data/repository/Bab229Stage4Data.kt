@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u229_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "从家到机场大约有四十分钟的路程",
+        targetPinyin = "Cóng jiā dào jīchǎng dàyuē yǒu sìshí fēnzhōng de lùchéng",
+        targetTranslation = "Dari rumah ke bandara jarak tempuhnya sekitar empat puluh menit.",
+        dialogueSpeakerText = "乘坐汽车时请全程系好安全带",
+        dialogueSpeakerPinyin = "Chéngzuò qìchē shí qǐng quánchéng jì hǎo ānquándài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "家:jiā", "到:dào", "大约:dàyuē", "的:de", "路程:lùchéng", "分钟:fēnzhōng", "四十:sìshí", "机场:jīchǎng", "从:Cóng"),
+        correctAnswer = "从,家,到,机场,大约,有,四十,分钟,的,路程",
+        audioToSpeak = "从家到机场大约有四十分钟的路程"
+    ),
+    Exercise(
+        id = "u229_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "乘坐汽车时请全程系好安全带",
+        targetPinyin = "Chéngzuò qìchē shí qǐng quánchéng jì hǎo ānquándài",
+        targetTranslation = "Saat naik mobil harap kenakan sabuk pengaman sepanjang perjalanan.",
+        dialogueSpeakerText = "从家到机场大约有四十分钟的路程",
+        dialogueSpeakerPinyin = "Cóng jiā dào jīchǎng dàyuē yǒu sìshí fēnzhōng de lùchéng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("汽车:qìchē", "乘坐:Chéngzuò", "好:hǎo", "系:jì", "安全带:ānquándài", "全程:quánchéng", "时:shí", "请:qǐng"),
+        correctAnswer = "乘坐,汽车,时,请,全程,系,好,安全带",
+        audioToSpeak = "乘坐汽车时请全程系好安全带"
+    ),
+    Exercise(
+        id = "u229_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "从家到机场大约有四十分钟的路程",
+        targetPinyin = "Cóng jiā dào jīchǎng dàyuē yǒu sìshí fēnzhōng de lùchéng",
+        targetTranslation = "Dari rumah ke bandara jarak tempuhnya sekitar empat puluh menit.",
+        sentenceWithBlank = "____ 家 到 机场 大约 有 四十 分钟 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("从:Cóng", "路程:lùchéng", "有:yǒu", "家:jiā"),
+        correctAnswer = "从,路程",
+        audioToSpeak = "从家到机场大约有四十分钟的路程"
+    ),
+    Exercise(
+        id = "u229_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "乘坐汽车时请全程系好安全带",
+        targetPinyin = "Chéngzuò qìchē shí qǐng quánchéng jì hǎo ānquándài",
+        targetTranslation = "Saat naik mobil harap kenakan sabuk pengaman sepanjang perjalanan.",
+        sentenceWithBlank = "____ 汽车 时 请 全程 系 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("乘坐:Chéngzuò", "安全带:ānquándài", "汽车:qìchē", "好:hǎo"),
+        correctAnswer = "乘坐,安全带",
+        audioToSpeak = "乘坐汽车时请全程系好安全带"
+    ),
+    Exercise(
         id = "u229_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u272_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机正在跑道上缓缓滑行准备起飞",
+        targetPinyin = "Fēijī zhèngzài pǎodào shàng huǎnhuǎn huáxíng zhǔnbèi qǐfēi",
+        targetTranslation = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas.",
+        dialogueSpeakerText = "糟糕我把手机充电器落在酒店里了",
+        dialogueSpeakerPinyin = "Zāogāo wǒbǎ shǒujī chōngdiànqì làzài jiǔdiàn lǐ le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("起飞:qǐfēi", "上:shàng", "跑道:pǎodào", "滑行:huáxíng", "缓缓:huǎnhuǎn", "飞机:Fēijī", "准备:zhǔnbèi", "正在:zhèngzài"),
+        correctAnswer = "飞机,正在,跑道,上,缓缓,滑行,准备,起飞",
+        audioToSpeak = "飞机正在跑道上缓缓滑行准备起飞。"
+    ),
+    Exercise(
+        id = "u272_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "糟糕我把手机充电器落在酒店里了",
+        targetPinyin = "Zāogāo wǒbǎ shǒujī chōngdiànqì làzài jiǔdiàn lǐ le",
+        targetTranslation = "Waduh, saya kelupaan meninggalkan pengisi daya ponsel di hotel.",
+        dialogueSpeakerText = "飞机正在跑道上缓缓滑行准备起飞",
+        dialogueSpeakerPinyin = "Fēijī zhèngzài pǎodào shàng huǎnhuǎn huáxíng zhǔnbèi qǐfēi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("充电器:chōngdiànqì", "我把:wǒbǎ", "手机:shǒujī", "酒店:jiǔdiàn", "糟糕:Zāogāo", "落在:làzài", "了:le", "里:lǐ"),
+        correctAnswer = "糟糕,我把,手机,充电器,落在,酒店,里,了",
+        audioToSpeak = "糟糕我把手机充电器落在酒店里了。"
+    ),
+    Exercise(
+        id = "u272_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机正在跑道上缓缓滑行准备起飞",
+        targetPinyin = "Fēijī zhèngzài pǎodào shàng huǎnhuǎn huáxíng zhǔnbèi qǐfēi",
+        targetTranslation = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas.",
+        sentenceWithBlank = "____ 正在 跑道 上 缓缓 滑行 准备 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "起飞:qǐfēi", "上:shàng", "跑道:pǎodào"),
+        correctAnswer = "飞机,起飞",
+        audioToSpeak = "飞机正在跑道上缓缓滑行准备起飞。"
+    ),
+    Exercise(
+        id = "u272_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "糟糕我把手机充电器落在酒店里了",
+        targetPinyin = "Zāogāo wǒbǎ shǒujī chōngdiànqì làzài jiǔdiàn lǐ le",
+        targetTranslation = "Waduh, saya kelupaan meninggalkan pengisi daya ponsel di hotel.",
+        sentenceWithBlank = "____ 我把 手机 充电器 落在 酒店 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("糟糕:Zāogāo", "了:le", "充电器:chōngdiànqì", "我把:wǒbǎ"),
+        correctAnswer = "糟糕,了",
+        audioToSpeak = "糟糕我把手机充电器落在酒店里了。"
+    ),
+    Exercise(
         id = "u272_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

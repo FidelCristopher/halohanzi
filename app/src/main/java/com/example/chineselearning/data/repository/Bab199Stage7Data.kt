@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab199Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u199_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这篇散文细腻地描写了故乡的秋天",
+        targetPinyin = "Zhè piān sǎnwén xìnì de miáoxiě le gùxiāng de qiūtiān",
+        targetTranslation = "Esai ini menggambarkan musim gugur kampung halaman dengan halus.",
+        dialogueSpeakerText = "我在大学加入了摄影社",
+        dialogueSpeakerPinyin = "Wǒ zài dàxué jiārù le shèyǐng shè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("描写:miáoxiě", "地:de", "故乡:gùxiāng", "篇:piān", "这:Zhè", "秋天:qiūtiān", "散文:sǎnwén", "细腻:xìnì", "的:de", "了:le"),
+        correctAnswer = "这,篇,散文,细腻,地,描写,了,故乡,的,秋天",
+        audioToSpeak = "这篇散文细腻地描写了故乡的秋天"
+    ),
+    Exercise(
+        id = "u199_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在大学加入了摄影社",
+        targetPinyin = "Wǒ zài dàxué jiārù le shèyǐng shè",
+        targetTranslation = "Di universitas saya bergabung dengan klub fotografi.",
+        dialogueSpeakerText = "这篇散文细腻地描写了故乡的秋天",
+        dialogueSpeakerPinyin = "Zhè piān sǎnwén xìnì de miáoxiě le gùxiāng de qiūtiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大学:dàxué", "社:shè", "在:zài", "我:Wǒ", "了:le", "摄影:shèyǐng", "加入:jiārù"),
+        correctAnswer = "我,在,大学,加入,了,摄影,社",
+        audioToSpeak = "我在大学加入了摄影社"
+    ),
+    Exercise(
+        id = "u199_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这篇散文细腻地描写了故乡的秋天",
+        targetPinyin = "Zhè piān sǎnwén xìnì de miáoxiě le gùxiāng de qiūtiān",
+        targetTranslation = "Esai ini menggambarkan musim gugur kampung halaman dengan halus.",
+        sentenceWithBlank = "____ 篇 散文 细腻 地 描写 了 故乡 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "秋天:qiūtiān", "描写:miáoxiě", "地:de"),
+        correctAnswer = "这,秋天",
+        audioToSpeak = "这篇散文细腻地描写了故乡的秋天"
+    ),
+    Exercise(
+        id = "u199_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在大学加入了摄影社",
+        targetPinyin = "Wǒ zài dàxué jiārù le shèyǐng shè",
+        targetTranslation = "Di universitas saya bergabung dengan klub fotografi.",
+        sentenceWithBlank = "____ 在 大学 加入 了 摄影 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "社:shè", "大学:dàxué", "在:zài"),
+        correctAnswer = "我,社",
+        audioToSpeak = "我在大学加入了摄影社"
+    ),
+    Exercise(
         id = "u199_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

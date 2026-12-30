@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u228_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条步行街禁止任何机动车驶入",
+        targetPinyin = "Zhètiáo bùxíngjiē jìnzhǐ rènhé jīdòngchē shǐrù",
+        targetTranslation = "Jalan khusus pejalan kaki ini melarang kendaraan bermotor masuk.",
+        dialogueSpeakerText = "这个大行李箱超过了尺寸需要办理托运",
+        dialogueSpeakerPinyin = "Zhège dà xínglixiāng chāoguò le chǐcùn xūyào bànlǐ tuōyùn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这条:Zhètiáo", "驶入:shǐrù", "步行街:bùxíngjiē", "禁止:jìnzhǐ", "机动车:jīdòngchē", "任何:rènhé"),
+        correctAnswer = "这条,步行街,禁止,任何,机动车,驶入",
+        audioToSpeak = "这条步行街禁止任何机动车驶入"
+    ),
+    Exercise(
+        id = "u228_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个大行李箱超过了尺寸需要办理托运",
+        targetPinyin = "Zhège dà xínglixiāng chāoguò le chǐcùn xūyào bànlǐ tuōyùn",
+        targetTranslation = "Koper besar ini melebihi ukuran, perlu masuk bagasi pesawat.",
+        dialogueSpeakerText = "这条步行街禁止任何机动车驶入",
+        dialogueSpeakerPinyin = "Zhètiáo bùxíngjiē jìnzhǐ rènhé jīdòngchē shǐrù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "办理:bànlǐ", "大:dà", "行李箱:xínglixiāng", "需要:xūyào", "尺寸:chǐcùn", "托运:tuōyùn", "这个:Zhège", "超过:chāoguò"),
+        correctAnswer = "这个,大,行李箱,超过,了,尺寸,需要,办理,托运",
+        audioToSpeak = "这个大行李箱超过了尺寸需要办理托运"
+    ),
+    Exercise(
+        id = "u228_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条步行街禁止任何机动车驶入",
+        targetPinyin = "Zhètiáo bùxíngjiē jìnzhǐ rènhé jīdòngchē shǐrù",
+        targetTranslation = "Jalan khusus pejalan kaki ini melarang kendaraan bermotor masuk.",
+        sentenceWithBlank = "____ 步行街 禁止 任何 机动车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "驶入:shǐrù", "步行街:bùxíngjiē", "禁止:jìnzhǐ"),
+        correctAnswer = "这条,驶入",
+        audioToSpeak = "这条步行街禁止任何机动车驶入"
+    ),
+    Exercise(
+        id = "u228_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个大行李箱超过了尺寸需要办理托运",
+        targetPinyin = "Zhège dà xínglixiāng chāoguò le chǐcùn xūyào bànlǐ tuōyùn",
+        targetTranslation = "Koper besar ini melebihi ukuran, perlu masuk bagasi pesawat.",
+        sentenceWithBlank = "____ 大 行李箱 超过 了 尺寸 需要 办理 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "托运:tuōyùn", "了:le", "办理:bànlǐ"),
+        correctAnswer = "这个,托运",
+        audioToSpeak = "这个大行李箱超过了尺寸需要办理托运"
+    ),
+    Exercise(
         id = "u228_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u165_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我会承担责任。",
+        targetPinyin = "Wǒ huì chéngdān zérèn.",
+        targetTranslation = "Saya akan memikul tanggung jawab.",
+        dialogueSpeakerText = "这是我的义务。",
+        dialogueSpeakerPinyin = "Zhè shì wǒ de yìwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("会:huì", "承担:chéngdān", "责任。:zérèn.", "我:Wǒ"),
+        correctAnswer = "我,会,承担,责任。",
+        audioToSpeak = "我会承担责任。"
+    ),
+    Exercise(
+        id = "u165_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的义务。",
+        targetPinyin = "Zhè shì wǒ de yìwù.",
+        targetTranslation = "Ini adalah kewajiban saya.",
+        dialogueSpeakerText = "我会承担责任。",
+        dialogueSpeakerPinyin = "Wǒ huì chéngdān zérèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "这:Zhè", "义务。:yìwù.", "我:wǒ", "的:de"),
+        correctAnswer = "这,是,我,的,义务。",
+        audioToSpeak = "这是我的义务。"
+    ),
+    Exercise(
+        id = "u165_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我会承担责任。",
+        targetPinyin = "Wǒ huì chéngdān zérèn.",
+        targetTranslation = "Saya akan memikul tanggung jawab.",
+        sentenceWithBlank = "____ 会 承担 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "责任。:zérèn.", "会:huì", "承担:chéngdān"),
+        correctAnswer = "我,责任。",
+        audioToSpeak = "我会承担责任。"
+    ),
+    Exercise(
+        id = "u165_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的义务。",
+        targetPinyin = "Zhè shì wǒ de yìwù.",
+        targetTranslation = "Ini adalah kewajiban saya.",
+        sentenceWithBlank = "____ 是 我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "义务。:yìwù.", "是:shì", "我:wǒ"),
+        correctAnswer = "这,义务。",
+        audioToSpeak = "这是我的义务。"
+    ),
+    Exercise(
         id = "u165_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

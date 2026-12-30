@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u249_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面起风了快把外套扣子扣好",
+        targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
+        targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+        dialogueSpeakerText = "打球时不小心把脚踝扭伤了",
+        dialogueSpeakerPinyin = "Dǎqiú shí bùxiǎoxīn bǎ jiǎohuái niǔ shāng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("外套:wàitào", "起风:qǐfēng", "把:bǎ", "外面:Wàimiàn", "扣子:kòuzi", "了快:lekuài", "扣:kòu", "好:hǎo"),
+        correctAnswer = "外面,起风,了快,把,外套,扣子,扣,好",
+        audioToSpeak = "外面起风了快把外套扣子扣好。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "打球时不小心把脚踝扭伤了",
+        targetPinyin = "Dǎqiú shí bùxiǎoxīn bǎ jiǎohuái niǔ shāng le",
+        targetTranslation = "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
+        dialogueSpeakerText = "外面起风了快把外套扣子扣好",
+        dialogueSpeakerPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("脚踝:jiǎohuái", "了:le", "打球:Dǎqiú", "扭:niǔ", "不小心:bùxiǎoxīn", "时:shí", "伤:shāng", "把:bǎ"),
+        correctAnswer = "打球,时,不小心,把,脚踝,扭,伤,了",
+        audioToSpeak = "打球时不小心把脚踝扭伤了。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面起风了快把外套扣子扣好",
+        targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
+        targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
+        sentenceWithBlank = "____ 起风 了快 把 外套 扣子 扣 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "好:hǎo", "外套:wàitào", "起风:qǐfēng"),
+        correctAnswer = "外面,好",
+        audioToSpeak = "外面起风了快把外套扣子扣好。"
+    ),
+    Exercise(
+        id = "u249_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "打球时不小心把脚踝扭伤了",
+        targetPinyin = "Dǎqiú shí bùxiǎoxīn bǎ jiǎohuái niǔ shāng le",
+        targetTranslation = "Saat bermain bola tidak sengaja pergelangan kaki terkilir.",
+        sentenceWithBlank = "____ 时 不小心 把 脚踝 扭 伤 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("打球:Dǎqiú", "了:le", "脚踝:jiǎohuái", "扭:niǔ"),
+        correctAnswer = "打球,了",
+        audioToSpeak = "打球时不小心把脚踝扭伤了。"
+    ),
+    Exercise(
         id = "u249_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

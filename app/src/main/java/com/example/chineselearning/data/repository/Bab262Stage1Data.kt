@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u262_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "除了母语之外她还能流利讲两种外语",
+        targetPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
+        targetTranslation = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+        dialogueSpeakerText = "正式场合的书面表达要尽量严谨规范",
+        dialogueSpeakerPinyin = "Zhèngshì chǎnghéde shūmiàn biǎodá yào jǐnliàng yánjǐn guīfàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("两种:liǎngzhǒng", "母语:mǔyǔ", "外语:wàiyǔ", "流利:liúlì", "讲:jiǎng", "她还能:tāháinéng", "之外:zhīwài", "除了:Chúle"),
+        correctAnswer = "除了,母语,之外,她还能,流利,讲,两种,外语",
+        audioToSpeak = "除了母语之外她还能流利讲两种外语。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "正式场合的书面表达要尽量严谨规范",
+        targetPinyin = "Zhèngshì chǎnghéde shūmiàn biǎodá yào jǐnliàng yánjǐn guīfàn",
+        targetTranslation = "Ungkapan tertulis pada acara formal harus rapi dan baku.",
+        dialogueSpeakerText = "除了母语之外她还能流利讲两种外语",
+        dialogueSpeakerPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("严谨:yánjǐn", "场合的:chǎnghéde", "尽量:jǐnliàng", "规范:guīfàn", "书面:shūmiàn", "正式:Zhèngshì", "要:yào", "表达:biǎodá"),
+        correctAnswer = "正式,场合的,书面,表达,要,尽量,严谨,规范",
+        audioToSpeak = "正式场合的书面表达要尽量严谨规范。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "除了母语之外她还能流利讲两种外语",
+        targetPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
+        targetTranslation = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
+        sentenceWithBlank = "____ 母语 之外 她还能 流利 讲 两种 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("除了:Chúle", "外语:wàiyǔ", "两种:liǎngzhǒng", "母语:mǔyǔ"),
+        correctAnswer = "除了,外语",
+        audioToSpeak = "除了母语之外她还能流利讲两种外语。"
+    ),
+    Exercise(
+        id = "u262_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "正式场合的书面表达要尽量严谨规范",
+        targetPinyin = "Zhèngshì chǎnghéde shūmiàn biǎodá yào jǐnliàng yánjǐn guīfàn",
+        targetTranslation = "Ungkapan tertulis pada acara formal harus rapi dan baku.",
+        sentenceWithBlank = "____ 场合的 书面 表达 要 尽量 严谨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("正式:Zhèngshì", "规范:guīfàn", "严谨:yánjǐn", "场合的:chǎnghéde"),
+        correctAnswer = "正式,规范",
+        audioToSpeak = "正式场合的书面表达要尽量严谨规范。"
+    ),
+    Exercise(
         id = "u262_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u106_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们正在谈话。",
+        targetPinyin = "Wǒmen zhèngzài tánhuà.",
+        targetTranslation = "Kami sedang berbincang.",
+        dialogueSpeakerText = "他的语气很好。",
+        dialogueSpeakerPinyin = "Tāde yǔqì hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "谈话。:tánhuà.", "正在:zhèngzài"),
+        correctAnswer = "我们,正在,谈话。",
+        audioToSpeak = "我们正在谈话。"
+    ),
+    Exercise(
+        id = "u106_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的语气很好。",
+        targetPinyin = "Tāde yǔqì hěn hǎo.",
+        targetTranslation = "Nada bicaranya sangat baik.",
+        dialogueSpeakerText = "我们正在谈话。",
+        dialogueSpeakerPinyin = "Wǒmen zhèngzài tánhuà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "语气:yǔqì", "他的:Tāde", "好。:hǎo."),
+        correctAnswer = "他的,语气,很,好。",
+        audioToSpeak = "他的语气很好。"
+    ),
+    Exercise(
+        id = "u106_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们正在谈话。",
+        targetPinyin = "Wǒmen zhèngzài tánhuà.",
+        targetTranslation = "Kami sedang berbincang.",
+        sentenceWithBlank = "____ 正在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "谈话。:tánhuà.", "正在:zhèngzài", "很:hěn"),
+        correctAnswer = "我们,谈话。",
+        audioToSpeak = "我们正在谈话。"
+    ),
+    Exercise(
+        id = "u106_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的语气很好。",
+        targetPinyin = "Tāde yǔqì hěn hǎo.",
+        targetTranslation = "Nada bicaranya sangat baik.",
+        sentenceWithBlank = "____ 语气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "好。:hǎo.", "很:hěn", "语气:yǔqì"),
+        correctAnswer = "他的,好。",
+        audioToSpeak = "他的语气很好。"
+    ),
+    Exercise(
         id = "u106_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

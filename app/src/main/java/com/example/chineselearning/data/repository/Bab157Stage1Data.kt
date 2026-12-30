@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u157_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天去公司报到。",
+        targetPinyin = "Míngtiān qù gōngsī bàodào.",
+        targetTranslation = "Besok pergi melapor ke perusahaan.",
+        dialogueSpeakerText = "我写好报告了。",
+        dialogueSpeakerPinyin = "Wǒ xiěhǎo bàogào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公司:gōngsī", "明天:Míngtiān", "去:qù", "报到。:bàodào."),
+        correctAnswer = "明天,去,公司,报到。",
+        audioToSpeak = "明天去公司报到。"
+    ),
+    Exercise(
+        id = "u157_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我写好报告了。",
+        targetPinyin = "Wǒ xiěhǎo bàogào le.",
+        targetTranslation = "Saya sudah selesai menulis laporan.",
+        dialogueSpeakerText = "明天去公司报到。",
+        dialogueSpeakerPinyin = "Míngtiān qù gōngsī bàodào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "写好:xiěhǎo", "了。:le.", "报告:bàogào"),
+        correctAnswer = "我,写好,报告,了。",
+        audioToSpeak = "我写好报告了。"
+    ),
+    Exercise(
+        id = "u157_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天去公司报到。",
+        targetPinyin = "Míngtiān qù gōngsī bàodào.",
+        targetTranslation = "Besok pergi melapor ke perusahaan.",
+        sentenceWithBlank = "____ 去 公司 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "报到。:bàodào.", "公司:gōngsī", "去:qù"),
+        correctAnswer = "明天,报到。",
+        audioToSpeak = "明天去公司报到。"
+    ),
+    Exercise(
+        id = "u157_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我写好报告了。",
+        targetPinyin = "Wǒ xiěhǎo bàogào le.",
+        targetTranslation = "Saya sudah selesai menulis laporan.",
+        sentenceWithBlank = "____ 写好 报告 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "写好:xiěhǎo", "报告:bàogào"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我写好报告了。"
+    ),
+    Exercise(
         id = "u157_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

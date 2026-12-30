@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u125_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "费用包括早饭吗？",
+        targetPinyin = "Fèiyòng bāokuò zǎofàn ma?",
+        targetTranslation = "Apakah biayanya termasuk sarapan?",
+        dialogueSpeakerText = "我想补充一句话。",
+        dialogueSpeakerPinyin = "Wǒxiǎng bǔchōng yí jù huà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吗？:ma?", "包括:bāokuò", "早饭:zǎofàn", "费用:Fèiyòng"),
+        correctAnswer = "费用,包括,早饭,吗？",
+        audioToSpeak = "费用包括早饭吗？"
+    ),
+    Exercise(
+        id = "u125_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想补充一句话。",
+        targetPinyin = "Wǒxiǎng bǔchōng yí jù huà.",
+        targetTranslation = "Saya ingin menambahkan satu kalimat.",
+        dialogueSpeakerText = "费用包括早饭吗？",
+        dialogueSpeakerPinyin = "Fèiyòng bāokuò zǎofàn ma?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("句:jù", "我想:Wǒxiǎng", "一:yí", "补充:bǔchōng", "话。:huà."),
+        correctAnswer = "我想,补充,一,句,话。",
+        audioToSpeak = "我想补充一句话。"
+    ),
+    Exercise(
+        id = "u125_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "费用包括早饭吗？",
+        targetPinyin = "Fèiyòng bāokuò zǎofàn ma?",
+        targetTranslation = "Apakah biayanya termasuk sarapan?",
+        sentenceWithBlank = "____ 包括 早饭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("费用:Fèiyòng", "吗？:ma?", "包括:bāokuò", "早饭:zǎofàn"),
+        correctAnswer = "费用,吗？",
+        audioToSpeak = "费用包括早饭吗？"
+    ),
+    Exercise(
+        id = "u125_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想补充一句话。",
+        targetPinyin = "Wǒxiǎng bǔchōng yí jù huà.",
+        targetTranslation = "Saya ingin menambahkan satu kalimat.",
+        sentenceWithBlank = "____ 补充 一 句 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我想:Wǒxiǎng", "话。:huà.", "句:jù", "一:yí"),
+        correctAnswer = "我想,话。",
+        audioToSpeak = "我想补充一句话。"
+    ),
+    Exercise(
         id = "u125_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

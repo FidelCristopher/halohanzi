@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u49_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两边气温差不多",
+        targetPinyin = "Liǎng biān qìwēn chàbuduō",
+        targetTranslation = "Suhu di kedua tempat hampir sama.",
+        dialogueSpeakerText = "天气变化真快呀",
+        dialogueSpeakerPinyin = "Tiānqì biànhuà zhēn kuài ya",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("边:biān", "差不多:chàbuduō", "两:Liǎng", "气温:qìwēn"),
+        correctAnswer = "两,边,气温,差不多",
+        audioToSpeak = "两边气温差不多。"
+    ),
+    Exercise(
+        id = "u49_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气变化真快呀",
+        targetPinyin = "Tiānqì biànhuà zhēn kuài ya",
+        targetTranslation = "Perubahan cuaca sungguh cepat ya.",
+        dialogueSpeakerText = "两边气温差不多",
+        dialogueSpeakerPinyin = "Liǎng biān qìwēn chàbuduō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("变化:biànhuà", "呀:ya", "快:kuài", "真:zhēn", "天气:Tiānqì"),
+        correctAnswer = "天气,变化,真,快,呀",
+        audioToSpeak = "天气变化真快呀。"
+    ),
+    Exercise(
+        id = "u49_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两边气温差不多",
+        targetPinyin = "Liǎng biān qìwēn chàbuduō",
+        targetTranslation = "Suhu di kedua tempat hampir sama.",
+        sentenceWithBlank = "____ 边 气温 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两:Liǎng", "差不多:chàbuduō", "边:biān", "气温:qìwēn"),
+        correctAnswer = "两,差不多",
+        audioToSpeak = "两边气温差不多。"
+    ),
+    Exercise(
+        id = "u49_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气变化真快呀",
+        targetPinyin = "Tiānqì biànhuà zhēn kuài ya",
+        targetTranslation = "Perubahan cuaca sungguh cepat ya.",
+        sentenceWithBlank = "____ 变化 真 快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "呀:ya", "变化:biànhuà", "快:kuài"),
+        correctAnswer = "天气,呀",
+        audioToSpeak = "天气变化真快呀。"
+    ),
+    Exercise(
         id = "u49_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

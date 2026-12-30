@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u66_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我会使用电脑。",
+        targetPinyin = "Wǒ huì shǐyòng diànnǎo.",
+        targetTranslation = "Saya bisa menggunakan komputer.",
+        dialogueSpeakerText = "这个很实际。",
+        dialogueSpeakerPinyin = "Zhège hěn shíjì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "电脑。:diànnǎo.", "使用:shǐyòng", "会:huì"),
+        correctAnswer = "我,会,使用,电脑。",
+        audioToSpeak = "我会使用电脑。"
+    ),
+    Exercise(
+        id = "u66_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个很实际。",
+        targetPinyin = "Zhège hěn shíjì.",
+        targetTranslation = "Ini sangat praktis.",
+        dialogueSpeakerText = "我会使用电脑。",
+        dialogueSpeakerPinyin = "Wǒ huì shǐyòng diànnǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "实际。:shíjì.", "这个:Zhège"),
+        correctAnswer = "这个,很,实际。",
+        audioToSpeak = "这个很实际。"
+    ),
+    Exercise(
+        id = "u66_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我会使用电脑。",
+        targetPinyin = "Wǒ huì shǐyòng diànnǎo.",
+        targetTranslation = "Saya bisa menggunakan komputer.",
+        sentenceWithBlank = "____ 会 使用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "电脑。:diànnǎo.", "使用:shǐyòng", "会:huì"),
+        correctAnswer = "我,电脑。",
+        audioToSpeak = "我会使用电脑。"
+    ),
+    Exercise(
+        id = "u66_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个很实际。",
+        targetPinyin = "Zhège hěn shíjì.",
+        targetTranslation = "Ini sangat praktis.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "实际。:shíjì.", "很:hěn", "我:Wǒ"),
+        correctAnswer = "这个,实际。",
+        audioToSpeak = "这个很实际。"
+    ),
+    Exercise(
         id = "u66_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

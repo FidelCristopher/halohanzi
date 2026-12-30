@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u182_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机连接了网络。",
+        targetPinyin = "Shǒujī liánjiē le wǎngluò.",
+        targetTranslation = "Ponsel sudah terhubung ke jaringan.",
+        dialogueSpeakerText = "时间接近十点了。",
+        dialogueSpeakerPinyin = "Shíjiān jiējìn shídiǎn le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("网络。:wǎngluò.", "了:le", "手机:Shǒujī", "连接:liánjiē"),
+        correctAnswer = "手机,连接,了,网络。",
+        audioToSpeak = "手机连接了网络。"
+    ),
+    Exercise(
+        id = "u182_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间接近十点了。",
+        targetPinyin = "Shíjiān jiējìn shídiǎn le.",
+        targetTranslation = "Waktunya sudah mendekati pukul sepuluh.",
+        dialogueSpeakerText = "手机连接了网络。",
+        dialogueSpeakerPinyin = "Shǒujī liánjiē le wǎngluò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时间:Shíjiān", "十点:shídiǎn", "了。:le.", "接近:jiējìn"),
+        correctAnswer = "时间,接近,十点,了。",
+        audioToSpeak = "时间接近十点了。"
+    ),
+    Exercise(
+        id = "u182_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机连接了网络。",
+        targetPinyin = "Shǒujī liánjiē le wǎngluò.",
+        targetTranslation = "Ponsel sudah terhubung ke jaringan.",
+        sentenceWithBlank = "____ 连接 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "网络。:wǎngluò.", "了:le", "连接:liánjiē"),
+        correctAnswer = "手机,网络。",
+        audioToSpeak = "手机连接了网络。"
+    ),
+    Exercise(
+        id = "u182_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间接近十点了。",
+        targetPinyin = "Shíjiān jiējìn shídiǎn le.",
+        targetTranslation = "Waktunya sudah mendekati pukul sepuluh.",
+        sentenceWithBlank = "____ 接近 十点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了。:le.", "十点:shídiǎn", "接近:jiējìn"),
+        correctAnswer = "时间,了。",
+        audioToSpeak = "时间接近十点了。"
+    ),
+    Exercise(
         id = "u182_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

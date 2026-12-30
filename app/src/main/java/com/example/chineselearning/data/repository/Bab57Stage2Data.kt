@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u57_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你太客气了！",
+        targetPinyin = "Nǐ tài kèqi le!",
+        targetTranslation = "Kamu terlalu sungkan!",
+        dialogueSpeakerText = "他很有礼貌。",
+        dialogueSpeakerPinyin = "Tā hěn yǒu lǐmào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("太:tài", "你:Nǐ", "了！:le!", "客气:kèqi"),
+        correctAnswer = "你,太,客气,了！",
+        audioToSpeak = "你太客气了！"
+    ),
+    Exercise(
+        id = "u57_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很有礼貌。",
+        targetPinyin = "Tā hěn yǒu lǐmào.",
+        targetTranslation = "Dia sangat sopan.",
+        dialogueSpeakerText = "你太客气了！",
+        dialogueSpeakerPinyin = "Nǐ tài kèqi le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "有:yǒu", "礼貌。:lǐmào.", "他:Tā"),
+        correctAnswer = "他,很,有,礼貌。",
+        audioToSpeak = "他很有礼貌。"
+    ),
+    Exercise(
+        id = "u57_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你太客气了！",
+        targetPinyin = "Nǐ tài kèqi le!",
+        targetTranslation = "Kamu terlalu sungkan!",
+        sentenceWithBlank = "____ 太 客气 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了！:le!", "太:tài", "客气:kèqi"),
+        correctAnswer = "你,了！",
+        audioToSpeak = "你太客气了！"
+    ),
+    Exercise(
+        id = "u57_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很有礼貌。",
+        targetPinyin = "Tā hěn yǒu lǐmào.",
+        targetTranslation = "Dia sangat sopan.",
+        sentenceWithBlank = "____ 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "礼貌。:lǐmào.", "很:hěn", "有:yǒu"),
+        correctAnswer = "他,礼貌。",
+        audioToSpeak = "他很有礼貌。"
+    ),
+    Exercise(
         id = "u57_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

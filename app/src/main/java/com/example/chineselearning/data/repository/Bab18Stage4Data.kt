@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u18_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条街很热闹",
+        targetPinyin = "Zhè tiáo jiē hěn rènao",
+        targetTranslation = "Jalan ini sangat ramai.",
+        dialogueSpeakerText = "我的包很轻",
+        dialogueSpeakerPinyin = "Wǒ de bāo hěn qīng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("热闹:rènao", "条:tiáo", "这:Zhè", "很:hěn", "街:jiē"),
+        correctAnswer = "这,条,街,很,热闹",
+        audioToSpeak = "这条街很热闹。"
+    ),
+    Exercise(
+        id = "u18_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的包很轻",
+        targetPinyin = "Wǒ de bāo hěn qīng",
+        targetTranslation = "Tas saya sangat ringan.",
+        dialogueSpeakerText = "这条街很热闹",
+        dialogueSpeakerPinyin = "Zhè tiáo jiē hěn rènao",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("包:bāo", "轻:qīng", "我:Wǒ", "的:de", "很:hěn"),
+        correctAnswer = "我,的,包,很,轻",
+        audioToSpeak = "我的包很轻。"
+    ),
+    Exercise(
+        id = "u18_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条街很热闹",
+        targetPinyin = "Zhè tiáo jiē hěn rènao",
+        targetTranslation = "Jalan ini sangat ramai.",
+        sentenceWithBlank = "____ 条 街 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "热闹:rènao", "条:tiáo", "很:hěn"),
+        correctAnswer = "这,热闹",
+        audioToSpeak = "这条街很热闹。"
+    ),
+    Exercise(
+        id = "u18_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的包很轻",
+        targetPinyin = "Wǒ de bāo hěn qīng",
+        targetTranslation = "Tas saya sangat ringan.",
+        sentenceWithBlank = "____ 的 包 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "轻:qīng", "包:bāo", "的:de"),
+        correctAnswer = "我,轻",
+        audioToSpeak = "我的包很轻。"
+    ),
+    Exercise(
         id = "u18_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u44_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店的牛肉面很香",
+        targetPinyin = "Zhèjiā diànde niú ròumiàn hěnxiāng",
+        targetTranslation = "Mi daging sapi di kedai ini sangat harum.",
+        dialogueSpeakerText = "你选好要买哪件了吗",
+        dialogueSpeakerPinyin = "Nǐxuǎn hǎoyào mǎinǎ jiànle ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("牛:niú", "很香:hěnxiāng", "店的:diànde", "肉面:ròumiàn", "这家:Zhèjiā"),
+        correctAnswer = "这家,店的,牛,肉面,很香",
+        audioToSpeak = "这家店的牛肉面很香。"
+    ),
+    Exercise(
+        id = "u44_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你选好要买哪件了吗",
+        targetPinyin = "Nǐxuǎn hǎoyào mǎinǎ jiànle ma",
+        targetTranslation = "Sudah memilih mau beli baju yang mana?",
+        dialogueSpeakerText = "这家店的牛肉面很香",
+        dialogueSpeakerPinyin = "Zhèjiā diànde niú ròumiàn hěnxiāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("件了:jiànle", "好要:hǎoyào", "买哪:mǎinǎ", "你选:Nǐxuǎn", "吗:ma"),
+        correctAnswer = "你选,好要,买哪,件了,吗",
+        audioToSpeak = "你选好要买哪件了吗。"
+    ),
+    Exercise(
+        id = "u44_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店的牛肉面很香",
+        targetPinyin = "Zhèjiā diànde niú ròumiàn hěnxiāng",
+        targetTranslation = "Mi daging sapi di kedai ini sangat harum.",
+        sentenceWithBlank = "____ 店的 牛 肉面 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "很香:hěnxiāng", "牛:niú", "店的:diànde"),
+        correctAnswer = "这家,很香",
+        audioToSpeak = "这家店的牛肉面很香。"
+    ),
+    Exercise(
+        id = "u44_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你选好要买哪件了吗",
+        targetPinyin = "Nǐxuǎn hǎoyào mǎinǎ jiànle ma",
+        targetTranslation = "Sudah memilih mau beli baju yang mana?",
+        sentenceWithBlank = "____ 好要 买哪 件了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你选:Nǐxuǎn", "吗:ma", "件了:jiànle", "好要:hǎoyào"),
+        correctAnswer = "你选,吗",
+        audioToSpeak = "你选好要买哪件了吗。"
+    ),
+    Exercise(
         id = "u44_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

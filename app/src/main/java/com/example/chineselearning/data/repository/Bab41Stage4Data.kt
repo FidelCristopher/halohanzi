@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u41_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听说你会说中文",
+        targetPinyin = "Tīngshuō nǐ huì shuō Zhōngwén",
+        targetTranslation = "Kabarnya kamu bisa berbicara bahasa Mandarin.",
+        dialogueSpeakerText = "她发音非常标准清楚",
+        dialogueSpeakerPinyin = "Tā fāyīn fēicháng biāozhǔn qīngchu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "中文:Zhōngwén", "听说:Tīngshuō", "说:shuō", "会:huì"),
+        correctAnswer = "听说,你,会,说,中文",
+        audioToSpeak = "听说你会说中文。"
+    ),
+    Exercise(
+        id = "u41_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她发音非常标准清楚",
+        targetPinyin = "Tā fāyīn fēicháng biāozhǔn qīngchu",
+        targetTranslation = "Pelafalannya sangat standar dan jelas.",
+        dialogueSpeakerText = "听说你会说中文",
+        dialogueSpeakerPinyin = "Tīngshuō nǐ huì shuō Zhōngwén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "标准:biāozhǔn", "她:Tā", "发音:fāyīn", "清楚:qīngchu"),
+        correctAnswer = "她,发音,非常,标准,清楚",
+        audioToSpeak = "她发音非常标准清楚。"
+    ),
+    Exercise(
+        id = "u41_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听说你会说中文",
+        targetPinyin = "Tīngshuō nǐ huì shuō Zhōngwén",
+        targetTranslation = "Kabarnya kamu bisa berbicara bahasa Mandarin.",
+        sentenceWithBlank = "____ 你 会 说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听说:Tīngshuō", "中文:Zhōngwén", "你:nǐ", "说:shuō"),
+        correctAnswer = "听说,中文",
+        audioToSpeak = "听说你会说中文。"
+    ),
+    Exercise(
+        id = "u41_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她发音非常标准清楚",
+        targetPinyin = "Tā fāyīn fēicháng biāozhǔn qīngchu",
+        targetTranslation = "Pelafalannya sangat standar dan jelas.",
+        sentenceWithBlank = "____ 发音 非常 标准 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "清楚:qīngchu", "非常:fēicháng", "标准:biāozhǔn"),
+        correctAnswer = "她,清楚",
+        audioToSpeak = "她发音非常标准清楚。"
+    ),
+    Exercise(
         id = "u41_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u246_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷送给我一支非常精致的钢笔",
+        targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
+        targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+        dialogueSpeakerText = "她手上戴着一枚简洁的银戒指",
+        dialogueSpeakerPinyin = "Tā shǒushàng dàizhe yìméi jiǎnjiéde yín jièzhi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爷爷:Yéye", "送给:sònggěi", "精致的:jīngzhìde", "一支:yìzhī", "我:wǒ", "钢笔:gāngbǐ", "非常:fēicháng"),
+        correctAnswer = "爷爷,送给,我,一支,非常,精致的,钢笔",
+        audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她手上戴着一枚简洁的银戒指",
+        targetPinyin = "Tā shǒushàng dàizhe yìméi jiǎnjiéde yín jièzhi",
+        targetTranslation = "Di jarinya melingkar sebuah cincin perak yang simpel.",
+        dialogueSpeakerText = "爷爷送给我一支非常精致的钢笔",
+        dialogueSpeakerPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("戒指:jièzhi", "银:yín", "简洁的:jiǎnjiéde", "一枚:yìméi", "她:Tā", "戴着:dàizhe", "手上:shǒushàng"),
+        correctAnswer = "她,手上,戴着,一枚,简洁的,银,戒指",
+        audioToSpeak = "她手上戴着一枚简洁的银戒指。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷送给我一支非常精致的钢笔",
+        targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
+        targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
+        sentenceWithBlank = "____ 送给 我 一支 非常 精致的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "钢笔:gāngbǐ", "送给:sònggěi", "精致的:jīngzhìde"),
+        correctAnswer = "爷爷,钢笔",
+        audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
+    ),
+    Exercise(
+        id = "u246_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她手上戴着一枚简洁的银戒指",
+        targetPinyin = "Tā shǒushàng dàizhe yìméi jiǎnjiéde yín jièzhi",
+        targetTranslation = "Di jarinya melingkar sebuah cincin perak yang simpel.",
+        sentenceWithBlank = "____ 手上 戴着 一枚 简洁的 银 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "戒指:jièzhi", "银:yín", "简洁的:jiǎnjiéde"),
+        correctAnswer = "她,戒指",
+        audioToSpeak = "她手上戴着一枚简洁的银戒指。"
+    ),
+    Exercise(
         id = "u246_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

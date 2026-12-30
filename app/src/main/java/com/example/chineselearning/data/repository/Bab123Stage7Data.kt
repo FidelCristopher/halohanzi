@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u123_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他一直保持沉默。",
+        targetPinyin = "Tā yìzhí bǎochí chénmò.",
+        targetTranslation = "Dia terus-menerus diam.",
+        dialogueSpeakerText = "这个饮料不含糖。",
+        dialogueSpeakerPinyin = "Zhège yǐnliào bù hán táng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一直:yìzhí", "保持:bǎochí", "他:Tā", "沉默。:chénmò."),
+        correctAnswer = "他,一直,保持,沉默。",
+        audioToSpeak = "他一直保持沉默。"
+    ),
+    Exercise(
+        id = "u123_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个饮料不含糖。",
+        targetPinyin = "Zhège yǐnliào bù hán táng.",
+        targetTranslation = "Minuman ini tidak mengandung gula.",
+        dialogueSpeakerText = "他一直保持沉默。",
+        dialogueSpeakerPinyin = "Tā yìzhí bǎochí chénmò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("含:hán", "饮料:yǐnliào", "这个:Zhège", "糖。:táng.", "不:bù"),
+        correctAnswer = "这个,饮料,不,含,糖。",
+        audioToSpeak = "这个饮料不含糖。"
+    ),
+    Exercise(
+        id = "u123_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他一直保持沉默。",
+        targetPinyin = "Tā yìzhí bǎochí chénmò.",
+        targetTranslation = "Dia terus-menerus diam.",
+        sentenceWithBlank = "____ 一直 保持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "沉默。:chénmò.", "一直:yìzhí", "保持:bǎochí"),
+        correctAnswer = "他,沉默。",
+        audioToSpeak = "他一直保持沉默。"
+    ),
+    Exercise(
+        id = "u123_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个饮料不含糖。",
+        targetPinyin = "Zhège yǐnliào bù hán táng.",
+        targetTranslation = "Minuman ini tidak mengandung gula.",
+        sentenceWithBlank = "____ 饮料 不 含 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "糖。:táng.", "含:hán", "饮料:yǐnliào"),
+        correctAnswer = "这个,糖。",
+        audioToSpeak = "这个饮料不含糖。"
+    ),
+    Exercise(
         id = "u123_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

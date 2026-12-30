@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u117_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她具备很多经验。",
+        targetPinyin = "Tā jùbèi hěnduō jīngyàn.",
+        targetTranslation = "Dia memiliki banyak pengalaman.",
+        dialogueSpeakerText = "我们采用这个办法。",
+        dialogueSpeakerPinyin = "Wǒmen cǎiyòng zhège bànfǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("经验。:jīngyàn.", "具备:jùbèi", "她:Tā", "很多:hěnduō"),
+        correctAnswer = "她,具备,很多,经验。",
+        audioToSpeak = "她具备很多经验。"
+    ),
+    Exercise(
+        id = "u117_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们采用这个办法。",
+        targetPinyin = "Wǒmen cǎiyòng zhège bànfǎ.",
+        targetTranslation = "Kami menggunakan cara ini.",
+        dialogueSpeakerText = "她具备很多经验。",
+        dialogueSpeakerPinyin = "Tā jùbèi hěnduō jīngyàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("办法。:bànfǎ.", "我们:Wǒmen", "采用:cǎiyòng", "这个:zhège"),
+        correctAnswer = "我们,采用,这个,办法。",
+        audioToSpeak = "我们采用这个办法。"
+    ),
+    Exercise(
+        id = "u117_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她具备很多经验。",
+        targetPinyin = "Tā jùbèi hěnduō jīngyàn.",
+        targetTranslation = "Dia memiliki banyak pengalaman.",
+        sentenceWithBlank = "____ 具备 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "经验。:jīngyàn.", "具备:jùbèi", "很多:hěnduō"),
+        correctAnswer = "她,经验。",
+        audioToSpeak = "她具备很多经验。"
+    ),
+    Exercise(
+        id = "u117_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们采用这个办法。",
+        targetPinyin = "Wǒmen cǎiyòng zhège bànfǎ.",
+        targetTranslation = "Kami menggunakan cara ini.",
+        sentenceWithBlank = "____ 采用 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "办法。:bànfǎ.", "采用:cǎiyòng", "这个:zhège"),
+        correctAnswer = "我们,办法。",
+        audioToSpeak = "我们采用这个办法。"
+    ),
+    Exercise(
         id = "u117_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

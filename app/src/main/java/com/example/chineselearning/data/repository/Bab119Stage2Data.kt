@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u119_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈正在烧热水。",
+        targetPinyin = "Māma zhèngzài shāo rèshuǐ.",
+        targetTranslation = "Ibu sedang memasak air panas.",
+        dialogueSpeakerText = "我们晚上去吃烧烤。",
+        dialogueSpeakerPinyin = "Wǒmen wǎnshang qù chī shāokǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:Māma", "烧:shāo", "热水。:rèshuǐ.", "正在:zhèngzài"),
+        correctAnswer = "妈妈,正在,烧,热水。",
+        audioToSpeak = "妈妈正在烧热水。"
+    ),
+    Exercise(
+        id = "u119_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们晚上去吃烧烤。",
+        targetPinyin = "Wǒmen wǎnshang qù chī shāokǎo.",
+        targetTranslation = "Malam ini kami pergi makan barbekyu.",
+        dialogueSpeakerText = "妈妈正在烧热水。",
+        dialogueSpeakerPinyin = "Māma zhèngzài shāo rèshuǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "去:qù", "我们:Wǒmen", "晚上:wǎnshang", "烧烤。:shāokǎo."),
+        correctAnswer = "我们,晚上,去,吃,烧烤。",
+        audioToSpeak = "我们晚上去吃烧烤。"
+    ),
+    Exercise(
+        id = "u119_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈正在烧热水。",
+        targetPinyin = "Māma zhèngzài shāo rèshuǐ.",
+        targetTranslation = "Ibu sedang memasak air panas.",
+        sentenceWithBlank = "____ 正在 烧 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "热水。:rèshuǐ.", "烧:shāo", "正在:zhèngzài"),
+        correctAnswer = "妈妈,热水。",
+        audioToSpeak = "妈妈正在烧热水。"
+    ),
+    Exercise(
+        id = "u119_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们晚上去吃烧烤。",
+        targetPinyin = "Wǒmen wǎnshang qù chī shāokǎo.",
+        targetTranslation = "Malam ini kami pergi makan barbekyu.",
+        sentenceWithBlank = "____ 晚上 去 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "烧烤。:shāokǎo.", "吃:chī", "去:qù"),
+        correctAnswer = "我们,烧烤。",
+        audioToSpeak = "我们晚上去吃烧烤。"
+    ),
+    Exercise(
         id = "u119_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

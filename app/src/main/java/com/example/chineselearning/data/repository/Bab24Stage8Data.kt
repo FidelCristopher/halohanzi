@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u24_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道题不太难",
+        targetPinyin = "Zhè dào tí bútài nán",
+        targetTranslation = "Soal ini tidak terlalu sulit.",
+        dialogueSpeakerText = "没关系做错了再改",
+        dialogueSpeakerPinyin = "Méiguānxi zuòcuò le zài gǎi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "题:tí", "道:dào", "不太:bútài", "难:nán"),
+        correctAnswer = "这,道,题,不太,难",
+        audioToSpeak = "这道题不太难。"
+    ),
+    Exercise(
+        id = "u24_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "没关系做错了再改",
+        targetPinyin = "Méiguānxi zuòcuò le zài gǎi",
+        targetTranslation = "Tidak apa-apa, kalau salah tinggal diperbaiki.",
+        dialogueSpeakerText = "这道题不太难",
+        dialogueSpeakerPinyin = "Zhè dào tí bútài nán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("做错:zuòcuò", "没关系:Méiguānxi", "再:zài", "改:gǎi", "了:le"),
+        correctAnswer = "没关系,做错,了,再,改",
+        audioToSpeak = "没关系做错了再改。"
+    ),
+    Exercise(
+        id = "u24_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道题不太难",
+        targetPinyin = "Zhè dào tí bútài nán",
+        targetTranslation = "Soal ini tidak terlalu sulit.",
+        sentenceWithBlank = "____ 道 题 不太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "难:nán", "题:tí", "道:dào"),
+        correctAnswer = "这,难",
+        audioToSpeak = "这道题不太难。"
+    ),
+    Exercise(
+        id = "u24_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "没关系做错了再改",
+        targetPinyin = "Méiguānxi zuòcuò le zài gǎi",
+        targetTranslation = "Tidak apa-apa, kalau salah tinggal diperbaiki.",
+        sentenceWithBlank = "____ 做错 了 再 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("没关系:Méiguānxi", "改:gǎi", "做错:zuòcuò", "再:zài"),
+        correctAnswer = "没关系,改",
+        audioToSpeak = "没关系做错了再改。"
+    ),
+    Exercise(
         id = "u24_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

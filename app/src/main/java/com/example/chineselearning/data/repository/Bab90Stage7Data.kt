@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u90_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "眼前的景色真美。",
+        targetPinyin = "Yǎnqián de jǐngsè zhēn měi.",
+        targetTranslation = "Pemandangan di depan mata sungguh indah.",
+        dialogueSpeakerText = "我们缺少一个人。",
+        dialogueSpeakerPinyin = "Wǒmen quēshǎo yí ge rén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("眼前:Yǎnqián", "景色:jǐngsè", "的:de", "真:zhēn", "美。:měi."),
+        correctAnswer = "眼前,的,景色,真,美。",
+        audioToSpeak = "眼前的景色真美。"
+    ),
+    Exercise(
+        id = "u90_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们缺少一个人。",
+        targetPinyin = "Wǒmen quēshǎo yí ge rén.",
+        targetTranslation = "Kami kekurangan satu orang.",
+        dialogueSpeakerText = "眼前的景色真美。",
+        dialogueSpeakerPinyin = "Yǎnqián de jǐngsè zhēn měi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人。:rén.", "我们:Wǒmen", "缺少:quēshǎo", "一:yí", "个:ge"),
+        correctAnswer = "我们,缺少,一,个,人。",
+        audioToSpeak = "我们缺少一个人。"
+    ),
+    Exercise(
+        id = "u90_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "眼前的景色真美。",
+        targetPinyin = "Yǎnqián de jǐngsè zhēn měi.",
+        targetTranslation = "Pemandangan di depan mata sungguh indah.",
+        sentenceWithBlank = "____ 的 景色 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("眼前:Yǎnqián", "美。:měi.", "景色:jǐngsè", "的:de"),
+        correctAnswer = "眼前,美。",
+        audioToSpeak = "眼前的景色真美。"
+    ),
+    Exercise(
+        id = "u90_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们缺少一个人。",
+        targetPinyin = "Wǒmen quēshǎo yí ge rén.",
+        targetTranslation = "Kami kekurangan satu orang.",
+        sentenceWithBlank = "____ 缺少 一 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "人。:rén.", "缺少:quēshǎo", "一:yí"),
+        correctAnswer = "我们,人。",
+        audioToSpeak = "我们缺少一个人。"
+    ),
+    Exercise(
         id = "u90_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

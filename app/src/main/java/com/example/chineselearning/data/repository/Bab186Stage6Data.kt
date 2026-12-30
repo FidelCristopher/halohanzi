@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u186_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店的蛋糕口感很细腻",
+        targetPinyin = "Zhè jiā diàn de dàngāo kǒugǎn hěn xìnì",
+        targetTranslation = "Tekstur kue toko ini sangat lembut.",
+        dialogueSpeakerText = "弟弟从小就喜欢看动漫",
+        dialogueSpeakerPinyin = "Dìdi cóngxiǎo jiù xǐhuan kàn dòngmàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "蛋糕:dàngāo", "家:jiā", "店:diàn", "细腻:xìnì", "口感:kǒugǎn", "很:hěn", "这:Zhè"),
+        correctAnswer = "这,家,店,的,蛋糕,口感,很,细腻",
+        audioToSpeak = "这家店的蛋糕口感很细腻"
+    ),
+    Exercise(
+        id = "u186_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟从小就喜欢看动漫",
+        targetPinyin = "Dìdi cóngxiǎo jiù xǐhuan kàn dòngmàn",
+        targetTranslation = "Adik laki-laki sejak kecil suka menonton anime.",
+        dialogueSpeakerText = "这家店的蛋糕口感很细腻",
+        dialogueSpeakerPinyin = "Zhè jiā diàn de dàngāo kǒugǎn hěn xìnì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("动漫:dòngmàn", "从小:cóngxiǎo", "看:kàn", "喜欢:xǐhuan", "弟弟:Dìdi", "就:jiù"),
+        correctAnswer = "弟弟,从小,就,喜欢,看,动漫",
+        audioToSpeak = "弟弟从小就喜欢看动漫"
+    ),
+    Exercise(
+        id = "u186_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店的蛋糕口感很细腻",
+        targetPinyin = "Zhè jiā diàn de dàngāo kǒugǎn hěn xìnì",
+        targetTranslation = "Tekstur kue toko ini sangat lembut.",
+        sentenceWithBlank = "____ 家 店 的 蛋糕 口感 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "细腻:xìnì", "的:de", "蛋糕:dàngāo"),
+        correctAnswer = "这,细腻",
+        audioToSpeak = "这家店的蛋糕口感很细腻"
+    ),
+    Exercise(
+        id = "u186_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟从小就喜欢看动漫",
+        targetPinyin = "Dìdi cóngxiǎo jiù xǐhuan kàn dòngmàn",
+        targetTranslation = "Adik laki-laki sejak kecil suka menonton anime.",
+        sentenceWithBlank = "____ 从小 就 喜欢 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "动漫:dòngmàn", "从小:cóngxiǎo", "看:kàn"),
+        correctAnswer = "弟弟,动漫",
+        audioToSpeak = "弟弟从小就喜欢看动漫"
+    ),
+    Exercise(
         id = "u186_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab76Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u76_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里没有信号。",
+        targetPinyin = "Zhèlǐ méiyǒu xìnhào.",
+        targetTranslation = "Di sini tidak ada sinyal.",
+        dialogueSpeakerText = "我在看视频。",
+        dialogueSpeakerPinyin = "Wǒ zài kàn shìpín.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:Zhèlǐ", "没有:méiyǒu", "信号。:xìnhào."),
+        correctAnswer = "这里,没有,信号。",
+        audioToSpeak = "这里没有信号。"
+    ),
+    Exercise(
+        id = "u76_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在看视频。",
+        targetPinyin = "Wǒ zài kàn shìpín.",
+        targetTranslation = "Saya sedang menonton video.",
+        dialogueSpeakerText = "这里没有信号。",
+        dialogueSpeakerPinyin = "Zhèlǐ méiyǒu xìnhào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "视频。:shìpín.", "我:Wǒ", "看:kàn"),
+        correctAnswer = "我,在,看,视频。",
+        audioToSpeak = "我在看视频。"
+    ),
+    Exercise(
+        id = "u76_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里没有信号。",
+        targetPinyin = "Zhèlǐ méiyǒu xìnhào.",
+        targetTranslation = "Di sini tidak ada sinyal.",
+        sentenceWithBlank = "____ 没有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "信号。:xìnhào.", "没有:méiyǒu", "在:zài"),
+        correctAnswer = "这里,信号。",
+        audioToSpeak = "这里没有信号。"
+    ),
+    Exercise(
+        id = "u76_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在看视频。",
+        targetPinyin = "Wǒ zài kàn shìpín.",
+        targetTranslation = "Saya sedang menonton video.",
+        sentenceWithBlank = "____ 在 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "视频。:shìpín.", "在:zài", "看:kàn"),
+        correctAnswer = "我,视频。",
+        audioToSpeak = "我在看视频。"
+    ),
+    Exercise(
         id = "u76_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

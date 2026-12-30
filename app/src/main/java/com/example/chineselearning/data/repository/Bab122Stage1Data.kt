@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u122_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "楼下有一家便利店。",
+        targetPinyin = "Lóuxià yǒu yìjiā biànlìdiàn.",
+        targetTranslation = "Di bawah gedung ada sebuah minimarket.",
+        dialogueSpeakerText = "妈妈正在挑选水果。",
+        dialogueSpeakerPinyin = "Māma zhèngzài tiāoxuǎn shuǐguǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("便利店。:biànlìdiàn.", "一家:yìjiā", "楼下:Lóuxià", "有:yǒu"),
+        correctAnswer = "楼下,有,一家,便利店。",
+        audioToSpeak = "楼下有一家便利店。"
+    ),
+    Exercise(
+        id = "u122_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈正在挑选水果。",
+        targetPinyin = "Māma zhèngzài tiāoxuǎn shuǐguǒ.",
+        targetTranslation = "Ibu sedang memilih buah-buahan.",
+        dialogueSpeakerText = "楼下有一家便利店。",
+        dialogueSpeakerPinyin = "Lóuxià yǒu yìjiā biànlìdiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("挑选:tiāoxuǎn", "妈妈:Māma", "正在:zhèngzài", "水果。:shuǐguǒ."),
+        correctAnswer = "妈妈,正在,挑选,水果。",
+        audioToSpeak = "妈妈正在挑选水果。"
+    ),
+    Exercise(
+        id = "u122_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "楼下有一家便利店。",
+        targetPinyin = "Lóuxià yǒu yìjiā biànlìdiàn.",
+        targetTranslation = "Di bawah gedung ada sebuah minimarket.",
+        sentenceWithBlank = "____ 有 一家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("楼下:Lóuxià", "便利店。:biànlìdiàn.", "一家:yìjiā", "有:yǒu"),
+        correctAnswer = "楼下,便利店。",
+        audioToSpeak = "楼下有一家便利店。"
+    ),
+    Exercise(
+        id = "u122_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈正在挑选水果。",
+        targetPinyin = "Māma zhèngzài tiāoxuǎn shuǐguǒ.",
+        targetTranslation = "Ibu sedang memilih buah-buahan.",
+        sentenceWithBlank = "____ 正在 挑选 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "水果。:shuǐguǒ.", "挑选:tiāoxuǎn", "正在:zhèngzài"),
+        correctAnswer = "妈妈,水果。",
+        audioToSpeak = "妈妈正在挑选水果。"
+    ),
+    Exercise(
         id = "u122_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

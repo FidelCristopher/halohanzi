@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u131_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这双鞋有点紧。",
+        targetPinyin = "Zhèshuāng xié yǒudiǎn jǐn.",
+        targetTranslation = "Sepatu ini agak sempit.",
+        dialogueSpeakerText = "这是紧急情况。",
+        dialogueSpeakerPinyin = "Zhèshì jǐnjí qíngkuàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("紧。:jǐn.", "这双:Zhèshuāng", "有点:yǒudiǎn", "鞋:xié"),
+        correctAnswer = "这双,鞋,有点,紧。",
+        audioToSpeak = "这双鞋有点紧。"
+    ),
+    Exercise(
+        id = "u131_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是紧急情况。",
+        targetPinyin = "Zhèshì jǐnjí qíngkuàng.",
+        targetTranslation = "Ini adalah situasi darurat.",
+        dialogueSpeakerText = "这双鞋有点紧。",
+        dialogueSpeakerPinyin = "Zhèshuāng xié yǒudiǎn jǐn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这是:Zhèshì", "紧急:jǐnjí", "情况。:qíngkuàng."),
+        correctAnswer = "这是,紧急,情况。",
+        audioToSpeak = "这是紧急情况。"
+    ),
+    Exercise(
+        id = "u131_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这双鞋有点紧。",
+        targetPinyin = "Zhèshuāng xié yǒudiǎn jǐn.",
+        targetTranslation = "Sepatu ini agak sempit.",
+        sentenceWithBlank = "____ 鞋 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这双:Zhèshuāng", "紧。:jǐn.", "有点:yǒudiǎn", "鞋:xié"),
+        correctAnswer = "这双,紧。",
+        audioToSpeak = "这双鞋有点紧。"
+    ),
+    Exercise(
+        id = "u131_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是紧急情况。",
+        targetPinyin = "Zhèshì jǐnjí qíngkuàng.",
+        targetTranslation = "Ini adalah situasi darurat.",
+        sentenceWithBlank = "____ 紧急 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "情况。:qíngkuàng.", "紧急:jǐnjí", "紧。:jǐn."),
+        correctAnswer = "这是,情况。",
+        audioToSpeak = "这是紧急情况。"
+    ),
+    Exercise(
         id = "u131_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

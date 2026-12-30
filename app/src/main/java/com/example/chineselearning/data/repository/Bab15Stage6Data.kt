@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u15_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "对不起我来晚了",
+        targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
+        targetTranslation = "Maaf saya datang terlambat.",
+        dialogueSpeakerText = "没关系我也刚到",
+        dialogueSpeakerPinyin = "Méiguānxi wǒ yě gāng dào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "对不起:Duìbuqǐ", "晚:wǎn", "我:wǒ", "来:lái"),
+        correctAnswer = "对不起,我,来,晚,了",
+        audioToSpeak = "对不起我来晚了。"
+    ),
+    Exercise(
+        id = "u15_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "没关系我也刚到",
+        targetPinyin = "Méiguānxi wǒ yě gāng dào",
+        targetTranslation = "Tidak apa-apa, saya juga baru tiba.",
+        dialogueSpeakerText = "对不起我来晚了",
+        dialogueSpeakerPinyin = "Duìbuqǐ wǒ lái wǎn le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "也:yě", "没关系:Méiguānxi", "到:dào", "刚:gāng"),
+        correctAnswer = "没关系,我,也,刚,到",
+        audioToSpeak = "没关系我也刚到。"
+    ),
+    Exercise(
+        id = "u15_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "对不起我来晚了",
+        targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
+        targetTranslation = "Maaf saya datang terlambat.",
+        sentenceWithBlank = "____ 我 来 晚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("对不起:Duìbuqǐ", "了:le", "晚:wǎn", "我:wǒ"),
+        correctAnswer = "对不起,了",
+        audioToSpeak = "对不起我来晚了。"
+    ),
+    Exercise(
+        id = "u15_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "没关系我也刚到",
+        targetPinyin = "Méiguānxi wǒ yě gāng dào",
+        targetTranslation = "Tidak apa-apa, saya juga baru tiba.",
+        sentenceWithBlank = "____ 我 也 刚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("没关系:Méiguānxi", "到:dào", "我:wǒ", "也:yě"),
+        correctAnswer = "没关系,到",
+        audioToSpeak = "没关系我也刚到。"
+    ),
+    Exercise(
         id = "u15_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

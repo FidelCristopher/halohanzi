@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u79_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请三天以内回来。",
+        targetPinyin = "Qǐng sāntiān yǐnèi huílái.",
+        targetTranslation = "Tolong kembali dalam tiga hari.",
+        dialogueSpeakerText = "这些书的数量很多。",
+        dialogueSpeakerPinyin = "Zhèxiē shū de shùliàng hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("回来。:huílái.", "以内:yǐnèi", "三天:sāntiān", "请:Qǐng"),
+        correctAnswer = "请,三天,以内,回来。",
+        audioToSpeak = "请三天以内回来。"
+    ),
+    Exercise(
+        id = "u79_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些书的数量很多。",
+        targetPinyin = "Zhèxiē shū de shùliàng hěnduō.",
+        targetTranslation = "Jumlah buku-buku ini sangat banyak.",
+        dialogueSpeakerText = "请三天以内回来。",
+        dialogueSpeakerPinyin = "Qǐng sāntiān yǐnèi huílái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("书:shū", "这些:Zhèxiē", "的:de", "数量:shùliàng", "很多。:hěnduō."),
+        correctAnswer = "这些,书,的,数量,很多。",
+        audioToSpeak = "这些书的数量很多。"
+    ),
+    Exercise(
+        id = "u79_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请三天以内回来。",
+        targetPinyin = "Qǐng sāntiān yǐnèi huílái.",
+        targetTranslation = "Tolong kembali dalam tiga hari.",
+        sentenceWithBlank = "____ 三天 以内 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "回来。:huílái.", "以内:yǐnèi", "三天:sāntiān"),
+        correctAnswer = "请,回来。",
+        audioToSpeak = "请三天以内回来。"
+    ),
+    Exercise(
+        id = "u79_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些书的数量很多。",
+        targetPinyin = "Zhèxiē shū de shùliàng hěnduō.",
+        targetTranslation = "Jumlah buku-buku ini sangat banyak.",
+        sentenceWithBlank = "____ 书 的 数量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "很多。:hěnduō.", "书:shū", "的:de"),
+        correctAnswer = "这些,很多。",
+        audioToSpeak = "这些书的数量很多。"
+    ),
+    Exercise(
         id = "u79_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

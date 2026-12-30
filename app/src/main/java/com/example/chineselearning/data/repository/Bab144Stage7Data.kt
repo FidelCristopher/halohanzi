@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u144_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我是本地人。",
+        targetPinyin = "Wǒ shì běndì rén.",
+        targetTranslation = "Saya adalah orang lokal.",
+        dialogueSpeakerText = "当地菜很好吃。",
+        dialogueSpeakerPinyin = "Dāngdì cài hěn hǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "本地:běndì", "人。:rén.", "我:Wǒ"),
+        correctAnswer = "我,是,本地,人。",
+        audioToSpeak = "我是本地人。"
+    ),
+    Exercise(
+        id = "u144_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当地菜很好吃。",
+        targetPinyin = "Dāngdì cài hěn hǎochī.",
+        targetTranslation = "Masakan setempat sangat enak.",
+        dialogueSpeakerText = "我是本地人。",
+        dialogueSpeakerPinyin = "Wǒ shì běndì rén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("菜:cài", "好吃。:hǎochī.", "当地:Dāngdì", "很:hěn"),
+        correctAnswer = "当地,菜,很,好吃。",
+        audioToSpeak = "当地菜很好吃。"
+    ),
+    Exercise(
+        id = "u144_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我是本地人。",
+        targetPinyin = "Wǒ shì běndì rén.",
+        targetTranslation = "Saya adalah orang lokal.",
+        sentenceWithBlank = "____ 是 本地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "人。:rén.", "是:shì", "本地:běndì"),
+        correctAnswer = "我,人。",
+        audioToSpeak = "我是本地人。"
+    ),
+    Exercise(
+        id = "u144_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当地菜很好吃。",
+        targetPinyin = "Dāngdì cài hěn hǎochī.",
+        targetTranslation = "Masakan setempat sangat enak.",
+        sentenceWithBlank = "____ 菜 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当地:Dāngdì", "好吃。:hǎochī.", "菜:cài", "很:hěn"),
+        correctAnswer = "当地,好吃。",
+        audioToSpeak = "当地菜很好吃。"
+    ),
+    Exercise(
         id = "u144_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

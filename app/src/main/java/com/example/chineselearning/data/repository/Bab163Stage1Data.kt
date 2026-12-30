@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u163_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新店今天开业。",
+        targetPinyin = "Xīn diàn jīntiān kāiyè.",
+        targetTranslation = "Toko baru buka hari ini.",
+        dialogueSpeakerText = "哥哥准备自己创业。",
+        dialogueSpeakerPinyin = "Gēge zhǔnbèi zìjǐ chuàngyè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开业。:kāiyè.", "店:diàn", "今天:jīntiān", "新:Xīn"),
+        correctAnswer = "新,店,今天,开业。",
+        audioToSpeak = "新店今天开业。"
+    ),
+    Exercise(
+        id = "u163_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥准备自己创业。",
+        targetPinyin = "Gēge zhǔnbèi zìjǐ chuàngyè.",
+        targetTranslation = "Kakak laki-laki bersiap merintis usaha sendiri.",
+        dialogueSpeakerText = "新店今天开业。",
+        dialogueSpeakerPinyin = "Xīn diàn jīntiān kāiyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准备:zhǔnbèi", "哥哥:Gēge", "创业。:chuàngyè.", "自己:zìjǐ"),
+        correctAnswer = "哥哥,准备,自己,创业。",
+        audioToSpeak = "哥哥准备自己创业。"
+    ),
+    Exercise(
+        id = "u163_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新店今天开业。",
+        targetPinyin = "Xīn diàn jīntiān kāiyè.",
+        targetTranslation = "Toko baru buka hari ini.",
+        sentenceWithBlank = "____ 店 今天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "开业。:kāiyè.", "店:diàn", "今天:jīntiān"),
+        correctAnswer = "新,开业。",
+        audioToSpeak = "新店今天开业。"
+    ),
+    Exercise(
+        id = "u163_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥准备自己创业。",
+        targetPinyin = "Gēge zhǔnbèi zìjǐ chuàngyè.",
+        targetTranslation = "Kakak laki-laki bersiap merintis usaha sendiri.",
+        sentenceWithBlank = "____ 准备 自己 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "创业。:chuàngyè.", "准备:zhǔnbèi", "自己:zìjǐ"),
+        correctAnswer = "哥哥,创业。",
+        audioToSpeak = "哥哥准备自己创业。"
+    ),
+    Exercise(
         id = "u163_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

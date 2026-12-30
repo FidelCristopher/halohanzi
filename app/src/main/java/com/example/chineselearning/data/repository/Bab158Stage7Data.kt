@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab158Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u158_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们昨天分手了。",
+        targetPinyin = "Tāmen zuótiān fēnshǒu le.",
+        targetTranslation = "Mereka putus kemarin.",
+        dialogueSpeakerText = "我们就要别了。",
+        dialogueSpeakerPinyin = "Wǒmen jiùyào bié le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("分手:fēnshǒu", "昨天:zuótiān", "了。:le.", "他们:Tāmen"),
+        correctAnswer = "他们,昨天,分手,了。",
+        audioToSpeak = "他们昨天分手了。"
+    ),
+    Exercise(
+        id = "u158_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们就要别了。",
+        targetPinyin = "Wǒmen jiùyào bié le.",
+        targetTranslation = "Kita akan segera berpisah.",
+        dialogueSpeakerText = "他们昨天分手了。",
+        dialogueSpeakerPinyin = "Tāmen zuótiān fēnshǒu le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "别:bié", "就要:jiùyào", "我们:Wǒmen"),
+        correctAnswer = "我们,就要,别,了。",
+        audioToSpeak = "我们就要别了。"
+    ),
+    Exercise(
+        id = "u158_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们昨天分手了。",
+        targetPinyin = "Tāmen zuótiān fēnshǒu le.",
+        targetTranslation = "Mereka putus kemarin.",
+        sentenceWithBlank = "____ 昨天 分手 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "了。:le.", "分手:fēnshǒu", "昨天:zuótiān"),
+        correctAnswer = "他们,了。",
+        audioToSpeak = "他们昨天分手了。"
+    ),
+    Exercise(
+        id = "u158_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们就要别了。",
+        targetPinyin = "Wǒmen jiùyào bié le.",
+        targetTranslation = "Kita akan segera berpisah.",
+        sentenceWithBlank = "____ 就要 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "了。:le.", "别:bié", "就要:jiùyào"),
+        correctAnswer = "我们,了。",
+        audioToSpeak = "我们就要别了。"
+    ),
+    Exercise(
         id = "u158_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

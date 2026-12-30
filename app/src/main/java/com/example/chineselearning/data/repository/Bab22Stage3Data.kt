@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u22_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "行李多咱们打车吧",
+        targetPinyin = "Xíngli duō zánmen dǎchē ba",
+        targetTranslation = "Barang bawaan banyak, kita naik taksi saja ya.",
+        dialogueSpeakerText = "沿着这条路走",
+        dialogueSpeakerPinyin = "Yánzhe zhè tiáo lù zǒu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吧:ba", "行李:Xíngli", "多:duō", "打车:dǎchē", "咱们:zánmen"),
+        correctAnswer = "行李,多,咱们,打车,吧",
+        audioToSpeak = "行李多咱们打车吧。"
+    ),
+    Exercise(
+        id = "u22_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "沿着这条路走",
+        targetPinyin = "Yánzhe zhè tiáo lù zǒu",
+        targetTranslation = "Jalan terus menyusuri jalan ini.",
+        dialogueSpeakerText = "行李多咱们打车吧",
+        dialogueSpeakerPinyin = "Xíngli duō zánmen dǎchē ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走:zǒu", "这:zhè", "沿着:Yánzhe", "条:tiáo", "路:lù"),
+        correctAnswer = "沿着,这,条,路,走",
+        audioToSpeak = "沿着这条路走。"
+    ),
+    Exercise(
+        id = "u22_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "行李多咱们打车吧",
+        targetPinyin = "Xíngli duō zánmen dǎchē ba",
+        targetTranslation = "Barang bawaan banyak, kita naik taksi saja ya.",
+        sentenceWithBlank = "____ 多 咱们 打车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("行李:Xíngli", "吧:ba", "多:duō", "打车:dǎchē"),
+        correctAnswer = "行李,吧",
+        audioToSpeak = "行李多咱们打车吧。"
+    ),
+    Exercise(
+        id = "u22_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "沿着这条路走",
+        targetPinyin = "Yánzhe zhè tiáo lù zǒu",
+        targetTranslation = "Jalan terus menyusuri jalan ini.",
+        sentenceWithBlank = "____ 这 条 路 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("沿着:Yánzhe", "走:zǒu", "这:zhè", "条:tiáo"),
+        correctAnswer = "沿着,走",
+        audioToSpeak = "沿着这条路走。"
+    ),
+    Exercise(
         id = "u22_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

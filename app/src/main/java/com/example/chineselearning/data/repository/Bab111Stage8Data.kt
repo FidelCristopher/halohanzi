@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u111_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢集邮票。",
+        targetPinyin = "Wǒ xǐhuan jí yóupiào.",
+        targetTranslation = "Aku suka mengoleksi perangko.",
+        dialogueSpeakerText = "请写这个字母。",
+        dialogueSpeakerPinyin = "Qǐng xiě zhè ge zìmǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("集:jí", "邮票。:yóupiào.", "喜欢:xǐhuan", "我:Wǒ"),
+        correctAnswer = "我,喜欢,集,邮票。",
+        audioToSpeak = "我喜欢集邮票。"
+    ),
+    Exercise(
+        id = "u111_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请写这个字母。",
+        targetPinyin = "Qǐng xiě zhè ge zìmǔ.",
+        targetTranslation = "Tolong tulis huruf ini.",
+        dialogueSpeakerText = "我喜欢集邮票。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan jí yóupiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("字母。:zìmǔ.", "请:Qǐng", "个:ge", "写:xiě", "这:zhè"),
+        correctAnswer = "请,写,这,个,字母。",
+        audioToSpeak = "请写这个字母。"
+    ),
+    Exercise(
+        id = "u111_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢集邮票。",
+        targetPinyin = "Wǒ xǐhuan jí yóupiào.",
+        targetTranslation = "Aku suka mengoleksi perangko.",
+        sentenceWithBlank = "____ 喜欢 集 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "邮票。:yóupiào.", "集:jí", "喜欢:xǐhuan"),
+        correctAnswer = "我,邮票。",
+        audioToSpeak = "我喜欢集邮票。"
+    ),
+    Exercise(
+        id = "u111_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请写这个字母。",
+        targetPinyin = "Qǐng xiě zhè ge zìmǔ.",
+        targetTranslation = "Tolong tulis huruf ini.",
+        sentenceWithBlank = "____ 写 这 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "字母。:zìmǔ.", "个:ge", "写:xiě"),
+        correctAnswer = "请,字母。",
+        audioToSpeak = "请写这个字母。"
+    ),
+    Exercise(
         id = "u111_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

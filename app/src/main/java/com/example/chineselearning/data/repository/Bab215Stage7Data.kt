@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u215_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "表哥明年国庆节要娶他相恋五年的女友",
+        targetPinyin = "Biǎogē míngnián Guóqìngjié yào qǔ tā xiāngliàn wǔ nián de nǚyǒu",
+        targetTranslation = "Sepupu tahun depan di Hari Nasional akan menikahi kekasihnya.",
+        dialogueSpeakerText = "百米赛跑发令枪一响运动员飞奔而出",
+        dialogueSpeakerPinyin = "Bǎimǐ sàipǎo fālìng qiāng yì xiǎng yùndòngyuán fēibēn ér chū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "娶:qǔ", "女友:nǚyǒu", "相恋:xiāngliàn", "国庆节:Guóqìngjié", "的:de", "他:tā", "年:nián", "表哥:Biǎogē", "明年:míngnián", "五:wǔ"),
+        correctAnswer = "表哥,明年,国庆节,要,娶,他,相恋,五,年,的,女友",
+        audioToSpeak = "表哥明年国庆节要娶他相恋五年的女友"
+    ),
+    Exercise(
+        id = "u215_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "百米赛跑发令枪一响运动员飞奔而出",
+        targetPinyin = "Bǎimǐ sàipǎo fālìng qiāng yì xiǎng yùndòngyuán fēibēn ér chū",
+        targetTranslation = "Begitu pistol start lari 100 meter berbunyi atlet melesat keluar.",
+        dialogueSpeakerText = "表哥明年国庆节要娶他相恋五年的女友",
+        dialogueSpeakerPinyin = "Biǎogē míngnián Guóqìngjié yào qǔ tā xiāngliàn wǔ nián de nǚyǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("响:xiǎng", "出:chū", "飞奔:fēibēn", "发令:fālìng", "一:yì", "枪:qiāng", "赛跑:sàipǎo", "运动员:yùndòngyuán", "百米:Bǎimǐ", "而:ér"),
+        correctAnswer = "百米,赛跑,发令,枪,一,响,运动员,飞奔,而,出",
+        audioToSpeak = "百米赛跑发令枪一响运动员飞奔而出"
+    ),
+    Exercise(
+        id = "u215_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "表哥明年国庆节要娶他相恋五年的女友",
+        targetPinyin = "Biǎogē míngnián Guóqìngjié yào qǔ tā xiāngliàn wǔ nián de nǚyǒu",
+        targetTranslation = "Sepupu tahun depan di Hari Nasional akan menikahi kekasihnya.",
+        sentenceWithBlank = "____ 明年 国庆节 要 娶 他 相恋 五 年 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("表哥:Biǎogē", "女友:nǚyǒu", "要:yào", "娶:qǔ"),
+        correctAnswer = "表哥,女友",
+        audioToSpeak = "表哥明年国庆节要娶他相恋五年的女友"
+    ),
+    Exercise(
+        id = "u215_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "百米赛跑发令枪一响运动员飞奔而出",
+        targetPinyin = "Bǎimǐ sàipǎo fālìng qiāng yì xiǎng yùndòngyuán fēibēn ér chū",
+        targetTranslation = "Begitu pistol start lari 100 meter berbunyi atlet melesat keluar.",
+        sentenceWithBlank = "____ 赛跑 发令 枪 一 响 运动员 飞奔 而 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("百米:Bǎimǐ", "出:chū", "响:xiǎng", "飞奔:fēibēn"),
+        correctAnswer = "百米,出",
+        audioToSpeak = "百米赛跑发令枪一响运动员飞奔而出"
+    ),
+    Exercise(
         id = "u215_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

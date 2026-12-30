@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u73_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢喝酸奶。",
+        targetPinyin = "Wǒ xǐhuan hē suānnǎi.",
+        targetTranslation = "Saya suka minum yogurt.",
+        dialogueSpeakerText = "大家在操场跑步。",
+        dialogueSpeakerPinyin = "Dàjiā zài cāochǎng pǎobù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "酸奶。:suānnǎi.", "我:Wǒ", "喝:hē"),
+        correctAnswer = "我,喜欢,喝,酸奶。",
+        audioToSpeak = "我喜欢喝酸奶。"
+    ),
+    Exercise(
+        id = "u73_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家在操场跑步。",
+        targetPinyin = "Dàjiā zài cāochǎng pǎobù.",
+        targetTranslation = "Semua orang berlari di lapangan olahraga.",
+        dialogueSpeakerText = "我喜欢喝酸奶。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan hē suānnǎi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("操场:cāochǎng", "在:zài", "跑步。:pǎobù.", "大家:Dàjiā"),
+        correctAnswer = "大家,在,操场,跑步。",
+        audioToSpeak = "大家在操场跑步。"
+    ),
+    Exercise(
+        id = "u73_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢喝酸奶。",
+        targetPinyin = "Wǒ xǐhuan hē suānnǎi.",
+        targetTranslation = "Saya suka minum yogurt.",
+        sentenceWithBlank = "____ 喜欢 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "酸奶。:suānnǎi.", "喜欢:xǐhuan", "喝:hē"),
+        correctAnswer = "我,酸奶。",
+        audioToSpeak = "我喜欢喝酸奶。"
+    ),
+    Exercise(
+        id = "u73_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家在操场跑步。",
+        targetPinyin = "Dàjiā zài cāochǎng pǎobù.",
+        targetTranslation = "Semua orang berlari di lapangan olahraga.",
+        sentenceWithBlank = "____ 在 操场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "跑步。:pǎobù.", "操场:cāochǎng", "在:zài"),
+        correctAnswer = "大家,跑步。",
+        audioToSpeak = "大家在操场跑步。"
+    ),
+    Exercise(
         id = "u73_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

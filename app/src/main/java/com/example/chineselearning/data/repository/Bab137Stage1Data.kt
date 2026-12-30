@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u137_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天空很蓝。",
+        targetPinyin = "Tiānkōng hěn lán.",
+        targetTranslation = "Langit sangat biru.",
+        dialogueSpeakerText = "天上有星星。",
+        dialogueSpeakerPinyin = "Tiānshàng yǒu xīngxing.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "蓝。:lán.", "天空:Tiānkōng"),
+        correctAnswer = "天空,很,蓝。",
+        audioToSpeak = "天空很蓝。"
+    ),
+    Exercise(
+        id = "u137_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天上有星星。",
+        targetPinyin = "Tiānshàng yǒu xīngxing.",
+        targetTranslation = "Di langit ada bintang.",
+        dialogueSpeakerText = "天空很蓝。",
+        dialogueSpeakerPinyin = "Tiānkōng hěn lán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "天上:Tiānshàng", "星星。:xīngxing."),
+        correctAnswer = "天上,有,星星。",
+        audioToSpeak = "天上有星星。"
+    ),
+    Exercise(
+        id = "u137_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天空很蓝。",
+        targetPinyin = "Tiānkōng hěn lán.",
+        targetTranslation = "Langit sangat biru.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天空:Tiānkōng", "蓝。:lán.", "很:hěn", "有:yǒu"),
+        correctAnswer = "天空,蓝。",
+        audioToSpeak = "天空很蓝。"
+    ),
+    Exercise(
+        id = "u137_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天上有星星。",
+        targetPinyin = "Tiānshàng yǒu xīngxing.",
+        targetTranslation = "Di langit ada bintang.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天上:Tiānshàng", "星星。:xīngxing.", "有:yǒu", "很:hěn"),
+        correctAnswer = "天上,星星。",
+        audioToSpeak = "天上有星星。"
+    ),
+    Exercise(
         id = "u137_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

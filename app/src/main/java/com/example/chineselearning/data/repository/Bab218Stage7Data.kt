@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u218_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他蹲下来温柔地摸了摸小狗的头",
+        targetPinyin = "Tā dūn xiàlái wēnróu de mō le mō xiǎogǒu de tóu",
+        targetTranslation = "Dia berjongkok dan mengelus kepala anak anjing dengan lembut.",
+        dialogueSpeakerText = "这首钢琴曲旋律优美非常治愈",
+        dialogueSpeakerPinyin = "Zhè shǒu gāngqín qǔ xuánlǜ yōuměi fēicháng zhìyù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("温柔:wēnróu", "摸:mō", "下来:xiàlái", "的:de", "头:tóu", "了:le", "小狗:xiǎogǒu", "他:Tā", "蹲:dūn", "地:de", "摸:mō"),
+        correctAnswer = "他,蹲,下来,温柔,地,摸,了,摸,小狗,的,头",
+        audioToSpeak = "他蹲下来温柔地摸了摸小狗的头"
+    ),
+    Exercise(
+        id = "u218_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首钢琴曲旋律优美非常治愈",
+        targetPinyin = "Zhè shǒu gāngqín qǔ xuánlǜ yōuměi fēicháng zhìyù",
+        targetTranslation = "Lagu piano ini melodinya indah dan sangat menenangkan.",
+        dialogueSpeakerText = "他蹲下来温柔地摸了摸小狗的头",
+        dialogueSpeakerPinyin = "Tā dūn xiàlái wēnróu de mō le mō xiǎogǒu de tóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("首:shǒu", "钢琴:gāngqín", "曲:qǔ", "非常:fēicháng", "旋律:xuánlǜ", "这:Zhè", "优美:yōuměi", "治愈:zhìyù"),
+        correctAnswer = "这,首,钢琴,曲,旋律,优美,非常,治愈",
+        audioToSpeak = "这首钢琴曲旋律优美非常治愈"
+    ),
+    Exercise(
+        id = "u218_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他蹲下来温柔地摸了摸小狗的头",
+        targetPinyin = "Tā dūn xiàlái wēnróu de mō le mō xiǎogǒu de tóu",
+        targetTranslation = "Dia berjongkok dan mengelus kepala anak anjing dengan lembut.",
+        sentenceWithBlank = "____ 蹲 下来 温柔 地 摸 了 摸 小狗 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "头:tóu", "温柔:wēnróu", "摸:mō"),
+        correctAnswer = "他,头",
+        audioToSpeak = "他蹲下来温柔地摸了摸小狗的头"
+    ),
+    Exercise(
+        id = "u218_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首钢琴曲旋律优美非常治愈",
+        targetPinyin = "Zhè shǒu gāngqín qǔ xuánlǜ yōuměi fēicháng zhìyù",
+        targetTranslation = "Lagu piano ini melodinya indah dan sangat menenangkan.",
+        sentenceWithBlank = "____ 首 钢琴 曲 旋律 优美 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "治愈:zhìyù", "首:shǒu", "钢琴:gāngqín"),
+        correctAnswer = "这,治愈",
+        audioToSpeak = "这首钢琴曲旋律优美非常治愈"
+    ),
+    Exercise(
         id = "u218_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u242_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天的会议由副经理主持",
+        targetPinyin = "Míngtiān de huìyì yóu fù jīnglǐ zhǔchí",
+        targetTranslation = "Rapat besok akan dipimpin oleh wakil manajer.",
+        dialogueSpeakerText = "把牛奶和咖啡混合味道很香醇",
+        dialogueSpeakerPinyin = "Bǎ niúnǎi hé kāfēi hùnhé wèidào hěn xiāngchún",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("主持:zhǔchí", "明天:Míngtiān", "经理:jīnglǐ", "副:fù", "会议:huìyì", "由:yóu", "的:de"),
+        correctAnswer = "明天,的,会议,由,副,经理,主持",
+        audioToSpeak = "明天的会议由副经理主持。"
+    ),
+    Exercise(
+        id = "u242_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "把牛奶和咖啡混合味道很香醇",
+        targetPinyin = "Bǎ niúnǎi hé kāfēi hùnhé wèidào hěn xiāngchún",
+        targetTranslation = "Mencampur susu dan kopi menghasilkan rasa yang sangat harum.",
+        dialogueSpeakerText = "明天的会议由副经理主持",
+        dialogueSpeakerPinyin = "Míngtiān de huìyì yóu fù jīnglǐ zhǔchí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "咖啡:kāfēi", "味道:wèidào", "混合:hùnhé", "把:Bǎ", "和:hé", "香醇:xiāngchún", "牛奶:niúnǎi"),
+        correctAnswer = "把,牛奶,和,咖啡,混合,味道,很,香醇",
+        audioToSpeak = "把牛奶和咖啡混合味道很香醇。"
+    ),
+    Exercise(
+        id = "u242_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天的会议由副经理主持",
+        targetPinyin = "Míngtiān de huìyì yóu fù jīnglǐ zhǔchí",
+        targetTranslation = "Rapat besok akan dipimpin oleh wakil manajer.",
+        sentenceWithBlank = "____ 的 会议 由 副 经理 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "主持:zhǔchí", "经理:jīnglǐ", "副:fù"),
+        correctAnswer = "明天,主持",
+        audioToSpeak = "明天的会议由副经理主持。"
+    ),
+    Exercise(
+        id = "u242_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "把牛奶和咖啡混合味道很香醇",
+        targetPinyin = "Bǎ niúnǎi hé kāfēi hùnhé wèidào hěn xiāngchún",
+        targetTranslation = "Mencampur susu dan kopi menghasilkan rasa yang sangat harum.",
+        sentenceWithBlank = "____ 牛奶 和 咖啡 混合 味道 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("把:Bǎ", "香醇:xiāngchún", "很:hěn", "咖啡:kāfēi"),
+        correctAnswer = "把,香醇",
+        audioToSpeak = "把牛奶和咖啡混合味道很香醇。"
+    ),
+    Exercise(
         id = "u242_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

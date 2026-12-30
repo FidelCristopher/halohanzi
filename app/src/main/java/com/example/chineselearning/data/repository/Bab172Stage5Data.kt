@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u172_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢现代音乐。",
+        targetPinyin = "Wǒ xǐhuan xiàndài yīnyuè.",
+        targetTranslation = "Saya suka musik modern.",
+        dialogueSpeakerText = "这座城市很现代化。",
+        dialogueSpeakerPinyin = "Zhèzuò chéngshì hěn xiàndàihuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("现代:xiàndài", "我:Wǒ", "喜欢:xǐhuan", "音乐。:yīnyuè."),
+        correctAnswer = "我,喜欢,现代,音乐。",
+        audioToSpeak = "我喜欢现代音乐。"
+    ),
+    Exercise(
+        id = "u172_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市很现代化。",
+        targetPinyin = "Zhèzuò chéngshì hěn xiàndàihuà.",
+        targetTranslation = "Kota ini sangat modern.",
+        dialogueSpeakerText = "我喜欢现代音乐。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xiàndài yīnyuè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("城市:chéngshì", "很:hěn", "这座:Zhèzuò", "现代化。:xiàndàihuà."),
+        correctAnswer = "这座,城市,很,现代化。",
+        audioToSpeak = "这座城市很现代化。"
+    ),
+    Exercise(
+        id = "u172_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢现代音乐。",
+        targetPinyin = "Wǒ xǐhuan xiàndài yīnyuè.",
+        targetTranslation = "Saya suka musik modern.",
+        sentenceWithBlank = "____ 喜欢 现代 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "音乐。:yīnyuè.", "现代:xiàndài", "喜欢:xǐhuan"),
+        correctAnswer = "我,音乐。",
+        audioToSpeak = "我喜欢现代音乐。"
+    ),
+    Exercise(
+        id = "u172_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市很现代化。",
+        targetPinyin = "Zhèzuò chéngshì hěn xiàndàihuà.",
+        targetTranslation = "Kota ini sangat modern.",
+        sentenceWithBlank = "____ 城市 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "现代化。:xiàndàihuà.", "城市:chéngshì", "很:hěn"),
+        correctAnswer = "这座,现代化。",
+        audioToSpeak = "这座城市很现代化。"
+    ),
+    Exercise(
         id = "u172_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u130_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天地铁真挤。",
+        targetPinyin = "Jīntiān dìtiě zhēn jǐ.",
+        targetTranslation = "Hari ini kereta bawah tanah sesak sekali.",
+        dialogueSpeakerText = "我住在学校宿舍。",
+        dialogueSpeakerPinyin = "Wǒ zhù zài xuéxiào sùshè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "挤。:jǐ.", "真:zhēn", "地铁:dìtiě"),
+        correctAnswer = "今天,地铁,真,挤。",
+        audioToSpeak = "今天地铁真挤。"
+    ),
+    Exercise(
+        id = "u130_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我住在学校宿舍。",
+        targetPinyin = "Wǒ zhù zài xuéxiào sùshè.",
+        targetTranslation = "Saya tinggal di asrama sekolah.",
+        dialogueSpeakerText = "今天地铁真挤。",
+        dialogueSpeakerPinyin = "Jīntiān dìtiě zhēn jǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学校:xuéxiào", "我:Wǒ", "在:zài", "住:zhù", "宿舍。:sùshè."),
+        correctAnswer = "我,住,在,学校,宿舍。",
+        audioToSpeak = "我住在学校宿舍。"
+    ),
+    Exercise(
+        id = "u130_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天地铁真挤。",
+        targetPinyin = "Jīntiān dìtiě zhēn jǐ.",
+        targetTranslation = "Hari ini kereta bawah tanah sesak sekali.",
+        sentenceWithBlank = "____ 地铁 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "挤。:jǐ.", "真:zhēn", "地铁:dìtiě"),
+        correctAnswer = "今天,挤。",
+        audioToSpeak = "今天地铁真挤。"
+    ),
+    Exercise(
+        id = "u130_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我住在学校宿舍。",
+        targetPinyin = "Wǒ zhù zài xuéxiào sùshè.",
+        targetTranslation = "Saya tinggal di asrama sekolah.",
+        sentenceWithBlank = "____ 住 在 学校 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "宿舍。:sùshè.", "学校:xuéxiào", "在:zài"),
+        correctAnswer = "我,宿舍。",
+        audioToSpeak = "我住在学校宿舍。"
+    ),
+    Exercise(
         id = "u130_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

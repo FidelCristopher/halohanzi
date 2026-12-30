@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u134_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市历史悠久。",
+        targetPinyin = "Zhèzuò chéngshì lìshǐ yōujiǔ.",
+        targetTranslation = "Kota ini memiliki sejarah yang panjang.",
+        dialogueSpeakerText = "妈妈非常擅长做饭。",
+        dialogueSpeakerPinyin = "Māma fēicháng shàncháng zuòfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("历史:lìshǐ", "城市:chéngshì", "悠久。:yōujiǔ.", "这座:Zhèzuò"),
+        correctAnswer = "这座,城市,历史,悠久。",
+        audioToSpeak = "这座城市历史悠久。"
+    ),
+    Exercise(
+        id = "u134_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈非常擅长做饭。",
+        targetPinyin = "Māma fēicháng shàncháng zuòfàn.",
+        targetTranslation = "Ibu sangat mahir memasak.",
+        dialogueSpeakerText = "这座城市历史悠久。",
+        dialogueSpeakerPinyin = "Zhèzuò chéngshì lìshǐ yōujiǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "妈妈:Māma", "做饭。:zuòfàn.", "擅长:shàncháng"),
+        correctAnswer = "妈妈,非常,擅长,做饭。",
+        audioToSpeak = "妈妈非常擅长做饭。"
+    ),
+    Exercise(
+        id = "u134_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市历史悠久。",
+        targetPinyin = "Zhèzuò chéngshì lìshǐ yōujiǔ.",
+        targetTranslation = "Kota ini memiliki sejarah yang panjang.",
+        sentenceWithBlank = "____ 城市 历史 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "悠久。:yōujiǔ.", "历史:lìshǐ", "城市:chéngshì"),
+        correctAnswer = "这座,悠久。",
+        audioToSpeak = "这座城市历史悠久。"
+    ),
+    Exercise(
+        id = "u134_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈非常擅长做饭。",
+        targetPinyin = "Māma fēicháng shàncháng zuòfàn.",
+        targetTranslation = "Ibu sangat mahir memasak.",
+        sentenceWithBlank = "____ 非常 擅长 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "做饭。:zuòfàn.", "非常:fēicháng", "擅长:shàncháng"),
+        correctAnswer = "妈妈,做饭。",
+        audioToSpeak = "妈妈非常擅长做饭。"
+    ),
+    Exercise(
         id = "u134_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

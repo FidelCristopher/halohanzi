@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u209_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机内存满了需要清理一下缓存",
+        targetPinyin = "Shǒujī nèicún mǎn le xūyào qīnglǐ yíxià huǎncún",
+        targetTranslation = "Memori ponsel penuh, perlu membersihkan cache dulu.",
+        dialogueSpeakerText = "他从口袋里掏出一把钥匙",
+        dialogueSpeakerPinyin = "Tā cóng kǒudài lǐ tāo chū yì bǎ yàoshi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("清理:qīnglǐ", "需要:xūyào", "了:le", "缓存:huǎncún", "一下:yíxià", "手机:Shǒujī", "满:mǎn", "内存:nèicún"),
+        correctAnswer = "手机,内存,满,了,需要,清理,一下,缓存",
+        audioToSpeak = "手机内存满了需要清理一下缓存"
+    ),
+    Exercise(
+        id = "u209_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他从口袋里掏出一把钥匙",
+        targetPinyin = "Tā cóng kǒudài lǐ tāo chū yì bǎ yàoshi",
+        targetTranslation = "Dia merogoh seikat kunci dari dalam saku.",
+        dialogueSpeakerText = "手机内存满了需要清理一下缓存",
+        dialogueSpeakerPinyin = "Shǒujī nèicún mǎn le xūyào qīnglǐ yíxià huǎncún",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("从:cóng", "他:Tā", "掏:tāo", "钥匙:yàoshi", "出:chū", "里:lǐ", "一:yì", "把:bǎ", "口袋:kǒudài"),
+        correctAnswer = "他,从,口袋,里,掏,出,一,把,钥匙",
+        audioToSpeak = "他从口袋里掏出一把钥匙"
+    ),
+    Exercise(
+        id = "u209_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机内存满了需要清理一下缓存",
+        targetPinyin = "Shǒujī nèicún mǎn le xūyào qīnglǐ yíxià huǎncún",
+        targetTranslation = "Memori ponsel penuh, perlu membersihkan cache dulu.",
+        sentenceWithBlank = "____ 内存 满 了 需要 清理 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "缓存:huǎncún", "清理:qīnglǐ", "需要:xūyào"),
+        correctAnswer = "手机,缓存",
+        audioToSpeak = "手机内存满了需要清理一下缓存"
+    ),
+    Exercise(
+        id = "u209_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他从口袋里掏出一把钥匙",
+        targetPinyin = "Tā cóng kǒudài lǐ tāo chū yì bǎ yàoshi",
+        targetTranslation = "Dia merogoh seikat kunci dari dalam saku.",
+        sentenceWithBlank = "____ 从 口袋 里 掏 出 一 把 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "钥匙:yàoshi", "从:cóng", "掏:tāo"),
+        correctAnswer = "他,钥匙",
+        audioToSpeak = "他从口袋里掏出一把钥匙"
+    ),
+    Exercise(
         id = "u209_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u60_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个笑话很好玩。",
+        targetPinyin = "Zhège xiàohua hěn hǎowán.",
+        targetTranslation = "Lelucon ini sangat lucu.",
+        dialogueSpeakerText = "我们想法相反。",
+        dialogueSpeakerPinyin = "Wǒmen xiǎngfǎ xiāngfǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "这个:Zhège", "笑话:xiàohua", "好玩。:hǎowán."),
+        correctAnswer = "这个,笑话,很,好玩。",
+        audioToSpeak = "这个笑话很好玩。"
+    ),
+    Exercise(
+        id = "u60_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们想法相反。",
+        targetPinyin = "Wǒmen xiǎngfǎ xiāngfǎn.",
+        targetTranslation = "Pemikiran kami berlawanan.",
+        dialogueSpeakerText = "这个笑话很好玩。",
+        dialogueSpeakerPinyin = "Zhège xiàohua hěn hǎowán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("想法:xiǎngfǎ", "我们:Wǒmen", "相反。:xiāngfǎn."),
+        correctAnswer = "我们,想法,相反。",
+        audioToSpeak = "我们想法相反。"
+    ),
+    Exercise(
+        id = "u60_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个笑话很好玩。",
+        targetPinyin = "Zhège xiàohua hěn hǎowán.",
+        targetTranslation = "Lelucon ini sangat lucu.",
+        sentenceWithBlank = "____ 笑话 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好玩。:hǎowán.", "很:hěn", "笑话:xiàohua"),
+        correctAnswer = "这个,好玩。",
+        audioToSpeak = "这个笑话很好玩。"
+    ),
+    Exercise(
+        id = "u60_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们想法相反。",
+        targetPinyin = "Wǒmen xiǎngfǎ xiāngfǎn.",
+        targetTranslation = "Pemikiran kami berlawanan.",
+        sentenceWithBlank = "____ 想法 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "相反。:xiāngfǎn.", "想法:xiǎngfǎ", "很:hěn"),
+        correctAnswer = "我们,相反。",
+        audioToSpeak = "我们想法相反。"
+    ),
+    Exercise(
         id = "u60_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

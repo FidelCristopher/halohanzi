@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u46_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末一起去打羽毛球吧",
+        targetPinyin = "Zhōumò yìqǐ qùdǎ yǔmáoqiú ba",
+        targetTranslation = "Akhir pekan yuk main bulu tangkis bareng.",
+        dialogueSpeakerText = "傍晚球场上满是锻炼的人",
+        dialogueSpeakerPinyin = "Bàngwǎn qiúchǎng shàngmǎnshì duànliàn derén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("羽毛球:yǔmáoqiú", "去打:qùdǎ", "一起:yìqǐ", "吧:ba", "周末:Zhōumò"),
+        correctAnswer = "周末,一起,去打,羽毛球,吧",
+        audioToSpeak = "周末一起去打羽毛球吧。"
+    ),
+    Exercise(
+        id = "u46_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚球场上满是锻炼的人",
+        targetPinyin = "Bàngwǎn qiúchǎng shàngmǎnshì duànliàn derén",
+        targetTranslation = "Sore hari lapangan bola penuh orang berolahraga.",
+        dialogueSpeakerText = "周末一起去打羽毛球吧",
+        dialogueSpeakerPinyin = "Zhōumò yìqǐ qùdǎ yǔmáoqiú ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("傍晚:Bàngwǎn", "锻炼:duànliàn", "球场:qiúchǎng", "上满是:shàngmǎnshì", "的人:derén"),
+        correctAnswer = "傍晚,球场,上满是,锻炼,的人",
+        audioToSpeak = "傍晚球场上满是锻炼的人。"
+    ),
+    Exercise(
+        id = "u46_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末一起去打羽毛球吧",
+        targetPinyin = "Zhōumò yìqǐ qùdǎ yǔmáoqiú ba",
+        targetTranslation = "Akhir pekan yuk main bulu tangkis bareng.",
+        sentenceWithBlank = "____ 一起 去打 羽毛球 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "吧:ba", "羽毛球:yǔmáoqiú", "去打:qùdǎ"),
+        correctAnswer = "周末,吧",
+        audioToSpeak = "周末一起去打羽毛球吧。"
+    ),
+    Exercise(
+        id = "u46_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚球场上满是锻炼的人",
+        targetPinyin = "Bàngwǎn qiúchǎng shàngmǎnshì duànliàn derén",
+        targetTranslation = "Sore hari lapangan bola penuh orang berolahraga.",
+        sentenceWithBlank = "____ 球场 上满是 锻炼 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "的人:derén", "锻炼:duànliàn", "球场:qiúchǎng"),
+        correctAnswer = "傍晚,的人",
+        audioToSpeak = "傍晚球场上满是锻炼的人。"
+    ),
+    Exercise(
         id = "u46_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

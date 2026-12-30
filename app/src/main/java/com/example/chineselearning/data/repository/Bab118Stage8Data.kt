@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u118_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本教材很实用。",
+        targetPinyin = "Zhè běn jiàocái hěn shíyòng.",
+        targetTranslation = "Bahan ajar ini sangat praktis.",
+        dialogueSpeakerText = "汽车需要加汽油。",
+        dialogueSpeakerPinyin = "Qìchē xūyào jiā qìyóu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("本:běn", "很:hěn", "教材:jiàocái", "这:Zhè", "实用。:shíyòng."),
+        correctAnswer = "这,本,教材,很,实用。",
+        audioToSpeak = "这本教材很实用。"
+    ),
+    Exercise(
+        id = "u118_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "汽车需要加汽油。",
+        targetPinyin = "Qìchē xūyào jiā qìyóu.",
+        targetTranslation = "Mobil perlu diisi bensin.",
+        dialogueSpeakerText = "这本教材很实用。",
+        dialogueSpeakerPinyin = "Zhè běn jiàocái hěn shíyòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("汽油。:qìyóu.", "需要:xūyào", "加:jiā", "汽车:Qìchē"),
+        correctAnswer = "汽车,需要,加,汽油。",
+        audioToSpeak = "汽车需要加汽油。"
+    ),
+    Exercise(
+        id = "u118_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本教材很实用。",
+        targetPinyin = "Zhè běn jiàocái hěn shíyòng.",
+        targetTranslation = "Bahan ajar ini sangat praktis.",
+        sentenceWithBlank = "____ 本 教材 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "实用。:shíyòng.", "本:běn", "很:hěn"),
+        correctAnswer = "这,实用。",
+        audioToSpeak = "这本教材很实用。"
+    ),
+    Exercise(
+        id = "u118_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "汽车需要加汽油。",
+        targetPinyin = "Qìchē xūyào jiā qìyóu.",
+        targetTranslation = "Mobil perlu diisi bensin.",
+        sentenceWithBlank = "____ 需要 加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("汽车:Qìchē", "汽油。:qìyóu.", "需要:xūyào", "加:jiā"),
+        correctAnswer = "汽车,汽油。",
+        audioToSpeak = "汽车需要加汽油。"
+    ),
+    Exercise(
         id = "u118_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

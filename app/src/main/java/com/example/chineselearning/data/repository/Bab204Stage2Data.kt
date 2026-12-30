@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u204_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开幕仪式将在明天上午九点举行",
+        targetPinyin = "Kāimù yíshì jiāng zài míngtiān shàngwǔ jiǔ diǎn jǔxíng",
+        targetTranslation = "Upacara pembukaan akan diadakan besok pukul sembilan pagi.",
+        dialogueSpeakerText = "父母专程来参加我的毕业典礼",
+        dialogueSpeakerPinyin = "Fùmǔ zhuānchéng lái cānjiā wǒ de bìyè diǎnlǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开幕:Kāimù", "上午:shàngwǔ", "将:jiāng", "点:diǎn", "举行:jǔxíng", "明天:míngtiān", "仪式:yíshì", "在:zài", "九:jiǔ"),
+        correctAnswer = "开幕,仪式,将,在,明天,上午,九,点,举行",
+        audioToSpeak = "开幕仪式将在明天上午九点举行"
+    ),
+    Exercise(
+        id = "u204_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "父母专程来参加我的毕业典礼",
+        targetPinyin = "Fùmǔ zhuānchéng lái cānjiā wǒ de bìyè diǎnlǐ",
+        targetTranslation = "Orang tua khusus datang menghadiri upacara wisuda saya.",
+        dialogueSpeakerText = "开幕仪式将在明天上午九点举行",
+        dialogueSpeakerPinyin = "Kāimù yíshì jiāng zài míngtiān shàngwǔ jiǔ diǎn jǔxíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("典礼:diǎnlǐ", "来:lái", "我:wǒ", "父母:Fùmǔ", "专程:zhuānchéng", "的:de", "参加:cānjiā", "毕业:bìyè"),
+        correctAnswer = "父母,专程,来,参加,我,的,毕业,典礼",
+        audioToSpeak = "父母专程来参加我的毕业典礼"
+    ),
+    Exercise(
+        id = "u204_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开幕仪式将在明天上午九点举行",
+        targetPinyin = "Kāimù yíshì jiāng zài míngtiān shàngwǔ jiǔ diǎn jǔxíng",
+        targetTranslation = "Upacara pembukaan akan diadakan besok pukul sembilan pagi.",
+        sentenceWithBlank = "____ 仪式 将 在 明天 上午 九 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开幕:Kāimù", "举行:jǔxíng", "上午:shàngwǔ", "将:jiāng"),
+        correctAnswer = "开幕,举行",
+        audioToSpeak = "开幕仪式将在明天上午九点举行"
+    ),
+    Exercise(
+        id = "u204_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "父母专程来参加我的毕业典礼",
+        targetPinyin = "Fùmǔ zhuānchéng lái cānjiā wǒ de bìyè diǎnlǐ",
+        targetTranslation = "Orang tua khusus datang menghadiri upacara wisuda saya.",
+        sentenceWithBlank = "____ 专程 来 参加 我 的 毕业 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("父母:Fùmǔ", "典礼:diǎnlǐ", "来:lái", "我:wǒ"),
+        correctAnswer = "父母,典礼",
+        audioToSpeak = "父母专程来参加我的毕业典礼"
+    ),
+    Exercise(
         id = "u204_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

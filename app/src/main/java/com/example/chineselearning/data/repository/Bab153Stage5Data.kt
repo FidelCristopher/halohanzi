@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u153_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "汽车突然加速了。",
+        targetPinyin = "Qìchē tūrán jiāsù le.",
+        targetTranslation = "Mobil tiba-tiba mempercepat laju.",
+        dialogueSpeakerText = "电脑系统需要更新。",
+        dialogueSpeakerPinyin = "Diànnǎo xìtǒng xūyào gēngxīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "突然:tūrán", "加速:jiāsù", "汽车:Qìchē"),
+        correctAnswer = "汽车,突然,加速,了。",
+        audioToSpeak = "汽车突然加速了。"
+    ),
+    Exercise(
+        id = "u153_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电脑系统需要更新。",
+        targetPinyin = "Diànnǎo xìtǒng xūyào gēngxīn.",
+        targetTranslation = "Sistem komputer perlu diperbarui.",
+        dialogueSpeakerText = "汽车突然加速了。",
+        dialogueSpeakerPinyin = "Qìchē tūrán jiāsù le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("需要:xūyào", "更新。:gēngxīn.", "系统:xìtǒng", "电脑:Diànnǎo"),
+        correctAnswer = "电脑,系统,需要,更新。",
+        audioToSpeak = "电脑系统需要更新。"
+    ),
+    Exercise(
+        id = "u153_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "汽车突然加速了。",
+        targetPinyin = "Qìchē tūrán jiāsù le.",
+        targetTranslation = "Mobil tiba-tiba mempercepat laju.",
+        sentenceWithBlank = "____ 突然 加速 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("汽车:Qìchē", "了。:le.", "突然:tūrán", "加速:jiāsù"),
+        correctAnswer = "汽车,了。",
+        audioToSpeak = "汽车突然加速了。"
+    ),
+    Exercise(
+        id = "u153_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电脑系统需要更新。",
+        targetPinyin = "Diànnǎo xìtǒng xūyào gēngxīn.",
+        targetTranslation = "Sistem komputer perlu diperbarui.",
+        sentenceWithBlank = "____ 系统 需要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电脑:Diànnǎo", "更新。:gēngxīn.", "需要:xūyào", "系统:xìtǒng"),
+        correctAnswer = "电脑,更新。",
+        audioToSpeak = "电脑系统需要更新。"
+    ),
+    Exercise(
         id = "u153_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

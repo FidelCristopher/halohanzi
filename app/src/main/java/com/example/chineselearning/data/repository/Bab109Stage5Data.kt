@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u109_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是真实故事。",
+        targetPinyin = "Zhè shì zhēnshí gùshi.",
+        targetTranslation = "Ini adalah kisah nyata.",
+        dialogueSpeakerText = "她善于画画。",
+        dialogueSpeakerPinyin = "Tā shànyú huàhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("故事。:gùshi.", "是:shì", "这:Zhè", "真实:zhēnshí"),
+        correctAnswer = "这,是,真实,故事。",
+        audioToSpeak = "这是真实故事。"
+    ),
+    Exercise(
+        id = "u109_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她善于画画。",
+        targetPinyin = "Tā shànyú huàhuà.",
+        targetTranslation = "Dia pandai melukis.",
+        dialogueSpeakerText = "这是真实故事。",
+        dialogueSpeakerPinyin = "Zhè shì zhēnshí gùshi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("善于:shànyú", "她:Tā", "画画。:huàhuà."),
+        correctAnswer = "她,善于,画画。",
+        audioToSpeak = "她善于画画。"
+    ),
+    Exercise(
+        id = "u109_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是真实故事。",
+        targetPinyin = "Zhè shì zhēnshí gùshi.",
+        targetTranslation = "Ini adalah kisah nyata.",
+        sentenceWithBlank = "____ 是 真实 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "故事。:gùshi.", "是:shì", "真实:zhēnshí"),
+        correctAnswer = "这,故事。",
+        audioToSpeak = "这是真实故事。"
+    ),
+    Exercise(
+        id = "u109_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她善于画画。",
+        targetPinyin = "Tā shànyú huàhuà.",
+        targetTranslation = "Dia pandai melukis.",
+        sentenceWithBlank = "____ 善于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "画画。:huàhuà.", "善于:shànyú", "故事。:gùshi."),
+        correctAnswer = "她,画画。",
+        audioToSpeak = "她善于画画。"
+    ),
+    Exercise(
         id = "u109_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

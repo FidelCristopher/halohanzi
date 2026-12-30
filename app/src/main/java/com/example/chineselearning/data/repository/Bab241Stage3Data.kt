@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u241_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坚持运动一个月已经看到明显成效",
+        targetPinyin = "Jiānchí yùndòng yígèyuè yǐjīng kàndào míngxiǎn chéngxiào",
+        targetTranslation = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya.",
+        dialogueSpeakerText = "喝菊花茶有清热解渴的功效",
+        dialogueSpeakerPinyin = "Hē júhuāchá yǒu qīngrè jiěkě de gōngxiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("运动:yùndòng", "看到:kàndào", "成效:chéngxiào", "一个月:yígèyuè", "已经:yǐjīng", "明显:míngxiǎn", "坚持:Jiānchí"),
+        correctAnswer = "坚持,运动,一个月,已经,看到,明显,成效",
+        audioToSpeak = "坚持运动一个月已经看到明显成效。"
+    ),
+    Exercise(
+        id = "u241_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喝菊花茶有清热解渴的功效",
+        targetPinyin = "Hē júhuāchá yǒu qīngrè jiěkě de gōngxiào",
+        targetTranslation = "Minum teh krisan memiliki khasiat menyegarkan dan melepas dahaga.",
+        dialogueSpeakerText = "坚持运动一个月已经看到明显成效",
+        dialogueSpeakerPinyin = "Jiānchí yùndòng yígèyuè yǐjīng kàndào míngxiǎn chéngxiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "清热:qīngrè", "菊花茶:júhuāchá", "喝:Hē", "解渴:jiěkě", "功效:gōngxiào", "的:de"),
+        correctAnswer = "喝,菊花茶,有,清热,解渴,的,功效",
+        audioToSpeak = "喝菊花茶有清热解渴的功效。"
+    ),
+    Exercise(
+        id = "u241_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坚持运动一个月已经看到明显成效",
+        targetPinyin = "Jiānchí yùndòng yígèyuè yǐjīng kàndào míngxiǎn chéngxiào",
+        targetTranslation = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya.",
+        sentenceWithBlank = "____ 运动 一个月 已经 看到 明显 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坚持:Jiānchí", "成效:chéngxiào", "运动:yùndòng", "看到:kàndào"),
+        correctAnswer = "坚持,成效",
+        audioToSpeak = "坚持运动一个月已经看到明显成效。"
+    ),
+    Exercise(
+        id = "u241_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喝菊花茶有清热解渴的功效",
+        targetPinyin = "Hē júhuāchá yǒu qīngrè jiěkě de gōngxiào",
+        targetTranslation = "Minum teh krisan memiliki khasiat menyegarkan dan melepas dahaga.",
+        sentenceWithBlank = "____ 菊花茶 有 清热 解渴 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喝:Hē", "功效:gōngxiào", "有:yǒu", "清热:qīngrè"),
+        correctAnswer = "喝,功效",
+        audioToSpeak = "喝菊花茶有清热解渴的功效。"
+    ),
+    Exercise(
         id = "u241_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

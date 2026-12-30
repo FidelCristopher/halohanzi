@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab62Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u62_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天有笔试。",
+        targetPinyin = "Míngtiān yǒu bǐshì.",
+        targetTranslation = "Besok ada ujian tertulis.",
+        dialogueSpeakerText = "弟弟今年参加高考。",
+        dialogueSpeakerPinyin = "Dìdi jīnnián cānjiā gāokǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "笔试。:bǐshì.", "明天:Míngtiān"),
+        correctAnswer = "明天,有,笔试。",
+        audioToSpeak = "明天有笔试。"
+    ),
+    Exercise(
+        id = "u62_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟今年参加高考。",
+        targetPinyin = "Dìdi jīnnián cānjiā gāokǎo.",
+        targetTranslation = "Adik tahun ini mengikuti ujian masuk universitas.",
+        dialogueSpeakerText = "明天有笔试。",
+        dialogueSpeakerPinyin = "Míngtiān yǒu bǐshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("参加:cānjiā", "弟弟:Dìdi", "今年:jīnnián", "高考。:gāokǎo."),
+        correctAnswer = "弟弟,今年,参加,高考。",
+        audioToSpeak = "弟弟今年参加高考。"
+    ),
+    Exercise(
+        id = "u62_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天有笔试。",
+        targetPinyin = "Míngtiān yǒu bǐshì.",
+        targetTranslation = "Besok ada ujian tertulis.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "笔试。:bǐshì.", "有:yǒu", "参加:cānjiā"),
+        correctAnswer = "明天,笔试。",
+        audioToSpeak = "明天有笔试。"
+    ),
+    Exercise(
+        id = "u62_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟今年参加高考。",
+        targetPinyin = "Dìdi jīnnián cānjiā gāokǎo.",
+        targetTranslation = "Adik tahun ini mengikuti ujian masuk universitas.",
+        sentenceWithBlank = "____ 今年 参加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "高考。:gāokǎo.", "参加:cānjiā", "今年:jīnnián"),
+        correctAnswer = "弟弟,高考。",
+        audioToSpeak = "弟弟今年参加高考。"
+    ),
+    Exercise(
         id = "u62_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

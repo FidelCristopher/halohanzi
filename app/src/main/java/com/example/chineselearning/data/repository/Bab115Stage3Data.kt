@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u115_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这桌子长度两米。",
+        targetPinyin = "Zhè zhuōzi chángdù liǎng mǐ.",
+        targetTranslation = "Panjang meja ini dua meter.",
+        dialogueSpeakerText = "请量一下宽度。",
+        dialogueSpeakerPinyin = "Qǐng liáng yīxià kuāndù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("米。:mǐ.", "两:liǎng", "桌子:zhuōzi", "这:Zhè", "长度:chángdù"),
+        correctAnswer = "这,桌子,长度,两,米。",
+        audioToSpeak = "这桌子长度两米。"
+    ),
+    Exercise(
+        id = "u115_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请量一下宽度。",
+        targetPinyin = "Qǐng liáng yīxià kuāndù.",
+        targetTranslation = "Tolong ukur lebarnya sebentar.",
+        dialogueSpeakerText = "这桌子长度两米。",
+        dialogueSpeakerPinyin = "Zhè zhuōzi chángdù liǎng mǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "量:liáng", "宽度。:kuāndù.", "一下:yīxià"),
+        correctAnswer = "请,量,一下,宽度。",
+        audioToSpeak = "请量一下宽度。"
+    ),
+    Exercise(
+        id = "u115_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这桌子长度两米。",
+        targetPinyin = "Zhè zhuōzi chángdù liǎng mǐ.",
+        targetTranslation = "Panjang meja ini dua meter.",
+        sentenceWithBlank = "____ 桌子 长度 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "米。:mǐ.", "两:liǎng", "桌子:zhuōzi"),
+        correctAnswer = "这,米。",
+        audioToSpeak = "这桌子长度两米。"
+    ),
+    Exercise(
+        id = "u115_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请量一下宽度。",
+        targetPinyin = "Qǐng liáng yīxià kuāndù.",
+        targetTranslation = "Tolong ukur lebarnya sebentar.",
+        sentenceWithBlank = "____ 量 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "宽度。:kuāndù.", "量:liáng", "一下:yīxià"),
+        correctAnswer = "请,宽度。",
+        audioToSpeak = "请量一下宽度。"
+    ),
+    Exercise(
         id = "u115_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

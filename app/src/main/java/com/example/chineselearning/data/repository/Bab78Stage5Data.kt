@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab78Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u78_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们到了目的地。",
+        targetPinyin = "Wǒmen dàole mùdìdì.",
+        targetTranslation = "Kami sudah tiba di tujuan.",
+        dialogueSpeakerText = "这道题很简单。",
+        dialogueSpeakerPinyin = "Zhè dào tí hěn jiǎndān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("目的地。:mùdìdì.", "到了:dàole", "我们:Wǒmen"),
+        correctAnswer = "我们,到了,目的地。",
+        audioToSpeak = "我们到了目的地。"
+    ),
+    Exercise(
+        id = "u78_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道题很简单。",
+        targetPinyin = "Zhè dào tí hěn jiǎndān.",
+        targetTranslation = "Soal ini sangat mudah.",
+        dialogueSpeakerText = "我们到了目的地。",
+        dialogueSpeakerPinyin = "Wǒmen dàole mùdìdì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("题:tí", "这:Zhè", "道:dào", "简单。:jiǎndān.", "很:hěn"),
+        correctAnswer = "这,道,题,很,简单。",
+        audioToSpeak = "这道题很简单。"
+    ),
+    Exercise(
+        id = "u78_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们到了目的地。",
+        targetPinyin = "Wǒmen dàole mùdìdì.",
+        targetTranslation = "Kami sudah tiba di tujuan.",
+        sentenceWithBlank = "____ 到了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "目的地。:mùdìdì.", "到了:dàole", "题:tí"),
+        correctAnswer = "我们,目的地。",
+        audioToSpeak = "我们到了目的地。"
+    ),
+    Exercise(
+        id = "u78_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道题很简单。",
+        targetPinyin = "Zhè dào tí hěn jiǎndān.",
+        targetTranslation = "Soal ini sangat mudah.",
+        sentenceWithBlank = "____ 道 题 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "简单。:jiǎndān.", "题:tí", "道:dào"),
+        correctAnswer = "这,简单。",
+        audioToSpeak = "这道题很简单。"
+    ),
+    Exercise(
         id = "u78_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

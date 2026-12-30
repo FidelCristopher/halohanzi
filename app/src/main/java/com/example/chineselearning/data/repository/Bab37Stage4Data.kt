@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u37_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "印尼在亚洲东南部",
+        targetPinyin = "Yìnní zài Yàzhōu dōngnán bù",
+        targetTranslation = "Indonesia berada di bagian tenggara Asia.",
+        dialogueSpeakerText = "西北地区风景辽阔",
+        dialogueSpeakerPinyin = "Xīběi dìqū fēngjǐng liáokuò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "亚洲:Yàzhōu", "部:bù", "东南:dōngnán", "印尼:Yìnní"),
+        correctAnswer = "印尼,在,亚洲,东南,部",
+        audioToSpeak = "印尼在亚洲东南部。"
+    ),
+    Exercise(
+        id = "u37_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "西北地区风景辽阔",
+        targetPinyin = "Xīběi dìqū fēngjǐng liáokuò",
+        targetTranslation = "Pemandangan wilayah barat laut sangat luas.",
+        dialogueSpeakerText = "印尼在亚洲东南部",
+        dialogueSpeakerPinyin = "Yìnní zài Yàzhōu dōngnán bù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("辽阔:liáokuò", "地区:dìqū", "风景:fēngjǐng", "西北:Xīběi"),
+        correctAnswer = "西北,地区,风景,辽阔",
+        audioToSpeak = "西北地区风景辽阔。"
+    ),
+    Exercise(
+        id = "u37_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "印尼在亚洲东南部",
+        targetPinyin = "Yìnní zài Yàzhōu dōngnán bù",
+        targetTranslation = "Indonesia berada di bagian tenggara Asia.",
+        sentenceWithBlank = "____ 在 亚洲 东南 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("印尼:Yìnní", "部:bù", "在:zài", "亚洲:Yàzhōu"),
+        correctAnswer = "印尼,部",
+        audioToSpeak = "印尼在亚洲东南部。"
+    ),
+    Exercise(
+        id = "u37_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "西北地区风景辽阔",
+        targetPinyin = "Xīběi dìqū fēngjǐng liáokuò",
+        targetTranslation = "Pemandangan wilayah barat laut sangat luas.",
+        sentenceWithBlank = "____ 地区 风景 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("西北:Xīběi", "辽阔:liáokuò", "地区:dìqū", "风景:fēngjǐng"),
+        correctAnswer = "西北,辽阔",
+        audioToSpeak = "西北地区风景辽阔。"
+    ),
+    Exercise(
         id = "u37_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

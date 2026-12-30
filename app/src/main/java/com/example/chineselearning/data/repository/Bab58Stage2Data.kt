@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u58_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他今天很兴奋。",
+        targetPinyin = "Tā jīntiān hěn xīngfèn.",
+        targetTranslation = "Dia sangat bersemangat hari ini.",
+        dialogueSpeakerText = "我心里非常激动。",
+        dialogueSpeakerPinyin = "Wǒ xīnlǐ fēicháng jīdòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "今天:jīntiān", "兴奋。:xīngfèn.", "很:hěn"),
+        correctAnswer = "他,今天,很,兴奋。",
+        audioToSpeak = "他今天很兴奋。"
+    ),
+    Exercise(
+        id = "u58_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我心里非常激动。",
+        targetPinyin = "Wǒ xīnlǐ fēicháng jīdòng.",
+        targetTranslation = "Hati saya sangat terharu.",
+        dialogueSpeakerText = "他今天很兴奋。",
+        dialogueSpeakerPinyin = "Tā jīntiān hěn xīngfèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("激动。:jīdòng.", "非常:fēicháng", "我:Wǒ", "心里:xīnlǐ"),
+        correctAnswer = "我,心里,非常,激动。",
+        audioToSpeak = "我心里非常激动。"
+    ),
+    Exercise(
+        id = "u58_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他今天很兴奋。",
+        targetPinyin = "Tā jīntiān hěn xīngfèn.",
+        targetTranslation = "Dia sangat bersemangat hari ini.",
+        sentenceWithBlank = "____ 今天 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "兴奋。:xīngfèn.", "今天:jīntiān", "很:hěn"),
+        correctAnswer = "他,兴奋。",
+        audioToSpeak = "他今天很兴奋。"
+    ),
+    Exercise(
+        id = "u58_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我心里非常激动。",
+        targetPinyin = "Wǒ xīnlǐ fēicháng jīdòng.",
+        targetTranslation = "Hati saya sangat terharu.",
+        sentenceWithBlank = "____ 心里 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "激动。:jīdòng.", "非常:fēicháng", "心里:xīnlǐ"),
+        correctAnswer = "我,激动。",
+        audioToSpeak = "我心里非常激动。"
+    ),
+    Exercise(
         id = "u58_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

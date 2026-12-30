@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u9_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "饭后去散步",
+        targetPinyin = "Fàn hòu qù sànbù",
+        targetTranslation = "Setelah makan pergi jalan santai.",
+        dialogueSpeakerText = "后面是图书馆",
+        dialogueSpeakerPinyin = "Hòumiàn shì túshūguǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("后:hòu", "散步:sànbù", "饭:Fàn", "去:qù"),
+        correctAnswer = "饭,后,去,散步",
+        audioToSpeak = "饭后去散步。"
+    ),
+    Exercise(
+        id = "u9_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "后面是图书馆",
+        targetPinyin = "Hòumiàn shì túshūguǎn",
+        targetTranslation = "Di belakang adalah perpustakaan.",
+        dialogueSpeakerText = "饭后去散步",
+        dialogueSpeakerPinyin = "Fàn hòu qù sànbù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("图书馆:túshūguǎn", "是:shì", "后面:Hòumiàn"),
+        correctAnswer = "后面,是,图书馆",
+        audioToSpeak = "后面是图书馆。"
+    ),
+    Exercise(
+        id = "u9_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "饭后去散步",
+        targetPinyin = "Fàn hòu qù sànbù",
+        targetTranslation = "Setelah makan pergi jalan santai.",
+        sentenceWithBlank = "____ 后 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("饭:Fàn", "散步:sànbù", "后:hòu", "去:qù"),
+        correctAnswer = "饭,散步",
+        audioToSpeak = "饭后去散步。"
+    ),
+    Exercise(
+        id = "u9_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "后面是图书馆",
+        targetPinyin = "Hòumiàn shì túshūguǎn",
+        targetTranslation = "Di belakang adalah perpustakaan.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("后面:Hòumiàn", "图书馆:túshūguǎn", "是:shì", "后:hòu"),
+        correctAnswer = "后面,图书馆",
+        audioToSpeak = "后面是图书馆。"
+    ),
+    Exercise(
         id = "u9_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

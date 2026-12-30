@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u108_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的失误。",
+        targetPinyin = "Zhè shì wǒde shīwù.",
+        targetTranslation = "Ini adalah kesalahanku.",
+        dialogueSpeakerText = "哪怕下雨，我也去。",
+        dialogueSpeakerPinyin = "Nǎpà xiàyǔ, wǒ yě qù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("失误。:shīwù.", "我的:wǒde", "是:shì", "这:Zhè"),
+        correctAnswer = "这,是,我的,失误。",
+        audioToSpeak = "这是我的失误。"
+    ),
+    Exercise(
+        id = "u108_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哪怕下雨，我也去。",
+        targetPinyin = "Nǎpà xiàyǔ, wǒ yě qù.",
+        targetTranslation = "Meskipun hujan, aku tetap pergi.",
+        dialogueSpeakerText = "这是我的失误。",
+        dialogueSpeakerPinyin = "Zhè shì wǒde shīwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下雨，:xiàyǔ,", "哪怕:Nǎpà", "也:yě", "我:wǒ", "去。:qù."),
+        correctAnswer = "哪怕,下雨，,我,也,去。",
+        audioToSpeak = "哪怕下雨，我也去。"
+    ),
+    Exercise(
+        id = "u108_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的失误。",
+        targetPinyin = "Zhè shì wǒde shīwù.",
+        targetTranslation = "Ini adalah kesalahanku.",
+        sentenceWithBlank = "____ 是 我的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "失误。:shīwù.", "我的:wǒde", "是:shì"),
+        correctAnswer = "这,失误。",
+        audioToSpeak = "这是我的失误。"
+    ),
+    Exercise(
+        id = "u108_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哪怕下雨，我也去。",
+        targetPinyin = "Nǎpà xiàyǔ, wǒ yě qù.",
+        targetTranslation = "Meskipun hujan, aku tetap pergi.",
+        sentenceWithBlank = "____ 下雨， 我 也 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哪怕:Nǎpà", "去。:qù.", "下雨，:xiàyǔ,", "也:yě"),
+        correctAnswer = "哪怕,去。",
+        audioToSpeak = "哪怕下雨，我也去。"
+    ),
+    Exercise(
         id = "u108_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

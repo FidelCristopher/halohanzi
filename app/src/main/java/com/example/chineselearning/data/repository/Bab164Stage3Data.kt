@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u164_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我实现了梦想。",
+        targetPinyin = "Wǒ shíxiàn le mèngxiǎng.",
+        targetTranslation = "Saya sudah mewujudkan impian.",
+        dialogueSpeakerText = "我们达成了一致。",
+        dialogueSpeakerPinyin = "Wǒmen dáchéng le yízhì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("梦想。:mèngxiǎng.", "我:Wǒ", "了:le", "实现:shíxiàn"),
+        correctAnswer = "我,实现,了,梦想。",
+        audioToSpeak = "我实现了梦想。"
+    ),
+    Exercise(
+        id = "u164_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们达成了一致。",
+        targetPinyin = "Wǒmen dáchéng le yízhì.",
+        targetTranslation = "Kami telah mencapai kesepakatan.",
+        dialogueSpeakerText = "我实现了梦想。",
+        dialogueSpeakerPinyin = "Wǒ shíxiàn le mèngxiǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("达成:dáchéng", "了:le", "我们:Wǒmen", "一致。:yízhì."),
+        correctAnswer = "我们,达成,了,一致。",
+        audioToSpeak = "我们达成了一致。"
+    ),
+    Exercise(
+        id = "u164_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我实现了梦想。",
+        targetPinyin = "Wǒ shíxiàn le mèngxiǎng.",
+        targetTranslation = "Saya sudah mewujudkan impian.",
+        sentenceWithBlank = "____ 实现 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "梦想。:mèngxiǎng.", "了:le", "实现:shíxiàn"),
+        correctAnswer = "我,梦想。",
+        audioToSpeak = "我实现了梦想。"
+    ),
+    Exercise(
+        id = "u164_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们达成了一致。",
+        targetPinyin = "Wǒmen dáchéng le yízhì.",
+        targetTranslation = "Kami telah mencapai kesepakatan.",
+        sentenceWithBlank = "____ 达成 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "一致。:yízhì.", "达成:dáchéng", "了:le"),
+        correctAnswer = "我们,一致。",
+        audioToSpeak = "我们达成了一致。"
+    ),
+    Exercise(
         id = "u164_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u17_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问您贵姓",
+        targetPinyin = "Qǐngwèn nín guì xìng",
+        targetTranslation = "Permisi, marga Anda apa?",
+        dialogueSpeakerText = "请写您的姓名",
+        dialogueSpeakerPinyin = "Qǐng xiě nínde xìngmíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("贵:guì", "请问:Qǐngwèn", "姓:xìng", "您:nín"),
+        correctAnswer = "请问,您,贵,姓",
+        audioToSpeak = "请问您贵姓。"
+    ),
+    Exercise(
+        id = "u17_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请写您的姓名",
+        targetPinyin = "Qǐng xiě nínde xìngmíng",
+        targetTranslation = "Silakan tulis nama lengkap Anda.",
+        dialogueSpeakerText = "请问您贵姓",
+        dialogueSpeakerPinyin = "Qǐngwèn nín guì xìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "您的:nínde", "写:xiě", "姓名:xìngmíng"),
+        correctAnswer = "请,写,您的,姓名",
+        audioToSpeak = "请写您的姓名。"
+    ),
+    Exercise(
+        id = "u17_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问您贵姓",
+        targetPinyin = "Qǐngwèn nín guì xìng",
+        targetTranslation = "Permisi, marga Anda apa?",
+        sentenceWithBlank = "____ 您 贵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "姓:xìng", "贵:guì", "您:nín"),
+        correctAnswer = "请问,姓",
+        audioToSpeak = "请问您贵姓。"
+    ),
+    Exercise(
+        id = "u17_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请写您的姓名",
+        targetPinyin = "Qǐng xiě nínde xìngmíng",
+        targetTranslation = "Silakan tulis nama lengkap Anda.",
+        sentenceWithBlank = "____ 写 您的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "姓名:xìngmíng", "您的:nínde", "写:xiě"),
+        correctAnswer = "请,姓名",
+        audioToSpeak = "请写您的姓名。"
+    ),
+    Exercise(
         id = "u17_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

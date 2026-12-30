@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u227_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问眼科和牙科在医院几楼",
+        targetPinyin = "Qǐngwèn yǎnkē hé yá kē zài yīyuàn jǐ lóu",
+        targetTranslation = "Permisi poli mata dan poli gigi di rumah sakit lantai berapa?",
+        dialogueSpeakerText = "这家医院的口腔专科口碑非常好",
+        dialogueSpeakerPinyin = "Zhè jiā yīyuàn de kǒuqiāng zhuānkē kǒubēi fēicháng hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("几:jǐ", "在:zài", "医院:yīyuàn", "请问:Qǐngwèn", "眼科:yǎnkē", "牙:yá", "楼:lóu", "科:kē", "和:hé"),
+        correctAnswer = "请问,眼科,和,牙,科,在,医院,几,楼",
+        audioToSpeak = "请问眼科和牙科在医院几楼"
+    ),
+    Exercise(
+        id = "u227_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家医院的口腔专科口碑非常好",
+        targetPinyin = "Zhè jiā yīyuàn de kǒuqiāng zhuānkē kǒubēi fēicháng hǎo",
+        targetTranslation = "Klinik spesialis gigi rumah sakit ini reputasinya sangat baik.",
+        dialogueSpeakerText = "请问眼科和牙科在医院几楼",
+        dialogueSpeakerPinyin = "Qǐngwèn yǎnkē hé yá kē zài yīyuàn jǐ lóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("家:jiā", "专科:zhuānkē", "医院:yīyuàn", "口腔:kǒuqiāng", "口碑:kǒubēi", "这:Zhè", "的:de", "好:hǎo", "非常:fēicháng"),
+        correctAnswer = "这,家,医院,的,口腔,专科,口碑,非常,好",
+        audioToSpeak = "这家医院的口腔专科口碑非常好"
+    ),
+    Exercise(
+        id = "u227_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问眼科和牙科在医院几楼",
+        targetPinyin = "Qǐngwèn yǎnkē hé yá kē zài yīyuàn jǐ lóu",
+        targetTranslation = "Permisi poli mata dan poli gigi di rumah sakit lantai berapa?",
+        sentenceWithBlank = "____ 眼科 和 牙 科 在 医院 几 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "楼:lóu", "几:jǐ", "在:zài"),
+        correctAnswer = "请问,楼",
+        audioToSpeak = "请问眼科和牙科在医院几楼"
+    ),
+    Exercise(
+        id = "u227_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家医院的口腔专科口碑非常好",
+        targetPinyin = "Zhè jiā yīyuàn de kǒuqiāng zhuānkē kǒubēi fēicháng hǎo",
+        targetTranslation = "Klinik spesialis gigi rumah sakit ini reputasinya sangat baik.",
+        sentenceWithBlank = "____ 家 医院 的 口腔 专科 口碑 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好:hǎo", "家:jiā", "专科:zhuānkē"),
+        correctAnswer = "这,好",
+        audioToSpeak = "这家医院的口腔专科口碑非常好"
+    ),
+    Exercise(
         id = "u227_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

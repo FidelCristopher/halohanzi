@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u143_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事很久远。",
+        targetPinyin = "Zhège gùshi hěn jiǔyuǎn.",
+        targetTranslation = "Kisah ini sudah sangat kuno.",
+        dialogueSpeakerText = "房间彻底干净了。",
+        dialogueSpeakerPinyin = "Fángjiān chèdǐ gānjìng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("久远。:jiǔyuǎn.", "故事:gùshi", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,故事,很,久远。",
+        audioToSpeak = "这个故事很久远。"
+    ),
+    Exercise(
+        id = "u143_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间彻底干净了。",
+        targetPinyin = "Fángjiān chèdǐ gānjìng le.",
+        targetTranslation = "Kamar sudah bersih menyeluruh.",
+        dialogueSpeakerText = "这个故事很久远。",
+        dialogueSpeakerPinyin = "Zhège gùshi hěn jiǔyuǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("房间:Fángjiān", "干净:gānjìng", "彻底:chèdǐ", "了。:le."),
+        correctAnswer = "房间,彻底,干净,了。",
+        audioToSpeak = "房间彻底干净了。"
+    ),
+    Exercise(
+        id = "u143_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事很久远。",
+        targetPinyin = "Zhège gùshi hěn jiǔyuǎn.",
+        targetTranslation = "Kisah ini sudah sangat kuno.",
+        sentenceWithBlank = "____ 故事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "久远。:jiǔyuǎn.", "故事:gùshi", "很:hěn"),
+        correctAnswer = "这个,久远。",
+        audioToSpeak = "这个故事很久远。"
+    ),
+    Exercise(
+        id = "u143_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间彻底干净了。",
+        targetPinyin = "Fángjiān chèdǐ gānjìng le.",
+        targetTranslation = "Kamar sudah bersih menyeluruh.",
+        sentenceWithBlank = "____ 彻底 干净 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间:Fángjiān", "了。:le.", "干净:gānjìng", "彻底:chèdǐ"),
+        correctAnswer = "房间,了。",
+        audioToSpeak = "房间彻底干净了。"
+    ),
+    Exercise(
         id = "u143_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

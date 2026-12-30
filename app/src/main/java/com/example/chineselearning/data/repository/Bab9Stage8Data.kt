@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u9_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你喜欢哪个颜色",
+        targetPinyin = "Nǐ xǐhuan nǎge yánsè",
+        targetTranslation = "Kamu suka warna yang mana?",
+        dialogueSpeakerText = "我已经到家了",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng dào jiā le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "颜色:yánsè", "哪个:nǎge", "喜欢:xǐhuan"),
+        correctAnswer = "你,喜欢,哪个,颜色",
+        audioToSpeak = "你喜欢哪个颜色。"
+    ),
+    Exercise(
+        id = "u9_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经到家了",
+        targetPinyin = "Wǒ yǐjīng dào jiā le",
+        targetTranslation = "Saya sudah sampai di rumah.",
+        dialogueSpeakerText = "你喜欢哪个颜色",
+        dialogueSpeakerPinyin = "Nǐ xǐhuan nǎge yánsè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("到:dào", "我:Wǒ", "家:jiā", "已经:yǐjīng", "了:le"),
+        correctAnswer = "我,已经,到,家,了",
+        audioToSpeak = "我已经到家了。"
+    ),
+    Exercise(
+        id = "u9_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你喜欢哪个颜色",
+        targetPinyin = "Nǐ xǐhuan nǎge yánsè",
+        targetTranslation = "Kamu suka warna yang mana?",
+        sentenceWithBlank = "____ 喜欢 哪个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "颜色:yánsè", "哪个:nǎge", "喜欢:xǐhuan"),
+        correctAnswer = "你,颜色",
+        audioToSpeak = "你喜欢哪个颜色。"
+    ),
+    Exercise(
+        id = "u9_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经到家了",
+        targetPinyin = "Wǒ yǐjīng dào jiā le",
+        targetTranslation = "Saya sudah sampai di rumah.",
+        sentenceWithBlank = "____ 已经 到 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "到:dào", "家:jiā"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我已经到家了。"
+    ),
+    Exercise(
         id = "u9_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

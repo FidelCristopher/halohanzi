@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u28_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你中文说得真好",
+        targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
+        targetTranslation = "Bahasa Mandarinmu fasih sekali.",
+        dialogueSpeakerText = "他认真地记笔记",
+        dialogueSpeakerPinyin = "Tā rènzhēn de jì bǐjì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("说得:shuōde", "你:Nǐ", "好:hǎo", "真:zhēn", "中文:Zhōngwén"),
+        correctAnswer = "你,中文,说得,真,好",
+        audioToSpeak = "你中文说得真好。"
+    ),
+    Exercise(
+        id = "u28_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他认真地记笔记",
+        targetPinyin = "Tā rènzhēn de jì bǐjì",
+        targetTranslation = "Dia mencatat dengan tekun.",
+        dialogueSpeakerText = "你中文说得真好",
+        dialogueSpeakerPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("认真:rènzhēn", "记:jì", "笔记:bǐjì", "他:Tā", "地:de"),
+        correctAnswer = "他,认真,地,记,笔记",
+        audioToSpeak = "他认真地记笔记。"
+    ),
+    Exercise(
+        id = "u28_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你中文说得真好",
+        targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
+        targetTranslation = "Bahasa Mandarinmu fasih sekali.",
+        sentenceWithBlank = "____ 中文 说得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "好:hǎo", "说得:shuōde", "真:zhēn"),
+        correctAnswer = "你,好",
+        audioToSpeak = "你中文说得真好。"
+    ),
+    Exercise(
+        id = "u28_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他认真地记笔记",
+        targetPinyin = "Tā rènzhēn de jì bǐjì",
+        targetTranslation = "Dia mencatat dengan tekun.",
+        sentenceWithBlank = "____ 认真 地 记 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "笔记:bǐjì", "认真:rènzhēn", "记:jì"),
+        correctAnswer = "他,笔记",
+        audioToSpeak = "他认真地记笔记。"
+    ),
+    Exercise(
         id = "u28_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

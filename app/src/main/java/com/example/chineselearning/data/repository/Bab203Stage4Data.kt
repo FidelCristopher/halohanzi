@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u203_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教练先为大家示范了标准动作",
+        targetPinyin = "Jiàoliàn xiān wèi dàjiā shìfàn le biāozhǔn dòngzuò",
+        targetTranslation = "Pelatih lebih dulu mencontohkan gerakan standar untuk semua.",
+        dialogueSpeakerText = "她是大家公认的优秀班长",
+        dialogueSpeakerPinyin = "Tā shì dàjiā gōngrèn de yōuxiù bānzhǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("教练:Jiàoliàn", "大家:dàjiā", "动作:dòngzuò", "标准:biāozhǔn", "了:le", "示范:shìfàn", "为:wèi", "先:xiān"),
+        correctAnswer = "教练,先,为,大家,示范,了,标准,动作",
+        audioToSpeak = "教练先为大家示范了标准动作"
+    ),
+    Exercise(
+        id = "u203_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是大家公认的优秀班长",
+        targetPinyin = "Tā shì dàjiā gōngrèn de yōuxiù bānzhǎng",
+        targetTranslation = "Dia adalah ketua kelas unggul yang diakui semua orang.",
+        dialogueSpeakerText = "教练先为大家示范了标准动作",
+        dialogueSpeakerPinyin = "Jiàoliàn xiān wèi dàjiā shìfàn le biāozhǔn dòngzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("优秀:yōuxiù", "是:shì", "她:Tā", "大家:dàjiā", "班长:bānzhǎng", "的:de", "公认:gōngrèn"),
+        correctAnswer = "她,是,大家,公认,的,优秀,班长",
+        audioToSpeak = "她是大家公认的优秀班长"
+    ),
+    Exercise(
+        id = "u203_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教练先为大家示范了标准动作",
+        targetPinyin = "Jiàoliàn xiān wèi dàjiā shìfàn le biāozhǔn dòngzuò",
+        targetTranslation = "Pelatih lebih dulu mencontohkan gerakan standar untuk semua.",
+        sentenceWithBlank = "____ 先 为 大家 示范 了 标准 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教练:Jiàoliàn", "动作:dòngzuò", "大家:dàjiā", "标准:biāozhǔn"),
+        correctAnswer = "教练,动作",
+        audioToSpeak = "教练先为大家示范了标准动作"
+    ),
+    Exercise(
+        id = "u203_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是大家公认的优秀班长",
+        targetPinyin = "Tā shì dàjiā gōngrèn de yōuxiù bānzhǎng",
+        targetTranslation = "Dia adalah ketua kelas unggul yang diakui semua orang.",
+        sentenceWithBlank = "____ 是 大家 公认 的 优秀 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "班长:bānzhǎng", "优秀:yōuxiù", "是:shì"),
+        correctAnswer = "她,班长",
+        audioToSpeak = "她是大家公认的优秀班长"
+    ),
+    Exercise(
         id = "u203_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

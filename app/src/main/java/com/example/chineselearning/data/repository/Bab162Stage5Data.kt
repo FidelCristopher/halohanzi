@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u162_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是短期计划。",
+        targetPinyin = "Zhè shì duǎnqī jìhuà.",
+        targetTranslation = "Ini adalah rencana jangka pendek.",
+        dialogueSpeakerText = "他从事教育工作。",
+        dialogueSpeakerPinyin = "Tā cóngshì jiàoyù gōngzuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "计划。:jìhuà.", "短期:duǎnqī", "是:shì"),
+        correctAnswer = "这,是,短期,计划。",
+        audioToSpeak = "这是短期计划。"
+    ),
+    Exercise(
+        id = "u162_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他从事教育工作。",
+        targetPinyin = "Tā cóngshì jiàoyù gōngzuò.",
+        targetTranslation = "Dia menekuni bidang pendidikan.",
+        dialogueSpeakerText = "这是短期计划。",
+        dialogueSpeakerPinyin = "Zhè shì duǎnqī jìhuà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("教育:jiàoyù", "他:Tā", "工作。:gōngzuò.", "从事:cóngshì"),
+        correctAnswer = "他,从事,教育,工作。",
+        audioToSpeak = "他从事教育工作。"
+    ),
+    Exercise(
+        id = "u162_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是短期计划。",
+        targetPinyin = "Zhè shì duǎnqī jìhuà.",
+        targetTranslation = "Ini adalah rencana jangka pendek.",
+        sentenceWithBlank = "____ 是 短期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "计划。:jìhuà.", "短期:duǎnqī", "是:shì"),
+        correctAnswer = "这,计划。",
+        audioToSpeak = "这是短期计划。"
+    ),
+    Exercise(
+        id = "u162_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他从事教育工作。",
+        targetPinyin = "Tā cóngshì jiàoyù gōngzuò.",
+        targetTranslation = "Dia menekuni bidang pendidikan.",
+        sentenceWithBlank = "____ 从事 教育 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工作。:gōngzuò.", "教育:jiàoyù", "从事:cóngshì"),
+        correctAnswer = "他,工作。",
+        audioToSpeak = "他从事教育工作。"
+    ),
+    Exercise(
         id = "u162_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

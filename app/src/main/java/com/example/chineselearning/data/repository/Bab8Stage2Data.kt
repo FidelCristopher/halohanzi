@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u8_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面有家商店",
+        targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
+        targetTranslation = "Di depan ada sebuah toko.",
+        dialogueSpeakerText = "下班后我去超市",
+        dialogueSpeakerPinyin = "Xiàbān hòu wǒ qù chāoshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("商店:shāngdiàn", "前面:Qiánmiàn", "有:yǒu", "家:jiā"),
+        correctAnswer = "前面,有,家,商店",
+        audioToSpeak = "前面有家商店。"
+    ),
+    Exercise(
+        id = "u8_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下班后我去超市",
+        targetPinyin = "Xiàbān hòu wǒ qù chāoshì",
+        targetTranslation = "Sepulang kerja saya pergi ke supermarket.",
+        dialogueSpeakerText = "前面有家商店",
+        dialogueSpeakerPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "去:qù", "后:hòu", "超市:chāoshì", "下班:Xiàbān"),
+        correctAnswer = "下班,后,我,去,超市",
+        audioToSpeak = "下班后我去超市。"
+    ),
+    Exercise(
+        id = "u8_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面有家商店",
+        targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
+        targetTranslation = "Di depan ada sebuah toko.",
+        sentenceWithBlank = "____ 有 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "商店:shāngdiàn", "有:yǒu", "家:jiā"),
+        correctAnswer = "前面,商店",
+        audioToSpeak = "前面有家商店。"
+    ),
+    Exercise(
+        id = "u8_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下班后我去超市",
+        targetPinyin = "Xiàbān hòu wǒ qù chāoshì",
+        targetTranslation = "Sepulang kerja saya pergi ke supermarket.",
+        sentenceWithBlank = "____ 后 我 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下班:Xiàbān", "超市:chāoshì", "我:wǒ", "去:qù"),
+        correctAnswer = "下班,超市",
+        audioToSpeak = "下班后我去超市。"
+    ),
+    Exercise(
         id = "u8_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

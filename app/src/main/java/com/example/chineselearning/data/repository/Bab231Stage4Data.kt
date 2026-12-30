@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u231_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这批水果连夜运送到市场",
+        targetPinyin = "Zhè pī shuǐguǒ liányè yùnsòng dào shìchǎng",
+        targetTranslation = "Buah-buahan ini diangkut semalaman ke pasar.",
+        dialogueSpeakerText = "地铁系统今天运行非常稳定",
+        dialogueSpeakerPinyin = "Dìtiě xìtǒng jīntiān yùnxíng fēicháng wěndìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("到:dào", "批:pī", "市场:shìchǎng", "运送:yùnsòng", "连夜:liányè", "这:Zhè", "水果:shuǐguǒ"),
+        correctAnswer = "这,批,水果,连夜,运送,到,市场",
+        audioToSpeak = "这批水果连夜运送到市场。"
+    ),
+    Exercise(
+        id = "u231_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地铁系统今天运行非常稳定",
+        targetPinyin = "Dìtiě xìtǒng jīntiān yùnxíng fēicháng wěndìng",
+        targetTranslation = "Sistem kereta bawah tanah hari ini beroperasi sangat stabil.",
+        dialogueSpeakerText = "这批水果连夜运送到市场",
+        dialogueSpeakerPinyin = "Zhè pī shuǐguǒ liányè yùnsòng dào shìchǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("运行:yùnxíng", "今天:jīntiān", "地铁:Dìtiě", "稳定:wěndìng", "非常:fēicháng", "系统:xìtǒng"),
+        correctAnswer = "地铁,系统,今天,运行,非常,稳定",
+        audioToSpeak = "地铁系统今天运行非常稳定。"
+    ),
+    Exercise(
+        id = "u231_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这批水果连夜运送到市场",
+        targetPinyin = "Zhè pī shuǐguǒ liányè yùnsòng dào shìchǎng",
+        targetTranslation = "Buah-buahan ini diangkut semalaman ke pasar.",
+        sentenceWithBlank = "____ 批 水果 连夜 运送 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "市场:shìchǎng", "到:dào", "批:pī"),
+        correctAnswer = "这,市场",
+        audioToSpeak = "这批水果连夜运送到市场。"
+    ),
+    Exercise(
+        id = "u231_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地铁系统今天运行非常稳定",
+        targetPinyin = "Dìtiě xìtǒng jīntiān yùnxíng fēicháng wěndìng",
+        targetTranslation = "Sistem kereta bawah tanah hari ini beroperasi sangat stabil.",
+        sentenceWithBlank = "____ 系统 今天 运行 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地铁:Dìtiě", "稳定:wěndìng", "运行:yùnxíng", "今天:jīntiān"),
+        correctAnswer = "地铁,稳定",
+        audioToSpeak = "地铁系统今天运行非常稳定。"
+    ),
+    Exercise(
         id = "u231_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

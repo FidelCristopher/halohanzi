@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u33_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件白衬衫很精神",
+        targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
+        targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
+        dialogueSpeakerText = "冬天穿大衣很暖和",
+        dialogueSpeakerPinyin = "Dōngtiān chuān dàyī hěn nuǎnhuo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "精神:jīngshen", "白:bái", "这件:Zhèjiàn", "衬衫:chènshān"),
+        correctAnswer = "这件,白,衬衫,很,精神",
+        audioToSpeak = "这件白衬衫很精神。"
+    ),
+    Exercise(
+        id = "u33_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天穿大衣很暖和",
+        targetPinyin = "Dōngtiān chuān dàyī hěn nuǎnhuo",
+        targetTranslation = "Musim dingin memakai mantel sangat hangat.",
+        dialogueSpeakerText = "这件白衬衫很精神",
+        dialogueSpeakerPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("冬天:Dōngtiān", "暖和:nuǎnhuo", "大衣:dàyī", "穿:chuān", "很:hěn"),
+        correctAnswer = "冬天,穿,大衣,很,暖和",
+        audioToSpeak = "冬天穿大衣很暖和。"
+    ),
+    Exercise(
+        id = "u33_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件白衬衫很精神",
+        targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
+        targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
+        sentenceWithBlank = "____ 白 衬衫 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件:Zhèjiàn", "精神:jīngshen", "很:hěn", "白:bái"),
+        correctAnswer = "这件,精神",
+        audioToSpeak = "这件白衬衫很精神。"
+    ),
+    Exercise(
+        id = "u33_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天穿大衣很暖和",
+        targetPinyin = "Dōngtiān chuān dàyī hěn nuǎnhuo",
+        targetTranslation = "Musim dingin memakai mantel sangat hangat.",
+        sentenceWithBlank = "____ 穿 大衣 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "暖和:nuǎnhuo", "大衣:dàyī", "穿:chuān"),
+        correctAnswer = "冬天,暖和",
+        audioToSpeak = "冬天穿大衣很暖和。"
+    ),
+    Exercise(
         id = "u33_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

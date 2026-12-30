@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u141_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水是重要资源。",
+        targetPinyin = "Shuǐ shì zhòngyào zīyuán.",
+        targetTranslation = "Air adalah sumber daya penting.",
+        dialogueSpeakerText = "公司开发新产品。",
+        dialogueSpeakerPinyin = "Gōngsī kāifā xīn chǎnpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "资源。:zīyuán.", "重要:zhòngyào", "水:Shuǐ"),
+        correctAnswer = "水,是,重要,资源。",
+        audioToSpeak = "水是重要资源。"
+    ),
+    Exercise(
+        id = "u141_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司开发新产品。",
+        targetPinyin = "Gōngsī kāifā xīn chǎnpǐn.",
+        targetTranslation = "Perusahaan mengembangkan produk baru.",
+        dialogueSpeakerText = "水是重要资源。",
+        dialogueSpeakerPinyin = "Shuǐ shì zhòngyào zīyuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("产品。:chǎnpǐn.", "开发:kāifā", "新:xīn", "公司:Gōngsī"),
+        correctAnswer = "公司,开发,新,产品。",
+        audioToSpeak = "公司开发新产品。"
+    ),
+    Exercise(
+        id = "u141_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水是重要资源。",
+        targetPinyin = "Shuǐ shì zhòngyào zīyuán.",
+        targetTranslation = "Air adalah sumber daya penting.",
+        sentenceWithBlank = "____ 是 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "资源。:zīyuán.", "是:shì", "重要:zhòngyào"),
+        correctAnswer = "水,资源。",
+        audioToSpeak = "水是重要资源。"
+    ),
+    Exercise(
+        id = "u141_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司开发新产品。",
+        targetPinyin = "Gōngsī kāifā xīn chǎnpǐn.",
+        targetTranslation = "Perusahaan mengembangkan produk baru.",
+        sentenceWithBlank = "____ 开发 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "产品。:chǎnpǐn.", "开发:kāifā", "新:xīn"),
+        correctAnswer = "公司,产品。",
+        audioToSpeak = "公司开发新产品。"
+    ),
+    Exercise(
         id = "u141_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

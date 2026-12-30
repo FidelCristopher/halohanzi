@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u195_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公交车上我给一位老太太让了座",
+        targetPinyin = "Gōngjiāochē shàng wǒ gěi yí wèi lǎotàitai ràng le zuò",
+        targetTranslation = "Di bus saya memberi tempat duduk pada seorang nenek.",
+        dialogueSpeakerText = "他狠下心戒掉了抽烟",
+        dialogueSpeakerPinyin = "Tā hěn xiàxīn jiè diào le chōuyān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("让:ràng", "给:gěi", "我:wǒ", "了:le", "老太太:lǎotàitai", "位:wèi", "座:zuò", "一:yí", "公交车:Gōngjiāochē", "上:shàng"),
+        correctAnswer = "公交车,上,我,给,一,位,老太太,让,了,座",
+        audioToSpeak = "公交车上我给一位老太太让了座"
+    ),
+    Exercise(
+        id = "u195_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他狠下心戒掉了抽烟",
+        targetPinyin = "Tā hěn xiàxīn jiè diào le chōuyān",
+        targetTranslation = "Dia bertekad tegas berhenti merokok.",
+        dialogueSpeakerText = "公交车上我给一位老太太让了座",
+        dialogueSpeakerPinyin = "Gōngjiāochē shàng wǒ gěi yí wèi lǎotàitai ràng le zuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下心:xiàxīn", "掉:diào", "戒:jiè", "狠:hěn", "他:Tā", "了:le", "抽烟:chōuyān"),
+        correctAnswer = "他,狠,下心,戒,掉,了,抽烟",
+        audioToSpeak = "他狠下心戒掉了抽烟"
+    ),
+    Exercise(
+        id = "u195_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公交车上我给一位老太太让了座",
+        targetPinyin = "Gōngjiāochē shàng wǒ gěi yí wèi lǎotàitai ràng le zuò",
+        targetTranslation = "Di bus saya memberi tempat duduk pada seorang nenek.",
+        sentenceWithBlank = "____ 上 我 给 一 位 老太太 让 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公交车:Gōngjiāochē", "座:zuò", "让:ràng", "给:gěi"),
+        correctAnswer = "公交车,座",
+        audioToSpeak = "公交车上我给一位老太太让了座"
+    ),
+    Exercise(
+        id = "u195_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他狠下心戒掉了抽烟",
+        targetPinyin = "Tā hěn xiàxīn jiè diào le chōuyān",
+        targetTranslation = "Dia bertekad tegas berhenti merokok.",
+        sentenceWithBlank = "____ 狠 下心 戒 掉 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "抽烟:chōuyān", "下心:xiàxīn", "掉:diào"),
+        correctAnswer = "他,抽烟",
+        audioToSpeak = "他狠下心戒掉了抽烟"
+    ),
+    Exercise(
         id = "u195_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab158Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u158_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们正在安装空调。",
+        targetPinyin = "Wǒmen zhèngzài ānzhuāng kōngtiáo.",
+        targetTranslation = "Kami sedang memasang AC.",
+        dialogueSpeakerText = "水果里水分很多。",
+        dialogueSpeakerPinyin = "Shuǐguǒ lǐ shuǐfèn hěn duō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("安装:ānzhuāng", "空调。:kōngtiáo.", "我们:Wǒmen", "正在:zhèngzài"),
+        correctAnswer = "我们,正在,安装,空调。",
+        audioToSpeak = "我们正在安装空调。"
+    ),
+    Exercise(
+        id = "u158_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水果里水分很多。",
+        targetPinyin = "Shuǐguǒ lǐ shuǐfèn hěn duō.",
+        targetTranslation = "Di dalam buah banyak kadar airnya.",
+        dialogueSpeakerText = "我们正在安装空调。",
+        dialogueSpeakerPinyin = "Wǒmen zhèngzài ānzhuāng kōngtiáo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "多。:duō.", "水果:Shuǐguǒ", "水分:shuǐfèn", "很:hěn"),
+        correctAnswer = "水果,里,水分,很,多。",
+        audioToSpeak = "水果里水分很多。"
+    ),
+    Exercise(
+        id = "u158_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们正在安装空调。",
+        targetPinyin = "Wǒmen zhèngzài ānzhuāng kōngtiáo.",
+        targetTranslation = "Kami sedang memasang AC.",
+        sentenceWithBlank = "____ 正在 安装 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "空调。:kōngtiáo.", "安装:ānzhuāng", "正在:zhèngzài"),
+        correctAnswer = "我们,空调。",
+        audioToSpeak = "我们正在安装空调。"
+    ),
+    Exercise(
+        id = "u158_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水果里水分很多。",
+        targetPinyin = "Shuǐguǒ lǐ shuǐfèn hěn duō.",
+        targetTranslation = "Di dalam buah banyak kadar airnya.",
+        sentenceWithBlank = "____ 里 水分 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水果:Shuǐguǒ", "多。:duō.", "里:lǐ", "水分:shuǐfèn"),
+        correctAnswer = "水果,多。",
+        audioToSpeak = "水果里水分很多。"
+    ),
+    Exercise(
         id = "u158_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

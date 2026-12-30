@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u112_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去迎接客人。",
+        targetPinyin = "Wǒmen qù yíngjiē kèrén.",
+        targetTranslation = "Kami pergi menyambut tamu.",
+        dialogueSpeakerText = "她热情接待大家。",
+        dialogueSpeakerPinyin = "Tā rèqíng jiēdài dàjiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("客人。:kèrén.", "我们:Wǒmen", "迎接:yíngjiē", "去:qù"),
+        correctAnswer = "我们,去,迎接,客人。",
+        audioToSpeak = "我们去迎接客人。"
+    ),
+    Exercise(
+        id = "u112_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她热情接待大家。",
+        targetPinyin = "Tā rèqíng jiēdài dàjiā.",
+        targetTranslation = "Dia menjamu semua orang dengan hangat.",
+        dialogueSpeakerText = "我们去迎接客人。",
+        dialogueSpeakerPinyin = "Wǒmen qù yíngjiē kèrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("接待:jiēdài", "热情:rèqíng", "大家。:dàjiā.", "她:Tā"),
+        correctAnswer = "她,热情,接待,大家。",
+        audioToSpeak = "她热情接待大家。"
+    ),
+    Exercise(
+        id = "u112_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去迎接客人。",
+        targetPinyin = "Wǒmen qù yíngjiē kèrén.",
+        targetTranslation = "Kami pergi menyambut tamu.",
+        sentenceWithBlank = "____ 去 迎接 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "客人。:kèrén.", "迎接:yíngjiē", "去:qù"),
+        correctAnswer = "我们,客人。",
+        audioToSpeak = "我们去迎接客人。"
+    ),
+    Exercise(
+        id = "u112_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她热情接待大家。",
+        targetPinyin = "Tā rèqíng jiēdài dàjiā.",
+        targetTranslation = "Dia menjamu semua orang dengan hangat.",
+        sentenceWithBlank = "____ 热情 接待 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "大家。:dàjiā.", "接待:jiēdài", "热情:rèqíng"),
+        correctAnswer = "她,大家。",
+        audioToSpeak = "她热情接待大家。"
+    ),
+    Exercise(
         id = "u112_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab10Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u10_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路上车很多",
+        targetPinyin = "Lùshàng chē hěn duō",
+        targetTranslation = "Di jalan kendaraan sangat banyak.",
+        dialogueSpeakerText = "我坐公交车上班",
+        dialogueSpeakerPinyin = "Wǒ zuò gōngjiāochē shàngbān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("车:chē", "多:duō", "很:hěn", "路上:Lùshàng"),
+        correctAnswer = "路上,车,很,多",
+        audioToSpeak = "路上车很多。"
+    ),
+    Exercise(
+        id = "u10_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐公交车上班",
+        targetPinyin = "Wǒ zuò gōngjiāochē shàngbān",
+        targetTranslation = "Saya naik bus pergi kerja.",
+        dialogueSpeakerText = "路上车很多",
+        dialogueSpeakerPinyin = "Lùshàng chē hěn duō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上班:shàngbān", "我:Wǒ", "坐:zuò", "公交车:gōngjiāochē"),
+        correctAnswer = "我,坐,公交车,上班",
+        audioToSpeak = "我坐公交车上班。"
+    ),
+    Exercise(
+        id = "u10_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路上车很多",
+        targetPinyin = "Lùshàng chē hěn duō",
+        targetTranslation = "Di jalan kendaraan sangat banyak.",
+        sentenceWithBlank = "____ 车 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路上:Lùshàng", "多:duō", "车:chē", "很:hěn"),
+        correctAnswer = "路上,多",
+        audioToSpeak = "路上车很多。"
+    ),
+    Exercise(
+        id = "u10_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐公交车上班",
+        targetPinyin = "Wǒ zuò gōngjiāochē shàngbān",
+        targetTranslation = "Saya naik bus pergi kerja.",
+        sentenceWithBlank = "____ 坐 公交车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上班:shàngbān", "坐:zuò", "公交车:gōngjiāochē"),
+        correctAnswer = "我,上班",
+        audioToSpeak = "我坐公交车上班。"
+    ),
+    Exercise(
         id = "u10_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

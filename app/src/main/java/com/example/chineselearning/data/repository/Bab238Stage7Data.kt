@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u238_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他偶尔买一张彩票碰碰运气",
+        targetPinyin = "Tā ǒu'ěr mǎi yìzhāng cǎipiào pèngpeng yùnqì",
+        targetTranslation = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan.",
+        dialogueSpeakerText = "早餐我喜欢吃煎蛋配烤香肠",
+        dialogueSpeakerPinyin = "Zǎocān wǒ xǐhuan chī jiāndàn pèi kǎo xiāngcháng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("碰碰:pèngpeng", "运气:yùnqì", "他:Tā", "一张:yìzhāng", "买:mǎi", "偶尔:ǒu'ěr", "彩票:cǎipiào"),
+        correctAnswer = "他,偶尔,买,一张,彩票,碰碰,运气",
+        audioToSpeak = "他偶尔买一张彩票碰碰运气。"
+    ),
+    Exercise(
+        id = "u238_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早餐我喜欢吃煎蛋配烤香肠",
+        targetPinyin = "Zǎocān wǒ xǐhuan chī jiāndàn pèi kǎo xiāngcháng",
+        targetTranslation = "Untuk sarapan, saya suka makan telur goreng dengan sosis panggang.",
+        dialogueSpeakerText = "他偶尔买一张彩票碰碰运气",
+        dialogueSpeakerPinyin = "Tā ǒu'ěr mǎi yìzhāng cǎipiào pèngpeng yùnqì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("烤:kǎo", "吃:chī", "喜欢:xǐhuan", "配:pèi", "早餐:Zǎocān", "煎蛋:jiāndàn", "我:wǒ", "香肠:xiāngcháng"),
+        correctAnswer = "早餐,我,喜欢,吃,煎蛋,配,烤,香肠",
+        audioToSpeak = "早餐我喜欢吃煎蛋配烤香肠。"
+    ),
+    Exercise(
+        id = "u238_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他偶尔买一张彩票碰碰运气",
+        targetPinyin = "Tā ǒu'ěr mǎi yìzhāng cǎipiào pèngpeng yùnqì",
+        targetTranslation = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan.",
+        sentenceWithBlank = "____ 偶尔 买 一张 彩票 碰碰 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "运气:yùnqì", "碰碰:pèngpeng", "一张:yìzhāng"),
+        correctAnswer = "他,运气",
+        audioToSpeak = "他偶尔买一张彩票碰碰运气。"
+    ),
+    Exercise(
+        id = "u238_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早餐我喜欢吃煎蛋配烤香肠",
+        targetPinyin = "Zǎocān wǒ xǐhuan chī jiāndàn pèi kǎo xiāngcháng",
+        targetTranslation = "Untuk sarapan, saya suka makan telur goreng dengan sosis panggang.",
+        sentenceWithBlank = "____ 我 喜欢 吃 煎蛋 配 烤 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早餐:Zǎocān", "香肠:xiāngcháng", "烤:kǎo", "吃:chī"),
+        correctAnswer = "早餐,香肠",
+        audioToSpeak = "早餐我喜欢吃煎蛋配烤香肠。"
+    ),
+    Exercise(
         id = "u238_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

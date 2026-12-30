@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab223Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u223_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "填写紧急联系人时可以写直系亲属",
+        targetPinyin = "Tiánxiě jǐnjí liánxìrén shí kěyǐ xiě zhíxì qīnshǔ",
+        targetTranslation = "Saat mengisi kontak darurat bisa tulis kerabat dekat.",
+        dialogueSpeakerText = "请问你属什么我属龙",
+        dialogueSpeakerPinyin = "Qǐngwèn nǐ shǔ shénme wǒ shǔ lóng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("可以:kěyǐ", "亲属:qīnshǔ", "时:shí", "写:xiě", "填写:Tiánxiě", "紧急:jǐnjí", "直系:zhíxì", "联系人:liánxìrén"),
+        correctAnswer = "填写,紧急,联系人,时,可以,写,直系,亲属",
+        audioToSpeak = "填写紧急联系人时可以写直系亲属"
+    ),
+    Exercise(
+        id = "u223_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问你属什么我属龙",
+        targetPinyin = "Qǐngwèn nǐ shǔ shénme wǒ shǔ lóng",
+        targetTranslation = "Permisi shio kamu apa? Saya bershio naga.",
+        dialogueSpeakerText = "填写紧急联系人时可以写直系亲属",
+        dialogueSpeakerPinyin = "Tiánxiě jǐnjí liánxìrén shí kěyǐ xiě zhíxì qīnshǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("什么:shénme", "请问:Qǐngwèn", "属:shǔ", "我:wǒ", "属:shǔ", "龙:lóng", "你:nǐ"),
+        correctAnswer = "请问,你,属,什么,我,属,龙",
+        audioToSpeak = "请问你属什么我属龙"
+    ),
+    Exercise(
+        id = "u223_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "填写紧急联系人时可以写直系亲属",
+        targetPinyin = "Tiánxiě jǐnjí liánxìrén shí kěyǐ xiě zhíxì qīnshǔ",
+        targetTranslation = "Saat mengisi kontak darurat bisa tulis kerabat dekat.",
+        sentenceWithBlank = "____ 紧急 联系人 时 可以 写 直系 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("填写:Tiánxiě", "亲属:qīnshǔ", "可以:kěyǐ", "时:shí"),
+        correctAnswer = "填写,亲属",
+        audioToSpeak = "填写紧急联系人时可以写直系亲属"
+    ),
+    Exercise(
+        id = "u223_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问你属什么我属龙",
+        targetPinyin = "Qǐngwèn nǐ shǔ shénme wǒ shǔ lóng",
+        targetTranslation = "Permisi shio kamu apa? Saya bershio naga.",
+        sentenceWithBlank = "____ 你 属 什么 我 属 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "龙:lóng", "什么:shénme", "属:shǔ"),
+        correctAnswer = "请问,龙",
+        audioToSpeak = "请问你属什么我属龙"
+    ),
+    Exercise(
         id = "u223_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

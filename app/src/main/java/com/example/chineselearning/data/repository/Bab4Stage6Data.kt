@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u4_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "七点半起床",
+        targetPinyin = "Qī diǎn bàn qǐchuáng",
+        targetTranslation = "Bangun tidur pukul setengah delapan.",
+        dialogueSpeakerText = "坐车要两小时",
+        dialogueSpeakerPinyin = "Zuòchē yào liǎng xiǎoshí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("半:bàn", "起床:qǐchuáng", "点:diǎn", "七:Qī"),
+        correctAnswer = "七,点,半,起床",
+        audioToSpeak = "七点半起床。"
+    ),
+    Exercise(
+        id = "u4_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐车要两小时",
+        targetPinyin = "Zuòchē yào liǎng xiǎoshí",
+        targetTranslation = "Naik mobil butuh dua jam.",
+        dialogueSpeakerText = "七点半起床",
+        dialogueSpeakerPinyin = "Qī diǎn bàn qǐchuáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("两:liǎng", "坐车:Zuòchē", "要:yào", "小时:xiǎoshí"),
+        correctAnswer = "坐车,要,两,小时",
+        audioToSpeak = "坐车要两小时。"
+    ),
+    Exercise(
+        id = "u4_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "七点半起床",
+        targetPinyin = "Qī diǎn bàn qǐchuáng",
+        targetTranslation = "Bangun tidur pukul setengah delapan.",
+        sentenceWithBlank = "____ 点 半 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("七:Qī", "起床:qǐchuáng", "半:bàn", "点:diǎn"),
+        correctAnswer = "七,起床",
+        audioToSpeak = "七点半起床。"
+    ),
+    Exercise(
+        id = "u4_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐车要两小时",
+        targetPinyin = "Zuòchē yào liǎng xiǎoshí",
+        targetTranslation = "Naik mobil butuh dua jam.",
+        sentenceWithBlank = "____ 要 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐车:Zuòchē", "小时:xiǎoshí", "两:liǎng", "要:yào"),
+        correctAnswer = "坐车,小时",
+        audioToSpeak = "坐车要两小时。"
+    ),
+    Exercise(
         id = "u4_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

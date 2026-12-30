@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u218_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这片河谷土地非常肥沃适合种水稻",
+        targetPinyin = "Zhè piàn hégǔ tǔdì fēicháng féiwò shìhé zhòng shuǐdào",
+        targetTranslation = "Tanah lembah sungai ini sangat subur, cocok menanam padi.",
+        dialogueSpeakerText = "这条裤子腰围有点肥需要系皮带",
+        dialogueSpeakerPinyin = "Zhè tiáo kùzi yāowéi yǒudiǎn féi xūyào jì pídài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("种:zhòng", "水稻:shuǐdào", "片:piàn", "肥沃:féiwò", "河谷:hégǔ", "土地:tǔdì", "非常:fēicháng", "这:Zhè", "适合:shìhé"),
+        correctAnswer = "这,片,河谷,土地,非常,肥沃,适合,种,水稻",
+        audioToSpeak = "这片河谷土地非常肥沃适合种水稻"
+    ),
+    Exercise(
+        id = "u218_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条裤子腰围有点肥需要系皮带",
+        targetPinyin = "Zhè tiáo kùzi yāowéi yǒudiǎn féi xūyào jì pídài",
+        targetTranslation = "Lingkar pinggang celana ini agak longgar, perlu pakai ikat pinggang.",
+        dialogueSpeakerText = "这片河谷土地非常肥沃适合种水稻",
+        dialogueSpeakerPinyin = "Zhè piàn hégǔ tǔdì fēicháng féiwò shìhé zhòng shuǐdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("肥:féi", "需要:xūyào", "系:jì", "这:Zhè", "裤子:kùzi", "皮带:pídài", "腰围:yāowéi", "条:tiáo", "有点:yǒudiǎn"),
+        correctAnswer = "这,条,裤子,腰围,有点,肥,需要,系,皮带",
+        audioToSpeak = "这条裤子腰围有点肥需要系皮带"
+    ),
+    Exercise(
+        id = "u218_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这片河谷土地非常肥沃适合种水稻",
+        targetPinyin = "Zhè piàn hégǔ tǔdì fēicháng féiwò shìhé zhòng shuǐdào",
+        targetTranslation = "Tanah lembah sungai ini sangat subur, cocok menanam padi.",
+        sentenceWithBlank = "____ 片 河谷 土地 非常 肥沃 适合 种 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "水稻:shuǐdào", "种:zhòng", "片:piàn"),
+        correctAnswer = "这,水稻",
+        audioToSpeak = "这片河谷土地非常肥沃适合种水稻"
+    ),
+    Exercise(
+        id = "u218_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条裤子腰围有点肥需要系皮带",
+        targetPinyin = "Zhè tiáo kùzi yāowéi yǒudiǎn féi xūyào jì pídài",
+        targetTranslation = "Lingkar pinggang celana ini agak longgar, perlu pakai ikat pinggang.",
+        sentenceWithBlank = "____ 条 裤子 腰围 有点 肥 需要 系 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "皮带:pídài", "肥:féi", "需要:xūyào"),
+        correctAnswer = "这,皮带",
+        audioToSpeak = "这条裤子腰围有点肥需要系皮带"
+    ),
+    Exercise(
         id = "u218_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

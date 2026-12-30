@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab255Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u255_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小区电梯里贴了一张停水维修公告",
+        targetPinyin = "Xiǎoqū diàntī lǐ tiēle yìzhāng tíngshuǐ wéixiū gōnggào",
+        targetTranslation = "Di lift apartemen ditempel pengumuman perbaikan air mati.",
+        dialogueSpeakerText = "这座新公园将于本周六向公众开放",
+        dialogueSpeakerPinyin = "Zhèzuò xīn gōngyuán jiāngyú běnzhōuliù xiàng gōngzhòng kāifàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("维修:wéixiū", "停水:tíngshuǐ", "公告:gōnggào", "里:lǐ", "一张:yìzhāng", "小区:Xiǎoqū", "电梯:diàntī", "贴了:tiēle"),
+        correctAnswer = "小区,电梯,里,贴了,一张,停水,维修,公告",
+        audioToSpeak = "小区电梯里贴了一张停水维修公告。"
+    ),
+    Exercise(
+        id = "u255_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座新公园将于本周六向公众开放",
+        targetPinyin = "Zhèzuò xīn gōngyuán jiāngyú běnzhōuliù xiàng gōngzhòng kāifàng",
+        targetTranslation = "Taman baru ini akan dibuka untuk publik Sabtu ini.",
+        dialogueSpeakerText = "小区电梯里贴了一张停水维修公告",
+        dialogueSpeakerPinyin = "Xiǎoqū diàntī lǐ tiēle yìzhāng tíngshuǐ wéixiū gōnggào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "公众:gōngzhòng", "这座:Zhèzuò", "开放:kāifàng", "公园:gōngyuán", "将于:jiāngyú", "本周六:běnzhōuliù", "向:xiàng"),
+        correctAnswer = "这座,新,公园,将于,本周六,向,公众,开放",
+        audioToSpeak = "这座新公园将于本周六向公众开放。"
+    ),
+    Exercise(
+        id = "u255_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小区电梯里贴了一张停水维修公告",
+        targetPinyin = "Xiǎoqū diàntī lǐ tiēle yìzhāng tíngshuǐ wéixiū gōnggào",
+        targetTranslation = "Di lift apartemen ditempel pengumuman perbaikan air mati.",
+        sentenceWithBlank = "____ 电梯 里 贴了 一张 停水 维修 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小区:Xiǎoqū", "公告:gōnggào", "维修:wéixiū", "停水:tíngshuǐ"),
+        correctAnswer = "小区,公告",
+        audioToSpeak = "小区电梯里贴了一张停水维修公告。"
+    ),
+    Exercise(
+        id = "u255_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座新公园将于本周六向公众开放",
+        targetPinyin = "Zhèzuò xīn gōngyuán jiāngyú běnzhōuliù xiàng gōngzhòng kāifàng",
+        targetTranslation = "Taman baru ini akan dibuka untuk publik Sabtu ini.",
+        sentenceWithBlank = "____ 新 公园 将于 本周六 向 公众 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "开放:kāifàng", "新:xīn", "公众:gōngzhòng"),
+        correctAnswer = "这座,开放",
+        audioToSpeak = "这座新公园将于本周六向公众开放。"
+    ),
+    Exercise(
         id = "u255_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

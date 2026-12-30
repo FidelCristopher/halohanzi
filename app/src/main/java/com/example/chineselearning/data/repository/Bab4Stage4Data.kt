@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u4_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "去年我学汉语",
+        targetPinyin = "Qùnián wǒ xué Hànyǔ",
+        targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
+        dialogueSpeakerText = "今天五月八号",
+        dialogueSpeakerPinyin = "Jīntiān wǔ yuè bā hào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "学:xué", "去年:Qùnián", "汉语:Hànyǔ"),
+        correctAnswer = "去年,我,学,汉语",
+        audioToSpeak = "去年我学汉语。"
+    ),
+    Exercise(
+        id = "u4_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天五月八号",
+        targetPinyin = "Jīntiān wǔ yuè bā hào",
+        targetTranslation = "Hari ini tanggal delapan Mei.",
+        dialogueSpeakerText = "去年我学汉语",
+        dialogueSpeakerPinyin = "Qùnián wǒ xué Hànyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("号:hào", "月:yuè", "五:wǔ", "八:bā", "今天:Jīntiān"),
+        correctAnswer = "今天,五,月,八,号",
+        audioToSpeak = "今天五月八号。"
+    ),
+    Exercise(
+        id = "u4_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "去年我学汉语",
+        targetPinyin = "Qùnián wǒ xué Hànyǔ",
+        targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
+        sentenceWithBlank = "____ 我 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("去年:Qùnián", "汉语:Hànyǔ", "我:wǒ", "学:xué"),
+        correctAnswer = "去年,汉语",
+        audioToSpeak = "去年我学汉语。"
+    ),
+    Exercise(
+        id = "u4_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天五月八号",
+        targetPinyin = "Jīntiān wǔ yuè bā hào",
+        targetTranslation = "Hari ini tanggal delapan Mei.",
+        sentenceWithBlank = "____ 五 月 八 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "号:hào", "月:yuè", "五:wǔ"),
+        correctAnswer = "今天,号",
+        audioToSpeak = "今天五月八号。"
+    ),
+    Exercise(
         id = "u4_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

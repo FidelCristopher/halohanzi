@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u145_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小猫藏在门后。",
+        targetPinyin = "Xiǎomāo cáng zài mén hòu.",
+        targetTranslation = "Kucing kecil bersembunyi di belakang pintu.",
+        dialogueSpeakerText = "我们躲雨去吧。",
+        dialogueSpeakerPinyin = "Wǒmen duǒ yǔ qù ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("门:mén", "在:zài", "后。:hòu.", "藏:cáng", "小猫:Xiǎomāo"),
+        correctAnswer = "小猫,藏,在,门,后。",
+        audioToSpeak = "小猫藏在门后。"
+    ),
+    Exercise(
+        id = "u145_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们躲雨去吧。",
+        targetPinyin = "Wǒmen duǒ yǔ qù ba.",
+        targetTranslation = "Ayo kita berteduh dari hujan.",
+        dialogueSpeakerText = "小猫藏在门后。",
+        dialogueSpeakerPinyin = "Xiǎomāo cáng zài mén hòu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("躲:duǒ", "我们:Wǒmen", "吧。:ba.", "去:qù", "雨:yǔ"),
+        correctAnswer = "我们,躲,雨,去,吧。",
+        audioToSpeak = "我们躲雨去吧。"
+    ),
+    Exercise(
+        id = "u145_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小猫藏在门后。",
+        targetPinyin = "Xiǎomāo cáng zài mén hòu.",
+        targetTranslation = "Kucing kecil bersembunyi di belakang pintu.",
+        sentenceWithBlank = "____ 藏 在 门 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小猫:Xiǎomāo", "后。:hòu.", "门:mén", "在:zài"),
+        correctAnswer = "小猫,后。",
+        audioToSpeak = "小猫藏在门后。"
+    ),
+    Exercise(
+        id = "u145_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们躲雨去吧。",
+        targetPinyin = "Wǒmen duǒ yǔ qù ba.",
+        targetTranslation = "Ayo kita berteduh dari hujan.",
+        sentenceWithBlank = "____ 躲 雨 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧。:ba.", "躲:duǒ", "去:qù"),
+        correctAnswer = "我们,吧。",
+        audioToSpeak = "我们躲雨去吧。"
+    ),
+    Exercise(
         id = "u145_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

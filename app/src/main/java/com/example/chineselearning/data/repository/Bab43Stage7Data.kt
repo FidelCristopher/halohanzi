@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u43_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末偶尔玩一会儿游戏",
+        targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
+        targetTranslation = "Akhir pekan sesekali main game sebentar.",
+        dialogueSpeakerText = "中国茶文化历史悠久",
+        dialogueSpeakerPinyin = "Zhōngguó chá wénhuà lìshǐ yōujiǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("玩:wán", "游戏:yóuxì", "偶尔:ǒuěr", "一会儿:yíhuìr", "周末:Zhōumò"),
+        correctAnswer = "周末,偶尔,玩,一会儿,游戏",
+        audioToSpeak = "周末偶尔玩一会儿游戏。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国茶文化历史悠久",
+        targetPinyin = "Zhōngguó chá wénhuà lìshǐ yōujiǔ",
+        targetTranslation = "Budaya teh Tiongkok memiliki sejarah panjang.",
+        dialogueSpeakerText = "周末偶尔玩一会儿游戏",
+        dialogueSpeakerPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("历史:lìshǐ", "中国:Zhōngguó", "茶:chá", "悠久:yōujiǔ", "文化:wénhuà"),
+        correctAnswer = "中国,茶,文化,历史,悠久",
+        audioToSpeak = "中国茶文化历史悠久。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末偶尔玩一会儿游戏",
+        targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
+        targetTranslation = "Akhir pekan sesekali main game sebentar.",
+        sentenceWithBlank = "____ 偶尔 玩 一会儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "游戏:yóuxì", "玩:wán", "偶尔:ǒuěr"),
+        correctAnswer = "周末,游戏",
+        audioToSpeak = "周末偶尔玩一会儿游戏。"
+    ),
+    Exercise(
+        id = "u43_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国茶文化历史悠久",
+        targetPinyin = "Zhōngguó chá wénhuà lìshǐ yōujiǔ",
+        targetTranslation = "Budaya teh Tiongkok memiliki sejarah panjang.",
+        sentenceWithBlank = "____ 茶 文化 历史 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "悠久:yōujiǔ", "历史:lìshǐ", "茶:chá"),
+        correctAnswer = "中国,悠久",
+        audioToSpeak = "中国茶文化历史悠久。"
+    ),
+    Exercise(
         id = "u43_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

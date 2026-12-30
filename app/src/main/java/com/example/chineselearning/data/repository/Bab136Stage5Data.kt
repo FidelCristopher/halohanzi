@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u136_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢吃海鲜。",
+        targetPinyin = "Wǒ xǐhuan chī hǎixiān.",
+        targetTranslation = "Saya suka makan hidangan laut.",
+        dialogueSpeakerText = "请去咨询一下。",
+        dialogueSpeakerPinyin = "Qǐng qù zīxún yīxià.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "吃:chī", "海鲜。:hǎixiān."),
+        correctAnswer = "我,喜欢,吃,海鲜。",
+        audioToSpeak = "我喜欢吃海鲜。"
+    ),
+    Exercise(
+        id = "u136_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请去咨询一下。",
+        targetPinyin = "Qǐng qù zīxún yīxià.",
+        targetTranslation = "Silakan pergi bertanya sebentar.",
+        dialogueSpeakerText = "我喜欢吃海鲜。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan chī hǎixiān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("咨询:zīxún", "一下。:yīxià.", "请:Qǐng", "去:qù"),
+        correctAnswer = "请,去,咨询,一下。",
+        audioToSpeak = "请去咨询一下。"
+    ),
+    Exercise(
+        id = "u136_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢吃海鲜。",
+        targetPinyin = "Wǒ xǐhuan chī hǎixiān.",
+        targetTranslation = "Saya suka makan hidangan laut.",
+        sentenceWithBlank = "____ 喜欢 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "海鲜。:hǎixiān.", "喜欢:xǐhuan", "吃:chī"),
+        correctAnswer = "我,海鲜。",
+        audioToSpeak = "我喜欢吃海鲜。"
+    ),
+    Exercise(
+        id = "u136_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请去咨询一下。",
+        targetPinyin = "Qǐng qù zīxún yīxià.",
+        targetTranslation = "Silakan pergi bertanya sebentar.",
+        sentenceWithBlank = "____ 去 咨询 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下。:yīxià.", "咨询:zīxún", "去:qù"),
+        correctAnswer = "请,一下。",
+        audioToSpeak = "请去咨询一下。"
+    ),
+    Exercise(
         id = "u136_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

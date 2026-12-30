@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u184_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的表演很完美。",
+        targetPinyin = "Jīntiān de biǎoyǎn hěn wánměi.",
+        targetTranslation = "Pertunjukan hari ini sangat sempurna.",
+        dialogueSpeakerText = "这里环境很优美。",
+        dialogueSpeakerPinyin = "Zhè lǐ huánjìng hěn yōuměi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "表演:biǎoyǎn", "很:hěn", "今天:Jīntiān", "完美。:wánměi."),
+        correctAnswer = "今天,的,表演,很,完美。",
+        audioToSpeak = "今天的表演很完美。"
+    ),
+    Exercise(
+        id = "u184_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里环境很优美。",
+        targetPinyin = "Zhè lǐ huánjìng hěn yōuměi.",
+        targetTranslation = "Lingkungan di sini sangat indah.",
+        dialogueSpeakerText = "今天的表演很完美。",
+        dialogueSpeakerPinyin = "Jīntiān de biǎoyǎn hěn wánměi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "很:hěn", "这:Zhè", "优美。:yōuměi.", "环境:huánjìng"),
+        correctAnswer = "这,里,环境,很,优美。",
+        audioToSpeak = "这里环境很优美。"
+    ),
+    Exercise(
+        id = "u184_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的表演很完美。",
+        targetPinyin = "Jīntiān de biǎoyǎn hěn wánměi.",
+        targetTranslation = "Pertunjukan hari ini sangat sempurna.",
+        sentenceWithBlank = "____ 的 表演 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "完美。:wánměi.", "的:de", "表演:biǎoyǎn"),
+        correctAnswer = "今天,完美。",
+        audioToSpeak = "今天的表演很完美。"
+    ),
+    Exercise(
+        id = "u184_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里环境很优美。",
+        targetPinyin = "Zhè lǐ huánjìng hěn yōuměi.",
+        targetTranslation = "Lingkungan di sini sangat indah.",
+        sentenceWithBlank = "____ 里 环境 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "优美。:yōuměi.", "里:lǐ", "很:hěn"),
+        correctAnswer = "这,优美。",
+        audioToSpeak = "这里环境很优美。"
+    ),
+    Exercise(
         id = "u184_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

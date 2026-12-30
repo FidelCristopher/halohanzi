@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u74_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是什么牌子？",
+        targetPinyin = "Zhèshì shénme páizi?",
+        targetTranslation = "Ini merek apa?",
+        dialogueSpeakerText = "这个消息是假的。",
+        dialogueSpeakerPinyin = "Zhège xiāoxi shì jiǎde.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("牌子？:páizi?", "什么:shénme", "这是:Zhèshì"),
+        correctAnswer = "这是,什么,牌子？",
+        audioToSpeak = "这是什么牌子？"
+    ),
+    Exercise(
+        id = "u74_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个消息是假的。",
+        targetPinyin = "Zhège xiāoxi shì jiǎde.",
+        targetTranslation = "Berita ini palsu.",
+        dialogueSpeakerText = "这是什么牌子？",
+        dialogueSpeakerPinyin = "Zhèshì shénme páizi?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("假的。:jiǎde.", "是:shì", "这个:Zhège", "消息:xiāoxi"),
+        correctAnswer = "这个,消息,是,假的。",
+        audioToSpeak = "这个消息是假的。"
+    ),
+    Exercise(
+        id = "u74_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是什么牌子？",
+        targetPinyin = "Zhèshì shénme páizi?",
+        targetTranslation = "Ini merek apa?",
+        sentenceWithBlank = "____ 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "牌子？:páizi?", "什么:shénme", "假的。:jiǎde."),
+        correctAnswer = "这是,牌子？",
+        audioToSpeak = "这是什么牌子？"
+    ),
+    Exercise(
+        id = "u74_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个消息是假的。",
+        targetPinyin = "Zhège xiāoxi shì jiǎde.",
+        targetTranslation = "Berita ini palsu.",
+        sentenceWithBlank = "____ 消息 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "假的。:jiǎde.", "是:shì", "消息:xiāoxi"),
+        correctAnswer = "这个,假的。",
+        audioToSpeak = "这个消息是假的。"
+    ),
+    Exercise(
         id = "u74_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

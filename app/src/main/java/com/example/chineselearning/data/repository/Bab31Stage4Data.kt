@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u31_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们班女生很多",
+        targetPinyin = "Wǒmen bān nǚshēng hěn duō",
+        targetTranslation = "Di kelas kami siswi perempuannya banyak.",
+        dialogueSpeakerText = "男生们爱踢足球",
+        dialogueSpeakerPinyin = "Nánshēng men ài tī zúqiú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("班:bān", "多:duō", "女生:nǚshēng", "很:hěn", "我们:Wǒmen"),
+        correctAnswer = "我们,班,女生,很,多",
+        audioToSpeak = "我们班女生很多。"
+    ),
+    Exercise(
+        id = "u31_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "男生们爱踢足球",
+        targetPinyin = "Nánshēng men ài tī zúqiú",
+        targetTranslation = "Para siswa laki-laki suka main sepak bola.",
+        dialogueSpeakerText = "我们班女生很多",
+        dialogueSpeakerPinyin = "Wǒmen bān nǚshēng hěn duō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爱:ài", "们:men", "男生:Nánshēng", "踢:tī", "足球:zúqiú"),
+        correctAnswer = "男生,们,爱,踢,足球",
+        audioToSpeak = "男生们爱踢足球。"
+    ),
+    Exercise(
+        id = "u31_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们班女生很多",
+        targetPinyin = "Wǒmen bān nǚshēng hěn duō",
+        targetTranslation = "Di kelas kami siswi perempuannya banyak.",
+        sentenceWithBlank = "____ 班 女生 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "多:duō", "班:bān", "女生:nǚshēng"),
+        correctAnswer = "我们,多",
+        audioToSpeak = "我们班女生很多。"
+    ),
+    Exercise(
+        id = "u31_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "男生们爱踢足球",
+        targetPinyin = "Nánshēng men ài tī zúqiú",
+        targetTranslation = "Para siswa laki-laki suka main sepak bola.",
+        sentenceWithBlank = "____ 们 爱 踢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("男生:Nánshēng", "足球:zúqiú", "爱:ài", "们:men"),
+        correctAnswer = "男生,足球",
+        audioToSpeak = "男生们爱踢足球。"
+    ),
+    Exercise(
         id = "u31_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

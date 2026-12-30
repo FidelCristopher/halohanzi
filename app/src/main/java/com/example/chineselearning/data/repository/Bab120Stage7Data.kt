@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u120_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个小男孩很调皮。",
+        targetPinyin = "Zhège xiǎonánhái hěn tiáopí.",
+        targetTranslation = "Anak laki-laki kecil ini sangat nakal.",
+        dialogueSpeakerText = "球滚到桌子下面。",
+        dialogueSpeakerPinyin = "Qiú gǔn dào zhuōzi xiàmiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "很:hěn", "调皮。:tiáopí.", "小男孩:xiǎonánhái"),
+        correctAnswer = "这个,小男孩,很,调皮。",
+        audioToSpeak = "这个小男孩很调皮。"
+    ),
+    Exercise(
+        id = "u120_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "球滚到桌子下面。",
+        targetPinyin = "Qiú gǔn dào zhuōzi xiàmiàn.",
+        targetTranslation = "Bola berguling ke bawah meja.",
+        dialogueSpeakerText = "这个小男孩很调皮。",
+        dialogueSpeakerPinyin = "Zhège xiǎonánhái hěn tiáopí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("桌子:zhuōzi", "球:Qiú", "到:dào", "滚:gǔn", "下面。:xiàmiàn."),
+        correctAnswer = "球,滚,到,桌子,下面。",
+        audioToSpeak = "球滚到桌子下面。"
+    ),
+    Exercise(
+        id = "u120_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个小男孩很调皮。",
+        targetPinyin = "Zhège xiǎonánhái hěn tiáopí.",
+        targetTranslation = "Anak laki-laki kecil ini sangat nakal.",
+        sentenceWithBlank = "____ 小男孩 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "调皮。:tiáopí.", "很:hěn", "小男孩:xiǎonánhái"),
+        correctAnswer = "这个,调皮。",
+        audioToSpeak = "这个小男孩很调皮。"
+    ),
+    Exercise(
+        id = "u120_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "球滚到桌子下面。",
+        targetPinyin = "Qiú gǔn dào zhuōzi xiàmiàn.",
+        targetTranslation = "Bola berguling ke bawah meja.",
+        sentenceWithBlank = "____ 滚 到 桌子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("球:Qiú", "下面。:xiàmiàn.", "桌子:zhuōzi", "到:dào"),
+        correctAnswer = "球,下面。",
+        audioToSpeak = "球滚到桌子下面。"
+    ),
+    Exercise(
         id = "u120_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

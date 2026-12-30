@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u70_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "店里顾客很多。",
+        targetPinyin = "Diànlǐ gùkè hěn duō.",
+        targetTranslation = "Di toko ada banyak pelanggan.",
+        dialogueSpeakerText = "你是会员吗？",
+        dialogueSpeakerPinyin = "Nǐ shì huìyuán ma?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("店里:Diànlǐ", "很:hěn", "顾客:gùkè", "多。:duō."),
+        correctAnswer = "店里,顾客,很,多。",
+        audioToSpeak = "店里顾客很多。"
+    ),
+    Exercise(
+        id = "u70_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你是会员吗？",
+        targetPinyin = "Nǐ shì huìyuán ma?",
+        targetTranslation = "Apakah kamu anggota member?",
+        dialogueSpeakerText = "店里顾客很多。",
+        dialogueSpeakerPinyin = "Diànlǐ gùkè hěn duō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会员:huìyuán", "是:shì", "吗？:ma?", "你:Nǐ"),
+        correctAnswer = "你,是,会员,吗？",
+        audioToSpeak = "你是会员吗？"
+    ),
+    Exercise(
+        id = "u70_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "店里顾客很多。",
+        targetPinyin = "Diànlǐ gùkè hěn duō.",
+        targetTranslation = "Di toko ada banyak pelanggan.",
+        sentenceWithBlank = "____ 顾客 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("店里:Diànlǐ", "多。:duō.", "很:hěn", "顾客:gùkè"),
+        correctAnswer = "店里,多。",
+        audioToSpeak = "店里顾客很多。"
+    ),
+    Exercise(
+        id = "u70_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你是会员吗？",
+        targetPinyin = "Nǐ shì huìyuán ma?",
+        targetTranslation = "Apakah kamu anggota member?",
+        sentenceWithBlank = "____ 是 会员 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗？:ma?", "会员:huìyuán", "是:shì"),
+        correctAnswer = "你,吗？",
+        audioToSpeak = "你是会员吗？"
+    ),
+    Exercise(
         id = "u70_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

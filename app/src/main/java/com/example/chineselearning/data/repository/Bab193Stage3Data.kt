@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab193Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u193_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清晨的公园空气特别新鲜",
+        targetPinyin = "Qīngchén de gōngyuán kōngqì tèbié xīnxiān",
+        targetTranslation = "Udara taman di pagi hari sangat segar.",
+        dialogueSpeakerText = "生病期间饮食要尽量清淡",
+        dialogueSpeakerPinyin = "Shēngbìng qījiān yǐnshí yào jǐnliàng qīngdàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("清晨:Qīngchén", "空气:kōngqì", "新鲜:xīnxiān", "公园:gōngyuán", "的:de", "特别:tèbié"),
+        correctAnswer = "清晨,的,公园,空气,特别,新鲜",
+        audioToSpeak = "清晨的公园空气特别新鲜"
+    ),
+    Exercise(
+        id = "u193_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "生病期间饮食要尽量清淡",
+        targetPinyin = "Shēngbìng qījiān yǐnshí yào jǐnliàng qīngdàn",
+        targetTranslation = "Selama sakit pola makan sebaiknya seringan mungkin.",
+        dialogueSpeakerText = "清晨的公园空气特别新鲜",
+        dialogueSpeakerPinyin = "Qīngchén de gōngyuán kōngqì tèbié xīnxiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("期间:qījiān", "尽量:jǐnliàng", "要:yào", "饮食:yǐnshí", "生病:Shēngbìng", "清淡:qīngdàn"),
+        correctAnswer = "生病,期间,饮食,要,尽量,清淡",
+        audioToSpeak = "生病期间饮食要尽量清淡"
+    ),
+    Exercise(
+        id = "u193_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清晨的公园空气特别新鲜",
+        targetPinyin = "Qīngchén de gōngyuán kōngqì tèbié xīnxiān",
+        targetTranslation = "Udara taman di pagi hari sangat segar.",
+        sentenceWithBlank = "____ 的 公园 空气 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清晨:Qīngchén", "新鲜:xīnxiān", "空气:kōngqì", "公园:gōngyuán"),
+        correctAnswer = "清晨,新鲜",
+        audioToSpeak = "清晨的公园空气特别新鲜"
+    ),
+    Exercise(
+        id = "u193_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "生病期间饮食要尽量清淡",
+        targetPinyin = "Shēngbìng qījiān yǐnshí yào jǐnliàng qīngdàn",
+        targetTranslation = "Selama sakit pola makan sebaiknya seringan mungkin.",
+        sentenceWithBlank = "____ 期间 饮食 要 尽量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("生病:Shēngbìng", "清淡:qīngdàn", "期间:qījiān", "尽量:jǐnliàng"),
+        correctAnswer = "生病,清淡",
+        audioToSpeak = "生病期间饮食要尽量清淡"
+    ),
+    Exercise(
         id = "u193_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

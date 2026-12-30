@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u185_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢这个角色。",
+        targetPinyin = "Wǒ xǐhuan zhè gè juésè.",
+        targetTranslation = "Saya suka tokoh ini.",
+        dialogueSpeakerText = "大家一起参加劳动。",
+        dialogueSpeakerPinyin = "Dàjiā yìqǐ cānjiā láodòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:zhè", "喜欢:xǐhuan", "我:Wǒ", "个:gè", "角色。:juésè."),
+        correctAnswer = "我,喜欢,这,个,角色。",
+        audioToSpeak = "我喜欢这个角色。"
+    ),
+    Exercise(
+        id = "u185_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一起参加劳动。",
+        targetPinyin = "Dàjiā yìqǐ cānjiā láodòng.",
+        targetTranslation = "Semua orang bersama-sama ikut bekerja bakti.",
+        dialogueSpeakerText = "我喜欢这个角色。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan zhè gè juésè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大家:Dàjiā", "劳动。:láodòng.", "参加:cānjiā", "一起:yìqǐ"),
+        correctAnswer = "大家,一起,参加,劳动。",
+        audioToSpeak = "大家一起参加劳动。"
+    ),
+    Exercise(
+        id = "u185_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢这个角色。",
+        targetPinyin = "Wǒ xǐhuan zhè gè juésè.",
+        targetTranslation = "Saya suka tokoh ini.",
+        sentenceWithBlank = "____ 喜欢 这 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "角色。:juésè.", "这:zhè", "喜欢:xǐhuan"),
+        correctAnswer = "我,角色。",
+        audioToSpeak = "我喜欢这个角色。"
+    ),
+    Exercise(
+        id = "u185_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一起参加劳动。",
+        targetPinyin = "Dàjiā yìqǐ cānjiā láodòng.",
+        targetTranslation = "Semua orang bersama-sama ikut bekerja bakti.",
+        sentenceWithBlank = "____ 一起 参加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "劳动。:láodòng.", "参加:cānjiā", "一起:yìqǐ"),
+        correctAnswer = "大家,劳动。",
+        audioToSpeak = "大家一起参加劳动。"
+    ),
+    Exercise(
         id = "u185_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

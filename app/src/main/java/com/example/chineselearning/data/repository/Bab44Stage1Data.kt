@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u44_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面路口有家银行",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
+        targetTranslation = "Di persimpangan depan ada sebuah bank.",
+        dialogueSpeakerText = "这里可以刷信用卡吗",
+        dialogueSpeakerPinyin = "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("路口:lùkǒu", "家:jiā", "前面:Qiánmiàn", "银行:yínháng", "有:yǒu"),
+        correctAnswer = "前面,路口,有,家,银行",
+        audioToSpeak = "前面路口有家银行。"
+    ),
+    Exercise(
+        id = "u44_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里可以刷信用卡吗",
+        targetPinyin = "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma",
+        targetTranslation = "Apakah di sini bisa gesek kartu kredit?",
+        dialogueSpeakerText = "前面路口有家银行",
+        dialogueSpeakerPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "信用卡:xìnyòngkǎ", "吗:ma", "刷:shuā", "这里:Zhèlǐ"),
+        correctAnswer = "这里,可以,刷,信用卡,吗",
+        audioToSpeak = "这里可以刷信用卡吗。"
+    ),
+    Exercise(
+        id = "u44_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面路口有家银行",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
+        targetTranslation = "Di persimpangan depan ada sebuah bank.",
+        sentenceWithBlank = "____ 路口 有 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "银行:yínháng", "路口:lùkǒu", "家:jiā"),
+        correctAnswer = "前面,银行",
+        audioToSpeak = "前面路口有家银行。"
+    ),
+    Exercise(
+        id = "u44_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里可以刷信用卡吗",
+        targetPinyin = "Zhèlǐ kěyǐ shuā xìnyòngkǎ ma",
+        targetTranslation = "Apakah di sini bisa gesek kartu kredit?",
+        sentenceWithBlank = "____ 可以 刷 信用卡 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "吗:ma", "可以:kěyǐ", "信用卡:xìnyòngkǎ"),
+        correctAnswer = "这里,吗",
+        audioToSpeak = "这里可以刷信用卡吗。"
+    ),
+    Exercise(
         id = "u44_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

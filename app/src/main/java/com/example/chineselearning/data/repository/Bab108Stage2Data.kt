@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u108_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那个梦很可怕。",
+        targetPinyin = "Nà ge mèng hěn kěpà.",
+        targetTranslation = "Mimpi itu sangat menakutkan.",
+        dialogueSpeakerText = "真遗憾，我没去。",
+        dialogueSpeakerPinyin = "Zhēn yíhàn, wǒ méi qù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "梦:mèng", "那:Nà", "个:ge", "可怕。:kěpà."),
+        correctAnswer = "那,个,梦,很,可怕。",
+        audioToSpeak = "那个梦很可怕。"
+    ),
+    Exercise(
+        id = "u108_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真遗憾，我没去。",
+        targetPinyin = "Zhēn yíhàn, wǒ méi qù.",
+        targetTranslation = "Sungguh disayangkan, aku tidak pergi.",
+        dialogueSpeakerText = "那个梦很可怕。",
+        dialogueSpeakerPinyin = "Nà ge mèng hěn kěpà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("没:méi", "真:Zhēn", "我:wǒ", "去。:qù.", "遗憾，:yíhàn,"),
+        correctAnswer = "真,遗憾，,我,没,去。",
+        audioToSpeak = "真遗憾，我没去。"
+    ),
+    Exercise(
+        id = "u108_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那个梦很可怕。",
+        targetPinyin = "Nà ge mèng hěn kěpà.",
+        targetTranslation = "Mimpi itu sangat menakutkan.",
+        sentenceWithBlank = "____ 个 梦 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "可怕。:kěpà.", "很:hěn", "梦:mèng"),
+        correctAnswer = "那,可怕。",
+        audioToSpeak = "那个梦很可怕。"
+    ),
+    Exercise(
+        id = "u108_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真遗憾，我没去。",
+        targetPinyin = "Zhēn yíhàn, wǒ méi qù.",
+        targetTranslation = "Sungguh disayangkan, aku tidak pergi.",
+        sentenceWithBlank = "____ 遗憾， 我 没 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真:Zhēn", "去。:qù.", "没:méi", "我:wǒ"),
+        correctAnswer = "真,去。",
+        audioToSpeak = "真遗憾，我没去。"
+    ),
+    Exercise(
         id = "u108_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

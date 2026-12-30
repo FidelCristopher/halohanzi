@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u214_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他下棋技术高超我真服了他",
+        targetPinyin = "Tā xiàqí jìshù gāochāo wǒ zhēn fú le tā",
+        targetTranslation = "Keahlian caturnya luar biasa, saya sungguh salut padanya.",
+        dialogueSpeakerText = "在团队合作中要服从整体安排",
+        dialogueSpeakerPinyin = "Zài tuánduì hézuò zhōng yào fúcóng zhěngtǐ ānpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "高超:gāochāo", "我:wǒ", "技术:jìshù", "真:zhēn", "他:Tā", "下棋:xiàqí", "服:fú", "他:tā"),
+        correctAnswer = "他,下棋,技术,高超,我,真,服,了,他",
+        audioToSpeak = "他下棋技术高超我真服了他"
+    ),
+    Exercise(
+        id = "u214_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在团队合作中要服从整体安排",
+        targetPinyin = "Zài tuánduì hézuò zhōng yào fúcóng zhěngtǐ ānpái",
+        targetTranslation = "Dalam kerja tim harus mematuhi pengaturan bersama.",
+        dialogueSpeakerText = "他下棋技术高超我真服了他",
+        dialogueSpeakerPinyin = "Tā xiàqí jìshù gāochāo wǒ zhēn fú le tā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("整体:zhěngtǐ", "要:yào", "服从:fúcóng", "中:zhōng", "合作:hézuò", "在:Zài", "团队:tuánduì", "安排:ānpái"),
+        correctAnswer = "在,团队,合作,中,要,服从,整体,安排",
+        audioToSpeak = "在团队合作中要服从整体安排"
+    ),
+    Exercise(
+        id = "u214_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他下棋技术高超我真服了他",
+        targetPinyin = "Tā xiàqí jìshù gāochāo wǒ zhēn fú le tā",
+        targetTranslation = "Keahlian caturnya luar biasa, saya sungguh salut padanya.",
+        sentenceWithBlank = "____ 下棋 技术 高超 我 真 服 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "他:Tā", "了:le", "高超:gāochāo"),
+        correctAnswer = "他,他",
+        audioToSpeak = "他下棋技术高超我真服了他"
+    ),
+    Exercise(
+        id = "u214_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在团队合作中要服从整体安排",
+        targetPinyin = "Zài tuánduì hézuò zhōng yào fúcóng zhěngtǐ ānpái",
+        targetTranslation = "Dalam kerja tim harus mematuhi pengaturan bersama.",
+        sentenceWithBlank = "____ 团队 合作 中 要 服从 整体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "安排:ānpái", "整体:zhěngtǐ", "要:yào"),
+        correctAnswer = "在,安排",
+        audioToSpeak = "在团队合作中要服从整体安排"
+    ),
+    Exercise(
         id = "u214_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

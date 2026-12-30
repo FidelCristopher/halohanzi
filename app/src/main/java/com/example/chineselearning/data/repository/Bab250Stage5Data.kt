@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u250_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要保持信心我们一定能战胜困难",
+        targetPinyin = "Zhǐyào bǎochí xìnxīn wǒmen yídìng néng zhànshèng kùnnan",
+        targetTranslation = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan.",
+        dialogueSpeakerText = "人类历史上的战争带来了无数痛苦",
+        dialogueSpeakerPinyin = "Rénlèi lìshǐ shàngde zhànzhēng dàilái le wúshù tòngkǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("战胜:zhànshèng", "一定:yídìng", "信心:xìnxīn", "我们:wǒmen", "困难:kùnnan", "保持:bǎochí", "能:néng", "只要:Zhǐyào"),
+        correctAnswer = "只要,保持,信心,我们,一定,能,战胜,困难",
+        audioToSpeak = "只要保持信心我们一定能战胜困难。"
+    ),
+    Exercise(
+        id = "u250_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人类历史上的战争带来了无数痛苦",
+        targetPinyin = "Rénlèi lìshǐ shàngde zhànzhēng dàilái le wúshù tòngkǔ",
+        targetTranslation = "Peperangan dalam sejarah manusia membawa penderitaan tak terhingga.",
+        dialogueSpeakerText = "只要保持信心我们一定能战胜困难",
+        dialogueSpeakerPinyin = "Zhǐyào bǎochí xìnxīn wǒmen yídìng néng zhànshèng kùnnan",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("历史:lìshǐ", "无数:wúshù", "人类:Rénlèi", "痛苦:tòngkǔ", "战争:zhànzhēng", "上的:shàngde", "了:le", "带来:dàilái"),
+        correctAnswer = "人类,历史,上的,战争,带来,了,无数,痛苦",
+        audioToSpeak = "人类历史上的战争带来了无数痛苦。"
+    ),
+    Exercise(
+        id = "u250_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要保持信心我们一定能战胜困难",
+        targetPinyin = "Zhǐyào bǎochí xìnxīn wǒmen yídìng néng zhànshèng kùnnan",
+        targetTranslation = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan.",
+        sentenceWithBlank = "____ 保持 信心 我们 一定 能 战胜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "困难:kùnnan", "战胜:zhànshèng", "一定:yídìng"),
+        correctAnswer = "只要,困难",
+        audioToSpeak = "只要保持信心我们一定能战胜困难。"
+    ),
+    Exercise(
+        id = "u250_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人类历史上的战争带来了无数痛苦",
+        targetPinyin = "Rénlèi lìshǐ shàngde zhànzhēng dàilái le wúshù tòngkǔ",
+        targetTranslation = "Peperangan dalam sejarah manusia membawa penderitaan tak terhingga.",
+        sentenceWithBlank = "____ 历史 上的 战争 带来 了 无数 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人类:Rénlèi", "痛苦:tòngkǔ", "历史:lìshǐ", "无数:wúshù"),
+        correctAnswer = "人类,痛苦",
+        audioToSpeak = "人类历史上的战争带来了无数痛苦。"
+    ),
+    Exercise(
         id = "u250_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

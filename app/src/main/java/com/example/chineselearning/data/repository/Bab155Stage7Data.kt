@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u155_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "健康是无价之宝。",
+        targetPinyin = "Jiànkāng shì wújià zhī bǎo.",
+        targetTranslation = "Kesehatan adalah harta yang tak ternilai.",
+        dialogueSpeakerText = "窗户玻璃很干净。",
+        dialogueSpeakerPinyin = "Chuānghu bōli hěn gānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("之:zhī", "健康:Jiànkāng", "是:shì", "宝。:bǎo.", "无价:wújià"),
+        correctAnswer = "健康,是,无价,之,宝。",
+        audioToSpeak = "健康是无价之宝。"
+    ),
+    Exercise(
+        id = "u155_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "窗户玻璃很干净。",
+        targetPinyin = "Chuānghu bōli hěn gānjìng.",
+        targetTranslation = "Kaca jendelanya sangat bersih.",
+        dialogueSpeakerText = "健康是无价之宝。",
+        dialogueSpeakerPinyin = "Jiànkāng shì wújià zhī bǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("窗户:Chuānghu", "很:hěn", "干净。:gānjìng.", "玻璃:bōli"),
+        correctAnswer = "窗户,玻璃,很,干净。",
+        audioToSpeak = "窗户玻璃很干净。"
+    ),
+    Exercise(
+        id = "u155_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "健康是无价之宝。",
+        targetPinyin = "Jiànkāng shì wújià zhī bǎo.",
+        targetTranslation = "Kesehatan adalah harta yang tak ternilai.",
+        sentenceWithBlank = "____ 是 无价 之 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("健康:Jiànkāng", "宝。:bǎo.", "之:zhī", "是:shì"),
+        correctAnswer = "健康,宝。",
+        audioToSpeak = "健康是无价之宝。"
+    ),
+    Exercise(
+        id = "u155_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "窗户玻璃很干净。",
+        targetPinyin = "Chuānghu bōli hěn gānjìng.",
+        targetTranslation = "Kaca jendelanya sangat bersih.",
+        sentenceWithBlank = "____ 玻璃 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("窗户:Chuānghu", "干净。:gānjìng.", "很:hěn", "玻璃:bōli"),
+        correctAnswer = "窗户,干净。",
+        audioToSpeak = "窗户玻璃很干净。"
+    ),
+    Exercise(
         id = "u155_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

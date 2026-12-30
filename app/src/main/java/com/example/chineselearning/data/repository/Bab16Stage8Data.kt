@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u16_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我也想去看",
+        targetPinyin = "Wǒ yě xiǎng qù kàn",
+        targetTranslation = "Saya juga ingin pergi melihat.",
+        dialogueSpeakerText = "这个汉字怎么写",
+        dialogueSpeakerPinyin = "Zhège Hànzì zěnme xiě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("也:yě", "想:xiǎng", "去:qù", "看:kàn", "我:Wǒ"),
+        correctAnswer = "我,也,想,去,看",
+        audioToSpeak = "我也想去看。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个汉字怎么写",
+        targetPinyin = "Zhège Hànzì zěnme xiě",
+        targetTranslation = "Aksara Hanzi ini bagaimana cara menulisnya?",
+        dialogueSpeakerText = "我也想去看",
+        dialogueSpeakerPinyin = "Wǒ yě xiǎng qù kàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "怎么:zěnme", "汉字:Hànzì", "写:xiě"),
+        correctAnswer = "这个,汉字,怎么,写",
+        audioToSpeak = "这个汉字怎么写。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我也想去看",
+        targetPinyin = "Wǒ yě xiǎng qù kàn",
+        targetTranslation = "Saya juga ingin pergi melihat.",
+        sentenceWithBlank = "____ 也 想 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "看:kàn", "也:yě", "想:xiǎng"),
+        correctAnswer = "我,看",
+        audioToSpeak = "我也想去看。"
+    ),
+    Exercise(
+        id = "u16_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个汉字怎么写",
+        targetPinyin = "Zhège Hànzì zěnme xiě",
+        targetTranslation = "Aksara Hanzi ini bagaimana cara menulisnya?",
+        sentenceWithBlank = "____ 汉字 怎么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "写:xiě", "怎么:zěnme", "汉字:Hànzì"),
+        correctAnswer = "这个,写",
+        audioToSpeak = "这个汉字怎么写。"
+    ),
+    Exercise(
         id = "u16_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

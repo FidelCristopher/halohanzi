@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u262_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师打了一个生动的比方解释这个原理",
+        targetPinyin = "Lǎoshī dǎle yígè shēngdòngde bǐfang jiěshì zhège yuánlǐ",
+        targetTranslation = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini.",
+        dialogueSpeakerText = "这条滨海步道一直延伸到灯塔脚下",
+        dialogueSpeakerPinyin = "Zhètiáo bīnhǎi bùdào yìzhí yánshēn dào dēngtǎ jiǎoxià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("解释:jiěshì", "这个:zhège", "原理:yuánlǐ", "生动的:shēngdòngde", "打了:dǎle", "老师:Lǎoshī", "比方:bǐfang", "一个:yígè"),
+        correctAnswer = "老师,打了,一个,生动的,比方,解释,这个,原理",
+        audioToSpeak = "老师打了一个生动的比方解释这个原理。"
+    ),
+    Exercise(
+        id = "u262_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条滨海步道一直延伸到灯塔脚下",
+        targetPinyin = "Zhètiáo bīnhǎi bùdào yìzhí yánshēn dào dēngtǎ jiǎoxià",
+        targetTranslation = "Jalur pejalan kaki tepi pantai ini memanjang hingga kaki mercusuar.",
+        dialogueSpeakerText = "老师打了一个生动的比方解释这个原理",
+        dialogueSpeakerPinyin = "Lǎoshī dǎle yígè shēngdòngde bǐfang jiěshì zhège yuánlǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("步道:bùdào", "到:dào", "灯塔:dēngtǎ", "这条:Zhètiáo", "脚下:jiǎoxià", "一直:yìzhí", "延伸:yánshēn", "滨海:bīnhǎi"),
+        correctAnswer = "这条,滨海,步道,一直,延伸,到,灯塔,脚下",
+        audioToSpeak = "这条滨海步道一直延伸到灯塔脚下。"
+    ),
+    Exercise(
+        id = "u262_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师打了一个生动的比方解释这个原理",
+        targetPinyin = "Lǎoshī dǎle yígè shēngdòngde bǐfang jiěshì zhège yuánlǐ",
+        targetTranslation = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini.",
+        sentenceWithBlank = "____ 打了 一个 生动的 比方 解释 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "原理:yuánlǐ", "解释:jiěshì", "这个:zhège"),
+        correctAnswer = "老师,原理",
+        audioToSpeak = "老师打了一个生动的比方解释这个原理。"
+    ),
+    Exercise(
+        id = "u262_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条滨海步道一直延伸到灯塔脚下",
+        targetPinyin = "Zhètiáo bīnhǎi bùdào yìzhí yánshēn dào dēngtǎ jiǎoxià",
+        targetTranslation = "Jalur pejalan kaki tepi pantai ini memanjang hingga kaki mercusuar.",
+        sentenceWithBlank = "____ 滨海 步道 一直 延伸 到 灯塔 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "脚下:jiǎoxià", "步道:bùdào", "到:dào"),
+        correctAnswer = "这条,脚下",
+        audioToSpeak = "这条滨海步道一直延伸到灯塔脚下。"
+    ),
+    Exercise(
         id = "u262_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

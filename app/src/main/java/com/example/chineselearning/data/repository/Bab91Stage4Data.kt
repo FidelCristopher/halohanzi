@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab91Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u91_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个剧院很大。",
+        targetPinyin = "Zhè ge jùyuàn hěn dà.",
+        targetTranslation = "Gedung teater ini sangat besar.",
+        dialogueSpeakerText = "我问售票员买票。",
+        dialogueSpeakerPinyin = "Wǒ wèn shòupiàoyuán mǎi piào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大。:dà.", "很:hěn", "剧院:jùyuàn", "这:Zhè", "个:ge"),
+        correctAnswer = "这,个,剧院,很,大。",
+        audioToSpeak = "这个剧院很大。"
+    ),
+    Exercise(
+        id = "u91_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我问售票员买票。",
+        targetPinyin = "Wǒ wèn shòupiàoyuán mǎi piào.",
+        targetTranslation = "Saya membeli tiket dari penjual tiket.",
+        dialogueSpeakerText = "这个剧院很大。",
+        dialogueSpeakerPinyin = "Zhè ge jùyuàn hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("票。:piào.", "售票员:shòupiàoyuán", "我:Wǒ", "买:mǎi", "问:wèn"),
+        correctAnswer = "我,问,售票员,买,票。",
+        audioToSpeak = "我问售票员买票。"
+    ),
+    Exercise(
+        id = "u91_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个剧院很大。",
+        targetPinyin = "Zhè ge jùyuàn hěn dà.",
+        targetTranslation = "Gedung teater ini sangat besar.",
+        sentenceWithBlank = "____ 个 剧院 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "大。:dà.", "很:hěn", "剧院:jùyuàn"),
+        correctAnswer = "这,大。",
+        audioToSpeak = "这个剧院很大。"
+    ),
+    Exercise(
+        id = "u91_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我问售票员买票。",
+        targetPinyin = "Wǒ wèn shòupiàoyuán mǎi piào.",
+        targetTranslation = "Saya membeli tiket dari penjual tiket.",
+        sentenceWithBlank = "____ 问 售票员 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "票。:piào.", "售票员:shòupiàoyuán", "买:mǎi"),
+        correctAnswer = "我,票。",
+        audioToSpeak = "我问售票员买票。"
+    ),
+    Exercise(
         id = "u91_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

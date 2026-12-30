@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab208Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u208_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我嗓子发炎了说话有点疼",
+        targetPinyin = "Wǒ sǎngzi fāyán le shuōhuà yǒudiǎn téng",
+        targetTranslation = "Tenggorokan saya meradang sehingga agak sakit saat bicara.",
+        dialogueSpeakerText = "按时吃消炎药炎症很快就会消退",
+        dialogueSpeakerPinyin = "Ànshí chī xiāoyányào yánzhèng hěnkuài jiù huì xiāotuì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有点:yǒudiǎn", "说话:shuōhuà", "我:Wǒ", "嗓子:sǎngzi", "了:le", "发炎:fāyán", "疼:téng"),
+        correctAnswer = "我,嗓子,发炎,了,说话,有点,疼",
+        audioToSpeak = "我嗓子发炎了说话有点疼"
+    ),
+    Exercise(
+        id = "u208_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "按时吃消炎药炎症很快就会消退",
+        targetPinyin = "Ànshí chī xiāoyányào yánzhèng hěnkuài jiù huì xiāotuì",
+        targetTranslation = "Minum obat antiradang tepat waktu peradangan cepat mereda.",
+        dialogueSpeakerText = "我嗓子发炎了说话有点疼",
+        dialogueSpeakerPinyin = "Wǒ sǎngzi fāyán le shuōhuà yǒudiǎn téng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "会:huì", "消炎药:xiāoyányào", "很快:hěnkuài", "消退:xiāotuì", "按时:Ànshí", "炎症:yánzhèng", "就:jiù"),
+        correctAnswer = "按时,吃,消炎药,炎症,很快,就,会,消退",
+        audioToSpeak = "按时吃消炎药炎症很快就会消退"
+    ),
+    Exercise(
+        id = "u208_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我嗓子发炎了说话有点疼",
+        targetPinyin = "Wǒ sǎngzi fāyán le shuōhuà yǒudiǎn téng",
+        targetTranslation = "Tenggorokan saya meradang sehingga agak sakit saat bicara.",
+        sentenceWithBlank = "____ 嗓子 发炎 了 说话 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "疼:téng", "有点:yǒudiǎn", "说话:shuōhuà"),
+        correctAnswer = "我,疼",
+        audioToSpeak = "我嗓子发炎了说话有点疼"
+    ),
+    Exercise(
+        id = "u208_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "按时吃消炎药炎症很快就会消退",
+        targetPinyin = "Ànshí chī xiāoyányào yánzhèng hěnkuài jiù huì xiāotuì",
+        targetTranslation = "Minum obat antiradang tepat waktu peradangan cepat mereda.",
+        sentenceWithBlank = "____ 吃 消炎药 炎症 很快 就 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("按时:Ànshí", "消退:xiāotuì", "吃:chī", "会:huì"),
+        correctAnswer = "按时,消退",
+        audioToSpeak = "按时吃消炎药炎症很快就会消退"
+    ),
+    Exercise(
         id = "u208_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

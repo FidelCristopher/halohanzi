@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u46_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们约好去爬山",
+        targetPinyin = "Zhōumò wǒmen yuēhǎo qùpá shān",
+        targetTranslation = "Akhir pekan kami janjian pergi mendaki gunung.",
+        dialogueSpeakerText = "他投篮精准连续得分",
+        dialogueSpeakerPinyin = "Tā tóulán jīngzhǔn liánxù défēn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("山:shān", "约好:yuēhǎo", "我们:wǒmen", "去爬:qùpá", "周末:Zhōumò"),
+        correctAnswer = "周末,我们,约好,去爬,山",
+        audioToSpeak = "周末我们约好去爬山。"
+    ),
+    Exercise(
+        id = "u46_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他投篮精准连续得分",
+        targetPinyin = "Tā tóulán jīngzhǔn liánxù défēn",
+        targetTranslation = "Tembakan basketnya akurat dan berturut-turut mencetak poin.",
+        dialogueSpeakerText = "周末我们约好去爬山",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen yuēhǎo qùpá shān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("投篮:tóulán", "精准:jīngzhǔn", "得分:défēn", "他:Tā", "连续:liánxù"),
+        correctAnswer = "他,投篮,精准,连续,得分",
+        audioToSpeak = "他投篮精准连续得分。"
+    ),
+    Exercise(
+        id = "u46_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们约好去爬山",
+        targetPinyin = "Zhōumò wǒmen yuēhǎo qùpá shān",
+        targetTranslation = "Akhir pekan kami janjian pergi mendaki gunung.",
+        sentenceWithBlank = "____ 我们 约好 去爬 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "山:shān", "约好:yuēhǎo", "我们:wǒmen"),
+        correctAnswer = "周末,山",
+        audioToSpeak = "周末我们约好去爬山。"
+    ),
+    Exercise(
+        id = "u46_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他投篮精准连续得分",
+        targetPinyin = "Tā tóulán jīngzhǔn liánxù défēn",
+        targetTranslation = "Tembakan basketnya akurat dan berturut-turut mencetak poin.",
+        sentenceWithBlank = "____ 投篮 精准 连续 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "得分:défēn", "投篮:tóulán", "精准:jīngzhǔn"),
+        correctAnswer = "他,得分",
+        audioToSpeak = "他投篮精准连续得分。"
+    ),
+    Exercise(
         id = "u46_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u31_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐车要照顾老人",
+        targetPinyin = "Zuòchē yào zhàogù lǎorén",
+        targetTranslation = "Saat naik kendaraan harus mendahulukan lansia.",
+        dialogueSpeakerText = "大人孩子都喜欢",
+        dialogueSpeakerPinyin = "Dàren háizi dōu xǐhuan",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老人:lǎorén", "要:yào", "坐车:Zuòchē", "照顾:zhàogù"),
+        correctAnswer = "坐车,要,照顾,老人",
+        audioToSpeak = "坐车要照顾老人。"
+    ),
+    Exercise(
+        id = "u31_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大人孩子都喜欢",
+        targetPinyin = "Dàren háizi dōu xǐhuan",
+        targetTranslation = "Orang dewasa maupun anak-anak semua suka.",
+        dialogueSpeakerText = "坐车要照顾老人",
+        dialogueSpeakerPinyin = "Zuòchē yào zhàogù lǎorén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("孩子:háizi", "喜欢:xǐhuan", "都:dōu", "大人:Dàren"),
+        correctAnswer = "大人,孩子,都,喜欢",
+        audioToSpeak = "大人孩子都喜欢。"
+    ),
+    Exercise(
+        id = "u31_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐车要照顾老人",
+        targetPinyin = "Zuòchē yào zhàogù lǎorén",
+        targetTranslation = "Saat naik kendaraan harus mendahulukan lansia.",
+        sentenceWithBlank = "____ 要 照顾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐车:Zuòchē", "老人:lǎorén", "要:yào", "照顾:zhàogù"),
+        correctAnswer = "坐车,老人",
+        audioToSpeak = "坐车要照顾老人。"
+    ),
+    Exercise(
+        id = "u31_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大人孩子都喜欢",
+        targetPinyin = "Dàren háizi dōu xǐhuan",
+        targetTranslation = "Orang dewasa maupun anak-anak semua suka.",
+        sentenceWithBlank = "____ 孩子 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大人:Dàren", "喜欢:xǐhuan", "孩子:háizi", "都:dōu"),
+        correctAnswer = "大人,喜欢",
+        audioToSpeak = "大人孩子都喜欢。"
+    ),
+    Exercise(
         id = "u31_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

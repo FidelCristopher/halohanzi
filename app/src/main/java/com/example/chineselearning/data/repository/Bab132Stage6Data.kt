@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u132_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想向您请教。",
+        targetPinyin = "Wǒxiǎng xiàngnín qǐngjiào.",
+        targetTranslation = "Saya ingin meminta nasihat Anda.",
+        dialogueSpeakerText = "孩子喜欢看动画。",
+        dialogueSpeakerPinyin = "Háizi xǐhuan kàn dònghuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我想:Wǒxiǎng", "向您:xiàngnín", "请教。:qǐngjiào."),
+        correctAnswer = "我想,向您,请教。",
+        audioToSpeak = "我想向您请教。"
+    ),
+    Exercise(
+        id = "u132_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子喜欢看动画。",
+        targetPinyin = "Háizi xǐhuan kàn dònghuà.",
+        targetTranslation = "Anak-anak suka menonton kartun.",
+        dialogueSpeakerText = "我想向您请教。",
+        dialogueSpeakerPinyin = "Wǒxiǎng xiàngnín qǐngjiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("孩子:Háizi", "看:kàn", "喜欢:xǐhuan", "动画。:dònghuà."),
+        correctAnswer = "孩子,喜欢,看,动画。",
+        audioToSpeak = "孩子喜欢看动画。"
+    ),
+    Exercise(
+        id = "u132_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想向您请教。",
+        targetPinyin = "Wǒxiǎng xiàngnín qǐngjiào.",
+        targetTranslation = "Saya ingin meminta nasihat Anda.",
+        sentenceWithBlank = "____ 向您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我想:Wǒxiǎng", "请教。:qǐngjiào.", "向您:xiàngnín", "孩子:Háizi"),
+        correctAnswer = "我想,请教。",
+        audioToSpeak = "我想向您请教。"
+    ),
+    Exercise(
+        id = "u132_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子喜欢看动画。",
+        targetPinyin = "Háizi xǐhuan kàn dònghuà.",
+        targetTranslation = "Anak-anak suka menonton kartun.",
+        sentenceWithBlank = "____ 喜欢 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "动画。:dònghuà.", "看:kàn", "喜欢:xǐhuan"),
+        correctAnswer = "孩子,动画。",
+        audioToSpeak = "孩子喜欢看动画。"
+    ),
+    Exercise(
         id = "u132_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

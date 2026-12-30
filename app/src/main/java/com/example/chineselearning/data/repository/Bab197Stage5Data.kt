@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab197Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u197_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟这学期学习非常用功",
+        targetPinyin = "Dìdi zhè xuéqī xuéxí fēicháng yònggōng",
+        targetTranslation = "Adik semester ini belajar sangat giat.",
+        dialogueSpeakerText = "恭喜你被心仪的公司正式录用了",
+        dialogueSpeakerPinyin = "Gōngxǐ nǐ bèi xīnyí de gōngsī zhèngshì lùyòng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学期:xuéqī", "这:zhè", "非常:fēicháng", "弟弟:Dìdi", "用功:yònggōng", "学习:xuéxí"),
+        correctAnswer = "弟弟,这,学期,学习,非常,用功",
+        audioToSpeak = "弟弟这学期学习非常用功"
+    ),
+    Exercise(
+        id = "u197_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "恭喜你被心仪的公司正式录用了",
+        targetPinyin = "Gōngxǐ nǐ bèi xīnyí de gōngsī zhèngshì lùyòng le",
+        targetTranslation = "Selamat kamu resmi diterima di perusahaan impian.",
+        dialogueSpeakerText = "弟弟这学期学习非常用功",
+        dialogueSpeakerPinyin = "Dìdi zhè xuéqī xuéxí fēicháng yònggōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("恭喜:Gōngxǐ", "了:le", "被:bèi", "录用:lùyòng", "你:nǐ", "正式:zhèngshì", "的:de", "心仪:xīnyí", "公司:gōngsī"),
+        correctAnswer = "恭喜,你,被,心仪,的,公司,正式,录用,了",
+        audioToSpeak = "恭喜你被心仪的公司正式录用了"
+    ),
+    Exercise(
+        id = "u197_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟这学期学习非常用功",
+        targetPinyin = "Dìdi zhè xuéqī xuéxí fēicháng yònggōng",
+        targetTranslation = "Adik semester ini belajar sangat giat.",
+        sentenceWithBlank = "____ 这 学期 学习 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "用功:yònggōng", "学期:xuéqī", "这:zhè"),
+        correctAnswer = "弟弟,用功",
+        audioToSpeak = "弟弟这学期学习非常用功"
+    ),
+    Exercise(
+        id = "u197_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "恭喜你被心仪的公司正式录用了",
+        targetPinyin = "Gōngxǐ nǐ bèi xīnyí de gōngsī zhèngshì lùyòng le",
+        targetTranslation = "Selamat kamu resmi diterima di perusahaan impian.",
+        sentenceWithBlank = "____ 你 被 心仪 的 公司 正式 录用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("恭喜:Gōngxǐ", "了:le", "被:bèi", "录用:lùyòng"),
+        correctAnswer = "恭喜,了",
+        audioToSpeak = "恭喜你被心仪的公司正式录用了"
+    ),
+    Exercise(
         id = "u197_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

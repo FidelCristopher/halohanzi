@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u31_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们邻居非常友好",
+        targetPinyin = "Wǒmen línjū fēicháng yǒuhǎo",
+        targetTranslation = "Tetangga kami sangat ramah.",
+        dialogueSpeakerText = "周末咱们一起聚餐",
+        dialogueSpeakerPinyin = "Zhōumò zánmen yìqǐ jùcān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("邻居:línjū", "非常:fēicháng", "我们:Wǒmen", "友好:yǒuhǎo"),
+        correctAnswer = "我们,邻居,非常,友好",
+        audioToSpeak = "我们邻居非常友好。"
+    ),
+    Exercise(
+        id = "u31_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末咱们一起聚餐",
+        targetPinyin = "Zhōumò zánmen yìqǐ jùcān",
+        targetTranslation = "Akhir pekan kita makan bersama yuk.",
+        dialogueSpeakerText = "我们邻居非常友好",
+        dialogueSpeakerPinyin = "Wǒmen línjū fēicháng yǒuhǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("聚餐:jùcān", "咱们:zánmen", "周末:Zhōumò", "一起:yìqǐ"),
+        correctAnswer = "周末,咱们,一起,聚餐",
+        audioToSpeak = "周末咱们一起聚餐。"
+    ),
+    Exercise(
+        id = "u31_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们邻居非常友好",
+        targetPinyin = "Wǒmen línjū fēicháng yǒuhǎo",
+        targetTranslation = "Tetangga kami sangat ramah.",
+        sentenceWithBlank = "____ 邻居 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "友好:yǒuhǎo", "邻居:línjū", "非常:fēicháng"),
+        correctAnswer = "我们,友好",
+        audioToSpeak = "我们邻居非常友好。"
+    ),
+    Exercise(
+        id = "u31_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末咱们一起聚餐",
+        targetPinyin = "Zhōumò zánmen yìqǐ jùcān",
+        targetTranslation = "Akhir pekan kita makan bersama yuk.",
+        sentenceWithBlank = "____ 咱们 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "聚餐:jùcān", "咱们:zánmen", "一起:yìqǐ"),
+        correctAnswer = "周末,聚餐",
+        audioToSpeak = "周末咱们一起聚餐。"
+    ),
+    Exercise(
         id = "u31_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

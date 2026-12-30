@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u201_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "邻里之间团结互助让社区更温暖",
+        targetPinyin = "Línlǐ zhījiān tuánjié hùzhù ràng shèqū gèng wēnnuǎn",
+        targetTranslation = "Gotong royong antartetangga membuat komunitas lebih hangat.",
+        dialogueSpeakerText = "志愿者救助了一只受伤的流浪猫",
+        dialogueSpeakerPinyin = "Zhìyuànzhě jiùzhù le yì zhī shòushāng de liúlàngmāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("让:ràng", "之间:zhījiān", "互助:hùzhù", "温暖:wēnnuǎn", "更:gèng", "邻里:Línlǐ", "社区:shèqū", "团结:tuánjié"),
+        correctAnswer = "邻里,之间,团结,互助,让,社区,更,温暖",
+        audioToSpeak = "邻里之间团结互助让社区更温暖"
+    ),
+    Exercise(
+        id = "u201_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "志愿者救助了一只受伤的流浪猫",
+        targetPinyin = "Zhìyuànzhě jiùzhù le yì zhī shòushāng de liúlàngmāo",
+        targetTranslation = "Relawan menolong seekor kucing liar yang terluka.",
+        dialogueSpeakerText = "邻里之间团结互助让社区更温暖",
+        dialogueSpeakerPinyin = "Línlǐ zhījiān tuánjié hùzhù ràng shèqū gèng wēnnuǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("只:zhī", "受伤:shòushāng", "志愿者:Zhìyuànzhě", "救助:jiùzhù", "了:le", "流浪猫:liúlàngmāo", "的:de", "一:yì"),
+        correctAnswer = "志愿者,救助,了,一,只,受伤,的,流浪猫",
+        audioToSpeak = "志愿者救助了一只受伤的流浪猫"
+    ),
+    Exercise(
+        id = "u201_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "邻里之间团结互助让社区更温暖",
+        targetPinyin = "Línlǐ zhījiān tuánjié hùzhù ràng shèqū gèng wēnnuǎn",
+        targetTranslation = "Gotong royong antartetangga membuat komunitas lebih hangat.",
+        sentenceWithBlank = "____ 之间 团结 互助 让 社区 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("邻里:Línlǐ", "温暖:wēnnuǎn", "让:ràng", "之间:zhījiān"),
+        correctAnswer = "邻里,温暖",
+        audioToSpeak = "邻里之间团结互助让社区更温暖"
+    ),
+    Exercise(
+        id = "u201_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "志愿者救助了一只受伤的流浪猫",
+        targetPinyin = "Zhìyuànzhě jiùzhù le yì zhī shòushāng de liúlàngmāo",
+        targetTranslation = "Relawan menolong seekor kucing liar yang terluka.",
+        sentenceWithBlank = "____ 救助 了 一 只 受伤 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("志愿者:Zhìyuànzhě", "流浪猫:liúlàngmāo", "只:zhī", "受伤:shòushāng"),
+        correctAnswer = "志愿者,流浪猫",
+        audioToSpeak = "志愿者救助了一只受伤的流浪猫"
+    ),
+    Exercise(
         id = "u201_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

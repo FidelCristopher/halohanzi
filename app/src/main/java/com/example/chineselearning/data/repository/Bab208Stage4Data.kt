@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab208Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u208_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "千万不要吃来历不明的蘑菇以免中毒",
+        targetPinyin = "Qiānwàn búyào chī láilì bùmíng de mógu yǐmiǎn zhòngdú",
+        targetTranslation = "Jangan makan jamur yang tidak jelas asalnya agar tidak keracunan.",
+        dialogueSpeakerText = "社会应该给残疾人士更多关爱和便利",
+        dialogueSpeakerPinyin = "Shèhuì yīnggāi gěi cánjí rénshì gèng duō guān’ài hé biànlì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不明:bùmíng", "不要:búyào", "千万:Qiānwàn", "以免:yǐmiǎn", "蘑菇:mógu", "来历:láilì", "中毒:zhòngdú", "的:de", "吃:chī"),
+        correctAnswer = "千万,不要,吃,来历,不明,的,蘑菇,以免,中毒",
+        audioToSpeak = "千万不要吃来历不明的蘑菇以免中毒"
+    ),
+    Exercise(
+        id = "u208_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "社会应该给残疾人士更多关爱和便利",
+        targetPinyin = "Shèhuì yīnggāi gěi cánjí rénshì gèng duō guān’ài hé biànlì",
+        targetTranslation = "Masyarakat harus memberi perhatian dan kemudahan lebih bagi penyandang disabilitas.",
+        dialogueSpeakerText = "千万不要吃来历不明的蘑菇以免中毒",
+        dialogueSpeakerPinyin = "Qiānwàn búyào chī láilì bùmíng de mógu yǐmiǎn zhòngdú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("残疾:cánjí", "人士:rénshì", "多:duō", "更:gèng", "应该:yīnggāi", "关爱:guān’ài", "便利:biànlì", "和:hé", "社会:Shèhuì", "给:gěi"),
+        correctAnswer = "社会,应该,给,残疾,人士,更,多,关爱,和,便利",
+        audioToSpeak = "社会应该给残疾人士更多关爱和便利"
+    ),
+    Exercise(
+        id = "u208_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "千万不要吃来历不明的蘑菇以免中毒",
+        targetPinyin = "Qiānwàn búyào chī láilì bùmíng de mógu yǐmiǎn zhòngdú",
+        targetTranslation = "Jangan makan jamur yang tidak jelas asalnya agar tidak keracunan.",
+        sentenceWithBlank = "____ 不要 吃 来历 不明 的 蘑菇 以免 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("千万:Qiānwàn", "中毒:zhòngdú", "不明:bùmíng", "不要:búyào"),
+        correctAnswer = "千万,中毒",
+        audioToSpeak = "千万不要吃来历不明的蘑菇以免中毒"
+    ),
+    Exercise(
+        id = "u208_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "社会应该给残疾人士更多关爱和便利",
+        targetPinyin = "Shèhuì yīnggāi gěi cánjí rénshì gèng duō guān’ài hé biànlì",
+        targetTranslation = "Masyarakat harus memberi perhatian dan kemudahan lebih bagi penyandang disabilitas.",
+        sentenceWithBlank = "____ 应该 给 残疾 人士 更 多 关爱 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("社会:Shèhuì", "便利:biànlì", "残疾:cánjí", "人士:rénshì"),
+        correctAnswer = "社会,便利",
+        audioToSpeak = "社会应该给残疾人士更多关爱和便利"
+    ),
+    Exercise(
         id = "u208_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

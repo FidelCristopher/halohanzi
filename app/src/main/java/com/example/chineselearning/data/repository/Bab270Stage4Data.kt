@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u270_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗在绿油油的草坪上欢快地奔跑",
+        targetPinyin = "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo",
+        targetTranslation = "Anak anjing berlari riang di atas rumput yang hijau segar.",
+        dialogueSpeakerText = "往前走两百米向左拐就能看到书店",
+        dialogueSpeakerPinyin = "Wǎngqián zǒu liǎngbǎimǐ xiàngzuǒ guǎi jiùnéng kàndào shūdiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "绿油油:lǜyóuyóu", "的:de", "小狗:Xiǎogǒu", "奔跑:bēnpǎo", "欢快地:huānkuàide", "草坪:cǎopíng", "上:shàng"),
+        correctAnswer = "小狗,在,绿油油,的,草坪,上,欢快地,奔跑",
+        audioToSpeak = "小狗在绿油油的草坪上欢快地奔跑。"
+    ),
+    Exercise(
+        id = "u270_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "往前走两百米向左拐就能看到书店",
+        targetPinyin = "Wǎngqián zǒu liǎngbǎimǐ xiàngzuǒ guǎi jiùnéng kàndào shūdiàn",
+        targetTranslation = "Jalan lurus dua ratus meter lalu belok kiri, toko buku langsung terlihat.",
+        dialogueSpeakerText = "小狗在绿油油的草坪上欢快地奔跑",
+        dialogueSpeakerPinyin = "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("拐:guǎi", "向左:xiàngzuǒ", "两百米:liǎngbǎimǐ", "走:zǒu", "往前:Wǎngqián", "就能:jiùnéng", "看到:kàndào", "书店:shūdiàn"),
+        correctAnswer = "往前,走,两百米,向左,拐,就能,看到,书店",
+        audioToSpeak = "往前走两百米向左拐就能看到书店。"
+    ),
+    Exercise(
+        id = "u270_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗在绿油油的草坪上欢快地奔跑",
+        targetPinyin = "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo",
+        targetTranslation = "Anak anjing berlari riang di atas rumput yang hijau segar.",
+        sentenceWithBlank = "____ 在 绿油油 的 草坪 上 欢快地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "奔跑:bēnpǎo", "在:zài", "绿油油:lǜyóuyóu"),
+        correctAnswer = "小狗,奔跑",
+        audioToSpeak = "小狗在绿油油的草坪上欢快地奔跑。"
+    ),
+    Exercise(
+        id = "u270_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "往前走两百米向左拐就能看到书店",
+        targetPinyin = "Wǎngqián zǒu liǎngbǎimǐ xiàngzuǒ guǎi jiùnéng kàndào shūdiàn",
+        targetTranslation = "Jalan lurus dua ratus meter lalu belok kiri, toko buku langsung terlihat.",
+        sentenceWithBlank = "____ 走 两百米 向左 拐 就能 看到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("往前:Wǎngqián", "书店:shūdiàn", "拐:guǎi", "向左:xiàngzuǒ"),
+        correctAnswer = "往前,书店",
+        audioToSpeak = "往前走两百米向左拐就能看到书店。"
+    ),
+    Exercise(
         id = "u270_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

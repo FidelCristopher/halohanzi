@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u201_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家公司的员工福利待遇很好",
+        targetPinyin = "Zhè jiā gōngsī de yuángōng fúlì dàiyù hěn hǎo",
+        targetTranslation = "Tunjangan kesejahteraan karyawan perusahaan ini sangat baik.",
+        dialogueSpeakerText = "政府为购买新能源汽车提供补贴",
+        dialogueSpeakerPinyin = "Zhèngfǔ wèi gòumǎi xīnnéngyuán qìchē tígōng bǔtiē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("员工:yuángōng", "公司:gōngsī", "家:jiā", "的:de", "这:Zhè", "很:hěn", "待遇:dàiyù", "好:hǎo", "福利:fúlì"),
+        correctAnswer = "这,家,公司,的,员工,福利,待遇,很,好",
+        audioToSpeak = "这家公司的员工福利待遇很好"
+    ),
+    Exercise(
+        id = "u201_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "政府为购买新能源汽车提供补贴",
+        targetPinyin = "Zhèngfǔ wèi gòumǎi xīnnéngyuán qìchē tígōng bǔtiē",
+        targetTranslation = "Pemerintah memberi subsidi untuk pembelian mobil energi baru.",
+        dialogueSpeakerText = "这家公司的员工福利待遇很好",
+        dialogueSpeakerPinyin = "Zhè jiā gōngsī de yuángōng fúlì dàiyù hěn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提供:tígōng", "汽车:qìchē", "为:wèi", "补贴:bǔtiē", "新能源:xīnnéngyuán", "政府:Zhèngfǔ", "购买:gòumǎi"),
+        correctAnswer = "政府,为,购买,新能源,汽车,提供,补贴",
+        audioToSpeak = "政府为购买新能源汽车提供补贴"
+    ),
+    Exercise(
+        id = "u201_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家公司的员工福利待遇很好",
+        targetPinyin = "Zhè jiā gōngsī de yuángōng fúlì dàiyù hěn hǎo",
+        targetTranslation = "Tunjangan kesejahteraan karyawan perusahaan ini sangat baik.",
+        sentenceWithBlank = "____ 家 公司 的 员工 福利 待遇 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好:hǎo", "员工:yuángōng", "公司:gōngsī"),
+        correctAnswer = "这,好",
+        audioToSpeak = "这家公司的员工福利待遇很好"
+    ),
+    Exercise(
+        id = "u201_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "政府为购买新能源汽车提供补贴",
+        targetPinyin = "Zhèngfǔ wèi gòumǎi xīnnéngyuán qìchē tígōng bǔtiē",
+        targetTranslation = "Pemerintah memberi subsidi untuk pembelian mobil energi baru.",
+        sentenceWithBlank = "____ 为 购买 新能源 汽车 提供 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("政府:Zhèngfǔ", "补贴:bǔtiē", "提供:tígōng", "汽车:qìchē"),
+        correctAnswer = "政府,补贴",
+        audioToSpeak = "政府为购买新能源汽车提供补贴"
+    ),
+    Exercise(
         id = "u201_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

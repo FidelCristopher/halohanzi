@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u212_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我从心底里感谢你一直以来的陪伴",
+        targetPinyin = "Wǒ cóng xīndǐ lǐ gǎnxiè nǐ yìzhí yǐlái de péibàn",
+        targetTranslation = "Saya berterima kasih dari lubuk hati atas kebersamaanmu selama ini.",
+        dialogueSpeakerText = "在我心目中爸爸是最棒的榜样",
+        dialogueSpeakerPinyin = "Zài wǒ xīnmù zhōng bàba shì zuì bàng de bǎngyàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("以来:yǐlái", "从:cóng", "你:nǐ", "陪伴:péibàn", "里:lǐ", "我:Wǒ", "感谢:gǎnxiè", "的:de", "一直:yìzhí", "心底:xīndǐ"),
+        correctAnswer = "我,从,心底,里,感谢,你,一直,以来,的,陪伴",
+        audioToSpeak = "我从心底里感谢你一直以来的陪伴"
+    ),
+    Exercise(
+        id = "u212_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在我心目中爸爸是最棒的榜样",
+        targetPinyin = "Zài wǒ xīnmù zhōng bàba shì zuì bàng de bǎngyàng",
+        targetTranslation = "Di mata saya ayah adalah teladan terbaik.",
+        dialogueSpeakerText = "我从心底里感谢你一直以来的陪伴",
+        dialogueSpeakerPinyin = "Wǒ cóng xīndǐ lǐ gǎnxiè nǐ yìzhí yǐlái de péibàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("最:zuì", "榜样:bǎngyàng", "棒:bàng", "的:de", "心目:xīnmù", "爸爸:bàba", "在:Zài", "我:wǒ", "是:shì", "中:zhōng"),
+        correctAnswer = "在,我,心目,中,爸爸,是,最,棒,的,榜样",
+        audioToSpeak = "在我心目中爸爸是最棒的榜样"
+    ),
+    Exercise(
+        id = "u212_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我从心底里感谢你一直以来的陪伴",
+        targetPinyin = "Wǒ cóng xīndǐ lǐ gǎnxiè nǐ yìzhí yǐlái de péibàn",
+        targetTranslation = "Saya berterima kasih dari lubuk hati atas kebersamaanmu selama ini.",
+        sentenceWithBlank = "____ 从 心底 里 感谢 你 一直 以来 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "陪伴:péibàn", "以来:yǐlái", "从:cóng"),
+        correctAnswer = "我,陪伴",
+        audioToSpeak = "我从心底里感谢你一直以来的陪伴"
+    ),
+    Exercise(
+        id = "u212_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在我心目中爸爸是最棒的榜样",
+        targetPinyin = "Zài wǒ xīnmù zhōng bàba shì zuì bàng de bǎngyàng",
+        targetTranslation = "Di mata saya ayah adalah teladan terbaik.",
+        sentenceWithBlank = "____ 我 心目 中 爸爸 是 最 棒 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "榜样:bǎngyàng", "最:zuì", "棒:bàng"),
+        correctAnswer = "在,榜样",
+        audioToSpeak = "在我心目中爸爸是最棒的榜样"
+    ),
+    Exercise(
         id = "u212_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

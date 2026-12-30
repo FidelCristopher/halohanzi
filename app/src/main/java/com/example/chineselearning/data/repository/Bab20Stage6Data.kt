@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u20_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "书架上面放着词典",
+        targetPinyin = "Shūjià shàngmiàn fàngzhe cídiǎn",
+        targetTranslation = "Di atas rak buku ada kamus.",
+        dialogueSpeakerText = "桌子下面有双鞋",
+        dialogueSpeakerPinyin = "Zhuōzi xiàmiàn yǒu shuāng xié",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("词典:cídiǎn", "放着:fàngzhe", "上面:shàngmiàn", "书架:Shūjià"),
+        correctAnswer = "书架,上面,放着,词典",
+        audioToSpeak = "书架上面放着词典。"
+    ),
+    Exercise(
+        id = "u20_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子下面有双鞋",
+        targetPinyin = "Zhuōzi xiàmiàn yǒu shuāng xié",
+        targetTranslation = "Di bawah meja ada sepasang sepatu.",
+        dialogueSpeakerText = "书架上面放着词典",
+        dialogueSpeakerPinyin = "Shūjià shàngmiàn fàngzhe cídiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "桌子:Zhuōzi", "下面:xiàmiàn", "双:shuāng", "鞋:xié"),
+        correctAnswer = "桌子,下面,有,双,鞋",
+        audioToSpeak = "桌子下面有双鞋。"
+    ),
+    Exercise(
+        id = "u20_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "书架上面放着词典",
+        targetPinyin = "Shūjià shàngmiàn fàngzhe cídiǎn",
+        targetTranslation = "Di atas rak buku ada kamus.",
+        sentenceWithBlank = "____ 上面 放着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("书架:Shūjià", "词典:cídiǎn", "放着:fàngzhe", "上面:shàngmiàn"),
+        correctAnswer = "书架,词典",
+        audioToSpeak = "书架上面放着词典。"
+    ),
+    Exercise(
+        id = "u20_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子下面有双鞋",
+        targetPinyin = "Zhuōzi xiàmiàn yǒu shuāng xié",
+        targetTranslation = "Di bawah meja ada sepasang sepatu.",
+        sentenceWithBlank = "____ 下面 有 双 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "鞋:xié", "有:yǒu", "下面:xiàmiàn"),
+        correctAnswer = "桌子,鞋",
+        audioToSpeak = "桌子下面有双鞋。"
+    ),
+    Exercise(
         id = "u20_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

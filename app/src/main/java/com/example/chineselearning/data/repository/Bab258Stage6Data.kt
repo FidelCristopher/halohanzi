@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u258_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请稍等片刻经理马上就过来见您",
+        targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
+        targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+        dialogueSpeakerText = "北京故宫曾是明清两代皇帝的皇宫",
+        dialogueSpeakerPinyin = "Běijīng Gùgōng céngshì MíngQīng liǎngdài huángdì de huánggōng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("片刻:piànkè", "过来:guòlái", "经理:jīnglǐ", "见您:jiànnín", "就:jiù", "马上:mǎshàng", "请:Qǐng", "稍等:shāoděng"),
+        correctAnswer = "请,稍等,片刻,经理,马上,就,过来,见您",
+        audioToSpeak = "请稍等片刻经理马上就过来见您。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北京故宫曾是明清两代皇帝的皇宫",
+        targetPinyin = "Běijīng Gùgōng céngshì MíngQīng liǎngdài huángdì de huánggōng",
+        targetTranslation = "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
+        dialogueSpeakerText = "请稍等片刻经理马上就过来见您",
+        dialogueSpeakerPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("皇宫:huánggōng", "明清:MíngQīng", "两代:liǎngdài", "皇帝:huángdì", "曾是:céngshì", "故宫:Gùgōng", "北京:Běijīng", "的:de"),
+        correctAnswer = "北京,故宫,曾是,明清,两代,皇帝,的,皇宫",
+        audioToSpeak = "北京故宫曾是明清两代皇帝的皇宫。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请稍等片刻经理马上就过来见您",
+        targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
+        targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
+        sentenceWithBlank = "____ 稍等 片刻 经理 马上 就 过来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "见您:jiànnín", "片刻:piànkè", "过来:guòlái"),
+        correctAnswer = "请,见您",
+        audioToSpeak = "请稍等片刻经理马上就过来见您。"
+    ),
+    Exercise(
+        id = "u258_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北京故宫曾是明清两代皇帝的皇宫",
+        targetPinyin = "Běijīng Gùgōng céngshì MíngQīng liǎngdài huángdì de huánggōng",
+        targetTranslation = "Kota Terlarang Beijing dulunya adalah istana kaisar Dinasti Ming dan Qing.",
+        sentenceWithBlank = "____ 故宫 曾是 明清 两代 皇帝 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北京:Běijīng", "皇宫:huánggōng", "明清:MíngQīng", "两代:liǎngdài"),
+        correctAnswer = "北京,皇宫",
+        audioToSpeak = "北京故宫曾是明清两代皇帝的皇宫。"
+    ),
+    Exercise(
         id = "u258_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

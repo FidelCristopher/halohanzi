@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u106_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天喂小狗。",
+        targetPinyin = "Wǒ měitiān wèi xiǎogǒu.",
+        targetTranslation = "Aku memberi makan anak anjing setiap hari.",
+        dialogueSpeakerText = "我们采取新办法。",
+        dialogueSpeakerPinyin = "Wǒmen cǎiqǔ xīn bànfǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喂:wèi", "每天:měitiān", "我:Wǒ", "小狗。:xiǎogǒu."),
+        correctAnswer = "我,每天,喂,小狗。",
+        audioToSpeak = "我每天喂小狗。"
+    ),
+    Exercise(
+        id = "u106_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们采取新办法。",
+        targetPinyin = "Wǒmen cǎiqǔ xīn bànfǎ.",
+        targetTranslation = "Kami menerapkan cara baru.",
+        dialogueSpeakerText = "我每天喂小狗。",
+        dialogueSpeakerPinyin = "Wǒ měitiān wèi xiǎogǒu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "办法。:bànfǎ.", "采取:cǎiqǔ", "我们:Wǒmen"),
+        correctAnswer = "我们,采取,新,办法。",
+        audioToSpeak = "我们采取新办法。"
+    ),
+    Exercise(
+        id = "u106_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天喂小狗。",
+        targetPinyin = "Wǒ měitiān wèi xiǎogǒu.",
+        targetTranslation = "Aku memberi makan anak anjing setiap hari.",
+        sentenceWithBlank = "____ 每天 喂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "小狗。:xiǎogǒu.", "喂:wèi", "每天:měitiān"),
+        correctAnswer = "我,小狗。",
+        audioToSpeak = "我每天喂小狗。"
+    ),
+    Exercise(
+        id = "u106_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们采取新办法。",
+        targetPinyin = "Wǒmen cǎiqǔ xīn bànfǎ.",
+        targetTranslation = "Kami menerapkan cara baru.",
+        sentenceWithBlank = "____ 采取 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "办法。:bànfǎ.", "新:xīn", "采取:cǎiqǔ"),
+        correctAnswer = "我们,办法。",
+        audioToSpeak = "我们采取新办法。"
+    ),
+    Exercise(
         id = "u106_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

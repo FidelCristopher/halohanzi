@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u43_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷早上爱看报纸",
+        targetPinyin = "Yéye zǎoshang ài kàn bàozhǐ",
+        targetTranslation = "Kakek pagi hari suka membaca koran.",
+        dialogueSpeakerText = "今天的新闻你看了吗",
+        dialogueSpeakerPinyin = "Jīntiān de xīnwén nǐkàn lema",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("报纸:bàozhǐ", "爷爷:Yéye", "早上:zǎoshang", "看:kàn", "爱:ài"),
+        correctAnswer = "爷爷,早上,爱,看,报纸",
+        audioToSpeak = "爷爷早上爱看报纸。"
+    ),
+    Exercise(
+        id = "u43_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的新闻你看了吗",
+        targetPinyin = "Jīntiān de xīnwén nǐkàn lema",
+        targetTranslation = "Apakah kamu sudah lihat berita hari ini?",
+        dialogueSpeakerText = "爷爷早上爱看报纸",
+        dialogueSpeakerPinyin = "Yéye zǎoshang ài kàn bàozhǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你看:nǐkàn", "新闻:xīnwén", "今天:Jīntiān", "了吗:lema", "的:de"),
+        correctAnswer = "今天,的,新闻,你看,了吗",
+        audioToSpeak = "今天的新闻你看了吗。"
+    ),
+    Exercise(
+        id = "u43_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷早上爱看报纸",
+        targetPinyin = "Yéye zǎoshang ài kàn bàozhǐ",
+        targetTranslation = "Kakek pagi hari suka membaca koran.",
+        sentenceWithBlank = "____ 早上 爱 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "报纸:bàozhǐ", "早上:zǎoshang", "看:kàn"),
+        correctAnswer = "爷爷,报纸",
+        audioToSpeak = "爷爷早上爱看报纸。"
+    ),
+    Exercise(
+        id = "u43_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的新闻你看了吗",
+        targetPinyin = "Jīntiān de xīnwén nǐkàn lema",
+        targetTranslation = "Apakah kamu sudah lihat berita hari ini?",
+        sentenceWithBlank = "____ 的 新闻 你看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了吗:lema", "你看:nǐkàn", "新闻:xīnwén"),
+        correctAnswer = "今天,了吗",
+        audioToSpeak = "今天的新闻你看了吗。"
+    ),
+    Exercise(
         id = "u43_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

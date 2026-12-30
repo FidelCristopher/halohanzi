@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u270_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹灵巧地用彩纸折了一只千纸鹤",
+        targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
+        targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+        dialogueSpeakerText = "早上闹钟一响我立刻睁开眼睛起床",
+        dialogueSpeakerPinyin = "Zǎoshang nàozhōng yìxiǎng wǒ lìkè zhēngkāi yǎnjing qǐchuáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一只:yìzhī", "彩纸:cǎizhǐ", "千纸鹤:qiānzhǐhè", "灵巧地:língqiǎode", "了:le", "折:zhé", "妹妹:Mèimei", "用:yòng"),
+        correctAnswer = "妹妹,灵巧地,用,彩纸,折,了,一只,千纸鹤",
+        audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上闹钟一响我立刻睁开眼睛起床",
+        targetPinyin = "Zǎoshang nàozhōng yìxiǎng wǒ lìkè zhēngkāi yǎnjing qǐchuáng",
+        targetTranslation = "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
+        dialogueSpeakerText = "妹妹灵巧地用彩纸折了一只千纸鹤",
+        dialogueSpeakerPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("眼睛:yǎnjing", "起床:qǐchuáng", "早上:Zǎoshang", "一响:yìxiǎng", "闹钟:nàozhōng", "睁开:zhēngkāi", "我:wǒ", "立刻:lìkè"),
+        correctAnswer = "早上,闹钟,一响,我,立刻,睁开,眼睛,起床",
+        audioToSpeak = "早上闹钟一响我立刻睁开眼睛起床。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹灵巧地用彩纸折了一只千纸鹤",
+        targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
+        targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
+        sentenceWithBlank = "____ 灵巧地 用 彩纸 折 了 一只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "千纸鹤:qiānzhǐhè", "一只:yìzhī", "彩纸:cǎizhǐ"),
+        correctAnswer = "妹妹,千纸鹤",
+        audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
+    ),
+    Exercise(
+        id = "u270_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上闹钟一响我立刻睁开眼睛起床",
+        targetPinyin = "Zǎoshang nàozhōng yìxiǎng wǒ lìkè zhēngkāi yǎnjing qǐchuáng",
+        targetTranslation = "Begitu alarm pagi berbunyi, saya langsung membuka mata dan bangun.",
+        sentenceWithBlank = "____ 闹钟 一响 我 立刻 睁开 眼睛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "起床:qǐchuáng", "眼睛:yǎnjing", "一响:yìxiǎng"),
+        correctAnswer = "早上,起床",
+        audioToSpeak = "早上闹钟一响我立刻睁开眼睛起床。"
+    ),
+    Exercise(
         id = "u270_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

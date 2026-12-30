@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u185_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道菜很有特色。",
+        targetPinyin = "Zhè dào cài hěnyǒu tèsè.",
+        targetTranslation = "Masakan ini sangat berciri khas.",
+        dialogueSpeakerText = "他家非常富。",
+        dialogueSpeakerPinyin = "Tā jiā fēicháng fù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("道:dào", "菜:cài", "特色。:tèsè.", "这:Zhè", "很有:hěnyǒu"),
+        correctAnswer = "这,道,菜,很有,特色。",
+        audioToSpeak = "这道菜很有特色。"
+    ),
+    Exercise(
+        id = "u185_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他家非常富。",
+        targetPinyin = "Tā jiā fēicháng fù.",
+        targetTranslation = "Keluarganya sangat kaya.",
+        dialogueSpeakerText = "这道菜很有特色。",
+        dialogueSpeakerPinyin = "Zhè dào cài hěnyǒu tèsè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("家:jiā", "富。:fù.", "非常:fēicháng", "他:Tā"),
+        correctAnswer = "他,家,非常,富。",
+        audioToSpeak = "他家非常富。"
+    ),
+    Exercise(
+        id = "u185_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道菜很有特色。",
+        targetPinyin = "Zhè dào cài hěnyǒu tèsè.",
+        targetTranslation = "Masakan ini sangat berciri khas.",
+        sentenceWithBlank = "____ 道 菜 很有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "特色。:tèsè.", "道:dào", "菜:cài"),
+        correctAnswer = "这,特色。",
+        audioToSpeak = "这道菜很有特色。"
+    ),
+    Exercise(
+        id = "u185_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他家非常富。",
+        targetPinyin = "Tā jiā fēicháng fù.",
+        targetTranslation = "Keluarganya sangat kaya.",
+        sentenceWithBlank = "____ 家 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "富。:fù.", "家:jiā", "非常:fēicháng"),
+        correctAnswer = "他,富。",
+        audioToSpeak = "他家非常富。"
+    ),
+    Exercise(
         id = "u185_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

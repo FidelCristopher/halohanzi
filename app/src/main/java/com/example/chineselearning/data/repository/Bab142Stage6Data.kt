@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u142_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们晚上返回学校。",
+        targetPinyin = "Wǒmen wǎnshang fǎnhuí xuéxiào.",
+        targetTranslation = "Kami kembali ke sekolah malam hari.",
+        dialogueSpeakerText = "大家回到各自座位。",
+        dialogueSpeakerPinyin = "Dàjiā huídào gèzì zuòwèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("返回:fǎnhuí", "学校。:xuéxiào.", "晚上:wǎnshang", "我们:Wǒmen"),
+        correctAnswer = "我们,晚上,返回,学校。",
+        audioToSpeak = "我们晚上返回学校。"
+    ),
+    Exercise(
+        id = "u142_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家回到各自座位。",
+        targetPinyin = "Dàjiā huídào gèzì zuòwèi.",
+        targetTranslation = "Semua orang kembali ke tempat duduk masing-masing.",
+        dialogueSpeakerText = "我们晚上返回学校。",
+        dialogueSpeakerPinyin = "Wǒmen wǎnshang fǎnhuí xuéxiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大家:Dàjiā", "各自:gèzì", "回到:huídào", "座位。:zuòwèi."),
+        correctAnswer = "大家,回到,各自,座位。",
+        audioToSpeak = "大家回到各自座位。"
+    ),
+    Exercise(
+        id = "u142_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们晚上返回学校。",
+        targetPinyin = "Wǒmen wǎnshang fǎnhuí xuéxiào.",
+        targetTranslation = "Kami kembali ke sekolah malam hari.",
+        sentenceWithBlank = "____ 晚上 返回 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "学校。:xuéxiào.", "返回:fǎnhuí", "晚上:wǎnshang"),
+        correctAnswer = "我们,学校。",
+        audioToSpeak = "我们晚上返回学校。"
+    ),
+    Exercise(
+        id = "u142_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家回到各自座位。",
+        targetPinyin = "Dàjiā huídào gèzì zuòwèi.",
+        targetTranslation = "Semua orang kembali ke tempat duduk masing-masing.",
+        sentenceWithBlank = "____ 回到 各自 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "座位。:zuòwèi.", "各自:gèzì", "回到:huídào"),
+        correctAnswer = "大家,座位。",
+        audioToSpeak = "大家回到各自座位。"
+    ),
+    Exercise(
         id = "u142_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

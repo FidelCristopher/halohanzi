@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u19_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天适合喝红茶",
+        targetPinyin = "Dōngtiān shìhé hē hóngchá",
+        targetTranslation = "Musim dingin cocok minum teh hitam.",
+        dialogueSpeakerText = "绿茶味道很清香",
+        dialogueSpeakerPinyin = "Lǜchá wèidào hěn qīngxiāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冬天:Dōngtiān", "适合:shìhé", "喝:hē", "红茶:hóngchá"),
+        correctAnswer = "冬天,适合,喝,红茶",
+        audioToSpeak = "冬天适合喝红茶。"
+    ),
+    Exercise(
+        id = "u19_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "绿茶味道很清香",
+        targetPinyin = "Lǜchá wèidào hěn qīngxiāng",
+        targetTranslation = "Aroma teh hijau sangat segar.",
+        dialogueSpeakerText = "冬天适合喝红茶",
+        dialogueSpeakerPinyin = "Dōngtiān shìhé hē hóngchá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("味道:wèidào", "清香:qīngxiāng", "很:hěn", "绿茶:Lǜchá"),
+        correctAnswer = "绿茶,味道,很,清香",
+        audioToSpeak = "绿茶味道很清香。"
+    ),
+    Exercise(
+        id = "u19_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天适合喝红茶",
+        targetPinyin = "Dōngtiān shìhé hē hóngchá",
+        targetTranslation = "Musim dingin cocok minum teh hitam.",
+        sentenceWithBlank = "____ 适合 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "红茶:hóngchá", "适合:shìhé", "喝:hē"),
+        correctAnswer = "冬天,红茶",
+        audioToSpeak = "冬天适合喝红茶。"
+    ),
+    Exercise(
+        id = "u19_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "绿茶味道很清香",
+        targetPinyin = "Lǜchá wèidào hěn qīngxiāng",
+        targetTranslation = "Aroma teh hijau sangat segar.",
+        sentenceWithBlank = "____ 味道 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("绿茶:Lǜchá", "清香:qīngxiāng", "味道:wèidào", "很:hěn"),
+        correctAnswer = "绿茶,清香",
+        audioToSpeak = "绿茶味道很清香。"
+    ),
+    Exercise(
         id = "u19_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u244_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坚持锻炼可以促进全身血液循环",
+        targetPinyin = "Jiānchí duànliàn kěyǐ cùjìn quánshēn xuèyè xúnhuán",
+        targetTranslation = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh.",
+        dialogueSpeakerText = "花瓶里插着一枝新鲜的红玫瑰",
+        dialogueSpeakerPinyin = "Huāpíng lǐ chāzhe yì zhī xīnxiānde hóngméiguī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("促进:cùjìn", "可以:kěyǐ", "坚持:Jiānchí", "锻炼:duànliàn", "循环:xúnhuán", "血液:xuèyè", "全身:quánshēn"),
+        correctAnswer = "坚持,锻炼,可以,促进,全身,血液,循环",
+        audioToSpeak = "坚持锻炼可以促进全身血液循环。"
+    ),
+    Exercise(
+        id = "u244_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "花瓶里插着一枝新鲜的红玫瑰",
+        targetPinyin = "Huāpíng lǐ chāzhe yì zhī xīnxiānde hóngméiguī",
+        targetTranslation = "Di dalam vas bunga tertancap setangkai mawar merah segar.",
+        dialogueSpeakerText = "坚持锻炼可以促进全身血液循环",
+        dialogueSpeakerPinyin = "Jiānchí duànliàn kěyǐ cùjìn quánshēn xuèyè xúnhuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:yì", "花瓶:Huāpíng", "里:lǐ", "插着:chāzhe", "红玫瑰:hóngméiguī", "枝:zhī", "新鲜的:xīnxiānde"),
+        correctAnswer = "花瓶,里,插着,一,枝,新鲜的,红玫瑰",
+        audioToSpeak = "花瓶里插着一枝新鲜的红玫瑰。"
+    ),
+    Exercise(
+        id = "u244_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坚持锻炼可以促进全身血液循环",
+        targetPinyin = "Jiānchí duànliàn kěyǐ cùjìn quánshēn xuèyè xúnhuán",
+        targetTranslation = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh.",
+        sentenceWithBlank = "____ 锻炼 可以 促进 全身 血液 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坚持:Jiānchí", "循环:xúnhuán", "促进:cùjìn", "可以:kěyǐ"),
+        correctAnswer = "坚持,循环",
+        audioToSpeak = "坚持锻炼可以促进全身血液循环。"
+    ),
+    Exercise(
+        id = "u244_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "花瓶里插着一枝新鲜的红玫瑰",
+        targetPinyin = "Huāpíng lǐ chāzhe yì zhī xīnxiānde hóngméiguī",
+        targetTranslation = "Di dalam vas bunga tertancap setangkai mawar merah segar.",
+        sentenceWithBlank = "____ 里 插着 一 枝 新鲜的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("花瓶:Huāpíng", "红玫瑰:hóngméiguī", "一:yì", "里:lǐ"),
+        correctAnswer = "花瓶,红玫瑰",
+        audioToSpeak = "花瓶里插着一枝新鲜的红玫瑰。"
+    ),
+    Exercise(
         id = "u244_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

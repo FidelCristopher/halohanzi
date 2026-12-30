@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u149_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你说得有道理。",
+        targetPinyin = "Nǐ shuō de yǒu dàolǐ.",
+        targetTranslation = "Ucapanmu masuk akal.",
+        dialogueSpeakerText = "这个概念很简单。",
+        dialogueSpeakerPinyin = "Zhège gàiniàn hěn jiǎndān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("道理。:dàolǐ.", "得:de", "说:shuō", "你:Nǐ", "有:yǒu"),
+        correctAnswer = "你,说,得,有,道理。",
+        audioToSpeak = "你说得有道理。"
+    ),
+    Exercise(
+        id = "u149_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个概念很简单。",
+        targetPinyin = "Zhège gàiniàn hěn jiǎndān.",
+        targetTranslation = "Konsep ini sangat sederhana.",
+        dialogueSpeakerText = "你说得有道理。",
+        dialogueSpeakerPinyin = "Nǐ shuō de yǒu dàolǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("概念:gàiniàn", "简单。:jiǎndān.", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,概念,很,简单。",
+        audioToSpeak = "这个概念很简单。"
+    ),
+    Exercise(
+        id = "u149_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你说得有道理。",
+        targetPinyin = "Nǐ shuō de yǒu dàolǐ.",
+        targetTranslation = "Ucapanmu masuk akal.",
+        sentenceWithBlank = "____ 说 得 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "道理。:dàolǐ.", "得:de", "说:shuō"),
+        correctAnswer = "你,道理。",
+        audioToSpeak = "你说得有道理。"
+    ),
+    Exercise(
+        id = "u149_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个概念很简单。",
+        targetPinyin = "Zhège gàiniàn hěn jiǎndān.",
+        targetTranslation = "Konsep ini sangat sederhana.",
+        sentenceWithBlank = "____ 概念 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "简单。:jiǎndān.", "概念:gàiniàn", "很:hěn"),
+        correctAnswer = "这个,简单。",
+        audioToSpeak = "这个概念很简单。"
+    ),
+    Exercise(
         id = "u149_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

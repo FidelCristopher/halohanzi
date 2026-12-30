@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u73_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "永远不要放弃！",
+        targetPinyin = "Yǒngyuǎn bùyào fàngqì!",
+        targetTranslation = "Jangan pernah menyerah!",
+        dialogueSpeakerText = "最终我们成功了。",
+        dialogueSpeakerPinyin = "Zuìzhōng wǒmen chénggōng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("永远:Yǒngyuǎn", "放弃！:fàngqì!", "不要:bùyào"),
+        correctAnswer = "永远,不要,放弃！",
+        audioToSpeak = "永远不要放弃！"
+    ),
+    Exercise(
+        id = "u73_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最终我们成功了。",
+        targetPinyin = "Zuìzhōng wǒmen chénggōng le.",
+        targetTranslation = "Akhirnya kita berhasil.",
+        dialogueSpeakerText = "永远不要放弃！",
+        dialogueSpeakerPinyin = "Yǒngyuǎn bùyào fàngqì!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "成功:chénggōng", "了。:le.", "最终:Zuìzhōng"),
+        correctAnswer = "最终,我们,成功,了。",
+        audioToSpeak = "最终我们成功了。"
+    ),
+    Exercise(
+        id = "u73_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "永远不要放弃！",
+        targetPinyin = "Yǒngyuǎn bùyào fàngqì!",
+        targetTranslation = "Jangan pernah menyerah!",
+        sentenceWithBlank = "____ 不要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("永远:Yǒngyuǎn", "放弃！:fàngqì!", "不要:bùyào", "我们:wǒmen"),
+        correctAnswer = "永远,放弃！",
+        audioToSpeak = "永远不要放弃！"
+    ),
+    Exercise(
+        id = "u73_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最终我们成功了。",
+        targetPinyin = "Zuìzhōng wǒmen chénggōng le.",
+        targetTranslation = "Akhirnya kita berhasil.",
+        sentenceWithBlank = "____ 我们 成功 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最终:Zuìzhōng", "了。:le.", "我们:wǒmen", "成功:chénggōng"),
+        correctAnswer = "最终,了。",
+        audioToSpeak = "最终我们成功了。"
+    ),
+    Exercise(
         id = "u73_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u115_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢这种风格。",
+        targetPinyin = "Wǒ xǐhuan zhèzhǒng fēnggé.",
+        targetTranslation = "Aku suka gaya seperti ini.",
+        dialogueSpeakerText = "这件衣服样式新。",
+        dialogueSpeakerPinyin = "Zhè jiàn yīfu yàngshì xīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "风格。:fēnggé.", "喜欢:xǐhuan", "这种:zhèzhǒng"),
+        correctAnswer = "我,喜欢,这种,风格。",
+        audioToSpeak = "我喜欢这种风格。"
+    ),
+    Exercise(
+        id = "u115_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件衣服样式新。",
+        targetPinyin = "Zhè jiàn yīfu yàngshì xīn.",
+        targetTranslation = "Model baju ini baru.",
+        dialogueSpeakerText = "我喜欢这种风格。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan zhèzhǒng fēnggé.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("样式:yàngshì", "新。:xīn.", "衣服:yīfu", "这:Zhè", "件:jiàn"),
+        correctAnswer = "这,件,衣服,样式,新。",
+        audioToSpeak = "这件衣服样式新。"
+    ),
+    Exercise(
+        id = "u115_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢这种风格。",
+        targetPinyin = "Wǒ xǐhuan zhèzhǒng fēnggé.",
+        targetTranslation = "Aku suka gaya seperti ini.",
+        sentenceWithBlank = "____ 喜欢 这种 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "风格。:fēnggé.", "喜欢:xǐhuan", "这种:zhèzhǒng"),
+        correctAnswer = "我,风格。",
+        audioToSpeak = "我喜欢这种风格。"
+    ),
+    Exercise(
+        id = "u115_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件衣服样式新。",
+        targetPinyin = "Zhè jiàn yīfu yàngshì xīn.",
+        targetTranslation = "Model baju ini baru.",
+        sentenceWithBlank = "____ 件 衣服 样式 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "新。:xīn.", "样式:yàngshì", "衣服:yīfu"),
+        correctAnswer = "这,新。",
+        audioToSpeak = "这件衣服样式新。"
+    ),
+    Exercise(
         id = "u115_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

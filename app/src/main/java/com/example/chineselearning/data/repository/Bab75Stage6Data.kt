@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u75_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的经验很丰富。",
+        targetPinyin = "Tāde jīngyàn hěn fēngfù.",
+        targetTranslation = "Pengalamannya sangat kaya.",
+        dialogueSpeakerText = "我们赶上火车了。",
+        dialogueSpeakerPinyin = "Wǒmen gǎnshàng huǒchē le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他的:Tāde", "丰富。:fēngfù.", "很:hěn", "经验:jīngyàn"),
+        correctAnswer = "他的,经验,很,丰富。",
+        audioToSpeak = "他的经验很丰富。"
+    ),
+    Exercise(
+        id = "u75_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们赶上火车了。",
+        targetPinyin = "Wǒmen gǎnshàng huǒchē le.",
+        targetTranslation = "Kita berhasil mengejar kereta.",
+        dialogueSpeakerText = "他的经验很丰富。",
+        dialogueSpeakerPinyin = "Tāde jīngyàn hěn fēngfù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("火车:huǒchē", "我们:Wǒmen", "了。:le.", "赶上:gǎnshàng"),
+        correctAnswer = "我们,赶上,火车,了。",
+        audioToSpeak = "我们赶上火车了。"
+    ),
+    Exercise(
+        id = "u75_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的经验很丰富。",
+        targetPinyin = "Tāde jīngyàn hěn fēngfù.",
+        targetTranslation = "Pengalamannya sangat kaya.",
+        sentenceWithBlank = "____ 经验 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "丰富。:fēngfù.", "很:hěn", "经验:jīngyàn"),
+        correctAnswer = "他的,丰富。",
+        audioToSpeak = "他的经验很丰富。"
+    ),
+    Exercise(
+        id = "u75_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们赶上火车了。",
+        targetPinyin = "Wǒmen gǎnshàng huǒchē le.",
+        targetTranslation = "Kita berhasil mengejar kereta.",
+        sentenceWithBlank = "____ 赶上 火车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "了。:le.", "火车:huǒchē", "赶上:gǎnshàng"),
+        correctAnswer = "我们,了。",
+        audioToSpeak = "我们赶上火车了。"
+    ),
+    Exercise(
         id = "u75_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u132_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他拿到了冠军。",
+        targetPinyin = "Tā nádàole guànjūn.",
+        targetTranslation = "Dia berhasil meraih juara.",
+        dialogueSpeakerText = "大家庆祝这次胜利。",
+        dialogueSpeakerPinyin = "Dàjiā qìngzhù zhècì shènglì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("拿到了:nádàole", "冠军。:guànjūn.", "他:Tā"),
+        correctAnswer = "他,拿到了,冠军。",
+        audioToSpeak = "他拿到了冠军。"
+    ),
+    Exercise(
+        id = "u132_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家庆祝这次胜利。",
+        targetPinyin = "Dàjiā qìngzhù zhècì shènglì.",
+        targetTranslation = "Semua orang merayakan kemenangan ini.",
+        dialogueSpeakerText = "他拿到了冠军。",
+        dialogueSpeakerPinyin = "Tā nádàole guànjūn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这次:zhècì", "大家:Dàjiā", "胜利。:shènglì.", "庆祝:qìngzhù"),
+        correctAnswer = "大家,庆祝,这次,胜利。",
+        audioToSpeak = "大家庆祝这次胜利。"
+    ),
+    Exercise(
+        id = "u132_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他拿到了冠军。",
+        targetPinyin = "Tā nádàole guànjūn.",
+        targetTranslation = "Dia berhasil meraih juara.",
+        sentenceWithBlank = "____ 拿到了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "冠军。:guànjūn.", "拿到了:nádàole", "这次:zhècì"),
+        correctAnswer = "他,冠军。",
+        audioToSpeak = "他拿到了冠军。"
+    ),
+    Exercise(
+        id = "u132_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家庆祝这次胜利。",
+        targetPinyin = "Dàjiā qìngzhù zhècì shènglì.",
+        targetTranslation = "Semua orang merayakan kemenangan ini.",
+        sentenceWithBlank = "____ 庆祝 这次 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "胜利。:shènglì.", "这次:zhècì", "庆祝:qìngzhù"),
+        correctAnswer = "大家,胜利。",
+        audioToSpeak = "大家庆祝这次胜利。"
+    ),
+    Exercise(
         id = "u132_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

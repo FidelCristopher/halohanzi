@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u239_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们开车去郊外露营野餐",
+        targetPinyin = "Zhōumò wǒmen kāichē qù jiāowài lùyíng yěcān",
+        targetTranslation = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik.",
+        dialogueSpeakerText = "小区规定外来车辆需要登记进入",
+        dialogueSpeakerPinyin = "Xiǎoqū guīdìng wàilái chēliàng xūyào dēngjì jìnrù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("露营:lùyíng", "野餐:yěcān", "周末:Zhōumò", "郊外:jiāowài", "我们:wǒmen", "开车:kāichē", "去:qù"),
+        correctAnswer = "周末,我们,开车,去,郊外,露营,野餐",
+        audioToSpeak = "周末我们开车去郊外露营野餐。"
+    ),
+    Exercise(
+        id = "u239_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小区规定外来车辆需要登记进入",
+        targetPinyin = "Xiǎoqū guīdìng wàilái chēliàng xūyào dēngjì jìnrù",
+        targetTranslation = "Aturan kompleks mewajibkan kendaraan dari luar mendaftar saat masuk.",
+        dialogueSpeakerText = "周末我们开车去郊外露营野餐",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen kāichē qù jiāowài lùyíng yěcān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("需要:xūyào", "规定:guīdìng", "外来:wàilái", "进入:jìnrù", "小区:Xiǎoqū", "车辆:chēliàng", "登记:dēngjì"),
+        correctAnswer = "小区,规定,外来,车辆,需要,登记,进入",
+        audioToSpeak = "小区规定外来车辆需要登记进入。"
+    ),
+    Exercise(
+        id = "u239_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们开车去郊外露营野餐",
+        targetPinyin = "Zhōumò wǒmen kāichē qù jiāowài lùyíng yěcān",
+        targetTranslation = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik.",
+        sentenceWithBlank = "____ 我们 开车 去 郊外 露营 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "野餐:yěcān", "露营:lùyíng", "郊外:jiāowài"),
+        correctAnswer = "周末,野餐",
+        audioToSpeak = "周末我们开车去郊外露营野餐。"
+    ),
+    Exercise(
+        id = "u239_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小区规定外来车辆需要登记进入",
+        targetPinyin = "Xiǎoqū guīdìng wàilái chēliàng xūyào dēngjì jìnrù",
+        targetTranslation = "Aturan kompleks mewajibkan kendaraan dari luar mendaftar saat masuk.",
+        sentenceWithBlank = "____ 规定 外来 车辆 需要 登记 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小区:Xiǎoqū", "进入:jìnrù", "需要:xūyào", "规定:guīdìng"),
+        correctAnswer = "小区,进入",
+        audioToSpeak = "小区规定外来车辆需要登记进入。"
+    ),
+    Exercise(
         id = "u239_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

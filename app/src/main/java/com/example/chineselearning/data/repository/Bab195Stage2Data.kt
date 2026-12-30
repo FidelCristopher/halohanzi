@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u195_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要用心做事就会有收获",
+        targetPinyin = "Zhǐyào yòngxīn zuò shì jiù huì yǒu shōuhuò",
+        targetTranslation = "Asal bekerja sepenuh hati pasti akan ada hasil.",
+        dialogueSpeakerText = "妈妈精心准备了一桌生日晚餐",
+        dialogueSpeakerPinyin = "Māma jīngxīn zhǔnbèi le yì zhuō shēngrì wǎncān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("会:huì", "收获:shōuhuò", "用心:yòngxīn", "只要:Zhǐyào", "有:yǒu", "就:jiù", "事:shì", "做:zuò"),
+        correctAnswer = "只要,用心,做,事,就,会,有,收获",
+        audioToSpeak = "只要用心做事就会有收获"
+    ),
+    Exercise(
+        id = "u195_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈精心准备了一桌生日晚餐",
+        targetPinyin = "Māma jīngxīn zhǔnbèi le yì zhuō shēngrì wǎncān",
+        targetTranslation = "Ibu dengan cermat menyiapkan makan malam ulang tahun.",
+        dialogueSpeakerText = "只要用心做事就会有收获",
+        dialogueSpeakerPinyin = "Zhǐyào yòngxīn zuò shì jiù huì yǒu shōuhuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("妈妈:Māma", "一:yì", "准备:zhǔnbèi", "晚餐:wǎncān", "了:le", "生日:shēngrì", "精心:jīngxīn", "桌:zhuō"),
+        correctAnswer = "妈妈,精心,准备,了,一,桌,生日,晚餐",
+        audioToSpeak = "妈妈精心准备了一桌生日晚餐"
+    ),
+    Exercise(
+        id = "u195_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要用心做事就会有收获",
+        targetPinyin = "Zhǐyào yòngxīn zuò shì jiù huì yǒu shōuhuò",
+        targetTranslation = "Asal bekerja sepenuh hati pasti akan ada hasil.",
+        sentenceWithBlank = "____ 用心 做 事 就 会 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "收获:shōuhuò", "会:huì", "用心:yòngxīn"),
+        correctAnswer = "只要,收获",
+        audioToSpeak = "只要用心做事就会有收获"
+    ),
+    Exercise(
+        id = "u195_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈精心准备了一桌生日晚餐",
+        targetPinyin = "Māma jīngxīn zhǔnbèi le yì zhuō shēngrì wǎncān",
+        targetTranslation = "Ibu dengan cermat menyiapkan makan malam ulang tahun.",
+        sentenceWithBlank = "____ 精心 准备 了 一 桌 生日 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "晚餐:wǎncān", "一:yì", "准备:zhǔnbèi"),
+        correctAnswer = "妈妈,晚餐",
+        audioToSpeak = "妈妈精心准备了一桌生日晚餐"
+    ),
+    Exercise(
         id = "u195_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

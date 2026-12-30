@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u206_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有人掉进河里大喊救命路人立刻帮忙",
+        targetPinyin = "Yǒurén diàojìn hélǐ dàhǎn jiùmìng lùrén lìkè bāngmáng",
+        targetTranslation = "Seseorang jatuh ke sungai berteriak tolong, pejalan kaki segera menolong.",
+        dialogueSpeakerText = "港口里停靠着许多运货的船只",
+        dialogueSpeakerPinyin = "Gǎngkǒu lǐ tíngkào zhe xǔduō yùnhuò de chuánzhī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮忙:bāngmáng", "掉进:diàojìn", "河里:hélǐ", "有人:Yǒurén", "救命:jiùmìng", "路人:lùrén", "立刻:lìkè", "大喊:dàhǎn"),
+        correctAnswer = "有人,掉进,河里,大喊,救命,路人,立刻,帮忙",
+        audioToSpeak = "有人掉进河里大喊救命路人立刻帮忙"
+    ),
+    Exercise(
+        id = "u206_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "港口里停靠着许多运货的船只",
+        targetPinyin = "Gǎngkǒu lǐ tíngkào zhe xǔduō yùnhuò de chuánzhī",
+        targetTranslation = "Di pelabuhan berlabuh banyak kapal pengangkut barang.",
+        dialogueSpeakerText = "有人掉进河里大喊救命路人立刻帮忙",
+        dialogueSpeakerPinyin = "Yǒurén diàojìn hélǐ dàhǎn jiùmìng lùrén lìkè bāngmáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "运货:yùnhuò", "许多:xǔduō", "船只:chuánzhī", "着:zhe", "停靠:tíngkào", "港口:Gǎngkǒu", "的:de"),
+        correctAnswer = "港口,里,停靠,着,许多,运货,的,船只",
+        audioToSpeak = "港口里停靠着许多运货的船只"
+    ),
+    Exercise(
+        id = "u206_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有人掉进河里大喊救命路人立刻帮忙",
+        targetPinyin = "Yǒurén diàojìn hélǐ dàhǎn jiùmìng lùrén lìkè bāngmáng",
+        targetTranslation = "Seseorang jatuh ke sungai berteriak tolong, pejalan kaki segera menolong.",
+        sentenceWithBlank = "____ 掉进 河里 大喊 救命 路人 立刻 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有人:Yǒurén", "帮忙:bāngmáng", "掉进:diàojìn", "河里:hélǐ"),
+        correctAnswer = "有人,帮忙",
+        audioToSpeak = "有人掉进河里大喊救命路人立刻帮忙"
+    ),
+    Exercise(
+        id = "u206_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "港口里停靠着许多运货的船只",
+        targetPinyin = "Gǎngkǒu lǐ tíngkào zhe xǔduō yùnhuò de chuánzhī",
+        targetTranslation = "Di pelabuhan berlabuh banyak kapal pengangkut barang.",
+        sentenceWithBlank = "____ 里 停靠 着 许多 运货 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("港口:Gǎngkǒu", "船只:chuánzhī", "里:lǐ", "运货:yùnhuò"),
+        correctAnswer = "港口,船只",
+        audioToSpeak = "港口里停靠着许多运货的船只"
+    ),
+    Exercise(
         id = "u206_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

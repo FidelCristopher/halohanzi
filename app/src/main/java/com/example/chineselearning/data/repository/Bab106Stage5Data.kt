@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u106_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天是纪念日。",
+        targetPinyin = "Jīntiān shì jìniànrì.",
+        targetTranslation = "Hari ini adalah hari peringatan.",
+        dialogueSpeakerText = "那家酒吧很大。",
+        dialogueSpeakerPinyin = "Nà jiā jiǔbā hěn dà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "纪念日。:jìniànrì.", "今天:Jīntiān"),
+        correctAnswer = "今天,是,纪念日。",
+        audioToSpeak = "今天是纪念日。"
+    ),
+    Exercise(
+        id = "u106_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那家酒吧很大。",
+        targetPinyin = "Nà jiā jiǔbā hěn dà.",
+        targetTranslation = "Bar itu sangat besar.",
+        dialogueSpeakerText = "今天是纪念日。",
+        dialogueSpeakerPinyin = "Jīntiān shì jìniànrì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("那:Nà", "酒吧:jiǔbā", "很:hěn", "家:jiā", "大。:dà."),
+        correctAnswer = "那,家,酒吧,很,大。",
+        audioToSpeak = "那家酒吧很大。"
+    ),
+    Exercise(
+        id = "u106_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天是纪念日。",
+        targetPinyin = "Jīntiān shì jìniànrì.",
+        targetTranslation = "Hari ini adalah hari peringatan.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "纪念日。:jìniànrì.", "是:shì", "那:Nà"),
+        correctAnswer = "今天,纪念日。",
+        audioToSpeak = "今天是纪念日。"
+    ),
+    Exercise(
+        id = "u106_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那家酒吧很大。",
+        targetPinyin = "Nà jiā jiǔbā hěn dà.",
+        targetTranslation = "Bar itu sangat besar.",
+        sentenceWithBlank = "____ 家 酒吧 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "大。:dà.", "酒吧:jiǔbā", "很:hěn"),
+        correctAnswer = "那,大。",
+        audioToSpeak = "那家酒吧很大。"
+    ),
+    Exercise(
         id = "u106_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

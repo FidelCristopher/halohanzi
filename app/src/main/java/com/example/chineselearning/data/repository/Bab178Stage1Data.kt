@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u178_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大雨导致堵车了。",
+        targetPinyin = "Dàyǔ dǎozhì dǔchē le.",
+        targetTranslation = "Hujan deras menyebabkan kemacetan.",
+        dialogueSpeakerText = "这样后果很严重。",
+        dialogueSpeakerPinyin = "Zhè yàng hòuguǒ hěn yánzhòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("导致:dǎozhì", "了。:le.", "堵车:dǔchē", "大雨:Dàyǔ"),
+        correctAnswer = "大雨,导致,堵车,了。",
+        audioToSpeak = "大雨导致堵车了。"
+    ),
+    Exercise(
+        id = "u178_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这样后果很严重。",
+        targetPinyin = "Zhè yàng hòuguǒ hěn yánzhòng.",
+        targetTranslation = "Kalau begini akibatnya sangat serius.",
+        dialogueSpeakerText = "大雨导致堵车了。",
+        dialogueSpeakerPinyin = "Dàyǔ dǎozhì dǔchē le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("后果:hòuguǒ", "样:yàng", "很:hěn", "这:Zhè", "严重。:yánzhòng."),
+        correctAnswer = "这,样,后果,很,严重。",
+        audioToSpeak = "这样后果很严重。"
+    ),
+    Exercise(
+        id = "u178_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大雨导致堵车了。",
+        targetPinyin = "Dàyǔ dǎozhì dǔchē le.",
+        targetTranslation = "Hujan deras menyebabkan kemacetan.",
+        sentenceWithBlank = "____ 导致 堵车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大雨:Dàyǔ", "了。:le.", "导致:dǎozhì", "堵车:dǔchē"),
+        correctAnswer = "大雨,了。",
+        audioToSpeak = "大雨导致堵车了。"
+    ),
+    Exercise(
+        id = "u178_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这样后果很严重。",
+        targetPinyin = "Zhè yàng hòuguǒ hěn yánzhòng.",
+        targetTranslation = "Kalau begini akibatnya sangat serius.",
+        sentenceWithBlank = "____ 样 后果 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "严重。:yánzhòng.", "后果:hòuguǒ", "样:yàng"),
+        correctAnswer = "这,严重。",
+        audioToSpeak = "这样后果很严重。"
+    ),
+    Exercise(
         id = "u178_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

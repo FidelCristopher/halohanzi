@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab106Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u106_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今日天气很好。",
+        targetPinyin = "Jīnrì tiānqì hěn hǎo.",
+        targetTranslation = "Cuaca hari ini sangat bagus.",
+        dialogueSpeakerText = "桌上有日历。",
+        dialogueSpeakerPinyin = "Zhuō shàng yǒu rìlì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "今日:Jīnrì", "天气:tiānqì", "很:hěn"),
+        correctAnswer = "今日,天气,很,好。",
+        audioToSpeak = "今日天气很好。"
+    ),
+    Exercise(
+        id = "u106_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌上有日历。",
+        targetPinyin = "Zhuō shàng yǒu rìlì.",
+        targetTranslation = "Di atas meja ada kalender.",
+        dialogueSpeakerText = "今日天气很好。",
+        dialogueSpeakerPinyin = "Jīnrì tiānqì hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("日历。:rìlì.", "上:shàng", "有:yǒu", "桌:Zhuō"),
+        correctAnswer = "桌,上,有,日历。",
+        audioToSpeak = "桌上有日历。"
+    ),
+    Exercise(
+        id = "u106_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今日天气很好。",
+        targetPinyin = "Jīnrì tiānqì hěn hǎo.",
+        targetTranslation = "Cuaca hari ini sangat bagus.",
+        sentenceWithBlank = "____ 天气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今日:Jīnrì", "好。:hǎo.", "天气:tiānqì", "很:hěn"),
+        correctAnswer = "今日,好。",
+        audioToSpeak = "今日天气很好。"
+    ),
+    Exercise(
+        id = "u106_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌上有日历。",
+        targetPinyin = "Zhuō shàng yǒu rìlì.",
+        targetTranslation = "Di atas meja ada kalender.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌:Zhuō", "日历。:rìlì.", "上:shàng", "有:yǒu"),
+        correctAnswer = "桌,日历。",
+        audioToSpeak = "桌上有日历。"
+    ),
+    Exercise(
         id = "u106_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

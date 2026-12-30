@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u23_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买好往返机票了",
+        targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
+        targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
+        dialogueSpeakerText = "飞机准时起飞了",
+        dialogueSpeakerPinyin = "Fēijī zhǔnshí qǐ fēi le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "了:le", "买好:mǎihǎo", "往返:wǎngfǎn", "机票:jīpiào"),
+        correctAnswer = "我,买好,往返,机票,了",
+        audioToSpeak = "我买好往返机票了。"
+    ),
+    Exercise(
+        id = "u23_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机准时起飞了",
+        targetPinyin = "Fēijī zhǔnshí qǐ fēi le",
+        targetTranslation = "Pesawat lepas landas tepat waktu.",
+        dialogueSpeakerText = "我买好往返机票了",
+        dialogueSpeakerPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准时:zhǔnshí", "飞:fēi", "起:qǐ", "飞机:Fēijī", "了:le"),
+        correctAnswer = "飞机,准时,起,飞,了",
+        audioToSpeak = "飞机准时起飞了。"
+    ),
+    Exercise(
+        id = "u23_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买好往返机票了",
+        targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
+        targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
+        sentenceWithBlank = "____ 买好 往返 机票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "买好:mǎihǎo", "往返:wǎngfǎn"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我买好往返机票了。"
+    ),
+    Exercise(
+        id = "u23_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机准时起飞了",
+        targetPinyin = "Fēijī zhǔnshí qǐ fēi le",
+        targetTranslation = "Pesawat lepas landas tepat waktu.",
+        sentenceWithBlank = "____ 准时 起 飞 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "了:le", "准时:zhǔnshí", "飞:fēi"),
+        correctAnswer = "飞机,了",
+        audioToSpeak = "飞机准时起飞了。"
+    ),
+    Exercise(
         id = "u23_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

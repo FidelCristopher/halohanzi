@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u66_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司在招聘。",
+        targetPinyin = "Gōngsī zài zhāopìn.",
+        targetTranslation = "Perusahaan sedang membuka lowongan.",
+        dialogueSpeakerText = "我想应聘。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng yìngpìn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("招聘。:zhāopìn.", "在:zài", "公司:Gōngsī"),
+        correctAnswer = "公司,在,招聘。",
+        audioToSpeak = "公司在招聘。"
+    ),
+    Exercise(
+        id = "u66_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想应聘。",
+        targetPinyin = "Wǒ xiǎng yìngpìn.",
+        targetTranslation = "Saya ingin melamar pekerjaan.",
+        dialogueSpeakerText = "公司在招聘。",
+        dialogueSpeakerPinyin = "Gōngsī zài zhāopìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("应聘。:yìngpìn.", "想:xiǎng", "我:Wǒ"),
+        correctAnswer = "我,想,应聘。",
+        audioToSpeak = "我想应聘。"
+    ),
+    Exercise(
+        id = "u66_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司在招聘。",
+        targetPinyin = "Gōngsī zài zhāopìn.",
+        targetTranslation = "Perusahaan sedang membuka lowongan.",
+        sentenceWithBlank = "____ 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "招聘。:zhāopìn.", "在:zài", "应聘。:yìngpìn."),
+        correctAnswer = "公司,招聘。",
+        audioToSpeak = "公司在招聘。"
+    ),
+    Exercise(
+        id = "u66_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想应聘。",
+        targetPinyin = "Wǒ xiǎng yìngpìn.",
+        targetTranslation = "Saya ingin melamar pekerjaan.",
+        sentenceWithBlank = "____ 想 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "应聘。:yìngpìn.", "想:xiǎng", "招聘。:zhāopìn."),
+        correctAnswer = "我,应聘。",
+        audioToSpeak = "我想应聘。"
+    ),
+    Exercise(
         id = "u66_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

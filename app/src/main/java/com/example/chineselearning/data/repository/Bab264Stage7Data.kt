@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u264_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外出吃饭前用酒精湿巾擦擦手更卫生",
+        targetPinyin = "Wàichū chīfàn qiányòng jiǔjīng shījīn cāca shǒugèng wèishēng",
+        targetTranslation = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis.",
+        dialogueSpeakerText = "我买了一双棕色的秋季短靴很百搭",
+        dialogueSpeakerPinyin = "Wǒmǎile yìshuāng zōngsè de qiūjì duǎnxuē hěn bǎidā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("手更:shǒugèng", "卫生:wèishēng", "吃饭:chīfàn", "酒精:jiǔjīng", "湿巾:shījīn", "前用:qiányòng", "外出:Wàichū", "擦擦:cāca"),
+        correctAnswer = "外出,吃饭,前用,酒精,湿巾,擦擦,手更,卫生",
+        audioToSpeak = "外出吃饭前用酒精湿巾擦擦手更卫生。"
+    ),
+    Exercise(
+        id = "u264_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了一双棕色的秋季短靴很百搭",
+        targetPinyin = "Wǒmǎile yìshuāng zōngsè de qiūjì duǎnxuē hěn bǎidā",
+        targetTranslation = "Saya membeli sepasang sepatu bot cokelat musim gugur yang mudah dipadukan.",
+        dialogueSpeakerText = "外出吃饭前用酒精湿巾擦擦手更卫生",
+        dialogueSpeakerPinyin = "Wàichū chīfàn qiányòng jiǔjīng shījīn cāca shǒugèng wèishēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("短靴:duǎnxuē", "百搭:bǎidā", "棕色:zōngsè", "很:hěn", "秋季:qiūjì", "一双:yìshuāng", "我买了:Wǒmǎile", "的:de"),
+        correctAnswer = "我买了,一双,棕色,的,秋季,短靴,很,百搭",
+        audioToSpeak = "我买了一双棕色的秋季短靴很百搭。"
+    ),
+    Exercise(
+        id = "u264_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外出吃饭前用酒精湿巾擦擦手更卫生",
+        targetPinyin = "Wàichū chīfàn qiányòng jiǔjīng shījīn cāca shǒugèng wèishēng",
+        targetTranslation = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis.",
+        sentenceWithBlank = "____ 吃饭 前用 酒精 湿巾 擦擦 手更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外出:Wàichū", "卫生:wèishēng", "手更:shǒugèng", "吃饭:chīfàn"),
+        correctAnswer = "外出,卫生",
+        audioToSpeak = "外出吃饭前用酒精湿巾擦擦手更卫生。"
+    ),
+    Exercise(
+        id = "u264_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了一双棕色的秋季短靴很百搭",
+        targetPinyin = "Wǒmǎile yìshuāng zōngsè de qiūjì duǎnxuē hěn bǎidā",
+        targetTranslation = "Saya membeli sepasang sepatu bot cokelat musim gugur yang mudah dipadukan.",
+        sentenceWithBlank = "____ 一双 棕色 的 秋季 短靴 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我买了:Wǒmǎile", "百搭:bǎidā", "短靴:duǎnxuē", "棕色:zōngsè"),
+        correctAnswer = "我买了,百搭",
+        audioToSpeak = "我买了一双棕色的秋季短靴很百搭。"
+    ),
+    Exercise(
         id = "u264_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

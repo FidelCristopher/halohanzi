@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u56_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那位姑娘很好。",
+        targetPinyin = "Nà wèi gūniang hěn hǎo.",
+        targetTranslation = "Gadis itu sangat baik.",
+        dialogueSpeakerText = "我去看亲戚。",
+        dialogueSpeakerPinyin = "Wǒ qù kàn qīnqi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("那:Nà", "好。:hǎo.", "姑娘:gūniang", "位:wèi", "很:hěn"),
+        correctAnswer = "那,位,姑娘,很,好。",
+        audioToSpeak = "那位姑娘很好。"
+    ),
+    Exercise(
+        id = "u56_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去看亲戚。",
+        targetPinyin = "Wǒ qù kàn qīnqi.",
+        targetTranslation = "Saya pergi mengunjungi kerabat.",
+        dialogueSpeakerText = "那位姑娘很好。",
+        dialogueSpeakerPinyin = "Nà wèi gūniang hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看:kàn", "我:Wǒ", "去:qù", "亲戚。:qīnqi."),
+        correctAnswer = "我,去,看,亲戚。",
+        audioToSpeak = "我去看亲戚。"
+    ),
+    Exercise(
+        id = "u56_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那位姑娘很好。",
+        targetPinyin = "Nà wèi gūniang hěn hǎo.",
+        targetTranslation = "Gadis itu sangat baik.",
+        sentenceWithBlank = "____ 位 姑娘 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "好。:hǎo.", "姑娘:gūniang", "位:wèi"),
+        correctAnswer = "那,好。",
+        audioToSpeak = "那位姑娘很好。"
+    ),
+    Exercise(
+        id = "u56_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去看亲戚。",
+        targetPinyin = "Wǒ qù kàn qīnqi.",
+        targetTranslation = "Saya pergi mengunjungi kerabat.",
+        sentenceWithBlank = "____ 去 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "亲戚。:qīnqi.", "看:kàn", "去:qù"),
+        correctAnswer = "我,亲戚。",
+        audioToSpeak = "我去看亲戚。"
+    ),
+    Exercise(
         id = "u56_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

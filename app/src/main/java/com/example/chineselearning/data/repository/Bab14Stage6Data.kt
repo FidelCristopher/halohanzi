@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u14_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "商场楼上有电影院",
+        targetPinyin = "Shāngchǎng lóushàng yǒu diànyǐngyuàn",
+        targetTranslation = "Di lantai atas mal ada bioskop.",
+        dialogueSpeakerText = "这部电影很好看",
+        dialogueSpeakerPinyin = "Zhè bù diànyǐng hěn hǎokàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("商场:Shāngchǎng", "楼上:lóushàng", "有:yǒu", "电影院:diànyǐngyuàn"),
+        correctAnswer = "商场,楼上,有,电影院",
+        audioToSpeak = "商场楼上有电影院。"
+    ),
+    Exercise(
+        id = "u14_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影很好看",
+        targetPinyin = "Zhè bù diànyǐng hěn hǎokàn",
+        targetTranslation = "Film ini sangat bagus.",
+        dialogueSpeakerText = "商场楼上有电影院",
+        dialogueSpeakerPinyin = "Shāngchǎng lóushàng yǒu diànyǐngyuàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("电影:diànyǐng", "部:bù", "很:hěn", "这:Zhè", "好看:hǎokàn"),
+        correctAnswer = "这,部,电影,很,好看",
+        audioToSpeak = "这部电影很好看。"
+    ),
+    Exercise(
+        id = "u14_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "商场楼上有电影院",
+        targetPinyin = "Shāngchǎng lóushàng yǒu diànyǐngyuàn",
+        targetTranslation = "Di lantai atas mal ada bioskop.",
+        sentenceWithBlank = "____ 楼上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("商场:Shāngchǎng", "电影院:diànyǐngyuàn", "楼上:lóushàng", "有:yǒu"),
+        correctAnswer = "商场,电影院",
+        audioToSpeak = "商场楼上有电影院。"
+    ),
+    Exercise(
+        id = "u14_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影很好看",
+        targetPinyin = "Zhè bù diànyǐng hěn hǎokàn",
+        targetTranslation = "Film ini sangat bagus.",
+        sentenceWithBlank = "____ 部 电影 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好看:hǎokàn", "电影:diànyǐng", "部:bù"),
+        correctAnswer = "这,好看",
+        audioToSpeak = "这部电影很好看。"
+    ),
+    Exercise(
         id = "u14_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

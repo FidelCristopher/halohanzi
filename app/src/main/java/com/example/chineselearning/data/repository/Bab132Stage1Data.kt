@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u132_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在比分是二比一。",
+        targetPinyin = "Xiànzài bǐfēn shì èrbǐyī.",
+        targetTranslation = "Sekarang skornya dua banding satu.",
+        dialogueSpeakerText = "明天举行篮球决赛。",
+        dialogueSpeakerPinyin = "Míngtiān jǔxíng lánqiú juésài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "现在:Xiànzài", "比分:bǐfēn", "二比一。:èrbǐyī."),
+        correctAnswer = "现在,比分,是,二比一。",
+        audioToSpeak = "现在比分是二比一。"
+    ),
+    Exercise(
+        id = "u132_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天举行篮球决赛。",
+        targetPinyin = "Míngtiān jǔxíng lánqiú juésài.",
+        targetTranslation = "Besok diadakan final bola basket.",
+        dialogueSpeakerText = "现在比分是二比一。",
+        dialogueSpeakerPinyin = "Xiànzài bǐfēn shì èrbǐyī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("明天:Míngtiān", "决赛。:juésài.", "举行:jǔxíng", "篮球:lánqiú"),
+        correctAnswer = "明天,举行,篮球,决赛。",
+        audioToSpeak = "明天举行篮球决赛。"
+    ),
+    Exercise(
+        id = "u132_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在比分是二比一。",
+        targetPinyin = "Xiànzài bǐfēn shì èrbǐyī.",
+        targetTranslation = "Sekarang skornya dua banding satu.",
+        sentenceWithBlank = "____ 比分 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "二比一。:èrbǐyī.", "是:shì", "比分:bǐfēn"),
+        correctAnswer = "现在,二比一。",
+        audioToSpeak = "现在比分是二比一。"
+    ),
+    Exercise(
+        id = "u132_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天举行篮球决赛。",
+        targetPinyin = "Míngtiān jǔxíng lánqiú juésài.",
+        targetTranslation = "Besok diadakan final bola basket.",
+        sentenceWithBlank = "____ 举行 篮球 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "决赛。:juésài.", "举行:jǔxíng", "篮球:lánqiú"),
+        correctAnswer = "明天,决赛。",
+        audioToSpeak = "明天举行篮球决赛。"
+    ),
+    Exercise(
         id = "u132_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

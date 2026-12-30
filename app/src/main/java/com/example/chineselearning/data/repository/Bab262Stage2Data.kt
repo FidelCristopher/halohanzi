@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u262_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有重要的事情我们最好当面沟通清楚",
+        targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
+        targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+        dialogueSpeakerText = "看问题不能太片面要全面了解情况",
+        dialogueSpeakerPinyin = "Kànwèntí bùnéng tài piànmiàn yào quánmiàn liǎojiě qíngkuàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:Yǒu", "事情:shìqing", "清楚:qīngchu", "我们:wǒmen", "沟通:gōutōng", "当面:dāngmiàn", "重要的:zhòngyàode", "最好:zuìhǎo"),
+        correctAnswer = "有,重要的,事情,我们,最好,当面,沟通,清楚",
+        audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看问题不能太片面要全面了解情况",
+        targetPinyin = "Kànwèntí bùnéng tài piànmiàn yào quánmiàn liǎojiě qíngkuàng",
+        targetTranslation = "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
+        dialogueSpeakerText = "有重要的事情我们最好当面沟通清楚",
+        dialogueSpeakerPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不能:bùnéng", "全面:quánmiàn", "了解:liǎojiě", "太:tài", "要:yào", "看问题:Kànwèntí", "情况:qíngkuàng", "片面:piànmiàn"),
+        correctAnswer = "看问题,不能,太,片面,要,全面,了解,情况",
+        audioToSpeak = "看问题不能太片面要全面了解情况。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有重要的事情我们最好当面沟通清楚",
+        targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
+        targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
+        sentenceWithBlank = "____ 重要的 事情 我们 最好 当面 沟通 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "清楚:qīngchu", "事情:shìqing", "我们:wǒmen"),
+        correctAnswer = "有,清楚",
+        audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
+    ),
+    Exercise(
+        id = "u262_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看问题不能太片面要全面了解情况",
+        targetPinyin = "Kànwèntí bùnéng tài piànmiàn yào quánmiàn liǎojiě qíngkuàng",
+        targetTranslation = "Melihat masalah tidak boleh sepihak, harus memahami keseluruhan situasi.",
+        sentenceWithBlank = "____ 不能 太 片面 要 全面 了解 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看问题:Kànwèntí", "情况:qíngkuàng", "不能:bùnéng", "全面:quánmiàn"),
+        correctAnswer = "看问题,情况",
+        audioToSpeak = "看问题不能太片面要全面了解情况。"
+    ),
+    Exercise(
         id = "u262_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

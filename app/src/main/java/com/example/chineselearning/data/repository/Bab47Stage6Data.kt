@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u47_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个小朋友又聪明又礼貌",
+        targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
+        targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
+        dialogueSpeakerText = "当地居民对游客非常热情",
+        dialogueSpeakerPinyin = "Dāngdì jūmínduì yóukè fēicháng rèqíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhègè", "又:yòu", "小朋友:xiǎopéngyou", "礼貌:lǐmào", "又聪明:yòucōngming"),
+        correctAnswer = "这个,小朋友,又聪明,又,礼貌",
+        audioToSpeak = "这个小朋友又聪明又礼貌。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当地居民对游客非常热情",
+        targetPinyin = "Dāngdì jūmínduì yóukè fēicháng rèqíng",
+        targetTranslation = "Warga setempat sangat ramah terhadap wisatawan.",
+        dialogueSpeakerText = "这个小朋友又聪明又礼貌",
+        dialogueSpeakerPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "当地:Dāngdì", "热情:rèqíng", "居民对:jūmínduì", "游客:yóukè"),
+        correctAnswer = "当地,居民对,游客,非常,热情",
+        audioToSpeak = "当地居民对游客非常热情。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个小朋友又聪明又礼貌",
+        targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
+        targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
+        sentenceWithBlank = "____ 小朋友 又聪明 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "礼貌:lǐmào", "又:yòu", "小朋友:xiǎopéngyou"),
+        correctAnswer = "这个,礼貌",
+        audioToSpeak = "这个小朋友又聪明又礼貌。"
+    ),
+    Exercise(
+        id = "u47_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当地居民对游客非常热情",
+        targetPinyin = "Dāngdì jūmínduì yóukè fēicháng rèqíng",
+        targetTranslation = "Warga setempat sangat ramah terhadap wisatawan.",
+        sentenceWithBlank = "____ 居民对 游客 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当地:Dāngdì", "热情:rèqíng", "非常:fēicháng", "居民对:jūmínduì"),
+        correctAnswer = "当地,热情",
+        audioToSpeak = "当地居民对游客非常热情。"
+    ),
+    Exercise(
         id = "u47_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

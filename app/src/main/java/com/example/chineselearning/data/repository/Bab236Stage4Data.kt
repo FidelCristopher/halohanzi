@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u236_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到困难时别害怕向朋友求助",
+        targetPinyin = "Yùdào kùnnan shí bié hàipà xiàng péngyou qiúzhù",
+        targetTranslation = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman.",
+        dialogueSpeakerText = "搬家前我想征求一下家人的意见",
+        dialogueSpeakerPinyin = "Bānjiā qián wǒ xiǎng zhēngqiú yíxià jiārénde yìjiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:bié", "时:shí", "求助:qiúzhù", "遇到:Yùdào", "困难:kùnnan", "朋友:péngyou", "害怕:hàipà", "向:xiàng"),
+        correctAnswer = "遇到,困难,时,别,害怕,向,朋友,求助",
+        audioToSpeak = "遇到困难时别害怕向朋友求助。"
+    ),
+    Exercise(
+        id = "u236_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "搬家前我想征求一下家人的意见",
+        targetPinyin = "Bānjiā qián wǒ xiǎng zhēngqiú yíxià jiārénde yìjiàn",
+        targetTranslation = "Sebelum pindah rumah, saya ingin meminta pendapat keluarga dulu.",
+        dialogueSpeakerText = "遇到困难时别害怕向朋友求助",
+        dialogueSpeakerPinyin = "Yùdào kùnnan shí bié hàipà xiàng péngyou qiúzhù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("征求:zhēngqiú", "想:xiǎng", "家人的:jiārénde", "一下:yíxià", "我:wǒ", "前:qián", "搬家:Bānjiā", "意见:yìjiàn"),
+        correctAnswer = "搬家,前,我,想,征求,一下,家人的,意见",
+        audioToSpeak = "搬家前我想征求一下家人的意见。"
+    ),
+    Exercise(
+        id = "u236_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到困难时别害怕向朋友求助",
+        targetPinyin = "Yùdào kùnnan shí bié hàipà xiàng péngyou qiúzhù",
+        targetTranslation = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman.",
+        sentenceWithBlank = "____ 困难 时 别 害怕 向 朋友 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "求助:qiúzhù", "别:bié", "时:shí"),
+        correctAnswer = "遇到,求助",
+        audioToSpeak = "遇到困难时别害怕向朋友求助。"
+    ),
+    Exercise(
+        id = "u236_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "搬家前我想征求一下家人的意见",
+        targetPinyin = "Bānjiā qián wǒ xiǎng zhēngqiú yíxià jiārénde yìjiàn",
+        targetTranslation = "Sebelum pindah rumah, saya ingin meminta pendapat keluarga dulu.",
+        sentenceWithBlank = "____ 前 我 想 征求 一下 家人的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("搬家:Bānjiā", "意见:yìjiàn", "征求:zhēngqiú", "想:xiǎng"),
+        correctAnswer = "搬家,意见",
+        audioToSpeak = "搬家前我想征求一下家人的意见。"
+    ),
+    Exercise(
         id = "u236_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

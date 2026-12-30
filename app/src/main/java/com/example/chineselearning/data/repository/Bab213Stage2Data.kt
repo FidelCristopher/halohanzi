@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab213Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u213_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "领奖台上运动员自豪地举起奖牌",
+        targetPinyin = "Lǐngjiǎngtái shàng yùndòngyuán zìháo de jǔ qǐ jiǎngpái",
+        targetTranslation = "Di podium atlet dengan bangga mengangkat medali.",
+        dialogueSpeakerText = "这次辩论赛我们班获得了季军",
+        dialogueSpeakerPinyin = "Zhè cì biànlùnsài wǒmen bān huòdé le jìjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("举:jǔ", "地:de", "运动员:yùndòngyuán", "自豪:zìháo", "上:shàng", "起:qǐ", "奖牌:jiǎngpái", "领奖台:Lǐngjiǎngtái"),
+        correctAnswer = "领奖台,上,运动员,自豪,地,举,起,奖牌",
+        audioToSpeak = "领奖台上运动员自豪地举起奖牌"
+    ),
+    Exercise(
+        id = "u213_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次辩论赛我们班获得了季军",
+        targetPinyin = "Zhè cì biànlùnsài wǒmen bān huòdé le jìjūn",
+        targetTranslation = "Pada lomba debat kali ini kelas kami meraih juara ketiga.",
+        dialogueSpeakerText = "领奖台上运动员自豪地举起奖牌",
+        dialogueSpeakerPinyin = "Lǐngjiǎngtái shàng yùndòngyuán zìháo de jǔ qǐ jiǎngpái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("获得:huòdé", "次:cì", "辩论赛:biànlùnsài", "我们:wǒmen", "这:Zhè", "季军:jìjūn", "班:bān", "了:le"),
+        correctAnswer = "这,次,辩论赛,我们,班,获得,了,季军",
+        audioToSpeak = "这次辩论赛我们班获得了季军"
+    ),
+    Exercise(
+        id = "u213_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "领奖台上运动员自豪地举起奖牌",
+        targetPinyin = "Lǐngjiǎngtái shàng yùndòngyuán zìháo de jǔ qǐ jiǎngpái",
+        targetTranslation = "Di podium atlet dengan bangga mengangkat medali.",
+        sentenceWithBlank = "____ 上 运动员 自豪 地 举 起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("领奖台:Lǐngjiǎngtái", "奖牌:jiǎngpái", "举:jǔ", "地:de"),
+        correctAnswer = "领奖台,奖牌",
+        audioToSpeak = "领奖台上运动员自豪地举起奖牌"
+    ),
+    Exercise(
+        id = "u213_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次辩论赛我们班获得了季军",
+        targetPinyin = "Zhè cì biànlùnsài wǒmen bān huòdé le jìjūn",
+        targetTranslation = "Pada lomba debat kali ini kelas kami meraih juara ketiga.",
+        sentenceWithBlank = "____ 次 辩论赛 我们 班 获得 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "季军:jìjūn", "获得:huòdé", "次:cì"),
+        correctAnswer = "这,季军",
+        audioToSpeak = "这次辩论赛我们班获得了季军"
+    ),
+    Exercise(
         id = "u213_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

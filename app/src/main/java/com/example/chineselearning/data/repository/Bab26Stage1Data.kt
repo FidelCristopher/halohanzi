@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab26Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u26_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我今天有点儿头疼",
+        targetPinyin = "Wǒ jīntiān yǒudiǎnr tóu téng",
+        targetTranslation = "Hari ini kepala saya agak pusing.",
+        dialogueSpeakerText = "你哪里觉得疼",
+        dialogueSpeakerPinyin = "Nǐ nǎlǐ juéde téng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("头:tóu", "疼:téng", "有点儿:yǒudiǎnr", "我:Wǒ", "今天:jīntiān"),
+        correctAnswer = "我,今天,有点儿,头,疼",
+        audioToSpeak = "我今天有点儿头疼。"
+    ),
+    Exercise(
+        id = "u26_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你哪里觉得疼",
+        targetPinyin = "Nǐ nǎlǐ juéde téng",
+        targetTranslation = "Bagian mana yang terasa nyeri?",
+        dialogueSpeakerText = "我今天有点儿头疼",
+        dialogueSpeakerPinyin = "Wǒ jīntiān yǒudiǎnr tóu téng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("觉得:juéde", "你:Nǐ", "哪里:nǎlǐ", "疼:téng"),
+        correctAnswer = "你,哪里,觉得,疼",
+        audioToSpeak = "你哪里觉得疼。"
+    ),
+    Exercise(
+        id = "u26_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我今天有点儿头疼",
+        targetPinyin = "Wǒ jīntiān yǒudiǎnr tóu téng",
+        targetTranslation = "Hari ini kepala saya agak pusing.",
+        sentenceWithBlank = "____ 今天 有点儿 头 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "疼:téng", "头:tóu", "有点儿:yǒudiǎnr"),
+        correctAnswer = "我,疼",
+        audioToSpeak = "我今天有点儿头疼。"
+    ),
+    Exercise(
+        id = "u26_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你哪里觉得疼",
+        targetPinyin = "Nǐ nǎlǐ juéde téng",
+        targetTranslation = "Bagian mana yang terasa nyeri?",
+        sentenceWithBlank = "____ 哪里 觉得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "疼:téng", "觉得:juéde", "哪里:nǎlǐ"),
+        correctAnswer = "你,疼",
+        audioToSpeak = "你哪里觉得疼。"
+    ),
+    Exercise(
         id = "u26_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

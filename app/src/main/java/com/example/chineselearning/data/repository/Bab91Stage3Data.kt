@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab91Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u91_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹正在学钢琴。",
+        targetPinyin = "Mèimei zhèngzài xué gāngqín.",
+        targetTranslation = "Adik perempuan sedang belajar piano.",
+        dialogueSpeakerText = "她的歌声很好听。",
+        dialogueSpeakerPinyin = "Tā de gēshēng hěn hǎotīng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学:xué", "妹妹:Mèimei", "正在:zhèngzài", "钢琴。:gāngqín."),
+        correctAnswer = "妹妹,正在,学,钢琴。",
+        audioToSpeak = "妹妹正在学钢琴。"
+    ),
+    Exercise(
+        id = "u91_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的歌声很好听。",
+        targetPinyin = "Tā de gēshēng hěn hǎotīng.",
+        targetTranslation = "Suara nyanyiannya sangat merdu.",
+        dialogueSpeakerText = "妹妹正在学钢琴。",
+        dialogueSpeakerPinyin = "Mèimei zhèngzài xué gāngqín.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "歌声:gēshēng", "很:hěn", "她:Tā", "好听。:hǎotīng."),
+        correctAnswer = "她,的,歌声,很,好听。",
+        audioToSpeak = "她的歌声很好听。"
+    ),
+    Exercise(
+        id = "u91_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹正在学钢琴。",
+        targetPinyin = "Mèimei zhèngzài xué gāngqín.",
+        targetTranslation = "Adik perempuan sedang belajar piano.",
+        sentenceWithBlank = "____ 正在 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "钢琴。:gāngqín.", "学:xué", "正在:zhèngzài"),
+        correctAnswer = "妹妹,钢琴。",
+        audioToSpeak = "妹妹正在学钢琴。"
+    ),
+    Exercise(
+        id = "u91_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的歌声很好听。",
+        targetPinyin = "Tā de gēshēng hěn hǎotīng.",
+        targetTranslation = "Suara nyanyiannya sangat merdu.",
+        sentenceWithBlank = "____ 的 歌声 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好听。:hǎotīng.", "的:de", "歌声:gēshēng"),
+        correctAnswer = "她,好听。",
+        audioToSpeak = "她的歌声很好听。"
+    ),
+    Exercise(
         id = "u91_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

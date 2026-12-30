@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab78Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u78_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他向我道歉了。",
+        targetPinyin = "Tā xiàng wǒ dàoqiàn le.",
+        targetTranslation = "Dia sudah meminta maaf kepada saya.",
+        dialogueSpeakerText = "老师指出了我的错误。",
+        dialogueSpeakerPinyin = "Lǎoshī zhǐchū le wǒde cuòwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "向:xiàng", "他:Tā", "道歉:dàoqiàn", "了。:le."),
+        correctAnswer = "他,向,我,道歉,了。",
+        audioToSpeak = "他向我道歉了。"
+    ),
+    Exercise(
+        id = "u78_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师指出了我的错误。",
+        targetPinyin = "Lǎoshī zhǐchū le wǒde cuòwù.",
+        targetTranslation = "Guru menunjukkan kesalahan saya.",
+        dialogueSpeakerText = "他向我道歉了。",
+        dialogueSpeakerPinyin = "Tā xiàng wǒ dàoqiàn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("指出:zhǐchū", "了:le", "老师:Lǎoshī", "我的:wǒde", "错误。:cuòwù."),
+        correctAnswer = "老师,指出,了,我的,错误。",
+        audioToSpeak = "老师指出了我的错误。"
+    ),
+    Exercise(
+        id = "u78_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他向我道歉了。",
+        targetPinyin = "Tā xiàng wǒ dàoqiàn le.",
+        targetTranslation = "Dia sudah meminta maaf kepada saya.",
+        sentenceWithBlank = "____ 向 我 道歉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "我:wǒ", "向:xiàng"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他向我道歉了。"
+    ),
+    Exercise(
+        id = "u78_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师指出了我的错误。",
+        targetPinyin = "Lǎoshī zhǐchū le wǒde cuòwù.",
+        targetTranslation = "Guru menunjukkan kesalahan saya.",
+        sentenceWithBlank = "____ 指出 了 我的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "错误。:cuòwù.", "指出:zhǐchū", "了:le"),
+        correctAnswer = "老师,错误。",
+        audioToSpeak = "老师指出了我的错误。"
+    ),
+    Exercise(
         id = "u78_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

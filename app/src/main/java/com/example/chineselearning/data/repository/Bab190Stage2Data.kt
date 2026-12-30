@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u190_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这瓶蜂蜜味道很纯",
+        targetPinyin = "Zhè píng fēngmì wèidào hěn chún",
+        targetTranslation = "Rasa madu botol ini sangat murni.",
+        dialogueSpeakerText = "她的想法很单纯没有坏心",
+        dialogueSpeakerPinyin = "Tā de xiǎngfǎ hěn dānchún méiyǒu huàixīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "纯:chún", "瓶:píng", "很:hěn", "味道:wèidào", "蜂蜜:fēngmì"),
+        correctAnswer = "这,瓶,蜂蜜,味道,很,纯",
+        audioToSpeak = "这瓶蜂蜜味道很纯"
+    ),
+    Exercise(
+        id = "u190_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的想法很单纯没有坏心",
+        targetPinyin = "Tā de xiǎngfǎ hěn dānchún méiyǒu huàixīn",
+        targetTranslation = "Pikirannya sangat polos tidak ada niat buruk.",
+        dialogueSpeakerText = "这瓶蜂蜜味道很纯",
+        dialogueSpeakerPinyin = "Zhè píng fēngmì wèidào hěn chún",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "没有:méiyǒu", "她:Tā", "想法:xiǎngfǎ", "很:hěn", "单纯:dānchún", "坏心:huàixīn"),
+        correctAnswer = "她,的,想法,很,单纯,没有,坏心",
+        audioToSpeak = "她的想法很单纯没有坏心"
+    ),
+    Exercise(
+        id = "u190_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这瓶蜂蜜味道很纯",
+        targetPinyin = "Zhè píng fēngmì wèidào hěn chún",
+        targetTranslation = "Rasa madu botol ini sangat murni.",
+        sentenceWithBlank = "____ 瓶 蜂蜜 味道 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "纯:chún", "瓶:píng", "很:hěn"),
+        correctAnswer = "这,纯",
+        audioToSpeak = "这瓶蜂蜜味道很纯"
+    ),
+    Exercise(
+        id = "u190_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的想法很单纯没有坏心",
+        targetPinyin = "Tā de xiǎngfǎ hěn dānchún méiyǒu huàixīn",
+        targetTranslation = "Pikirannya sangat polos tidak ada niat buruk.",
+        sentenceWithBlank = "____ 的 想法 很 单纯 没有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "坏心:huàixīn", "的:de", "没有:méiyǒu"),
+        correctAnswer = "她,坏心",
+        audioToSpeak = "她的想法很单纯没有坏心"
+    ),
+    Exercise(
         id = "u190_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

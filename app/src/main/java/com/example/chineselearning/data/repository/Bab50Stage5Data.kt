@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u50_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "后天上午有汉语考试",
+        targetPinyin = "Hòutiān shàngwǔ yǒu Hànyǔ kǎoshì",
+        targetTranslation = "Lusa pagi ada ujian bahasa Mandarin.",
+        dialogueSpeakerText = "刚才有人给你打电话",
+        dialogueSpeakerPinyin = "Gāngcái yǒurén gěi nǐ dǎdiànhuà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上午:shàngwǔ", "有:yǒu", "汉语:Hànyǔ", "后天:Hòutiān", "考试:kǎoshì"),
+        correctAnswer = "后天,上午,有,汉语,考试",
+        audioToSpeak = "后天上午有汉语考试。"
+    ),
+    Exercise(
+        id = "u50_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "刚才有人给你打电话",
+        targetPinyin = "Gāngcái yǒurén gěi nǐ dǎdiànhuà",
+        targetTranslation = "Tadi ada seseorang menelepon kamu.",
+        dialogueSpeakerText = "后天上午有汉语考试",
+        dialogueSpeakerPinyin = "Hòutiān shàngwǔ yǒu Hànyǔ kǎoshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有人:yǒurén", "给:gěi", "你:nǐ", "刚才:Gāngcái", "打电话:dǎdiànhuà"),
+        correctAnswer = "刚才,有人,给,你,打电话",
+        audioToSpeak = "刚才有人给你打电话。"
+    ),
+    Exercise(
+        id = "u50_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "后天上午有汉语考试",
+        targetPinyin = "Hòutiān shàngwǔ yǒu Hànyǔ kǎoshì",
+        targetTranslation = "Lusa pagi ada ujian bahasa Mandarin.",
+        sentenceWithBlank = "____ 上午 有 汉语 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("后天:Hòutiān", "考试:kǎoshì", "上午:shàngwǔ", "有:yǒu"),
+        correctAnswer = "后天,考试",
+        audioToSpeak = "后天上午有汉语考试。"
+    ),
+    Exercise(
+        id = "u50_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "刚才有人给你打电话",
+        targetPinyin = "Gāngcái yǒurén gěi nǐ dǎdiànhuà",
+        targetTranslation = "Tadi ada seseorang menelepon kamu.",
+        sentenceWithBlank = "____ 有人 给 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("刚才:Gāngcái", "打电话:dǎdiànhuà", "有人:yǒurén", "给:gěi"),
+        correctAnswer = "刚才,打电话",
+        audioToSpeak = "刚才有人给你打电话。"
+    ),
+    Exercise(
         id = "u50_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

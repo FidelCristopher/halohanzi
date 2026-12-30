@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u81_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我乘飞机去上海。",
+        targetPinyin = "Wǒ chéng fēijī qù Shànghǎi.",
+        targetTranslation = "Saya naik pesawat pergi ke Shanghai.",
+        dialogueSpeakerText = "机场里旅客很多。",
+        dialogueSpeakerPinyin = "Jīchǎng lǐ lǚkè hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("飞机:fēijī", "乘:chéng", "去:qù", "上海。:Shànghǎi.", "我:Wǒ"),
+        correctAnswer = "我,乘,飞机,去,上海。",
+        audioToSpeak = "我乘飞机去上海。"
+    ),
+    Exercise(
+        id = "u81_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "机场里旅客很多。",
+        targetPinyin = "Jīchǎng lǐ lǚkè hěnduō.",
+        targetTranslation = "Di dalam bandara ada banyak pelancong.",
+        dialogueSpeakerText = "我乘飞机去上海。",
+        dialogueSpeakerPinyin = "Wǒ chéng fēijī qù Shànghǎi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "旅客:lǚkè", "很多。:hěnduō.", "机场:Jīchǎng"),
+        correctAnswer = "机场,里,旅客,很多。",
+        audioToSpeak = "机场里旅客很多。"
+    ),
+    Exercise(
+        id = "u81_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我乘飞机去上海。",
+        targetPinyin = "Wǒ chéng fēijī qù Shànghǎi.",
+        targetTranslation = "Saya naik pesawat pergi ke Shanghai.",
+        sentenceWithBlank = "____ 乘 飞机 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上海。:Shànghǎi.", "飞机:fēijī", "乘:chéng"),
+        correctAnswer = "我,上海。",
+        audioToSpeak = "我乘飞机去上海。"
+    ),
+    Exercise(
+        id = "u81_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "机场里旅客很多。",
+        targetPinyin = "Jīchǎng lǐ lǚkè hěnduō.",
+        targetTranslation = "Di dalam bandara ada banyak pelancong.",
+        sentenceWithBlank = "____ 里 旅客 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("机场:Jīchǎng", "很多。:hěnduō.", "里:lǐ", "旅客:lǚkè"),
+        correctAnswer = "机场,很多。",
+        audioToSpeak = "机场里旅客很多。"
+    ),
+    Exercise(
         id = "u81_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

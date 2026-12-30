@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u145_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间里光线很好。",
+        targetPinyin = "Fángjiān lǐ guāngxiàn hěn hǎo.",
+        targetTranslation = "Cahaya di dalam kamar sangat bagus.",
+        dialogueSpeakerText = "未来一片光明。",
+        dialogueSpeakerPinyin = "Wèilái yīpiàn guāngmíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("光线:guāngxiàn", "房间:Fángjiān", "好。:hǎo.", "很:hěn", "里:lǐ"),
+        correctAnswer = "房间,里,光线,很,好。",
+        audioToSpeak = "房间里光线很好。"
+    ),
+    Exercise(
+        id = "u145_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "未来一片光明。",
+        targetPinyin = "Wèilái yīpiàn guāngmíng.",
+        targetTranslation = "Masa depan sangat cerah.",
+        dialogueSpeakerText = "房间里光线很好。",
+        dialogueSpeakerPinyin = "Fángjiān lǐ guāngxiàn hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("光明。:guāngmíng.", "未来:Wèilái", "一片:yīpiàn"),
+        correctAnswer = "未来,一片,光明。",
+        audioToSpeak = "未来一片光明。"
+    ),
+    Exercise(
+        id = "u145_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间里光线很好。",
+        targetPinyin = "Fángjiān lǐ guāngxiàn hěn hǎo.",
+        targetTranslation = "Cahaya di dalam kamar sangat bagus.",
+        sentenceWithBlank = "____ 里 光线 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间:Fángjiān", "好。:hǎo.", "光线:guāngxiàn", "很:hěn"),
+        correctAnswer = "房间,好。",
+        audioToSpeak = "房间里光线很好。"
+    ),
+    Exercise(
+        id = "u145_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "未来一片光明。",
+        targetPinyin = "Wèilái yīpiàn guāngmíng.",
+        targetTranslation = "Masa depan sangat cerah.",
+        sentenceWithBlank = "____ 一片 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("未来:Wèilái", "光明。:guāngmíng.", "一片:yīpiàn", "光线:guāngxiàn"),
+        correctAnswer = "未来,光明。",
+        audioToSpeak = "未来一片光明。"
+    ),
+    Exercise(
         id = "u145_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

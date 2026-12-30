@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u229_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机突然找不到让她感到有些不安",
+        targetPinyin = "Shǒujī tūrán zhǎobúdào ràng tā gǎndào yǒuxiē bù’ān",
+        targetTranslation = "Ponsel mendadak tak ketemu membuatnya merasa agak gelisah.",
+        dialogueSpeakerText = "春天的校园里处处洋溢着青春气息",
+        dialogueSpeakerPinyin = "Chūntiān de xiàoyuán lǐ chùchù yángyì zhe qīngchūn qìxī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("突然:tūrán", "让:ràng", "她:tā", "有些:yǒuxiē", "手机:Shǒujī", "找不到:zhǎobúdào", "感到:gǎndào", "不安:bù’ān"),
+        correctAnswer = "手机,突然,找不到,让,她,感到,有些,不安",
+        audioToSpeak = "手机突然找不到让她感到有些不安"
+    ),
+    Exercise(
+        id = "u229_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天的校园里处处洋溢着青春气息",
+        targetPinyin = "Chūntiān de xiàoyuán lǐ chùchù yángyì zhe qīngchūn qìxī",
+        targetTranslation = "Di kampus musim semi di mana-mana terasa suasana muda.",
+        dialogueSpeakerText = "手机突然找不到让她感到有些不安",
+        dialogueSpeakerPinyin = "Shǒujī tūrán zhǎobúdào ràng tā gǎndào yǒuxiē bù’ān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("青春:qīngchūn", "校园:xiàoyuán", "洋溢:yángyì", "里:lǐ", "着:zhe", "处处:chùchù", "气息:qìxī", "春天:Chūntiān", "的:de"),
+        correctAnswer = "春天,的,校园,里,处处,洋溢,着,青春,气息",
+        audioToSpeak = "春天的校园里处处洋溢着青春气息"
+    ),
+    Exercise(
+        id = "u229_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机突然找不到让她感到有些不安",
+        targetPinyin = "Shǒujī tūrán zhǎobúdào ràng tā gǎndào yǒuxiē bù’ān",
+        targetTranslation = "Ponsel mendadak tak ketemu membuatnya merasa agak gelisah.",
+        sentenceWithBlank = "____ 突然 找不到 让 她 感到 有些 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "不安:bù’ān", "突然:tūrán", "让:ràng"),
+        correctAnswer = "手机,不安",
+        audioToSpeak = "手机突然找不到让她感到有些不安"
+    ),
+    Exercise(
+        id = "u229_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天的校园里处处洋溢着青春气息",
+        targetPinyin = "Chūntiān de xiàoyuán lǐ chùchù yángyì zhe qīngchūn qìxī",
+        targetTranslation = "Di kampus musim semi di mana-mana terasa suasana muda.",
+        sentenceWithBlank = "____ 的 校园 里 处处 洋溢 着 青春 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "气息:qìxī", "青春:qīngchūn", "校园:xiàoyuán"),
+        correctAnswer = "春天,气息",
+        audioToSpeak = "春天的校园里处处洋溢着青春气息"
+    ),
+    Exercise(
         id = "u229_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u164_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新计划开始实施。",
+        targetPinyin = "Xīn jìhuà kāishǐ shíshī.",
+        targetTranslation = "Rencana baru mulai dilaksanakan.",
+        dialogueSpeakerText = "我们认真执行任务。",
+        dialogueSpeakerPinyin = "Wǒmen rènzhēn zhíxíng rènwu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开始:kāishǐ", "新:Xīn", "实施。:shíshī.", "计划:jìhuà"),
+        correctAnswer = "新,计划,开始,实施。",
+        audioToSpeak = "新计划开始实施。"
+    ),
+    Exercise(
+        id = "u164_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们认真执行任务。",
+        targetPinyin = "Wǒmen rènzhēn zhíxíng rènwu.",
+        targetTranslation = "Kami menjalankan tugas dengan sungguh-sungguh.",
+        dialogueSpeakerText = "新计划开始实施。",
+        dialogueSpeakerPinyin = "Xīn jìhuà kāishǐ shíshī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "执行:zhíxíng", "任务。:rènwu.", "认真:rènzhēn"),
+        correctAnswer = "我们,认真,执行,任务。",
+        audioToSpeak = "我们认真执行任务。"
+    ),
+    Exercise(
+        id = "u164_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新计划开始实施。",
+        targetPinyin = "Xīn jìhuà kāishǐ shíshī.",
+        targetTranslation = "Rencana baru mulai dilaksanakan.",
+        sentenceWithBlank = "____ 计划 开始 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "实施。:shíshī.", "开始:kāishǐ", "计划:jìhuà"),
+        correctAnswer = "新,实施。",
+        audioToSpeak = "新计划开始实施。"
+    ),
+    Exercise(
+        id = "u164_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们认真执行任务。",
+        targetPinyin = "Wǒmen rènzhēn zhíxíng rènwu.",
+        targetTranslation = "Kami menjalankan tugas dengan sungguh-sungguh.",
+        sentenceWithBlank = "____ 认真 执行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "任务。:rènwu.", "执行:zhíxíng", "认真:rènzhēn"),
+        correctAnswer = "我们,任务。",
+        audioToSpeak = "我们认真执行任务。"
+    ),
+    Exercise(
         id = "u164_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

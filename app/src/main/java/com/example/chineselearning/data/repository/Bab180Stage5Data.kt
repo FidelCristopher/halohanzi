@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u180_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有一副眼镜。",
+        targetPinyin = "Wǒ yǒu yī fù yǎnjìng.",
+        targetTranslation = "Saya punya sepasang kacamata.",
+        dialogueSpeakerText = "桌子上有一支笔。",
+        dialogueSpeakerPinyin = "Zhuōzishàng yǒu yī zhī bǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "一:yī", "副:fù", "眼镜。:yǎnjìng.", "有:yǒu"),
+        correctAnswer = "我,有,一,副,眼镜。",
+        audioToSpeak = "我有一副眼镜。"
+    ),
+    Exercise(
+        id = "u180_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有一支笔。",
+        targetPinyin = "Zhuōzishàng yǒu yī zhī bǐ.",
+        targetTranslation = "Di atas meja ada sebatang pena.",
+        dialogueSpeakerText = "我有一副眼镜。",
+        dialogueSpeakerPinyin = "Wǒ yǒu yī fù yǎnjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("笔。:bǐ.", "一:yī", "桌子上:Zhuōzishàng", "有:yǒu", "支:zhī"),
+        correctAnswer = "桌子上,有,一,支,笔。",
+        audioToSpeak = "桌子上有一支笔。"
+    ),
+    Exercise(
+        id = "u180_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有一副眼镜。",
+        targetPinyin = "Wǒ yǒu yī fù yǎnjìng.",
+        targetTranslation = "Saya punya sepasang kacamata.",
+        sentenceWithBlank = "____ 有 一 副 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "眼镜。:yǎnjìng.", "一:yī", "副:fù"),
+        correctAnswer = "我,眼镜。",
+        audioToSpeak = "我有一副眼镜。"
+    ),
+    Exercise(
+        id = "u180_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有一支笔。",
+        targetPinyin = "Zhuōzishàng yǒu yī zhī bǐ.",
+        targetTranslation = "Di atas meja ada sebatang pena.",
+        sentenceWithBlank = "____ 有 一 支 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子上:Zhuōzishàng", "笔。:bǐ.", "一:yī", "有:yǒu"),
+        correctAnswer = "桌子上,笔。",
+        audioToSpeak = "桌子上有一支笔。"
+    ),
+    Exercise(
         id = "u180_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

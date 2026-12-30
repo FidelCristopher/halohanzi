@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u99_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这葡萄很甜。",
+        targetPinyin = "Zhè pútao hěn tián.",
+        targetTranslation = "Anggur ini sangat manis.",
+        dialogueSpeakerText = "此路不通。",
+        dialogueSpeakerPinyin = "Cǐ lù bù tōng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("葡萄:pútao", "这:Zhè", "甜。:tián.", "很:hěn"),
+        correctAnswer = "这,葡萄,很,甜。",
+        audioToSpeak = "这葡萄很甜。"
+    ),
+    Exercise(
+        id = "u99_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "此路不通。",
+        targetPinyin = "Cǐ lù bù tōng.",
+        targetTranslation = "Jalan ini buntu.",
+        dialogueSpeakerText = "这葡萄很甜。",
+        dialogueSpeakerPinyin = "Zhè pútao hěn tián.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("通。:tōng.", "路:lù", "此:Cǐ", "不:bù"),
+        correctAnswer = "此,路,不,通。",
+        audioToSpeak = "此路不通。"
+    ),
+    Exercise(
+        id = "u99_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这葡萄很甜。",
+        targetPinyin = "Zhè pútao hěn tián.",
+        targetTranslation = "Anggur ini sangat manis.",
+        sentenceWithBlank = "____ 葡萄 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "甜。:tián.", "葡萄:pútao", "很:hěn"),
+        correctAnswer = "这,甜。",
+        audioToSpeak = "这葡萄很甜。"
+    ),
+    Exercise(
+        id = "u99_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "此路不通。",
+        targetPinyin = "Cǐ lù bù tōng.",
+        targetTranslation = "Jalan ini buntu.",
+        sentenceWithBlank = "____ 路 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("此:Cǐ", "通。:tōng.", "路:lù", "不:bù"),
+        correctAnswer = "此,通。",
+        audioToSpeak = "此路不通。"
+    ),
+    Exercise(
         id = "u99_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

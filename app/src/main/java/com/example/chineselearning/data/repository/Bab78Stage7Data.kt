@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab78Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u78_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请给我一张纸巾。",
+        targetPinyin = "Qǐng gěi wǒ yìzhāng zhǐjīn.",
+        targetTranslation = "Tolong beri saya selembar tisu.",
+        dialogueSpeakerText = "你闻这朵花。",
+        dialogueSpeakerPinyin = "Nǐ wén zhè duǒ huā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "纸巾。:zhǐjīn.", "给:gěi", "一张:yìzhāng", "请:Qǐng"),
+        correctAnswer = "请,给,我,一张,纸巾。",
+        audioToSpeak = "请给我一张纸巾。"
+    ),
+    Exercise(
+        id = "u78_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你闻这朵花。",
+        targetPinyin = "Nǐ wén zhè duǒ huā.",
+        targetTranslation = "Ciumlah bunga ini.",
+        dialogueSpeakerText = "请给我一张纸巾。",
+        dialogueSpeakerPinyin = "Qǐng gěi wǒ yìzhāng zhǐjīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("花。:huā.", "闻:wén", "你:Nǐ", "朵:duǒ", "这:zhè"),
+        correctAnswer = "你,闻,这,朵,花。",
+        audioToSpeak = "你闻这朵花。"
+    ),
+    Exercise(
+        id = "u78_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请给我一张纸巾。",
+        targetPinyin = "Qǐng gěi wǒ yìzhāng zhǐjīn.",
+        targetTranslation = "Tolong beri saya selembar tisu.",
+        sentenceWithBlank = "____ 给 我 一张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "纸巾。:zhǐjīn.", "我:wǒ", "给:gěi"),
+        correctAnswer = "请,纸巾。",
+        audioToSpeak = "请给我一张纸巾。"
+    ),
+    Exercise(
+        id = "u78_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你闻这朵花。",
+        targetPinyin = "Nǐ wén zhè duǒ huā.",
+        targetTranslation = "Ciumlah bunga ini.",
+        sentenceWithBlank = "____ 闻 这 朵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "花。:huā.", "闻:wén", "朵:duǒ"),
+        correctAnswer = "你,花。",
+        audioToSpeak = "你闻这朵花。"
+    ),
+    Exercise(
         id = "u78_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

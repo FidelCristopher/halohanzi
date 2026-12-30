@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u124_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我给手机充值了。",
+        targetPinyin = "Wǒ gěi shǒujī chōngzhí le.",
+        targetTranslation = "Saya sudah mengisi ulang pulsa ponsel.",
+        dialogueSpeakerText = "成都是四川省会。",
+        dialogueSpeakerPinyin = "Chéngdū shì Sìchuān shěnghuì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "给:gěi", "充值:chōngzhí", "手机:shǒujī", "我:Wǒ"),
+        correctAnswer = "我,给,手机,充值,了。",
+        audioToSpeak = "我给手机充值了。"
+    ),
+    Exercise(
+        id = "u124_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "成都是四川省会。",
+        targetPinyin = "Chéngdū shì Sìchuān shěnghuì.",
+        targetTranslation = "Chengdu adalah ibu kota Provinsi Sichuan.",
+        dialogueSpeakerText = "我给手机充值了。",
+        dialogueSpeakerPinyin = "Wǒ gěi shǒujī chōngzhí le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "四川:Sìchuān", "成都:Chéngdū", "省会。:shěnghuì."),
+        correctAnswer = "成都,是,四川,省会。",
+        audioToSpeak = "成都是四川省会。"
+    ),
+    Exercise(
+        id = "u124_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我给手机充值了。",
+        targetPinyin = "Wǒ gěi shǒujī chōngzhí le.",
+        targetTranslation = "Saya sudah mengisi ulang pulsa ponsel.",
+        sentenceWithBlank = "____ 给 手机 充值 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "给:gěi", "充值:chōngzhí"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我给手机充值了。"
+    ),
+    Exercise(
+        id = "u124_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "成都是四川省会。",
+        targetPinyin = "Chéngdū shì Sìchuān shěnghuì.",
+        targetTranslation = "Chengdu adalah ibu kota Provinsi Sichuan.",
+        sentenceWithBlank = "____ 是 四川 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("成都:Chéngdū", "省会。:shěnghuì.", "是:shì", "四川:Sìchuān"),
+        correctAnswer = "成都,省会。",
+        audioToSpeak = "成都是四川省会。"
+    ),
+    Exercise(
         id = "u124_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

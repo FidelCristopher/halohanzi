@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u249_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "客厅天花板上吊着一盏漂亮的水晶灯",
+        targetPinyin = "Kètīng tiānhuābǎn shàng diào zhe yìzhǎn piàoliangde shuǐjīngdēng",
+        targetTranslation = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah.",
+        dialogueSpeakerText = "行李箱已经塞满了再也装不下了",
+        dialogueSpeakerPinyin = "Xínglixiāng yǐjīng sāi mǎnle zàiyě zhuāngbú xià le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("漂亮的:piàoliangde", "天花板:tiānhuābǎn", "客厅:Kètīng", "吊:diào", "水晶灯:shuǐjīngdēng", "上:shàng", "一盏:yìzhǎn", "着:zhe"),
+        correctAnswer = "客厅,天花板,上,吊,着,一盏,漂亮的,水晶灯",
+        audioToSpeak = "客厅天花板上吊着一盏漂亮的水晶灯。"
+    ),
+    Exercise(
+        id = "u249_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "行李箱已经塞满了再也装不下了",
+        targetPinyin = "Xínglixiāng yǐjīng sāi mǎnle zàiyě zhuāngbú xià le",
+        targetTranslation = "Koper sudah terisi penuh sesak, tidak muat lagi.",
+        dialogueSpeakerText = "客厅天花板上吊着一盏漂亮的水晶灯",
+        dialogueSpeakerPinyin = "Kètīng tiānhuābǎn shàng diào zhe yìzhǎn piàoliangde shuǐjīngdēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("再也:zàiyě", "已经:yǐjīng", "装不:zhuāngbú", "了:le", "行李箱:Xínglixiāng", "满了:mǎnle", "塞:sāi", "下:xià"),
+        correctAnswer = "行李箱,已经,塞,满了,再也,装不,下,了",
+        audioToSpeak = "行李箱已经塞满了再也装不下了。"
+    ),
+    Exercise(
+        id = "u249_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "客厅天花板上吊着一盏漂亮的水晶灯",
+        targetPinyin = "Kètīng tiānhuābǎn shàng diào zhe yìzhǎn piàoliangde shuǐjīngdēng",
+        targetTranslation = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah.",
+        sentenceWithBlank = "____ 天花板 上 吊 着 一盏 漂亮的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("客厅:Kètīng", "水晶灯:shuǐjīngdēng", "漂亮的:piàoliangde", "天花板:tiānhuābǎn"),
+        correctAnswer = "客厅,水晶灯",
+        audioToSpeak = "客厅天花板上吊着一盏漂亮的水晶灯。"
+    ),
+    Exercise(
+        id = "u249_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "行李箱已经塞满了再也装不下了",
+        targetPinyin = "Xínglixiāng yǐjīng sāi mǎnle zàiyě zhuāngbú xià le",
+        targetTranslation = "Koper sudah terisi penuh sesak, tidak muat lagi.",
+        sentenceWithBlank = "____ 已经 塞 满了 再也 装不 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("行李箱:Xínglixiāng", "了:le", "再也:zàiyě", "已经:yǐjīng"),
+        correctAnswer = "行李箱,了",
+        audioToSpeak = "行李箱已经塞满了再也装不下了。"
+    ),
+    Exercise(
         id = "u249_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

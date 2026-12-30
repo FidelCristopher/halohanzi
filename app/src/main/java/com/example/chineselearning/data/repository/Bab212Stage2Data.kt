@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u212_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "适量的有氧运动对心脏非常有益",
+        targetPinyin = "Shìliàng de yǒuyǎng yùndòng duì xīnzàng fēicháng yǒuyì",
+        targetTranslation = "Olahraga aerobik secukupnya sangat baik untuk jantung.",
+        dialogueSpeakerText = "新鲜水果里含有丰富的维生素",
+        dialogueSpeakerPinyin = "Xīnxiān shuǐguǒ lǐ hányǒu fēngfù de wéishēngsù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("运动:yùndòng", "适量:Shìliàng", "有氧:yǒuyǎng", "对:duì", "心脏:xīnzàng", "有益:yǒuyì", "的:de", "非常:fēicháng"),
+        correctAnswer = "适量,的,有氧,运动,对,心脏,非常,有益",
+        audioToSpeak = "适量的有氧运动对心脏非常有益"
+    ),
+    Exercise(
+        id = "u212_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新鲜水果里含有丰富的维生素",
+        targetPinyin = "Xīnxiān shuǐguǒ lǐ hányǒu fēngfù de wéishēngsù",
+        targetTranslation = "Buah segar mengandung banyak vitamin.",
+        dialogueSpeakerText = "适量的有氧运动对心脏非常有益",
+        dialogueSpeakerPinyin = "Shìliàng de yǒuyǎng yùndòng duì xīnzàng fēicháng yǒuyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水果:shuǐguǒ", "里:lǐ", "丰富:fēngfù", "的:de", "新鲜:Xīnxiān", "含有:hányǒu", "维生素:wéishēngsù"),
+        correctAnswer = "新鲜,水果,里,含有,丰富,的,维生素",
+        audioToSpeak = "新鲜水果里含有丰富的维生素"
+    ),
+    Exercise(
+        id = "u212_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "适量的有氧运动对心脏非常有益",
+        targetPinyin = "Shìliàng de yǒuyǎng yùndòng duì xīnzàng fēicháng yǒuyì",
+        targetTranslation = "Olahraga aerobik secukupnya sangat baik untuk jantung.",
+        sentenceWithBlank = "____ 的 有氧 运动 对 心脏 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("适量:Shìliàng", "有益:yǒuyì", "运动:yùndòng", "有氧:yǒuyǎng"),
+        correctAnswer = "适量,有益",
+        audioToSpeak = "适量的有氧运动对心脏非常有益"
+    ),
+    Exercise(
+        id = "u212_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新鲜水果里含有丰富的维生素",
+        targetPinyin = "Xīnxiān shuǐguǒ lǐ hányǒu fēngfù de wéishēngsù",
+        targetTranslation = "Buah segar mengandung banyak vitamin.",
+        sentenceWithBlank = "____ 水果 里 含有 丰富 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新鲜:Xīnxiān", "维生素:wéishēngsù", "水果:shuǐguǒ", "里:lǐ"),
+        correctAnswer = "新鲜,维生素",
+        audioToSpeak = "新鲜水果里含有丰富的维生素"
+    ),
+    Exercise(
         id = "u212_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

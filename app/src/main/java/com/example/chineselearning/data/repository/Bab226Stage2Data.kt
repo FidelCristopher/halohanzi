@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u226_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下围棋是一项非常锻炼智力的运动",
+        targetPinyin = "Xià wéiqí shì yí xiàng fēicháng duànliàn zhìlì de yùndòng",
+        targetTranslation = "Bermain Go adalah kegiatan yang sangat melatih kecerdasan.",
+        dialogueSpeakerText = "请仔细核对账单上的金额数目",
+        dialogueSpeakerPinyin = "Qǐng zǐxì héduì zhàngdān shàng de jīn’é shùmù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下:Xià", "锻炼:duànliàn", "的:de", "项:xiàng", "非常:fēicháng", "运动:yùndòng", "围棋:wéiqí", "智力:zhìlì", "是:shì", "一:yí"),
+        correctAnswer = "下,围棋,是,一,项,非常,锻炼,智力,的,运动",
+        audioToSpeak = "下围棋是一项非常锻炼智力的运动"
+    ),
+    Exercise(
+        id = "u226_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请仔细核对账单上的金额数目",
+        targetPinyin = "Qǐng zǐxì héduì zhàngdān shàng de jīn’é shùmù",
+        targetTranslation = "Harap periksa teliti jumlah nominal di tagihan.",
+        dialogueSpeakerText = "下围棋是一项非常锻炼智力的运动",
+        dialogueSpeakerPinyin = "Xià wéiqí shì yí xiàng fēicháng duànliàn zhìlì de yùndòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上:shàng", "账单:zhàngdān", "核对:héduì", "金额:jīn’é", "请:Qǐng", "数目:shùmù", "的:de", "仔细:zǐxì"),
+        correctAnswer = "请,仔细,核对,账单,上,的,金额,数目",
+        audioToSpeak = "请仔细核对账单上的金额数目"
+    ),
+    Exercise(
+        id = "u226_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下围棋是一项非常锻炼智力的运动",
+        targetPinyin = "Xià wéiqí shì yí xiàng fēicháng duànliàn zhìlì de yùndòng",
+        targetTranslation = "Bermain Go adalah kegiatan yang sangat melatih kecerdasan.",
+        sentenceWithBlank = "____ 围棋 是 一 项 非常 锻炼 智力 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下:Xià", "运动:yùndòng", "锻炼:duànliàn", "的:de"),
+        correctAnswer = "下,运动",
+        audioToSpeak = "下围棋是一项非常锻炼智力的运动"
+    ),
+    Exercise(
+        id = "u226_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请仔细核对账单上的金额数目",
+        targetPinyin = "Qǐng zǐxì héduì zhàngdān shàng de jīn’é shùmù",
+        targetTranslation = "Harap periksa teliti jumlah nominal di tagihan.",
+        sentenceWithBlank = "____ 仔细 核对 账单 上 的 金额 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "数目:shùmù", "上:shàng", "账单:zhàngdān"),
+        correctAnswer = "请,数目",
+        audioToSpeak = "请仔细核对账单上的金额数目"
+    ),
+    Exercise(
         id = "u226_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

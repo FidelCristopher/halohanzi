@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u92_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐很喜欢艺术。",
+        targetPinyin = "Jiějie hěn xǐhuan yìshù.",
+        targetTranslation = "Kakak perempuan sangat menyukai seni.",
+        dialogueSpeakerText = "这幅画很美。",
+        dialogueSpeakerPinyin = "Zhè fú huà hěn měi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("艺术。:yìshù.", "喜欢:xǐhuan", "很:hěn", "姐姐:Jiějie"),
+        correctAnswer = "姐姐,很,喜欢,艺术。",
+        audioToSpeak = "姐姐很喜欢艺术。"
+    ),
+    Exercise(
+        id = "u92_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这幅画很美。",
+        targetPinyin = "Zhè fú huà hěn měi.",
+        targetTranslation = "Lukisan ini sangat indah.",
+        dialogueSpeakerText = "姐姐很喜欢艺术。",
+        dialogueSpeakerPinyin = "Jiějie hěn xǐhuan yìshù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "很:hěn", "美。:měi.", "幅:fú", "画:huà"),
+        correctAnswer = "这,幅,画,很,美。",
+        audioToSpeak = "这幅画很美。"
+    ),
+    Exercise(
+        id = "u92_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐很喜欢艺术。",
+        targetPinyin = "Jiějie hěn xǐhuan yìshù.",
+        targetTranslation = "Kakak perempuan sangat menyukai seni.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "艺术。:yìshù.", "喜欢:xǐhuan", "很:hěn"),
+        correctAnswer = "姐姐,艺术。",
+        audioToSpeak = "姐姐很喜欢艺术。"
+    ),
+    Exercise(
+        id = "u92_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这幅画很美。",
+        targetPinyin = "Zhè fú huà hěn měi.",
+        targetTranslation = "Lukisan ini sangat indah.",
+        sentenceWithBlank = "____ 幅 画 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "美。:měi.", "很:hěn", "幅:fú"),
+        correctAnswer = "这,美。",
+        audioToSpeak = "这幅画很美。"
+    ),
+    Exercise(
         id = "u92_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

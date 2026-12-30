@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u173_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她非常有魅力。",
+        targetPinyin = "Tā fēicháng yǒu mèilì.",
+        targetTranslation = "Dia sangat memiliki pesona.",
+        dialogueSpeakerText = "王小姐您好！",
+        dialogueSpeakerPinyin = "Wáng xiǎojiě nín hǎo!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("魅力。:mèilì.", "有:yǒu", "她:Tā", "非常:fēicháng"),
+        correctAnswer = "她,非常,有,魅力。",
+        audioToSpeak = "她非常有魅力。"
+    ),
+    Exercise(
+        id = "u173_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "王小姐您好！",
+        targetPinyin = "Wáng xiǎojiě nín hǎo!",
+        targetTranslation = "Halo Nona Wang!",
+        dialogueSpeakerText = "她非常有魅力。",
+        dialogueSpeakerPinyin = "Tā fēicháng yǒu mèilì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("您:nín", "好！:hǎo!", "王:Wáng", "小姐:xiǎojiě"),
+        correctAnswer = "王,小姐,您,好！",
+        audioToSpeak = "王小姐您好！"
+    ),
+    Exercise(
+        id = "u173_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她非常有魅力。",
+        targetPinyin = "Tā fēicháng yǒu mèilì.",
+        targetTranslation = "Dia sangat memiliki pesona.",
+        sentenceWithBlank = "____ 非常 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "魅力。:mèilì.", "有:yǒu", "非常:fēicháng"),
+        correctAnswer = "她,魅力。",
+        audioToSpeak = "她非常有魅力。"
+    ),
+    Exercise(
+        id = "u173_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "王小姐您好！",
+        targetPinyin = "Wáng xiǎojiě nín hǎo!",
+        targetTranslation = "Halo Nona Wang!",
+        sentenceWithBlank = "____ 小姐 您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("王:Wáng", "好！:hǎo!", "您:nín", "小姐:xiǎojiě"),
+        correctAnswer = "王,好！",
+        audioToSpeak = "王小姐您好！"
+    ),
+    Exercise(
         id = "u173_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

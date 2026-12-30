@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u72_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事很有趣。",
+        targetPinyin = "Zhège gùshi hěn yǒuqù.",
+        targetTranslation = "Cerita ini sangat menarik.",
+        dialogueSpeakerText = "今晚很浪漫。",
+        dialogueSpeakerPinyin = "Jīnwǎn hěn làngmàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "故事:gùshi", "有趣。:yǒuqù.", "很:hěn"),
+        correctAnswer = "这个,故事,很,有趣。",
+        audioToSpeak = "这个故事很有趣。"
+    ),
+    Exercise(
+        id = "u72_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚很浪漫。",
+        targetPinyin = "Jīnwǎn hěn làngmàn.",
+        targetTranslation = "Malam ini sangat romantis.",
+        dialogueSpeakerText = "这个故事很有趣。",
+        dialogueSpeakerPinyin = "Zhège gùshi hěn yǒuqù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今晚:Jīnwǎn", "浪漫。:làngmàn.", "很:hěn"),
+        correctAnswer = "今晚,很,浪漫。",
+        audioToSpeak = "今晚很浪漫。"
+    ),
+    Exercise(
+        id = "u72_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事很有趣。",
+        targetPinyin = "Zhège gùshi hěn yǒuqù.",
+        targetTranslation = "Cerita ini sangat menarik.",
+        sentenceWithBlank = "____ 故事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "有趣。:yǒuqù.", "故事:gùshi", "很:hěn"),
+        correctAnswer = "这个,有趣。",
+        audioToSpeak = "这个故事很有趣。"
+    ),
+    Exercise(
+        id = "u72_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚很浪漫。",
+        targetPinyin = "Jīnwǎn hěn làngmàn.",
+        targetTranslation = "Malam ini sangat romantis.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "浪漫。:làngmàn.", "很:hěn", "这个:Zhège"),
+        correctAnswer = "今晚,浪漫。",
+        audioToSpeak = "今晚很浪漫。"
+    ),
+    Exercise(
         id = "u72_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

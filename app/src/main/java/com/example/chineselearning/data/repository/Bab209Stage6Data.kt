@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u209_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别看他很低调其实是个象棋高手",
+        targetPinyin = "Bié kàn tā hěn dīdiào qíshí shì ge xiàngqí gāoshǒu",
+        targetTranslation = "Jangan lihat dia rendah hati, sebenarnya dia jagoan catur.",
+        dialogueSpeakerText = "姐姐高中选的是理科数学成绩特别好",
+        dialogueSpeakerPinyin = "Jiějie gāozhōng xuǎn de shì lǐkē shùxué chéngjì tèbié hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("高手:gāoshǒu", "别:Bié", "个:ge", "很:hěn", "是:shì", "他:tā", "象棋:xiàngqí", "其实:qíshí", "看:kàn", "低调:dīdiào"),
+        correctAnswer = "别,看,他,很,低调,其实,是,个,象棋,高手",
+        audioToSpeak = "别看他很低调其实是个象棋高手"
+    ),
+    Exercise(
+        id = "u209_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐高中选的是理科数学成绩特别好",
+        targetPinyin = "Jiějie gāozhōng xuǎn de shì lǐkē shùxué chéngjì tèbié hǎo",
+        targetTranslation = "Kakak saat SMA memilih jurusan IPA, nilai matematikanya sangat bagus.",
+        dialogueSpeakerText = "别看他很低调其实是个象棋高手",
+        dialogueSpeakerPinyin = "Bié kàn tā hěn dīdiào qíshí shì ge xiàngqí gāoshǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("选:xuǎn", "好:hǎo", "的:de", "是:shì", "特别:tèbié", "成绩:chéngjì", "姐姐:Jiějie", "数学:shùxué", "理科:lǐkē", "高中:gāozhōng"),
+        correctAnswer = "姐姐,高中,选,的,是,理科,数学,成绩,特别,好",
+        audioToSpeak = "姐姐高中选的是理科数学成绩特别好"
+    ),
+    Exercise(
+        id = "u209_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别看他很低调其实是个象棋高手",
+        targetPinyin = "Bié kàn tā hěn dīdiào qíshí shì ge xiàngqí gāoshǒu",
+        targetTranslation = "Jangan lihat dia rendah hati, sebenarnya dia jagoan catur.",
+        sentenceWithBlank = "____ 看 他 很 低调 其实 是 个 象棋 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "高手:gāoshǒu", "个:ge", "很:hěn"),
+        correctAnswer = "别,高手",
+        audioToSpeak = "别看他很低调其实是个象棋高手"
+    ),
+    Exercise(
+        id = "u209_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐高中选的是理科数学成绩特别好",
+        targetPinyin = "Jiějie gāozhōng xuǎn de shì lǐkē shùxué chéngjì tèbié hǎo",
+        targetTranslation = "Kakak saat SMA memilih jurusan IPA, nilai matematikanya sangat bagus.",
+        sentenceWithBlank = "____ 高中 选 的 是 理科 数学 成绩 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "好:hǎo", "选:xuǎn", "的:de"),
+        correctAnswer = "姐姐,好",
+        audioToSpeak = "姐姐高中选的是理科数学成绩特别好"
+    ),
+    Exercise(
         id = "u209_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

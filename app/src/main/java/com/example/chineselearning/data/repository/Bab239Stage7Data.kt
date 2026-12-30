@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u239_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "童话故事里有一位善良的国王",
+        targetPinyin = "Tónghuà gùshi lǐ yǒuyíwèi shànliángde guówáng",
+        targetTranslation = "Di dalam cerita dongeng ada seorang raja yang baik hati.",
+        dialogueSpeakerText = "人类早就实现了登上月球的梦想",
+        dialogueSpeakerPinyin = "Rénlèi zǎojiù shíxiànle dēngshàng yuèqiú de mèngxiǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("国王:guówáng", "有一位:yǒuyíwèi", "故事:gùshi", "里:lǐ", "善良的:shànliángde", "童话:Tónghuà"),
+        correctAnswer = "童话,故事,里,有一位,善良的,国王",
+        audioToSpeak = "童话故事里有一位善良的国王。"
+    ),
+    Exercise(
+        id = "u239_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人类早就实现了登上月球的梦想",
+        targetPinyin = "Rénlèi zǎojiù shíxiànle dēngshàng yuèqiú de mèngxiǎng",
+        targetTranslation = "Manusia sejak lama telah mewujudkan impian mendarat di bulan.",
+        dialogueSpeakerText = "童话故事里有一位善良的国王",
+        dialogueSpeakerPinyin = "Tónghuà gùshi lǐ yǒuyíwèi shànliángde guówáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("实现了:shíxiànle", "早就:zǎojiù", "人类:Rénlèi", "的:de", "登上:dēngshàng", "月球:yuèqiú", "梦想:mèngxiǎng"),
+        correctAnswer = "人类,早就,实现了,登上,月球,的,梦想",
+        audioToSpeak = "人类早就实现了登上月球的梦想。"
+    ),
+    Exercise(
+        id = "u239_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "童话故事里有一位善良的国王",
+        targetPinyin = "Tónghuà gùshi lǐ yǒuyíwèi shànliángde guówáng",
+        targetTranslation = "Di dalam cerita dongeng ada seorang raja yang baik hati.",
+        sentenceWithBlank = "____ 故事 里 有一位 善良的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("童话:Tónghuà", "国王:guówáng", "有一位:yǒuyíwèi", "故事:gùshi"),
+        correctAnswer = "童话,国王",
+        audioToSpeak = "童话故事里有一位善良的国王。"
+    ),
+    Exercise(
+        id = "u239_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人类早就实现了登上月球的梦想",
+        targetPinyin = "Rénlèi zǎojiù shíxiànle dēngshàng yuèqiú de mèngxiǎng",
+        targetTranslation = "Manusia sejak lama telah mewujudkan impian mendarat di bulan.",
+        sentenceWithBlank = "____ 早就 实现了 登上 月球 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人类:Rénlèi", "梦想:mèngxiǎng", "实现了:shíxiànle", "早就:zǎojiù"),
+        correctAnswer = "人类,梦想",
+        audioToSpeak = "人类早就实现了登上月球的梦想。"
+    ),
+    Exercise(
         id = "u239_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

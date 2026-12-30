@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u274_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快瞧窗外天空中出现了一道漂亮的彩虹",
+        targetPinyin = "Kuài qiáo chuāngwài tiānkōngzhōng chūxiànle yídào piàoliangde cǎihóng",
+        targetTranslation = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah!",
+        dialogueSpeakerText = "公园湖边立着一块提醒注意安全的牌子",
+        dialogueSpeakerPinyin = "Gōngyuán húbiān lìzhe yíkuài tíxǐng zhùyì'ānquán de páizi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快:Kuài", "天空中:tiānkōngzhōng", "窗外:chuāngwài", "彩虹:cǎihóng", "出现了:chūxiànle", "漂亮的:piàoliangde", "瞧:qiáo", "一道:yídào"),
+        correctAnswer = "快,瞧,窗外,天空中,出现了,一道,漂亮的,彩虹",
+        audioToSpeak = "快瞧窗外天空中出现了一道漂亮的彩虹。"
+    ),
+    Exercise(
+        id = "u274_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园湖边立着一块提醒注意安全的牌子",
+        targetPinyin = "Gōngyuán húbiān lìzhe yíkuài tíxǐng zhùyì'ānquán de páizi",
+        targetTranslation = "Di tepi danau taman berdiri papan pengingat keselamatan.",
+        dialogueSpeakerText = "快瞧窗外天空中出现了一道漂亮的彩虹",
+        dialogueSpeakerPinyin = "Kuài qiáo chuāngwài tiānkōngzhōng chūxiànle yídào piàoliangde cǎihóng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提醒:tíxǐng", "一块:yíkuài", "的:de", "湖边:húbiān", "注意安全:zhùyì'ānquán", "立着:lìzhe", "牌子:páizi", "公园:Gōngyuán"),
+        correctAnswer = "公园,湖边,立着,一块,提醒,注意安全,的,牌子",
+        audioToSpeak = "公园湖边立着一块提醒注意安全的牌子。"
+    ),
+    Exercise(
+        id = "u274_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快瞧窗外天空中出现了一道漂亮的彩虹",
+        targetPinyin = "Kuài qiáo chuāngwài tiānkōngzhōng chūxiànle yídào piàoliangde cǎihóng",
+        targetTranslation = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah!",
+        sentenceWithBlank = "____ 瞧 窗外 天空中 出现了 一道 漂亮的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "彩虹:cǎihóng", "天空中:tiānkōngzhōng", "窗外:chuāngwài"),
+        correctAnswer = "快,彩虹",
+        audioToSpeak = "快瞧窗外天空中出现了一道漂亮的彩虹。"
+    ),
+    Exercise(
+        id = "u274_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园湖边立着一块提醒注意安全的牌子",
+        targetPinyin = "Gōngyuán húbiān lìzhe yíkuài tíxǐng zhùyì'ānquán de páizi",
+        targetTranslation = "Di tepi danau taman berdiri papan pengingat keselamatan.",
+        sentenceWithBlank = "____ 湖边 立着 一块 提醒 注意安全 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "牌子:páizi", "提醒:tíxǐng", "一块:yíkuài"),
+        correctAnswer = "公园,牌子",
+        audioToSpeak = "公园湖边立着一块提醒注意安全的牌子。"
+    ),
+    Exercise(
         id = "u274_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

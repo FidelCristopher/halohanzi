@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u40_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "上课要认真记笔记",
+        targetPinyin = "Shàngkè yào rènzhēn jì bǐjì",
+        targetTranslation = "Saat pelajaran harus tekun mencatat.",
+        dialogueSpeakerText = "我买了新笔记本",
+        dialogueSpeakerPinyin = "Wǒ mǎi le xīn bǐjìběn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上课:Shàngkè", "认真:rènzhēn", "要:yào", "记:jì", "笔记:bǐjì"),
+        correctAnswer = "上课,要,认真,记,笔记",
+        audioToSpeak = "上课要认真记笔记。"
+    ),
+    Exercise(
+        id = "u40_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了新笔记本",
+        targetPinyin = "Wǒ mǎi le xīn bǐjìběn",
+        targetTranslation = "Saya membeli buku catatan baru.",
+        dialogueSpeakerText = "上课要认真记笔记",
+        dialogueSpeakerPinyin = "Shàngkè yào rènzhēn jì bǐjì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("笔记本:bǐjìběn", "新:xīn", "我:Wǒ", "了:le", "买:mǎi"),
+        correctAnswer = "我,买,了,新,笔记本",
+        audioToSpeak = "我买了新笔记本。"
+    ),
+    Exercise(
+        id = "u40_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "上课要认真记笔记",
+        targetPinyin = "Shàngkè yào rènzhēn jì bǐjì",
+        targetTranslation = "Saat pelajaran harus tekun mencatat.",
+        sentenceWithBlank = "____ 要 认真 记 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("上课:Shàngkè", "笔记:bǐjì", "认真:rènzhēn", "要:yào"),
+        correctAnswer = "上课,笔记",
+        audioToSpeak = "上课要认真记笔记。"
+    ),
+    Exercise(
+        id = "u40_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了新笔记本",
+        targetPinyin = "Wǒ mǎi le xīn bǐjìběn",
+        targetTranslation = "Saya membeli buku catatan baru.",
+        sentenceWithBlank = "____ 买 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "笔记本:bǐjìběn", "新:xīn", "了:le"),
+        correctAnswer = "我,笔记本",
+        audioToSpeak = "我买了新笔记本。"
+    ),
+    Exercise(
         id = "u40_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

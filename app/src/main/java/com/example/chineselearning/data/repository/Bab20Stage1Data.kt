@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u20_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面路口往左拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
+        targetTranslation = "Di persimpangan depan belok kiri.",
+        dialogueSpeakerText = "书店在银行左边",
+        dialogueSpeakerPinyin = "Shūdiàn zài yínháng zuǒbian",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("路口:lùkǒu", "左:zuǒ", "往:wǎng", "前面:Qiánmiàn", "拐:guǎi"),
+        correctAnswer = "前面,路口,往,左,拐",
+        audioToSpeak = "前面路口往左拐。"
+    ),
+    Exercise(
+        id = "u20_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "书店在银行左边",
+        targetPinyin = "Shūdiàn zài yínháng zuǒbian",
+        targetTranslation = "Toko buku ada di sebelah kiri bank.",
+        dialogueSpeakerText = "前面路口往左拐",
+        dialogueSpeakerPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("左边:zuǒbian", "银行:yínháng", "书店:Shūdiàn", "在:zài"),
+        correctAnswer = "书店,在,银行,左边",
+        audioToSpeak = "书店在银行左边。"
+    ),
+    Exercise(
+        id = "u20_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面路口往左拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
+        targetTranslation = "Di persimpangan depan belok kiri.",
+        sentenceWithBlank = "____ 路口 往 左 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "拐:guǎi", "路口:lùkǒu", "左:zuǒ"),
+        correctAnswer = "前面,拐",
+        audioToSpeak = "前面路口往左拐。"
+    ),
+    Exercise(
+        id = "u20_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "书店在银行左边",
+        targetPinyin = "Shūdiàn zài yínháng zuǒbian",
+        targetTranslation = "Toko buku ada di sebelah kiri bank.",
+        sentenceWithBlank = "____ 在 银行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("书店:Shūdiàn", "左边:zuǒbian", "银行:yínháng", "在:zài"),
+        correctAnswer = "书店,左边",
+        audioToSpeak = "书店在银行左边。"
+    ),
+    Exercise(
         id = "u20_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

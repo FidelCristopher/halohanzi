@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u230_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这份新工作不仅薪水丰厚发展空间也大",
+        targetPinyin = "Zhèfèn xīn gōngzuò bùjǐn xīnshui fēnghòu fāzhǎn kōngjiān yě dà",
+        targetTranslation = "Pekerjaan baru ini bukan hanya gajinya bagus tapi prospeknya juga luas.",
+        dialogueSpeakerText = "她喜欢味道清淡的花香型香水",
+        dialogueSpeakerPinyin = "Tā xǐhuan wèidào qīngdàn de huāxiāng xíng xiāngshuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不仅:bùjǐn", "大:dà", "发展:fāzhǎn", "空间:kōngjiān", "这份:Zhèfèn", "也:yě", "新:xīn", "薪水:xīnshui", "丰厚:fēnghòu", "工作:gōngzuò"),
+        correctAnswer = "这份,新,工作,不仅,薪水,丰厚,发展,空间,也,大",
+        audioToSpeak = "这份新工作不仅薪水丰厚发展空间也大"
+    ),
+    Exercise(
+        id = "u230_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她喜欢味道清淡的花香型香水",
+        targetPinyin = "Tā xǐhuan wèidào qīngdàn de huāxiāng xíng xiāngshuǐ",
+        targetTranslation = "Dia suka parfum beraroma bunga yang lembut.",
+        dialogueSpeakerText = "这份新工作不仅薪水丰厚发展空间也大",
+        dialogueSpeakerPinyin = "Zhèfèn xīn gōngzuò bùjǐn xīnshui fēnghòu fāzhǎn kōngjiān yě dà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("清淡:qīngdàn", "喜欢:xǐhuan", "的:de", "香水:xiāngshuǐ", "花香:huāxiāng", "味道:wèidào", "型:xíng", "她:Tā"),
+        correctAnswer = "她,喜欢,味道,清淡,的,花香,型,香水",
+        audioToSpeak = "她喜欢味道清淡的花香型香水"
+    ),
+    Exercise(
+        id = "u230_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这份新工作不仅薪水丰厚发展空间也大",
+        targetPinyin = "Zhèfèn xīn gōngzuò bùjǐn xīnshui fēnghòu fāzhǎn kōngjiān yě dà",
+        targetTranslation = "Pekerjaan baru ini bukan hanya gajinya bagus tapi prospeknya juga luas.",
+        sentenceWithBlank = "____ 新 工作 不仅 薪水 丰厚 发展 空间 也 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这份:Zhèfèn", "大:dà", "不仅:bùjǐn", "发展:fāzhǎn"),
+        correctAnswer = "这份,大",
+        audioToSpeak = "这份新工作不仅薪水丰厚发展空间也大"
+    ),
+    Exercise(
+        id = "u230_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她喜欢味道清淡的花香型香水",
+        targetPinyin = "Tā xǐhuan wèidào qīngdàn de huāxiāng xíng xiāngshuǐ",
+        targetTranslation = "Dia suka parfum beraroma bunga yang lembut.",
+        sentenceWithBlank = "____ 喜欢 味道 清淡 的 花香 型 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "香水:xiāngshuǐ", "清淡:qīngdàn", "喜欢:xǐhuan"),
+        correctAnswer = "她,香水",
+        audioToSpeak = "她喜欢味道清淡的花香型香水"
+    ),
+    Exercise(
         id = "u230_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab255Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u255_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大学毕业后她从事新媒体内容运营",
+        targetPinyin = "Dàxué bìyè hòu tā cóngshì xīnméitǐ nèiróng yùnyíng",
+        targetTranslation = "Setelah lulus kuliah, dia bekerja di bidang konten media baru.",
+        dialogueSpeakerText = "现在教室里都装有先进的多媒体设备",
+        dialogueSpeakerPinyin = "Xiànzài jiàoshì lǐ dōu zhuāngyǒu xiānjìnde duōméitǐ shèbèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大学:Dàxué", "运营:yùnyíng", "内容:nèiróng", "她:tā", "从事:cóngshì", "新媒体:xīnméitǐ", "后:hòu", "毕业:bìyè"),
+        correctAnswer = "大学,毕业,后,她,从事,新媒体,内容,运营",
+        audioToSpeak = "大学毕业后她从事新媒体内容运营。"
+    ),
+    Exercise(
+        id = "u255_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在教室里都装有先进的多媒体设备",
+        targetPinyin = "Xiànzài jiàoshì lǐ dōu zhuāngyǒu xiānjìnde duōméitǐ shèbèi",
+        targetTranslation = "Sekarang ruang kelas sudah dilengkapi perangkat multimedia canggih.",
+        dialogueSpeakerText = "大学毕业后她从事新媒体内容运营",
+        dialogueSpeakerPinyin = "Dàxué bìyè hòu tā cóngshì xīnméitǐ nèiróng yùnyíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "先进的:xiānjìnde", "装有:zhuāngyǒu", "现在:Xiànzài", "都:dōu", "教室:jiàoshì", "多媒体:duōméitǐ", "设备:shèbèi"),
+        correctAnswer = "现在,教室,里,都,装有,先进的,多媒体,设备",
+        audioToSpeak = "现在教室里都装有先进的多媒体设备。"
+    ),
+    Exercise(
+        id = "u255_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大学毕业后她从事新媒体内容运营",
+        targetPinyin = "Dàxué bìyè hòu tā cóngshì xīnméitǐ nèiróng yùnyíng",
+        targetTranslation = "Setelah lulus kuliah, dia bekerja di bidang konten media baru.",
+        sentenceWithBlank = "____ 毕业 后 她 从事 新媒体 内容 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大学:Dàxué", "运营:yùnyíng", "内容:nèiróng", "她:tā"),
+        correctAnswer = "大学,运营",
+        audioToSpeak = "大学毕业后她从事新媒体内容运营。"
+    ),
+    Exercise(
+        id = "u255_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在教室里都装有先进的多媒体设备",
+        targetPinyin = "Xiànzài jiàoshì lǐ dōu zhuāngyǒu xiānjìnde duōméitǐ shèbèi",
+        targetTranslation = "Sekarang ruang kelas sudah dilengkapi perangkat multimedia canggih.",
+        sentenceWithBlank = "____ 教室 里 都 装有 先进的 多媒体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "设备:shèbèi", "里:lǐ", "先进的:xiānjìnde"),
+        correctAnswer = "现在,设备",
+        audioToSpeak = "现在教室里都装有先进的多媒体设备。"
+    ),
+    Exercise(
         id = "u255_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u248_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水在零度以下会结冰变成固体",
+        targetPinyin = "Shuǐ zài língdù yǐxià huì jiébīng biànchéng gùtǐ",
+        targetTranslation = "Air di bawah nol derajat akan membeku menjadi zat padat.",
+        dialogueSpeakerText = "坐飞机时随身携带的液体不能超量",
+        dialogueSpeakerPinyin = "Zuòfēijī shí suíshēn xiédài de yètǐ bùnéng chāoliàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("以下:yǐxià", "固体:gùtǐ", "结冰:jiébīng", "在:zài", "会:huì", "水:Shuǐ", "变成:biànchéng", "零度:língdù"),
+        correctAnswer = "水,在,零度,以下,会,结冰,变成,固体",
+        audioToSpeak = "水在零度以下会结冰变成固体。"
+    ),
+    Exercise(
+        id = "u248_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐飞机时随身携带的液体不能超量",
+        targetPinyin = "Zuòfēijī shí suíshēn xiédài de yètǐ bùnéng chāoliàng",
+        targetTranslation = "Saat naik pesawat, cairan yang dibawa ke kabin tidak boleh melebihi batas.",
+        dialogueSpeakerText = "水在零度以下会结冰变成固体",
+        dialogueSpeakerPinyin = "Shuǐ zài língdù yǐxià huì jiébīng biànchéng gùtǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坐飞机:Zuòfēijī", "的:de", "携带:xiédài", "时:shí", "随身:suíshēn", "液体:yètǐ", "超量:chāoliàng", "不能:bùnéng"),
+        correctAnswer = "坐飞机,时,随身,携带,的,液体,不能,超量",
+        audioToSpeak = "坐飞机时随身携带的液体不能超量。"
+    ),
+    Exercise(
+        id = "u248_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水在零度以下会结冰变成固体",
+        targetPinyin = "Shuǐ zài língdù yǐxià huì jiébīng biànchéng gùtǐ",
+        targetTranslation = "Air di bawah nol derajat akan membeku menjadi zat padat.",
+        sentenceWithBlank = "____ 在 零度 以下 会 结冰 变成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "固体:gùtǐ", "以下:yǐxià", "结冰:jiébīng"),
+        correctAnswer = "水,固体",
+        audioToSpeak = "水在零度以下会结冰变成固体。"
+    ),
+    Exercise(
+        id = "u248_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐飞机时随身携带的液体不能超量",
+        targetPinyin = "Zuòfēijī shí suíshēn xiédài de yètǐ bùnéng chāoliàng",
+        targetTranslation = "Saat naik pesawat, cairan yang dibawa ke kabin tidak boleh melebihi batas.",
+        sentenceWithBlank = "____ 时 随身 携带 的 液体 不能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐飞机:Zuòfēijī", "超量:chāoliàng", "的:de", "携带:xiédài"),
+        correctAnswer = "坐飞机,超量",
+        audioToSpeak = "坐飞机时随身携带的液体不能超量。"
+    ),
+    Exercise(
         id = "u248_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

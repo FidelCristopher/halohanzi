@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u152_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我尽量早点到。",
+        targetPinyin = "Wǒ jǐnliàng zǎodiǎn dào.",
+        targetTranslation = "Saya usahakan datang lebih awal.",
+        dialogueSpeakerText = "最初我也不懂。",
+        dialogueSpeakerPinyin = "Zuìchū wǒ yě bù dǒng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("尽量:jǐnliàng", "早点:zǎodiǎn", "我:Wǒ", "到。:dào."),
+        correctAnswer = "我,尽量,早点,到。",
+        audioToSpeak = "我尽量早点到。"
+    ),
+    Exercise(
+        id = "u152_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最初我也不懂。",
+        targetPinyin = "Zuìchū wǒ yě bù dǒng.",
+        targetTranslation = "Pada awalnya saya juga tidak mengerti.",
+        dialogueSpeakerText = "我尽量早点到。",
+        dialogueSpeakerPinyin = "Wǒ jǐnliàng zǎodiǎn dào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("最初:Zuìchū", "我:wǒ", "懂。:dǒng.", "不:bù", "也:yě"),
+        correctAnswer = "最初,我,也,不,懂。",
+        audioToSpeak = "最初我也不懂。"
+    ),
+    Exercise(
+        id = "u152_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我尽量早点到。",
+        targetPinyin = "Wǒ jǐnliàng zǎodiǎn dào.",
+        targetTranslation = "Saya usahakan datang lebih awal.",
+        sentenceWithBlank = "____ 尽量 早点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "到。:dào.", "尽量:jǐnliàng", "早点:zǎodiǎn"),
+        correctAnswer = "我,到。",
+        audioToSpeak = "我尽量早点到。"
+    ),
+    Exercise(
+        id = "u152_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最初我也不懂。",
+        targetPinyin = "Zuìchū wǒ yě bù dǒng.",
+        targetTranslation = "Pada awalnya saya juga tidak mengerti.",
+        sentenceWithBlank = "____ 我 也 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最初:Zuìchū", "懂。:dǒng.", "我:wǒ", "不:bù"),
+        correctAnswer = "最初,懂。",
+        audioToSpeak = "最初我也不懂。"
+    ),
+    Exercise(
         id = "u152_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

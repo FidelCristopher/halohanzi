@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u147_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这很有必要。",
+        targetPinyin = "Zhè hěn yǒu bìyào.",
+        targetTranslation = "Ini sangat diperlukan.",
+        dialogueSpeakerText = "今天是特殊日子。",
+        dialogueSpeakerPinyin = "Jīntiān shì tèshū rìzi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "这:Zhè", "有:yǒu", "必要。:bìyào."),
+        correctAnswer = "这,很,有,必要。",
+        audioToSpeak = "这很有必要。"
+    ),
+    Exercise(
+        id = "u147_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天是特殊日子。",
+        targetPinyin = "Jīntiān shì tèshū rìzi.",
+        targetTranslation = "Hari ini adalah hari istimewa.",
+        dialogueSpeakerText = "这很有必要。",
+        dialogueSpeakerPinyin = "Zhè hěn yǒu bìyào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("日子。:rìzi.", "是:shì", "特殊:tèshū", "今天:Jīntiān"),
+        correctAnswer = "今天,是,特殊,日子。",
+        audioToSpeak = "今天是特殊日子。"
+    ),
+    Exercise(
+        id = "u147_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这很有必要。",
+        targetPinyin = "Zhè hěn yǒu bìyào.",
+        targetTranslation = "Ini sangat diperlukan.",
+        sentenceWithBlank = "____ 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "必要。:bìyào.", "很:hěn", "有:yǒu"),
+        correctAnswer = "这,必要。",
+        audioToSpeak = "这很有必要。"
+    ),
+    Exercise(
+        id = "u147_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天是特殊日子。",
+        targetPinyin = "Jīntiān shì tèshū rìzi.",
+        targetTranslation = "Hari ini adalah hari istimewa.",
+        sentenceWithBlank = "____ 是 特殊 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "日子。:rìzi.", "是:shì", "特殊:tèshū"),
+        correctAnswer = "今天,日子。",
+        audioToSpeak = "今天是特殊日子。"
+    ),
+    Exercise(
         id = "u147_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

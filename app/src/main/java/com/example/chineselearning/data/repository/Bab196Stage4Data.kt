@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab196Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u196_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校致力于培育优秀的人才",
+        targetPinyin = "Xuéxiào zhìlì yú péiyù yōuxiù de réncái",
+        targetTranslation = "Sekolah berkomitmen membina talenta unggul.",
+        dialogueSpeakerText = "图书馆二楼设有少儿阅览室",
+        dialogueSpeakerPinyin = "Túshūguǎn èrlóu shè yǒu shào’ér yuèlǎnshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("培育:péiyù", "学校:Xuéxiào", "于:yú", "致力:zhìlì", "优秀:yōuxiù", "人才:réncái", "的:de"),
+        correctAnswer = "学校,致力,于,培育,优秀,的,人才",
+        audioToSpeak = "学校致力于培育优秀的人才"
+    ),
+    Exercise(
+        id = "u196_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "图书馆二楼设有少儿阅览室",
+        targetPinyin = "Túshūguǎn èrlóu shè yǒu shào’ér yuèlǎnshì",
+        targetTranslation = "Lantai dua perpustakaan menyediakan ruang baca anak-anak.",
+        dialogueSpeakerText = "学校致力于培育优秀的人才",
+        dialogueSpeakerPinyin = "Xuéxiào zhìlì yú péiyù yōuxiù de réncái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("少儿:shào’ér", "二楼:èrlóu", "设:shè", "阅览室:yuèlǎnshì", "有:yǒu", "图书馆:Túshūguǎn"),
+        correctAnswer = "图书馆,二楼,设,有,少儿,阅览室",
+        audioToSpeak = "图书馆二楼设有少儿阅览室"
+    ),
+    Exercise(
+        id = "u196_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校致力于培育优秀的人才",
+        targetPinyin = "Xuéxiào zhìlì yú péiyù yōuxiù de réncái",
+        targetTranslation = "Sekolah berkomitmen membina talenta unggul.",
+        sentenceWithBlank = "____ 致力 于 培育 优秀 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "人才:réncái", "培育:péiyù", "于:yú"),
+        correctAnswer = "学校,人才",
+        audioToSpeak = "学校致力于培育优秀的人才"
+    ),
+    Exercise(
+        id = "u196_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "图书馆二楼设有少儿阅览室",
+        targetPinyin = "Túshūguǎn èrlóu shè yǒu shào’ér yuèlǎnshì",
+        targetTranslation = "Lantai dua perpustakaan menyediakan ruang baca anak-anak.",
+        sentenceWithBlank = "____ 二楼 设 有 少儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("图书馆:Túshūguǎn", "阅览室:yuèlǎnshì", "少儿:shào’ér", "二楼:èrlóu"),
+        correctAnswer = "图书馆,阅览室",
+        audioToSpeak = "图书馆二楼设有少儿阅览室"
+    ),
+    Exercise(
         id = "u196_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

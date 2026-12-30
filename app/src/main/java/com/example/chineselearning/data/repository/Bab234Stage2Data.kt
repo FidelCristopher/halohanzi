@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u234_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷每天晚上都看新闻频道",
+        targetPinyin = "Yéye měitiān wǎnshang dōu kàn xīnwén píndào",
+        targetTranslation = "Kakek setiap malam menonton saluran berita.",
+        dialogueSpeakerText = "我最近去健身房的频率提高了",
+        dialogueSpeakerPinyin = "Wǒ zuìjìn qù jiànshēnfáng de pínlǜ tígāo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("每天:měitiān", "晚上:wǎnshang", "都:dōu", "爷爷:Yéye", "看:kàn", "频道:píndào", "新闻:xīnwén"),
+        correctAnswer = "爷爷,每天,晚上,都,看,新闻,频道",
+        audioToSpeak = "爷爷每天晚上都看新闻频道。"
+    ),
+    Exercise(
+        id = "u234_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我最近去健身房的频率提高了",
+        targetPinyin = "Wǒ zuìjìn qù jiànshēnfáng de pínlǜ tígāo le",
+        targetTranslation = "Belakangan ini frekuensi saya pergi ke pusat kebugaran meningkat.",
+        dialogueSpeakerText = "爷爷每天晚上都看新闻频道",
+        dialogueSpeakerPinyin = "Yéye měitiān wǎnshang dōu kàn xīnwén píndào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "最近:zuìjìn", "的:de", "提高:tígāo", "健身房:jiànshēnfáng", "去:qù", "频率:pínlǜ", "我:Wǒ"),
+        correctAnswer = "我,最近,去,健身房,的,频率,提高,了",
+        audioToSpeak = "我最近去健身房的频率提高了。"
+    ),
+    Exercise(
+        id = "u234_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷每天晚上都看新闻频道",
+        targetPinyin = "Yéye měitiān wǎnshang dōu kàn xīnwén píndào",
+        targetTranslation = "Kakek setiap malam menonton saluran berita.",
+        sentenceWithBlank = "____ 每天 晚上 都 看 新闻 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "频道:píndào", "每天:měitiān", "晚上:wǎnshang"),
+        correctAnswer = "爷爷,频道",
+        audioToSpeak = "爷爷每天晚上都看新闻频道。"
+    ),
+    Exercise(
+        id = "u234_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我最近去健身房的频率提高了",
+        targetPinyin = "Wǒ zuìjìn qù jiànshēnfáng de pínlǜ tígāo le",
+        targetTranslation = "Belakangan ini frekuensi saya pergi ke pusat kebugaran meningkat.",
+        sentenceWithBlank = "____ 最近 去 健身房 的 频率 提高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "最近:zuìjìn", "的:de"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我最近去健身房的频率提高了。"
+    ),
+    Exercise(
         id = "u234_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

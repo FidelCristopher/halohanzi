@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u139_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大象很高大。",
+        targetPinyin = "Dàxiàng hěn gāodà.",
+        targetTranslation = "Gajah sangat besar dan tinggi.",
+        dialogueSpeakerText = "猴子爱吃香蕉。",
+        dialogueSpeakerPinyin = "Hóuzi ài chī xiāngjiāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("高大。:gāodà.", "大象:Dàxiàng", "很:hěn"),
+        correctAnswer = "大象,很,高大。",
+        audioToSpeak = "大象很高大。"
+    ),
+    Exercise(
+        id = "u139_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "猴子爱吃香蕉。",
+        targetPinyin = "Hóuzi ài chī xiāngjiāo.",
+        targetTranslation = "Monyet suka makan pisang.",
+        dialogueSpeakerText = "大象很高大。",
+        dialogueSpeakerPinyin = "Dàxiàng hěn gāodà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("猴子:Hóuzi", "爱:ài", "香蕉。:xiāngjiāo.", "吃:chī"),
+        correctAnswer = "猴子,爱,吃,香蕉。",
+        audioToSpeak = "猴子爱吃香蕉。"
+    ),
+    Exercise(
+        id = "u139_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大象很高大。",
+        targetPinyin = "Dàxiàng hěn gāodà.",
+        targetTranslation = "Gajah sangat besar dan tinggi.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大象:Dàxiàng", "高大。:gāodà.", "很:hěn", "猴子:Hóuzi"),
+        correctAnswer = "大象,高大。",
+        audioToSpeak = "大象很高大。"
+    ),
+    Exercise(
+        id = "u139_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "猴子爱吃香蕉。",
+        targetPinyin = "Hóuzi ài chī xiāngjiāo.",
+        targetTranslation = "Monyet suka makan pisang.",
+        sentenceWithBlank = "____ 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("猴子:Hóuzi", "香蕉。:xiāngjiāo.", "爱:ài", "吃:chī"),
+        correctAnswer = "猴子,香蕉。",
+        audioToSpeak = "猴子爱吃香蕉。"
+    ),
+    Exercise(
         id = "u139_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

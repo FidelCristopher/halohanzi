@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u205_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不懂就问千万别因为爱面子不开口",
+        targetPinyin = "Bùdǒng jiù wèn qiānwàn bié yīnwèi ài miànzi bù kāikǒu",
+        targetTranslation = "Kalau tidak tahu tanyalah, jangan diam karena gengsi.",
+        dialogueSpeakerText = "权力越大承担的责任也就越重",
+        dialogueSpeakerPinyin = "Quánlì yuè dà chéngdān de zérèn yě jiù yuè zhòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不:bù", "开口:kāikǒu", "不懂:Bùdǒng", "因为:yīnwèi", "爱:ài", "千万:qiānwàn", "面子:miànzi", "别:bié", "就:jiù", "问:wèn"),
+        correctAnswer = "不懂,就,问,千万,别,因为,爱,面子,不,开口",
+        audioToSpeak = "不懂就问千万别因为爱面子不开口"
+    ),
+    Exercise(
+        id = "u205_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "权力越大承担的责任也就越重",
+        targetPinyin = "Quánlì yuè dà chéngdān de zérèn yě jiù yuè zhòng",
+        targetTranslation = "Semakin besar kekuasaan semakin berat pula tanggung jawabnya.",
+        dialogueSpeakerText = "不懂就问千万别因为爱面子不开口",
+        dialogueSpeakerPinyin = "Bùdǒng jiù wèn qiānwàn bié yīnwèi ài miànzi bù kāikǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大:dà", "权力:Quánlì", "责任:zérèn", "重:zhòng", "越:yuè", "的:de", "就:jiù", "越:yuè", "也:yě", "承担:chéngdān"),
+        correctAnswer = "权力,越,大,承担,的,责任,也,就,越,重",
+        audioToSpeak = "权力越大承担的责任也就越重"
+    ),
+    Exercise(
+        id = "u205_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不懂就问千万别因为爱面子不开口",
+        targetPinyin = "Bùdǒng jiù wèn qiānwàn bié yīnwèi ài miànzi bù kāikǒu",
+        targetTranslation = "Kalau tidak tahu tanyalah, jangan diam karena gengsi.",
+        sentenceWithBlank = "____ 就 问 千万 别 因为 爱 面子 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不懂:Bùdǒng", "开口:kāikǒu", "不:bù", "因为:yīnwèi"),
+        correctAnswer = "不懂,开口",
+        audioToSpeak = "不懂就问千万别因为爱面子不开口"
+    ),
+    Exercise(
+        id = "u205_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "权力越大承担的责任也就越重",
+        targetPinyin = "Quánlì yuè dà chéngdān de zérèn yě jiù yuè zhòng",
+        targetTranslation = "Semakin besar kekuasaan semakin berat pula tanggung jawabnya.",
+        sentenceWithBlank = "____ 越 大 承担 的 责任 也 就 越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("权力:Quánlì", "重:zhòng", "大:dà", "责任:zérèn"),
+        correctAnswer = "权力,重",
+        audioToSpeak = "权力越大承担的责任也就越重"
+    ),
+    Exercise(
         id = "u205_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

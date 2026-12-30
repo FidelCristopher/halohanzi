@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u29_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌让人放松",
+        targetPinyin = "Zhè shǒugē ràng rén fàngsōng",
+        targetTranslation = "Lagu ini membuat orang rileks.",
+        dialogueSpeakerText = "下午可能会下雨",
+        dialogueSpeakerPinyin = "Xiàwǔ kěnéng huì xiàyǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "放松:fàngsōng", "让:ràng", "人:rén", "首歌:shǒugē"),
+        correctAnswer = "这,首歌,让,人,放松",
+        audioToSpeak = "这首歌让人放松。"
+    ),
+    Exercise(
+        id = "u29_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下午可能会下雨",
+        targetPinyin = "Xiàwǔ kěnéng huì xiàyǔ",
+        targetTranslation = "Sore nanti mungkin turun hujan.",
+        dialogueSpeakerText = "这首歌让人放松",
+        dialogueSpeakerPinyin = "Zhè shǒugē ràng rén fàngsōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下雨:xiàyǔ", "可能:kěnéng", "下午:Xiàwǔ", "会:huì"),
+        correctAnswer = "下午,可能,会,下雨",
+        audioToSpeak = "下午可能会下雨。"
+    ),
+    Exercise(
+        id = "u29_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌让人放松",
+        targetPinyin = "Zhè shǒugē ràng rén fàngsōng",
+        targetTranslation = "Lagu ini membuat orang rileks.",
+        sentenceWithBlank = "____ 首歌 让 人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "放松:fàngsōng", "让:ràng", "人:rén"),
+        correctAnswer = "这,放松",
+        audioToSpeak = "这首歌让人放松。"
+    ),
+    Exercise(
+        id = "u29_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下午可能会下雨",
+        targetPinyin = "Xiàwǔ kěnéng huì xiàyǔ",
+        targetTranslation = "Sore nanti mungkin turun hujan.",
+        sentenceWithBlank = "____ 可能 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下午:Xiàwǔ", "下雨:xiàyǔ", "可能:kěnéng", "会:huì"),
+        correctAnswer = "下午,下雨",
+        audioToSpeak = "下午可能会下雨。"
+    ),
+    Exercise(
         id = "u29_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

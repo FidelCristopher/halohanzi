@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab158Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u158_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校组织了活动。",
+        targetPinyin = "Xuéxiào zǔzhī le huódòng.",
+        targetTranslation = "Sekolah mengorganisasi sebuah acara.",
+        dialogueSpeakerText = "请把垃圾分类。",
+        dialogueSpeakerPinyin = "Qǐng bǎ lājī fēnlèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("活动。:huódòng.", "组织:zǔzhī", "了:le", "学校:Xuéxiào"),
+        correctAnswer = "学校,组织,了,活动。",
+        audioToSpeak = "学校组织了活动。"
+    ),
+    Exercise(
+        id = "u158_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把垃圾分类。",
+        targetPinyin = "Qǐng bǎ lājī fēnlèi.",
+        targetTranslation = "Tolong pilah sampahnya.",
+        dialogueSpeakerText = "学校组织了活动。",
+        dialogueSpeakerPinyin = "Xuéxiào zǔzhī le huódòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("垃圾:lājī", "把:bǎ", "请:Qǐng", "分类。:fēnlèi."),
+        correctAnswer = "请,把,垃圾,分类。",
+        audioToSpeak = "请把垃圾分类。"
+    ),
+    Exercise(
+        id = "u158_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校组织了活动。",
+        targetPinyin = "Xuéxiào zǔzhī le huódòng.",
+        targetTranslation = "Sekolah mengorganisasi sebuah acara.",
+        sentenceWithBlank = "____ 组织 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "活动。:huódòng.", "组织:zǔzhī", "了:le"),
+        correctAnswer = "学校,活动。",
+        audioToSpeak = "学校组织了活动。"
+    ),
+    Exercise(
+        id = "u158_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把垃圾分类。",
+        targetPinyin = "Qǐng bǎ lājī fēnlèi.",
+        targetTranslation = "Tolong pilah sampahnya.",
+        sentenceWithBlank = "____ 把 垃圾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "分类。:fēnlèi.", "垃圾:lājī", "把:bǎ"),
+        correctAnswer = "请,分类。",
+        audioToSpeak = "请把垃圾分类。"
+    ),
+    Exercise(
         id = "u158_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

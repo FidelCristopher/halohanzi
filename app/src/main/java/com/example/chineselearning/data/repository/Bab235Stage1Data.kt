@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u235_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "按照说明书的步骤安装很简单",
+        targetPinyin = "Ànzhào shuōmíngshū de bùzhòu ānzhuāng hěn jiǎndān",
+        targetTranslation = "Memasang sesuai langkah di buku petunjuk sangat mudah.",
+        dialogueSpeakerText = "我们已经制定了初步的旅行计划",
+        dialogueSpeakerPinyin = "Wǒmen yǐjīng zhìdìng le chūbù de lǚxíng jìhuà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("按照:Ànzhào", "简单:jiǎndān", "很:hěn", "的:de", "步骤:bùzhòu", "安装:ānzhuāng", "说明书:shuōmíngshū"),
+        correctAnswer = "按照,说明书,的,步骤,安装,很,简单",
+        audioToSpeak = "按照说明书的步骤安装很简单。"
+    ),
+    Exercise(
+        id = "u235_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们已经制定了初步的旅行计划",
+        targetPinyin = "Wǒmen yǐjīng zhìdìng le chūbù de lǚxíng jìhuà",
+        targetTranslation = "Kami sudah menyusun rencana perjalanan awal.",
+        dialogueSpeakerText = "按照说明书的步骤安装很简单",
+        dialogueSpeakerPinyin = "Ànzhào shuōmíngshū de bùzhòu ānzhuāng hěn jiǎndān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("计划:jìhuà", "旅行:lǚxíng", "制定:zhìdìng", "初步:chūbù", "了:le", "我们:Wǒmen", "的:de", "已经:yǐjīng"),
+        correctAnswer = "我们,已经,制定,了,初步,的,旅行,计划",
+        audioToSpeak = "我们已经制定了初步的旅行计划。"
+    ),
+    Exercise(
+        id = "u235_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "按照说明书的步骤安装很简单",
+        targetPinyin = "Ànzhào shuōmíngshū de bùzhòu ānzhuāng hěn jiǎndān",
+        targetTranslation = "Memasang sesuai langkah di buku petunjuk sangat mudah.",
+        sentenceWithBlank = "____ 说明书 的 步骤 安装 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("按照:Ànzhào", "简单:jiǎndān", "很:hěn", "的:de"),
+        correctAnswer = "按照,简单",
+        audioToSpeak = "按照说明书的步骤安装很简单。"
+    ),
+    Exercise(
+        id = "u235_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们已经制定了初步的旅行计划",
+        targetPinyin = "Wǒmen yǐjīng zhìdìng le chūbù de lǚxíng jìhuà",
+        targetTranslation = "Kami sudah menyusun rencana perjalanan awal.",
+        sentenceWithBlank = "____ 已经 制定 了 初步 的 旅行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "计划:jìhuà", "旅行:lǚxíng", "制定:zhìdìng"),
+        correctAnswer = "我们,计划",
+        audioToSpeak = "我们已经制定了初步的旅行计划。"
+    ),
+    Exercise(
         id = "u235_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

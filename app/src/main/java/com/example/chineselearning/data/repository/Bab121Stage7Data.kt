@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u121_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他发起了这个活动。",
+        targetPinyin = "Tā fāqǐ le zhège huódòng.",
+        targetTranslation = "Dia memprakarsai kegiatan ini.",
+        dialogueSpeakerText = "爸爸经常提起你。",
+        dialogueSpeakerPinyin = "Bàba jīngcháng tíqǐ nǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "他:Tā", "活动。:huódòng.", "发起:fāqǐ", "了:le"),
+        correctAnswer = "他,发起,了,这个,活动。",
+        audioToSpeak = "他发起了这个活动。"
+    ),
+    Exercise(
+        id = "u121_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸经常提起你。",
+        targetPinyin = "Bàba jīngcháng tíqǐ nǐ.",
+        targetTranslation = "Ayah sering menyebut-nyebut namamu.",
+        dialogueSpeakerText = "他发起了这个活动。",
+        dialogueSpeakerPinyin = "Tā fāqǐ le zhège huódòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("经常:jīngcháng", "爸爸:Bàba", "提起:tíqǐ", "你。:nǐ."),
+        correctAnswer = "爸爸,经常,提起,你。",
+        audioToSpeak = "爸爸经常提起你。"
+    ),
+    Exercise(
+        id = "u121_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他发起了这个活动。",
+        targetPinyin = "Tā fāqǐ le zhège huódòng.",
+        targetTranslation = "Dia memprakarsai kegiatan ini.",
+        sentenceWithBlank = "____ 发起 了 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "活动。:huódòng.", "这个:zhège", "发起:fāqǐ"),
+        correctAnswer = "他,活动。",
+        audioToSpeak = "他发起了这个活动。"
+    ),
+    Exercise(
+        id = "u121_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸经常提起你。",
+        targetPinyin = "Bàba jīngcháng tíqǐ nǐ.",
+        targetTranslation = "Ayah sering menyebut-nyebut namamu.",
+        sentenceWithBlank = "____ 经常 提起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "你。:nǐ.", "经常:jīngcháng", "提起:tíqǐ"),
+        correctAnswer = "爸爸,你。",
+        audioToSpeak = "爸爸经常提起你。"
+    ),
+    Exercise(
         id = "u121_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

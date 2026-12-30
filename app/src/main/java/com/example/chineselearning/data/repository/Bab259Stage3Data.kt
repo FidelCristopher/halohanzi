@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab259Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u259_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "游乐园里到处充满了孩子们的欢乐笑声",
+        targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
+        targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+        dialogueSpeakerText = "教练的话极大地鼓舞了队员们的士气",
+        dialogueSpeakerPinyin = "Jiàoliàn dehuà jídàde gǔwǔ le duìyuánmen de shìqì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("里:lǐ", "笑声:xiàoshēng", "孩子们的:háizimende", "到处:dàochù", "了:le", "欢乐:huānlè", "充满:chōngmǎn", "游乐园:Yóulèyuán"),
+        correctAnswer = "游乐园,里,到处,充满,了,孩子们的,欢乐,笑声",
+        audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教练的话极大地鼓舞了队员们的士气",
+        targetPinyin = "Jiàoliàn dehuà jídàde gǔwǔ le duìyuánmen de shìqì",
+        targetTranslation = "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
+        dialogueSpeakerText = "游乐园里到处充满了孩子们的欢乐笑声",
+        dialogueSpeakerPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "了:le", "队员们:duìyuánmen", "极大地:jídàde", "教练:Jiàoliàn", "士气:shìqì", "鼓舞:gǔwǔ", "的话:dehuà"),
+        correctAnswer = "教练,的话,极大地,鼓舞,了,队员们,的,士气",
+        audioToSpeak = "教练的话极大地鼓舞了队员们的士气。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "游乐园里到处充满了孩子们的欢乐笑声",
+        targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
+        targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
+        sentenceWithBlank = "____ 里 到处 充满 了 孩子们的 欢乐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("游乐园:Yóulèyuán", "笑声:xiàoshēng", "里:lǐ", "孩子们的:háizimende"),
+        correctAnswer = "游乐园,笑声",
+        audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
+    ),
+    Exercise(
+        id = "u259_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教练的话极大地鼓舞了队员们的士气",
+        targetPinyin = "Jiàoliàn dehuà jídàde gǔwǔ le duìyuánmen de shìqì",
+        targetTranslation = "Kata-kata pelatih sangat membangkitkan semangat para pemain.",
+        sentenceWithBlank = "____ 的话 极大地 鼓舞 了 队员们 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教练:Jiàoliàn", "士气:shìqì", "的:de", "了:le"),
+        correctAnswer = "教练,士气",
+        audioToSpeak = "教练的话极大地鼓舞了队员们的士气。"
+    ),
+    Exercise(
         id = "u259_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

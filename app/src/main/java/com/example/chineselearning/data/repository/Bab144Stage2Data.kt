@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u144_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚月亮很圆。",
+        targetPinyin = "Jīnwǎn yuèliang hěn yuán.",
+        targetTranslation = "Malam ini bulan sangat bulat.",
+        dialogueSpeakerText = "这块石头很硬。",
+        dialogueSpeakerPinyin = "Zhèkuài shítou hěn yìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今晚:Jīnwǎn", "很:hěn", "月亮:yuèliang", "圆。:yuán."),
+        correctAnswer = "今晚,月亮,很,圆。",
+        audioToSpeak = "今晚月亮很圆。"
+    ),
+    Exercise(
+        id = "u144_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这块石头很硬。",
+        targetPinyin = "Zhèkuài shítou hěn yìng.",
+        targetTranslation = "Batu ini sangat keras.",
+        dialogueSpeakerText = "今晚月亮很圆。",
+        dialogueSpeakerPinyin = "Jīnwǎn yuèliang hěn yuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这块:Zhèkuài", "很:hěn", "硬。:yìng.", "石头:shítou"),
+        correctAnswer = "这块,石头,很,硬。",
+        audioToSpeak = "这块石头很硬。"
+    ),
+    Exercise(
+        id = "u144_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚月亮很圆。",
+        targetPinyin = "Jīnwǎn yuèliang hěn yuán.",
+        targetTranslation = "Malam ini bulan sangat bulat.",
+        sentenceWithBlank = "____ 月亮 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "圆。:yuán.", "很:hěn", "月亮:yuèliang"),
+        correctAnswer = "今晚,圆。",
+        audioToSpeak = "今晚月亮很圆。"
+    ),
+    Exercise(
+        id = "u144_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这块石头很硬。",
+        targetPinyin = "Zhèkuài shítou hěn yìng.",
+        targetTranslation = "Batu ini sangat keras.",
+        sentenceWithBlank = "____ 石头 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这块:Zhèkuài", "硬。:yìng.", "很:hěn", "石头:shítou"),
+        correctAnswer = "这块,硬。",
+        audioToSpeak = "这块石头很硬。"
+    ),
+    Exercise(
         id = "u144_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

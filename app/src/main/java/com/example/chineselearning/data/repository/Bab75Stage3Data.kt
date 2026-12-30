@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u75_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人数增加了。",
+        targetPinyin = "Rénshù zēngjiā le.",
+        targetTranslation = "Jumlah orangnya bertambah.",
+        dialogueSpeakerText = "压力减轻了很多。",
+        dialogueSpeakerPinyin = "Yālì jiǎnqīng le hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "增加:zēngjiā", "人数:Rénshù"),
+        correctAnswer = "人数,增加,了。",
+        audioToSpeak = "人数增加了。"
+    ),
+    Exercise(
+        id = "u75_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "压力减轻了很多。",
+        targetPinyin = "Yālì jiǎnqīng le hěnduō.",
+        targetTranslation = "Tekanannya jauh berkurang.",
+        dialogueSpeakerText = "人数增加了。",
+        dialogueSpeakerPinyin = "Rénshù zēngjiā le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "压力:Yālì", "减轻:jiǎnqīng", "很多。:hěnduō."),
+        correctAnswer = "压力,减轻,了,很多。",
+        audioToSpeak = "压力减轻了很多。"
+    ),
+    Exercise(
+        id = "u75_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人数增加了。",
+        targetPinyin = "Rénshù zēngjiā le.",
+        targetTranslation = "Jumlah orangnya bertambah.",
+        sentenceWithBlank = "____ 增加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人数:Rénshù", "了。:le.", "增加:zēngjiā", "了:le"),
+        correctAnswer = "人数,了。",
+        audioToSpeak = "人数增加了。"
+    ),
+    Exercise(
+        id = "u75_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "压力减轻了很多。",
+        targetPinyin = "Yālì jiǎnqīng le hěnduō.",
+        targetTranslation = "Tekanannya jauh berkurang.",
+        sentenceWithBlank = "____ 减轻 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("压力:Yālì", "很多。:hěnduō.", "了:le", "减轻:jiǎnqīng"),
+        correctAnswer = "压力,很多。",
+        audioToSpeak = "压力减轻了很多。"
+    ),
+    Exercise(
         id = "u75_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

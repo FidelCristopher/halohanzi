@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u66_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我去面试。",
+        targetPinyin = "Míngtiān wǒ qù miànshì.",
+        targetTranslation = "Besok saya pergi wawancara.",
+        dialogueSpeakerText = "他的条件合格。",
+        dialogueSpeakerPinyin = "Tāde tiáojiàn hégé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明天:Míngtiān", "我:wǒ", "面试。:miànshì.", "去:qù"),
+        correctAnswer = "明天,我,去,面试。",
+        audioToSpeak = "明天我去面试。"
+    ),
+    Exercise(
+        id = "u66_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的条件合格。",
+        targetPinyin = "Tāde tiáojiàn hégé.",
+        targetTranslation = "Syaratnya memenuhi kriteria.",
+        dialogueSpeakerText = "明天我去面试。",
+        dialogueSpeakerPinyin = "Míngtiān wǒ qù miànshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他的:Tāde", "合格。:hégé.", "条件:tiáojiàn"),
+        correctAnswer = "他的,条件,合格。",
+        audioToSpeak = "他的条件合格。"
+    ),
+    Exercise(
+        id = "u66_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我去面试。",
+        targetPinyin = "Míngtiān wǒ qù miànshì.",
+        targetTranslation = "Besok saya pergi wawancara.",
+        sentenceWithBlank = "____ 我 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "面试。:miànshì.", "我:wǒ", "去:qù"),
+        correctAnswer = "明天,面试。",
+        audioToSpeak = "明天我去面试。"
+    ),
+    Exercise(
+        id = "u66_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的条件合格。",
+        targetPinyin = "Tāde tiáojiàn hégé.",
+        targetTranslation = "Syaratnya memenuhi kriteria.",
+        sentenceWithBlank = "____ 条件 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "合格。:hégé.", "条件:tiáojiàn", "明天:Míngtiān"),
+        correctAnswer = "他的,合格。",
+        audioToSpeak = "他的条件合格。"
+    ),
+    Exercise(
         id = "u66_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

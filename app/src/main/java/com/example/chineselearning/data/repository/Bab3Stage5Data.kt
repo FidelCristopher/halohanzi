@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u3_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件一百块",
+        targetPinyin = "Zhè jiàn yì bǎi kuài",
+        targetTranslation = "Baju ini seratus yuan.",
+        dialogueSpeakerText = "这台电脑三千",
+        dialogueSpeakerPinyin = "Zhè tái diànnǎo sān qiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yì", "块:kuài", "这:Zhè", "百:bǎi", "件:jiàn"),
+        correctAnswer = "这,件,一,百,块",
+        audioToSpeak = "这件一百块。"
+    ),
+    Exercise(
+        id = "u3_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这台电脑三千",
+        targetPinyin = "Zhè tái diànnǎo sān qiān",
+        targetTranslation = "Komputer ini tiga ribu.",
+        dialogueSpeakerText = "这件一百块",
+        dialogueSpeakerPinyin = "Zhè jiàn yì bǎi kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("台:tái", "这:Zhè", "三:sān", "千:qiān", "电脑:diànnǎo"),
+        correctAnswer = "这,台,电脑,三,千",
+        audioToSpeak = "这台电脑三千。"
+    ),
+    Exercise(
+        id = "u3_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件一百块",
+        targetPinyin = "Zhè jiàn yì bǎi kuài",
+        targetTranslation = "Baju ini seratus yuan.",
+        sentenceWithBlank = "____ 件 一 百 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "块:kuài", "一:yì", "百:bǎi"),
+        correctAnswer = "这,块",
+        audioToSpeak = "这件一百块。"
+    ),
+    Exercise(
+        id = "u3_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这台电脑三千",
+        targetPinyin = "Zhè tái diànnǎo sān qiān",
+        targetTranslation = "Komputer ini tiga ribu.",
+        sentenceWithBlank = "____ 台 电脑 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "千:qiān", "台:tái", "三:sān"),
+        correctAnswer = "这,千",
+        audioToSpeak = "这台电脑三千。"
+    ),
+    Exercise(
         id = "u3_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

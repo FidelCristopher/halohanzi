@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u45_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "刚才外面发生什么事了",
+        targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
+        targetTranslation = "Barusan di luar terjadi hal apa?",
+        dialogueSpeakerText = "别担心我已经平安到家了",
+        dialogueSpeakerPinyin = "Biédānxīn wǒyǐjīng píngān dàojiā le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("发生:fāshēng", "刚才:Gāngcái", "事了:shìle", "外面:wàimiàn", "什么:shénme"),
+        correctAnswer = "刚才,外面,发生,什么,事了",
+        audioToSpeak = "刚才外面发生什么事了。"
+    ),
+    Exercise(
+        id = "u45_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别担心我已经平安到家了",
+        targetPinyin = "Biédānxīn wǒyǐjīng píngān dàojiā le",
+        targetTranslation = "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
+        dialogueSpeakerText = "刚才外面发生什么事了",
+        dialogueSpeakerPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("到家:dàojiā", "我已经:wǒyǐjīng", "平安:píngān", "了:le", "别担心:Biédānxīn"),
+        correctAnswer = "别担心,我已经,平安,到家,了",
+        audioToSpeak = "别担心我已经平安到家了。"
+    ),
+    Exercise(
+        id = "u45_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "刚才外面发生什么事了",
+        targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
+        targetTranslation = "Barusan di luar terjadi hal apa?",
+        sentenceWithBlank = "____ 外面 发生 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("刚才:Gāngcái", "事了:shìle", "发生:fāshēng", "外面:wàimiàn"),
+        correctAnswer = "刚才,事了",
+        audioToSpeak = "刚才外面发生什么事了。"
+    ),
+    Exercise(
+        id = "u45_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别担心我已经平安到家了",
+        targetPinyin = "Biédānxīn wǒyǐjīng píngān dàojiā le",
+        targetTranslation = "Jangan khawatir, saya sudah sampai rumah dengan selamat.",
+        sentenceWithBlank = "____ 我已经 平安 到家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别担心:Biédānxīn", "了:le", "到家:dàojiā", "我已经:wǒyǐjīng"),
+        correctAnswer = "别担心,了",
+        audioToSpeak = "别担心我已经平安到家了。"
+    ),
+    Exercise(
         id = "u45_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

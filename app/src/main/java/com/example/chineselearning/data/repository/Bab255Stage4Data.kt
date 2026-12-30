@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab255Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u255_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末广场上聚集了很多散步的民众",
+        targetPinyin = "Zhōumò guǎngchǎngshàng jùjí le hěnduō sànbù de mínzhòng",
+        targetTranslation = "Akhir pekan di alun-alun berkumpul banyak warga yang berjalan santai.",
+        dialogueSpeakerText = "热心群众一起帮忙把摔倒老人扶起来",
+        dialogueSpeakerPinyin = "Rèxīn qúnzhòng yìqǐ bāngmáng bǎ shuāidǎo lǎorén fúqǐlái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("聚集:jùjí", "的:de", "广场上:guǎngchǎngshàng", "周末:Zhōumò", "了:le", "民众:mínzhòng", "很多:hěnduō", "散步:sànbù"),
+        correctAnswer = "周末,广场上,聚集,了,很多,散步,的,民众",
+        audioToSpeak = "周末广场上聚集了很多散步的民众。"
+    ),
+    Exercise(
+        id = "u255_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "热心群众一起帮忙把摔倒老人扶起来",
+        targetPinyin = "Rèxīn qúnzhòng yìqǐ bāngmáng bǎ shuāidǎo lǎorén fúqǐlái",
+        targetTranslation = "Warga yang peduli bersama-sama membantu lansia yang terjatuh.",
+        dialogueSpeakerText = "周末广场上聚集了很多散步的民众",
+        dialogueSpeakerPinyin = "Zhōumò guǎngchǎngshàng jùjí le hěnduō sànbù de mínzhòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("热心:Rèxīn", "群众:qúnzhòng", "一起:yìqǐ", "把:bǎ", "帮忙:bāngmáng", "扶起来:fúqǐlái", "摔倒:shuāidǎo", "老人:lǎorén"),
+        correctAnswer = "热心,群众,一起,帮忙,把,摔倒,老人,扶起来",
+        audioToSpeak = "热心群众一起帮忙把摔倒老人扶起来。"
+    ),
+    Exercise(
+        id = "u255_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末广场上聚集了很多散步的民众",
+        targetPinyin = "Zhōumò guǎngchǎngshàng jùjí le hěnduō sànbù de mínzhòng",
+        targetTranslation = "Akhir pekan di alun-alun berkumpul banyak warga yang berjalan santai.",
+        sentenceWithBlank = "____ 广场上 聚集 了 很多 散步 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "民众:mínzhòng", "聚集:jùjí", "的:de"),
+        correctAnswer = "周末,民众",
+        audioToSpeak = "周末广场上聚集了很多散步的民众。"
+    ),
+    Exercise(
+        id = "u255_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "热心群众一起帮忙把摔倒老人扶起来",
+        targetPinyin = "Rèxīn qúnzhòng yìqǐ bāngmáng bǎ shuāidǎo lǎorén fúqǐlái",
+        targetTranslation = "Warga yang peduli bersama-sama membantu lansia yang terjatuh.",
+        sentenceWithBlank = "____ 群众 一起 帮忙 把 摔倒 老人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("热心:Rèxīn", "扶起来:fúqǐlái", "群众:qúnzhòng", "一起:yìqǐ"),
+        correctAnswer = "热心,扶起来",
+        audioToSpeak = "热心群众一起帮忙把摔倒老人扶起来。"
+    ),
+    Exercise(
         id = "u255_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

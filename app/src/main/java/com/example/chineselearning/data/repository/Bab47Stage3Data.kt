@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u47_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我爱去图书馆看书",
+        targetPinyin = "Zhōumò wǒài qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan saya suka ke perpustakaan membaca buku.",
+        dialogueSpeakerText = "我对中国书法很感兴趣",
+        dialogueSpeakerPinyin = "Wǒduì Zhōngguó shūfǎ hěn gǎnxìngqù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("图书馆:túshūguǎn", "看书:kànshū", "周末:Zhōumò", "我爱:wǒài", "去:qù"),
+        correctAnswer = "周末,我爱,去,图书馆,看书",
+        audioToSpeak = "周末我爱去图书馆看书。"
+    ),
+    Exercise(
+        id = "u47_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我对中国书法很感兴趣",
+        targetPinyin = "Wǒduì Zhōngguó shūfǎ hěn gǎnxìngqù",
+        targetTranslation = "Saya sangat tertarik dengan kaligrafi Tiongkok.",
+        dialogueSpeakerText = "周末我爱去图书馆看书",
+        dialogueSpeakerPinyin = "Zhōumò wǒài qù túshūguǎn kànshū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "感兴趣:gǎnxìngqù", "书法:shūfǎ", "中国:Zhōngguó", "我对:Wǒduì"),
+        correctAnswer = "我对,中国,书法,很,感兴趣",
+        audioToSpeak = "我对中国书法很感兴趣。"
+    ),
+    Exercise(
+        id = "u47_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我爱去图书馆看书",
+        targetPinyin = "Zhōumò wǒài qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan saya suka ke perpustakaan membaca buku.",
+        sentenceWithBlank = "____ 我爱 去 图书馆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "看书:kànshū", "图书馆:túshūguǎn", "我爱:wǒài"),
+        correctAnswer = "周末,看书",
+        audioToSpeak = "周末我爱去图书馆看书。"
+    ),
+    Exercise(
+        id = "u47_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我对中国书法很感兴趣",
+        targetPinyin = "Wǒduì Zhōngguó shūfǎ hěn gǎnxìngqù",
+        targetTranslation = "Saya sangat tertarik dengan kaligrafi Tiongkok.",
+        sentenceWithBlank = "____ 中国 书法 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我对:Wǒduì", "感兴趣:gǎnxìngqù", "很:hěn", "书法:shūfǎ"),
+        correctAnswer = "我对,感兴趣",
+        audioToSpeak = "我对中国书法很感兴趣。"
+    ),
+    Exercise(
         id = "u47_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u127_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路滑，别摔倒。",
+        targetPinyin = "Lù huá, bié shuāi dǎo.",
+        targetTranslation = "Jalan licin, jangan sampai jatuh.",
+        dialogueSpeakerText = "他擅长跳高比赛。",
+        dialogueSpeakerPinyin = "Tā shàncháng tiàogāo bǐsài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("倒。:dǎo.", "摔:shuāi", "滑，:huá,", "别:bié", "路:Lù"),
+        correctAnswer = "路,滑，,别,摔,倒。",
+        audioToSpeak = "路滑，别摔倒。"
+    ),
+    Exercise(
+        id = "u127_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他擅长跳高比赛。",
+        targetPinyin = "Tā shàncháng tiàogāo bǐsài.",
+        targetTranslation = "Dia mahir dalam lomba lompat tinggi.",
+        dialogueSpeakerText = "路滑，别摔倒。",
+        dialogueSpeakerPinyin = "Lù huá, bié shuāi dǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("擅长:shàncháng", "他:Tā", "比赛。:bǐsài.", "跳高:tiàogāo"),
+        correctAnswer = "他,擅长,跳高,比赛。",
+        audioToSpeak = "他擅长跳高比赛。"
+    ),
+    Exercise(
+        id = "u127_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路滑，别摔倒。",
+        targetPinyin = "Lù huá, bié shuāi dǎo.",
+        targetTranslation = "Jalan licin, jangan sampai jatuh.",
+        sentenceWithBlank = "____ 滑， 别 摔 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路:Lù", "倒。:dǎo.", "摔:shuāi", "滑，:huá,"),
+        correctAnswer = "路,倒。",
+        audioToSpeak = "路滑，别摔倒。"
+    ),
+    Exercise(
+        id = "u127_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他擅长跳高比赛。",
+        targetPinyin = "Tā shàncháng tiàogāo bǐsài.",
+        targetTranslation = "Dia mahir dalam lomba lompat tinggi.",
+        sentenceWithBlank = "____ 擅长 跳高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "比赛。:bǐsài.", "擅长:shàncháng", "跳高:tiàogāo"),
+        correctAnswer = "他,比赛。",
+        audioToSpeak = "他擅长跳高比赛。"
+    ),
+    Exercise(
         id = "u127_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

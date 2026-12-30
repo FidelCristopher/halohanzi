@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u86_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他一直在咳嗽。",
+        targetPinyin = "Tā yìzhí zài késou.",
+        targetTranslation = "Dia terus-menerus batuk.",
+        dialogueSpeakerText = "深吸一口气。",
+        dialogueSpeakerPinyin = "Shēn xī yì kǒu qì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一直:yìzhí", "他:Tā", "咳嗽。:késou.", "在:zài"),
+        correctAnswer = "他,一直,在,咳嗽。",
+        audioToSpeak = "他一直在咳嗽。"
+    ),
+    Exercise(
+        id = "u86_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "深吸一口气。",
+        targetPinyin = "Shēn xī yì kǒu qì.",
+        targetTranslation = "Tarik napas dalam-dalam.",
+        dialogueSpeakerText = "他一直在咳嗽。",
+        dialogueSpeakerPinyin = "Tā yìzhí zài késou.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:yì", "吸:xī", "深:Shēn", "气。:qì.", "口:kǒu"),
+        correctAnswer = "深,吸,一,口,气。",
+        audioToSpeak = "深吸一口气。"
+    ),
+    Exercise(
+        id = "u86_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他一直在咳嗽。",
+        targetPinyin = "Tā yìzhí zài késou.",
+        targetTranslation = "Dia terus-menerus batuk.",
+        sentenceWithBlank = "____ 一直 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "咳嗽。:késou.", "一直:yìzhí", "在:zài"),
+        correctAnswer = "他,咳嗽。",
+        audioToSpeak = "他一直在咳嗽。"
+    ),
+    Exercise(
+        id = "u86_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "深吸一口气。",
+        targetPinyin = "Shēn xī yì kǒu qì.",
+        targetTranslation = "Tarik napas dalam-dalam.",
+        sentenceWithBlank = "____ 吸 一 口 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("深:Shēn", "气。:qì.", "一:yì", "吸:xī"),
+        correctAnswer = "深,气。",
+        audioToSpeak = "深吸一口气。"
+    ),
+    Exercise(
         id = "u86_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab243Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u243_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "道路两侧种满了高大的梧桐树",
+        targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
+        targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+        dialogueSpeakerText = "吃西餐时通常左手拿叉右手拿刀",
+        dialogueSpeakerPinyin = "Chī xīcān shí tōngcháng zuǒshǒu náchā yòushǒu nádāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("侧:cè", "两:liǎng", "梧桐树:wútóngshù", "种满了:zhòngmǎnle", "高大的:gāodàde", "道路:Dàolù"),
+        correctAnswer = "道路,两,侧,种满了,高大的,梧桐树",
+        audioToSpeak = "道路两侧种满了高大的梧桐树。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吃西餐时通常左手拿叉右手拿刀",
+        targetPinyin = "Chī xīcān shí tōngcháng zuǒshǒu náchā yòushǒu nádāo",
+        targetTranslation = "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
+        dialogueSpeakerText = "道路两侧种满了高大的梧桐树",
+        dialogueSpeakerPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("拿刀:nádāo", "右手:yòushǒu", "拿叉:náchā", "西餐:xīcān", "通常:tōngcháng", "时:shí", "左手:zuǒshǒu", "吃:Chī"),
+        correctAnswer = "吃,西餐,时,通常,左手,拿叉,右手,拿刀",
+        audioToSpeak = "吃西餐时通常左手拿叉右手拿刀。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "道路两侧种满了高大的梧桐树",
+        targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
+        targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
+        sentenceWithBlank = "____ 两 侧 种满了 高大的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("道路:Dàolù", "梧桐树:wútóngshù", "侧:cè", "两:liǎng"),
+        correctAnswer = "道路,梧桐树",
+        audioToSpeak = "道路两侧种满了高大的梧桐树。"
+    ),
+    Exercise(
+        id = "u243_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吃西餐时通常左手拿叉右手拿刀",
+        targetPinyin = "Chī xīcān shí tōngcháng zuǒshǒu náchā yòushǒu nádāo",
+        targetTranslation = "Saat makan hidangan Barat, biasanya tangan kiri memegang garpu dan kanan pisau.",
+        sentenceWithBlank = "____ 西餐 时 通常 左手 拿叉 右手 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吃:Chī", "拿刀:nádāo", "右手:yòushǒu", "拿叉:náchā"),
+        correctAnswer = "吃,拿刀",
+        audioToSpeak = "吃西餐时通常左手拿叉右手拿刀。"
+    ),
+    Exercise(
         id = "u243_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

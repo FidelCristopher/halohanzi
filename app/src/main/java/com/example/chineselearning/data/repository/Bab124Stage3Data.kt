@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u124_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书赠给你。",
+        targetPinyin = "Zhèběn shū zèng gěi nǐ.",
+        targetTranslation = "Buku ini saya hadiahkan untukmu.",
+        dialogueSpeakerText = "商店赠送精美礼品。",
+        dialogueSpeakerPinyin = "Shāngdiàn zèngsòng jīngměi lǐpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这本:Zhèběn", "你。:nǐ.", "书:shū", "给:gěi", "赠:zèng"),
+        correctAnswer = "这本,书,赠,给,你。",
+        audioToSpeak = "这本书赠给你。"
+    ),
+    Exercise(
+        id = "u124_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "商店赠送精美礼品。",
+        targetPinyin = "Shāngdiàn zèngsòng jīngměi lǐpǐn.",
+        targetTranslation = "Toko memberikan hadiah yang cantik.",
+        dialogueSpeakerText = "这本书赠给你。",
+        dialogueSpeakerPinyin = "Zhèběn shū zèng gěi nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("商店:Shāngdiàn", "礼品。:lǐpǐn.", "精美:jīngměi", "赠送:zèngsòng"),
+        correctAnswer = "商店,赠送,精美,礼品。",
+        audioToSpeak = "商店赠送精美礼品。"
+    ),
+    Exercise(
+        id = "u124_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书赠给你。",
+        targetPinyin = "Zhèběn shū zèng gěi nǐ.",
+        targetTranslation = "Buku ini saya hadiahkan untukmu.",
+        sentenceWithBlank = "____ 书 赠 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "你。:nǐ.", "书:shū", "给:gěi"),
+        correctAnswer = "这本,你。",
+        audioToSpeak = "这本书赠给你。"
+    ),
+    Exercise(
+        id = "u124_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "商店赠送精美礼品。",
+        targetPinyin = "Shāngdiàn zèngsòng jīngměi lǐpǐn.",
+        targetTranslation = "Toko memberikan hadiah yang cantik.",
+        sentenceWithBlank = "____ 赠送 精美 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("商店:Shāngdiàn", "礼品。:lǐpǐn.", "精美:jīngměi", "赠送:zèngsòng"),
+        correctAnswer = "商店,礼品。",
+        audioToSpeak = "商店赠送精美礼品。"
+    ),
+    Exercise(
         id = "u124_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

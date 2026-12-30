@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u69_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是第一步。",
+        targetPinyin = "Zhèshì dì-yī bù.",
+        targetTranslation = "Ini adalah langkah pertama.",
+        dialogueSpeakerText = "她提出了建议。",
+        dialogueSpeakerPinyin = "Tā tíchū le jiànyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这是:Zhèshì", "第一:dì-yī", "步。:bù."),
+        correctAnswer = "这是,第一,步。",
+        audioToSpeak = "这是第一步。"
+    ),
+    Exercise(
+        id = "u69_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她提出了建议。",
+        targetPinyin = "Tā tíchū le jiànyì.",
+        targetTranslation = "Dia mengajukan saran.",
+        dialogueSpeakerText = "这是第一步。",
+        dialogueSpeakerPinyin = "Zhèshì dì-yī bù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提出:tíchū", "建议。:jiànyì.", "她:Tā", "了:le"),
+        correctAnswer = "她,提出,了,建议。",
+        audioToSpeak = "她提出了建议。"
+    ),
+    Exercise(
+        id = "u69_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是第一步。",
+        targetPinyin = "Zhèshì dì-yī bù.",
+        targetTranslation = "Ini adalah langkah pertama.",
+        sentenceWithBlank = "____ 第一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "步。:bù.", "第一:dì-yī", "提出:tíchū"),
+        correctAnswer = "这是,步。",
+        audioToSpeak = "这是第一步。"
+    ),
+    Exercise(
+        id = "u69_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她提出了建议。",
+        targetPinyin = "Tā tíchū le jiànyì.",
+        targetTranslation = "Dia mengajukan saran.",
+        sentenceWithBlank = "____ 提出 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "建议。:jiànyì.", "提出:tíchū", "了:le"),
+        correctAnswer = "她,建议。",
+        audioToSpeak = "她提出了建议。"
+    ),
+    Exercise(
         id = "u69_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

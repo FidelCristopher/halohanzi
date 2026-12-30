@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u113_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "杯子掉地上碎了。",
+        targetPinyin = "Bēizi diào dìshàng suì le.",
+        targetTranslation = "Gelas jatuh ke lantai dan pecah.",
+        dialogueSpeakerText = "今天我的运气真好！",
+        dialogueSpeakerPinyin = "Jīntiān wǒde yùnqi zhēn hǎo!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("碎:suì", "杯子:Bēizi", "了。:le.", "掉:diào", "地上:dìshàng"),
+        correctAnswer = "杯子,掉,地上,碎,了。",
+        audioToSpeak = "杯子掉地上碎了。"
+    ),
+    Exercise(
+        id = "u113_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天我的运气真好！",
+        targetPinyin = "Jīntiān wǒde yùnqi zhēn hǎo!",
+        targetTranslation = "Hari ini keberuntunganku bagus sekali!",
+        dialogueSpeakerText = "杯子掉地上碎了。",
+        dialogueSpeakerPinyin = "Bēizi diào dìshàng suì le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我的:wǒde", "运气:yùnqi", "今天:Jīntiān", "真:zhēn", "好！:hǎo!"),
+        correctAnswer = "今天,我的,运气,真,好！",
+        audioToSpeak = "今天我的运气真好！"
+    ),
+    Exercise(
+        id = "u113_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "杯子掉地上碎了。",
+        targetPinyin = "Bēizi diào dìshàng suì le.",
+        targetTranslation = "Gelas jatuh ke lantai dan pecah.",
+        sentenceWithBlank = "____ 掉 地上 碎 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("杯子:Bēizi", "了。:le.", "碎:suì", "掉:diào"),
+        correctAnswer = "杯子,了。",
+        audioToSpeak = "杯子掉地上碎了。"
+    ),
+    Exercise(
+        id = "u113_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天我的运气真好！",
+        targetPinyin = "Jīntiān wǒde yùnqi zhēn hǎo!",
+        targetTranslation = "Hari ini keberuntunganku bagus sekali!",
+        sentenceWithBlank = "____ 我的 运气 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "好！:hǎo!", "我的:wǒde", "运气:yùnqi"),
+        correctAnswer = "今天,好！",
+        audioToSpeak = "今天我的运气真好！"
+    ),
+    Exercise(
         id = "u113_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u220_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "刚摘下来的新鲜黄瓜咬起来又甜又脆",
+        targetPinyin = "Gāng zhāi xiàlái de xīnxiān huángguā yǎo qǐlái yòu tián yòu cuì",
+        targetTranslation = "Timun segar yang baru dipetik rasanya manis dan renyah.",
+        dialogueSpeakerText = "你想出的这个解决办法真是太妙了",
+        dialogueSpeakerPinyin = "Nǐ xiǎng chū de zhège jiějué bànfǎ zhēnshì tài miào le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("又:yòu", "脆:cuì", "又:yòu", "起来:qǐlái", "的:de", "下来:xiàlái", "新鲜:xīnxiān", "咬:yǎo", "黄瓜:huángguā", "摘:zhāi", "甜:tián", "刚:Gāng"),
+        correctAnswer = "刚,摘,下来,的,新鲜,黄瓜,咬,起来,又,甜,又,脆",
+        audioToSpeak = "刚摘下来的新鲜黄瓜咬起来又甜又脆"
+    ),
+    Exercise(
+        id = "u220_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你想出的这个解决办法真是太妙了",
+        targetPinyin = "Nǐ xiǎng chū de zhège jiějué bànfǎ zhēnshì tài miào le",
+        targetTranslation = "Solusi yang kamu pikirkan ini sungguh luar biasa cerdik.",
+        dialogueSpeakerText = "刚摘下来的新鲜黄瓜咬起来又甜又脆",
+        dialogueSpeakerPinyin = "Gāng zhāi xiàlái de xīnxiān huángguā yǎo qǐlái yòu tián yòu cuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("办法:bànfǎ", "真是:zhēnshì", "这个:zhège", "了:le", "你:Nǐ", "想:xiǎng", "太:tài", "妙:miào", "的:de", "解决:jiějué", "出:chū"),
+        correctAnswer = "你,想,出,的,这个,解决,办法,真是,太,妙,了",
+        audioToSpeak = "你想出的这个解决办法真是太妙了"
+    ),
+    Exercise(
+        id = "u220_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "刚摘下来的新鲜黄瓜咬起来又甜又脆",
+        targetPinyin = "Gāng zhāi xiàlái de xīnxiān huángguā yǎo qǐlái yòu tián yòu cuì",
+        targetTranslation = "Timun segar yang baru dipetik rasanya manis dan renyah.",
+        sentenceWithBlank = "____ 摘 下来 的 新鲜 黄瓜 咬 起来 又 甜 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("刚:Gāng", "脆:cuì", "又:yòu", "起来:qǐlái"),
+        correctAnswer = "刚,脆",
+        audioToSpeak = "刚摘下来的新鲜黄瓜咬起来又甜又脆"
+    ),
+    Exercise(
+        id = "u220_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你想出的这个解决办法真是太妙了",
+        targetPinyin = "Nǐ xiǎng chū de zhège jiějué bànfǎ zhēnshì tài miào le",
+        targetTranslation = "Solusi yang kamu pikirkan ini sungguh luar biasa cerdik.",
+        sentenceWithBlank = "____ 想 出 的 这个 解决 办法 真是 太 妙 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了:le", "办法:bànfǎ", "真是:zhēnshì"),
+        correctAnswer = "你,了",
+        audioToSpeak = "你想出的这个解决办法真是太妙了"
+    ),
+    Exercise(
         id = "u220_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

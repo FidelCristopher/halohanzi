@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u275_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喝茶也好喝咖啡也好只要开心就行",
+        targetPinyin = "Hēchá yěhǎo hē kāfēi yěhǎo zhǐyào kāixīn jiùxíng",
+        targetTranslation = "Minum teh boleh, minum kopi juga boleh, asal senang saja.",
+        dialogueSpeakerText = "这份菜分量不多我一个人吃得了",
+        dialogueSpeakerPinyin = "Zhèfèn cài fènliàng bùduō wǒ yígèrén chī déle",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("也好:yěhǎo", "咖啡:kāfēi", "只要:zhǐyào", "喝茶:Hēchá", "就行:jiùxíng", "也好:yěhǎo", "喝:hē", "开心:kāixīn"),
+        correctAnswer = "喝茶,也好,喝,咖啡,也好,只要,开心,就行",
+        audioToSpeak = "喝茶也好喝咖啡也好只要开心就行。"
+    ),
+    Exercise(
+        id = "u275_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这份菜分量不多我一个人吃得了",
+        targetPinyin = "Zhèfèn cài fènliàng bùduō wǒ yígèrén chī déle",
+        targetTranslation = "Porsi masakan ini tidak banyak, saya sendirian sanggup menghabiskannya.",
+        dialogueSpeakerText = "喝茶也好喝咖啡也好只要开心就行",
+        dialogueSpeakerPinyin = "Hēchá yěhǎo hē kāfēi yěhǎo zhǐyào kāixīn jiùxíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "分量:fènliàng", "不多:bùduō", "得了:déle", "菜:cài", "我:wǒ", "一个人:yígèrén", "这份:Zhèfèn"),
+        correctAnswer = "这份,菜,分量,不多,我,一个人,吃,得了",
+        audioToSpeak = "这份菜分量不多我一个人吃得了。"
+    ),
+    Exercise(
+        id = "u275_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喝茶也好喝咖啡也好只要开心就行",
+        targetPinyin = "Hēchá yěhǎo hē kāfēi yěhǎo zhǐyào kāixīn jiùxíng",
+        targetTranslation = "Minum teh boleh, minum kopi juga boleh, asal senang saja.",
+        sentenceWithBlank = "____ 也好 喝 咖啡 也好 只要 开心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喝茶:Hēchá", "就行:jiùxíng", "也好:yěhǎo", "咖啡:kāfēi"),
+        correctAnswer = "喝茶,就行",
+        audioToSpeak = "喝茶也好喝咖啡也好只要开心就行。"
+    ),
+    Exercise(
+        id = "u275_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这份菜分量不多我一个人吃得了",
+        targetPinyin = "Zhèfèn cài fènliàng bùduō wǒ yígèrén chī déle",
+        targetTranslation = "Porsi masakan ini tidak banyak, saya sendirian sanggup menghabiskannya.",
+        sentenceWithBlank = "____ 菜 分量 不多 我 一个人 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这份:Zhèfèn", "得了:déle", "吃:chī", "分量:fènliàng"),
+        correctAnswer = "这份,得了",
+        audioToSpeak = "这份菜分量不多我一个人吃得了。"
+    ),
+    Exercise(
         id = "u275_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

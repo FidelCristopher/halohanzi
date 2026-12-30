@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u137_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机电池没电了。",
+        targetPinyin = "Shǒujī diànchí méidiàn le.",
+        targetTranslation = "Baterai ponsel habis.",
+        dialogueSpeakerText = "我有电子版。",
+        dialogueSpeakerPinyin = "Wǒ yǒu diànzǐbǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("手机:Shǒujī", "了。:le.", "电池:diànchí", "没电:méidiàn"),
+        correctAnswer = "手机,电池,没电,了。",
+        audioToSpeak = "手机电池没电了。"
+    ),
+    Exercise(
+        id = "u137_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有电子版。",
+        targetPinyin = "Wǒ yǒu diànzǐbǎn.",
+        targetTranslation = "Saya punya versi elektroniknya.",
+        dialogueSpeakerText = "手机电池没电了。",
+        dialogueSpeakerPinyin = "Shǒujī diànchí méidiàn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "有:yǒu", "电子版。:diànzǐbǎn."),
+        correctAnswer = "我,有,电子版。",
+        audioToSpeak = "我有电子版。"
+    ),
+    Exercise(
+        id = "u137_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机电池没电了。",
+        targetPinyin = "Shǒujī diànchí méidiàn le.",
+        targetTranslation = "Baterai ponsel habis.",
+        sentenceWithBlank = "____ 电池 没电 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "了。:le.", "电池:diànchí", "没电:méidiàn"),
+        correctAnswer = "手机,了。",
+        audioToSpeak = "手机电池没电了。"
+    ),
+    Exercise(
+        id = "u137_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有电子版。",
+        targetPinyin = "Wǒ yǒu diànzǐbǎn.",
+        targetTranslation = "Saya punya versi elektroniknya.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "电子版。:diànzǐbǎn.", "有:yǒu", "手机:Shǒujī"),
+        correctAnswer = "我,电子版。",
+        audioToSpeak = "我有电子版。"
+    ),
+    Exercise(
         id = "u137_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u198_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这批货物是直接从厂家发货的",
+        targetPinyin = "Zhè pī huòwù shì zhíjiē cóng chǎngjiā fāhuò de",
+        targetTranslation = "Barang ini dikirim langsung dari pabrik.",
+        dialogueSpeakerText = "用人单位很看重应聘者的实践能力",
+        dialogueSpeakerPinyin = "Yòngrén dānwèi hěn kànzhòng yìngpìnzhě de shíjiàn nénglì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "直接:zhíjiē", "发货:fāhuò", "货物:huòwù", "批:pī", "厂家:chǎngjiā", "从:cóng", "是:shì", "的:de"),
+        correctAnswer = "这,批,货物,是,直接,从,厂家,发货,的",
+        audioToSpeak = "这批货物是直接从厂家发货的"
+    ),
+    Exercise(
+        id = "u198_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "用人单位很看重应聘者的实践能力",
+        targetPinyin = "Yòngrén dānwèi hěn kànzhòng yìngpìnzhě de shíjiàn nénglì",
+        targetTranslation = "Perusahaan sangat menghargai kemampuan praktik pelamar.",
+        dialogueSpeakerText = "这批货物是直接从厂家发货的",
+        dialogueSpeakerPinyin = "Zhè pī huòwù shì zhíjiē cóng chǎngjiā fāhuò de",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("单位:dānwèi", "能力:nénglì", "看重:kànzhòng", "用人:Yòngrén", "应聘者:yìngpìnzhě", "的:de", "实践:shíjiàn", "很:hěn"),
+        correctAnswer = "用人,单位,很,看重,应聘者,的,实践,能力",
+        audioToSpeak = "用人单位很看重应聘者的实践能力"
+    ),
+    Exercise(
+        id = "u198_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这批货物是直接从厂家发货的",
+        targetPinyin = "Zhè pī huòwù shì zhíjiē cóng chǎngjiā fāhuò de",
+        targetTranslation = "Barang ini dikirim langsung dari pabrik.",
+        sentenceWithBlank = "____ 批 货物 是 直接 从 厂家 发货 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的:de", "直接:zhíjiē", "发货:fāhuò"),
+        correctAnswer = "这,的",
+        audioToSpeak = "这批货物是直接从厂家发货的"
+    ),
+    Exercise(
+        id = "u198_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "用人单位很看重应聘者的实践能力",
+        targetPinyin = "Yòngrén dānwèi hěn kànzhòng yìngpìnzhě de shíjiàn nénglì",
+        targetTranslation = "Perusahaan sangat menghargai kemampuan praktik pelamar.",
+        sentenceWithBlank = "____ 单位 很 看重 应聘者 的 实践 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("用人:Yòngrén", "能力:nénglì", "单位:dānwèi", "看重:kànzhòng"),
+        correctAnswer = "用人,能力",
+        audioToSpeak = "用人单位很看重应聘者的实践能力"
+    ),
+    Exercise(
         id = "u198_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

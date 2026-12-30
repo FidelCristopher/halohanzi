@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab76Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u76_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你接着说。",
+        targetPinyin = "Qǐng nǐ jiēzhe shuō.",
+        targetTranslation = "Silakan kamu lanjutkan berbicara.",
+        dialogueSpeakerText = "他连水都不喝。",
+        dialogueSpeakerPinyin = "Tā lián shuǐ dōu bùhē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("说。:shuō.", "你:nǐ", "接着:jiēzhe", "请:Qǐng"),
+        correctAnswer = "请,你,接着,说。",
+        audioToSpeak = "请你接着说。"
+    ),
+    Exercise(
+        id = "u76_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他连水都不喝。",
+        targetPinyin = "Tā lián shuǐ dōu bùhē.",
+        targetTranslation = "Dia bahkan air pun tidak minum.",
+        dialogueSpeakerText = "请你接着说。",
+        dialogueSpeakerPinyin = "Qǐng nǐ jiēzhe shuō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("连:lián", "他:Tā", "都:dōu", "水:shuǐ", "不喝。:bùhē."),
+        correctAnswer = "他,连,水,都,不喝。",
+        audioToSpeak = "他连水都不喝。"
+    ),
+    Exercise(
+        id = "u76_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你接着说。",
+        targetPinyin = "Qǐng nǐ jiēzhe shuō.",
+        targetTranslation = "Silakan kamu lanjutkan berbicara.",
+        sentenceWithBlank = "____ 你 接着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "说。:shuō.", "你:nǐ", "接着:jiēzhe"),
+        correctAnswer = "请,说。",
+        audioToSpeak = "请你接着说。"
+    ),
+    Exercise(
+        id = "u76_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他连水都不喝。",
+        targetPinyin = "Tā lián shuǐ dōu bùhē.",
+        targetTranslation = "Dia bahkan air pun tidak minum.",
+        sentenceWithBlank = "____ 连 水 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "不喝。:bùhē.", "连:lián", "都:dōu"),
+        correctAnswer = "他,不喝。",
+        audioToSpeak = "他连水都不喝。"
+    ),
+    Exercise(
         id = "u76_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

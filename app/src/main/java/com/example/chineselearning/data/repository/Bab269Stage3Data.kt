@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u269_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早高峰地铁发车间隔只有两分钟",
+        targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
+        targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+        dialogueSpeakerText = "长途自驾游我们两个人轮流开车",
+        dialogueSpeakerPinyin = "Chángtú zìjià yóu wǒmen liǎnggè rén lúnliú kāichē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地铁:dìtiě", "只有:zhǐyǒu", "间隔:jiàngé", "两:liǎng", "发车:fāchē", "早高峰:Zǎogāofēng", "分钟:fēnzhōng"),
+        correctAnswer = "早高峰,地铁,发车,间隔,只有,两,分钟",
+        audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "长途自驾游我们两个人轮流开车",
+        targetPinyin = "Chángtú zìjià yóu wǒmen liǎnggè rén lúnliú kāichē",
+        targetTranslation = "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
+        dialogueSpeakerText = "早高峰地铁发车间隔只有两分钟",
+        dialogueSpeakerPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "人:rén", "开车:kāichē", "长途:Chángtú", "游:yóu", "轮流:lúnliú", "自驾:zìjià", "两个:liǎnggè"),
+        correctAnswer = "长途,自驾,游,我们,两个,人,轮流,开车",
+        audioToSpeak = "长途自驾游我们两个人轮流开车。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早高峰地铁发车间隔只有两分钟",
+        targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
+        targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
+        sentenceWithBlank = "____ 地铁 发车 间隔 只有 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早高峰:Zǎogāofēng", "分钟:fēnzhōng", "地铁:dìtiě", "只有:zhǐyǒu"),
+        correctAnswer = "早高峰,分钟",
+        audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
+    ),
+    Exercise(
+        id = "u269_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "长途自驾游我们两个人轮流开车",
+        targetPinyin = "Chángtú zìjià yóu wǒmen liǎnggè rén lúnliú kāichē",
+        targetTranslation = "Saat perjalanan darat jarak jauh, kami berdua menyetir bergiliran.",
+        sentenceWithBlank = "____ 自驾 游 我们 两个 人 轮流 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("长途:Chángtú", "开车:kāichē", "我们:wǒmen", "人:rén"),
+        correctAnswer = "长途,开车",
+        audioToSpeak = "长途自驾游我们两个人轮流开车。"
+    ),
+    Exercise(
         id = "u269_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

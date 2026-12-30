@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u56_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我陪你去。",
+        targetPinyin = "Wǒ péi nǐ qù.",
+        targetTranslation = "Saya menemanimu pergi.",
+        dialogueSpeakerText = "我们有真友情。",
+        dialogueSpeakerPinyin = "Wǒmen yǒu zhēn yǒuqíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去。:qù.", "我:Wǒ", "你:nǐ", "陪:péi"),
+        correctAnswer = "我,陪,你,去。",
+        audioToSpeak = "我陪你去。"
+    ),
+    Exercise(
+        id = "u56_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们有真友情。",
+        targetPinyin = "Wǒmen yǒu zhēn yǒuqíng.",
+        targetTranslation = "Kami memiliki persahabatan sejati.",
+        dialogueSpeakerText = "我陪你去。",
+        dialogueSpeakerPinyin = "Wǒ péi nǐ qù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("友情。:yǒuqíng.", "有:yǒu", "我们:Wǒmen", "真:zhēn"),
+        correctAnswer = "我们,有,真,友情。",
+        audioToSpeak = "我们有真友情。"
+    ),
+    Exercise(
+        id = "u56_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我陪你去。",
+        targetPinyin = "Wǒ péi nǐ qù.",
+        targetTranslation = "Saya menemanimu pergi.",
+        sentenceWithBlank = "____ 陪 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "去。:qù.", "你:nǐ", "陪:péi"),
+        correctAnswer = "我,去。",
+        audioToSpeak = "我陪你去。"
+    ),
+    Exercise(
+        id = "u56_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们有真友情。",
+        targetPinyin = "Wǒmen yǒu zhēn yǒuqíng.",
+        targetTranslation = "Kami memiliki persahabatan sejati.",
+        sentenceWithBlank = "____ 有 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "友情。:yǒuqíng.", "有:yǒu", "真:zhēn"),
+        correctAnswer = "我们,友情。",
+        audioToSpeak = "我们有真友情。"
+    ),
+    Exercise(
         id = "u56_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

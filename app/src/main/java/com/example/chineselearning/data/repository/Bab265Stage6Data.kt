@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u265_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "钥匙明明放在桌上怎么突然找不到了",
+        targetPinyin = "Yàoshi míngmíng fàngzài zhuōshàng zěnme tūrán zhǎobúdàole",
+        targetTranslation = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu?",
+        dialogueSpeakerText = "弟弟戴着一顶帅气的蓝色棒球帽",
+        dialogueSpeakerPinyin = "Dìdi dàizhe yìdǐng shuàiqìde lánsè bàngqiúmào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("放在:fàngzài", "突然:tūrán", "怎么:zěnme", "找不到了:zhǎobúdàole", "明明:míngmíng", "钥匙:Yàoshi", "桌上:zhuōshàng"),
+        correctAnswer = "钥匙,明明,放在,桌上,怎么,突然,找不到了",
+        audioToSpeak = "钥匙明明放在桌上怎么突然找不到了。"
+    ),
+    Exercise(
+        id = "u265_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟戴着一顶帅气的蓝色棒球帽",
+        targetPinyin = "Dìdi dàizhe yìdǐng shuàiqìde lánsè bàngqiúmào",
+        targetTranslation = "Adik memakai sebuah topi bisbol biru yang keren.",
+        dialogueSpeakerText = "钥匙明明放在桌上怎么突然找不到了",
+        dialogueSpeakerPinyin = "Yàoshi míngmíng fàngzài zhuōshàng zěnme tūrán zhǎobúdàole",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("蓝色:lánsè", "棒球帽:bàngqiúmào", "弟弟:Dìdi", "一顶:yìdǐng", "帅气的:shuàiqìde", "戴着:dàizhe"),
+        correctAnswer = "弟弟,戴着,一顶,帅气的,蓝色,棒球帽",
+        audioToSpeak = "弟弟戴着一顶帅气的蓝色棒球帽。"
+    ),
+    Exercise(
+        id = "u265_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "钥匙明明放在桌上怎么突然找不到了",
+        targetPinyin = "Yàoshi míngmíng fàngzài zhuōshàng zěnme tūrán zhǎobúdàole",
+        targetTranslation = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu?",
+        sentenceWithBlank = "____ 明明 放在 桌上 怎么 突然 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("钥匙:Yàoshi", "找不到了:zhǎobúdàole", "放在:fàngzài", "突然:tūrán"),
+        correctAnswer = "钥匙,找不到了",
+        audioToSpeak = "钥匙明明放在桌上怎么突然找不到了。"
+    ),
+    Exercise(
+        id = "u265_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟戴着一顶帅气的蓝色棒球帽",
+        targetPinyin = "Dìdi dàizhe yìdǐng shuàiqìde lánsè bàngqiúmào",
+        targetTranslation = "Adik memakai sebuah topi bisbol biru yang keren.",
+        sentenceWithBlank = "____ 戴着 一顶 帅气的 蓝色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "棒球帽:bàngqiúmào", "蓝色:lánsè", "一顶:yìdǐng"),
+        correctAnswer = "弟弟,棒球帽",
+        audioToSpeak = "弟弟戴着一顶帅气的蓝色棒球帽。"
+    ),
+    Exercise(
         id = "u265_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

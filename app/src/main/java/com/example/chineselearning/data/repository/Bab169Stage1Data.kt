@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u169_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥是一名公务员。",
+        targetPinyin = "Gēge shì yìmíng gōngwùyuán.",
+        targetTranslation = "Kakak adalah seorang pegawai negeri sipil.",
+        dialogueSpeakerText = "他喜欢看政治新闻。",
+        dialogueSpeakerPinyin = "Tā xǐhuan kàn zhèngzhìxīnwén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公务员。:gōngwùyuán.", "哥哥:Gēge", "一名:yìmíng", "是:shì"),
+        correctAnswer = "哥哥,是,一名,公务员。",
+        audioToSpeak = "哥哥是一名公务员。"
+    ),
+    Exercise(
+        id = "u169_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他喜欢看政治新闻。",
+        targetPinyin = "Tā xǐhuan kàn zhèngzhìxīnwén.",
+        targetTranslation = "Dia suka menonton berita politik.",
+        dialogueSpeakerText = "哥哥是一名公务员。",
+        dialogueSpeakerPinyin = "Gēge shì yìmíng gōngwùyuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("政治新闻。:zhèngzhìxīnwén.", "喜欢:xǐhuan", "看:kàn", "他:Tā"),
+        correctAnswer = "他,喜欢,看,政治新闻。",
+        audioToSpeak = "他喜欢看政治新闻。"
+    ),
+    Exercise(
+        id = "u169_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥是一名公务员。",
+        targetPinyin = "Gēge shì yìmíng gōngwùyuán.",
+        targetTranslation = "Kakak adalah seorang pegawai negeri sipil.",
+        sentenceWithBlank = "____ 是 一名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "公务员。:gōngwùyuán.", "一名:yìmíng", "是:shì"),
+        correctAnswer = "哥哥,公务员。",
+        audioToSpeak = "哥哥是一名公务员。"
+    ),
+    Exercise(
+        id = "u169_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他喜欢看政治新闻。",
+        targetPinyin = "Tā xǐhuan kàn zhèngzhìxīnwén.",
+        targetTranslation = "Dia suka menonton berita politik.",
+        sentenceWithBlank = "____ 喜欢 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "政治新闻。:zhèngzhìxīnwén.", "喜欢:xǐhuan", "看:kàn"),
+        correctAnswer = "他,政治新闻。",
+        audioToSpeak = "他喜欢看政治新闻。"
+    ),
+    Exercise(
         id = "u169_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

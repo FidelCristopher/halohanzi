@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u6_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我房间很干净",
+        targetPinyin = "Wǒ fángjiān hěn gānjìng",
+        targetTranslation = "Kamar saya sangat bersih.",
+        dialogueSpeakerText = "桌子上有水杯",
+        dialogueSpeakerPinyin = "Zhuōzi shàng yǒu shuǐbēi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "我:Wǒ", "干净:gānjìng", "房间:fángjiān"),
+        correctAnswer = "我,房间,很,干净",
+        audioToSpeak = "我房间很干净。"
+    ),
+    Exercise(
+        id = "u6_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有水杯",
+        targetPinyin = "Zhuōzi shàng yǒu shuǐbēi",
+        targetTranslation = "Di atas meja ada gelas air.",
+        dialogueSpeakerText = "我房间很干净",
+        dialogueSpeakerPinyin = "Wǒ fángjiān hěn gānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "桌子:Zhuōzi", "水杯:shuǐbēi", "上:shàng"),
+        correctAnswer = "桌子,上,有,水杯",
+        audioToSpeak = "桌子上有水杯。"
+    ),
+    Exercise(
+        id = "u6_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我房间很干净",
+        targetPinyin = "Wǒ fángjiān hěn gānjìng",
+        targetTranslation = "Kamar saya sangat bersih.",
+        sentenceWithBlank = "____ 房间 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "干净:gānjìng", "很:hěn", "房间:fángjiān"),
+        correctAnswer = "我,干净",
+        audioToSpeak = "我房间很干净。"
+    ),
+    Exercise(
+        id = "u6_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有水杯",
+        targetPinyin = "Zhuōzi shàng yǒu shuǐbēi",
+        targetTranslation = "Di atas meja ada gelas air.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "水杯:shuǐbēi", "有:yǒu", "上:shàng"),
+        correctAnswer = "桌子,水杯",
+        audioToSpeak = "桌子上有水杯。"
+    ),
+    Exercise(
         id = "u6_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u9_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "车站就在那儿",
+        targetPinyin = "Chēzhàn jiù zài nàr",
+        targetTranslation = "Haltenya tepat di sana.",
+        dialogueSpeakerText = "请问洗手间在哪儿",
+        dialogueSpeakerPinyin = "Qǐngwèn xǐshǒujiān zài nǎr",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("车站:Chēzhàn", "就:jiù", "在:zài", "那儿:nàr"),
+        correctAnswer = "车站,就,在,那儿",
+        audioToSpeak = "车站就在那儿。"
+    ),
+    Exercise(
+        id = "u9_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问洗手间在哪儿",
+        targetPinyin = "Qǐngwèn xǐshǒujiān zài nǎr",
+        targetTranslation = "Permisi, toilet ada di mana?",
+        dialogueSpeakerText = "车站就在那儿",
+        dialogueSpeakerPinyin = "Chēzhàn jiù zài nàr",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请问:Qǐngwèn", "哪儿:nǎr", "在:zài", "洗手间:xǐshǒujiān"),
+        correctAnswer = "请问,洗手间,在,哪儿",
+        audioToSpeak = "请问洗手间在哪儿。"
+    ),
+    Exercise(
+        id = "u9_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "车站就在那儿",
+        targetPinyin = "Chēzhàn jiù zài nàr",
+        targetTranslation = "Haltenya tepat di sana.",
+        sentenceWithBlank = "____ 就 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("车站:Chēzhàn", "那儿:nàr", "就:jiù", "在:zài"),
+        correctAnswer = "车站,那儿",
+        audioToSpeak = "车站就在那儿。"
+    ),
+    Exercise(
+        id = "u9_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问洗手间在哪儿",
+        targetPinyin = "Qǐngwèn xǐshǒujiān zài nǎr",
+        targetTranslation = "Permisi, toilet ada di mana?",
+        sentenceWithBlank = "____ 洗手间 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "哪儿:nǎr", "在:zài", "洗手间:xǐshǒujiān"),
+        correctAnswer = "请问,哪儿",
+        audioToSpeak = "请问洗手间在哪儿。"
+    ),
+    Exercise(
         id = "u9_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

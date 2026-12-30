@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u53_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我以为今天是星期五呢",
+        targetPinyin = "Wǒyǐwéi jīntiān shì xīngqīwǔ ne",
+        targetTranslation = "Saya mengira hari ini hari Jumat lho.",
+        dialogueSpeakerText = "除了下雨我每天都跑步",
+        dialogueSpeakerPinyin = "Chúle xiàyǔwǒ měitiān dōu pǎobù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我以为:Wǒyǐwéi", "星期五:xīngqīwǔ", "是:shì", "呢:ne", "今天:jīntiān"),
+        correctAnswer = "我以为,今天,是,星期五,呢",
+        audioToSpeak = "我以为今天是星期五呢。"
+    ),
+    Exercise(
+        id = "u53_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "除了下雨我每天都跑步",
+        targetPinyin = "Chúle xiàyǔwǒ měitiān dōu pǎobù",
+        targetTranslation = "Selain saat hujan saya lari setiap hari.",
+        dialogueSpeakerText = "我以为今天是星期五呢",
+        dialogueSpeakerPinyin = "Wǒyǐwéi jīntiān shì xīngqīwǔ ne",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下雨我:xiàyǔwǒ", "除了:Chúle", "每天:měitiān", "跑步:pǎobù", "都:dōu"),
+        correctAnswer = "除了,下雨我,每天,都,跑步",
+        audioToSpeak = "除了下雨我每天都跑步。"
+    ),
+    Exercise(
+        id = "u53_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我以为今天是星期五呢",
+        targetPinyin = "Wǒyǐwéi jīntiān shì xīngqīwǔ ne",
+        targetTranslation = "Saya mengira hari ini hari Jumat lho.",
+        sentenceWithBlank = "____ 今天 是 星期五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我以为:Wǒyǐwéi", "呢:ne", "星期五:xīngqīwǔ", "是:shì"),
+        correctAnswer = "我以为,呢",
+        audioToSpeak = "我以为今天是星期五呢。"
+    ),
+    Exercise(
+        id = "u53_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "除了下雨我每天都跑步",
+        targetPinyin = "Chúle xiàyǔwǒ měitiān dōu pǎobù",
+        targetTranslation = "Selain saat hujan saya lari setiap hari.",
+        sentenceWithBlank = "____ 下雨我 每天 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("除了:Chúle", "跑步:pǎobù", "下雨我:xiàyǔwǒ", "每天:měitiān"),
+        correctAnswer = "除了,跑步",
+        audioToSpeak = "除了下雨我每天都跑步。"
+    ),
+    Exercise(
         id = "u53_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

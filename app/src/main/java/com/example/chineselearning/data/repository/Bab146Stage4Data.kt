@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u146_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是著名学者。",
+        targetPinyin = "Tā shì zhùmíng xuézhě.",
+        targetTranslation = "Dia adalah cendekiawan terkenal.",
+        dialogueSpeakerText = "我喜欢学哲学。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xué zhéxué.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学者。:xuézhě.", "著名:zhùmíng", "他:Tā", "是:shì"),
+        correctAnswer = "他,是,著名,学者。",
+        audioToSpeak = "他是著名学者。"
+    ),
+    Exercise(
+        id = "u146_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢学哲学。",
+        targetPinyin = "Wǒ xǐhuan xué zhéxué.",
+        targetTranslation = "Saya suka belajar filsafat.",
+        dialogueSpeakerText = "他是著名学者。",
+        dialogueSpeakerPinyin = "Tā shì zhùmíng xuézhě.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("哲学。:zhéxué.", "喜欢:xǐhuan", "我:Wǒ", "学:xué"),
+        correctAnswer = "我,喜欢,学,哲学。",
+        audioToSpeak = "我喜欢学哲学。"
+    ),
+    Exercise(
+        id = "u146_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是著名学者。",
+        targetPinyin = "Tā shì zhùmíng xuézhě.",
+        targetTranslation = "Dia adalah cendekiawan terkenal.",
+        sentenceWithBlank = "____ 是 著名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "学者。:xuézhě.", "著名:zhùmíng", "是:shì"),
+        correctAnswer = "他,学者。",
+        audioToSpeak = "他是著名学者。"
+    ),
+    Exercise(
+        id = "u146_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢学哲学。",
+        targetPinyin = "Wǒ xǐhuan xué zhéxué.",
+        targetTranslation = "Saya suka belajar filsafat.",
+        sentenceWithBlank = "____ 喜欢 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "哲学。:zhéxué.", "喜欢:xǐhuan", "学:xué"),
+        correctAnswer = "我,哲学。",
+        audioToSpeak = "我喜欢学哲学。"
+    ),
+    Exercise(
         id = "u146_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

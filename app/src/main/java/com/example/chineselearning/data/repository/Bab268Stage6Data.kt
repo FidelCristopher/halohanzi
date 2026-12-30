@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u268_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "万事开头难迈出第一步就成功一半",
+        targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
+        targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+        dialogueSpeakerText = "遇到紧急情况一定要保持清醒的头脑",
+        dialogueSpeakerPinyin = "Yùdào jǐnjí qíngkuàng yídìngyào bǎochí qīngxǐng de tóunǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("迈出:màichū", "一半:yíbàn", "开头:kāitóu", "第一步:dìyībù", "就:jiù", "万事:Wànshì", "成功:chénggōng", "难:nán"),
+        correctAnswer = "万事,开头,难,迈出,第一步,就,成功,一半",
+        audioToSpeak = "万事开头难迈出第一步就成功一半。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到紧急情况一定要保持清醒的头脑",
+        targetPinyin = "Yùdào jǐnjí qíngkuàng yídìngyào bǎochí qīngxǐng de tóunǎo",
+        targetTranslation = "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
+        dialogueSpeakerText = "万事开头难迈出第一步就成功一半",
+        dialogueSpeakerPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "清醒:qīngxǐng", "头脑:tóunǎo", "一定要:yídìngyào", "情况:qíngkuàng", "遇到:Yùdào", "紧急:jǐnjí", "保持:bǎochí"),
+        correctAnswer = "遇到,紧急,情况,一定要,保持,清醒,的,头脑",
+        audioToSpeak = "遇到紧急情况一定要保持清醒的头脑。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "万事开头难迈出第一步就成功一半",
+        targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
+        targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
+        sentenceWithBlank = "____ 开头 难 迈出 第一步 就 成功 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("万事:Wànshì", "一半:yíbàn", "迈出:màichū", "开头:kāitóu"),
+        correctAnswer = "万事,一半",
+        audioToSpeak = "万事开头难迈出第一步就成功一半。"
+    ),
+    Exercise(
+        id = "u268_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到紧急情况一定要保持清醒的头脑",
+        targetPinyin = "Yùdào jǐnjí qíngkuàng yídìngyào bǎochí qīngxǐng de tóunǎo",
+        targetTranslation = "Saat menghadapi situasi darurat, harus menjaga pikiran tetap jernih.",
+        sentenceWithBlank = "____ 紧急 情况 一定要 保持 清醒 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "头脑:tóunǎo", "的:de", "清醒:qīngxǐng"),
+        correctAnswer = "遇到,头脑",
+        audioToSpeak = "遇到紧急情况一定要保持清醒的头脑。"
+    ),
+    Exercise(
         id = "u268_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

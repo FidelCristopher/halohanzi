@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab91Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u91_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她演得很好。",
+        targetPinyin = "Tā yǎn de hěn hǎo.",
+        targetTranslation = "Dia berakting dengan sangat baik.",
+        dialogueSpeakerText = "晚上有演出。",
+        dialogueSpeakerPinyin = "Wǎnshang yǒu yǎnchū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她:Tā", "很:hěn", "好。:hǎo.", "演:yǎn", "得:de"),
+        correctAnswer = "她,演,得,很,好。",
+        audioToSpeak = "她演得很好。"
+    ),
+    Exercise(
+        id = "u91_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚上有演出。",
+        targetPinyin = "Wǎnshang yǒu yǎnchū.",
+        targetTranslation = "Malam ini ada pertunjukan.",
+        dialogueSpeakerText = "她演得很好。",
+        dialogueSpeakerPinyin = "Tā yǎn de hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("演出。:yǎnchū.", "有:yǒu", "晚上:Wǎnshang"),
+        correctAnswer = "晚上,有,演出。",
+        audioToSpeak = "晚上有演出。"
+    ),
+    Exercise(
+        id = "u91_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她演得很好。",
+        targetPinyin = "Tā yǎn de hěn hǎo.",
+        targetTranslation = "Dia berakting dengan sangat baik.",
+        sentenceWithBlank = "____ 演 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好。:hǎo.", "很:hěn", "演:yǎn"),
+        correctAnswer = "她,好。",
+        audioToSpeak = "她演得很好。"
+    ),
+    Exercise(
+        id = "u91_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚上有演出。",
+        targetPinyin = "Wǎnshang yǒu yǎnchū.",
+        targetTranslation = "Malam ini ada pertunjukan.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚上:Wǎnshang", "演出。:yǎnchū.", "有:yǒu", "她:Tā"),
+        correctAnswer = "晚上,演出。",
+        audioToSpeak = "晚上有演出。"
+    ),
+    Exercise(
         id = "u91_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

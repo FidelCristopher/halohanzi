@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u74_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们商量一下。",
+        targetPinyin = "Wǒmen shāngliang yīxià.",
+        targetTranslation = "Mari kita diskusikan sebentar.",
+        dialogueSpeakerText = "我想喝冰汽水。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng hē bīng qìshuǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下。:yīxià.", "商量:shāngliang", "我们:Wǒmen"),
+        correctAnswer = "我们,商量,一下。",
+        audioToSpeak = "我们商量一下。"
+    ),
+    Exercise(
+        id = "u74_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想喝冰汽水。",
+        targetPinyin = "Wǒ xiǎng hē bīng qìshuǐ.",
+        targetTranslation = "Saya ingin minum soda dingin.",
+        dialogueSpeakerText = "我们商量一下。",
+        dialogueSpeakerPinyin = "Wǒmen shāngliang yīxià.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("汽水。:qìshuǐ.", "想:xiǎng", "我:Wǒ", "冰:bīng", "喝:hē"),
+        correctAnswer = "我,想,喝,冰,汽水。",
+        audioToSpeak = "我想喝冰汽水。"
+    ),
+    Exercise(
+        id = "u74_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们商量一下。",
+        targetPinyin = "Wǒmen shāngliang yīxià.",
+        targetTranslation = "Mari kita diskusikan sebentar.",
+        sentenceWithBlank = "____ 商量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "一下。:yīxià.", "商量:shāngliang", "汽水。:qìshuǐ."),
+        correctAnswer = "我们,一下。",
+        audioToSpeak = "我们商量一下。"
+    ),
+    Exercise(
+        id = "u74_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想喝冰汽水。",
+        targetPinyin = "Wǒ xiǎng hē bīng qìshuǐ.",
+        targetTranslation = "Saya ingin minum soda dingin.",
+        sentenceWithBlank = "____ 想 喝 冰 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "汽水。:qìshuǐ.", "想:xiǎng", "冰:bīng"),
+        correctAnswer = "我,汽水。",
+        audioToSpeak = "我想喝冰汽水。"
+    ),
+    Exercise(
         id = "u74_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

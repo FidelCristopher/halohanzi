@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u54_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本好书我读了两遍",
+        targetPinyin = "Zhèběn hǎoshū wǒdú leliǎng biàn",
+        targetTranslation = "Buku bagus ini sudah saya baca dua kali tuntas.",
+        dialogueSpeakerText = "六十岁以上老人免票参观",
+        dialogueSpeakerPinyin = "Liùshísuì yǐshàng lǎorén miǎnpiào cānguān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我读:wǒdú", "这本:Zhèběn", "遍:biàn", "了两:leliǎng", "好书:hǎoshū"),
+        correctAnswer = "这本,好书,我读,了两,遍",
+        audioToSpeak = "这本好书我读了两遍。"
+    ),
+    Exercise(
+        id = "u54_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "六十岁以上老人免票参观",
+        targetPinyin = "Liùshísuì yǐshàng lǎorén miǎnpiào cānguān",
+        targetTranslation = "Lansia usia enam puluh tahun ke atas gratis masuk berkunjung.",
+        dialogueSpeakerText = "这本好书我读了两遍",
+        dialogueSpeakerPinyin = "Zhèběn hǎoshū wǒdú leliǎng biàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("参观:cānguān", "以上:yǐshàng", "免票:miǎnpiào", "老人:lǎorén", "六十岁:Liùshísuì"),
+        correctAnswer = "六十岁,以上,老人,免票,参观",
+        audioToSpeak = "六十岁以上老人免票参观。"
+    ),
+    Exercise(
+        id = "u54_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本好书我读了两遍",
+        targetPinyin = "Zhèběn hǎoshū wǒdú leliǎng biàn",
+        targetTranslation = "Buku bagus ini sudah saya baca dua kali tuntas.",
+        sentenceWithBlank = "____ 好书 我读 了两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "遍:biàn", "我读:wǒdú", "了两:leliǎng"),
+        correctAnswer = "这本,遍",
+        audioToSpeak = "这本好书我读了两遍。"
+    ),
+    Exercise(
+        id = "u54_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "六十岁以上老人免票参观",
+        targetPinyin = "Liùshísuì yǐshàng lǎorén miǎnpiào cānguān",
+        targetTranslation = "Lansia usia enam puluh tahun ke atas gratis masuk berkunjung.",
+        sentenceWithBlank = "____ 以上 老人 免票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("六十岁:Liùshísuì", "参观:cānguān", "以上:yǐshàng", "免票:miǎnpiào"),
+        correctAnswer = "六十岁,参观",
+        audioToSpeak = "六十岁以上老人免票参观。"
+    ),
+    Exercise(
         id = "u54_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

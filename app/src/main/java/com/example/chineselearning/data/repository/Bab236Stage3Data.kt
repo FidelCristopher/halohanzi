@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u236_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家餐厅人均消费大概八十元",
+        targetPinyin = "Zhèjiā cāntīng rénjūn xiāofèi dàgài bāshí yuán",
+        targetTranslation = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan.",
+        dialogueSpeakerText = "明天上午人事部门会安排面试",
+        dialogueSpeakerPinyin = "Míngtiān shàngwǔ rénshì bùmén huì ānpái miànshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("八十:bāshí", "人均:rénjūn", "消费:xiāofèi", "这家:Zhèjiā", "元:yuán", "大概:dàgài", "餐厅:cāntīng"),
+        correctAnswer = "这家,餐厅,人均,消费,大概,八十,元",
+        audioToSpeak = "这家餐厅人均消费大概八十元。"
+    ),
+    Exercise(
+        id = "u236_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天上午人事部门会安排面试",
+        targetPinyin = "Míngtiān shàngwǔ rénshì bùmén huì ānpái miànshì",
+        targetTranslation = "Besok pagi departemen SDM akan menjadwalkan wawancara.",
+        dialogueSpeakerText = "这家餐厅人均消费大概八十元",
+        dialogueSpeakerPinyin = "Zhèjiā cāntīng rénjūn xiāofèi dàgài bāshí yuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("部门:bùmén", "上午:shàngwǔ", "人事:rénshì", "面试:miànshì", "明天:Míngtiān", "安排:ānpái", "会:huì"),
+        correctAnswer = "明天,上午,人事,部门,会,安排,面试",
+        audioToSpeak = "明天上午人事部门会安排面试。"
+    ),
+    Exercise(
+        id = "u236_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家餐厅人均消费大概八十元",
+        targetPinyin = "Zhèjiā cāntīng rénjūn xiāofèi dàgài bāshí yuán",
+        targetTranslation = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan.",
+        sentenceWithBlank = "____ 餐厅 人均 消费 大概 八十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "元:yuán", "八十:bāshí", "人均:rénjūn"),
+        correctAnswer = "这家,元",
+        audioToSpeak = "这家餐厅人均消费大概八十元。"
+    ),
+    Exercise(
+        id = "u236_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天上午人事部门会安排面试",
+        targetPinyin = "Míngtiān shàngwǔ rénshì bùmén huì ānpái miànshì",
+        targetTranslation = "Besok pagi departemen SDM akan menjadwalkan wawancara.",
+        sentenceWithBlank = "____ 上午 人事 部门 会 安排 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "面试:miànshì", "部门:bùmén", "上午:shàngwǔ"),
+        correctAnswer = "明天,面试",
+        audioToSpeak = "明天上午人事部门会安排面试。"
+    ),
+    Exercise(
         id = "u236_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

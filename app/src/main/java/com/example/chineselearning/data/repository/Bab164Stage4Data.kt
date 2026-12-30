@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u164_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的进步很大。",
+        targetPinyin = "Nǐ de jìnbù hěn dà.",
+        targetTranslation = "Kemajuanmu sangat besar.",
+        dialogueSpeakerText = "他工作效率很高。",
+        dialogueSpeakerPinyin = "Tā gōngzuò xiàolǜ hěn gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "大。:dà.", "的:de", "你:Nǐ", "进步:jìnbù"),
+        correctAnswer = "你,的,进步,很,大。",
+        audioToSpeak = "你的进步很大。"
+    ),
+    Exercise(
+        id = "u164_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他工作效率很高。",
+        targetPinyin = "Tā gōngzuò xiàolǜ hěn gāo.",
+        targetTranslation = "Efisiensi kerjanya sangat tinggi.",
+        dialogueSpeakerText = "你的进步很大。",
+        dialogueSpeakerPinyin = "Nǐ de jìnbù hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "高。:gāo.", "效率:xiàolǜ", "工作:gōngzuò", "很:hěn"),
+        correctAnswer = "他,工作,效率,很,高。",
+        audioToSpeak = "他工作效率很高。"
+    ),
+    Exercise(
+        id = "u164_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的进步很大。",
+        targetPinyin = "Nǐ de jìnbù hěn dà.",
+        targetTranslation = "Kemajuanmu sangat besar.",
+        sentenceWithBlank = "____ 的 进步 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "大。:dà.", "很:hěn", "的:de"),
+        correctAnswer = "你,大。",
+        audioToSpeak = "你的进步很大。"
+    ),
+    Exercise(
+        id = "u164_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他工作效率很高。",
+        targetPinyin = "Tā gōngzuò xiàolǜ hěn gāo.",
+        targetTranslation = "Efisiensi kerjanya sangat tinggi.",
+        sentenceWithBlank = "____ 工作 效率 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "高。:gāo.", "效率:xiàolǜ", "工作:gōngzuò"),
+        correctAnswer = "他,高。",
+        audioToSpeak = "他工作效率很高。"
+    ),
+    Exercise(
         id = "u164_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

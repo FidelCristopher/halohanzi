@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u157_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他作出了决定。",
+        targetPinyin = "Tā zuòchū le juédìng.",
+        targetTranslation = "Dia sudah membuat keputusan.",
+        dialogueSpeakerText = "这里有一所学校。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu yì suǒ xuéxiào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "了:le", "作出:zuòchū", "决定。:juédìng."),
+        correctAnswer = "他,作出,了,决定。",
+        audioToSpeak = "他作出了决定。"
+    ),
+    Exercise(
+        id = "u157_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有一所学校。",
+        targetPinyin = "Zhèlǐ yǒu yì suǒ xuéxiào.",
+        targetTranslation = "Di sini ada sebuah sekolah.",
+        dialogueSpeakerText = "他作出了决定。",
+        dialogueSpeakerPinyin = "Tā zuòchū le juédìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:Zhèlǐ", "学校。:xuéxiào.", "有:yǒu", "一:yì", "所:suǒ"),
+        correctAnswer = "这里,有,一,所,学校。",
+        audioToSpeak = "这里有一所学校。"
+    ),
+    Exercise(
+        id = "u157_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他作出了决定。",
+        targetPinyin = "Tā zuòchū le juédìng.",
+        targetTranslation = "Dia sudah membuat keputusan.",
+        sentenceWithBlank = "____ 作出 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "决定。:juédìng.", "了:le", "作出:zuòchū"),
+        correctAnswer = "他,决定。",
+        audioToSpeak = "他作出了决定。"
+    ),
+    Exercise(
+        id = "u157_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有一所学校。",
+        targetPinyin = "Zhèlǐ yǒu yì suǒ xuéxiào.",
+        targetTranslation = "Di sini ada sebuah sekolah.",
+        sentenceWithBlank = "____ 有 一 所 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "学校。:xuéxiào.", "有:yǒu", "一:yì"),
+        correctAnswer = "这里,学校。",
+        audioToSpeak = "这里有一所学校。"
+    ),
+    Exercise(
         id = "u157_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u236_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出了问题应该解决而不是互相指责",
+        targetPinyin = "Chūle wèntí yīnggāi jiějué érbúshì hùxiāng zhǐzé",
+        targetTranslation = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan.",
+        dialogueSpeakerText = "这座古桥历经百年依然很坚固",
+        dialogueSpeakerPinyin = "Zhèzuò gǔqiáo lìjīng bǎinián yīrán hěn jiāngù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("应该:yīnggāi", "互相:hùxiāng", "问题:wèntí", "解决:jiějué", "指责:zhǐzé", "而不是:érbúshì", "出了:Chūle"),
+        correctAnswer = "出了,问题,应该,解决,而不是,互相,指责",
+        audioToSpeak = "出了问题应该解决而不是互相指责。"
+    ),
+    Exercise(
+        id = "u236_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座古桥历经百年依然很坚固",
+        targetPinyin = "Zhèzuò gǔqiáo lìjīng bǎinián yīrán hěn jiāngù",
+        targetTranslation = "Jembatan kuno ini melewati seratus tahun dan tetap kokoh.",
+        dialogueSpeakerText = "出了问题应该解决而不是互相指责",
+        dialogueSpeakerPinyin = "Chūle wèntí yīnggāi jiějué érbúshì hùxiāng zhǐzé",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坚固:jiāngù", "百年:bǎinián", "历经:lìjīng", "古桥:gǔqiáo", "依然:yīrán", "这座:Zhèzuò", "很:hěn"),
+        correctAnswer = "这座,古桥,历经,百年,依然,很,坚固",
+        audioToSpeak = "这座古桥历经百年依然很坚固。"
+    ),
+    Exercise(
+        id = "u236_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出了问题应该解决而不是互相指责",
+        targetPinyin = "Chūle wèntí yīnggāi jiějué érbúshì hùxiāng zhǐzé",
+        targetTranslation = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan.",
+        sentenceWithBlank = "____ 问题 应该 解决 而不是 互相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出了:Chūle", "指责:zhǐzé", "应该:yīnggāi", "互相:hùxiāng"),
+        correctAnswer = "出了,指责",
+        audioToSpeak = "出了问题应该解决而不是互相指责。"
+    ),
+    Exercise(
+        id = "u236_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座古桥历经百年依然很坚固",
+        targetPinyin = "Zhèzuò gǔqiáo lìjīng bǎinián yīrán hěn jiāngù",
+        targetTranslation = "Jembatan kuno ini melewati seratus tahun dan tetap kokoh.",
+        sentenceWithBlank = "____ 古桥 历经 百年 依然 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "坚固:jiāngù", "百年:bǎinián", "历经:lìjīng"),
+        correctAnswer = "这座,坚固",
+        audioToSpeak = "这座古桥历经百年依然很坚固。"
+    ),
+    Exercise(
         id = "u236_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

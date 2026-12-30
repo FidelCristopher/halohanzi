@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab133Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u133_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "救护车很快就到了。",
+        targetPinyin = "Jiùhùchē hěnkuài jiù dàole.",
+        targetTranslation = "Ambulans segera tiba.",
+        dialogueSpeakerText = "病人被送进急诊。",
+        dialogueSpeakerPinyin = "Bìngrén bèi sòngjìn jízhěn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "很快:hěnkuài", "到了。:dàole.", "救护车:Jiùhùchē"),
+        correctAnswer = "救护车,很快,就,到了。",
+        audioToSpeak = "救护车很快就到了。"
+    ),
+    Exercise(
+        id = "u133_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "病人被送进急诊。",
+        targetPinyin = "Bìngrén bèi sòngjìn jízhěn.",
+        targetTranslation = "Pasien dibawa masuk ke UGD.",
+        dialogueSpeakerText = "救护车很快就到了。",
+        dialogueSpeakerPinyin = "Jiùhùchē hěnkuài jiù dàole.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("被:bèi", "送进:sòngjìn", "病人:Bìngrén", "急诊。:jízhěn."),
+        correctAnswer = "病人,被,送进,急诊。",
+        audioToSpeak = "病人被送进急诊。"
+    ),
+    Exercise(
+        id = "u133_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "救护车很快就到了。",
+        targetPinyin = "Jiùhùchē hěnkuài jiù dàole.",
+        targetTranslation = "Ambulans segera tiba.",
+        sentenceWithBlank = "____ 很快 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("救护车:Jiùhùchē", "到了。:dàole.", "就:jiù", "很快:hěnkuài"),
+        correctAnswer = "救护车,到了。",
+        audioToSpeak = "救护车很快就到了。"
+    ),
+    Exercise(
+        id = "u133_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "病人被送进急诊。",
+        targetPinyin = "Bìngrén bèi sòngjìn jízhěn.",
+        targetTranslation = "Pasien dibawa masuk ke UGD.",
+        sentenceWithBlank = "____ 被 送进 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("病人:Bìngrén", "急诊。:jízhěn.", "被:bèi", "送进:sòngjìn"),
+        correctAnswer = "病人,急诊。",
+        audioToSpeak = "病人被送进急诊。"
+    ),
+    Exercise(
         id = "u133_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

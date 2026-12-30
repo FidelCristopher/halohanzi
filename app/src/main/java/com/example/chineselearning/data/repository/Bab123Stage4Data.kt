@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u123_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里居民很热情。",
+        targetPinyin = "Zhèlǐ jūmín hěn rèqíng.",
+        targetTranslation = "Penduduk di sini sangat ramah.",
+        dialogueSpeakerText = "他是医学专家。",
+        dialogueSpeakerPinyin = "Tā shì yīxué zhuānjiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("居民:jūmín", "热情。:rèqíng.", "这里:Zhèlǐ", "很:hěn"),
+        correctAnswer = "这里,居民,很,热情。",
+        audioToSpeak = "这里居民很热情。"
+    ),
+    Exercise(
+        id = "u123_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是医学专家。",
+        targetPinyin = "Tā shì yīxué zhuānjiā.",
+        targetTranslation = "Dia adalah pakar kedokteran.",
+        dialogueSpeakerText = "这里居民很热情。",
+        dialogueSpeakerPinyin = "Zhèlǐ jūmín hěn rèqíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("医学:yīxué", "他:Tā", "是:shì", "专家。:zhuānjiā."),
+        correctAnswer = "他,是,医学,专家。",
+        audioToSpeak = "他是医学专家。"
+    ),
+    Exercise(
+        id = "u123_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里居民很热情。",
+        targetPinyin = "Zhèlǐ jūmín hěn rèqíng.",
+        targetTranslation = "Penduduk di sini sangat ramah.",
+        sentenceWithBlank = "____ 居民 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "热情。:rèqíng.", "居民:jūmín", "很:hěn"),
+        correctAnswer = "这里,热情。",
+        audioToSpeak = "这里居民很热情。"
+    ),
+    Exercise(
+        id = "u123_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是医学专家。",
+        targetPinyin = "Tā shì yīxué zhuānjiā.",
+        targetTranslation = "Dia adalah pakar kedokteran.",
+        sentenceWithBlank = "____ 是 医学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "专家。:zhuānjiā.", "医学:yīxué", "是:shì"),
+        correctAnswer = "他,专家。",
+        audioToSpeak = "他是医学专家。"
+    ),
+    Exercise(
         id = "u123_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

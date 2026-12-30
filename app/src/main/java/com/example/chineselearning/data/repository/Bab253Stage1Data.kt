@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u253_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这几年本土咖啡品牌发展得很快",
+        targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
+        targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+        dialogueSpeakerText = "不同地域的饮食习惯各有特色",
+        dialogueSpeakerPinyin = "Bùtóng dìyù de yǐnshí xíguàn gè yǒu tèsè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快:kuài", "发展:fāzhǎn", "品牌:pǐnpái", "本土:běntǔ", "这几年:Zhèjǐnián", "咖啡:kāfēi", "得:de", "很:hěn"),
+        correctAnswer = "这几年,本土,咖啡,品牌,发展,得,很,快",
+        audioToSpeak = "这几年本土咖啡品牌发展得很快。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不同地域的饮食习惯各有特色",
+        targetPinyin = "Bùtóng dìyù de yǐnshí xíguàn gè yǒu tèsè",
+        targetTranslation = "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
+        dialogueSpeakerText = "这几年本土咖啡品牌发展得很快",
+        dialogueSpeakerPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("特色:tèsè", "有:yǒu", "不同:Bùtóng", "地域:dìyù", "习惯:xíguàn", "的:de", "各:gè", "饮食:yǐnshí"),
+        correctAnswer = "不同,地域,的,饮食,习惯,各,有,特色",
+        audioToSpeak = "不同地域的饮食习惯各有特色。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这几年本土咖啡品牌发展得很快",
+        targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
+        targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
+        sentenceWithBlank = "____ 本土 咖啡 品牌 发展 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这几年:Zhèjǐnián", "快:kuài", "发展:fāzhǎn", "品牌:pǐnpái"),
+        correctAnswer = "这几年,快",
+        audioToSpeak = "这几年本土咖啡品牌发展得很快。"
+    ),
+    Exercise(
+        id = "u253_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不同地域的饮食习惯各有特色",
+        targetPinyin = "Bùtóng dìyù de yǐnshí xíguàn gè yǒu tèsè",
+        targetTranslation = "Kebiasaan makan di setiap wilayah memiliki ciri khas masing-masing.",
+        sentenceWithBlank = "____ 地域 的 饮食 习惯 各 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不同:Bùtóng", "特色:tèsè", "有:yǒu", "地域:dìyù"),
+        correctAnswer = "不同,特色",
+        audioToSpeak = "不同地域的饮食习惯各有特色。"
+    ),
+    Exercise(
         id = "u253_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

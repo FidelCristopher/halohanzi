@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u200_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园入口处修了方便轮椅通行的坡道",
+        targetPinyin = "Gōngyuán rùkǒu chù xiū le fāngbiàn lúnyǐ tōngxíng de pōdào",
+        targetTranslation = "Di pintu masuk taman dibangun jalur landai untuk kursi roda.",
+        dialogueSpeakerText = "医护人员正在紧张地救治伤员",
+        dialogueSpeakerPinyin = "Yīhù rényuán zhèngzài jǐnzhāng de jiùzhì shāngyuán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("处:chù", "通行:tōngxíng", "坡道:pōdào", "方便:fāngbiàn", "修:xiū", "入口:rùkǒu", "的:de", "了:le", "轮椅:lúnyǐ", "公园:Gōngyuán"),
+        correctAnswer = "公园,入口,处,修,了,方便,轮椅,通行,的,坡道",
+        audioToSpeak = "公园入口处修了方便轮椅通行的坡道"
+    ),
+    Exercise(
+        id = "u200_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "医护人员正在紧张地救治伤员",
+        targetPinyin = "Yīhù rényuán zhèngzài jǐnzhāng de jiùzhì shāngyuán",
+        targetTranslation = "Tenaga medis sedang sibuk merawat korban luka.",
+        dialogueSpeakerText = "公园入口处修了方便轮椅通行的坡道",
+        dialogueSpeakerPinyin = "Gōngyuán rùkǒu chù xiū le fāngbiàn lúnyǐ tōngxíng de pōdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("伤员:shāngyuán", "紧张:jǐnzhāng", "人员:rényuán", "正在:zhèngzài", "救治:jiùzhì", "地:de", "医护:Yīhù"),
+        correctAnswer = "医护,人员,正在,紧张,地,救治,伤员",
+        audioToSpeak = "医护人员正在紧张地救治伤员"
+    ),
+    Exercise(
+        id = "u200_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园入口处修了方便轮椅通行的坡道",
+        targetPinyin = "Gōngyuán rùkǒu chù xiū le fāngbiàn lúnyǐ tōngxíng de pōdào",
+        targetTranslation = "Di pintu masuk taman dibangun jalur landai untuk kursi roda.",
+        sentenceWithBlank = "____ 入口 处 修 了 方便 轮椅 通行 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "坡道:pōdào", "处:chù", "通行:tōngxíng"),
+        correctAnswer = "公园,坡道",
+        audioToSpeak = "公园入口处修了方便轮椅通行的坡道"
+    ),
+    Exercise(
+        id = "u200_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "医护人员正在紧张地救治伤员",
+        targetPinyin = "Yīhù rényuán zhèngzài jǐnzhāng de jiùzhì shāngyuán",
+        targetTranslation = "Tenaga medis sedang sibuk merawat korban luka.",
+        sentenceWithBlank = "____ 人员 正在 紧张 地 救治 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("医护:Yīhù", "伤员:shāngyuán", "紧张:jǐnzhāng", "人员:rényuán"),
+        correctAnswer = "医护,伤员",
+        audioToSpeak = "医护人员正在紧张地救治伤员"
+    ),
+    Exercise(
         id = "u200_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

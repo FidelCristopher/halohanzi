@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u70_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有困难找警察。",
+        targetPinyin = "Yǒu kùnnan zhǎo jǐngchá.",
+        targetTranslation = "Kalau ada kesulitan cari polisi.",
+        dialogueSpeakerText = "他哥哥是律师。",
+        dialogueSpeakerPinyin = "Tā gēge shì lǜshī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:Yǒu", "困难:kùnnan", "找:zhǎo", "警察。:jǐngchá."),
+        correctAnswer = "有,困难,找,警察。",
+        audioToSpeak = "有困难找警察。"
+    ),
+    Exercise(
+        id = "u70_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他哥哥是律师。",
+        targetPinyin = "Tā gēge shì lǜshī.",
+        targetTranslation = "Kakak laki-lakinya seorang pengacara.",
+        dialogueSpeakerText = "有困难找警察。",
+        dialogueSpeakerPinyin = "Yǒu kùnnan zhǎo jǐngchá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "是:shì", "律师。:lǜshī.", "哥哥:gēge"),
+        correctAnswer = "他,哥哥,是,律师。",
+        audioToSpeak = "他哥哥是律师。"
+    ),
+    Exercise(
+        id = "u70_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有困难找警察。",
+        targetPinyin = "Yǒu kùnnan zhǎo jǐngchá.",
+        targetTranslation = "Kalau ada kesulitan cari polisi.",
+        sentenceWithBlank = "____ 困难 找 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "警察。:jǐngchá.", "困难:kùnnan", "找:zhǎo"),
+        correctAnswer = "有,警察。",
+        audioToSpeak = "有困难找警察。"
+    ),
+    Exercise(
+        id = "u70_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他哥哥是律师。",
+        targetPinyin = "Tā gēge shì lǜshī.",
+        targetTranslation = "Kakak laki-lakinya seorang pengacara.",
+        sentenceWithBlank = "____ 哥哥 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "律师。:lǜshī.", "是:shì", "哥哥:gēge"),
+        correctAnswer = "他,律师。",
+        audioToSpeak = "他哥哥是律师。"
+    ),
+    Exercise(
         id = "u70_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

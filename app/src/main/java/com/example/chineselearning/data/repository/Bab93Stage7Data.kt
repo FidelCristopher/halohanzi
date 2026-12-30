@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u93_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我跑得不如他。",
+        targetPinyin = "Wǒ pǎo de bùrú tā.",
+        targetTranslation = "Lari saya tidak secepat dia.",
+        dialogueSpeakerText = "这件事引起大家注意。",
+        dialogueSpeakerPinyin = "Zhè jiànshì yǐnqǐ dàjiā zhùyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他。:tā.", "不如:bùrú", "跑:pǎo", "得:de", "我:Wǒ"),
+        correctAnswer = "我,跑,得,不如,他。",
+        audioToSpeak = "我跑得不如他。"
+    ),
+    Exercise(
+        id = "u93_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事引起大家注意。",
+        targetPinyin = "Zhè jiànshì yǐnqǐ dàjiā zhùyì.",
+        targetTranslation = "Hal ini menarik perhatian semua orang.",
+        dialogueSpeakerText = "我跑得不如他。",
+        dialogueSpeakerPinyin = "Wǒ pǎo de bùrú tā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("注意。:zhùyì.", "这:Zhè", "件事:jiànshì", "引起:yǐnqǐ", "大家:dàjiā"),
+        correctAnswer = "这,件事,引起,大家,注意。",
+        audioToSpeak = "这件事引起大家注意。"
+    ),
+    Exercise(
+        id = "u93_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我跑得不如他。",
+        targetPinyin = "Wǒ pǎo de bùrú tā.",
+        targetTranslation = "Lari saya tidak secepat dia.",
+        sentenceWithBlank = "____ 跑 得 不如 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "他。:tā.", "不如:bùrú", "跑:pǎo"),
+        correctAnswer = "我,他。",
+        audioToSpeak = "我跑得不如他。"
+    ),
+    Exercise(
+        id = "u93_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事引起大家注意。",
+        targetPinyin = "Zhè jiànshì yǐnqǐ dàjiā zhùyì.",
+        targetTranslation = "Hal ini menarik perhatian semua orang.",
+        sentenceWithBlank = "____ 件事 引起 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "注意。:zhùyì.", "件事:jiànshì", "引起:yǐnqǐ"),
+        correctAnswer = "这,注意。",
+        audioToSpeak = "这件事引起大家注意。"
+    ),
+    Exercise(
         id = "u93_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

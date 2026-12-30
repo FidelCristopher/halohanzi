@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u64_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们终于成功了！",
+        targetPinyin = "Wǒmen zhōngyú chénggōng le!",
+        targetTranslation = "Kami akhirnya berhasil!",
+        dialogueSpeakerText = "不要害怕失败。",
+        dialogueSpeakerPinyin = "Búyào hàipà shībài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("终于:zhōngyú", "我们:Wǒmen", "了！:le!", "成功:chénggōng"),
+        correctAnswer = "我们,终于,成功,了！",
+        audioToSpeak = "我们终于成功了！"
+    ),
+    Exercise(
+        id = "u64_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要害怕失败。",
+        targetPinyin = "Búyào hàipà shībài.",
+        targetTranslation = "Jangan takut gagal.",
+        dialogueSpeakerText = "我们终于成功了！",
+        dialogueSpeakerPinyin = "Wǒmen zhōngyú chénggōng le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要:Búyào", "失败。:shībài.", "害怕:hàipà"),
+        correctAnswer = "不要,害怕,失败。",
+        audioToSpeak = "不要害怕失败。"
+    ),
+    Exercise(
+        id = "u64_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们终于成功了！",
+        targetPinyin = "Wǒmen zhōngyú chénggōng le!",
+        targetTranslation = "Kami akhirnya berhasil!",
+        sentenceWithBlank = "____ 终于 成功 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "了！:le!", "终于:zhōngyú", "成功:chénggōng"),
+        correctAnswer = "我们,了！",
+        audioToSpeak = "我们终于成功了！"
+    ),
+    Exercise(
+        id = "u64_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要害怕失败。",
+        targetPinyin = "Búyào hàipà shībài.",
+        targetTranslation = "Jangan takut gagal.",
+        sentenceWithBlank = "____ 害怕 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "失败。:shībài.", "害怕:hàipà", "终于:zhōngyú"),
+        correctAnswer = "不要,失败。",
+        audioToSpeak = "不要害怕失败。"
+    ),
+    Exercise(
         id = "u64_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

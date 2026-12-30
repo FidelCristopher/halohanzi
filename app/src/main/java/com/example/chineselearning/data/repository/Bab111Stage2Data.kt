@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u111_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "婚礼非常热闹。",
+        targetPinyin = "Hūnlǐ fēicháng rènao.",
+        targetTranslation = "Upacara pernikahannya sangat meriah.",
+        dialogueSpeakerText = "他们是一对夫妇。",
+        dialogueSpeakerPinyin = "Tāmen shì yī duì fūfù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("热闹。:rènao.", "非常:fēicháng", "婚礼:Hūnlǐ"),
+        correctAnswer = "婚礼,非常,热闹。",
+        audioToSpeak = "婚礼非常热闹。"
+    ),
+    Exercise(
+        id = "u111_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们是一对夫妇。",
+        targetPinyin = "Tāmen shì yī duì fūfù.",
+        targetTranslation = "Mereka adalah sepasang suami istri.",
+        dialogueSpeakerText = "婚礼非常热闹。",
+        dialogueSpeakerPinyin = "Hūnlǐ fēicháng rènao.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他们:Tāmen", "夫妇。:fūfù.", "是:shì", "对:duì", "一:yī"),
+        correctAnswer = "他们,是,一,对,夫妇。",
+        audioToSpeak = "他们是一对夫妇。"
+    ),
+    Exercise(
+        id = "u111_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "婚礼非常热闹。",
+        targetPinyin = "Hūnlǐ fēicháng rènao.",
+        targetTranslation = "Upacara pernikahannya sangat meriah.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("婚礼:Hūnlǐ", "热闹。:rènao.", "非常:fēicháng", "他们:Tāmen"),
+        correctAnswer = "婚礼,热闹。",
+        audioToSpeak = "婚礼非常热闹。"
+    ),
+    Exercise(
+        id = "u111_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们是一对夫妇。",
+        targetPinyin = "Tāmen shì yī duì fūfù.",
+        targetTranslation = "Mereka adalah sepasang suami istri.",
+        sentenceWithBlank = "____ 是 一 对 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "夫妇。:fūfù.", "是:shì", "对:duì"),
+        correctAnswer = "他们,夫妇。",
+        audioToSpeak = "他们是一对夫妇。"
+    ),
+    Exercise(
         id = "u111_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

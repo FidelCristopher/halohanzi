@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u186_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈说话的声音总是很温柔",
+        targetPinyin = "Māma shuōhuà de shēngyīn zǒngshì hěn wēnróu",
+        targetTranslation = "Suara ibu saat berbicara selalu sangat lembut.",
+        dialogueSpeakerText = "看孩子累成这样我真心疼",
+        dialogueSpeakerPinyin = "Kàn háizi lèi chéng zhèyàng wǒ zhēn xīnténg",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("温柔:wēnróu", "声音:shēngyīn", "很:hěn", "说话:shuōhuà", "总是:zǒngshì", "的:de", "妈妈:Māma"),
+        correctAnswer = "妈妈,说话,的,声音,总是,很,温柔",
+        audioToSpeak = "妈妈说话的声音总是很温柔"
+    ),
+    Exercise(
+        id = "u186_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看孩子累成这样我真心疼",
+        targetPinyin = "Kàn háizi lèi chéng zhèyàng wǒ zhēn xīnténg",
+        targetTranslation = "Melihat anak selelah ini saya sungguh merasa iba.",
+        dialogueSpeakerText = "妈妈说话的声音总是很温柔",
+        dialogueSpeakerPinyin = "Māma shuōhuà de shēngyīn zǒngshì hěn wēnróu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "累:lèi", "看:Kàn", "真:zhēn", "成:chéng", "孩子:háizi", "心疼:xīnténg", "这样:zhèyàng"),
+        correctAnswer = "看,孩子,累,成,这样,我,真,心疼",
+        audioToSpeak = "看孩子累成这样我真心疼"
+    ),
+    Exercise(
+        id = "u186_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈说话的声音总是很温柔",
+        targetPinyin = "Māma shuōhuà de shēngyīn zǒngshì hěn wēnróu",
+        targetTranslation = "Suara ibu saat berbicara selalu sangat lembut.",
+        sentenceWithBlank = "____ 说话 的 声音 总是 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "温柔:wēnróu", "声音:shēngyīn", "很:hěn"),
+        correctAnswer = "妈妈,温柔",
+        audioToSpeak = "妈妈说话的声音总是很温柔"
+    ),
+    Exercise(
+        id = "u186_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看孩子累成这样我真心疼",
+        targetPinyin = "Kàn háizi lèi chéng zhèyàng wǒ zhēn xīnténg",
+        targetTranslation = "Melihat anak selelah ini saya sungguh merasa iba.",
+        sentenceWithBlank = "____ 孩子 累 成 这样 我 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看:Kàn", "心疼:xīnténg", "我:wǒ", "累:lèi"),
+        correctAnswer = "看,心疼",
+        audioToSpeak = "看孩子累成这样我真心疼"
+    ),
+    Exercise(
         id = "u186_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

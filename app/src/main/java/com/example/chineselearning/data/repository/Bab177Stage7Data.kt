@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u177_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想更换新手机。",
+        targetPinyin = "Wǒ xiǎng gēnghuàn xīn shǒujī.",
+        targetTranslation = "Saya ingin mengganti dengan ponsel baru.",
+        dialogueSpeakerText = "今天有降水。",
+        dialogueSpeakerPinyin = "Jīntiān yǒu jiàngshuǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:xīn", "更换:gēnghuàn", "想:xiǎng", "我:Wǒ", "手机。:shǒujī."),
+        correctAnswer = "我,想,更换,新,手机。",
+        audioToSpeak = "我想更换新手机。"
+    ),
+    Exercise(
+        id = "u177_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天有降水。",
+        targetPinyin = "Jīntiān yǒu jiàngshuǐ.",
+        targetTranslation = "Hari ini ada curah hujan.",
+        dialogueSpeakerText = "我想更换新手机。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng gēnghuàn xīn shǒujī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "降水。:jiàngshuǐ.", "今天:Jīntiān"),
+        correctAnswer = "今天,有,降水。",
+        audioToSpeak = "今天有降水。"
+    ),
+    Exercise(
+        id = "u177_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想更换新手机。",
+        targetPinyin = "Wǒ xiǎng gēnghuàn xīn shǒujī.",
+        targetTranslation = "Saya ingin mengganti dengan ponsel baru.",
+        sentenceWithBlank = "____ 想 更换 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "手机。:shǒujī.", "新:xīn", "更换:gēnghuàn"),
+        correctAnswer = "我,手机。",
+        audioToSpeak = "我想更换新手机。"
+    ),
+    Exercise(
+        id = "u177_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天有降水。",
+        targetPinyin = "Jīntiān yǒu jiàngshuǐ.",
+        targetTranslation = "Hari ini ada curah hujan.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "降水。:jiàngshuǐ.", "有:yǒu", "新:xīn"),
+        correctAnswer = "今天,降水。",
+        audioToSpeak = "今天有降水。"
+    ),
+    Exercise(
         id = "u177_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

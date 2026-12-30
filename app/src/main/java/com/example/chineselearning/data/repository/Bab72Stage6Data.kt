@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u72_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚饭后去散步。",
+        targetPinyin = "Wǎnfàn hòu qù sànbù.",
+        targetTranslation = "Setelah makan malam pergi jalan santai.",
+        dialogueSpeakerText = "在下一站换乘。",
+        dialogueSpeakerPinyin = "Zài xiàyīzhàn huànchéng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("散步。:sànbù.", "晚饭:Wǎnfàn", "去:qù", "后:hòu"),
+        correctAnswer = "晚饭,后,去,散步。",
+        audioToSpeak = "晚饭后去散步。"
+    ),
+    Exercise(
+        id = "u72_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在下一站换乘。",
+        targetPinyin = "Zài xiàyīzhàn huànchéng.",
+        targetTranslation = "Transit di stasiun berikutnya.",
+        dialogueSpeakerText = "晚饭后去散步。",
+        dialogueSpeakerPinyin = "Wǎnfàn hòu qù sànbù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:Zài", "换乘。:huànchéng.", "下一站:xiàyīzhàn"),
+        correctAnswer = "在,下一站,换乘。",
+        audioToSpeak = "在下一站换乘。"
+    ),
+    Exercise(
+        id = "u72_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚饭后去散步。",
+        targetPinyin = "Wǎnfàn hòu qù sànbù.",
+        targetTranslation = "Setelah makan malam pergi jalan santai.",
+        sentenceWithBlank = "____ 后 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚饭:Wǎnfàn", "散步。:sànbù.", "去:qù", "后:hòu"),
+        correctAnswer = "晚饭,散步。",
+        audioToSpeak = "晚饭后去散步。"
+    ),
+    Exercise(
+        id = "u72_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在下一站换乘。",
+        targetPinyin = "Zài xiàyīzhàn huànchéng.",
+        targetTranslation = "Transit di stasiun berikutnya.",
+        sentenceWithBlank = "____ 下一站 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "换乘。:huànchéng.", "下一站:xiàyīzhàn", "散步。:sànbù."),
+        correctAnswer = "在,换乘。",
+        audioToSpeak = "在下一站换乘。"
+    ),
+    Exercise(
         id = "u72_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

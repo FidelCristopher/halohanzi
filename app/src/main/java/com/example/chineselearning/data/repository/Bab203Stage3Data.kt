@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u203_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "刚才停电让现场出现了短暂混乱",
+        targetPinyin = "Gāngcái tíngdiàn ràng xiànchǎng chūxiàn le duǎnzàn hùnluàn",
+        targetTranslation = "Mati lampu barusan membuat lokasi sempat kacau sebentar.",
+        dialogueSpeakerText = "那段山路非常险开车要小心",
+        dialogueSpeakerPinyin = "Nà duàn shānlù fēicháng xiǎn kāichē yào xiǎoxīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("短暂:duǎnzàn", "刚才:Gāngcái", "了:le", "现场:xiànchǎng", "混乱:hùnluàn", "停电:tíngdiàn", "让:ràng", "出现:chūxiàn"),
+        correctAnswer = "刚才,停电,让,现场,出现,了,短暂,混乱",
+        audioToSpeak = "刚才停电让现场出现了短暂混乱"
+    ),
+    Exercise(
+        id = "u203_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那段山路非常险开车要小心",
+        targetPinyin = "Nà duàn shānlù fēicháng xiǎn kāichē yào xiǎoxīn",
+        targetTranslation = "Ruas jalan gunung itu sangat berbahaya, menyetir harus hati-hati.",
+        dialogueSpeakerText = "刚才停电让现场出现了短暂混乱",
+        dialogueSpeakerPinyin = "Gāngcái tíngdiàn ràng xiànchǎng chūxiàn le duǎnzàn hùnluàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小心:xiǎoxīn", "山路:shānlù", "要:yào", "险:xiǎn", "那:Nà", "开车:kāichē", "非常:fēicháng", "段:duàn"),
+        correctAnswer = "那,段,山路,非常,险,开车,要,小心",
+        audioToSpeak = "那段山路非常险开车要小心"
+    ),
+    Exercise(
+        id = "u203_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "刚才停电让现场出现了短暂混乱",
+        targetPinyin = "Gāngcái tíngdiàn ràng xiànchǎng chūxiàn le duǎnzàn hùnluàn",
+        targetTranslation = "Mati lampu barusan membuat lokasi sempat kacau sebentar.",
+        sentenceWithBlank = "____ 停电 让 现场 出现 了 短暂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("刚才:Gāngcái", "混乱:hùnluàn", "短暂:duǎnzàn", "了:le"),
+        correctAnswer = "刚才,混乱",
+        audioToSpeak = "刚才停电让现场出现了短暂混乱"
+    ),
+    Exercise(
+        id = "u203_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那段山路非常险开车要小心",
+        targetPinyin = "Nà duàn shānlù fēicháng xiǎn kāichē yào xiǎoxīn",
+        targetTranslation = "Ruas jalan gunung itu sangat berbahaya, menyetir harus hati-hati.",
+        sentenceWithBlank = "____ 段 山路 非常 险 开车 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "小心:xiǎoxīn", "山路:shānlù", "要:yào"),
+        correctAnswer = "那,小心",
+        audioToSpeak = "那段山路非常险开车要小心"
+    ),
+    Exercise(
         id = "u203_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

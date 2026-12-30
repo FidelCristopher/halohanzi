@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u55_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下班后咱们一块儿吃晚饭",
+        targetPinyin = "Xiàbānhòu zánmen yíkuàir chī wǎnfàn",
+        targetTranslation = "Sepulang kerja kita makan malam bersama-sama yuk.",
+        dialogueSpeakerText = "她总是面带微笑非常亲切",
+        dialogueSpeakerPinyin = "Tāzǒngshì miàndài wēixiào fēicháng qīnqiè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下班后:Xiàbānhòu", "晚饭:wǎnfàn", "咱们:zánmen", "吃:chī", "一块儿:yíkuàir"),
+        correctAnswer = "下班后,咱们,一块儿,吃,晚饭",
+        audioToSpeak = "下班后咱们一块儿吃晚饭。"
+    ),
+    Exercise(
+        id = "u55_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她总是面带微笑非常亲切",
+        targetPinyin = "Tāzǒngshì miàndài wēixiào fēicháng qīnqiè",
+        targetTranslation = "Ia selalu tersenyum dan sangat ramah.",
+        dialogueSpeakerText = "下班后咱们一块儿吃晚饭",
+        dialogueSpeakerPinyin = "Xiàbānhòu zánmen yíkuàir chī wǎnfàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("她总是:Tāzǒngshì", "非常:fēicháng", "微笑:wēixiào", "面带:miàndài", "亲切:qīnqiè"),
+        correctAnswer = "她总是,面带,微笑,非常,亲切",
+        audioToSpeak = "她总是面带微笑非常亲切。"
+    ),
+    Exercise(
+        id = "u55_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下班后咱们一块儿吃晚饭",
+        targetPinyin = "Xiàbānhòu zánmen yíkuàir chī wǎnfàn",
+        targetTranslation = "Sepulang kerja kita makan malam bersama-sama yuk.",
+        sentenceWithBlank = "____ 咱们 一块儿 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下班后:Xiàbānhòu", "晚饭:wǎnfàn", "咱们:zánmen", "吃:chī"),
+        correctAnswer = "下班后,晚饭",
+        audioToSpeak = "下班后咱们一块儿吃晚饭。"
+    ),
+    Exercise(
+        id = "u55_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她总是面带微笑非常亲切",
+        targetPinyin = "Tāzǒngshì miàndài wēixiào fēicháng qīnqiè",
+        targetTranslation = "Ia selalu tersenyum dan sangat ramah.",
+        sentenceWithBlank = "____ 面带 微笑 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她总是:Tāzǒngshì", "亲切:qīnqiè", "非常:fēicháng", "微笑:wēixiào"),
+        correctAnswer = "她总是,亲切",
+        audioToSpeak = "她总是面带微笑非常亲切。"
+    ),
+    Exercise(
         id = "u55_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

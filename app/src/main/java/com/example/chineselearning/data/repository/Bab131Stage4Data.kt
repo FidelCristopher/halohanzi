@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u131_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我最近状态很好。",
+        targetPinyin = "Wǒ zuìjìn zhuàngtài hěnhǎo.",
+        targetTranslation = "Performa saya belakangan sangat baik.",
+        dialogueSpeakerText = "别太在乎别人。",
+        dialogueSpeakerPinyin = "Bié tài zàihu biérén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("状态:zhuàngtài", "我:Wǒ", "很好。:hěnhǎo.", "最近:zuìjìn"),
+        correctAnswer = "我,最近,状态,很好。",
+        audioToSpeak = "我最近状态很好。"
+    ),
+    Exercise(
+        id = "u131_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别太在乎别人。",
+        targetPinyin = "Bié tài zàihu biérén.",
+        targetTranslation = "Jangan terlalu memedulikan omongan orang.",
+        dialogueSpeakerText = "我最近状态很好。",
+        dialogueSpeakerPinyin = "Wǒ zuìjìn zhuàngtài hěnhǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别人。:biérén.", "别:Bié", "在乎:zàihu", "太:tài"),
+        correctAnswer = "别,太,在乎,别人。",
+        audioToSpeak = "别太在乎别人。"
+    ),
+    Exercise(
+        id = "u131_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我最近状态很好。",
+        targetPinyin = "Wǒ zuìjìn zhuàngtài hěnhǎo.",
+        targetTranslation = "Performa saya belakangan sangat baik.",
+        sentenceWithBlank = "____ 最近 状态 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "很好。:hěnhǎo.", "状态:zhuàngtài", "最近:zuìjìn"),
+        correctAnswer = "我,很好。",
+        audioToSpeak = "我最近状态很好。"
+    ),
+    Exercise(
+        id = "u131_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别太在乎别人。",
+        targetPinyin = "Bié tài zàihu biérén.",
+        targetTranslation = "Jangan terlalu memedulikan omongan orang.",
+        sentenceWithBlank = "____ 太 在乎 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "别人。:biérén.", "在乎:zàihu", "太:tài"),
+        correctAnswer = "别,别人。",
+        audioToSpeak = "别太在乎别人。"
+    ),
+    Exercise(
         id = "u131_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u244_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我主张周末出门运动别总宅在家",
+        targetPinyin = "Wǒ zhǔzhāng zhōumò chūmén yùndòng bié zǒng zháizàijiā",
+        targetTranslation = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah.",
+        dialogueSpeakerText = "该公园每天早上六点准时免费开放",
+        dialogueSpeakerPinyin = "Gāi gōngyuán měitiān zǎoshang liùdiǎn zhǔnshí miǎnfèi kāifàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出门:chūmén", "宅在家:zháizàijiā", "我:Wǒ", "主张:zhǔzhāng", "别:bié", "运动:yùndòng", "总:zǒng", "周末:zhōumò"),
+        correctAnswer = "我,主张,周末,出门,运动,别,总,宅在家",
+        audioToSpeak = "我主张周末出门运动别总宅在家。"
+    ),
+    Exercise(
+        id = "u244_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "该公园每天早上六点准时免费开放",
+        targetPinyin = "Gāi gōngyuán měitiān zǎoshang liùdiǎn zhǔnshí miǎnfèi kāifàng",
+        targetTranslation = "Taman tersebut setiap pagi pukul enam dibuka gratis tepat waktu.",
+        dialogueSpeakerText = "我主张周末出门运动别总宅在家",
+        dialogueSpeakerPinyin = "Wǒ zhǔzhāng zhōumò chūmén yùndòng bié zǒng zháizàijiā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开放:kāifàng", "免费:miǎnfèi", "早上:zǎoshang", "每天:měitiān", "六点:liùdiǎn", "该:Gāi", "公园:gōngyuán", "准时:zhǔnshí"),
+        correctAnswer = "该,公园,每天,早上,六点,准时,免费,开放",
+        audioToSpeak = "该公园每天早上六点准时免费开放。"
+    ),
+    Exercise(
+        id = "u244_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我主张周末出门运动别总宅在家",
+        targetPinyin = "Wǒ zhǔzhāng zhōumò chūmén yùndòng bié zǒng zháizàijiā",
+        targetTranslation = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah.",
+        sentenceWithBlank = "____ 主张 周末 出门 运动 别 总 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "宅在家:zháizàijiā", "出门:chūmén", "主张:zhǔzhāng"),
+        correctAnswer = "我,宅在家",
+        audioToSpeak = "我主张周末出门运动别总宅在家。"
+    ),
+    Exercise(
+        id = "u244_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "该公园每天早上六点准时免费开放",
+        targetPinyin = "Gāi gōngyuán měitiān zǎoshang liùdiǎn zhǔnshí miǎnfèi kāifàng",
+        targetTranslation = "Taman tersebut setiap pagi pukul enam dibuka gratis tepat waktu.",
+        sentenceWithBlank = "____ 公园 每天 早上 六点 准时 免费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("该:Gāi", "开放:kāifàng", "免费:miǎnfèi", "早上:zǎoshang"),
+        correctAnswer = "该,开放",
+        audioToSpeak = "该公园每天早上六点准时免费开放。"
+    ),
+    Exercise(
         id = "u244_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

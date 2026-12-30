@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u173_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部影片很感人。",
+        targetPinyin = "Zhèbù yǐngpiàn hěn gǎnrén.",
+        targetTranslation = "Film ini sangat menyentuh.",
+        dialogueSpeakerText = "他在电视台工作。",
+        dialogueSpeakerPinyin = "Tā zài diànshìtái gōngzuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("影片:yǐngpiàn", "很:hěn", "感人。:gǎnrén.", "这部:Zhèbù"),
+        correctAnswer = "这部,影片,很,感人。",
+        audioToSpeak = "这部影片很感人。"
+    ),
+    Exercise(
+        id = "u173_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他在电视台工作。",
+        targetPinyin = "Tā zài diànshìtái gōngzuò.",
+        targetTranslation = "Dia bekerja di stasiun televisi.",
+        dialogueSpeakerText = "这部影片很感人。",
+        dialogueSpeakerPinyin = "Zhèbù yǐngpiàn hěn gǎnrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "他:Tā", "工作。:gōngzuò.", "电视台:diànshìtái"),
+        correctAnswer = "他,在,电视台,工作。",
+        audioToSpeak = "他在电视台工作。"
+    ),
+    Exercise(
+        id = "u173_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部影片很感人。",
+        targetPinyin = "Zhèbù yǐngpiàn hěn gǎnrén.",
+        targetTranslation = "Film ini sangat menyentuh.",
+        sentenceWithBlank = "____ 影片 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "感人。:gǎnrén.", "影片:yǐngpiàn", "很:hěn"),
+        correctAnswer = "这部,感人。",
+        audioToSpeak = "这部影片很感人。"
+    ),
+    Exercise(
+        id = "u173_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他在电视台工作。",
+        targetPinyin = "Tā zài diànshìtái gōngzuò.",
+        targetTranslation = "Dia bekerja di stasiun televisi.",
+        sentenceWithBlank = "____ 在 电视台 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工作。:gōngzuò.", "在:zài", "电视台:diànshìtái"),
+        correctAnswer = "他,工作。",
+        audioToSpeak = "他在电视台工作。"
+    ),
+    Exercise(
         id = "u173_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

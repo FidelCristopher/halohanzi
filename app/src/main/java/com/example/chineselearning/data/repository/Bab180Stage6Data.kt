@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u180_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那朵花真漂亮。",
+        targetPinyin = "Nà duǒ huā zhēn piàoliang.",
+        targetTranslation = "Sekuntum bunga itu sungguh cantik.",
+        dialogueSpeakerText = "天上有一架飞机。",
+        dialogueSpeakerPinyin = "Tiānshàng yǒu yī jià fēijī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("漂亮。:piàoliang.", "朵:duǒ", "真:zhēn", "花:huā", "那:Nà"),
+        correctAnswer = "那,朵,花,真,漂亮。",
+        audioToSpeak = "那朵花真漂亮。"
+    ),
+    Exercise(
+        id = "u180_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天上有一架飞机。",
+        targetPinyin = "Tiānshàng yǒu yī jià fēijī.",
+        targetTranslation = "Di langit ada sebuah pesawat terbang.",
+        dialogueSpeakerText = "那朵花真漂亮。",
+        dialogueSpeakerPinyin = "Nà duǒ huā zhēn piàoliang.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("飞机。:fēijī.", "天上:Tiānshàng", "有:yǒu", "架:jià", "一:yī"),
+        correctAnswer = "天上,有,一,架,飞机。",
+        audioToSpeak = "天上有一架飞机。"
+    ),
+    Exercise(
+        id = "u180_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那朵花真漂亮。",
+        targetPinyin = "Nà duǒ huā zhēn piàoliang.",
+        targetTranslation = "Sekuntum bunga itu sungguh cantik.",
+        sentenceWithBlank = "____ 朵 花 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "漂亮。:piàoliang.", "朵:duǒ", "真:zhēn"),
+        correctAnswer = "那,漂亮。",
+        audioToSpeak = "那朵花真漂亮。"
+    ),
+    Exercise(
+        id = "u180_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天上有一架飞机。",
+        targetPinyin = "Tiānshàng yǒu yī jià fēijī.",
+        targetTranslation = "Di langit ada sebuah pesawat terbang.",
+        sentenceWithBlank = "____ 有 一 架 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天上:Tiānshàng", "飞机。:fēijī.", "有:yǒu", "架:jià"),
+        correctAnswer = "天上,飞机。",
+        audioToSpeak = "天上有一架飞机。"
+    ),
+    Exercise(
         id = "u180_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

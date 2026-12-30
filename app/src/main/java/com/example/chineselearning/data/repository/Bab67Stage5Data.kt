@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u67_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我非常支持你。",
+        targetPinyin = "Wǒ fēicháng zhīchí nǐ.",
+        targetTranslation = "Saya sangat mendukungmu.",
+        dialogueSpeakerText = "我们有共同目标。",
+        dialogueSpeakerPinyin = "Wǒmen yǒu gòngtóng mùbiāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "非常:fēicháng", "支持:zhīchí"),
+        correctAnswer = "我,非常,支持,你。",
+        audioToSpeak = "我非常支持你。"
+    ),
+    Exercise(
+        id = "u67_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们有共同目标。",
+        targetPinyin = "Wǒmen yǒu gòngtóng mùbiāo.",
+        targetTranslation = "Kami memiliki tujuan bersama.",
+        dialogueSpeakerText = "我非常支持你。",
+        dialogueSpeakerPinyin = "Wǒ fēicháng zhīchí nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("共同:gòngtóng", "有:yǒu", "目标。:mùbiāo.", "我们:Wǒmen"),
+        correctAnswer = "我们,有,共同,目标。",
+        audioToSpeak = "我们有共同目标。"
+    ),
+    Exercise(
+        id = "u67_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我非常支持你。",
+        targetPinyin = "Wǒ fēicháng zhīchí nǐ.",
+        targetTranslation = "Saya sangat mendukungmu.",
+        sentenceWithBlank = "____ 非常 支持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "非常:fēicháng", "支持:zhīchí"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我非常支持你。"
+    ),
+    Exercise(
+        id = "u67_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们有共同目标。",
+        targetPinyin = "Wǒmen yǒu gòngtóng mùbiāo.",
+        targetTranslation = "Kami memiliki tujuan bersama.",
+        sentenceWithBlank = "____ 有 共同 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "目标。:mùbiāo.", "共同:gòngtóng", "有:yǒu"),
+        correctAnswer = "我们,目标。",
+        audioToSpeak = "我们有共同目标。"
+    ),
+    Exercise(
         id = "u67_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

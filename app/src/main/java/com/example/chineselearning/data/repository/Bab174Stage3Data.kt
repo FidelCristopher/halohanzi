@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u174_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中华文化很丰富。",
+        targetPinyin = "Zhōnghuá wénhuà hěn fēngfù.",
+        targetTranslation = "Budaya Tionghoa sangat kaya.",
+        dialogueSpeakerText = "我喜欢汉族衣服。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan Hànzú yīfu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中华:Zhōnghuá", "丰富。:fēngfù.", "很:hěn", "文化:wénhuà"),
+        correctAnswer = "中华,文化,很,丰富。",
+        audioToSpeak = "中华文化很丰富。"
+    ),
+    Exercise(
+        id = "u174_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢汉族衣服。",
+        targetPinyin = "Wǒ xǐhuan Hànzú yīfu.",
+        targetTranslation = "Saya suka pakaian suku Han.",
+        dialogueSpeakerText = "中华文化很丰富。",
+        dialogueSpeakerPinyin = "Zhōnghuá wénhuà hěn fēngfù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("汉族:Hànzú", "衣服。:yīfu.", "我:Wǒ", "喜欢:xǐhuan"),
+        correctAnswer = "我,喜欢,汉族,衣服。",
+        audioToSpeak = "我喜欢汉族衣服。"
+    ),
+    Exercise(
+        id = "u174_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中华文化很丰富。",
+        targetPinyin = "Zhōnghuá wénhuà hěn fēngfù.",
+        targetTranslation = "Budaya Tionghoa sangat kaya.",
+        sentenceWithBlank = "____ 文化 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中华:Zhōnghuá", "丰富。:fēngfù.", "很:hěn", "文化:wénhuà"),
+        correctAnswer = "中华,丰富。",
+        audioToSpeak = "中华文化很丰富。"
+    ),
+    Exercise(
+        id = "u174_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢汉族衣服。",
+        targetPinyin = "Wǒ xǐhuan Hànzú yīfu.",
+        targetTranslation = "Saya suka pakaian suku Han.",
+        sentenceWithBlank = "____ 喜欢 汉族 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "衣服。:yīfu.", "汉族:Hànzú", "喜欢:xǐhuan"),
+        correctAnswer = "我,衣服。",
+        audioToSpeak = "我喜欢汉族衣服。"
+    ),
+    Exercise(
         id = "u174_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

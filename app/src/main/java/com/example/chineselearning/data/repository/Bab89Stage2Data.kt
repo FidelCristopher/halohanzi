@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u89_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "墙上有一面镜子。",
+        targetPinyin = "Qiángshàng yǒu yí miàn jìngzi.",
+        targetTranslation = "Di dinding ada sebuah cermin.",
+        dialogueSpeakerText = "这条毛巾很干净。",
+        dialogueSpeakerPinyin = "Zhè tiáo máojīn hěn gānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("墙上:Qiángshàng", "面:miàn", "镜子。:jìngzi.", "一:yí", "有:yǒu"),
+        correctAnswer = "墙上,有,一,面,镜子。",
+        audioToSpeak = "墙上有一面镜子。"
+    ),
+    Exercise(
+        id = "u89_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条毛巾很干净。",
+        targetPinyin = "Zhè tiáo máojīn hěn gānjìng.",
+        targetTranslation = "Handuk ini sangat bersih.",
+        dialogueSpeakerText = "墙上有一面镜子。",
+        dialogueSpeakerPinyin = "Qiángshàng yǒu yí miàn jìngzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("干净。:gānjìng.", "很:hěn", "条:tiáo", "这:Zhè", "毛巾:máojīn"),
+        correctAnswer = "这,条,毛巾,很,干净。",
+        audioToSpeak = "这条毛巾很干净。"
+    ),
+    Exercise(
+        id = "u89_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "墙上有一面镜子。",
+        targetPinyin = "Qiángshàng yǒu yí miàn jìngzi.",
+        targetTranslation = "Di dinding ada sebuah cermin.",
+        sentenceWithBlank = "____ 有 一 面 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("墙上:Qiángshàng", "镜子。:jìngzi.", "面:miàn", "一:yí"),
+        correctAnswer = "墙上,镜子。",
+        audioToSpeak = "墙上有一面镜子。"
+    ),
+    Exercise(
+        id = "u89_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条毛巾很干净。",
+        targetPinyin = "Zhè tiáo máojīn hěn gānjìng.",
+        targetTranslation = "Handuk ini sangat bersih.",
+        sentenceWithBlank = "____ 条 毛巾 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "干净。:gānjìng.", "很:hěn", "条:tiáo"),
+        correctAnswer = "这,干净。",
+        audioToSpeak = "这条毛巾很干净。"
+    ),
+    Exercise(
         id = "u89_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

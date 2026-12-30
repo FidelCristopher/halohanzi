@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u161_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个桌子很占地方。",
+        targetPinyin = "Zhège zhuōzi hěn zhàn dìfang.",
+        targetTranslation = "Meja ini sangat makan tempat.",
+        dialogueSpeakerText = "他有参加比赛资格。",
+        dialogueSpeakerPinyin = "Tā yǒu cānjiā bǐsài zīgé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("占:zhàn", "地方。:dìfang.", "这个:Zhège", "很:hěn", "桌子:zhuōzi"),
+        correctAnswer = "这个,桌子,很,占,地方。",
+        audioToSpeak = "这个桌子很占地方。"
+    ),
+    Exercise(
+        id = "u161_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他有参加比赛资格。",
+        targetPinyin = "Tā yǒu cānjiā bǐsài zīgé.",
+        targetTranslation = "Dia punya syarat untuk ikut lomba.",
+        dialogueSpeakerText = "这个桌子很占地方。",
+        dialogueSpeakerPinyin = "Zhège zhuōzi hěn zhàn dìfang.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("资格。:zīgé.", "他:Tā", "比赛:bǐsài", "参加:cānjiā", "有:yǒu"),
+        correctAnswer = "他,有,参加,比赛,资格。",
+        audioToSpeak = "他有参加比赛资格。"
+    ),
+    Exercise(
+        id = "u161_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个桌子很占地方。",
+        targetPinyin = "Zhège zhuōzi hěn zhàn dìfang.",
+        targetTranslation = "Meja ini sangat makan tempat.",
+        sentenceWithBlank = "____ 桌子 很 占 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "地方。:dìfang.", "占:zhàn", "很:hěn"),
+        correctAnswer = "这个,地方。",
+        audioToSpeak = "这个桌子很占地方。"
+    ),
+    Exercise(
+        id = "u161_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他有参加比赛资格。",
+        targetPinyin = "Tā yǒu cānjiā bǐsài zīgé.",
+        targetTranslation = "Dia punya syarat untuk ikut lomba.",
+        sentenceWithBlank = "____ 有 参加 比赛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "资格。:zīgé.", "比赛:bǐsài", "参加:cānjiā"),
+        correctAnswer = "他,资格。",
+        audioToSpeak = "他有参加比赛资格。"
+    ),
+    Exercise(
         id = "u161_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

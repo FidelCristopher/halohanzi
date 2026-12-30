@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u211_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听音乐是很好的情绪调节方式",
+        targetPinyin = "Tīng yīnyuè shì hěn hǎo de qíngxù tiáojié fāngshì",
+        targetTranslation = "Mendengarkan musik adalah cara bagus mengatur emosi.",
+        dialogueSpeakerText = "这座城市的医疗保障体系很健全",
+        dialogueSpeakerPinyin = "Zhè zuò chéngshì de yīliáo bǎozhàng tǐxì hěn jiànquán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("音乐:yīnyuè", "是:shì", "听:Tīng", "好:hǎo", "调节:tiáojié", "很:hěn", "情绪:qíngxù", "方式:fāngshì", "的:de"),
+        correctAnswer = "听,音乐,是,很,好,的,情绪,调节,方式",
+        audioToSpeak = "听音乐是很好的情绪调节方式"
+    ),
+    Exercise(
+        id = "u211_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市的医疗保障体系很健全",
+        targetPinyin = "Zhè zuò chéngshì de yīliáo bǎozhàng tǐxì hěn jiànquán",
+        targetTranslation = "Sistem jaminan kesehatan kota ini sangat lengkap.",
+        dialogueSpeakerText = "听音乐是很好的情绪调节方式",
+        dialogueSpeakerPinyin = "Tīng yīnyuè shì hěn hǎo de qíngxù tiáojié fāngshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("座:zuò", "城市:chéngshì", "体系:tǐxì", "很:hěn", "的:de", "这:Zhè", "保障:bǎozhàng", "健全:jiànquán", "医疗:yīliáo"),
+        correctAnswer = "这,座,城市,的,医疗,保障,体系,很,健全",
+        audioToSpeak = "这座城市的医疗保障体系很健全"
+    ),
+    Exercise(
+        id = "u211_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听音乐是很好的情绪调节方式",
+        targetPinyin = "Tīng yīnyuè shì hěn hǎo de qíngxù tiáojié fāngshì",
+        targetTranslation = "Mendengarkan musik adalah cara bagus mengatur emosi.",
+        sentenceWithBlank = "____ 音乐 是 很 好 的 情绪 调节 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听:Tīng", "方式:fāngshì", "音乐:yīnyuè", "是:shì"),
+        correctAnswer = "听,方式",
+        audioToSpeak = "听音乐是很好的情绪调节方式"
+    ),
+    Exercise(
+        id = "u211_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市的医疗保障体系很健全",
+        targetPinyin = "Zhè zuò chéngshì de yīliáo bǎozhàng tǐxì hěn jiànquán",
+        targetTranslation = "Sistem jaminan kesehatan kota ini sangat lengkap.",
+        sentenceWithBlank = "____ 座 城市 的 医疗 保障 体系 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "健全:jiànquán", "座:zuò", "城市:chéngshì"),
+        correctAnswer = "这,健全",
+        audioToSpeak = "这座城市的医疗保障体系很健全"
+    ),
+    Exercise(
         id = "u211_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

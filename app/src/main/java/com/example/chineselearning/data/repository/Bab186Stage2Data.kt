@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u186_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他对这份工作充满了激情",
+        targetPinyin = "Tā duì zhè fèn gōngzuò chōngmǎn le jīqíng",
+        targetTranslation = "Dia penuh gairah terhadap pekerjaan ini.",
+        dialogueSpeakerText = "这个问题的核心很明确",
+        dialogueSpeakerPinyin = "Zhège wèntí de héxīn hěn míngquè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "工作:gōngzuò", "充满:chōngmǎn", "了:le", "激情:jīqíng", "份:fèn", "这:zhè", "对:duì"),
+        correctAnswer = "他,对,这,份,工作,充满,了,激情",
+        audioToSpeak = "他对这份工作充满了激情"
+    ),
+    Exercise(
+        id = "u186_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个问题的核心很明确",
+        targetPinyin = "Zhège wèntí de héxīn hěn míngquè",
+        targetTranslation = "Inti dari masalah ini sangat jelas.",
+        dialogueSpeakerText = "他对这份工作充满了激情",
+        dialogueSpeakerPinyin = "Tā duì zhè fèn gōngzuò chōngmǎn le jīqíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("问题:wèntí", "核心:héxīn", "这个:Zhège", "很:hěn", "明确:míngquè", "的:de"),
+        correctAnswer = "这个,问题,的,核心,很,明确",
+        audioToSpeak = "这个问题的核心很明确"
+    ),
+    Exercise(
+        id = "u186_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他对这份工作充满了激情",
+        targetPinyin = "Tā duì zhè fèn gōngzuò chōngmǎn le jīqíng",
+        targetTranslation = "Dia penuh gairah terhadap pekerjaan ini.",
+        sentenceWithBlank = "____ 对 这 份 工作 充满 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "激情:jīqíng", "工作:gōngzuò", "充满:chōngmǎn"),
+        correctAnswer = "他,激情",
+        audioToSpeak = "他对这份工作充满了激情"
+    ),
+    Exercise(
+        id = "u186_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个问题的核心很明确",
+        targetPinyin = "Zhège wèntí de héxīn hěn míngquè",
+        targetTranslation = "Inti dari masalah ini sangat jelas.",
+        sentenceWithBlank = "____ 问题 的 核心 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "明确:míngquè", "问题:wèntí", "核心:héxīn"),
+        correctAnswer = "这个,明确",
+        audioToSpeak = "这个问题的核心很明确"
+    ),
+    Exercise(
         id = "u186_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

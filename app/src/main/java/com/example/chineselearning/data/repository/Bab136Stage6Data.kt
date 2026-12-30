@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u136_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们很好奇。",
+        targetPinyin = "Háizi men hěn hàoqí.",
+        targetTranslation = "Anak-anak sangat penasaran.",
+        dialogueSpeakerText = "大家陆续到了。",
+        dialogueSpeakerPinyin = "Dàjiā lùxù dào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好奇。:hàoqí.", "们:men", "孩子:Háizi", "很:hěn"),
+        correctAnswer = "孩子,们,很,好奇。",
+        audioToSpeak = "孩子们很好奇。"
+    ),
+    Exercise(
+        id = "u136_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家陆续到了。",
+        targetPinyin = "Dàjiā lùxù dào le.",
+        targetTranslation = "Semua orang datang satu per satu.",
+        dialogueSpeakerText = "孩子们很好奇。",
+        dialogueSpeakerPinyin = "Háizi men hěn hàoqí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "大家:Dàjiā", "到:dào", "陆续:lùxù"),
+        correctAnswer = "大家,陆续,到,了。",
+        audioToSpeak = "大家陆续到了。"
+    ),
+    Exercise(
+        id = "u136_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们很好奇。",
+        targetPinyin = "Háizi men hěn hàoqí.",
+        targetTranslation = "Anak-anak sangat penasaran.",
+        sentenceWithBlank = "____ 们 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "好奇。:hàoqí.", "们:men", "很:hěn"),
+        correctAnswer = "孩子,好奇。",
+        audioToSpeak = "孩子们很好奇。"
+    ),
+    Exercise(
+        id = "u136_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家陆续到了。",
+        targetPinyin = "Dàjiā lùxù dào le.",
+        targetTranslation = "Semua orang datang satu per satu.",
+        sentenceWithBlank = "____ 陆续 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "了。:le.", "到:dào", "陆续:lùxù"),
+        correctAnswer = "大家,了。",
+        audioToSpeak = "大家陆续到了。"
+    ),
+    Exercise(
         id = "u136_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

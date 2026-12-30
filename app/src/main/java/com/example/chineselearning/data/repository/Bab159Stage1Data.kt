@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u159_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是大企业。",
+        targetPinyin = "Zhè shì dà qǐyè.",
+        targetTranslation = "Ini adalah perusahaan besar.",
+        dialogueSpeakerText = "旅游产业发展很快。",
+        dialogueSpeakerPinyin = "Lǚyóu chǎnyè fāzhǎn hěn kuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大:dà", "企业。:qǐyè.", "这:Zhè", "是:shì"),
+        correctAnswer = "这,是,大,企业。",
+        audioToSpeak = "这是大企业。"
+    ),
+    Exercise(
+        id = "u159_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "旅游产业发展很快。",
+        targetPinyin = "Lǚyóu chǎnyè fāzhǎn hěn kuài.",
+        targetTranslation = "Industri pariwisata berkembang sangat cepat.",
+        dialogueSpeakerText = "这是大企业。",
+        dialogueSpeakerPinyin = "Zhè shì dà qǐyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "发展:fāzhǎn", "快。:kuài.", "产业:chǎnyè", "旅游:Lǚyóu"),
+        correctAnswer = "旅游,产业,发展,很,快。",
+        audioToSpeak = "旅游产业发展很快。"
+    ),
+    Exercise(
+        id = "u159_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是大企业。",
+        targetPinyin = "Zhè shì dà qǐyè.",
+        targetTranslation = "Ini adalah perusahaan besar.",
+        sentenceWithBlank = "____ 是 大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "企业。:qǐyè.", "大:dà", "是:shì"),
+        correctAnswer = "这,企业。",
+        audioToSpeak = "这是大企业。"
+    ),
+    Exercise(
+        id = "u159_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "旅游产业发展很快。",
+        targetPinyin = "Lǚyóu chǎnyè fāzhǎn hěn kuài.",
+        targetTranslation = "Industri pariwisata berkembang sangat cepat.",
+        sentenceWithBlank = "____ 产业 发展 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("旅游:Lǚyóu", "快。:kuài.", "很:hěn", "发展:fāzhǎn"),
+        correctAnswer = "旅游,快。",
+        audioToSpeak = "旅游产业发展很快。"
+    ),
+    Exercise(
         id = "u159_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

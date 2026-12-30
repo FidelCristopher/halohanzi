@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u124_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "恭喜你找到新工作！",
+        targetPinyin = "Gōngxǐ nǐ zhǎodào xīn gōngzuò!",
+        targetTranslation = "Selamat kamu mendapat pekerjaan baru!",
+        dialogueSpeakerText = "我们互相挥手告别。",
+        dialogueSpeakerPinyin = "Wǒmen hùxiāng huīshǒu gàobié.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作！:gōngzuò!", "你:nǐ", "新:xīn", "恭喜:Gōngxǐ", "找到:zhǎodào"),
+        correctAnswer = "恭喜,你,找到,新,工作！",
+        audioToSpeak = "恭喜你找到新工作！"
+    ),
+    Exercise(
+        id = "u124_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们互相挥手告别。",
+        targetPinyin = "Wǒmen hùxiāng huīshǒu gàobié.",
+        targetTranslation = "Kami saling melambaikan tangan berpamitan.",
+        dialogueSpeakerText = "恭喜你找到新工作！",
+        dialogueSpeakerPinyin = "Gōngxǐ nǐ zhǎodào xīn gōngzuò!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("互相:hùxiāng", "告别。:gàobié.", "我们:Wǒmen", "挥手:huīshǒu"),
+        correctAnswer = "我们,互相,挥手,告别。",
+        audioToSpeak = "我们互相挥手告别。"
+    ),
+    Exercise(
+        id = "u124_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "恭喜你找到新工作！",
+        targetPinyin = "Gōngxǐ nǐ zhǎodào xīn gōngzuò!",
+        targetTranslation = "Selamat kamu mendapat pekerjaan baru!",
+        sentenceWithBlank = "____ 你 找到 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("恭喜:Gōngxǐ", "工作！:gōngzuò!", "你:nǐ", "新:xīn"),
+        correctAnswer = "恭喜,工作！",
+        audioToSpeak = "恭喜你找到新工作！"
+    ),
+    Exercise(
+        id = "u124_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们互相挥手告别。",
+        targetPinyin = "Wǒmen hùxiāng huīshǒu gàobié.",
+        targetTranslation = "Kami saling melambaikan tangan berpamitan.",
+        sentenceWithBlank = "____ 互相 挥手 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "告别。:gàobié.", "互相:hùxiāng", "挥手:huīshǒu"),
+        correctAnswer = "我们,告别。",
+        audioToSpeak = "我们互相挥手告别。"
+    ),
+    Exercise(
         id = "u124_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

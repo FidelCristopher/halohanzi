@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u19_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影没意思",
+        targetPinyin = "Zhè bù diànyǐng méiyìsi",
+        targetTranslation = "Film ini membosankan.",
+        dialogueSpeakerText = "我手机屏幕坏了",
+        dialogueSpeakerPinyin = "Wǒ shǒujī píngmù huài le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("没意思:méiyìsi", "电影:diànyǐng", "部:bù", "这:Zhè"),
+        correctAnswer = "这,部,电影,没意思",
+        audioToSpeak = "这部电影没意思。"
+    ),
+    Exercise(
+        id = "u19_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我手机屏幕坏了",
+        targetPinyin = "Wǒ shǒujī píngmù huài le",
+        targetTranslation = "Layar ponsel saya rusak.",
+        dialogueSpeakerText = "这部电影没意思",
+        dialogueSpeakerPinyin = "Zhè bù diànyǐng méiyìsi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("屏幕:píngmù", "坏:huài", "了:le", "手机:shǒujī", "我:Wǒ"),
+        correctAnswer = "我,手机,屏幕,坏,了",
+        audioToSpeak = "我手机屏幕坏了。"
+    ),
+    Exercise(
+        id = "u19_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影没意思",
+        targetPinyin = "Zhè bù diànyǐng méiyìsi",
+        targetTranslation = "Film ini membosankan.",
+        sentenceWithBlank = "____ 部 电影 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "没意思:méiyìsi", "电影:diànyǐng", "部:bù"),
+        correctAnswer = "这,没意思",
+        audioToSpeak = "这部电影没意思。"
+    ),
+    Exercise(
+        id = "u19_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我手机屏幕坏了",
+        targetPinyin = "Wǒ shǒujī píngmù huài le",
+        targetTranslation = "Layar ponsel saya rusak.",
+        sentenceWithBlank = "____ 手机 屏幕 坏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "屏幕:píngmù", "坏:huài"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我手机屏幕坏了。"
+    ),
+    Exercise(
         id = "u19_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

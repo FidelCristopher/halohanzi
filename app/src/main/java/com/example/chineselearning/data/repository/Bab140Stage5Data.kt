@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u140_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他依然在工作。",
+        targetPinyin = "Tā yīrán zài gōngzuò.",
+        targetTranslation = "Dia masih tetap bekerja.",
+        dialogueSpeakerText = "别有消极想法。",
+        dialogueSpeakerPinyin = "Bié yǒu xiāojí xiǎngfǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "工作。:gōngzuò.", "依然:yīrán", "他:Tā"),
+        correctAnswer = "他,依然,在,工作。",
+        audioToSpeak = "他依然在工作。"
+    ),
+    Exercise(
+        id = "u140_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别有消极想法。",
+        targetPinyin = "Bié yǒu xiāojí xiǎngfǎ.",
+        targetTranslation = "Jangan punya pikiran negatif.",
+        dialogueSpeakerText = "他依然在工作。",
+        dialogueSpeakerPinyin = "Tā yīrán zài gōngzuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("消极:xiāojí", "想法。:xiǎngfǎ.", "别:Bié", "有:yǒu"),
+        correctAnswer = "别,有,消极,想法。",
+        audioToSpeak = "别有消极想法。"
+    ),
+    Exercise(
+        id = "u140_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他依然在工作。",
+        targetPinyin = "Tā yīrán zài gōngzuò.",
+        targetTranslation = "Dia masih tetap bekerja.",
+        sentenceWithBlank = "____ 依然 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工作。:gōngzuò.", "在:zài", "依然:yīrán"),
+        correctAnswer = "他,工作。",
+        audioToSpeak = "他依然在工作。"
+    ),
+    Exercise(
+        id = "u140_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别有消极想法。",
+        targetPinyin = "Bié yǒu xiāojí xiǎngfǎ.",
+        targetTranslation = "Jangan punya pikiran negatif.",
+        sentenceWithBlank = "____ 有 消极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "想法。:xiǎngfǎ.", "消极:xiāojí", "有:yǒu"),
+        correctAnswer = "别,想法。",
+        audioToSpeak = "别有消极想法。"
+    ),
+    Exercise(
         id = "u140_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

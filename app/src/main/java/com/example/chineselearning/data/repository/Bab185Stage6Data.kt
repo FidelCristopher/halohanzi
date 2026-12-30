@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u185_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是唯一的办法。",
+        targetPinyin = "Zhè shì wéiyī de bànfǎ.",
+        targetTranslation = "Ini adalah satu-satunya cara.",
+        dialogueSpeakerText = "这里菜单很单一。",
+        dialogueSpeakerPinyin = "Zhè lǐ càidān hěn dānyī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "唯一:wéiyī", "这:Zhè", "是:shì", "办法。:bànfǎ."),
+        correctAnswer = "这,是,唯一,的,办法。",
+        audioToSpeak = "这是唯一的办法。"
+    ),
+    Exercise(
+        id = "u185_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里菜单很单一。",
+        targetPinyin = "Zhè lǐ càidān hěn dānyī.",
+        targetTranslation = "Menu di sini sangat monoton.",
+        dialogueSpeakerText = "这是唯一的办法。",
+        dialogueSpeakerPinyin = "Zhè shì wéiyī de bànfǎ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "单一。:dānyī.", "很:hěn", "这:Zhè", "菜单:càidān"),
+        correctAnswer = "这,里,菜单,很,单一。",
+        audioToSpeak = "这里菜单很单一。"
+    ),
+    Exercise(
+        id = "u185_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是唯一的办法。",
+        targetPinyin = "Zhè shì wéiyī de bànfǎ.",
+        targetTranslation = "Ini adalah satu-satunya cara.",
+        sentenceWithBlank = "____ 是 唯一 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "办法。:bànfǎ.", "的:de", "唯一:wéiyī"),
+        correctAnswer = "这,办法。",
+        audioToSpeak = "这是唯一的办法。"
+    ),
+    Exercise(
+        id = "u185_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里菜单很单一。",
+        targetPinyin = "Zhè lǐ càidān hěn dānyī.",
+        targetTranslation = "Menu di sini sangat monoton.",
+        sentenceWithBlank = "____ 里 菜单 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "单一。:dānyī.", "里:lǐ", "很:hěn"),
+        correctAnswer = "这,单一。",
+        audioToSpeak = "这里菜单很单一。"
+    ),
+    Exercise(
         id = "u185_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

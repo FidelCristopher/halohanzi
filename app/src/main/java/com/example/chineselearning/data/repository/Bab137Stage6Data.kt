@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u137_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷讲述故事。",
+        targetPinyin = "Yéye jiǎngshù gùshi.",
+        targetTranslation = "Kakek menceritakan kisah.",
+        dialogueSpeakerText = "红色象征快乐。",
+        dialogueSpeakerPinyin = "Hóngsè xiàngzhēng kuàilè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("故事。:gùshi.", "讲述:jiǎngshù", "爷爷:Yéye"),
+        correctAnswer = "爷爷,讲述,故事。",
+        audioToSpeak = "爷爷讲述故事。"
+    ),
+    Exercise(
+        id = "u137_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "红色象征快乐。",
+        targetPinyin = "Hóngsè xiàngzhēng kuàilè.",
+        targetTranslation = "Warna merah melambangkan kebahagiaan.",
+        dialogueSpeakerText = "爷爷讲述故事。",
+        dialogueSpeakerPinyin = "Yéye jiǎngshù gùshi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("象征:xiàngzhēng", "红色:Hóngsè", "快乐。:kuàilè."),
+        correctAnswer = "红色,象征,快乐。",
+        audioToSpeak = "红色象征快乐。"
+    ),
+    Exercise(
+        id = "u137_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷讲述故事。",
+        targetPinyin = "Yéye jiǎngshù gùshi.",
+        targetTranslation = "Kakek menceritakan kisah.",
+        sentenceWithBlank = "____ 讲述 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "故事。:gùshi.", "讲述:jiǎngshù", "象征:xiàngzhēng"),
+        correctAnswer = "爷爷,故事。",
+        audioToSpeak = "爷爷讲述故事。"
+    ),
+    Exercise(
+        id = "u137_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "红色象征快乐。",
+        targetPinyin = "Hóngsè xiàngzhēng kuàilè.",
+        targetTranslation = "Warna merah melambangkan kebahagiaan.",
+        sentenceWithBlank = "____ 象征 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("红色:Hóngsè", "快乐。:kuàilè.", "象征:xiàngzhēng", "故事。:gùshi."),
+        correctAnswer = "红色,快乐。",
+        audioToSpeak = "红色象征快乐。"
+    ),
+    Exercise(
         id = "u137_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

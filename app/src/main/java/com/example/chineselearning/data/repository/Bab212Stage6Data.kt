@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u212_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那位奥运冠军是许多青少年的偶像",
+        targetPinyin = "Nà wèi Àoyùn guànjūn shì xǔduō qīngshàonián de ǒuxiàng",
+        targetTranslation = "Juara Olimpiade itu adalah idola banyak remaja.",
+        dialogueSpeakerText = "学汉语一定要把四个声调读准确",
+        dialogueSpeakerPinyin = "Xué Hànyǔ yídìng yào bǎ sì gè shēngdiào dú zhǔnquè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冠军:guànjūn", "是:shì", "位:wèi", "许多:xǔduō", "的:de", "那:Nà", "偶像:ǒuxiàng", "奥运:Àoyùn", "青少年:qīngshàonián"),
+        correctAnswer = "那,位,奥运,冠军,是,许多,青少年,的,偶像",
+        audioToSpeak = "那位奥运冠军是许多青少年的偶像"
+    ),
+    Exercise(
+        id = "u212_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学汉语一定要把四个声调读准确",
+        targetPinyin = "Xué Hànyǔ yídìng yào bǎ sì gè shēngdiào dú zhǔnquè",
+        targetTranslation = "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+        dialogueSpeakerText = "那位奥运冠军是许多青少年的偶像",
+        dialogueSpeakerPinyin = "Nà wèi Àoyùn guànjūn shì xǔduō qīngshàonián de ǒuxiàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "学:Xué", "声调:shēngdiào", "准确:zhǔnquè", "个:gè", "一定:yídìng", "把:bǎ", "读:dú", "汉语:Hànyǔ", "四:sì"),
+        correctAnswer = "学,汉语,一定,要,把,四,个,声调,读,准确",
+        audioToSpeak = "学汉语一定要把四个声调读准确"
+    ),
+    Exercise(
+        id = "u212_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那位奥运冠军是许多青少年的偶像",
+        targetPinyin = "Nà wèi Àoyùn guànjūn shì xǔduō qīngshàonián de ǒuxiàng",
+        targetTranslation = "Juara Olimpiade itu adalah idola banyak remaja.",
+        sentenceWithBlank = "____ 位 奥运 冠军 是 许多 青少年 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "偶像:ǒuxiàng", "冠军:guànjūn", "是:shì"),
+        correctAnswer = "那,偶像",
+        audioToSpeak = "那位奥运冠军是许多青少年的偶像"
+    ),
+    Exercise(
+        id = "u212_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学汉语一定要把四个声调读准确",
+        targetPinyin = "Xué Hànyǔ yídìng yào bǎ sì gè shēngdiào dú zhǔnquè",
+        targetTranslation = "Belajar Mandarin harus melafalkan keempat nada dengan tepat.",
+        sentenceWithBlank = "____ 汉语 一定 要 把 四 个 声调 读 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学:Xué", "准确:zhǔnquè", "要:yào", "声调:shēngdiào"),
+        correctAnswer = "学,准确",
+        audioToSpeak = "学汉语一定要把四个声调读准确"
+    ),
+    Exercise(
         id = "u212_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

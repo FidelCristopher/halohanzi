@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab175Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u175_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面似乎下雨了。",
+        targetPinyin = "Wàimiàn sìhū xiàyǔ le.",
+        targetTranslation = "Di luar sepertinya sudah hujan.",
+        dialogueSpeakerText = "不要忽视健康问题。",
+        dialogueSpeakerPinyin = "Búyào hūshì jiànkāng wèntí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下雨:xiàyǔ", "了。:le.", "外面:Wàimiàn", "似乎:sìhū"),
+        correctAnswer = "外面,似乎,下雨,了。",
+        audioToSpeak = "外面似乎下雨了。"
+    ),
+    Exercise(
+        id = "u175_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要忽视健康问题。",
+        targetPinyin = "Búyào hūshì jiànkāng wèntí.",
+        targetTranslation = "Jangan mengabaikan masalah kesehatan.",
+        dialogueSpeakerText = "外面似乎下雨了。",
+        dialogueSpeakerPinyin = "Wàimiàn sìhū xiàyǔ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("问题。:wèntí.", "忽视:hūshì", "不要:Búyào", "健康:jiànkāng"),
+        correctAnswer = "不要,忽视,健康,问题。",
+        audioToSpeak = "不要忽视健康问题。"
+    ),
+    Exercise(
+        id = "u175_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面似乎下雨了。",
+        targetPinyin = "Wàimiàn sìhū xiàyǔ le.",
+        targetTranslation = "Di luar sepertinya sudah hujan.",
+        sentenceWithBlank = "____ 似乎 下雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了。:le.", "下雨:xiàyǔ", "似乎:sìhū"),
+        correctAnswer = "外面,了。",
+        audioToSpeak = "外面似乎下雨了。"
+    ),
+    Exercise(
+        id = "u175_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要忽视健康问题。",
+        targetPinyin = "Búyào hūshì jiànkāng wèntí.",
+        targetTranslation = "Jangan mengabaikan masalah kesehatan.",
+        sentenceWithBlank = "____ 忽视 健康 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "问题。:wèntí.", "忽视:hūshì", "健康:jiànkāng"),
+        correctAnswer = "不要,问题。",
+        audioToSpeak = "不要忽视健康问题。"
+    ),
+    Exercise(
         id = "u175_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

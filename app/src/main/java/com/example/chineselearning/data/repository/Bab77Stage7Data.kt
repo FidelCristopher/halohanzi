@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u77_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爱吃馒头。",
+        targetPinyin = "Wǒ ài chī mántou.",
+        targetTranslation = "Saya suka makan roti kukus.",
+        dialogueSpeakerText = "这个月饼很甜。",
+        dialogueSpeakerPinyin = "Zhège yuèbing hěn tián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("馒头。:mántou.", "爱:ài", "吃:chī", "我:Wǒ"),
+        correctAnswer = "我,爱,吃,馒头。",
+        audioToSpeak = "我爱吃馒头。"
+    ),
+    Exercise(
+        id = "u77_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个月饼很甜。",
+        targetPinyin = "Zhège yuèbing hěn tián.",
+        targetTranslation = "Kue bulan ini sangat manis.",
+        dialogueSpeakerText = "我爱吃馒头。",
+        dialogueSpeakerPinyin = "Wǒ ài chī mántou.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("甜。:tián.", "很:hěn", "月饼:yuèbing", "这个:Zhège"),
+        correctAnswer = "这个,月饼,很,甜。",
+        audioToSpeak = "这个月饼很甜。"
+    ),
+    Exercise(
+        id = "u77_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爱吃馒头。",
+        targetPinyin = "Wǒ ài chī mántou.",
+        targetTranslation = "Saya suka makan roti kukus.",
+        sentenceWithBlank = "____ 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "馒头。:mántou.", "爱:ài", "吃:chī"),
+        correctAnswer = "我,馒头。",
+        audioToSpeak = "我爱吃馒头。"
+    ),
+    Exercise(
+        id = "u77_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个月饼很甜。",
+        targetPinyin = "Zhège yuèbing hěn tián.",
+        targetTranslation = "Kue bulan ini sangat manis.",
+        sentenceWithBlank = "____ 月饼 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "甜。:tián.", "很:hěn", "月饼:yuèbing"),
+        correctAnswer = "这个,甜。",
+        audioToSpeak = "这个月饼很甜。"
+    ),
+    Exercise(
         id = "u77_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

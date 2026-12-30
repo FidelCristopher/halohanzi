@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u127_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "警察抓住了小偷。",
+        targetPinyin = "Jǐngchá zhuā zhùle xiǎotōu.",
+        targetTranslation = "Polisi menangkap pencuri itu.",
+        dialogueSpeakerText = "这里不能抽烟。",
+        dialogueSpeakerPinyin = "Zhèlǐ bùnéng chōu yān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小偷。:xiǎotōu.", "警察:Jǐngchá", "抓:zhuā", "住了:zhùle"),
+        correctAnswer = "警察,抓,住了,小偷。",
+        audioToSpeak = "警察抓住了小偷。"
+    ),
+    Exercise(
+        id = "u127_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里不能抽烟。",
+        targetPinyin = "Zhèlǐ bùnéng chōu yān.",
+        targetTranslation = "Di sini tidak boleh merokok.",
+        dialogueSpeakerText = "警察抓住了小偷。",
+        dialogueSpeakerPinyin = "Jǐngchá zhuā zhùle xiǎotōu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("烟。:yān.", "这里:Zhèlǐ", "抽:chōu", "不能:bùnéng"),
+        correctAnswer = "这里,不能,抽,烟。",
+        audioToSpeak = "这里不能抽烟。"
+    ),
+    Exercise(
+        id = "u127_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "警察抓住了小偷。",
+        targetPinyin = "Jǐngchá zhuā zhùle xiǎotōu.",
+        targetTranslation = "Polisi menangkap pencuri itu.",
+        sentenceWithBlank = "____ 抓 住了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("警察:Jǐngchá", "小偷。:xiǎotōu.", "抓:zhuā", "住了:zhùle"),
+        correctAnswer = "警察,小偷。",
+        audioToSpeak = "警察抓住了小偷。"
+    ),
+    Exercise(
+        id = "u127_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里不能抽烟。",
+        targetPinyin = "Zhèlǐ bùnéng chōu yān.",
+        targetTranslation = "Di sini tidak boleh merokok.",
+        sentenceWithBlank = "____ 不能 抽 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "烟。:yān.", "抽:chōu", "不能:bùnéng"),
+        correctAnswer = "这里,烟。",
+        audioToSpeak = "这里不能抽烟。"
+    ),
+    Exercise(
         id = "u127_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

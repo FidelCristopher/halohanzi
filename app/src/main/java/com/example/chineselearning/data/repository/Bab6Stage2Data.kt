@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u6_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥在北京工作",
+        targetPinyin = "Gēge zài Běijīng gōngzuò",
+        targetTranslation = "Kakak laki-laki bekerja di Beijing.",
+        dialogueSpeakerText = "姐姐很喜欢唱歌",
+        dialogueSpeakerPinyin = "Jiějie hěn xǐhuan chànggē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("哥哥:Gēge", "在:zài", "工作:gōngzuò", "北京:Běijīng"),
+        correctAnswer = "哥哥,在,北京,工作",
+        audioToSpeak = "哥哥在北京工作。"
+    ),
+    Exercise(
+        id = "u6_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐很喜欢唱歌",
+        targetPinyin = "Jiějie hěn xǐhuan chànggē",
+        targetTranslation = "Kakak perempuan sangat suka menyanyi.",
+        dialogueSpeakerText = "哥哥在北京工作",
+        dialogueSpeakerPinyin = "Gēge zài Běijīng gōngzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("姐姐:Jiějie", "很:hěn", "唱歌:chànggē", "喜欢:xǐhuan"),
+        correctAnswer = "姐姐,很,喜欢,唱歌",
+        audioToSpeak = "姐姐很喜欢唱歌。"
+    ),
+    Exercise(
+        id = "u6_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥在北京工作",
+        targetPinyin = "Gēge zài Běijīng gōngzuò",
+        targetTranslation = "Kakak laki-laki bekerja di Beijing.",
+        sentenceWithBlank = "____ 在 北京 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "工作:gōngzuò", "在:zài", "北京:Běijīng"),
+        correctAnswer = "哥哥,工作",
+        audioToSpeak = "哥哥在北京工作。"
+    ),
+    Exercise(
+        id = "u6_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐很喜欢唱歌",
+        targetPinyin = "Jiějie hěn xǐhuan chànggē",
+        targetTranslation = "Kakak perempuan sangat suka menyanyi.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "唱歌:chànggē", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "姐姐,唱歌",
+        audioToSpeak = "姐姐很喜欢唱歌。"
+    ),
+    Exercise(
         id = "u6_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

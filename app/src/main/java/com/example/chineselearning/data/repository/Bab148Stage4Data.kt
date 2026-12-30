@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u148_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷喜欢练书法。",
+        targetPinyin = "Yéye xǐhuan liàn shūfǎ.",
+        targetTranslation = "Kakek suka berlatih kaligrafi.",
+        dialogueSpeakerText = "请翻到第十页。",
+        dialogueSpeakerPinyin = "Qǐng fān dào dìshí yè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("书法。:shūfǎ.", "爷爷:Yéye", "喜欢:xǐhuan", "练:liàn"),
+        correctAnswer = "爷爷,喜欢,练,书法。",
+        audioToSpeak = "爷爷喜欢练书法。"
+    ),
+    Exercise(
+        id = "u148_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请翻到第十页。",
+        targetPinyin = "Qǐng fān dào dìshí yè.",
+        targetTranslation = "Tolong balik ke halaman sepuluh.",
+        dialogueSpeakerText = "爷爷喜欢练书法。",
+        dialogueSpeakerPinyin = "Yéye xǐhuan liàn shūfǎ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("页。:yè.", "到:dào", "第十:dìshí", "翻:fān", "请:Qǐng"),
+        correctAnswer = "请,翻,到,第十,页。",
+        audioToSpeak = "请翻到第十页。"
+    ),
+    Exercise(
+        id = "u148_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷喜欢练书法。",
+        targetPinyin = "Yéye xǐhuan liàn shūfǎ.",
+        targetTranslation = "Kakek suka berlatih kaligrafi.",
+        sentenceWithBlank = "____ 喜欢 练 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "书法。:shūfǎ.", "喜欢:xǐhuan", "练:liàn"),
+        correctAnswer = "爷爷,书法。",
+        audioToSpeak = "爷爷喜欢练书法。"
+    ),
+    Exercise(
+        id = "u148_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请翻到第十页。",
+        targetPinyin = "Qǐng fān dào dìshí yè.",
+        targetTranslation = "Tolong balik ke halaman sepuluh.",
+        sentenceWithBlank = "____ 翻 到 第十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "页。:yè.", "到:dào", "第十:dìshí"),
+        correctAnswer = "请,页。",
+        audioToSpeak = "请翻到第十页。"
+    ),
+    Exercise(
         id = "u148_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

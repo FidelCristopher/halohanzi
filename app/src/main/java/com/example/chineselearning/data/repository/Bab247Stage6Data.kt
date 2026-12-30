@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u247_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司总裁在年会上发表了热情演讲",
+        targetPinyin = "Gōngsī zǒngcáizài niánhuì shàng fābiǎo le rèqíng yǎnjiǎng",
+        targetTranslation = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan.",
+        dialogueSpeakerText = "这块丝巾上的传统花卉图案很精美",
+        dialogueSpeakerPinyin = "Zhèkuài sījīn shàngde chuántǒng huāhuì tú'àn hěn jīngměi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("年会:niánhuì", "总裁在:zǒngcáizài", "演讲:yǎnjiǎng", "热情:rèqíng", "了:le", "公司:Gōngsī", "发表:fābiǎo", "上:shàng"),
+        correctAnswer = "公司,总裁在,年会,上,发表,了,热情,演讲",
+        audioToSpeak = "公司总裁在年会上发表了热情演讲。"
+    ),
+    Exercise(
+        id = "u247_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这块丝巾上的传统花卉图案很精美",
+        targetPinyin = "Zhèkuài sījīn shàngde chuántǒng huāhuì tú'àn hěn jīngměi",
+        targetTranslation = "Motif bunga tradisional pada syal sutra ini sangat indah.",
+        dialogueSpeakerText = "公司总裁在年会上发表了热情演讲",
+        dialogueSpeakerPinyin = "Gōngsī zǒngcáizài niánhuì shàng fābiǎo le rèqíng yǎnjiǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上的:shàngde", "丝巾:sījīn", "传统:chuántǒng", "图案:tú'àn", "精美:jīngměi", "花卉:huāhuì", "这块:Zhèkuài", "很:hěn"),
+        correctAnswer = "这块,丝巾,上的,传统,花卉,图案,很,精美",
+        audioToSpeak = "这块丝巾上的传统花卉图案很精美。"
+    ),
+    Exercise(
+        id = "u247_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司总裁在年会上发表了热情演讲",
+        targetPinyin = "Gōngsī zǒngcáizài niánhuì shàng fābiǎo le rèqíng yǎnjiǎng",
+        targetTranslation = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan.",
+        sentenceWithBlank = "____ 总裁在 年会 上 发表 了 热情 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "演讲:yǎnjiǎng", "年会:niánhuì", "总裁在:zǒngcáizài"),
+        correctAnswer = "公司,演讲",
+        audioToSpeak = "公司总裁在年会上发表了热情演讲。"
+    ),
+    Exercise(
+        id = "u247_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这块丝巾上的传统花卉图案很精美",
+        targetPinyin = "Zhèkuài sījīn shàngde chuántǒng huāhuì tú'àn hěn jīngměi",
+        targetTranslation = "Motif bunga tradisional pada syal sutra ini sangat indah.",
+        sentenceWithBlank = "____ 丝巾 上的 传统 花卉 图案 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这块:Zhèkuài", "精美:jīngměi", "上的:shàngde", "丝巾:sījīn"),
+        correctAnswer = "这块,精美",
+        audioToSpeak = "这块丝巾上的传统花卉图案很精美。"
+    ),
+    Exercise(
         id = "u247_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

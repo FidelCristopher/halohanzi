@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab259Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u259_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "航班准点起飞预计下午三点抵达北京",
+        targetPinyin = "Hángbān zhǔndiǎn qǐfēi yùjì xiàwǔ sāndiǎn dǐdá Běijīng",
+        targetTranslation = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore.",
+        dialogueSpeakerText = "台风快来了请大家关好门窗减少外出",
+        dialogueSpeakerPinyin = "Táifēngkuài láile qǐng dàjiā guānhǎo ménchuāng jiǎnshǎo wàichū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下午:xiàwǔ", "抵达:dǐdá", "北京:Běijīng", "三点:sāndiǎn", "预计:yùjì", "准点:zhǔndiǎn", "起飞:qǐfēi", "航班:Hángbān"),
+        correctAnswer = "航班,准点,起飞,预计,下午,三点,抵达,北京",
+        audioToSpeak = "航班准点起飞预计下午三点抵达北京。"
+    ),
+    Exercise(
+        id = "u259_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "台风快来了请大家关好门窗减少外出",
+        targetPinyin = "Táifēngkuài láile qǐng dàjiā guānhǎo ménchuāng jiǎnshǎo wàichū",
+        targetTranslation = "Topan segera datang, tutup pintu jendela dan kurangi keluar rumah.",
+        dialogueSpeakerText = "航班准点起飞预计下午三点抵达北京",
+        dialogueSpeakerPinyin = "Hángbān zhǔndiǎn qǐfēi yùjì xiàwǔ sāndiǎn dǐdá Běijīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("外出:wàichū", "关好:guānhǎo", "减少:jiǎnshǎo", "大家:dàjiā", "台风快:Táifēngkuài", "来了:láile", "请:qǐng", "门窗:ménchuāng"),
+        correctAnswer = "台风快,来了,请,大家,关好,门窗,减少,外出",
+        audioToSpeak = "台风快来了请大家关好门窗减少外出。"
+    ),
+    Exercise(
+        id = "u259_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "航班准点起飞预计下午三点抵达北京",
+        targetPinyin = "Hángbān zhǔndiǎn qǐfēi yùjì xiàwǔ sāndiǎn dǐdá Běijīng",
+        targetTranslation = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore.",
+        sentenceWithBlank = "____ 准点 起飞 预计 下午 三点 抵达 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("航班:Hángbān", "北京:Běijīng", "下午:xiàwǔ", "抵达:dǐdá"),
+        correctAnswer = "航班,北京",
+        audioToSpeak = "航班准点起飞预计下午三点抵达北京。"
+    ),
+    Exercise(
+        id = "u259_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "台风快来了请大家关好门窗减少外出",
+        targetPinyin = "Táifēngkuài láile qǐng dàjiā guānhǎo ménchuāng jiǎnshǎo wàichū",
+        targetTranslation = "Topan segera datang, tutup pintu jendela dan kurangi keluar rumah.",
+        sentenceWithBlank = "____ 来了 请 大家 关好 门窗 减少 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("台风快:Táifēngkuài", "外出:wàichū", "关好:guānhǎo", "减少:jiǎnshǎo"),
+        correctAnswer = "台风快,外出",
+        audioToSpeak = "台风快来了请大家关好门窗减少外出。"
+    ),
+    Exercise(
         id = "u259_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

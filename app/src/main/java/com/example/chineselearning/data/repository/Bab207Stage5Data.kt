@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u207_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次失败对他的打击不小",
+        targetPinyin = "Zhè cì shībài duì tā de dǎjī bù xiǎo",
+        targetTranslation = "Kegagalan kali ini pukulan yang tidak kecil baginya.",
+        dialogueSpeakerText = "新技术让生产效率大幅提升",
+        dialogueSpeakerPinyin = "Xīn jìshù ràng shēngchǎn xiàolǜ dàfú tíshēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("次:cì", "小:xiǎo", "失败:shībài", "的:de", "打击:dǎjī", "对:duì", "他:tā", "这:Zhè", "不:bù"),
+        correctAnswer = "这,次,失败,对,他,的,打击,不,小",
+        audioToSpeak = "这次失败对他的打击不小"
+    ),
+    Exercise(
+        id = "u207_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新技术让生产效率大幅提升",
+        targetPinyin = "Xīn jìshù ràng shēngchǎn xiàolǜ dàfú tíshēng",
+        targetTranslation = "Teknologi baru meningkatkan efisiensi produksi secara drastis.",
+        dialogueSpeakerText = "这次失败对他的打击不小",
+        dialogueSpeakerPinyin = "Zhè cì shībài duì tā de dǎjī bù xiǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:Xīn", "大幅:dàfú", "让:ràng", "生产:shēngchǎn", "效率:xiàolǜ", "提升:tíshēng", "技术:jìshù"),
+        correctAnswer = "新,技术,让,生产,效率,大幅,提升",
+        audioToSpeak = "新技术让生产效率大幅提升"
+    ),
+    Exercise(
+        id = "u207_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次失败对他的打击不小",
+        targetPinyin = "Zhè cì shībài duì tā de dǎjī bù xiǎo",
+        targetTranslation = "Kegagalan kali ini pukulan yang tidak kecil baginya.",
+        sentenceWithBlank = "____ 次 失败 对 他 的 打击 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "小:xiǎo", "次:cì", "失败:shībài"),
+        correctAnswer = "这,小",
+        audioToSpeak = "这次失败对他的打击不小"
+    ),
+    Exercise(
+        id = "u207_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新技术让生产效率大幅提升",
+        targetPinyin = "Xīn jìshù ràng shēngchǎn xiàolǜ dàfú tíshēng",
+        targetTranslation = "Teknologi baru meningkatkan efisiensi produksi secara drastis.",
+        sentenceWithBlank = "____ 技术 让 生产 效率 大幅 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "提升:tíshēng", "大幅:dàfú", "让:ràng"),
+        correctAnswer = "新,提升",
+        audioToSpeak = "新技术让生产效率大幅提升"
+    ),
+    Exercise(
         id = "u207_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

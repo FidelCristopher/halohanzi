@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u56_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爱父亲。",
+        targetPinyin = "Wǒ ài fùqīn.",
+        targetTranslation = "Saya menyayangi ayah.",
+        dialogueSpeakerText = "他们是父子。",
+        dialogueSpeakerPinyin = "Tāmen shì fùzǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("父亲。:fùqīn.", "我:Wǒ", "爱:ài"),
+        correctAnswer = "我,爱,父亲。",
+        audioToSpeak = "我爱父亲。"
+    ),
+    Exercise(
+        id = "u56_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们是父子。",
+        targetPinyin = "Tāmen shì fùzǐ.",
+        targetTranslation = "Mereka adalah ayah dan putra.",
+        dialogueSpeakerText = "我爱父亲。",
+        dialogueSpeakerPinyin = "Wǒ ài fùqīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "父子。:fùzǐ.", "他们:Tāmen"),
+        correctAnswer = "他们,是,父子。",
+        audioToSpeak = "他们是父子。"
+    ),
+    Exercise(
+        id = "u56_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爱父亲。",
+        targetPinyin = "Wǒ ài fùqīn.",
+        targetTranslation = "Saya menyayangi ayah.",
+        sentenceWithBlank = "____ 爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "父亲。:fùqīn.", "爱:ài", "是:shì"),
+        correctAnswer = "我,父亲。",
+        audioToSpeak = "我爱父亲。"
+    ),
+    Exercise(
+        id = "u56_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们是父子。",
+        targetPinyin = "Tāmen shì fùzǐ.",
+        targetTranslation = "Mereka adalah ayah dan putra.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "父子。:fùzǐ.", "是:shì", "父亲。:fùqīn."),
+        correctAnswer = "他们,父子。",
+        audioToSpeak = "他们是父子。"
+    ),
+    Exercise(
         id = "u56_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

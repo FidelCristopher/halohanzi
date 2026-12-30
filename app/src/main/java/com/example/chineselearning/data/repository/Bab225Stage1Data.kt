@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u225_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天的香山满山红叶风光无限",
+        targetPinyin = "Qiūtiān de Xiāngshān mǎnshān hóngyè fēngguāng wúxiàn",
+        targetTranslation = "Bukit Xiangshan di musim gugur penuh daun merah, panoramanya tiada tara.",
+        dialogueSpeakerText = "这座公园的瀑布景观吸引了众多游客",
+        dialogueSpeakerPinyin = "Zhè zuò gōngyuán de pùbù jǐngguān xīyǐn le zhòngduō yóukè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("秋天:Qiūtiān", "的:de", "香山:Xiāngshān", "风光:fēngguāng", "无限:wúxiàn", "红叶:hóngyè", "满山:mǎnshān"),
+        correctAnswer = "秋天,的,香山,满山,红叶,风光,无限",
+        audioToSpeak = "秋天的香山满山红叶风光无限"
+    ),
+    Exercise(
+        id = "u225_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座公园的瀑布景观吸引了众多游客",
+        targetPinyin = "Zhè zuò gōngyuán de pùbù jǐngguān xīyǐn le zhòngduō yóukè",
+        targetTranslation = "Lanskap air terjun taman ini menarik banyak wisatawan.",
+        dialogueSpeakerText = "秋天的香山满山红叶风光无限",
+        dialogueSpeakerPinyin = "Qiūtiān de Xiāngshān mǎnshān hóngyè fēngguāng wúxiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "吸引:xīyǐn", "公园:gōngyuán", "众多:zhòngduō", "座:zuò", "瀑布:pùbù", "这:Zhè", "游客:yóukè", "景观:jǐngguān", "的:de"),
+        correctAnswer = "这,座,公园,的,瀑布,景观,吸引,了,众多,游客",
+        audioToSpeak = "这座公园的瀑布景观吸引了众多游客"
+    ),
+    Exercise(
+        id = "u225_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天的香山满山红叶风光无限",
+        targetPinyin = "Qiūtiān de Xiāngshān mǎnshān hóngyè fēngguāng wúxiàn",
+        targetTranslation = "Bukit Xiangshan di musim gugur penuh daun merah, panoramanya tiada tara.",
+        sentenceWithBlank = "____ 的 香山 满山 红叶 风光 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "无限:wúxiàn", "的:de", "香山:Xiāngshān"),
+        correctAnswer = "秋天,无限",
+        audioToSpeak = "秋天的香山满山红叶风光无限"
+    ),
+    Exercise(
+        id = "u225_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座公园的瀑布景观吸引了众多游客",
+        targetPinyin = "Zhè zuò gōngyuán de pùbù jǐngguān xīyǐn le zhòngduō yóukè",
+        targetTranslation = "Lanskap air terjun taman ini menarik banyak wisatawan.",
+        sentenceWithBlank = "____ 座 公园 的 瀑布 景观 吸引 了 众多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "游客:yóukè", "了:le", "吸引:xīyǐn"),
+        correctAnswer = "这,游客",
+        audioToSpeak = "这座公园的瀑布景观吸引了众多游客"
+    ),
+    Exercise(
         id = "u225_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

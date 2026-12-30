@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab209Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u209_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "收到申请后我们会在三天内给您答复",
+        targetPinyin = "Shōudào shēnqǐng hòu wǒmen huì zài sān tiān nèi gěi nín dáfù",
+        targetTranslation = "Setelah menerima lamaran kami akan memberi balasan dalam tiga hari.",
+        dialogueSpeakerText = "在大家的努力下问题终于得以解决",
+        dialogueSpeakerPinyin = "Zài dàjiā de nǔlì xià wèntí zhōngyú déyǐ jiějué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("收到:Shōudào", "给:gěi", "申请:shēnqǐng", "后:hòu", "天:tiān", "答复:dáfù", "我们:wǒmen", "您:nín", "在:zài", "会:huì", "三:sān", "内:nèi"),
+        correctAnswer = "收到,申请,后,我们,会,在,三,天,内,给,您,答复",
+        audioToSpeak = "收到申请后我们会在三天内给您答复"
+    ),
+    Exercise(
+        id = "u209_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在大家的努力下问题终于得以解决",
+        targetPinyin = "Zài dàjiā de nǔlì xià wèntí zhōngyú déyǐ jiějué",
+        targetTranslation = "Berkat usaha semua orang masalah akhirnya berhasil diselesaikan.",
+        dialogueSpeakerText = "收到申请后我们会在三天内给您答复",
+        dialogueSpeakerPinyin = "Shōudào shēnqǐng hòu wǒmen huì zài sān tiān nèi gěi nín dáfù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("得以:déyǐ", "下:xià", "的:de", "终于:zhōngyú", "努力:nǔlì", "问题:wèntí", "在:Zài", "解决:jiějué", "大家:dàjiā"),
+        correctAnswer = "在,大家,的,努力,下,问题,终于,得以,解决",
+        audioToSpeak = "在大家的努力下问题终于得以解决"
+    ),
+    Exercise(
+        id = "u209_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "收到申请后我们会在三天内给您答复",
+        targetPinyin = "Shōudào shēnqǐng hòu wǒmen huì zài sān tiān nèi gěi nín dáfù",
+        targetTranslation = "Setelah menerima lamaran kami akan memberi balasan dalam tiga hari.",
+        sentenceWithBlank = "____ 申请 后 我们 会 在 三 天 内 给 您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("收到:Shōudào", "答复:dáfù", "给:gěi", "申请:shēnqǐng"),
+        correctAnswer = "收到,答复",
+        audioToSpeak = "收到申请后我们会在三天内给您答复"
+    ),
+    Exercise(
+        id = "u209_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在大家的努力下问题终于得以解决",
+        targetPinyin = "Zài dàjiā de nǔlì xià wèntí zhōngyú déyǐ jiějué",
+        targetTranslation = "Berkat usaha semua orang masalah akhirnya berhasil diselesaikan.",
+        sentenceWithBlank = "____ 大家 的 努力 下 问题 终于 得以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "解决:jiějué", "得以:déyǐ", "下:xià"),
+        correctAnswer = "在,解决",
+        audioToSpeak = "在大家的努力下问题终于得以解决"
+    ),
+    Exercise(
         id = "u209_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

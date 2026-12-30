@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u151_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是知名专家。",
+        targetPinyin = "Tā shì zhīmíng zhuānjiā.",
+        targetTranslation = "Dia adalah pakar ternama.",
+        dialogueSpeakerText = "今天是结婚周年。",
+        dialogueSpeakerPinyin = "Jīntiān shì jiéhūn zhōunián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "专家。:zhuānjiā.", "他:Tā", "知名:zhīmíng"),
+        correctAnswer = "他,是,知名,专家。",
+        audioToSpeak = "他是知名专家。"
+    ),
+    Exercise(
+        id = "u151_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天是结婚周年。",
+        targetPinyin = "Jīntiān shì jiéhūn zhōunián.",
+        targetTranslation = "Hari ini adalah hari jadi pernikahan.",
+        dialogueSpeakerText = "他是知名专家。",
+        dialogueSpeakerPinyin = "Tā shì zhīmíng zhuānjiā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("结婚:jiéhūn", "是:shì", "今天:Jīntiān", "周年。:zhōunián."),
+        correctAnswer = "今天,是,结婚,周年。",
+        audioToSpeak = "今天是结婚周年。"
+    ),
+    Exercise(
+        id = "u151_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是知名专家。",
+        targetPinyin = "Tā shì zhīmíng zhuānjiā.",
+        targetTranslation = "Dia adalah pakar ternama.",
+        sentenceWithBlank = "____ 是 知名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "专家。:zhuānjiā.", "是:shì", "知名:zhīmíng"),
+        correctAnswer = "他,专家。",
+        audioToSpeak = "他是知名专家。"
+    ),
+    Exercise(
+        id = "u151_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天是结婚周年。",
+        targetPinyin = "Jīntiān shì jiéhūn zhōunián.",
+        targetTranslation = "Hari ini adalah hari jadi pernikahan.",
+        sentenceWithBlank = "____ 是 结婚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "周年。:zhōunián.", "结婚:jiéhūn", "是:shì"),
+        correctAnswer = "今天,周年。",
+        audioToSpeak = "今天是结婚周年。"
+    ),
+    Exercise(
         id = "u151_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u63_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是有名的作家。",
+        targetPinyin = "Tā shì yǒumíng de zuòjiā.",
+        targetTranslation = "Dia adalah penulis terkenal.",
+        dialogueSpeakerText = "我是读者。",
+        dialogueSpeakerPinyin = "Wǒ shì dú zhě.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("作家。:zuòjiā.", "是:shì", "她:Tā", "的:de", "有名:yǒumíng"),
+        correctAnswer = "她,是,有名,的,作家。",
+        audioToSpeak = "她是有名的作家。"
+    ),
+    Exercise(
+        id = "u63_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我是读者。",
+        targetPinyin = "Wǒ shì dú zhě.",
+        targetTranslation = "Saya adalah pembaca.",
+        dialogueSpeakerText = "她是有名的作家。",
+        dialogueSpeakerPinyin = "Tā shì yǒumíng de zuòjiā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("者。:zhě.", "是:shì", "我:Wǒ", "读:dú"),
+        correctAnswer = "我,是,读,者。",
+        audioToSpeak = "我是读者。"
+    ),
+    Exercise(
+        id = "u63_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是有名的作家。",
+        targetPinyin = "Tā shì yǒumíng de zuòjiā.",
+        targetTranslation = "Dia adalah penulis terkenal.",
+        sentenceWithBlank = "____ 是 有名 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "作家。:zuòjiā.", "是:shì", "的:de"),
+        correctAnswer = "她,作家。",
+        audioToSpeak = "她是有名的作家。"
+    ),
+    Exercise(
+        id = "u63_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我是读者。",
+        targetPinyin = "Wǒ shì dú zhě.",
+        targetTranslation = "Saya adalah pembaca.",
+        sentenceWithBlank = "____ 是 读 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "者。:zhě.", "是:shì", "读:dú"),
+        correctAnswer = "我,者。",
+        audioToSpeak = "我是读者。"
+    ),
+    Exercise(
         id = "u63_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u154_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她表现非常出色。",
+        targetPinyin = "Tā biǎoxiàn fēicháng chūsè.",
+        targetTranslation = "Penampilannya sangat luar biasa.",
+        dialogueSpeakerText = "他打破了世界纪录。",
+        dialogueSpeakerPinyin = "Tā dǎpò le shìjiè jìlù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("表现:biǎoxiàn", "非常:fēicháng", "出色。:chūsè.", "她:Tā"),
+        correctAnswer = "她,表现,非常,出色。",
+        audioToSpeak = "她表现非常出色。"
+    ),
+    Exercise(
+        id = "u154_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他打破了世界纪录。",
+        targetPinyin = "Tā dǎpò le shìjiè jìlù.",
+        targetTranslation = "Dia memecahkan rekor dunia.",
+        dialogueSpeakerText = "她表现非常出色。",
+        dialogueSpeakerPinyin = "Tā biǎoxiàn fēicháng chūsè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("纪录。:jìlù.", "他:Tā", "了:le", "世界:shìjiè", "打破:dǎpò"),
+        correctAnswer = "他,打破,了,世界,纪录。",
+        audioToSpeak = "他打破了世界纪录。"
+    ),
+    Exercise(
+        id = "u154_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她表现非常出色。",
+        targetPinyin = "Tā biǎoxiàn fēicháng chūsè.",
+        targetTranslation = "Penampilannya sangat luar biasa.",
+        sentenceWithBlank = "____ 表现 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "出色。:chūsè.", "表现:biǎoxiàn", "非常:fēicháng"),
+        correctAnswer = "她,出色。",
+        audioToSpeak = "她表现非常出色。"
+    ),
+    Exercise(
+        id = "u154_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他打破了世界纪录。",
+        targetPinyin = "Tā dǎpò le shìjiè jìlù.",
+        targetTranslation = "Dia memecahkan rekor dunia.",
+        sentenceWithBlank = "____ 打破 了 世界 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "纪录。:jìlù.", "了:le", "世界:shìjiè"),
+        correctAnswer = "他,纪录。",
+        audioToSpeak = "他打破了世界纪录。"
+    ),
+    Exercise(
         id = "u154_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

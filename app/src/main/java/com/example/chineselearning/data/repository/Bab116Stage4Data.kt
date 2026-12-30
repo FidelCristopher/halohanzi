@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u116_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这面墙很白。",
+        targetPinyin = "Zhè miàn qiáng hěn bái.",
+        targetTranslation = "Dinding ini sangat putih.",
+        dialogueSpeakerText = "窗台上有花。",
+        dialogueSpeakerPinyin = "Chuāngtái shàng yǒu huā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("墙:qiáng", "这:Zhè", "面:miàn", "白。:bái.", "很:hěn"),
+        correctAnswer = "这,面,墙,很,白。",
+        audioToSpeak = "这面墙很白。"
+    ),
+    Exercise(
+        id = "u116_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "窗台上有花。",
+        targetPinyin = "Chuāngtái shàng yǒu huā.",
+        targetTranslation = "Di atas ambang jendela ada bunga.",
+        dialogueSpeakerText = "这面墙很白。",
+        dialogueSpeakerPinyin = "Zhè miàn qiáng hěn bái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "花。:huā.", "上:shàng", "窗台:Chuāngtái"),
+        correctAnswer = "窗台,上,有,花。",
+        audioToSpeak = "窗台上有花。"
+    ),
+    Exercise(
+        id = "u116_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这面墙很白。",
+        targetPinyin = "Zhè miàn qiáng hěn bái.",
+        targetTranslation = "Dinding ini sangat putih.",
+        sentenceWithBlank = "____ 面 墙 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "白。:bái.", "墙:qiáng", "面:miàn"),
+        correctAnswer = "这,白。",
+        audioToSpeak = "这面墙很白。"
+    ),
+    Exercise(
+        id = "u116_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "窗台上有花。",
+        targetPinyin = "Chuāngtái shàng yǒu huā.",
+        targetTranslation = "Di atas ambang jendela ada bunga.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("窗台:Chuāngtái", "花。:huā.", "有:yǒu", "上:shàng"),
+        correctAnswer = "窗台,花。",
+        audioToSpeak = "窗台上有花。"
+    ),
+    Exercise(
         id = "u116_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

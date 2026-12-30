@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab158Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u158_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事令我高兴。",
+        targetPinyin = "Zhè jiànshì lìng wǒ gāoxìng.",
+        targetTranslation = "Hal ini membuat saya senang.",
+        dialogueSpeakerText = "我们准备很充分。",
+        dialogueSpeakerPinyin = "Wǒmen zhǔnbèi hěn chōngfèn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("高兴。:gāoxìng.", "件事:jiànshì", "令:lìng", "这:Zhè", "我:wǒ"),
+        correctAnswer = "这,件事,令,我,高兴。",
+        audioToSpeak = "这件事令我高兴。"
+    ),
+    Exercise(
+        id = "u158_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们准备很充分。",
+        targetPinyin = "Wǒmen zhǔnbèi hěn chōngfèn.",
+        targetTranslation = "Persiapan kami sangat matang.",
+        dialogueSpeakerText = "这件事令我高兴。",
+        dialogueSpeakerPinyin = "Zhè jiànshì lìng wǒ gāoxìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准备:zhǔnbèi", "我们:Wǒmen", "充分。:chōngfèn.", "很:hěn"),
+        correctAnswer = "我们,准备,很,充分。",
+        audioToSpeak = "我们准备很充分。"
+    ),
+    Exercise(
+        id = "u158_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事令我高兴。",
+        targetPinyin = "Zhè jiànshì lìng wǒ gāoxìng.",
+        targetTranslation = "Hal ini membuat saya senang.",
+        sentenceWithBlank = "____ 件事 令 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "高兴。:gāoxìng.", "件事:jiànshì", "令:lìng"),
+        correctAnswer = "这,高兴。",
+        audioToSpeak = "这件事令我高兴。"
+    ),
+    Exercise(
+        id = "u158_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们准备很充分。",
+        targetPinyin = "Wǒmen zhǔnbèi hěn chōngfèn.",
+        targetTranslation = "Persiapan kami sangat matang.",
+        sentenceWithBlank = "____ 准备 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "充分。:chōngfèn.", "准备:zhǔnbèi", "很:hěn"),
+        correctAnswer = "我们,充分。",
+        audioToSpeak = "我们准备很充分。"
+    ),
+    Exercise(
         id = "u158_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

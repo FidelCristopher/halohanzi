@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u3_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有一本书",
+        targetPinyin = "Wǒ yǒu yì běnshū",
+        targetTranslation = "Saya punya satu buku.",
+        dialogueSpeakerText = "现在是二月",
+        dialogueSpeakerPinyin = "Xiànzài shì èr yuè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "一:yì", "本书:běnshū", "有:yǒu"),
+        correctAnswer = "我,有,一,本书",
+        audioToSpeak = "我有一本书。"
+    ),
+    Exercise(
+        id = "u3_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在是二月",
+        targetPinyin = "Xiànzài shì èr yuè",
+        targetTranslation = "Sekarang adalah bulan Februari.",
+        dialogueSpeakerText = "我有一本书",
+        dialogueSpeakerPinyin = "Wǒ yǒu yì běnshū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "二:èr", "现在:Xiànzài", "月:yuè"),
+        correctAnswer = "现在,是,二,月",
+        audioToSpeak = "现在是二月。"
+    ),
+    Exercise(
+        id = "u3_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有一本书",
+        targetPinyin = "Wǒ yǒu yì běnshū",
+        targetTranslation = "Saya punya satu buku.",
+        sentenceWithBlank = "____ 有 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "本书:běnshū", "一:yì", "有:yǒu"),
+        correctAnswer = "我,本书",
+        audioToSpeak = "我有一本书。"
+    ),
+    Exercise(
+        id = "u3_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在是二月",
+        targetPinyin = "Xiànzài shì èr yuè",
+        targetTranslation = "Sekarang adalah bulan Februari.",
+        sentenceWithBlank = "____ 是 二 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "月:yuè", "是:shì", "二:èr"),
+        correctAnswer = "现在,月",
+        audioToSpeak = "现在是二月。"
+    ),
+    Exercise(
         id = "u3_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

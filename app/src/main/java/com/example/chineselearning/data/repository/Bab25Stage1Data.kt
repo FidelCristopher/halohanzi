@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u25_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你喜欢什么运动",
+        targetPinyin = "Nǐ xǐhuan shénme yùndòng",
+        targetTranslation = "Kamu suka olahraga apa?",
+        dialogueSpeakerText = "他跑得非常快",
+        dialogueSpeakerPinyin = "Tā pǎode fēicháng kuài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "运动:yùndòng", "你:Nǐ", "什么:shénme"),
+        correctAnswer = "你,喜欢,什么,运动",
+        audioToSpeak = "你喜欢什么运动。"
+    ),
+    Exercise(
+        id = "u25_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他跑得非常快",
+        targetPinyin = "Tā pǎode fēicháng kuài",
+        targetTranslation = "Dia berlari sangat cepat.",
+        dialogueSpeakerText = "你喜欢什么运动",
+        dialogueSpeakerPinyin = "Nǐ xǐhuan shénme yùndòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "快:kuài", "跑得:pǎode", "他:Tā"),
+        correctAnswer = "他,跑得,非常,快",
+        audioToSpeak = "他跑得非常快。"
+    ),
+    Exercise(
+        id = "u25_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你喜欢什么运动",
+        targetPinyin = "Nǐ xǐhuan shénme yùndòng",
+        targetTranslation = "Kamu suka olahraga apa?",
+        sentenceWithBlank = "____ 喜欢 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "运动:yùndòng", "喜欢:xǐhuan", "什么:shénme"),
+        correctAnswer = "你,运动",
+        audioToSpeak = "你喜欢什么运动。"
+    ),
+    Exercise(
+        id = "u25_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他跑得非常快",
+        targetPinyin = "Tā pǎode fēicháng kuài",
+        targetTranslation = "Dia berlari sangat cepat.",
+        sentenceWithBlank = "____ 跑得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "快:kuài", "非常:fēicháng", "跑得:pǎode"),
+        correctAnswer = "他,快",
+        audioToSpeak = "他跑得非常快。"
+    ),
+    Exercise(
         id = "u25_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

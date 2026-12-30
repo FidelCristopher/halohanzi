@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u273_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校为新生安排了一系列迎新活动",
+        targetPinyin = "Xuéxiào wèi xīnshēng ānpái le yíxìliè yíngxīn huódòng",
+        targetTranslation = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru.",
+        dialogueSpeakerText = "这款笔记本电脑在同类产品中很轻薄",
+        dialogueSpeakerPinyin = "Zhèkuǎn bǐjìběn diànnǎo zài tónglèi chǎnpǐn zhōnghěn qīngbáo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一系列:yíxìliè", "学校:Xuéxiào", "活动:huódòng", "了:le", "安排:ānpái", "迎新:yíngxīn", "为:wèi", "新生:xīnshēng"),
+        correctAnswer = "学校,为,新生,安排,了,一系列,迎新,活动",
+        audioToSpeak = "学校为新生安排了一系列迎新活动。"
+    ),
+    Exercise(
+        id = "u273_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款笔记本电脑在同类产品中很轻薄",
+        targetPinyin = "Zhèkuǎn bǐjìběn diànnǎo zài tónglèi chǎnpǐn zhōnghěn qīngbáo",
+        targetTranslation = "Laptop ini sangat tipis dan ringan di antara produk sejenis.",
+        dialogueSpeakerText = "学校为新生安排了一系列迎新活动",
+        dialogueSpeakerPinyin = "Xuéxiào wèi xīnshēng ānpái le yíxìliè yíngxīn huódòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("产品:chǎnpǐn", "电脑:diànnǎo", "中很:zhōnghěn", "这款:Zhèkuǎn", "同类:tónglèi", "轻薄:qīngbáo", "在:zài", "笔记本:bǐjìběn"),
+        correctAnswer = "这款,笔记本,电脑,在,同类,产品,中很,轻薄",
+        audioToSpeak = "这款笔记本电脑在同类产品中很轻薄。"
+    ),
+    Exercise(
+        id = "u273_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校为新生安排了一系列迎新活动",
+        targetPinyin = "Xuéxiào wèi xīnshēng ānpái le yíxìliè yíngxīn huódòng",
+        targetTranslation = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru.",
+        sentenceWithBlank = "____ 为 新生 安排 了 一系列 迎新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "活动:huódòng", "一系列:yíxìliè", "了:le"),
+        correctAnswer = "学校,活动",
+        audioToSpeak = "学校为新生安排了一系列迎新活动。"
+    ),
+    Exercise(
+        id = "u273_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款笔记本电脑在同类产品中很轻薄",
+        targetPinyin = "Zhèkuǎn bǐjìběn diànnǎo zài tónglèi chǎnpǐn zhōnghěn qīngbáo",
+        targetTranslation = "Laptop ini sangat tipis dan ringan di antara produk sejenis.",
+        sentenceWithBlank = "____ 笔记本 电脑 在 同类 产品 中很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "轻薄:qīngbáo", "产品:chǎnpǐn", "电脑:diànnǎo"),
+        correctAnswer = "这款,轻薄",
+        audioToSpeak = "这款笔记本电脑在同类产品中很轻薄。"
+    ),
+    Exercise(
         id = "u273_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

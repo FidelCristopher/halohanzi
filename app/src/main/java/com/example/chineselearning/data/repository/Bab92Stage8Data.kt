@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u92_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "其中一个是我。",
+        targetPinyin = "Qízhōng yí ge shì wǒ.",
+        targetTranslation = "Salah satu di antaranya adalah saya.",
+        dialogueSpeakerText = "我在朋友之中。",
+        dialogueSpeakerPinyin = "Wǒ zài péngyou zhīzhōng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yí", "个:ge", "我。:wǒ.", "是:shì", "其中:Qízhōng"),
+        correctAnswer = "其中,一,个,是,我。",
+        audioToSpeak = "其中一个是我。"
+    ),
+    Exercise(
+        id = "u92_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在朋友之中。",
+        targetPinyin = "Wǒ zài péngyou zhīzhōng.",
+        targetTranslation = "Saya berada di antara teman-teman.",
+        dialogueSpeakerText = "其中一个是我。",
+        dialogueSpeakerPinyin = "Qízhōng yí ge shì wǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "我:Wǒ", "朋友:péngyou", "之中。:zhīzhōng."),
+        correctAnswer = "我,在,朋友,之中。",
+        audioToSpeak = "我在朋友之中。"
+    ),
+    Exercise(
+        id = "u92_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "其中一个是我。",
+        targetPinyin = "Qízhōng yí ge shì wǒ.",
+        targetTranslation = "Salah satu di antaranya adalah saya.",
+        sentenceWithBlank = "____ 一 个 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("其中:Qízhōng", "我。:wǒ.", "一:yí", "个:ge"),
+        correctAnswer = "其中,我。",
+        audioToSpeak = "其中一个是我。"
+    ),
+    Exercise(
+        id = "u92_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在朋友之中。",
+        targetPinyin = "Wǒ zài péngyou zhīzhōng.",
+        targetTranslation = "Saya berada di antara teman-teman.",
+        sentenceWithBlank = "____ 在 朋友 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "之中。:zhīzhōng.", "在:zài", "朋友:péngyou"),
+        correctAnswer = "我,之中。",
+        audioToSpeak = "我在朋友之中。"
+    ),
+    Exercise(
         id = "u92_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

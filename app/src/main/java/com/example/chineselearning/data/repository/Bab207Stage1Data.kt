@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u207_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "交警用规范的手势指挥着交通",
+        targetPinyin = "Jiāojǐng yòng guīfàn de shǒushì zhǐhuī zhe jiāotōng",
+        targetTranslation = "Polisi lalu lintas mengatur jalan dengan isyarat tangan standar.",
+        dialogueSpeakerText = "他虽然言语不多但为人很热心",
+        dialogueSpeakerPinyin = "Tā suīrán yányǔ bù duō dàn wéirén hěn rèxīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("规范:guīfàn", "用:yòng", "指挥:zhǐhuī", "着:zhe", "交通:jiāotōng", "的:de", "交警:Jiāojǐng", "手势:shǒushì"),
+        correctAnswer = "交警,用,规范,的,手势,指挥,着,交通",
+        audioToSpeak = "交警用规范的手势指挥着交通"
+    ),
+    Exercise(
+        id = "u207_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他虽然言语不多但为人很热心",
+        targetPinyin = "Tā suīrán yányǔ bù duō dàn wéirén hěn rèxīn",
+        targetTranslation = "Dia meski tidak banyak bicara tetapi sangat ramah.",
+        dialogueSpeakerText = "交警用规范的手势指挥着交通",
+        dialogueSpeakerPinyin = "Jiāojǐng yòng guīfàn de shǒushì zhǐhuī zhe jiāotōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("言语:yányǔ", "多:duō", "虽然:suīrán", "很:hěn", "热心:rèxīn", "但:dàn", "他:Tā", "为人:wéirén", "不:bù"),
+        correctAnswer = "他,虽然,言语,不,多,但,为人,很,热心",
+        audioToSpeak = "他虽然言语不多但为人很热心"
+    ),
+    Exercise(
+        id = "u207_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "交警用规范的手势指挥着交通",
+        targetPinyin = "Jiāojǐng yòng guīfàn de shǒushì zhǐhuī zhe jiāotōng",
+        targetTranslation = "Polisi lalu lintas mengatur jalan dengan isyarat tangan standar.",
+        sentenceWithBlank = "____ 用 规范 的 手势 指挥 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("交警:Jiāojǐng", "交通:jiāotōng", "规范:guīfàn", "用:yòng"),
+        correctAnswer = "交警,交通",
+        audioToSpeak = "交警用规范的手势指挥着交通"
+    ),
+    Exercise(
+        id = "u207_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他虽然言语不多但为人很热心",
+        targetPinyin = "Tā suīrán yányǔ bù duō dàn wéirén hěn rèxīn",
+        targetTranslation = "Dia meski tidak banyak bicara tetapi sangat ramah.",
+        sentenceWithBlank = "____ 虽然 言语 不 多 但 为人 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "热心:rèxīn", "言语:yányǔ", "多:duō"),
+        correctAnswer = "他,热心",
+        audioToSpeak = "他虽然言语不多但为人很热心"
+    ),
+    Exercise(
         id = "u207_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

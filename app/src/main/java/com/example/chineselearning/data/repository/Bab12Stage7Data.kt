@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u12_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "没关系下次注意就好",
+        targetPinyin = "Méiguānxi xiàcì zhùyì jiù hǎo",
+        targetTranslation = "Tidak apa-apa, lain kali hati-hati saja.",
+        dialogueSpeakerText = "没事别客气呀",
+        dialogueSpeakerPinyin = "Méishì bié kèqi ya",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("没关系:Méiguānxi", "就:jiù", "注意:zhùyì", "好:hǎo", "下次:xiàcì"),
+        correctAnswer = "没关系,下次,注意,就,好",
+        audioToSpeak = "没关系下次注意就好。"
+    ),
+    Exercise(
+        id = "u12_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "没事别客气呀",
+        targetPinyin = "Méishì bié kèqi ya",
+        targetTranslation = "Tidak masalah, jangan sungkan ya.",
+        dialogueSpeakerText = "没关系下次注意就好",
+        dialogueSpeakerPinyin = "Méiguānxi xiàcì zhùyì jiù hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("没事:Méishì", "客气:kèqi", "呀:ya", "别:bié"),
+        correctAnswer = "没事,别,客气,呀",
+        audioToSpeak = "没事别客气呀。"
+    ),
+    Exercise(
+        id = "u12_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "没关系下次注意就好",
+        targetPinyin = "Méiguānxi xiàcì zhùyì jiù hǎo",
+        targetTranslation = "Tidak apa-apa, lain kali hati-hati saja.",
+        sentenceWithBlank = "____ 下次 注意 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("没关系:Méiguānxi", "好:hǎo", "就:jiù", "注意:zhùyì"),
+        correctAnswer = "没关系,好",
+        audioToSpeak = "没关系下次注意就好。"
+    ),
+    Exercise(
+        id = "u12_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "没事别客气呀",
+        targetPinyin = "Méishì bié kèqi ya",
+        targetTranslation = "Tidak masalah, jangan sungkan ya.",
+        sentenceWithBlank = "____ 别 客气 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("没事:Méishì", "呀:ya", "客气:kèqi", "别:bié"),
+        correctAnswer = "没事,呀",
+        audioToSpeak = "没事别客气呀。"
+    ),
+    Exercise(
         id = "u12_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u131_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夜晚非常静。",
+        targetPinyin = "Yèwǎn fēicháng jìng.",
+        targetTranslation = "Malam hari sangat sunyi.",
+        dialogueSpeakerText = "这间房间很舒适。",
+        dialogueSpeakerPinyin = "Zhèjiān fángjiān hěn shūshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("夜晚:Yèwǎn", "非常:fēicháng", "静。:jìng."),
+        correctAnswer = "夜晚,非常,静。",
+        audioToSpeak = "夜晚非常静。"
+    ),
+    Exercise(
+        id = "u131_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这间房间很舒适。",
+        targetPinyin = "Zhèjiān fángjiān hěn shūshì.",
+        targetTranslation = "Kamar ini sangat nyaman.",
+        dialogueSpeakerText = "夜晚非常静。",
+        dialogueSpeakerPinyin = "Yèwǎn fēicháng jìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "舒适。:shūshì.", "房间:fángjiān", "这间:Zhèjiān"),
+        correctAnswer = "这间,房间,很,舒适。",
+        audioToSpeak = "这间房间很舒适。"
+    ),
+    Exercise(
+        id = "u131_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夜晚非常静。",
+        targetPinyin = "Yèwǎn fēicháng jìng.",
+        targetTranslation = "Malam hari sangat sunyi.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夜晚:Yèwǎn", "静。:jìng.", "非常:fēicháng", "很:hěn"),
+        correctAnswer = "夜晚,静。",
+        audioToSpeak = "夜晚非常静。"
+    ),
+    Exercise(
+        id = "u131_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这间房间很舒适。",
+        targetPinyin = "Zhèjiān fángjiān hěn shūshì.",
+        targetTranslation = "Kamar ini sangat nyaman.",
+        sentenceWithBlank = "____ 房间 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这间:Zhèjiān", "舒适。:shūshì.", "很:hěn", "房间:fángjiān"),
+        correctAnswer = "这间,舒适。",
+        audioToSpeak = "这间房间很舒适。"
+    ),
+    Exercise(
         id = "u131_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u150_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请认真思考一下。",
+        targetPinyin = "Qǐng rènzhēn sīkǎo yíxià.",
+        targetTranslation = "Tolong pikirkan dengan serius sebentar.",
+        dialogueSpeakerText = "他的思维很敏捷。",
+        dialogueSpeakerPinyin = "Tā de sīwéi hěn mǐnjié.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("思考:sīkǎo", "一下。:yíxià.", "认真:rènzhēn", "请:Qǐng"),
+        correctAnswer = "请,认真,思考,一下。",
+        audioToSpeak = "请认真思考一下。"
+    ),
+    Exercise(
+        id = "u150_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的思维很敏捷。",
+        targetPinyin = "Tā de sīwéi hěn mǐnjié.",
+        targetTranslation = "Pola pikirnya sangat cepat.",
+        dialogueSpeakerText = "请认真思考一下。",
+        dialogueSpeakerPinyin = "Qǐng rènzhēn sīkǎo yíxià.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "他:Tā", "的:de", "敏捷。:mǐnjié.", "思维:sīwéi"),
+        correctAnswer = "他,的,思维,很,敏捷。",
+        audioToSpeak = "他的思维很敏捷。"
+    ),
+    Exercise(
+        id = "u150_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请认真思考一下。",
+        targetPinyin = "Qǐng rènzhēn sīkǎo yíxià.",
+        targetTranslation = "Tolong pikirkan dengan serius sebentar.",
+        sentenceWithBlank = "____ 认真 思考 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下。:yíxià.", "思考:sīkǎo", "认真:rènzhēn"),
+        correctAnswer = "请,一下。",
+        audioToSpeak = "请认真思考一下。"
+    ),
+    Exercise(
+        id = "u150_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的思维很敏捷。",
+        targetPinyin = "Tā de sīwéi hěn mǐnjié.",
+        targetTranslation = "Pola pikirnya sangat cepat.",
+        sentenceWithBlank = "____ 的 思维 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "敏捷。:mǐnjié.", "很:hěn", "的:de"),
+        correctAnswer = "他,敏捷。",
+        audioToSpeak = "他的思维很敏捷。"
+    ),
+    Exercise(
         id = "u150_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab133Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u133_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他救了一只小猫。",
+        targetPinyin = "Tā jiù leyìzhī xiǎomāo.",
+        targetTranslation = "Dia menyelamatkan seekor anak kucing.",
+        dialogueSpeakerText = "她急忙跑出了门。",
+        dialogueSpeakerPinyin = "Tā jímáng pǎo chūlemén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小猫。:xiǎomāo.", "救:jiù", "了一只:leyìzhī", "他:Tā"),
+        correctAnswer = "他,救,了一只,小猫。",
+        audioToSpeak = "他救了一只小猫。"
+    ),
+    Exercise(
+        id = "u133_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她急忙跑出了门。",
+        targetPinyin = "Tā jímáng pǎo chūlemén.",
+        targetTranslation = "Dia tergesa-gesa berlari keluar pintu.",
+        dialogueSpeakerText = "他救了一只小猫。",
+        dialogueSpeakerPinyin = "Tā jiù leyìzhī xiǎomāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("她:Tā", "跑:pǎo", "出了门。:chūlemén.", "急忙:jímáng"),
+        correctAnswer = "她,急忙,跑,出了门。",
+        audioToSpeak = "她急忙跑出了门。"
+    ),
+    Exercise(
+        id = "u133_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他救了一只小猫。",
+        targetPinyin = "Tā jiù leyìzhī xiǎomāo.",
+        targetTranslation = "Dia menyelamatkan seekor anak kucing.",
+        sentenceWithBlank = "____ 救 了一只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "小猫。:xiǎomāo.", "救:jiù", "了一只:leyìzhī"),
+        correctAnswer = "他,小猫。",
+        audioToSpeak = "他救了一只小猫。"
+    ),
+    Exercise(
+        id = "u133_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她急忙跑出了门。",
+        targetPinyin = "Tā jímáng pǎo chūlemén.",
+        targetTranslation = "Dia tergesa-gesa berlari keluar pintu.",
+        sentenceWithBlank = "____ 急忙 跑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "出了门。:chūlemén.", "跑:pǎo", "急忙:jímáng"),
+        correctAnswer = "她,出了门。",
+        audioToSpeak = "她急忙跑出了门。"
+    ),
+    Exercise(
         id = "u133_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

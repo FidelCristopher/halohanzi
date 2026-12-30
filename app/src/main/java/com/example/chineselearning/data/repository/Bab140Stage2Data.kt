@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u140_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要破坏环境。",
+        targetPinyin = "Bùyào pòhuài huánjìng.",
+        targetTranslation = "Jangan merusak lingkungan.",
+        dialogueSpeakerText = "他跑得很迅速。",
+        dialogueSpeakerPinyin = "Tā pǎo de hěn xùnsù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("环境。:huánjìng.", "不要:Bùyào", "破坏:pòhuài"),
+        correctAnswer = "不要,破坏,环境。",
+        audioToSpeak = "不要破坏环境。"
+    ),
+    Exercise(
+        id = "u140_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他跑得很迅速。",
+        targetPinyin = "Tā pǎo de hěn xùnsù.",
+        targetTranslation = "Dia berlari sangat cepat.",
+        dialogueSpeakerText = "不要破坏环境。",
+        dialogueSpeakerPinyin = "Bùyào pòhuài huánjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "很:hěn", "得:de", "迅速。:xùnsù.", "跑:pǎo"),
+        correctAnswer = "他,跑,得,很,迅速。",
+        audioToSpeak = "他跑得很迅速。"
+    ),
+    Exercise(
+        id = "u140_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要破坏环境。",
+        targetPinyin = "Bùyào pòhuài huánjìng.",
+        targetTranslation = "Jangan merusak lingkungan.",
+        sentenceWithBlank = "____ 破坏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Bùyào", "环境。:huánjìng.", "破坏:pòhuài", "他:Tā"),
+        correctAnswer = "不要,环境。",
+        audioToSpeak = "不要破坏环境。"
+    ),
+    Exercise(
+        id = "u140_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他跑得很迅速。",
+        targetPinyin = "Tā pǎo de hěn xùnsù.",
+        targetTranslation = "Dia berlari sangat cepat.",
+        sentenceWithBlank = "____ 跑 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "迅速。:xùnsù.", "很:hěn", "得:de"),
+        correctAnswer = "他,迅速。",
+        audioToSpeak = "他跑得很迅速。"
+    ),
+    Exercise(
         id = "u140_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

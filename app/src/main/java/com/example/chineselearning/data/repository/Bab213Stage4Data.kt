@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab213Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u213_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教练在中场休息时调整了比赛策略",
+        targetPinyin = "Jiàoliàn zài zhōngchǎng xiūxi shí tiáozhěng le bǐsài cèlüè",
+        targetTranslation = "Pelatih menyesuaikan strategi pertandingan saat jeda babak.",
+        dialogueSpeakerText = "主队队员出场时全场响起热烈掌声",
+        dialogueSpeakerPinyin = "Zhǔduì duìyuán chūchǎng shí quánchǎng xiǎngqǐ rèliè zhǎngshēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("休息:xiūxi", "教练:Jiàoliàn", "策略:cèlüè", "时:shí", "比赛:bǐsài", "中场:zhōngchǎng", "调整:tiáozhěng", "了:le", "在:zài"),
+        correctAnswer = "教练,在,中场,休息,时,调整,了,比赛,策略",
+        audioToSpeak = "教练在中场休息时调整了比赛策略"
+    ),
+    Exercise(
+        id = "u213_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "主队队员出场时全场响起热烈掌声",
+        targetPinyin = "Zhǔduì duìyuán chūchǎng shí quánchǎng xiǎngqǐ rèliè zhǎngshēng",
+        targetTranslation = "Saat pemain tuan rumah masuk arena seluruh stadion bertepuk tangan meriah.",
+        dialogueSpeakerText = "教练在中场休息时调整了比赛策略",
+        dialogueSpeakerPinyin = "Jiàoliàn zài zhōngchǎng xiūxi shí tiáozhěng le bǐsài cèlüè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("响起:xiǎngqǐ", "掌声:zhǎngshēng", "时:shí", "主队:Zhǔduì", "队员:duìyuán", "热烈:rèliè", "全场:quánchǎng", "出场:chūchǎng"),
+        correctAnswer = "主队,队员,出场,时,全场,响起,热烈,掌声",
+        audioToSpeak = "主队队员出场时全场响起热烈掌声"
+    ),
+    Exercise(
+        id = "u213_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教练在中场休息时调整了比赛策略",
+        targetPinyin = "Jiàoliàn zài zhōngchǎng xiūxi shí tiáozhěng le bǐsài cèlüè",
+        targetTranslation = "Pelatih menyesuaikan strategi pertandingan saat jeda babak.",
+        sentenceWithBlank = "____ 在 中场 休息 时 调整 了 比赛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教练:Jiàoliàn", "策略:cèlüè", "休息:xiūxi", "时:shí"),
+        correctAnswer = "教练,策略",
+        audioToSpeak = "教练在中场休息时调整了比赛策略"
+    ),
+    Exercise(
+        id = "u213_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "主队队员出场时全场响起热烈掌声",
+        targetPinyin = "Zhǔduì duìyuán chūchǎng shí quánchǎng xiǎngqǐ rèliè zhǎngshēng",
+        targetTranslation = "Saat pemain tuan rumah masuk arena seluruh stadion bertepuk tangan meriah.",
+        sentenceWithBlank = "____ 队员 出场 时 全场 响起 热烈 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("主队:Zhǔduì", "掌声:zhǎngshēng", "响起:xiǎngqǐ", "时:shí"),
+        correctAnswer = "主队,掌声",
+        audioToSpeak = "主队队员出场时全场响起热烈掌声"
+    ),
+    Exercise(
         id = "u213_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

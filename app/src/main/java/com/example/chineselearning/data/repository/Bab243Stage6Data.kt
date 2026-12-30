@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab243Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u243_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "没带伞他在路上淋得浑身湿透",
+        targetPinyin = "Méidàisǎn tā zài lùshàng línde húnshēn shītòu",
+        targetTranslation = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan.",
+        dialogueSpeakerText = "离开房间前记得把灯光全部灭掉",
+        dialogueSpeakerPinyin = "Líkāi fángjiān qián jìde bǎ dēngguāng quánbù mièdiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("路上:lùshàng", "在:zài", "湿透:shītòu", "浑身:húnshēn", "没带伞:Méidàisǎn", "他:tā", "淋得:línde"),
+        correctAnswer = "没带伞,他,在,路上,淋得,浑身,湿透",
+        audioToSpeak = "没带伞他在路上淋得浑身湿透。"
+    ),
+    Exercise(
+        id = "u243_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "离开房间前记得把灯光全部灭掉",
+        targetPinyin = "Líkāi fángjiān qián jìde bǎ dēngguāng quánbù mièdiào",
+        targetTranslation = "Sebelum meninggalkan kamar, ingat matikan semua lampu.",
+        dialogueSpeakerText = "没带伞他在路上淋得浑身湿透",
+        dialogueSpeakerPinyin = "Méidàisǎn tā zài lùshàng línde húnshēn shītòu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("把:bǎ", "前:qián", "全部:quánbù", "灭掉:mièdiào", "记得:jìde", "灯光:dēngguāng", "房间:fángjiān", "离开:Líkāi"),
+        correctAnswer = "离开,房间,前,记得,把,灯光,全部,灭掉",
+        audioToSpeak = "离开房间前记得把灯光全部灭掉。"
+    ),
+    Exercise(
+        id = "u243_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "没带伞他在路上淋得浑身湿透",
+        targetPinyin = "Méidàisǎn tā zài lùshàng línde húnshēn shītòu",
+        targetTranslation = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan.",
+        sentenceWithBlank = "____ 他 在 路上 淋得 浑身 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("没带伞:Méidàisǎn", "湿透:shītòu", "路上:lùshàng", "在:zài"),
+        correctAnswer = "没带伞,湿透",
+        audioToSpeak = "没带伞他在路上淋得浑身湿透。"
+    ),
+    Exercise(
+        id = "u243_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "离开房间前记得把灯光全部灭掉",
+        targetPinyin = "Líkāi fángjiān qián jìde bǎ dēngguāng quánbù mièdiào",
+        targetTranslation = "Sebelum meninggalkan kamar, ingat matikan semua lampu.",
+        sentenceWithBlank = "____ 房间 前 记得 把 灯光 全部 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("离开:Líkāi", "灭掉:mièdiào", "把:bǎ", "前:qián"),
+        correctAnswer = "离开,灭掉",
+        audioToSpeak = "离开房间前记得把灯光全部灭掉。"
+    ),
+    Exercise(
         id = "u243_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

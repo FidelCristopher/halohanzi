@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u71_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里停车免费。",
+        targetPinyin = "Zhèlǐ tíngchē miǎnfèi.",
+        targetTranslation = "Parkir di sini gratis.",
+        dialogueSpeakerText = "这项服务要收费。",
+        dialogueSpeakerPinyin = "Zhèxiàng fúwù yào shōufèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("停车:tíngchē", "这里:Zhèlǐ", "免费。:miǎnfèi."),
+        correctAnswer = "这里,停车,免费。",
+        audioToSpeak = "这里停车免费。"
+    ),
+    Exercise(
+        id = "u71_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这项服务要收费。",
+        targetPinyin = "Zhèxiàng fúwù yào shōufèi.",
+        targetTranslation = "Layanan ini berbayar.",
+        dialogueSpeakerText = "这里停车免费。",
+        dialogueSpeakerPinyin = "Zhèlǐ tíngchē miǎnfèi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("收费。:shōufèi.", "这项:Zhèxiàng", "服务:fúwù", "要:yào"),
+        correctAnswer = "这项,服务,要,收费。",
+        audioToSpeak = "这项服务要收费。"
+    ),
+    Exercise(
+        id = "u71_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里停车免费。",
+        targetPinyin = "Zhèlǐ tíngchē miǎnfèi.",
+        targetTranslation = "Parkir di sini gratis.",
+        sentenceWithBlank = "____ 停车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "免费。:miǎnfèi.", "停车:tíngchē", "收费。:shōufèi."),
+        correctAnswer = "这里,免费。",
+        audioToSpeak = "这里停车免费。"
+    ),
+    Exercise(
+        id = "u71_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这项服务要收费。",
+        targetPinyin = "Zhèxiàng fúwù yào shōufèi.",
+        targetTranslation = "Layanan ini berbayar.",
+        sentenceWithBlank = "____ 服务 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这项:Zhèxiàng", "收费。:shōufèi.", "服务:fúwù", "要:yào"),
+        correctAnswer = "这项,收费。",
+        audioToSpeak = "这项服务要收费。"
+    ),
+    Exercise(
         id = "u71_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

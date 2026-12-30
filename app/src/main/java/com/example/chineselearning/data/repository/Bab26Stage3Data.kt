@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab26Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u26_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面路口有家药店",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yàodiàn",
+        targetTranslation = "Di persimpangan depan ada apotek.",
+        dialogueSpeakerText = "生病时多躺在床上",
+        dialogueSpeakerPinyin = "Shēngbìng shíduō tǎngzài chuáng shàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("路口:lùkǒu", "有:yǒu", "药店:yàodiàn", "前面:Qiánmiàn", "家:jiā"),
+        correctAnswer = "前面,路口,有,家,药店",
+        audioToSpeak = "前面路口有家药店。"
+    ),
+    Exercise(
+        id = "u26_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "生病时多躺在床上",
+        targetPinyin = "Shēngbìng shíduō tǎngzài chuáng shàng",
+        targetTranslation = "Saat sakit perbanyak berbaring di tempat tidur.",
+        dialogueSpeakerText = "前面路口有家药店",
+        dialogueSpeakerPinyin = "Qiánmiàn lùkǒu yǒu jiā yàodiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生病:Shēngbìng", "上:shàng", "躺在:tǎngzài", "床:chuáng", "时多:shíduō"),
+        correctAnswer = "生病,时多,躺在,床,上",
+        audioToSpeak = "生病时多躺在床上。"
+    ),
+    Exercise(
+        id = "u26_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面路口有家药店",
+        targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yàodiàn",
+        targetTranslation = "Di persimpangan depan ada apotek.",
+        sentenceWithBlank = "____ 路口 有 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "药店:yàodiàn", "路口:lùkǒu", "有:yǒu"),
+        correctAnswer = "前面,药店",
+        audioToSpeak = "前面路口有家药店。"
+    ),
+    Exercise(
+        id = "u26_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "生病时多躺在床上",
+        targetPinyin = "Shēngbìng shíduō tǎngzài chuáng shàng",
+        targetTranslation = "Saat sakit perbanyak berbaring di tempat tidur.",
+        sentenceWithBlank = "____ 时多 躺在 床 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("生病:Shēngbìng", "上:shàng", "躺在:tǎngzài", "床:chuáng"),
+        correctAnswer = "生病,上",
+        audioToSpeak = "生病时多躺在床上。"
+    ),
+    Exercise(
         id = "u26_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

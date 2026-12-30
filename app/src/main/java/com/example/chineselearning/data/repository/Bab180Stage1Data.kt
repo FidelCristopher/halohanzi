@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u180_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "全体同学都来了。",
+        targetPinyin = "Quántǐ tóngxué dōu lái le.",
+        targetTranslation = "Seluruh teman sekelas sudah datang.",
+        dialogueSpeakerText = "整体效果很好。",
+        dialogueSpeakerPinyin = "Zhěngtǐ xiàoguǒ hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "同学:tóngxué", "都:dōu", "全体:Quántǐ", "了。:le."),
+        correctAnswer = "全体,同学,都,来,了。",
+        audioToSpeak = "全体同学都来了。"
+    ),
+    Exercise(
+        id = "u180_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "整体效果很好。",
+        targetPinyin = "Zhěngtǐ xiàoguǒ hěn hǎo.",
+        targetTranslation = "Hasil keseluruhannya sangat bagus.",
+        dialogueSpeakerText = "全体同学都来了。",
+        dialogueSpeakerPinyin = "Quántǐ tóngxué dōu lái le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("效果:xiàoguǒ", "整体:Zhěngtǐ", "很:hěn", "好。:hǎo."),
+        correctAnswer = "整体,效果,很,好。",
+        audioToSpeak = "整体效果很好。"
+    ),
+    Exercise(
+        id = "u180_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "全体同学都来了。",
+        targetPinyin = "Quántǐ tóngxué dōu lái le.",
+        targetTranslation = "Seluruh teman sekelas sudah datang.",
+        sentenceWithBlank = "____ 同学 都 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("全体:Quántǐ", "了。:le.", "来:lái", "同学:tóngxué"),
+        correctAnswer = "全体,了。",
+        audioToSpeak = "全体同学都来了。"
+    ),
+    Exercise(
+        id = "u180_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "整体效果很好。",
+        targetPinyin = "Zhěngtǐ xiàoguǒ hěn hǎo.",
+        targetTranslation = "Hasil keseluruhannya sangat bagus.",
+        sentenceWithBlank = "____ 效果 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("整体:Zhěngtǐ", "好。:hǎo.", "效果:xiàoguǒ", "很:hěn"),
+        correctAnswer = "整体,好。",
+        audioToSpeak = "整体效果很好。"
+    ),
+    Exercise(
         id = "u180_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u54_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "万一错过末班车怎么办",
+        targetPinyin = "Wànyī cuòguò mòbānchē zěnmebàn",
+        targetTranslation = "Seandainya ketinggalan kereta terakhir bagaimana?",
+        dialogueSpeakerText = "大家齐声为选手鼓掌加油",
+        dialogueSpeakerPinyin = "Dàjiā qíshēngwèi xuǎnshǒu gǔzhǎng jiāyóu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("怎么办:zěnmebàn", "万一:Wànyī", "末班车:mòbānchē", "错过:cuòguò"),
+        correctAnswer = "万一,错过,末班车,怎么办",
+        audioToSpeak = "万一错过末班车怎么办。"
+    ),
+    Exercise(
+        id = "u54_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家齐声为选手鼓掌加油",
+        targetPinyin = "Dàjiā qíshēngwèi xuǎnshǒu gǔzhǎng jiāyóu",
+        targetTranslation = "Semua orang serempak bertepuk tangan menyemangati peserta.",
+        dialogueSpeakerText = "万一错过末班车怎么办",
+        dialogueSpeakerPinyin = "Wànyī cuòguò mòbānchē zěnmebàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("加油:jiāyóu", "鼓掌:gǔzhǎng", "齐声为:qíshēngwèi", "大家:Dàjiā", "选手:xuǎnshǒu"),
+        correctAnswer = "大家,齐声为,选手,鼓掌,加油",
+        audioToSpeak = "大家齐声为选手鼓掌加油。"
+    ),
+    Exercise(
+        id = "u54_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "万一错过末班车怎么办",
+        targetPinyin = "Wànyī cuòguò mòbānchē zěnmebàn",
+        targetTranslation = "Seandainya ketinggalan kereta terakhir bagaimana?",
+        sentenceWithBlank = "____ 错过 末班车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("万一:Wànyī", "怎么办:zěnmebàn", "末班车:mòbānchē", "错过:cuòguò"),
+        correctAnswer = "万一,怎么办",
+        audioToSpeak = "万一错过末班车怎么办。"
+    ),
+    Exercise(
+        id = "u54_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家齐声为选手鼓掌加油",
+        targetPinyin = "Dàjiā qíshēngwèi xuǎnshǒu gǔzhǎng jiāyóu",
+        targetTranslation = "Semua orang serempak bertepuk tangan menyemangati peserta.",
+        sentenceWithBlank = "____ 齐声为 选手 鼓掌 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "加油:jiāyóu", "鼓掌:gǔzhǎng", "齐声为:qíshēngwèi"),
+        correctAnswer = "大家,加油",
+        audioToSpeak = "大家齐声为选手鼓掌加油。"
+    ),
+    Exercise(
         id = "u54_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

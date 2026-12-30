@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u16_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他今天生病了",
+        targetPinyin = "Tā jīntiān shēngbìng le",
+        targetTranslation = "Hari ini dia sedang sakit.",
+        dialogueSpeakerText = "妈妈带我看病",
+        dialogueSpeakerPinyin = "Māma dài wǒ kànbìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:jīntiān", "生病:shēngbìng", "他:Tā", "了:le"),
+        correctAnswer = "他,今天,生病,了",
+        audioToSpeak = "他今天生病了。"
+    ),
+    Exercise(
+        id = "u16_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈带我看病",
+        targetPinyin = "Māma dài wǒ kànbìng",
+        targetTranslation = "Ibu membawa saya periksa ke dokter.",
+        dialogueSpeakerText = "他今天生病了",
+        dialogueSpeakerPinyin = "Tā jīntiān shēngbìng le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看病:kànbìng", "妈妈:Māma", "我:wǒ", "带:dài"),
+        correctAnswer = "妈妈,带,我,看病",
+        audioToSpeak = "妈妈带我看病。"
+    ),
+    Exercise(
+        id = "u16_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他今天生病了",
+        targetPinyin = "Tā jīntiān shēngbìng le",
+        targetTranslation = "Hari ini dia sedang sakit.",
+        sentenceWithBlank = "____ 今天 生病 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了:le", "今天:jīntiān", "生病:shēngbìng"),
+        correctAnswer = "他,了",
+        audioToSpeak = "他今天生病了。"
+    ),
+    Exercise(
+        id = "u16_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈带我看病",
+        targetPinyin = "Māma dài wǒ kànbìng",
+        targetTranslation = "Ibu membawa saya periksa ke dokter.",
+        sentenceWithBlank = "____ 带 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "看病:kànbìng", "我:wǒ", "带:dài"),
+        correctAnswer = "妈妈,看病",
+        audioToSpeak = "妈妈带我看病。"
+    ),
+    Exercise(
         id = "u16_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

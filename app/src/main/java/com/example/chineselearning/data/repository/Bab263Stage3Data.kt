@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u263_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年的国际图书博览会吸引了许多读者",
+        targetPinyin = "Jīnnián de guójì túshū bólǎnhuì xīyǐnle xǔduō dúzhě",
+        targetTranslation = "Pameran buku internasional tahun ini menarik sangat banyak pembaca.",
+        dialogueSpeakerText = "我们在手机上创建了一个旅游聊天群",
+        dialogueSpeakerPinyin = "Wǒmenzài shǒujī shàng chuàngjiàn le yígè lǚyóu liáotiānqún",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今年:Jīnnián", "国际:guójì", "许多:xǔduō", "图书:túshū", "博览会:bólǎnhuì", "的:de", "读者:dúzhě", "吸引了:xīyǐnle"),
+        correctAnswer = "今年,的,国际,图书,博览会,吸引了,许多,读者",
+        audioToSpeak = "今年的国际图书博览会吸引了许多读者。"
+    ),
+    Exercise(
+        id = "u263_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们在手机上创建了一个旅游聊天群",
+        targetPinyin = "Wǒmenzài shǒujī shàng chuàngjiàn le yígè lǚyóu liáotiānqún",
+        targetTranslation = "Kami membuat sebuah grup obrolan wisata di ponsel.",
+        dialogueSpeakerText = "今年的国际图书博览会吸引了许多读者",
+        dialogueSpeakerPinyin = "Jīnnián de guójì túshū bólǎnhuì xīyǐnle xǔduō dúzhě",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("创建:chuàngjiàn", "上:shàng", "手机:shǒujī", "旅游:lǚyóu", "聊天群:liáotiānqún", "我们在:Wǒmenzài", "了:le", "一个:yígè"),
+        correctAnswer = "我们在,手机,上,创建,了,一个,旅游,聊天群",
+        audioToSpeak = "我们在手机上创建了一个旅游聊天群。"
+    ),
+    Exercise(
+        id = "u263_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年的国际图书博览会吸引了许多读者",
+        targetPinyin = "Jīnnián de guójì túshū bólǎnhuì xīyǐnle xǔduō dúzhě",
+        targetTranslation = "Pameran buku internasional tahun ini menarik sangat banyak pembaca.",
+        sentenceWithBlank = "____ 的 国际 图书 博览会 吸引了 许多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "读者:dúzhě", "国际:guójì", "许多:xǔduō"),
+        correctAnswer = "今年,读者",
+        audioToSpeak = "今年的国际图书博览会吸引了许多读者。"
+    ),
+    Exercise(
+        id = "u263_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们在手机上创建了一个旅游聊天群",
+        targetPinyin = "Wǒmenzài shǒujī shàng chuàngjiàn le yígè lǚyóu liáotiānqún",
+        targetTranslation = "Kami membuat sebuah grup obrolan wisata di ponsel.",
+        sentenceWithBlank = "____ 手机 上 创建 了 一个 旅游 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们在:Wǒmenzài", "聊天群:liáotiānqún", "创建:chuàngjiàn", "上:shàng"),
+        correctAnswer = "我们在,聊天群",
+        audioToSpeak = "我们在手机上创建了一个旅游聊天群。"
+    ),
+    Exercise(
         id = "u263_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

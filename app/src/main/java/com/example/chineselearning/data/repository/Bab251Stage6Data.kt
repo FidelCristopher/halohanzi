@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u251_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他凭借优异的成绩获得了奖学金",
+        targetPinyin = "Tā píngjiè yōuyì de chéngjì huòdéle jiǎngxuéjīn",
+        targetTranslation = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang.",
+        dialogueSpeakerText = "这家餐厅的消费属于中等水平",
+        dialogueSpeakerPinyin = "Zhèjiā cāntīng de xiāofèi shǔyú zhōngděng shuǐpíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("优异:yōuyì", "凭借:píngjiè", "的:de", "他:Tā", "获得了:huòdéle", "奖学金:jiǎngxuéjīn", "成绩:chéngjì"),
+        correctAnswer = "他,凭借,优异,的,成绩,获得了,奖学金",
+        audioToSpeak = "他凭借优异的成绩获得了奖学金。"
+    ),
+    Exercise(
+        id = "u251_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家餐厅的消费属于中等水平",
+        targetPinyin = "Zhèjiā cāntīng de xiāofèi shǔyú zhōngděng shuǐpíng",
+        targetTranslation = "Harga makanan di restoran ini termasuk tingkat menengah.",
+        dialogueSpeakerText = "他凭借优异的成绩获得了奖学金",
+        dialogueSpeakerPinyin = "Tā píngjiè yōuyì de chéngjì huòdéle jiǎngxuéjīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这家:Zhèjiā", "中等:zhōngděng", "的:de", "属于:shǔyú", "餐厅:cāntīng", "水平:shuǐpíng", "消费:xiāofèi"),
+        correctAnswer = "这家,餐厅,的,消费,属于,中等,水平",
+        audioToSpeak = "这家餐厅的消费属于中等水平。"
+    ),
+    Exercise(
+        id = "u251_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他凭借优异的成绩获得了奖学金",
+        targetPinyin = "Tā píngjiè yōuyì de chéngjì huòdéle jiǎngxuéjīn",
+        targetTranslation = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang.",
+        sentenceWithBlank = "____ 凭借 优异 的 成绩 获得了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "奖学金:jiǎngxuéjīn", "优异:yōuyì", "凭借:píngjiè"),
+        correctAnswer = "他,奖学金",
+        audioToSpeak = "他凭借优异的成绩获得了奖学金。"
+    ),
+    Exercise(
+        id = "u251_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家餐厅的消费属于中等水平",
+        targetPinyin = "Zhèjiā cāntīng de xiāofèi shǔyú zhōngděng shuǐpíng",
+        targetTranslation = "Harga makanan di restoran ini termasuk tingkat menengah.",
+        sentenceWithBlank = "____ 餐厅 的 消费 属于 中等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "水平:shuǐpíng", "中等:zhōngděng", "的:de"),
+        correctAnswer = "这家,水平",
+        audioToSpeak = "这家餐厅的消费属于中等水平。"
+    ),
+    Exercise(
         id = "u251_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

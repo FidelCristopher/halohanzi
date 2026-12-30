@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u5_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太晚了快睡觉",
+        targetPinyin = "Tài wǎn le kuài shuìjiào",
+        targetTranslation = "Sudah malam sekali, cepat tidur.",
+        dialogueSpeakerText = "累了就休息吧",
+        dialogueSpeakerPinyin = "Lèi le jiù xiūxi ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("睡觉:shuìjiào", "快:kuài", "晚:wǎn", "太:Tài", "了:le"),
+        correctAnswer = "太,晚,了,快,睡觉",
+        audioToSpeak = "太晚了快睡觉。"
+    ),
+    Exercise(
+        id = "u5_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "累了就休息吧",
+        targetPinyin = "Lèi le jiù xiūxi ba",
+        targetTranslation = "Kalau lelah istirahat saja ya.",
+        dialogueSpeakerText = "太晚了快睡觉",
+        dialogueSpeakerPinyin = "Tài wǎn le kuài shuìjiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("累:Lèi", "休息:xiūxi", "了:le", "吧:ba", "就:jiù"),
+        correctAnswer = "累,了,就,休息,吧",
+        audioToSpeak = "累了就休息吧。"
+    ),
+    Exercise(
+        id = "u5_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太晚了快睡觉",
+        targetPinyin = "Tài wǎn le kuài shuìjiào",
+        targetTranslation = "Sudah malam sekali, cepat tidur.",
+        sentenceWithBlank = "____ 晚 了 快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太:Tài", "睡觉:shuìjiào", "快:kuài", "晚:wǎn"),
+        correctAnswer = "太,睡觉",
+        audioToSpeak = "太晚了快睡觉。"
+    ),
+    Exercise(
+        id = "u5_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "累了就休息吧",
+        targetPinyin = "Lèi le jiù xiūxi ba",
+        targetTranslation = "Kalau lelah istirahat saja ya.",
+        sentenceWithBlank = "____ 了 就 休息 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("累:Lèi", "吧:ba", "休息:xiūxi", "了:le"),
+        correctAnswer = "累,吧",
+        audioToSpeak = "累了就休息吧。"
+    ),
+    Exercise(
         id = "u5_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

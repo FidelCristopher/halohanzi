@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u200_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他边看书边不时点头表示赞同",
+        targetPinyin = "Tā biān kàn shū biān bùshí diǎntóu biǎoshì zàntóng",
+        targetTranslation = "Dia membaca buku sambil sesekali mengangguk tanda setuju.",
+        dialogueSpeakerText = "别因为一时冲动做出后悔的决定",
+        dialogueSpeakerPinyin = "Bié yīnwèi yìshí chōngdòng zuòchū hòuhuǐ de juédìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("书:shū", "表示:biǎoshì", "赞同:zàntóng", "他:Tā", "不时:bùshí", "边:biān", "看:kàn", "边:biān", "点头:diǎntóu"),
+        correctAnswer = "他,边,看,书,边,不时,点头,表示,赞同",
+        audioToSpeak = "他边看书边不时点头表示赞同"
+    ),
+    Exercise(
+        id = "u200_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别因为一时冲动做出后悔的决定",
+        targetPinyin = "Bié yīnwèi yìshí chōngdòng zuòchū hòuhuǐ de juédìng",
+        targetTranslation = "Jangan membuat keputusan yang disesali karena emosi sesaat.",
+        dialogueSpeakerText = "他边看书边不时点头表示赞同",
+        dialogueSpeakerPinyin = "Tā biān kàn shū biān bùshí diǎntóu biǎoshì zàntóng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("后悔:hòuhuǐ", "做出:zuòchū", "冲动:chōngdòng", "一时:yìshí", "别:Bié", "决定:juédìng", "因为:yīnwèi", "的:de"),
+        correctAnswer = "别,因为,一时,冲动,做出,后悔,的,决定",
+        audioToSpeak = "别因为一时冲动做出后悔的决定"
+    ),
+    Exercise(
+        id = "u200_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他边看书边不时点头表示赞同",
+        targetPinyin = "Tā biān kàn shū biān bùshí diǎntóu biǎoshì zàntóng",
+        targetTranslation = "Dia membaca buku sambil sesekali mengangguk tanda setuju.",
+        sentenceWithBlank = "____ 边 看 书 边 不时 点头 表示 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "赞同:zàntóng", "书:shū", "表示:biǎoshì"),
+        correctAnswer = "他,赞同",
+        audioToSpeak = "他边看书边不时点头表示赞同"
+    ),
+    Exercise(
+        id = "u200_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别因为一时冲动做出后悔的决定",
+        targetPinyin = "Bié yīnwèi yìshí chōngdòng zuòchū hòuhuǐ de juédìng",
+        targetTranslation = "Jangan membuat keputusan yang disesali karena emosi sesaat.",
+        sentenceWithBlank = "____ 因为 一时 冲动 做出 后悔 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "决定:juédìng", "后悔:hòuhuǐ", "做出:zuòchū"),
+        correctAnswer = "别,决定",
+        audioToSpeak = "别因为一时冲动做出后悔的决定"
+    ),
+    Exercise(
         id = "u200_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

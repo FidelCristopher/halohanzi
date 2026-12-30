@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u101_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你重写一遍。",
+        targetPinyin = "Qǐng nǐ chóng xiě yíbiàn.",
+        targetTranslation = "Tolong kamu tulis ulang sekali lagi.",
+        dialogueSpeakerText = "时间已不早了。",
+        dialogueSpeakerPinyin = "Shíjiān yǐ bù zǎo le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一遍。:yíbiàn.", "你:nǐ", "请:Qǐng", "写:xiě", "重:chóng"),
+        correctAnswer = "请,你,重,写,一遍。",
+        audioToSpeak = "请你重写一遍。"
+    ),
+    Exercise(
+        id = "u101_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间已不早了。",
+        targetPinyin = "Shíjiān yǐ bù zǎo le.",
+        targetTranslation = "Waktu sudah tidak pagi lagi.",
+        dialogueSpeakerText = "请你重写一遍。",
+        dialogueSpeakerPinyin = "Qǐng nǐ chóng xiě yíbiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("已:yǐ", "不:bù", "时间:Shíjiān", "早:zǎo", "了。:le."),
+        correctAnswer = "时间,已,不,早,了。",
+        audioToSpeak = "时间已不早了。"
+    ),
+    Exercise(
+        id = "u101_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你重写一遍。",
+        targetPinyin = "Qǐng nǐ chóng xiě yíbiàn.",
+        targetTranslation = "Tolong kamu tulis ulang sekali lagi.",
+        sentenceWithBlank = "____ 你 重 写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一遍。:yíbiàn.", "你:nǐ", "写:xiě"),
+        correctAnswer = "请,一遍。",
+        audioToSpeak = "请你重写一遍。"
+    ),
+    Exercise(
+        id = "u101_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间已不早了。",
+        targetPinyin = "Shíjiān yǐ bù zǎo le.",
+        targetTranslation = "Waktu sudah tidak pagi lagi.",
+        sentenceWithBlank = "____ 已 不 早 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了。:le.", "已:yǐ", "不:bù"),
+        correctAnswer = "时间,了。",
+        audioToSpeak = "时间已不早了。"
+    ),
+    Exercise(
         id = "u101_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

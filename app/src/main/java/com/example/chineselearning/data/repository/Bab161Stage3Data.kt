@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u161_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年利润很高。",
+        targetPinyin = "Jīnnián lìrùn hěn gāo.",
+        targetTranslation = "Laba tahun ini sangat tinggi.",
+        dialogueSpeakerText = "这家店亏了。",
+        dialogueSpeakerPinyin = "Zhè jiā diàn kuī le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "今年:Jīnnián", "高。:gāo.", "利润:lìrùn"),
+        correctAnswer = "今年,利润,很,高。",
+        audioToSpeak = "今年利润很高。"
+    ),
+    Exercise(
+        id = "u161_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店亏了。",
+        targetPinyin = "Zhè jiā diàn kuī le.",
+        targetTranslation = "Toko ini merugi.",
+        dialogueSpeakerText = "今年利润很高。",
+        dialogueSpeakerPinyin = "Jīnnián lìrùn hěn gāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("亏:kuī", "了。:le.", "家:jiā", "这:Zhè", "店:diàn"),
+        correctAnswer = "这,家,店,亏,了。",
+        audioToSpeak = "这家店亏了。"
+    ),
+    Exercise(
+        id = "u161_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年利润很高。",
+        targetPinyin = "Jīnnián lìrùn hěn gāo.",
+        targetTranslation = "Laba tahun ini sangat tinggi.",
+        sentenceWithBlank = "____ 利润 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "高。:gāo.", "很:hěn", "利润:lìrùn"),
+        correctAnswer = "今年,高。",
+        audioToSpeak = "今年利润很高。"
+    ),
+    Exercise(
+        id = "u161_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店亏了。",
+        targetPinyin = "Zhè jiā diàn kuī le.",
+        targetTranslation = "Toko ini merugi.",
+        sentenceWithBlank = "____ 家 店 亏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "了。:le.", "亏:kuī", "家:jiā"),
+        correctAnswer = "这,了。",
+        audioToSpeak = "这家店亏了。"
+    ),
+    Exercise(
         id = "u161_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

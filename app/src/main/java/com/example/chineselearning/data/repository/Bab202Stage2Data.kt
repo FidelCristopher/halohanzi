@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u202_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这片森林的树木长得非常密",
+        targetPinyin = "Zhè piàn sēnlín de shùmù zhǎng de fēicháng mì",
+        targetTranslation = "Pepohonan di hutan ini tumbuh sangat rapat.",
+        dialogueSpeakerText = "大城市的人口密度通常很高",
+        dialogueSpeakerPinyin = "Dà chéngshì de rénkǒu mìdù tōngcháng hěn gāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("得:de", "非常:fēicháng", "森林:sēnlín", "片:piàn", "这:Zhè", "长:zhǎng", "树木:shùmù", "的:de", "密:mì"),
+        correctAnswer = "这,片,森林,的,树木,长,得,非常,密",
+        audioToSpeak = "这片森林的树木长得非常密"
+    ),
+    Exercise(
+        id = "u202_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大城市的人口密度通常很高",
+        targetPinyin = "Dà chéngshì de rénkǒu mìdù tōngcháng hěn gāo",
+        targetTranslation = "Kepadatan penduduk kota besar biasanya sangat tinggi.",
+        dialogueSpeakerText = "这片森林的树木长得非常密",
+        dialogueSpeakerPinyin = "Zhè piàn sēnlín de shùmù zhǎng de fēicháng mì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大:Dà", "的:de", "密度:mìdù", "高:gāo", "很:hěn", "城市:chéngshì", "通常:tōngcháng", "人口:rénkǒu"),
+        correctAnswer = "大,城市,的,人口,密度,通常,很,高",
+        audioToSpeak = "大城市的人口密度通常很高"
+    ),
+    Exercise(
+        id = "u202_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这片森林的树木长得非常密",
+        targetPinyin = "Zhè piàn sēnlín de shùmù zhǎng de fēicháng mì",
+        targetTranslation = "Pepohonan di hutan ini tumbuh sangat rapat.",
+        sentenceWithBlank = "____ 片 森林 的 树木 长 得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "密:mì", "得:de", "非常:fēicháng"),
+        correctAnswer = "这,密",
+        audioToSpeak = "这片森林的树木长得非常密"
+    ),
+    Exercise(
+        id = "u202_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大城市的人口密度通常很高",
+        targetPinyin = "Dà chéngshì de rénkǒu mìdù tōngcháng hěn gāo",
+        targetTranslation = "Kepadatan penduduk kota besar biasanya sangat tinggi.",
+        sentenceWithBlank = "____ 城市 的 人口 密度 通常 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大:Dà", "高:gāo", "的:de", "密度:mìdù"),
+        correctAnswer = "大,高",
+        audioToSpeak = "大城市的人口密度通常很高"
+    ),
+    Exercise(
         id = "u202_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

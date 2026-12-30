@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u38_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "火车已经开始检票了",
+        targetPinyin = "Huǒchē yǐjīng kāishǐ jiǎnpiào le",
+        targetTranslation = "Kereta sudah mulai pemeriksaan tiket.",
+        dialogueSpeakerText = "因为下大雨航班晚点了",
+        dialogueSpeakerPinyin = "Yīnwèi xiàdàyǔ hángbān wǎndiǎn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("火车:Huǒchē", "开始:kāishǐ", "检票:jiǎnpiào", "了:le", "已经:yǐjīng"),
+        correctAnswer = "火车,已经,开始,检票,了",
+        audioToSpeak = "火车已经开始检票了。"
+    ),
+    Exercise(
+        id = "u38_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "因为下大雨航班晚点了",
+        targetPinyin = "Yīnwèi xiàdàyǔ hángbān wǎndiǎn le",
+        targetTranslation = "Karena hujan deras penerbangan mengalami delay.",
+        dialogueSpeakerText = "火车已经开始检票了",
+        dialogueSpeakerPinyin = "Huǒchē yǐjīng kāishǐ jiǎnpiào le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("晚点:wǎndiǎn", "了:le", "下大雨:xiàdàyǔ", "航班:hángbān", "因为:Yīnwèi"),
+        correctAnswer = "因为,下大雨,航班,晚点,了",
+        audioToSpeak = "因为下大雨航班晚点了。"
+    ),
+    Exercise(
+        id = "u38_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "火车已经开始检票了",
+        targetPinyin = "Huǒchē yǐjīng kāishǐ jiǎnpiào le",
+        targetTranslation = "Kereta sudah mulai pemeriksaan tiket.",
+        sentenceWithBlank = "____ 已经 开始 检票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("火车:Huǒchē", "了:le", "开始:kāishǐ", "检票:jiǎnpiào"),
+        correctAnswer = "火车,了",
+        audioToSpeak = "火车已经开始检票了。"
+    ),
+    Exercise(
+        id = "u38_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "因为下大雨航班晚点了",
+        targetPinyin = "Yīnwèi xiàdàyǔ hángbān wǎndiǎn le",
+        targetTranslation = "Karena hujan deras penerbangan mengalami delay.",
+        sentenceWithBlank = "____ 下大雨 航班 晚点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("因为:Yīnwèi", "了:le", "晚点:wǎndiǎn", "下大雨:xiàdàyǔ"),
+        correctAnswer = "因为,了",
+        audioToSpeak = "因为下大雨航班晚点了。"
+    ),
+    Exercise(
         id = "u38_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

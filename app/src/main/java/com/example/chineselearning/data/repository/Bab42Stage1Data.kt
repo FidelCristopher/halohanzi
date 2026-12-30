@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u42_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "同事们相处很融洽",
+        targetPinyin = "Tóngshì men xiāngchǔ hěn róngqià",
+        targetTranslation = "Para rekan kerja bergaul sangat akrab.",
+        dialogueSpeakerText = "李经理正在办公室里",
+        dialogueSpeakerPinyin = "Lǐ jīnglǐ zhèngzài bàngōngshì lǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "们:men", "融洽:róngqià", "相处:xiāngchǔ", "同事:Tóngshì"),
+        correctAnswer = "同事,们,相处,很,融洽",
+        audioToSpeak = "同事们相处很融洽。"
+    ),
+    Exercise(
+        id = "u42_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "李经理正在办公室里",
+        targetPinyin = "Lǐ jīnglǐ zhèngzài bàngōngshì lǐ",
+        targetTranslation = "Manajer Li sedang berada di dalam kantor.",
+        dialogueSpeakerText = "同事们相处很融洽",
+        dialogueSpeakerPinyin = "Tóngshì men xiāngchǔ hěn róngqià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("李:Lǐ", "里:lǐ", "正在:zhèngzài", "办公室:bàngōngshì", "经理:jīnglǐ"),
+        correctAnswer = "李,经理,正在,办公室,里",
+        audioToSpeak = "李经理正在办公室里。"
+    ),
+    Exercise(
+        id = "u42_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "同事们相处很融洽",
+        targetPinyin = "Tóngshì men xiāngchǔ hěn róngqià",
+        targetTranslation = "Para rekan kerja bergaul sangat akrab.",
+        sentenceWithBlank = "____ 们 相处 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("同事:Tóngshì", "融洽:róngqià", "很:hěn", "们:men"),
+        correctAnswer = "同事,融洽",
+        audioToSpeak = "同事们相处很融洽。"
+    ),
+    Exercise(
+        id = "u42_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "李经理正在办公室里",
+        targetPinyin = "Lǐ jīnglǐ zhèngzài bàngōngshì lǐ",
+        targetTranslation = "Manajer Li sedang berada di dalam kantor.",
+        sentenceWithBlank = "____ 经理 正在 办公室 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("李:Lǐ", "里:lǐ", "正在:zhèngzài", "办公室:bàngōngshì"),
+        correctAnswer = "李,里",
+        audioToSpeak = "李经理正在办公室里。"
+    ),
+    Exercise(
         id = "u42_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

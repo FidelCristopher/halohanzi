@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u12_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最近工作很忙",
+        targetPinyin = "Zuìjìn gōngzuò hěn máng",
+        targetTranslation = "Belakangan ini pekerjaan sangat sibuk.",
+        dialogueSpeakerText = "请问你有什么事",
+        dialogueSpeakerPinyin = "Qǐngwèn nǐ yǒu shénme shì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作:gōngzuò", "很:hěn", "忙:máng", "最近:Zuìjìn"),
+        correctAnswer = "最近,工作,很,忙",
+        audioToSpeak = "最近工作很忙。"
+    ),
+    Exercise(
+        id = "u12_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问你有什么事",
+        targetPinyin = "Qǐngwèn nǐ yǒu shénme shì",
+        targetTranslation = "Permisi, ada urusan apa?",
+        dialogueSpeakerText = "最近工作很忙",
+        dialogueSpeakerPinyin = "Zuìjìn gōngzuò hěn máng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "请问:Qǐngwèn", "你:nǐ", "什么:shénme", "事:shì"),
+        correctAnswer = "请问,你,有,什么,事",
+        audioToSpeak = "请问你有什么事。"
+    ),
+    Exercise(
+        id = "u12_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最近工作很忙",
+        targetPinyin = "Zuìjìn gōngzuò hěn máng",
+        targetTranslation = "Belakangan ini pekerjaan sangat sibuk.",
+        sentenceWithBlank = "____ 工作 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最近:Zuìjìn", "忙:máng", "工作:gōngzuò", "很:hěn"),
+        correctAnswer = "最近,忙",
+        audioToSpeak = "最近工作很忙。"
+    ),
+    Exercise(
+        id = "u12_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问你有什么事",
+        targetPinyin = "Qǐngwèn nǐ yǒu shénme shì",
+        targetTranslation = "Permisi, ada urusan apa?",
+        sentenceWithBlank = "____ 你 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "事:shì", "有:yǒu", "你:nǐ"),
+        correctAnswer = "请问,事",
+        audioToSpeak = "请问你有什么事。"
+    ),
+    Exercise(
         id = "u12_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

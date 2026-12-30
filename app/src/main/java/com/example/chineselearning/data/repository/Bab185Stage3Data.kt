@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab185Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u185_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是全新的开始。",
+        targetPinyin = "Zhè shì quánxīn de kāishǐ.",
+        targetTranslation = "Ini adalah permulaan yang benar-benar baru.",
+        dialogueSpeakerText = "他是公司新人。",
+        dialogueSpeakerPinyin = "Tā shì gōngsī xīnrén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("全新:quánxīn", "是:shì", "开始。:kāishǐ.", "的:de", "这:Zhè"),
+        correctAnswer = "这,是,全新,的,开始。",
+        audioToSpeak = "这是全新的开始。"
+    ),
+    Exercise(
+        id = "u185_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是公司新人。",
+        targetPinyin = "Tā shì gōngsī xīnrén.",
+        targetTranslation = "Ia adalah karyawan baru di perusahaan.",
+        dialogueSpeakerText = "这是全新的开始。",
+        dialogueSpeakerPinyin = "Zhè shì quánxīn de kāishǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "公司:gōngsī", "新人。:xīnrén.", "是:shì"),
+        correctAnswer = "他,是,公司,新人。",
+        audioToSpeak = "他是公司新人。"
+    ),
+    Exercise(
+        id = "u185_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是全新的开始。",
+        targetPinyin = "Zhè shì quánxīn de kāishǐ.",
+        targetTranslation = "Ini adalah permulaan yang benar-benar baru.",
+        sentenceWithBlank = "____ 是 全新 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "开始。:kāishǐ.", "全新:quánxīn", "是:shì"),
+        correctAnswer = "这,开始。",
+        audioToSpeak = "这是全新的开始。"
+    ),
+    Exercise(
+        id = "u185_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是公司新人。",
+        targetPinyin = "Tā shì gōngsī xīnrén.",
+        targetTranslation = "Ia adalah karyawan baru di perusahaan.",
+        sentenceWithBlank = "____ 是 公司 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "新人。:xīnrén.", "公司:gōngsī", "是:shì"),
+        correctAnswer = "他,新人。",
+        audioToSpeak = "他是公司新人。"
+    ),
+    Exercise(
         id = "u185_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

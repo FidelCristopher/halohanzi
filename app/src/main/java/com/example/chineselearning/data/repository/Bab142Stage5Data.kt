@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u142_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小鸟自由地飞。",
+        targetPinyin = "Xiǎoniǎo zìyóu de fēi.",
+        targetTranslation = "Burung kecil terbang dengan bebas.",
+        dialogueSpeakerText = "草地一片青绿。",
+        dialogueSpeakerPinyin = "Cǎodì yīpiàn qīng lǜ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("自由:zìyóu", "小鸟:Xiǎoniǎo", "飞。:fēi.", "地:de"),
+        correctAnswer = "小鸟,自由,地,飞。",
+        audioToSpeak = "小鸟自由地飞。"
+    ),
+    Exercise(
+        id = "u142_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "草地一片青绿。",
+        targetPinyin = "Cǎodì yīpiàn qīng lǜ.",
+        targetTranslation = "Padang rumput hijau segar.",
+        dialogueSpeakerText = "小鸟自由地飞。",
+        dialogueSpeakerPinyin = "Xiǎoniǎo zìyóu de fēi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一片:yīpiàn", "青:qīng", "草地:Cǎodì", "绿。:lǜ."),
+        correctAnswer = "草地,一片,青,绿。",
+        audioToSpeak = "草地一片青绿。"
+    ),
+    Exercise(
+        id = "u142_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小鸟自由地飞。",
+        targetPinyin = "Xiǎoniǎo zìyóu de fēi.",
+        targetTranslation = "Burung kecil terbang dengan bebas.",
+        sentenceWithBlank = "____ 自由 地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小鸟:Xiǎoniǎo", "飞。:fēi.", "自由:zìyóu", "地:de"),
+        correctAnswer = "小鸟,飞。",
+        audioToSpeak = "小鸟自由地飞。"
+    ),
+    Exercise(
+        id = "u142_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "草地一片青绿。",
+        targetPinyin = "Cǎodì yīpiàn qīng lǜ.",
+        targetTranslation = "Padang rumput hijau segar.",
+        sentenceWithBlank = "____ 一片 青 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("草地:Cǎodì", "绿。:lǜ.", "一片:yīpiàn", "青:qīng"),
+        correctAnswer = "草地,绿。",
+        audioToSpeak = "草地一片青绿。"
+    ),
+    Exercise(
         id = "u142_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u22_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐公交车去学校",
+        targetPinyin = "Wǒ zuò gōngjiāochē qù xuéxiào",
+        targetTranslation = "Saya naik bus kota pergi ke sekolah.",
+        dialogueSpeakerText = "坐地铁从不堵车",
+        dialogueSpeakerPinyin = "Zuò dìtiě cóngbù dǔchē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "公交车:gōngjiāochē", "去:qù", "坐:zuò", "学校:xuéxiào"),
+        correctAnswer = "我,坐,公交车,去,学校",
+        audioToSpeak = "我坐公交车去学校。"
+    ),
+    Exercise(
+        id = "u22_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐地铁从不堵车",
+        targetPinyin = "Zuò dìtiě cóngbù dǔchē",
+        targetTranslation = "Naik MRT tidak pernah macet.",
+        dialogueSpeakerText = "我坐公交车去学校",
+        dialogueSpeakerPinyin = "Wǒ zuò gōngjiāochē qù xuéxiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("堵车:dǔchē", "从不:cóngbù", "坐:Zuò", "地铁:dìtiě"),
+        correctAnswer = "坐,地铁,从不,堵车",
+        audioToSpeak = "坐地铁从不堵车。"
+    ),
+    Exercise(
+        id = "u22_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐公交车去学校",
+        targetPinyin = "Wǒ zuò gōngjiāochē qù xuéxiào",
+        targetTranslation = "Saya naik bus kota pergi ke sekolah.",
+        sentenceWithBlank = "____ 坐 公交车 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "学校:xuéxiào", "公交车:gōngjiāochē", "去:qù"),
+        correctAnswer = "我,学校",
+        audioToSpeak = "我坐公交车去学校。"
+    ),
+    Exercise(
+        id = "u22_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐地铁从不堵车",
+        targetPinyin = "Zuò dìtiě cóngbù dǔchē",
+        targetTranslation = "Naik MRT tidak pernah macet.",
+        sentenceWithBlank = "____ 地铁 从不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐:Zuò", "堵车:dǔchē", "从不:cóngbù", "地铁:dìtiě"),
+        correctAnswer = "坐,堵车",
+        audioToSpeak = "坐地铁从不堵车。"
+    ),
+    Exercise(
         id = "u22_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

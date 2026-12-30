@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u42_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "任务已经提前完成了",
+        targetPinyin = "Rènwu yǐjīng tíqián wánchéng le",
+        targetTranslation = "Tugas sudah diselesaikan lebih awal.",
+        dialogueSpeakerText = "我们一起努力加油吧",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ nǔlì jiāyóu ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "完成:wánchéng", "已经:yǐjīng", "提前:tíqián", "任务:Rènwu"),
+        correctAnswer = "任务,已经,提前,完成,了",
+        audioToSpeak = "任务已经提前完成了。"
+    ),
+    Exercise(
+        id = "u42_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起努力加油吧",
+        targetPinyin = "Wǒmen yìqǐ nǔlì jiāyóu ba",
+        targetTranslation = "Mari kita sama-sama berusaha keras semangat!",
+        dialogueSpeakerText = "任务已经提前完成了",
+        dialogueSpeakerPinyin = "Rènwu yǐjīng tíqián wánchéng le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("努力:nǔlì", "一起:yìqǐ", "加油:jiāyóu", "吧:ba", "我们:Wǒmen"),
+        correctAnswer = "我们,一起,努力,加油,吧",
+        audioToSpeak = "我们一起努力加油吧。"
+    ),
+    Exercise(
+        id = "u42_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "任务已经提前完成了",
+        targetPinyin = "Rènwu yǐjīng tíqián wánchéng le",
+        targetTranslation = "Tugas sudah diselesaikan lebih awal.",
+        sentenceWithBlank = "____ 已经 提前 完成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("任务:Rènwu", "了:le", "完成:wánchéng", "已经:yǐjīng"),
+        correctAnswer = "任务,了",
+        audioToSpeak = "任务已经提前完成了。"
+    ),
+    Exercise(
+        id = "u42_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起努力加油吧",
+        targetPinyin = "Wǒmen yìqǐ nǔlì jiāyóu ba",
+        targetTranslation = "Mari kita sama-sama berusaha keras semangat!",
+        sentenceWithBlank = "____ 一起 努力 加油 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧:ba", "努力:nǔlì", "一起:yìqǐ"),
+        correctAnswer = "我们,吧",
+        audioToSpeak = "我们一起努力加油吧。"
+    ),
+    Exercise(
         id = "u42_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

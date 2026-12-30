@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u127_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很主动帮忙。",
+        targetPinyin = "Tā hěn zhǔdòng bāngmáng.",
+        targetTranslation = "Dia sangat proaktif membantu.",
+        dialogueSpeakerText = "学校提倡绿色出行。",
+        dialogueSpeakerPinyin = "Xuéxiào tíchàng lǜsè chūxíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "帮忙。:bāngmáng.", "主动:zhǔdòng", "她:Tā"),
+        correctAnswer = "她,很,主动,帮忙。",
+        audioToSpeak = "她很主动帮忙。"
+    ),
+    Exercise(
+        id = "u127_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校提倡绿色出行。",
+        targetPinyin = "Xuéxiào tíchàng lǜsè chūxíng.",
+        targetTranslation = "Sekolah menganjurkan perjalanan ramah lingkungan.",
+        dialogueSpeakerText = "她很主动帮忙。",
+        dialogueSpeakerPinyin = "Tā hěn zhǔdòng bāngmáng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提倡:tíchàng", "出行。:chūxíng.", "学校:Xuéxiào", "绿色:lǜsè"),
+        correctAnswer = "学校,提倡,绿色,出行。",
+        audioToSpeak = "学校提倡绿色出行。"
+    ),
+    Exercise(
+        id = "u127_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很主动帮忙。",
+        targetPinyin = "Tā hěn zhǔdòng bāngmáng.",
+        targetTranslation = "Dia sangat proaktif membantu.",
+        sentenceWithBlank = "____ 很 主动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "帮忙。:bāngmáng.", "很:hěn", "主动:zhǔdòng"),
+        correctAnswer = "她,帮忙。",
+        audioToSpeak = "她很主动帮忙。"
+    ),
+    Exercise(
+        id = "u127_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校提倡绿色出行。",
+        targetPinyin = "Xuéxiào tíchàng lǜsè chūxíng.",
+        targetTranslation = "Sekolah menganjurkan perjalanan ramah lingkungan.",
+        sentenceWithBlank = "____ 提倡 绿色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "出行。:chūxíng.", "提倡:tíchàng", "绿色:lǜsè"),
+        correctAnswer = "学校,出行。",
+        audioToSpeak = "学校提倡绿色出行。"
+    ),
+    Exercise(
         id = "u127_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

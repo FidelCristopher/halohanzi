@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab267Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u267_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "与其在家焦虑不如立刻行动起来",
+        targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
+        targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+        dialogueSpeakerText = "周末要么去爬山要么去图书馆看书",
+        dialogueSpeakerPinyin = "Zhōumò yàome qù páshān yàome qù túshūguǎn kànshū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在家:zàijiā", "行动:xíngdòng", "立刻:lìkè", "起来:qǐlái", "与其:Yǔqí", "不如:bùrú", "焦虑:jiāolǜ"),
+        correctAnswer = "与其,在家,焦虑,不如,立刻,行动,起来",
+        audioToSpeak = "与其在家焦虑不如立刻行动起来。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末要么去爬山要么去图书馆看书",
+        targetPinyin = "Zhōumò yàome qù páshān yàome qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
+        dialogueSpeakerText = "与其在家焦虑不如立刻行动起来",
+        dialogueSpeakerPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要么:yàome", "周末:Zhōumò", "爬山:páshān", "看书:kànshū", "图书馆:túshūguǎn", "去:qù", "要么:yàome", "去:qù"),
+        correctAnswer = "周末,要么,去,爬山,要么,去,图书馆,看书",
+        audioToSpeak = "周末要么去爬山要么去图书馆看书。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "与其在家焦虑不如立刻行动起来",
+        targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
+        targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
+        sentenceWithBlank = "____ 在家 焦虑 不如 立刻 行动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("与其:Yǔqí", "起来:qǐlái", "在家:zàijiā", "行动:xíngdòng"),
+        correctAnswer = "与其,起来",
+        audioToSpeak = "与其在家焦虑不如立刻行动起来。"
+    ),
+    Exercise(
+        id = "u267_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末要么去爬山要么去图书馆看书",
+        targetPinyin = "Zhōumò yàome qù páshān yàome qù túshūguǎn kànshū",
+        targetTranslation = "Akhir pekan entah mendaki gunung atau membaca buku di perpustakaan.",
+        sentenceWithBlank = "____ 要么 去 爬山 要么 去 图书馆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "看书:kànshū", "要么:yàome", "爬山:páshān"),
+        correctAnswer = "周末,看书",
+        audioToSpeak = "周末要么去爬山要么去图书馆看书。"
+    ),
+    Exercise(
         id = "u267_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

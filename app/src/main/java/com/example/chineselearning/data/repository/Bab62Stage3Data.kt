@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab62Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u62_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我通过考试了！",
+        targetPinyin = "Wǒ tōngguò kǎoshì le!",
+        targetTranslation = "Saya lulus ujian!",
+        dialogueSpeakerText = "他的分数很高。",
+        dialogueSpeakerPinyin = "Tā de fēnshù hěn gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "通过:tōngguò", "了！:le!", "考试:kǎoshì"),
+        correctAnswer = "我,通过,考试,了！",
+        audioToSpeak = "我通过考试了！"
+    ),
+    Exercise(
+        id = "u62_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的分数很高。",
+        targetPinyin = "Tā de fēnshù hěn gāo.",
+        targetTranslation = "Nilainya sangat tinggi.",
+        dialogueSpeakerText = "我通过考试了！",
+        dialogueSpeakerPinyin = "Wǒ tōngguò kǎoshì le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("高。:gāo.", "很:hěn", "的:de", "他:Tā", "分数:fēnshù"),
+        correctAnswer = "他,的,分数,很,高。",
+        audioToSpeak = "他的分数很高。"
+    ),
+    Exercise(
+        id = "u62_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我通过考试了！",
+        targetPinyin = "Wǒ tōngguò kǎoshì le!",
+        targetTranslation = "Saya lulus ujian!",
+        sentenceWithBlank = "____ 通过 考试 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了！:le!", "通过:tōngguò", "考试:kǎoshì"),
+        correctAnswer = "我,了！",
+        audioToSpeak = "我通过考试了！"
+    ),
+    Exercise(
+        id = "u62_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的分数很高。",
+        targetPinyin = "Tā de fēnshù hěn gāo.",
+        targetTranslation = "Nilainya sangat tinggi.",
+        sentenceWithBlank = "____ 的 分数 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "高。:gāo.", "很:hěn", "的:de"),
+        correctAnswer = "他,高。",
+        audioToSpeak = "他的分数很高。"
+    ),
+    Exercise(
         id = "u62_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

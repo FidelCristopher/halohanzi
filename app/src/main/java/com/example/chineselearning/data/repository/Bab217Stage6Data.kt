@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u217_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "米已经淘好放进电饭锅里开始煮了",
+        targetPinyin = "Mǐ yǐjīng táohǎo fàngjìn diànfànguō lǐ kāishǐ zhǔ le",
+        targetTranslation = "Beras sudah dicuci dan dimasukkan ke rice cooker untuk dimasak.",
+        dialogueSpeakerText = "公园树荫下两位老人正在下象棋",
+        dialogueSpeakerPinyin = "Gōngyuán shùyīn xià liǎng wèi lǎorén zhèngzài xià xiàngqí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("米:Mǐ", "已经:yǐjīng", "开始:kāishǐ", "煮:zhǔ", "淘好:táohǎo", "了:le", "里:lǐ", "放进:fàngjìn", "电饭锅:diànfànguō"),
+        correctAnswer = "米,已经,淘好,放进,电饭锅,里,开始,煮,了",
+        audioToSpeak = "米已经淘好放进电饭锅里开始煮了"
+    ),
+    Exercise(
+        id = "u217_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园树荫下两位老人正在下象棋",
+        targetPinyin = "Gōngyuán shùyīn xià liǎng wèi lǎorén zhèngzài xià xiàngqí",
+        targetTranslation = "Di bawah pohon taman dua orang tua sedang bermain catur Tiongkok.",
+        dialogueSpeakerText = "米已经淘好放进电饭锅里开始煮了",
+        dialogueSpeakerPinyin = "Mǐ yǐjīng táohǎo fàngjìn diànfànguō lǐ kāishǐ zhǔ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("树荫:shùyīn", "象棋:xiàngqí", "老人:lǎorén", "位:wèi", "下:xià", "公园:Gōngyuán", "正在:zhèngzài", "两:liǎng", "下:xià"),
+        correctAnswer = "公园,树荫,下,两,位,老人,正在,下,象棋",
+        audioToSpeak = "公园树荫下两位老人正在下象棋"
+    ),
+    Exercise(
+        id = "u217_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "米已经淘好放进电饭锅里开始煮了",
+        targetPinyin = "Mǐ yǐjīng táohǎo fàngjìn diànfànguō lǐ kāishǐ zhǔ le",
+        targetTranslation = "Beras sudah dicuci dan dimasukkan ke rice cooker untuk dimasak.",
+        sentenceWithBlank = "____ 已经 淘好 放进 电饭锅 里 开始 煮 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("米:Mǐ", "了:le", "已经:yǐjīng", "开始:kāishǐ"),
+        correctAnswer = "米,了",
+        audioToSpeak = "米已经淘好放进电饭锅里开始煮了"
+    ),
+    Exercise(
+        id = "u217_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园树荫下两位老人正在下象棋",
+        targetPinyin = "Gōngyuán shùyīn xià liǎng wèi lǎorén zhèngzài xià xiàngqí",
+        targetTranslation = "Di bawah pohon taman dua orang tua sedang bermain catur Tiongkok.",
+        sentenceWithBlank = "____ 树荫 下 两 位 老人 正在 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "象棋:xiàngqí", "树荫:shùyīn", "老人:lǎorén"),
+        correctAnswer = "公园,象棋",
+        audioToSpeak = "公园树荫下两位老人正在下象棋"
+    ),
+    Exercise(
         id = "u217_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

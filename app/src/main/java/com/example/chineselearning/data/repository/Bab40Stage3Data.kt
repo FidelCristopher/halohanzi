@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u40_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这篇课文很有趣",
+        targetPinyin = "Zhè piān kèwén hěn yǒuqù",
+        targetTranslation = "Teks bacaan ini sangat menarik.",
+        dialogueSpeakerText = "新学期马上开始了",
+        dialogueSpeakerPinyin = "Xīn xuéqī mǎshàng kāishǐ le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("篇:piān", "有趣:yǒuqù", "很:hěn", "课文:kèwén", "这:Zhè"),
+        correctAnswer = "这,篇,课文,很,有趣",
+        audioToSpeak = "这篇课文很有趣。"
+    ),
+    Exercise(
+        id = "u40_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新学期马上开始了",
+        targetPinyin = "Xīn xuéqī mǎshàng kāishǐ le",
+        targetTranslation = "Semester baru segera dimulai.",
+        dialogueSpeakerText = "这篇课文很有趣",
+        dialogueSpeakerPinyin = "Zhè piān kèwén hěn yǒuqù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开始:kāishǐ", "马上:mǎshàng", "学期:xuéqī", "新:Xīn", "了:le"),
+        correctAnswer = "新,学期,马上,开始,了",
+        audioToSpeak = "新学期马上开始了。"
+    ),
+    Exercise(
+        id = "u40_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这篇课文很有趣",
+        targetPinyin = "Zhè piān kèwén hěn yǒuqù",
+        targetTranslation = "Teks bacaan ini sangat menarik.",
+        sentenceWithBlank = "____ 篇 课文 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "有趣:yǒuqù", "篇:piān", "很:hěn"),
+        correctAnswer = "这,有趣",
+        audioToSpeak = "这篇课文很有趣。"
+    ),
+    Exercise(
+        id = "u40_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新学期马上开始了",
+        targetPinyin = "Xīn xuéqī mǎshàng kāishǐ le",
+        targetTranslation = "Semester baru segera dimulai.",
+        sentenceWithBlank = "____ 学期 马上 开始 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "了:le", "开始:kāishǐ", "马上:mǎshàng"),
+        correctAnswer = "新,了",
+        audioToSpeak = "新学期马上开始了。"
+    ),
+    Exercise(
         id = "u40_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab199Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u199_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大学期间要做好职业规划",
+        targetPinyin = "Dàxué qījiān yào zuòhǎo zhíyè guīhuà",
+        targetTranslation = "Selama kuliah harus membuat perencanaan karier yang baik.",
+        dialogueSpeakerText = "我们把任务划分成了三个阶段",
+        dialogueSpeakerPinyin = "Wǒmen bǎ rènwu huàfēn chéng le sān gè jiēduàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大学:Dàxué", "要:yào", "职业:zhíyè", "做好:zuòhǎo", "规划:guīhuà", "期间:qījiān"),
+        correctAnswer = "大学,期间,要,做好,职业,规划",
+        audioToSpeak = "大学期间要做好职业规划"
+    ),
+    Exercise(
+        id = "u199_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们把任务划分成了三个阶段",
+        targetPinyin = "Wǒmen bǎ rènwu huàfēn chéng le sān gè jiēduàn",
+        targetTranslation = "Kami membagi tugas menjadi tiga tahap.",
+        dialogueSpeakerText = "大学期间要做好职业规划",
+        dialogueSpeakerPinyin = "Dàxué qījiān yào zuòhǎo zhíyè guīhuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("划分:huàfēn", "阶段:jiēduàn", "把:bǎ", "三:sān", "个:gè", "成:chéng", "我们:Wǒmen", "了:le", "任务:rènwu"),
+        correctAnswer = "我们,把,任务,划分,成,了,三,个,阶段",
+        audioToSpeak = "我们把任务划分成了三个阶段"
+    ),
+    Exercise(
+        id = "u199_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大学期间要做好职业规划",
+        targetPinyin = "Dàxué qījiān yào zuòhǎo zhíyè guīhuà",
+        targetTranslation = "Selama kuliah harus membuat perencanaan karier yang baik.",
+        sentenceWithBlank = "____ 期间 要 做好 职业 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大学:Dàxué", "规划:guīhuà", "要:yào", "职业:zhíyè"),
+        correctAnswer = "大学,规划",
+        audioToSpeak = "大学期间要做好职业规划"
+    ),
+    Exercise(
+        id = "u199_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们把任务划分成了三个阶段",
+        targetPinyin = "Wǒmen bǎ rènwu huàfēn chéng le sān gè jiēduàn",
+        targetTranslation = "Kami membagi tugas menjadi tiga tahap.",
+        sentenceWithBlank = "____ 把 任务 划分 成 了 三 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "阶段:jiēduàn", "划分:huàfēn", "把:bǎ"),
+        correctAnswer = "我们,阶段",
+        audioToSpeak = "我们把任务划分成了三个阶段"
+    ),
+    Exercise(
         id = "u199_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

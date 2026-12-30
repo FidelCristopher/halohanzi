@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u261_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "说实话这道菜的味道真的非常不错",
+        targetPinyin = "Shuō shíhuà zhèdào càide wèidào zhēnde fēicháng búcuò",
+        targetTranslation = "Jujur saja, rasa masakan ini benar-benar sangat enak.",
+        dialogueSpeakerText = "经过仔细调查事情的真相终于大白",
+        dialogueSpeakerPinyin = "Jīngguò zǐxì diàochá shìqing de zhēnxiàng zhōngyú dàbái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("说:Shuō", "这道:zhèdào", "非常:fēicháng", "真的:zhēnde", "味道:wèidào", "实话:shíhuà", "不错:búcuò", "菜的:càide"),
+        correctAnswer = "说,实话,这道,菜的,味道,真的,非常,不错",
+        audioToSpeak = "说实话这道菜的味道真的非常不错。"
+    ),
+    Exercise(
+        id = "u261_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过仔细调查事情的真相终于大白",
+        targetPinyin = "Jīngguò zǐxì diàochá shìqing de zhēnxiàng zhōngyú dàbái",
+        targetTranslation = "Setelah penyelidikan cermat, fakta sebenarnya akhirnya terungkap.",
+        dialogueSpeakerText = "说实话这道菜的味道真的非常不错",
+        dialogueSpeakerPinyin = "Shuō shíhuà zhèdào càide wèidào zhēnde fēicháng búcuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大白:dàbái", "仔细:zǐxì", "终于:zhōngyú", "经过:Jīngguò", "事情:shìqing", "调查:diàochá", "的:de", "真相:zhēnxiàng"),
+        correctAnswer = "经过,仔细,调查,事情,的,真相,终于,大白",
+        audioToSpeak = "经过仔细调查事情的真相终于大白。"
+    ),
+    Exercise(
+        id = "u261_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "说实话这道菜的味道真的非常不错",
+        targetPinyin = "Shuō shíhuà zhèdào càide wèidào zhēnde fēicháng búcuò",
+        targetTranslation = "Jujur saja, rasa masakan ini benar-benar sangat enak.",
+        sentenceWithBlank = "____ 实话 这道 菜的 味道 真的 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("说:Shuō", "不错:búcuò", "这道:zhèdào", "非常:fēicháng"),
+        correctAnswer = "说,不错",
+        audioToSpeak = "说实话这道菜的味道真的非常不错。"
+    ),
+    Exercise(
+        id = "u261_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过仔细调查事情的真相终于大白",
+        targetPinyin = "Jīngguò zǐxì diàochá shìqing de zhēnxiàng zhōngyú dàbái",
+        targetTranslation = "Setelah penyelidikan cermat, fakta sebenarnya akhirnya terungkap.",
+        sentenceWithBlank = "____ 仔细 调查 事情 的 真相 终于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "大白:dàbái", "仔细:zǐxì", "终于:zhōngyú"),
+        correctAnswer = "经过,大白",
+        audioToSpeak = "经过仔细调查事情的真相终于大白。"
+    ),
+    Exercise(
         id = "u261_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

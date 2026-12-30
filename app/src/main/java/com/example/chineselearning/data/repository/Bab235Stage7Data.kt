@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u235_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的积累日后一定会派上用场",
+        targetPinyin = "Jīntiān de jīlěi rìhòu yídìng huì pàishàngyòngchǎng",
+        targetTranslation = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna.",
+        dialogueSpeakerText = "这座博物馆建于一九九零年",
+        dialogueSpeakerPinyin = "Zhè zuò bówùguǎn jiàn yú yījiǔjiǔlíng nián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "的:de", "日后:rìhòu", "一定:yídìng", "派上用场:pàishàngyòngchǎng", "会:huì", "积累:jīlěi"),
+        correctAnswer = "今天,的,积累,日后,一定,会,派上用场",
+        audioToSpeak = "今天的积累日后一定会派上用场。"
+    ),
+    Exercise(
+        id = "u235_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座博物馆建于一九九零年",
+        targetPinyin = "Zhè zuò bówùguǎn jiàn yú yījiǔjiǔlíng nián",
+        targetTranslation = "Museum ini dibangun pada tahun seribu sembilan ratus sembilan puluh.",
+        dialogueSpeakerText = "今天的积累日后一定会派上用场",
+        dialogueSpeakerPinyin = "Jīntiān de jīlěi rìhòu yídìng huì pàishàngyòngchǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("于:yú", "建:jiàn", "座:zuò", "博物馆:bówùguǎn", "这:Zhè", "年:nián", "一九九零:yījiǔjiǔlíng"),
+        correctAnswer = "这,座,博物馆,建,于,一九九零,年",
+        audioToSpeak = "这座博物馆建于一九九零年。"
+    ),
+    Exercise(
+        id = "u235_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的积累日后一定会派上用场",
+        targetPinyin = "Jīntiān de jīlěi rìhòu yídìng huì pàishàngyòngchǎng",
+        targetTranslation = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna.",
+        sentenceWithBlank = "____ 的 积累 日后 一定 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "派上用场:pàishàngyòngchǎng", "的:de", "日后:rìhòu"),
+        correctAnswer = "今天,派上用场",
+        audioToSpeak = "今天的积累日后一定会派上用场。"
+    ),
+    Exercise(
+        id = "u235_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座博物馆建于一九九零年",
+        targetPinyin = "Zhè zuò bówùguǎn jiàn yú yījiǔjiǔlíng nián",
+        targetTranslation = "Museum ini dibangun pada tahun seribu sembilan ratus sembilan puluh.",
+        sentenceWithBlank = "____ 座 博物馆 建 于 一九九零 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "年:nián", "于:yú", "建:jiàn"),
+        correctAnswer = "这,年",
+        audioToSpeak = "这座博物馆建于一九九零年。"
+    ),
+    Exercise(
         id = "u235_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

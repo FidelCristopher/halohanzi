@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u88_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢吃中餐。",
+        targetPinyin = "Wǒ hěn xǐhuan chī zhōngcān.",
+        targetTranslation = "Saya sangat suka makan masakan Tionghoa.",
+        dialogueSpeakerText = "这里的小吃很好吃。",
+        dialogueSpeakerPinyin = "Zhèlǐ de xiǎochī hěn hǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中餐。:zhōngcān.", "喜欢:xǐhuan", "很:hěn", "我:Wǒ", "吃:chī"),
+        correctAnswer = "我,很,喜欢,吃,中餐。",
+        audioToSpeak = "我很喜欢吃中餐。"
+    ),
+    Exercise(
+        id = "u88_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的小吃很好吃。",
+        targetPinyin = "Zhèlǐ de xiǎochī hěn hǎochī.",
+        targetTranslation = "Jajanan di sini sangat enak.",
+        dialogueSpeakerText = "我很喜欢吃中餐。",
+        dialogueSpeakerPinyin = "Wǒ hěn xǐhuan chī zhōngcān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "小吃:xiǎochī", "很:hěn", "这里:Zhèlǐ", "好吃。:hǎochī."),
+        correctAnswer = "这里,的,小吃,很,好吃。",
+        audioToSpeak = "这里的小吃很好吃。"
+    ),
+    Exercise(
+        id = "u88_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢吃中餐。",
+        targetPinyin = "Wǒ hěn xǐhuan chī zhōngcān.",
+        targetTranslation = "Saya sangat suka makan masakan Tionghoa.",
+        sentenceWithBlank = "____ 很 喜欢 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "中餐。:zhōngcān.", "喜欢:xǐhuan", "很:hěn"),
+        correctAnswer = "我,中餐。",
+        audioToSpeak = "我很喜欢吃中餐。"
+    ),
+    Exercise(
+        id = "u88_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的小吃很好吃。",
+        targetPinyin = "Zhèlǐ de xiǎochī hěn hǎochī.",
+        targetTranslation = "Jajanan di sini sangat enak.",
+        sentenceWithBlank = "____ 的 小吃 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "好吃。:hǎochī.", "的:de", "小吃:xiǎochī"),
+        correctAnswer = "这里,好吃。",
+        audioToSpeak = "这里的小吃很好吃。"
+    ),
+    Exercise(
         id = "u88_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

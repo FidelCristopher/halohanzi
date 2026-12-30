@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab176Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u176_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年初我来中国。",
+        targetPinyin = "Jīnnián chū wǒ lái Zhōngguó.",
+        targetTranslation = "Awal tahun ini saya datang ke Tiongkok.",
+        dialogueSpeakerText = "初期工作很忙。",
+        dialogueSpeakerPinyin = "Chūqī gōngzuò hěn máng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("初:chū", "中国。:Zhōngguó.", "今年:Jīnnián", "来:lái", "我:wǒ"),
+        correctAnswer = "今年,初,我,来,中国。",
+        audioToSpeak = "今年初我来中国。"
+    ),
+    Exercise(
+        id = "u176_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "初期工作很忙。",
+        targetPinyin = "Chūqī gōngzuò hěn máng.",
+        targetTranslation = "Pada periode awal, pekerjaan sangat sibuk.",
+        dialogueSpeakerText = "今年初我来中国。",
+        dialogueSpeakerPinyin = "Jīnnián chū wǒ lái Zhōngguó.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("忙。:máng.", "很:hěn", "初期:Chūqī", "工作:gōngzuò"),
+        correctAnswer = "初期,工作,很,忙。",
+        audioToSpeak = "初期工作很忙。"
+    ),
+    Exercise(
+        id = "u176_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年初我来中国。",
+        targetPinyin = "Jīnnián chū wǒ lái Zhōngguó.",
+        targetTranslation = "Awal tahun ini saya datang ke Tiongkok.",
+        sentenceWithBlank = "____ 初 我 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "中国。:Zhōngguó.", "初:chū", "来:lái"),
+        correctAnswer = "今年,中国。",
+        audioToSpeak = "今年初我来中国。"
+    ),
+    Exercise(
+        id = "u176_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "初期工作很忙。",
+        targetPinyin = "Chūqī gōngzuò hěn máng.",
+        targetTranslation = "Pada periode awal, pekerjaan sangat sibuk.",
+        sentenceWithBlank = "____ 工作 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("初期:Chūqī", "忙。:máng.", "很:hěn", "工作:gōngzuò"),
+        correctAnswer = "初期,忙。",
+        audioToSpeak = "初期工作很忙。"
+    ),
+    Exercise(
         id = "u176_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

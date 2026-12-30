@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u117_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个方法很适用。",
+        targetPinyin = "Zhège fāngfǎ hěn shìyòng.",
+        targetTranslation = "Cara ini sangat cocok.",
+        dialogueSpeakerText = "中国文化里有龙。",
+        dialogueSpeakerPinyin = "Zhōngguó wénhuà lǐ yǒu lóng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "方法:fāngfǎ", "很:hěn", "适用。:shìyòng."),
+        correctAnswer = "这个,方法,很,适用。",
+        audioToSpeak = "这个方法很适用。"
+    ),
+    Exercise(
+        id = "u117_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国文化里有龙。",
+        targetPinyin = "Zhōngguó wénhuà lǐ yǒu lóng.",
+        targetTranslation = "Dalam budaya Tiongkok ada naga.",
+        dialogueSpeakerText = "这个方法很适用。",
+        dialogueSpeakerPinyin = "Zhège fāngfǎ hěn shìyòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "中国:Zhōngguó", "有:yǒu", "文化:wénhuà", "龙。:lóng."),
+        correctAnswer = "中国,文化,里,有,龙。",
+        audioToSpeak = "中国文化里有龙。"
+    ),
+    Exercise(
+        id = "u117_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个方法很适用。",
+        targetPinyin = "Zhège fāngfǎ hěn shìyòng.",
+        targetTranslation = "Cara ini sangat cocok.",
+        sentenceWithBlank = "____ 方法 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "适用。:shìyòng.", "方法:fāngfǎ", "很:hěn"),
+        correctAnswer = "这个,适用。",
+        audioToSpeak = "这个方法很适用。"
+    ),
+    Exercise(
+        id = "u117_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国文化里有龙。",
+        targetPinyin = "Zhōngguó wénhuà lǐ yǒu lóng.",
+        targetTranslation = "Dalam budaya Tiongkok ada naga.",
+        sentenceWithBlank = "____ 文化 里 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "龙。:lóng.", "里:lǐ", "有:yǒu"),
+        correctAnswer = "中国,龙。",
+        audioToSpeak = "中国文化里有龙。"
+    ),
+    Exercise(
         id = "u117_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

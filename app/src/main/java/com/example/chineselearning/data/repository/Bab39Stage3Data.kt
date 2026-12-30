@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u39_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "热烈欢迎大家到来",
+        targetPinyin = "Rèliè huānyíng dàjiā dàolái",
+        targetTranslation = "Selamat datang hangat atas kehadiran semua.",
+        dialogueSpeakerText = "这份生日礼物真贴心",
+        dialogueSpeakerPinyin = "Zhèfèn shēngrì lǐwù zhēn tiēxīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("到来:dàolái", "欢迎:huānyíng", "大家:dàjiā", "热烈:Rèliè"),
+        correctAnswer = "热烈,欢迎,大家,到来",
+        audioToSpeak = "热烈欢迎大家到来。"
+    ),
+    Exercise(
+        id = "u39_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这份生日礼物真贴心",
+        targetPinyin = "Zhèfèn shēngrì lǐwù zhēn tiēxīn",
+        targetTranslation = "Hadiah ulang tahun ini sungguh penuh perhatian.",
+        dialogueSpeakerText = "热烈欢迎大家到来",
+        dialogueSpeakerPinyin = "Rèliè huānyíng dàjiā dàolái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这份:Zhèfèn", "真:zhēn", "贴心:tiēxīn", "生日:shēngrì", "礼物:lǐwù"),
+        correctAnswer = "这份,生日,礼物,真,贴心",
+        audioToSpeak = "这份生日礼物真贴心。"
+    ),
+    Exercise(
+        id = "u39_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "热烈欢迎大家到来",
+        targetPinyin = "Rèliè huānyíng dàjiā dàolái",
+        targetTranslation = "Selamat datang hangat atas kehadiran semua.",
+        sentenceWithBlank = "____ 欢迎 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("热烈:Rèliè", "到来:dàolái", "欢迎:huānyíng", "大家:dàjiā"),
+        correctAnswer = "热烈,到来",
+        audioToSpeak = "热烈欢迎大家到来。"
+    ),
+    Exercise(
+        id = "u39_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这份生日礼物真贴心",
+        targetPinyin = "Zhèfèn shēngrì lǐwù zhēn tiēxīn",
+        targetTranslation = "Hadiah ulang tahun ini sungguh penuh perhatian.",
+        sentenceWithBlank = "____ 生日 礼物 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这份:Zhèfèn", "贴心:tiēxīn", "真:zhēn", "生日:shēngrì"),
+        correctAnswer = "这份,贴心",
+        audioToSpeak = "这份生日礼物真贴心。"
+    ),
+    Exercise(
         id = "u39_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

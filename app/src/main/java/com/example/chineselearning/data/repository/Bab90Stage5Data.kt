@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u90_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种颜色很适合你。",
+        targetPinyin = "Zhèzhǒng yánsè hěn shìhé nǐ.",
+        targetTranslation = "Warna ini sangat cocok untukmu.",
+        dialogueSpeakerText = "他已经适应新生活。",
+        dialogueSpeakerPinyin = "Tā yǐjīng shìyìng xīn shēnghuó.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你。:nǐ.", "这种:Zhèzhǒng", "很:hěn", "颜色:yánsè", "适合:shìhé"),
+        correctAnswer = "这种,颜色,很,适合,你。",
+        audioToSpeak = "这种颜色很适合你。"
+    ),
+    Exercise(
+        id = "u90_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他已经适应新生活。",
+        targetPinyin = "Tā yǐjīng shìyìng xīn shēnghuó.",
+        targetTranslation = "Dia sudah beradaptasi dengan kehidupan baru.",
+        dialogueSpeakerText = "这种颜色很适合你。",
+        dialogueSpeakerPinyin = "Zhèzhǒng yánsè hěn shìhé nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("已经:yǐjīng", "生活。:shēnghuó.", "新:xīn", "适应:shìyìng", "他:Tā"),
+        correctAnswer = "他,已经,适应,新,生活。",
+        audioToSpeak = "他已经适应新生活。"
+    ),
+    Exercise(
+        id = "u90_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种颜色很适合你。",
+        targetPinyin = "Zhèzhǒng yánsè hěn shìhé nǐ.",
+        targetTranslation = "Warna ini sangat cocok untukmu.",
+        sentenceWithBlank = "____ 颜色 很 适合 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这种:Zhèzhǒng", "你。:nǐ.", "很:hěn", "颜色:yánsè"),
+        correctAnswer = "这种,你。",
+        audioToSpeak = "这种颜色很适合你。"
+    ),
+    Exercise(
+        id = "u90_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他已经适应新生活。",
+        targetPinyin = "Tā yǐjīng shìyìng xīn shēnghuó.",
+        targetTranslation = "Dia sudah beradaptasi dengan kehidupan baru.",
+        sentenceWithBlank = "____ 已经 适应 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "生活。:shēnghuó.", "已经:yǐjīng", "新:xīn"),
+        correctAnswer = "他,生活。",
+        audioToSpeak = "他已经适应新生活。"
+    ),
+    Exercise(
         id = "u90_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

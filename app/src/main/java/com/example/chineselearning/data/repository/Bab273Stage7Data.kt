@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u273_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "社会各界都应该共同保护未成年人成长",
+        targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
+        targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+        dialogueSpeakerText = "绿色植物可以吸收空气中的二氧化碳",
+        dialogueSpeakerPinyin = "Lǜsè zhíwù kěyǐ xīshōu kōngqì zhōngde èryǎnghuàtàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("应该:yīnggāi", "各界:gèjiè", "保护:bǎohù", "未成年人:wèichéngniánrén", "都:dōu", "共同:gòngtóng", "成长:chéngzhǎng", "社会:Shèhuì"),
+        correctAnswer = "社会,各界,都,应该,共同,保护,未成年人,成长",
+        audioToSpeak = "社会各界都应该共同保护未成年人成长。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "绿色植物可以吸收空气中的二氧化碳",
+        targetPinyin = "Lǜsè zhíwù kěyǐ xīshōu kōngqì zhōngde èryǎnghuàtàn",
+        targetTranslation = "Tanaman hijau dapat menyerap karbon dioksida di udara.",
+        dialogueSpeakerText = "社会各界都应该共同保护未成年人成长",
+        dialogueSpeakerPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "植物:zhíwù", "二氧化碳:èryǎnghuàtàn", "中的:zhōngde", "空气:kōngqì", "吸收:xīshōu", "绿色:Lǜsè"),
+        correctAnswer = "绿色,植物,可以,吸收,空气,中的,二氧化碳",
+        audioToSpeak = "绿色植物可以吸收空气中的二氧化碳。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "社会各界都应该共同保护未成年人成长",
+        targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
+        targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
+        sentenceWithBlank = "____ 各界 都 应该 共同 保护 未成年人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("社会:Shèhuì", "成长:chéngzhǎng", "应该:yīnggāi", "各界:gèjiè"),
+        correctAnswer = "社会,成长",
+        audioToSpeak = "社会各界都应该共同保护未成年人成长。"
+    ),
+    Exercise(
+        id = "u273_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "绿色植物可以吸收空气中的二氧化碳",
+        targetPinyin = "Lǜsè zhíwù kěyǐ xīshōu kōngqì zhōngde èryǎnghuàtàn",
+        targetTranslation = "Tanaman hijau dapat menyerap karbon dioksida di udara.",
+        sentenceWithBlank = "____ 植物 可以 吸收 空气 中的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("绿色:Lǜsè", "二氧化碳:èryǎnghuàtàn", "可以:kěyǐ", "植物:zhíwù"),
+        correctAnswer = "绿色,二氧化碳",
+        audioToSpeak = "绿色植物可以吸收空气中的二氧化碳。"
+    ),
+    Exercise(
         id = "u273_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u206_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "法官公正地审理了这起案件",
+        targetPinyin = "Fǎguān gōngzhèng de shěnlǐ le zhè qǐ ànjiàn",
+        targetTranslation = "Hakim mengadili kasus ini dengan adil.",
+        dialogueSpeakerText = "队长下达了立即出发的命令",
+        dialogueSpeakerPinyin = "Duìzhǎng xiàdá le lìjí chūfā de mìnglìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("审理:shěnlǐ", "法官:Fǎguān", "地:de", "起:qǐ", "案件:ànjiàn", "了:le", "这:zhè", "公正:gōngzhèng"),
+        correctAnswer = "法官,公正,地,审理,了,这,起,案件",
+        audioToSpeak = "法官公正地审理了这起案件"
+    ),
+    Exercise(
+        id = "u206_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "队长下达了立即出发的命令",
+        targetPinyin = "Duìzhǎng xiàdá le lìjí chūfā de mìnglìng",
+        targetTranslation = "Komandan memberi perintah untuk segera berangkat.",
+        dialogueSpeakerText = "法官公正地审理了这起案件",
+        dialogueSpeakerPinyin = "Fǎguān gōngzhèng de shěnlǐ le zhè qǐ ànjiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("队长:Duìzhǎng", "的:de", "了:le", "出发:chūfā", "命令:mìnglìng", "立即:lìjí", "下达:xiàdá"),
+        correctAnswer = "队长,下达,了,立即,出发,的,命令",
+        audioToSpeak = "队长下达了立即出发的命令"
+    ),
+    Exercise(
+        id = "u206_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "法官公正地审理了这起案件",
+        targetPinyin = "Fǎguān gōngzhèng de shěnlǐ le zhè qǐ ànjiàn",
+        targetTranslation = "Hakim mengadili kasus ini dengan adil.",
+        sentenceWithBlank = "____ 公正 地 审理 了 这 起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("法官:Fǎguān", "案件:ànjiàn", "审理:shěnlǐ", "地:de"),
+        correctAnswer = "法官,案件",
+        audioToSpeak = "法官公正地审理了这起案件"
+    ),
+    Exercise(
+        id = "u206_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "队长下达了立即出发的命令",
+        targetPinyin = "Duìzhǎng xiàdá le lìjí chūfā de mìnglìng",
+        targetTranslation = "Komandan memberi perintah untuk segera berangkat.",
+        sentenceWithBlank = "____ 下达 了 立即 出发 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("队长:Duìzhǎng", "命令:mìnglìng", "的:de", "了:le"),
+        correctAnswer = "队长,命令",
+        audioToSpeak = "队长下达了立即出发的命令"
+    ),
+    Exercise(
         id = "u206_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab157Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u157_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们团队很优秀。",
+        targetPinyin = "Wǒmen tuánduì hěn yōuxiù.",
+        targetTranslation = "Tim kami sangat unggul.",
+        dialogueSpeakerText = "我们一起合作吧。",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ hézuò ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "我们:Wǒmen", "团队:tuánduì", "优秀。:yōuxiù."),
+        correctAnswer = "我们,团队,很,优秀。",
+        audioToSpeak = "我们团队很优秀。"
+    ),
+    Exercise(
+        id = "u157_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起合作吧。",
+        targetPinyin = "Wǒmen yìqǐ hézuò ba.",
+        targetTranslation = "Mari kita bekerja sama.",
+        dialogueSpeakerText = "我们团队很优秀。",
+        dialogueSpeakerPinyin = "Wǒmen tuánduì hěn yōuxiù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "合作:hézuò", "一起:yìqǐ", "吧。:ba."),
+        correctAnswer = "我们,一起,合作,吧。",
+        audioToSpeak = "我们一起合作吧。"
+    ),
+    Exercise(
+        id = "u157_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们团队很优秀。",
+        targetPinyin = "Wǒmen tuánduì hěn yōuxiù.",
+        targetTranslation = "Tim kami sangat unggul.",
+        sentenceWithBlank = "____ 团队 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "优秀。:yōuxiù.", "很:hěn", "团队:tuánduì"),
+        correctAnswer = "我们,优秀。",
+        audioToSpeak = "我们团队很优秀。"
+    ),
+    Exercise(
+        id = "u157_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起合作吧。",
+        targetPinyin = "Wǒmen yìqǐ hézuò ba.",
+        targetTranslation = "Mari kita bekerja sama.",
+        sentenceWithBlank = "____ 一起 合作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧。:ba.", "合作:hézuò", "一起:yìqǐ"),
+        correctAnswer = "我们,吧。",
+        audioToSpeak = "我们一起合作吧。"
+    ),
+    Exercise(
         id = "u157_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

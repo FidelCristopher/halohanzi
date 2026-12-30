@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u247_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "裁判的判罚非常公正赢得大家认可",
+        targetPinyin = "Cáipàn de pànfá fēicháng gōngzhèng yíngdé dàjiā rènkě",
+        targetTranslation = "Keputusan wasit sangat adil dan diakui semua orang.",
+        dialogueSpeakerText = "他是一个充满正义感的好青年",
+        dialogueSpeakerPinyin = "Tāshì yígè chōngmǎn zhèngyì gǎn de hǎo qīngnián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家:dàjiā", "赢得:yíngdé", "判罚:pànfá", "认可:rènkě", "非常:fēicháng", "公正:gōngzhèng", "的:de", "裁判:Cáipàn"),
+        correctAnswer = "裁判,的,判罚,非常,公正,赢得,大家,认可",
+        audioToSpeak = "裁判的判罚非常公正赢得大家认可。"
+    ),
+    Exercise(
+        id = "u247_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是一个充满正义感的好青年",
+        targetPinyin = "Tāshì yígè chōngmǎn zhèngyì gǎn de hǎo qīngnián",
+        targetTranslation = "Dia adalah pemuda baik yang penuh rasa keadilan.",
+        dialogueSpeakerText = "裁判的判罚非常公正赢得大家认可",
+        dialogueSpeakerPinyin = "Cáipàn de pànfá fēicháng gōngzhèng yíngdé dàjiā rènkě",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正义:zhèngyì", "一个:yígè", "好:hǎo", "的:de", "他是:Tāshì", "充满:chōngmǎn", "青年:qīngnián", "感:gǎn"),
+        correctAnswer = "他是,一个,充满,正义,感,的,好,青年",
+        audioToSpeak = "他是一个充满正义感的好青年。"
+    ),
+    Exercise(
+        id = "u247_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "裁判的判罚非常公正赢得大家认可",
+        targetPinyin = "Cáipàn de pànfá fēicháng gōngzhèng yíngdé dàjiā rènkě",
+        targetTranslation = "Keputusan wasit sangat adil dan diakui semua orang.",
+        sentenceWithBlank = "____ 的 判罚 非常 公正 赢得 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("裁判:Cáipàn", "认可:rènkě", "大家:dàjiā", "赢得:yíngdé"),
+        correctAnswer = "裁判,认可",
+        audioToSpeak = "裁判的判罚非常公正赢得大家认可。"
+    ),
+    Exercise(
+        id = "u247_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是一个充满正义感的好青年",
+        targetPinyin = "Tāshì yígè chōngmǎn zhèngyì gǎn de hǎo qīngnián",
+        targetTranslation = "Dia adalah pemuda baik yang penuh rasa keadilan.",
+        sentenceWithBlank = "____ 一个 充满 正义 感 的 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他是:Tāshì", "青年:qīngnián", "正义:zhèngyì", "一个:yígè"),
+        correctAnswer = "他是,青年",
+        audioToSpeak = "他是一个充满正义感的好青年。"
+    ),
+    Exercise(
         id = "u247_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

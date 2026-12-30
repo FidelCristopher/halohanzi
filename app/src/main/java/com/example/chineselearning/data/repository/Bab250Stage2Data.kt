@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u250_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每周一早上学校操场都会升起国旗",
+        targetPinyin = "Měizhōuyī zǎoshang xuéxiào cāochǎng dōuhuì shēngqǐ guóqí",
+        targetTranslation = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional.",
+        dialogueSpeakerText = "可爱的大熊猫是闻名世界的国宝",
+        dialogueSpeakerPinyin = "Kě'àide dàxióngmāo shì wénmíng shìjiè de guóbǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早上:zǎoshang", "升起:shēngqǐ", "学校:xuéxiào", "国旗:guóqí", "操场:cāochǎng", "每周一:Měizhōuyī", "都会:dōuhuì"),
+        correctAnswer = "每周一,早上,学校,操场,都会,升起,国旗",
+        audioToSpeak = "每周一早上学校操场都会升起国旗。"
+    ),
+    Exercise(
+        id = "u250_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "可爱的大熊猫是闻名世界的国宝",
+        targetPinyin = "Kě'àide dàxióngmāo shì wénmíng shìjiè de guóbǎo",
+        targetTranslation = "Panda raksasa yang lucu adalah harta nasional terkenal di dunia.",
+        dialogueSpeakerText = "每周一早上学校操场都会升起国旗",
+        dialogueSpeakerPinyin = "Měizhōuyī zǎoshang xuéxiào cāochǎng dōuhuì shēngqǐ guóqí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("世界:shìjiè", "可爱的:Kě'àide", "大熊猫:dàxióngmāo", "的:de", "国宝:guóbǎo", "是:shì", "闻名:wénmíng"),
+        correctAnswer = "可爱的,大熊猫,是,闻名,世界,的,国宝",
+        audioToSpeak = "可爱的大熊猫是闻名世界的国宝。"
+    ),
+    Exercise(
+        id = "u250_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每周一早上学校操场都会升起国旗",
+        targetPinyin = "Měizhōuyī zǎoshang xuéxiào cāochǎng dōuhuì shēngqǐ guóqí",
+        targetTranslation = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional.",
+        sentenceWithBlank = "____ 早上 学校 操场 都会 升起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每周一:Měizhōuyī", "国旗:guóqí", "早上:zǎoshang", "升起:shēngqǐ"),
+        correctAnswer = "每周一,国旗",
+        audioToSpeak = "每周一早上学校操场都会升起国旗。"
+    ),
+    Exercise(
+        id = "u250_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "可爱的大熊猫是闻名世界的国宝",
+        targetPinyin = "Kě'àide dàxióngmāo shì wénmíng shìjiè de guóbǎo",
+        targetTranslation = "Panda raksasa yang lucu adalah harta nasional terkenal di dunia.",
+        sentenceWithBlank = "____ 大熊猫 是 闻名 世界 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("可爱的:Kě'àide", "国宝:guóbǎo", "世界:shìjiè", "大熊猫:dàxióngmāo"),
+        correctAnswer = "可爱的,国宝",
+        audioToSpeak = "可爱的大熊猫是闻名世界的国宝。"
+    ),
+    Exercise(
         id = "u250_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

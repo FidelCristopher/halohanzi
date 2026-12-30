@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u114_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我非常信任你。",
+        targetPinyin = "Wǒ fēicháng xìnrèn nǐ.",
+        targetTranslation = "Aku sangat mempercayaimu.",
+        dialogueSpeakerText = "做人要讲信用。",
+        dialogueSpeakerPinyin = "Zuòrén yào jiǎng xìnyòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "我:Wǒ", "你。:nǐ.", "信任:xìnrèn"),
+        correctAnswer = "我,非常,信任,你。",
+        audioToSpeak = "我非常信任你。"
+    ),
+    Exercise(
+        id = "u114_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做人要讲信用。",
+        targetPinyin = "Zuòrén yào jiǎng xìnyòng.",
+        targetTranslation = "Menjadi orang harus menjaga kepercayaan.",
+        dialogueSpeakerText = "我非常信任你。",
+        dialogueSpeakerPinyin = "Wǒ fēicháng xìnrèn nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "信用。:xìnyòng.", "讲:jiǎng", "做人:Zuòrén"),
+        correctAnswer = "做人,要,讲,信用。",
+        audioToSpeak = "做人要讲信用。"
+    ),
+    Exercise(
+        id = "u114_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我非常信任你。",
+        targetPinyin = "Wǒ fēicháng xìnrèn nǐ.",
+        targetTranslation = "Aku sangat mempercayaimu.",
+        sentenceWithBlank = "____ 非常 信任 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "非常:fēicháng", "信任:xìnrèn"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我非常信任你。"
+    ),
+    Exercise(
+        id = "u114_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做人要讲信用。",
+        targetPinyin = "Zuòrén yào jiǎng xìnyòng.",
+        targetTranslation = "Menjadi orang harus menjaga kepercayaan.",
+        sentenceWithBlank = "____ 要 讲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做人:Zuòrén", "信用。:xìnyòng.", "要:yào", "讲:jiǎng"),
+        correctAnswer = "做人,信用。",
+        audioToSpeak = "做人要讲信用。"
+    ),
+    Exercise(
         id = "u114_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

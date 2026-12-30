@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u127_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的坐姿很好看。",
+        targetPinyin = "Nǐde zuòzī hěn hǎokàn.",
+        targetTranslation = "Postur dudukmu sangat bagus.",
+        dialogueSpeakerText = "他摇了摇头。",
+        dialogueSpeakerPinyin = "Tā yáo le yáotóu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好看。:hǎokàn.", "你的:Nǐde", "很:hěn", "坐姿:zuòzī"),
+        correctAnswer = "你的,坐姿,很,好看。",
+        audioToSpeak = "你的坐姿很好看。"
+    ),
+    Exercise(
+        id = "u127_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他摇了摇头。",
+        targetPinyin = "Tā yáo le yáotóu.",
+        targetTranslation = "Dia menggelengkan kepala.",
+        dialogueSpeakerText = "你的坐姿很好看。",
+        dialogueSpeakerPinyin = "Nǐde zuòzī hěn hǎokàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "他:Tā", "摇头。:yáotóu.", "摇:yáo"),
+        correctAnswer = "他,摇,了,摇头。",
+        audioToSpeak = "他摇了摇头。"
+    ),
+    Exercise(
+        id = "u127_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的坐姿很好看。",
+        targetPinyin = "Nǐde zuòzī hěn hǎokàn.",
+        targetTranslation = "Postur dudukmu sangat bagus.",
+        sentenceWithBlank = "____ 坐姿 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "好看。:hǎokàn.", "很:hěn", "坐姿:zuòzī"),
+        correctAnswer = "你的,好看。",
+        audioToSpeak = "你的坐姿很好看。"
+    ),
+    Exercise(
+        id = "u127_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他摇了摇头。",
+        targetPinyin = "Tā yáo le yáotóu.",
+        targetTranslation = "Dia menggelengkan kepala.",
+        sentenceWithBlank = "____ 摇 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "摇头。:yáotóu.", "了:le", "摇:yáo"),
+        correctAnswer = "他,摇头。",
+        audioToSpeak = "他摇了摇头。"
+    ),
+    Exercise(
         id = "u127_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

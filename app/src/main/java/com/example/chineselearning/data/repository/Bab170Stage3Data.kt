@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u170_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我上传了照片。",
+        targetPinyin = "Wǒ shàngchuán le zhàopiàn.",
+        targetTranslation = "Saya sudah mengunggah foto.",
+        dialogueSpeakerText = "消息传得很快。",
+        dialogueSpeakerPinyin = "Xiāoxi chuán de hěnkuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "照片。:zhàopiàn.", "上传:shàngchuán", "我:Wǒ"),
+        correctAnswer = "我,上传,了,照片。",
+        audioToSpeak = "我上传了照片。"
+    ),
+    Exercise(
+        id = "u170_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "消息传得很快。",
+        targetPinyin = "Xiāoxi chuán de hěnkuài.",
+        targetTranslation = "Kabar menyebar dengan sangat cepat.",
+        dialogueSpeakerText = "我上传了照片。",
+        dialogueSpeakerPinyin = "Wǒ shàngchuán le zhàopiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("消息:Xiāoxi", "传:chuán", "很快。:hěnkuài.", "得:de"),
+        correctAnswer = "消息,传,得,很快。",
+        audioToSpeak = "消息传得很快。"
+    ),
+    Exercise(
+        id = "u170_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我上传了照片。",
+        targetPinyin = "Wǒ shàngchuán le zhàopiàn.",
+        targetTranslation = "Saya sudah mengunggah foto.",
+        sentenceWithBlank = "____ 上传 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "照片。:zhàopiàn.", "了:le", "上传:shàngchuán"),
+        correctAnswer = "我,照片。",
+        audioToSpeak = "我上传了照片。"
+    ),
+    Exercise(
+        id = "u170_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "消息传得很快。",
+        targetPinyin = "Xiāoxi chuán de hěnkuài.",
+        targetTranslation = "Kabar menyebar dengan sangat cepat.",
+        sentenceWithBlank = "____ 传 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("消息:Xiāoxi", "很快。:hěnkuài.", "传:chuán", "得:de"),
+        correctAnswer = "消息,很快。",
+        audioToSpeak = "消息传得很快。"
+    ),
+    Exercise(
         id = "u170_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

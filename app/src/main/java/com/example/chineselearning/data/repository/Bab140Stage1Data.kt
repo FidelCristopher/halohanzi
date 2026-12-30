@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u140_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "昨天发生了地震。",
+        targetPinyin = "Zuótiān fāshēng le dìzhèn.",
+        targetTranslation = "Kemarin terjadi gempa bumi.",
+        dialogueSpeakerText = "雨后路很滑。",
+        dialogueSpeakerPinyin = "Yǔ hòu lù hěn huá.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "发生:fāshēng", "昨天:Zuótiān", "地震。:dìzhèn."),
+        correctAnswer = "昨天,发生,了,地震。",
+        audioToSpeak = "昨天发生了地震。"
+    ),
+    Exercise(
+        id = "u140_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨后路很滑。",
+        targetPinyin = "Yǔ hòu lù hěn huá.",
+        targetTranslation = "Setelah hujan jalan sangat licin.",
+        dialogueSpeakerText = "昨天发生了地震。",
+        dialogueSpeakerPinyin = "Zuótiān fāshēng le dìzhèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("雨:Yǔ", "路:lù", "后:hòu", "很:hěn", "滑。:huá."),
+        correctAnswer = "雨,后,路,很,滑。",
+        audioToSpeak = "雨后路很滑。"
+    ),
+    Exercise(
+        id = "u140_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "昨天发生了地震。",
+        targetPinyin = "Zuótiān fāshēng le dìzhèn.",
+        targetTranslation = "Kemarin terjadi gempa bumi.",
+        sentenceWithBlank = "____ 发生 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("昨天:Zuótiān", "地震。:dìzhèn.", "了:le", "发生:fāshēng"),
+        correctAnswer = "昨天,地震。",
+        audioToSpeak = "昨天发生了地震。"
+    ),
+    Exercise(
+        id = "u140_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨后路很滑。",
+        targetPinyin = "Yǔ hòu lù hěn huá.",
+        targetTranslation = "Setelah hujan jalan sangat licin.",
+        sentenceWithBlank = "____ 后 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨:Yǔ", "滑。:huá.", "路:lù", "后:hòu"),
+        correctAnswer = "雨,滑。",
+        audioToSpeak = "雨后路很滑。"
+    ),
+    Exercise(
         id = "u140_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

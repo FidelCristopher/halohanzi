@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab78Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u78_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷喜欢听广播。",
+        targetPinyin = "Yéye xǐhuan tīng guǎngbō.",
+        targetTranslation = "Kakek suka mendengarkan siaran radio.",
+        dialogueSpeakerText = "电视在播放新闻。",
+        dialogueSpeakerPinyin = "Diànshì zài bōfàng xīnwén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("广播。:guǎngbō.", "喜欢:xǐhuan", "爷爷:Yéye", "听:tīng"),
+        correctAnswer = "爷爷,喜欢,听,广播。",
+        audioToSpeak = "爷爷喜欢听广播。"
+    ),
+    Exercise(
+        id = "u78_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电视在播放新闻。",
+        targetPinyin = "Diànshì zài bōfàng xīnwén.",
+        targetTranslation = "Televisi sedang menyiarkan berita.",
+        dialogueSpeakerText = "爷爷喜欢听广播。",
+        dialogueSpeakerPinyin = "Yéye xǐhuan tīng guǎngbō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "播放:bōfàng", "电视:Diànshì", "新闻。:xīnwén."),
+        correctAnswer = "电视,在,播放,新闻。",
+        audioToSpeak = "电视在播放新闻。"
+    ),
+    Exercise(
+        id = "u78_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷喜欢听广播。",
+        targetPinyin = "Yéye xǐhuan tīng guǎngbō.",
+        targetTranslation = "Kakek suka mendengarkan siaran radio.",
+        sentenceWithBlank = "____ 喜欢 听 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "广播。:guǎngbō.", "喜欢:xǐhuan", "听:tīng"),
+        correctAnswer = "爷爷,广播。",
+        audioToSpeak = "爷爷喜欢听广播。"
+    ),
+    Exercise(
+        id = "u78_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电视在播放新闻。",
+        targetPinyin = "Diànshì zài bōfàng xīnwén.",
+        targetTranslation = "Televisi sedang menyiarkan berita.",
+        sentenceWithBlank = "____ 在 播放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电视:Diànshì", "新闻。:xīnwén.", "在:zài", "播放:bōfàng"),
+        correctAnswer = "电视,新闻。",
+        audioToSpeak = "电视在播放新闻。"
+    ),
+    Exercise(
         id = "u78_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

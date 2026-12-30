@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u52_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "垃圾要分类分开投放",
+        targetPinyin = "Lājī yào fēnlèi fēnkāi tóufàng",
+        targetTranslation = "Sampah harus dipilah dan dibuang terpisah.",
+        dialogueSpeakerText = "会议五点准时结束了",
+        dialogueSpeakerPinyin = "Huìyì wǔdiǎn zhǔnshí jiéshù le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "分类:fēnlèi", "垃圾:Lājī", "分开:fēnkāi", "投放:tóufàng"),
+        correctAnswer = "垃圾,要,分类,分开,投放",
+        audioToSpeak = "垃圾要分类分开投放。"
+    ),
+    Exercise(
+        id = "u52_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议五点准时结束了",
+        targetPinyin = "Huìyì wǔdiǎn zhǔnshí jiéshù le",
+        targetTranslation = "Rapat berakhir tepat pukul lima.",
+        dialogueSpeakerText = "垃圾要分类分开投放",
+        dialogueSpeakerPinyin = "Lājī yào fēnlèi fēnkāi tóufàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准时:zhǔnshí", "五点:wǔdiǎn", "会议:Huìyì", "了:le", "结束:jiéshù"),
+        correctAnswer = "会议,五点,准时,结束,了",
+        audioToSpeak = "会议五点准时结束了。"
+    ),
+    Exercise(
+        id = "u52_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "垃圾要分类分开投放",
+        targetPinyin = "Lājī yào fēnlèi fēnkāi tóufàng",
+        targetTranslation = "Sampah harus dipilah dan dibuang terpisah.",
+        sentenceWithBlank = "____ 要 分类 分开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("垃圾:Lājī", "投放:tóufàng", "要:yào", "分类:fēnlèi"),
+        correctAnswer = "垃圾,投放",
+        audioToSpeak = "垃圾要分类分开投放。"
+    ),
+    Exercise(
+        id = "u52_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议五点准时结束了",
+        targetPinyin = "Huìyì wǔdiǎn zhǔnshí jiéshù le",
+        targetTranslation = "Rapat berakhir tepat pukul lima.",
+        sentenceWithBlank = "____ 五点 准时 结束 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "了:le", "准时:zhǔnshí", "五点:wǔdiǎn"),
+        correctAnswer = "会议,了",
+        audioToSpeak = "会议五点准时结束了。"
+    ),
+    Exercise(
         id = "u52_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

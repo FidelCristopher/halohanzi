@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u14_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末去公园玩",
+        targetPinyin = "Zhōumò qù gōngyuán wán",
+        targetTranslation = "Akhir pekan pergi main ke taman.",
+        dialogueSpeakerText = "这个游戏真好玩儿",
+        dialogueSpeakerPinyin = "Zhè gè yóuxì zhēn hǎowánr",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("周末:Zhōumò", "玩:wán", "去:qù", "公园:gōngyuán"),
+        correctAnswer = "周末,去,公园,玩",
+        audioToSpeak = "周末去公园玩。"
+    ),
+    Exercise(
+        id = "u14_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个游戏真好玩儿",
+        targetPinyin = "Zhè gè yóuxì zhēn hǎowánr",
+        targetTranslation = "Permainan ini benar-benar seru.",
+        dialogueSpeakerText = "周末去公园玩",
+        dialogueSpeakerPinyin = "Zhōumò qù gōngyuán wán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "游戏:yóuxì", "这:Zhè", "个:gè", "好玩儿:hǎowánr"),
+        correctAnswer = "这,个,游戏,真,好玩儿",
+        audioToSpeak = "这个游戏真好玩儿。"
+    ),
+    Exercise(
+        id = "u14_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末去公园玩",
+        targetPinyin = "Zhōumò qù gōngyuán wán",
+        targetTranslation = "Akhir pekan pergi main ke taman.",
+        sentenceWithBlank = "____ 去 公园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "玩:wán", "去:qù", "公园:gōngyuán"),
+        correctAnswer = "周末,玩",
+        audioToSpeak = "周末去公园玩。"
+    ),
+    Exercise(
+        id = "u14_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个游戏真好玩儿",
+        targetPinyin = "Zhè gè yóuxì zhēn hǎowánr",
+        targetTranslation = "Permainan ini benar-benar seru.",
+        sentenceWithBlank = "____ 个 游戏 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好玩儿:hǎowánr", "真:zhēn", "游戏:yóuxì"),
+        correctAnswer = "这,好玩儿",
+        audioToSpeak = "这个游戏真好玩儿。"
+    ),
+    Exercise(
         id = "u14_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

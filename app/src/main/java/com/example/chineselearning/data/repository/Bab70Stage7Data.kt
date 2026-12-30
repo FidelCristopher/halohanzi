@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u70_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坐大巴去。",
+        targetPinyin = "Wǒmen zuò dàbā qù.",
+        targetTranslation = "Kita pergi naik bus besar.",
+        dialogueSpeakerText = "这用来写字。",
+        dialogueSpeakerPinyin = "Zhè yònglái xiězì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坐:zuò", "我们:Wǒmen", "大巴:dàbā", "去。:qù."),
+        correctAnswer = "我们,坐,大巴,去。",
+        audioToSpeak = "我们坐大巴去。"
+    ),
+    Exercise(
+        id = "u70_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这用来写字。",
+        targetPinyin = "Zhè yònglái xiězì.",
+        targetTranslation = "Ini digunakan untuk menulis.",
+        dialogueSpeakerText = "我们坐大巴去。",
+        dialogueSpeakerPinyin = "Wǒmen zuò dàbā qù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("用来:yònglái", "这:Zhè", "写字。:xiězì."),
+        correctAnswer = "这,用来,写字。",
+        audioToSpeak = "这用来写字。"
+    ),
+    Exercise(
+        id = "u70_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坐大巴去。",
+        targetPinyin = "Wǒmen zuò dàbā qù.",
+        targetTranslation = "Kita pergi naik bus besar.",
+        sentenceWithBlank = "____ 坐 大巴 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "去。:qù.", "坐:zuò", "大巴:dàbā"),
+        correctAnswer = "我们,去。",
+        audioToSpeak = "我们坐大巴去。"
+    ),
+    Exercise(
+        id = "u70_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这用来写字。",
+        targetPinyin = "Zhè yònglái xiězì.",
+        targetTranslation = "Ini digunakan untuk menulis.",
+        sentenceWithBlank = "____ 用来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "写字。:xiězì.", "用来:yònglái", "坐:zuò"),
+        correctAnswer = "这,写字。",
+        audioToSpeak = "这用来写字。"
+    ),
+    Exercise(
         id = "u70_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

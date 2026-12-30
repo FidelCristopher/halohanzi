@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab267Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u267_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "即便工作再忙他也每天坚持读书",
+        targetPinyin = "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū",
+        targetTranslation = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.",
+        dialogueSpeakerText = "就算明天下雨我们的计划也不变",
+        dialogueSpeakerPinyin = "Jiùsuàn míngtiān xiàyǔ wǒmende jìhuà yě búbiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("读书:dúshū", "再忙:zàimáng", "工作:gōngzuò", "每天:měitiān", "也:yě", "坚持:jiānchí", "即便:Jíbiàn", "他:tā"),
+        correctAnswer = "即便,工作,再忙,他,也,每天,坚持,读书",
+        audioToSpeak = "即便工作再忙他也每天坚持读书。"
+    ),
+    Exercise(
+        id = "u267_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "就算明天下雨我们的计划也不变",
+        targetPinyin = "Jiùsuàn míngtiān xiàyǔ wǒmende jìhuà yě búbiàn",
+        targetTranslation = "Kalaupun besok hujan, rencana kita tetap tidak berubah.",
+        dialogueSpeakerText = "即便工作再忙他也每天坚持读书",
+        dialogueSpeakerPinyin = "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("也:yě", "计划:jìhuà", "明天:míngtiān", "下雨:xiàyǔ", "我们的:wǒmende", "就算:Jiùsuàn", "不变:búbiàn"),
+        correctAnswer = "就算,明天,下雨,我们的,计划,也,不变",
+        audioToSpeak = "就算明天下雨我们的计划也不变。"
+    ),
+    Exercise(
+        id = "u267_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "即便工作再忙他也每天坚持读书",
+        targetPinyin = "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū",
+        targetTranslation = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.",
+        sentenceWithBlank = "____ 工作 再忙 他 也 每天 坚持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("即便:Jíbiàn", "读书:dúshū", "再忙:zàimáng", "工作:gōngzuò"),
+        correctAnswer = "即便,读书",
+        audioToSpeak = "即便工作再忙他也每天坚持读书。"
+    ),
+    Exercise(
+        id = "u267_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "就算明天下雨我们的计划也不变",
+        targetPinyin = "Jiùsuàn míngtiān xiàyǔ wǒmende jìhuà yě búbiàn",
+        targetTranslation = "Kalaupun besok hujan, rencana kita tetap tidak berubah.",
+        sentenceWithBlank = "____ 明天 下雨 我们的 计划 也 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("就算:Jiùsuàn", "不变:búbiàn", "也:yě", "计划:jìhuà"),
+        correctAnswer = "就算,不变",
+        audioToSpeak = "就算明天下雨我们的计划也不变。"
+    ),
+    Exercise(
         id = "u267_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

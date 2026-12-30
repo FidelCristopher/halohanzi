@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u200_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "绿色消费已经成为新的生活潮流",
+        targetPinyin = "Lǜsè xiāofèi yǐjīng chéngwéi xīn de shēnghuó cháoliú",
+        targetTranslation = "Konsumsi ramah lingkungan sudah menjadi tren hidup baru.",
+        dialogueSpeakerText = "姐姐穿衣打扮一直很时尚",
+        dialogueSpeakerPinyin = "Jiějie chuānyī dǎban yìzhí hěn shíshàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("已经:yǐjīng", "成为:chéngwéi", "新:xīn", "潮流:cháoliú", "生活:shēnghuó", "绿色:Lǜsè", "的:de", "消费:xiāofèi"),
+        correctAnswer = "绿色,消费,已经,成为,新,的,生活,潮流",
+        audioToSpeak = "绿色消费已经成为新的生活潮流"
+    ),
+    Exercise(
+        id = "u200_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐穿衣打扮一直很时尚",
+        targetPinyin = "Jiějie chuānyī dǎban yìzhí hěn shíshàng",
+        targetTranslation = "Cara berpakaian kakak perempuan selalu sangat modis.",
+        dialogueSpeakerText = "绿色消费已经成为新的生活潮流",
+        dialogueSpeakerPinyin = "Lǜsè xiāofèi yǐjīng chéngwéi xīn de shēnghuó cháoliú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打扮:dǎban", "一直:yìzhí", "穿衣:chuānyī", "时尚:shíshàng", "姐姐:Jiějie", "很:hěn"),
+        correctAnswer = "姐姐,穿衣,打扮,一直,很,时尚",
+        audioToSpeak = "姐姐穿衣打扮一直很时尚"
+    ),
+    Exercise(
+        id = "u200_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "绿色消费已经成为新的生活潮流",
+        targetPinyin = "Lǜsè xiāofèi yǐjīng chéngwéi xīn de shēnghuó cháoliú",
+        targetTranslation = "Konsumsi ramah lingkungan sudah menjadi tren hidup baru.",
+        sentenceWithBlank = "____ 消费 已经 成为 新 的 生活 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("绿色:Lǜsè", "潮流:cháoliú", "已经:yǐjīng", "成为:chéngwéi"),
+        correctAnswer = "绿色,潮流",
+        audioToSpeak = "绿色消费已经成为新的生活潮流"
+    ),
+    Exercise(
+        id = "u200_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐穿衣打扮一直很时尚",
+        targetPinyin = "Jiějie chuānyī dǎban yìzhí hěn shíshàng",
+        targetTranslation = "Cara berpakaian kakak perempuan selalu sangat modis.",
+        sentenceWithBlank = "____ 穿衣 打扮 一直 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "时尚:shíshàng", "打扮:dǎban", "一直:yìzhí"),
+        correctAnswer = "姐姐,时尚",
+        audioToSpeak = "姐姐穿衣打扮一直很时尚"
+    ),
+    Exercise(
         id = "u200_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u204_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "创业初期的过程充满了艰辛",
+        targetPinyin = "Chuangyè chūqī de guòchéng chōngmǎn le jiānxīn",
+        targetTranslation = "Proses awal merintis usaha penuh dengan jerih payah.",
+        dialogueSpeakerText = "登山队在半山腰遭遇了突如其来的大雨",
+        dialogueSpeakerPinyin = "Dēngshānduì zài bànshānyāo zāoyù le tūrúqílái de dàyǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("艰辛:jiānxīn", "初期:chūqī", "的:de", "了:le", "创业:Chuangyè", "充满:chōngmǎn", "过程:guòchéng"),
+        correctAnswer = "创业,初期,的,过程,充满,了,艰辛",
+        audioToSpeak = "创业初期的过程充满了艰辛"
+    ),
+    Exercise(
+        id = "u204_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "登山队在半山腰遭遇了突如其来的大雨",
+        targetPinyin = "Dēngshānduì zài bànshānyāo zāoyù le tūrúqílái de dàyǔ",
+        targetTranslation = "Tim pendaki mengalami hujan deras mendadak di lereng gunung.",
+        dialogueSpeakerText = "创业初期的过程充满了艰辛",
+        dialogueSpeakerPinyin = "Chuangyè chūqī de guòchéng chōngmǎn le jiānxīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("登山队:Dēngshānduì", "大雨:dàyǔ", "的:de", "半山腰:bànshānyāo", "在:zài", "了:le", "遭遇:zāoyù", "突如其来:tūrúqílái"),
+        correctAnswer = "登山队,在,半山腰,遭遇,了,突如其来,的,大雨",
+        audioToSpeak = "登山队在半山腰遭遇了突如其来的大雨"
+    ),
+    Exercise(
+        id = "u204_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "创业初期的过程充满了艰辛",
+        targetPinyin = "Chuangyè chūqī de guòchéng chōngmǎn le jiānxīn",
+        targetTranslation = "Proses awal merintis usaha penuh dengan jerih payah.",
+        sentenceWithBlank = "____ 初期 的 过程 充满 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("创业:Chuangyè", "艰辛:jiānxīn", "初期:chūqī", "的:de"),
+        correctAnswer = "创业,艰辛",
+        audioToSpeak = "创业初期的过程充满了艰辛"
+    ),
+    Exercise(
+        id = "u204_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "登山队在半山腰遭遇了突如其来的大雨",
+        targetPinyin = "Dēngshānduì zài bànshānyāo zāoyù le tūrúqílái de dàyǔ",
+        targetTranslation = "Tim pendaki mengalami hujan deras mendadak di lereng gunung.",
+        sentenceWithBlank = "____ 在 半山腰 遭遇 了 突如其来 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("登山队:Dēngshānduì", "大雨:dàyǔ", "的:de", "半山腰:bànshānyāo"),
+        correctAnswer = "登山队,大雨",
+        audioToSpeak = "登山队在半山腰遭遇了突如其来的大雨"
+    ),
+    Exercise(
         id = "u204_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

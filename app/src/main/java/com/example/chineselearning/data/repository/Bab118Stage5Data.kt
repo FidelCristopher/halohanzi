@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u118_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸最近很忙碌。",
+        targetPinyin = "Bàba zuìjìn hěn mánglù.",
+        targetTranslation = "Ayah akhir-akhir ini sangat sibuk.",
+        dialogueSpeakerText = "火车停留十分钟。",
+        dialogueSpeakerPinyin = "Huǒchē tíngliú shí fēnzhōng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("忙碌。:mánglù.", "最近:zuìjìn", "很:hěn", "爸爸:Bàba"),
+        correctAnswer = "爸爸,最近,很,忙碌。",
+        audioToSpeak = "爸爸最近很忙碌。"
+    ),
+    Exercise(
+        id = "u118_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "火车停留十分钟。",
+        targetPinyin = "Huǒchē tíngliú shí fēnzhōng.",
+        targetTranslation = "Kereta berhenti sepuluh menit.",
+        dialogueSpeakerText = "爸爸最近很忙碌。",
+        dialogueSpeakerPinyin = "Bàba zuìjìn hěn mánglù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("十:shí", "火车:Huǒchē", "分钟。:fēnzhōng.", "停留:tíngliú"),
+        correctAnswer = "火车,停留,十,分钟。",
+        audioToSpeak = "火车停留十分钟。"
+    ),
+    Exercise(
+        id = "u118_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸最近很忙碌。",
+        targetPinyin = "Bàba zuìjìn hěn mánglù.",
+        targetTranslation = "Ayah akhir-akhir ini sangat sibuk.",
+        sentenceWithBlank = "____ 最近 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "忙碌。:mánglù.", "最近:zuìjìn", "很:hěn"),
+        correctAnswer = "爸爸,忙碌。",
+        audioToSpeak = "爸爸最近很忙碌。"
+    ),
+    Exercise(
+        id = "u118_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "火车停留十分钟。",
+        targetPinyin = "Huǒchē tíngliú shí fēnzhōng.",
+        targetTranslation = "Kereta berhenti sepuluh menit.",
+        sentenceWithBlank = "____ 停留 十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("火车:Huǒchē", "分钟。:fēnzhōng.", "十:shí", "停留:tíngliú"),
+        correctAnswer = "火车,分钟。",
+        audioToSpeak = "火车停留十分钟。"
+    ),
+    Exercise(
         id = "u118_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

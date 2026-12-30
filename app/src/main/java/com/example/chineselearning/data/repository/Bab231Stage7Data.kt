@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u231_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹抱着她最喜欢的布娃娃",
+        targetPinyin = "Mèimei bàozhe tā zuì xǐhuan de bù wáwa",
+        targetTranslation = "Adik perempuan memeluk boneka kain kesukaannya.",
+        dialogueSpeakerText = "这几年涌现了很多新物流公司",
+        dialogueSpeakerPinyin = "Zhèjǐnián yǒngxiàn le hěnduō xīn wùliú gōngsī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("布:bù", "妹妹:Mèimei", "喜欢:xǐhuan", "抱着:bàozhe", "最:zuì", "娃娃:wáwa", "的:de", "她:tā"),
+        correctAnswer = "妹妹,抱着,她,最,喜欢,的,布,娃娃",
+        audioToSpeak = "妹妹抱着她最喜欢的布娃娃。"
+    ),
+    Exercise(
+        id = "u231_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这几年涌现了很多新物流公司",
+        targetPinyin = "Zhèjǐnián yǒngxiàn le hěnduō xīn wùliú gōngsī",
+        targetTranslation = "Beberapa tahun ini bermunculan banyak perusahaan logistik baru.",
+        dialogueSpeakerText = "妹妹抱着她最喜欢的布娃娃",
+        dialogueSpeakerPinyin = "Mèimei bàozhe tā zuì xǐhuan de bù wáwa",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("涌现:yǒngxiàn", "物流:wùliú", "新:xīn", "公司:gōngsī", "很多:hěnduō", "这几年:Zhèjǐnián", "了:le"),
+        correctAnswer = "这几年,涌现,了,很多,新,物流,公司",
+        audioToSpeak = "这几年涌现了很多新物流公司。"
+    ),
+    Exercise(
+        id = "u231_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹抱着她最喜欢的布娃娃",
+        targetPinyin = "Mèimei bàozhe tā zuì xǐhuan de bù wáwa",
+        targetTranslation = "Adik perempuan memeluk boneka kain kesukaannya.",
+        sentenceWithBlank = "____ 抱着 她 最 喜欢 的 布 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "娃娃:wáwa", "布:bù", "喜欢:xǐhuan"),
+        correctAnswer = "妹妹,娃娃",
+        audioToSpeak = "妹妹抱着她最喜欢的布娃娃。"
+    ),
+    Exercise(
+        id = "u231_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这几年涌现了很多新物流公司",
+        targetPinyin = "Zhèjǐnián yǒngxiàn le hěnduō xīn wùliú gōngsī",
+        targetTranslation = "Beberapa tahun ini bermunculan banyak perusahaan logistik baru.",
+        sentenceWithBlank = "____ 涌现 了 很多 新 物流 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这几年:Zhèjǐnián", "公司:gōngsī", "涌现:yǒngxiàn", "物流:wùliú"),
+        correctAnswer = "这几年,公司",
+        audioToSpeak = "这几年涌现了很多新物流公司。"
+    ),
+    Exercise(
         id = "u231_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

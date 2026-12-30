@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u198_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别人帮了你记得要谢谢人家",
+        targetPinyin = "Biérén bāng le nǐ jìde yào xièxie rénjia",
+        targetTranslation = "Orang lain sudah membantumu ingatlah berterima kasih padanya.",
+        dialogueSpeakerText = "露营时我们带了一盒防水火柴",
+        dialogueSpeakerPinyin = "Lùyíng shí wǒmen dài le yì hé fángshuǐ huǒchái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮:bāng", "了:le", "谢谢:xièxie", "记得:jìde", "人家:rénjia", "你:nǐ", "要:yào", "别人:Biérén"),
+        correctAnswer = "别人,帮,了,你,记得,要,谢谢,人家",
+        audioToSpeak = "别人帮了你记得要谢谢人家"
+    ),
+    Exercise(
+        id = "u198_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "露营时我们带了一盒防水火柴",
+        targetPinyin = "Lùyíng shí wǒmen dài le yì hé fángshuǐ huǒchái",
+        targetTranslation = "Saat berkemah kami membawa sekotak korek api tahan air.",
+        dialogueSpeakerText = "别人帮了你记得要谢谢人家",
+        dialogueSpeakerPinyin = "Biérén bāng le nǐ jìde yào xièxie rénjia",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时:shí", "盒:hé", "露营:Lùyíng", "防水:fángshuǐ", "火柴:huǒchái", "了:le", "一:yì", "带:dài", "我们:wǒmen"),
+        correctAnswer = "露营,时,我们,带,了,一,盒,防水,火柴",
+        audioToSpeak = "露营时我们带了一盒防水火柴"
+    ),
+    Exercise(
+        id = "u198_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别人帮了你记得要谢谢人家",
+        targetPinyin = "Biérén bāng le nǐ jìde yào xièxie rénjia",
+        targetTranslation = "Orang lain sudah membantumu ingatlah berterima kasih padanya.",
+        sentenceWithBlank = "____ 帮 了 你 记得 要 谢谢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别人:Biérén", "人家:rénjia", "帮:bāng", "了:le"),
+        correctAnswer = "别人,人家",
+        audioToSpeak = "别人帮了你记得要谢谢人家"
+    ),
+    Exercise(
+        id = "u198_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "露营时我们带了一盒防水火柴",
+        targetPinyin = "Lùyíng shí wǒmen dài le yì hé fángshuǐ huǒchái",
+        targetTranslation = "Saat berkemah kami membawa sekotak korek api tahan air.",
+        sentenceWithBlank = "____ 时 我们 带 了 一 盒 防水 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("露营:Lùyíng", "火柴:huǒchái", "时:shí", "盒:hé"),
+        correctAnswer = "露营,火柴",
+        audioToSpeak = "露营时我们带了一盒防水火柴"
+    ),
+    Exercise(
         id = "u198_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

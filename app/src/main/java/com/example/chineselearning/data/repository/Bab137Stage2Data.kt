@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u137_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面下暴雨了。",
+        targetPinyin = "Wàimiàn xià bàoyǔ le.",
+        targetTranslation = "Di luar turun hujan badai.",
+        dialogueSpeakerText = "今天有大雾。",
+        dialogueSpeakerPinyin = "Jīntiān yǒu dà wù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("暴雨:bàoyǔ", "了。:le.", "外面:Wàimiàn", "下:xià"),
+        correctAnswer = "外面,下,暴雨,了。",
+        audioToSpeak = "外面下暴雨了。"
+    ),
+    Exercise(
+        id = "u137_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天有大雾。",
+        targetPinyin = "Jīntiān yǒu dà wù.",
+        targetTranslation = "Hari ini ada kabut tebal.",
+        dialogueSpeakerText = "外面下暴雨了。",
+        dialogueSpeakerPinyin = "Wàimiàn xià bàoyǔ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大:dà", "有:yǒu", "雾。:wù.", "今天:Jīntiān"),
+        correctAnswer = "今天,有,大,雾。",
+        audioToSpeak = "今天有大雾。"
+    ),
+    Exercise(
+        id = "u137_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面下暴雨了。",
+        targetPinyin = "Wàimiàn xià bàoyǔ le.",
+        targetTranslation = "Di luar turun hujan badai.",
+        sentenceWithBlank = "____ 下 暴雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了。:le.", "暴雨:bàoyǔ", "下:xià"),
+        correctAnswer = "外面,了。",
+        audioToSpeak = "外面下暴雨了。"
+    ),
+    Exercise(
+        id = "u137_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天有大雾。",
+        targetPinyin = "Jīntiān yǒu dà wù.",
+        targetTranslation = "Hari ini ada kabut tebal.",
+        sentenceWithBlank = "____ 有 大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "雾。:wù.", "大:dà", "有:yǒu"),
+        correctAnswer = "今天,雾。",
+        audioToSpeak = "今天有大雾。"
+    ),
+    Exercise(
         id = "u137_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

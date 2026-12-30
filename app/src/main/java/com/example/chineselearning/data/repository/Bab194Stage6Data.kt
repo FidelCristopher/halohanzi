@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u194_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他在路边伸手拦了一辆出租车",
+        targetPinyin = "Tā zài lùbiān shēnshǒu lán le yí liàng chūzūchē",
+        targetTranslation = "Dia melambaikan tangan di pinggir jalan menyetop taksi.",
+        dialogueSpeakerText = "自己做错了事别赖别人",
+        dialogueSpeakerPinyin = "Zìjǐ zuò cuò le shì bié lài biérén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出租车:chūzūchē", "伸手:shēnshǒu", "路边:lùbiān", "他:Tā", "拦:lán", "辆:liàng", "了:le", "在:zài", "一:yí"),
+        correctAnswer = "他,在,路边,伸手,拦,了,一,辆,出租车",
+        audioToSpeak = "他在路边伸手拦了一辆出租车"
+    ),
+    Exercise(
+        id = "u194_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "自己做错了事别赖别人",
+        targetPinyin = "Zìjǐ zuò cuò le shì bié lài biérén",
+        targetTranslation = "Salah sendiri jangan menyalahkan orang lain.",
+        dialogueSpeakerText = "他在路边伸手拦了一辆出租车",
+        dialogueSpeakerPinyin = "Tā zài lùbiān shēnshǒu lán le yí liàng chūzūchē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("错:cuò", "事:shì", "别:bié", "别人:biérén", "了:le", "做:zuò", "赖:lài", "自己:Zìjǐ"),
+        correctAnswer = "自己,做,错,了,事,别,赖,别人",
+        audioToSpeak = "自己做错了事别赖别人"
+    ),
+    Exercise(
+        id = "u194_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他在路边伸手拦了一辆出租车",
+        targetPinyin = "Tā zài lùbiān shēnshǒu lán le yí liàng chūzūchē",
+        targetTranslation = "Dia melambaikan tangan di pinggir jalan menyetop taksi.",
+        sentenceWithBlank = "____ 在 路边 伸手 拦 了 一 辆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "出租车:chūzūchē", "伸手:shēnshǒu", "路边:lùbiān"),
+        correctAnswer = "他,出租车",
+        audioToSpeak = "他在路边伸手拦了一辆出租车"
+    ),
+    Exercise(
+        id = "u194_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "自己做错了事别赖别人",
+        targetPinyin = "Zìjǐ zuò cuò le shì bié lài biérén",
+        targetTranslation = "Salah sendiri jangan menyalahkan orang lain.",
+        sentenceWithBlank = "____ 做 错 了 事 别 赖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("自己:Zìjǐ", "别人:biérén", "错:cuò", "事:shì"),
+        correctAnswer = "自己,别人",
+        audioToSpeak = "自己做错了事别赖别人"
+    ),
+    Exercise(
         id = "u194_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

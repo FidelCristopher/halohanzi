@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u167_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路上车辆很多。",
+        targetPinyin = "Lùshang chēliàng hěn duō.",
+        targetTranslation = "Di jalan kendaraannya sangat banyak.",
+        dialogueSpeakerText = "他会驾驶汽车。",
+        dialogueSpeakerPinyin = "Tā huì jiàshǐ qìchē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "车辆:chēliàng", "路上:Lùshang", "多。:duō."),
+        correctAnswer = "路上,车辆,很,多。",
+        audioToSpeak = "路上车辆很多。"
+    ),
+    Exercise(
+        id = "u167_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他会驾驶汽车。",
+        targetPinyin = "Tā huì jiàshǐ qìchē.",
+        targetTranslation = "Dia bisa mengemudi mobil.",
+        dialogueSpeakerText = "路上车辆很多。",
+        dialogueSpeakerPinyin = "Lùshang chēliàng hěn duō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "他:Tā", "汽车。:qìchē.", "驾驶:jiàshǐ"),
+        correctAnswer = "他,会,驾驶,汽车。",
+        audioToSpeak = "他会驾驶汽车。"
+    ),
+    Exercise(
+        id = "u167_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路上车辆很多。",
+        targetPinyin = "Lùshang chēliàng hěn duō.",
+        targetTranslation = "Di jalan kendaraannya sangat banyak.",
+        sentenceWithBlank = "____ 车辆 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路上:Lùshang", "多。:duō.", "很:hěn", "车辆:chēliàng"),
+        correctAnswer = "路上,多。",
+        audioToSpeak = "路上车辆很多。"
+    ),
+    Exercise(
+        id = "u167_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他会驾驶汽车。",
+        targetPinyin = "Tā huì jiàshǐ qìchē.",
+        targetTranslation = "Dia bisa mengemudi mobil.",
+        sentenceWithBlank = "____ 会 驾驶 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "汽车。:qìchē.", "会:huì", "驾驶:jiàshǐ"),
+        correctAnswer = "他,汽车。",
+        audioToSpeak = "他会驾驶汽车。"
+    ),
+    Exercise(
         id = "u167_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

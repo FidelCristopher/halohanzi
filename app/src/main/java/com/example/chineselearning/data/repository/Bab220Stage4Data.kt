@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u220_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他幽默的开场白引得全场笑声不断",
+        targetPinyin = "Tā yōumò de kāichǎngbái yǐn de quánchǎng xiàoshēng búduàn",
+        targetTranslation = "Pembukaannya yang jenaka memancing tawa seluruh hadirin.",
+        dialogueSpeakerText = "侦探从现场找到了关键的破案线索",
+        dialogueSpeakerPinyin = "Zhēntàn cóng xiànchǎng zhǎodào le guānjiàn de pò’àn xiànsuǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("笑声:xiàoshēng", "得:de", "引:yǐn", "的:de", "不断:búduàn", "他:Tā", "开场白:kāichǎngbái", "幽默:yōumò", "全场:quánchǎng"),
+        correctAnswer = "他,幽默,的,开场白,引,得,全场,笑声,不断",
+        audioToSpeak = "他幽默的开场白引得全场笑声不断"
+    ),
+    Exercise(
+        id = "u220_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "侦探从现场找到了关键的破案线索",
+        targetPinyin = "Zhēntàn cóng xiànchǎng zhǎodào le guānjiàn de pò’àn xiànsuǒ",
+        targetTranslation = "Detektif menemukan petunjuk kunci kasus dari lokasi.",
+        dialogueSpeakerText = "他幽默的开场白引得全场笑声不断",
+        dialogueSpeakerPinyin = "Tā yōumò de kāichǎngbái yǐn de quánchǎng xiàoshēng búduàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "线索:xiànsuǒ", "了:le", "找到:zhǎodào", "破案:pò’àn", "侦探:Zhēntàn", "关键:guānjiàn", "现场:xiànchǎng", "从:cóng"),
+        correctAnswer = "侦探,从,现场,找到,了,关键,的,破案,线索",
+        audioToSpeak = "侦探从现场找到了关键的破案线索"
+    ),
+    Exercise(
+        id = "u220_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他幽默的开场白引得全场笑声不断",
+        targetPinyin = "Tā yōumò de kāichǎngbái yǐn de quánchǎng xiàoshēng búduàn",
+        targetTranslation = "Pembukaannya yang jenaka memancing tawa seluruh hadirin.",
+        sentenceWithBlank = "____ 幽默 的 开场白 引 得 全场 笑声 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "不断:búduàn", "笑声:xiàoshēng", "得:de"),
+        correctAnswer = "他,不断",
+        audioToSpeak = "他幽默的开场白引得全场笑声不断"
+    ),
+    Exercise(
+        id = "u220_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "侦探从现场找到了关键的破案线索",
+        targetPinyin = "Zhēntàn cóng xiànchǎng zhǎodào le guānjiàn de pò’àn xiànsuǒ",
+        targetTranslation = "Detektif menemukan petunjuk kunci kasus dari lokasi.",
+        sentenceWithBlank = "____ 从 现场 找到 了 关键 的 破案 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("侦探:Zhēntàn", "线索:xiànsuǒ", "的:de", "了:le"),
+        correctAnswer = "侦探,线索",
+        audioToSpeak = "侦探从现场找到了关键的破案线索"
+    ),
+    Exercise(
         id = "u220_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

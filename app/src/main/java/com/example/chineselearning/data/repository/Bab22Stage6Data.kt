@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u22_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "机场离市中心有点儿远",
+        targetPinyin = "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn",
+        targetTranslation = "Bandara agak jauh dari pusat kota.",
+        dialogueSpeakerText = "超市就在附近很近",
+        dialogueSpeakerPinyin = "Chāoshì jiùzài fùjìn hěn jìn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有点儿:yǒudiǎnr", "远:yuǎn", "机场:Jīchǎng", "市中心:shìzhōngxīn", "离:lí"),
+        correctAnswer = "机场,离,市中心,有点儿,远",
+        audioToSpeak = "机场离市中心有点儿远。"
+    ),
+    Exercise(
+        id = "u22_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "超市就在附近很近",
+        targetPinyin = "Chāoshì jiùzài fùjìn hěn jìn",
+        targetTranslation = "Supermarket tepat di sekitar sini, sangat dekat.",
+        dialogueSpeakerText = "机场离市中心有点儿远",
+        dialogueSpeakerPinyin = "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "超市:Chāoshì", "近:jìn", "就在:jiùzài", "附近:fùjìn"),
+        correctAnswer = "超市,就在,附近,很,近",
+        audioToSpeak = "超市就在附近很近。"
+    ),
+    Exercise(
+        id = "u22_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "机场离市中心有点儿远",
+        targetPinyin = "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn",
+        targetTranslation = "Bandara agak jauh dari pusat kota.",
+        sentenceWithBlank = "____ 离 市中心 有点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("机场:Jīchǎng", "远:yuǎn", "有点儿:yǒudiǎnr", "市中心:shìzhōngxīn"),
+        correctAnswer = "机场,远",
+        audioToSpeak = "机场离市中心有点儿远。"
+    ),
+    Exercise(
+        id = "u22_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "超市就在附近很近",
+        targetPinyin = "Chāoshì jiùzài fùjìn hěn jìn",
+        targetTranslation = "Supermarket tepat di sekitar sini, sangat dekat.",
+        sentenceWithBlank = "____ 就在 附近 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("超市:Chāoshì", "近:jìn", "很:hěn", "就在:jiùzài"),
+        correctAnswer = "超市,近",
+        audioToSpeak = "超市就在附近很近。"
+    ),
+    Exercise(
         id = "u22_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

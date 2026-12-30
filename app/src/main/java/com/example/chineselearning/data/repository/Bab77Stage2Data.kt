@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u77_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我乘坐地铁上班。",
+        targetPinyin = "Wǒ chéngzuò dìtiě shàngbān.",
+        targetTranslation = "Saya naik kereta bawah tanah ke kantor.",
+        dialogueSpeakerText = "箱子里装满了。",
+        dialogueSpeakerPinyin = "Xiāngzi lǐ zhuāng mǎn le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地铁:dìtiě", "我:Wǒ", "乘坐:chéngzuò", "上班。:shàngbān."),
+        correctAnswer = "我,乘坐,地铁,上班。",
+        audioToSpeak = "我乘坐地铁上班。"
+    ),
+    Exercise(
+        id = "u77_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "箱子里装满了。",
+        targetPinyin = "Xiāngzi lǐ zhuāng mǎn le.",
+        targetTranslation = "Di dalam koper sudah dimuat penuh.",
+        dialogueSpeakerText = "我乘坐地铁上班。",
+        dialogueSpeakerPinyin = "Wǒ chéngzuò dìtiě shàngbān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "满:mǎn", "装:zhuāng", "箱子:Xiāngzi", "里:lǐ"),
+        correctAnswer = "箱子,里,装,满,了。",
+        audioToSpeak = "箱子里装满了。"
+    ),
+    Exercise(
+        id = "u77_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我乘坐地铁上班。",
+        targetPinyin = "Wǒ chéngzuò dìtiě shàngbān.",
+        targetTranslation = "Saya naik kereta bawah tanah ke kantor.",
+        sentenceWithBlank = "____ 乘坐 地铁 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上班。:shàngbān.", "地铁:dìtiě", "乘坐:chéngzuò"),
+        correctAnswer = "我,上班。",
+        audioToSpeak = "我乘坐地铁上班。"
+    ),
+    Exercise(
+        id = "u77_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "箱子里装满了。",
+        targetPinyin = "Xiāngzi lǐ zhuāng mǎn le.",
+        targetTranslation = "Di dalam koper sudah dimuat penuh.",
+        sentenceWithBlank = "____ 里 装 满 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("箱子:Xiāngzi", "了。:le.", "满:mǎn", "装:zhuāng"),
+        correctAnswer = "箱子,了。",
+        audioToSpeak = "箱子里装满了。"
+    ),
+    Exercise(
         id = "u77_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u97_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真抱歉，我晚了。",
+        targetPinyin = "Zhēn bàoqiàn, wǒ wǎn le.",
+        targetTranslation = "Sungguh maaf, aku terlambat.",
+        dialogueSpeakerText = "老师说话很幽默。",
+        dialogueSpeakerPinyin = "Lǎoshī shuōhuà hěn yōumò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("抱歉，:bàoqiàn,", "我:wǒ", "了。:le.", "晚:wǎn", "真:Zhēn"),
+        correctAnswer = "真,抱歉，,我,晚,了。",
+        audioToSpeak = "真抱歉，我晚了。"
+    ),
+    Exercise(
+        id = "u97_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师说话很幽默。",
+        targetPinyin = "Lǎoshī shuōhuà hěn yōumò.",
+        targetTranslation = "Cara bicara guru sangat humoris.",
+        dialogueSpeakerText = "真抱歉，我晚了。",
+        dialogueSpeakerPinyin = "Zhēn bàoqiàn, wǒ wǎn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("说话:shuōhuà", "老师:Lǎoshī", "很:hěn", "幽默。:yōumò."),
+        correctAnswer = "老师,说话,很,幽默。",
+        audioToSpeak = "老师说话很幽默。"
+    ),
+    Exercise(
+        id = "u97_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真抱歉，我晚了。",
+        targetPinyin = "Zhēn bàoqiàn, wǒ wǎn le.",
+        targetTranslation = "Sungguh maaf, aku terlambat.",
+        sentenceWithBlank = "____ 抱歉， 我 晚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真:Zhēn", "了。:le.", "抱歉，:bàoqiàn,", "我:wǒ"),
+        correctAnswer = "真,了。",
+        audioToSpeak = "真抱歉，我晚了。"
+    ),
+    Exercise(
+        id = "u97_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师说话很幽默。",
+        targetPinyin = "Lǎoshī shuōhuà hěn yōumò.",
+        targetTranslation = "Cara bicara guru sangat humoris.",
+        sentenceWithBlank = "____ 说话 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "幽默。:yōumò.", "说话:shuōhuà", "很:hěn"),
+        correctAnswer = "老师,幽默。",
+        audioToSpeak = "老师说话很幽默。"
+    ),
+    Exercise(
         id = "u97_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u226_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人工智能正在深刻改变我们的工作方式",
+        targetPinyin = "Réngōngzhìnéng zhèngzài shēnkè gǎibiàn wǒmen de gōngzuò fāngshì",
+        targetTranslation = "Kecerdasan buatan sedang mengubah cara kerja kita secara mendalam.",
+        dialogueSpeakerText = "现在许多博物馆都实现了数字化展示",
+        dialogueSpeakerPinyin = "Xiànzài xǔduō bówùguǎn dōu shíxiàn le shùzìhuà zhǎnshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作:gōngzuò", "改变:gǎibiàn", "方式:fāngshì", "我们:wǒmen", "的:de", "人工智能:Réngōngzhìnéng", "深刻:shēnkè", "正在:zhèngzài"),
+        correctAnswer = "人工智能,正在,深刻,改变,我们,的,工作,方式",
+        audioToSpeak = "人工智能正在深刻改变我们的工作方式"
+    ),
+    Exercise(
+        id = "u226_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在许多博物馆都实现了数字化展示",
+        targetPinyin = "Xiànzài xǔduō bówùguǎn dōu shíxiàn le shùzìhuà zhǎnshì",
+        targetTranslation = "Sekarang banyak museum sudah menerapkan pameran digital.",
+        dialogueSpeakerText = "人工智能正在深刻改变我们的工作方式",
+        dialogueSpeakerPinyin = "Réngōngzhìnéng zhèngzài shēnkè gǎibiàn wǒmen de gōngzuò fāngshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("数字化:shùzìhuà", "展示:zhǎnshì", "博物馆:bówùguǎn", "许多:xǔduō", "实现:shíxiàn", "现在:Xiànzài", "了:le", "都:dōu"),
+        correctAnswer = "现在,许多,博物馆,都,实现,了,数字化,展示",
+        audioToSpeak = "现在许多博物馆都实现了数字化展示"
+    ),
+    Exercise(
+        id = "u226_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人工智能正在深刻改变我们的工作方式",
+        targetPinyin = "Réngōngzhìnéng zhèngzài shēnkè gǎibiàn wǒmen de gōngzuò fāngshì",
+        targetTranslation = "Kecerdasan buatan sedang mengubah cara kerja kita secara mendalam.",
+        sentenceWithBlank = "____ 正在 深刻 改变 我们 的 工作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人工智能:Réngōngzhìnéng", "方式:fāngshì", "工作:gōngzuò", "改变:gǎibiàn"),
+        correctAnswer = "人工智能,方式",
+        audioToSpeak = "人工智能正在深刻改变我们的工作方式"
+    ),
+    Exercise(
+        id = "u226_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在许多博物馆都实现了数字化展示",
+        targetPinyin = "Xiànzài xǔduō bówùguǎn dōu shíxiàn le shùzìhuà zhǎnshì",
+        targetTranslation = "Sekarang banyak museum sudah menerapkan pameran digital.",
+        sentenceWithBlank = "____ 许多 博物馆 都 实现 了 数字化 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "展示:zhǎnshì", "数字化:shùzìhuà", "博物馆:bówùguǎn"),
+        correctAnswer = "现在,展示",
+        audioToSpeak = "现在许多博物馆都实现了数字化展示"
+    ),
+    Exercise(
         id = "u226_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

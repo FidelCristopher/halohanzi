@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab120Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u120_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要克服困难。",
+        targetPinyin = "Wǒmen yào kèfú kùnnan.",
+        targetTranslation = "Kita harus mengatasi kesulitan.",
+        dialogueSpeakerText = "我已经说服了他。",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng shuōfú le tā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "困难。:kùnnan.", "克服:kèfú", "要:yào"),
+        correctAnswer = "我们,要,克服,困难。",
+        audioToSpeak = "我们要克服困难。"
+    ),
+    Exercise(
+        id = "u120_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经说服了他。",
+        targetPinyin = "Wǒ yǐjīng shuōfú le tā.",
+        targetTranslation = "Saya sudah berhasil meyakinkannya.",
+        dialogueSpeakerText = "我们要克服困难。",
+        dialogueSpeakerPinyin = "Wǒmen yào kèfú kùnnan.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("已经:yǐjīng", "我:Wǒ", "他。:tā.", "了:le", "说服:shuōfú"),
+        correctAnswer = "我,已经,说服,了,他。",
+        audioToSpeak = "我已经说服了他。"
+    ),
+    Exercise(
+        id = "u120_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要克服困难。",
+        targetPinyin = "Wǒmen yào kèfú kùnnan.",
+        targetTranslation = "Kita harus mengatasi kesulitan.",
+        sentenceWithBlank = "____ 要 克服 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "困难。:kùnnan.", "克服:kèfú", "要:yào"),
+        correctAnswer = "我们,困难。",
+        audioToSpeak = "我们要克服困难。"
+    ),
+    Exercise(
+        id = "u120_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经说服了他。",
+        targetPinyin = "Wǒ yǐjīng shuōfú le tā.",
+        targetTranslation = "Saya sudah berhasil meyakinkannya.",
+        sentenceWithBlank = "____ 已经 说服 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "他。:tā.", "已经:yǐjīng", "了:le"),
+        correctAnswer = "我,他。",
+        audioToSpeak = "我已经说服了他。"
+    ),
+    Exercise(
         id = "u120_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

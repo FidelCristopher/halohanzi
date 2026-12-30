@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u3_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这杯茶十块",
+        targetPinyin = "Zhè bēi chá shí kuài",
+        targetTranslation = "Secangkir teh ini sepuluh yuan.",
+        dialogueSpeakerText = "门票五十元一张",
+        dialogueSpeakerPinyin = "Ménpiào wǔshí yuán yìzhāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("杯:bēi", "这:Zhè", "茶:chá", "十:shí", "块:kuài"),
+        correctAnswer = "这,杯,茶,十,块",
+        audioToSpeak = "这杯茶十块。"
+    ),
+    Exercise(
+        id = "u3_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "门票五十元一张",
+        targetPinyin = "Ménpiào wǔshí yuán yìzhāng",
+        targetTranslation = "Tiket masuk lima puluh yuan per lembar.",
+        dialogueSpeakerText = "这杯茶十块",
+        dialogueSpeakerPinyin = "Zhè bēi chá shí kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一张:yìzhāng", "门票:Ménpiào", "五十:wǔshí", "元:yuán"),
+        correctAnswer = "门票,五十,元,一张",
+        audioToSpeak = "门票五十元一张。"
+    ),
+    Exercise(
+        id = "u3_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这杯茶十块",
+        targetPinyin = "Zhè bēi chá shí kuài",
+        targetTranslation = "Secangkir teh ini sepuluh yuan.",
+        sentenceWithBlank = "____ 杯 茶 十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "块:kuài", "杯:bēi", "茶:chá"),
+        correctAnswer = "这,块",
+        audioToSpeak = "这杯茶十块。"
+    ),
+    Exercise(
+        id = "u3_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "门票五十元一张",
+        targetPinyin = "Ménpiào wǔshí yuán yìzhāng",
+        targetTranslation = "Tiket masuk lima puluh yuan per lembar.",
+        sentenceWithBlank = "____ 五十 元 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("门票:Ménpiào", "一张:yìzhāng", "五十:wǔshí", "元:yuán"),
+        correctAnswer = "门票,一张",
+        audioToSpeak = "门票五十元一张。"
+    ),
+    Exercise(
         id = "u3_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

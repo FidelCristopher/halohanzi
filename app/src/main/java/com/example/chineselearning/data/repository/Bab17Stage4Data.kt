@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u17_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小孩儿爱吃冰淇淋",
+        targetPinyin = "Xiǎoháiér ài chī bīngqílín",
+        targetTranslation = "Anak kecil suka makan es krim.",
+        dialogueSpeakerText = "小时候我住乡下",
+        dialogueSpeakerPinyin = "Xiǎoshíhou wǒ zhù xiāngxià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冰淇淋:bīngqílín", "爱:ài", "吃:chī", "小孩儿:Xiǎoháiér"),
+        correctAnswer = "小孩儿,爱,吃,冰淇淋",
+        audioToSpeak = "小孩儿爱吃冰淇淋。"
+    ),
+    Exercise(
+        id = "u17_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小时候我住乡下",
+        targetPinyin = "Xiǎoshíhou wǒ zhù xiāngxià",
+        targetTranslation = "Waktu kecil saya tinggal di desa.",
+        dialogueSpeakerText = "小孩儿爱吃冰淇淋",
+        dialogueSpeakerPinyin = "Xiǎoháiér ài chī bīngqílín",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("乡下:xiāngxià", "我:wǒ", "住:zhù", "小时候:Xiǎoshíhou"),
+        correctAnswer = "小时候,我,住,乡下",
+        audioToSpeak = "小时候我住乡下。"
+    ),
+    Exercise(
+        id = "u17_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小孩儿爱吃冰淇淋",
+        targetPinyin = "Xiǎoháiér ài chī bīngqílín",
+        targetTranslation = "Anak kecil suka makan es krim.",
+        sentenceWithBlank = "____ 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小孩儿:Xiǎoháiér", "冰淇淋:bīngqílín", "爱:ài", "吃:chī"),
+        correctAnswer = "小孩儿,冰淇淋",
+        audioToSpeak = "小孩儿爱吃冰淇淋。"
+    ),
+    Exercise(
+        id = "u17_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小时候我住乡下",
+        targetPinyin = "Xiǎoshíhou wǒ zhù xiāngxià",
+        targetTranslation = "Waktu kecil saya tinggal di desa.",
+        sentenceWithBlank = "____ 我 住 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小时候:Xiǎoshíhou", "乡下:xiāngxià", "我:wǒ", "住:zhù"),
+        correctAnswer = "小时候,乡下",
+        audioToSpeak = "小时候我住乡下。"
+    ),
+    Exercise(
         id = "u17_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

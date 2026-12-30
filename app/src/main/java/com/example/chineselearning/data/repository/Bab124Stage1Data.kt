@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u124_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝大家元旦快乐！",
+        targetPinyin = "Zhù dàjiā Yuándàn kuàilè!",
+        targetTranslation = "Selamat Tahun Baru untuk semuanya!",
+        dialogueSpeakerText = "年初我们很忙。",
+        dialogueSpeakerPinyin = "Niánchū wǒmen hěn máng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快乐！:kuàilè!", "大家:dàjiā", "祝:Zhù", "元旦:Yuándàn"),
+        correctAnswer = "祝,大家,元旦,快乐！",
+        audioToSpeak = "祝大家元旦快乐！"
+    ),
+    Exercise(
+        id = "u124_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年初我们很忙。",
+        targetPinyin = "Niánchū wǒmen hěn máng.",
+        targetTranslation = "Pada awal tahun kami sangat sibuk.",
+        dialogueSpeakerText = "祝大家元旦快乐！",
+        dialogueSpeakerPinyin = "Zhù dàjiā Yuándàn kuàilè!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "忙。:máng.", "很:hěn", "年初:Niánchū"),
+        correctAnswer = "年初,我们,很,忙。",
+        audioToSpeak = "年初我们很忙。"
+    ),
+    Exercise(
+        id = "u124_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝大家元旦快乐！",
+        targetPinyin = "Zhù dàjiā Yuándàn kuàilè!",
+        targetTranslation = "Selamat Tahun Baru untuk semuanya!",
+        sentenceWithBlank = "____ 大家 元旦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "快乐！:kuàilè!", "大家:dàjiā", "元旦:Yuándàn"),
+        correctAnswer = "祝,快乐！",
+        audioToSpeak = "祝大家元旦快乐！"
+    ),
+    Exercise(
+        id = "u124_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年初我们很忙。",
+        targetPinyin = "Niánchū wǒmen hěn máng.",
+        targetTranslation = "Pada awal tahun kami sangat sibuk.",
+        sentenceWithBlank = "____ 我们 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年初:Niánchū", "忙。:máng.", "我们:wǒmen", "很:hěn"),
+        correctAnswer = "年初,忙。",
+        audioToSpeak = "年初我们很忙。"
+    ),
+    Exercise(
         id = "u124_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

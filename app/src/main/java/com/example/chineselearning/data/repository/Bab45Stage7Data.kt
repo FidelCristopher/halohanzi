@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u45_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "充足睡眠对健康很重要",
+        targetPinyin = "Chōngzú shuìmiánduì jiànkāng hěn zhòngyào",
+        targetTranslation = "Tidur cukup sangat penting bagi kesehatan.",
+        dialogueSpeakerText = "熬夜会影响第二天的精神",
+        dialogueSpeakerPinyin = "Áoyèhuì yǐngxiǎng dìèrtiān de jīngshen",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "重要:zhòngyào", "睡眠对:shuìmiánduì", "充足:Chōngzú", "健康:jiànkāng"),
+        correctAnswer = "充足,睡眠对,健康,很,重要",
+        audioToSpeak = "充足睡眠对健康很重要。"
+    ),
+    Exercise(
+        id = "u45_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "熬夜会影响第二天的精神",
+        targetPinyin = "Áoyèhuì yǐngxiǎng dìèrtiān de jīngshen",
+        targetTranslation = "Begadang akan memengaruhi semangat keesokan harinya.",
+        dialogueSpeakerText = "充足睡眠对健康很重要",
+        dialogueSpeakerPinyin = "Chōngzú shuìmiánduì jiànkāng hěn zhòngyào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("影响:yǐngxiǎng", "第二天:dìèrtiān", "的:de", "熬夜会:Áoyèhuì", "精神:jīngshen"),
+        correctAnswer = "熬夜会,影响,第二天,的,精神",
+        audioToSpeak = "熬夜会影响第二天的精神。"
+    ),
+    Exercise(
+        id = "u45_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "充足睡眠对健康很重要",
+        targetPinyin = "Chōngzú shuìmiánduì jiànkāng hěn zhòngyào",
+        targetTranslation = "Tidur cukup sangat penting bagi kesehatan.",
+        sentenceWithBlank = "____ 睡眠对 健康 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("充足:Chōngzú", "重要:zhòngyào", "很:hěn", "睡眠对:shuìmiánduì"),
+        correctAnswer = "充足,重要",
+        audioToSpeak = "充足睡眠对健康很重要。"
+    ),
+    Exercise(
+        id = "u45_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "熬夜会影响第二天的精神",
+        targetPinyin = "Áoyèhuì yǐngxiǎng dìèrtiān de jīngshen",
+        targetTranslation = "Begadang akan memengaruhi semangat keesokan harinya.",
+        sentenceWithBlank = "____ 影响 第二天 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("熬夜会:Áoyèhuì", "精神:jīngshen", "影响:yǐngxiǎng", "第二天:dìèrtiān"),
+        correctAnswer = "熬夜会,精神",
+        audioToSpeak = "熬夜会影响第二天的精神。"
+    ),
+    Exercise(
         id = "u45_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

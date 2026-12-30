@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab255Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u255_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我沏一壶热的乌龙茶吧",
+        targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
+        targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
+        dialogueSpeakerText = "妈妈用筷子给我夹了一块红烧肉",
+        dialogueSpeakerPinyin = "Māma yòng kuàizi gěiwǒ jiā le yíkuài hóngshāoròu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("沏:qī", "请帮:Qǐngbāng", "吧:ba", "一:yì", "壶:hú", "热的:rède", "我:wǒ", "乌龙茶:wūlóngchá"),
+        correctAnswer = "请帮,我,沏,一,壶,热的,乌龙茶,吧",
+        audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈用筷子给我夹了一块红烧肉",
+        targetPinyin = "Māma yòng kuàizi gěiwǒ jiā le yíkuài hóngshāoròu",
+        targetTranslation = "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
+        dialogueSpeakerText = "请帮我沏一壶热的乌龙茶吧",
+        dialogueSpeakerPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("用:yòng", "筷子:kuàizi", "红烧肉:hóngshāoròu", "妈妈:Māma", "夹:jiā", "了:le", "给我:gěiwǒ", "一块:yíkuài"),
+        correctAnswer = "妈妈,用,筷子,给我,夹,了,一块,红烧肉",
+        audioToSpeak = "妈妈用筷子给我夹了一块红烧肉。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我沏一壶热的乌龙茶吧",
+        targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
+        targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
+        sentenceWithBlank = "____ 我 沏 一 壶 热的 乌龙茶 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请帮:Qǐngbāng", "吧:ba", "沏:qī", "一:yì"),
+        correctAnswer = "请帮,吧",
+        audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
+    ),
+    Exercise(
+        id = "u255_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈用筷子给我夹了一块红烧肉",
+        targetPinyin = "Māma yòng kuàizi gěiwǒ jiā le yíkuài hóngshāoròu",
+        targetTranslation = "Ibu mengambilkan saya sepotong daging semur dengan sumpit.",
+        sentenceWithBlank = "____ 用 筷子 给我 夹 了 一块 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "红烧肉:hóngshāoròu", "用:yòng", "筷子:kuàizi"),
+        correctAnswer = "妈妈,红烧肉",
+        audioToSpeak = "妈妈用筷子给我夹了一块红烧肉。"
+    ),
+    Exercise(
         id = "u255_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

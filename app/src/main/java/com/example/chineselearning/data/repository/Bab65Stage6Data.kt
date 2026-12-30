@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u65_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我早上六点醒了。",
+        targetPinyin = "Wǒ zǎoshang liùdiǎn xǐng le.",
+        targetTranslation = "Saya bangun jam enam pagi.",
+        dialogueSpeakerText = "谢谢你提醒我。",
+        dialogueSpeakerPinyin = "Xièxie nǐ tíxǐng wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("六点:liùdiǎn", "早上:zǎoshang", "我:Wǒ", "了。:le.", "醒:xǐng"),
+        correctAnswer = "我,早上,六点,醒,了。",
+        audioToSpeak = "我早上六点醒了。"
+    ),
+    Exercise(
+        id = "u65_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你提醒我。",
+        targetPinyin = "Xièxie nǐ tíxǐng wǒ.",
+        targetTranslation = "Terima kasih sudah mengingatkan saya.",
+        dialogueSpeakerText = "我早上六点醒了。",
+        dialogueSpeakerPinyin = "Wǒ zǎoshang liùdiǎn xǐng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "提醒:tíxǐng", "我。:wǒ."),
+        correctAnswer = "谢谢,你,提醒,我。",
+        audioToSpeak = "谢谢你提醒我。"
+    ),
+    Exercise(
+        id = "u65_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我早上六点醒了。",
+        targetPinyin = "Wǒ zǎoshang liùdiǎn xǐng le.",
+        targetTranslation = "Saya bangun jam enam pagi.",
+        sentenceWithBlank = "____ 早上 六点 醒 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "六点:liùdiǎn", "早上:zǎoshang"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我早上六点醒了。"
+    ),
+    Exercise(
+        id = "u65_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你提醒我。",
+        targetPinyin = "Xièxie nǐ tíxǐng wǒ.",
+        targetTranslation = "Terima kasih sudah mengingatkan saya.",
+        sentenceWithBlank = "____ 你 提醒 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "我。:wǒ.", "你:nǐ", "提醒:tíxǐng"),
+        correctAnswer = "谢谢,我。",
+        audioToSpeak = "谢谢你提醒我。"
+    ),
+    Exercise(
         id = "u65_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

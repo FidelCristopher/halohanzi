@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u36_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门保管好东西别丢了",
+        targetPinyin = "Chūmén bǎoguǎnhǎo dōngxi biédiū le",
+        targetTranslation = "Saat keluar jaga barang baik-baik jangan sampai hilang.",
+        dialogueSpeakerText = "地上有水走路小心滑",
+        dialogueSpeakerPinyin = "Dìshàng yǒushuǐ zǒulù xiǎoxīn huá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "保管好:bǎoguǎnhǎo", "出门:Chūmén", "东西:dōngxi", "别丢:biédiū"),
+        correctAnswer = "出门,保管好,东西,别丢,了",
+        audioToSpeak = "出门保管好东西别丢了。"
+    ),
+    Exercise(
+        id = "u36_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地上有水走路小心滑",
+        targetPinyin = "Dìshàng yǒushuǐ zǒulù xiǎoxīn huá",
+        targetTranslation = "Di lantai ada air, berjalanlah hati-hati licin.",
+        dialogueSpeakerText = "出门保管好东西别丢了",
+        dialogueSpeakerPinyin = "Chūmén bǎoguǎnhǎo dōngxi biédiū le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有水:yǒushuǐ", "滑:huá", "走路:zǒulù", "地上:Dìshàng", "小心:xiǎoxīn"),
+        correctAnswer = "地上,有水,走路,小心,滑",
+        audioToSpeak = "地上有水走路小心滑。"
+    ),
+    Exercise(
+        id = "u36_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门保管好东西别丢了",
+        targetPinyin = "Chūmén bǎoguǎnhǎo dōngxi biédiū le",
+        targetTranslation = "Saat keluar jaga barang baik-baik jangan sampai hilang.",
+        sentenceWithBlank = "____ 保管好 东西 别丢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "了:le", "保管好:bǎoguǎnhǎo", "东西:dōngxi"),
+        correctAnswer = "出门,了",
+        audioToSpeak = "出门保管好东西别丢了。"
+    ),
+    Exercise(
+        id = "u36_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地上有水走路小心滑",
+        targetPinyin = "Dìshàng yǒushuǐ zǒulù xiǎoxīn huá",
+        targetTranslation = "Di lantai ada air, berjalanlah hati-hati licin.",
+        sentenceWithBlank = "____ 有水 走路 小心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地上:Dìshàng", "滑:huá", "有水:yǒushuǐ", "走路:zǒulù"),
+        correctAnswer = "地上,滑",
+        audioToSpeak = "地上有水走路小心滑。"
+    ),
+    Exercise(
         id = "u36_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

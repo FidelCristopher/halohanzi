@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u198_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天的街头落满了金黄的树叶",
+        targetPinyin = "Qiūtiān de jiētóu luòmǎn le jīnhuáng de shùyè",
+        targetTranslation = "Jalanan musim gugur dipenuhi daun gugur keemasan.",
+        dialogueSpeakerText = "早高峰时地铁车厢非常拥挤",
+        dialogueSpeakerPinyin = "Zǎogāofēng shí dìtiě chēxiāng fēicháng yōngjǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("金黄:jīnhuáng", "街头:jiētóu", "的:de", "的:de", "秋天:Qiūtiān", "了:le", "树叶:shùyè", "落满:luòmǎn"),
+        correctAnswer = "秋天,的,街头,落满,了,金黄,的,树叶",
+        audioToSpeak = "秋天的街头落满了金黄的树叶"
+    ),
+    Exercise(
+        id = "u198_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早高峰时地铁车厢非常拥挤",
+        targetPinyin = "Zǎogāofēng shí dìtiě chēxiāng fēicháng yōngjǐ",
+        targetTranslation = "Saat jam sibuk pagi gerbong MRT sangat padat.",
+        dialogueSpeakerText = "秋天的街头落满了金黄的树叶",
+        dialogueSpeakerPinyin = "Qiūtiān de jiētóu luòmǎn le jīnhuáng de shùyè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("拥挤:yōngjǐ", "早高峰:Zǎogāofēng", "时:shí", "车厢:chēxiāng", "地铁:dìtiě", "非常:fēicháng"),
+        correctAnswer = "早高峰,时,地铁,车厢,非常,拥挤",
+        audioToSpeak = "早高峰时地铁车厢非常拥挤"
+    ),
+    Exercise(
+        id = "u198_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天的街头落满了金黄的树叶",
+        targetPinyin = "Qiūtiān de jiētóu luòmǎn le jīnhuáng de shùyè",
+        targetTranslation = "Jalanan musim gugur dipenuhi daun gugur keemasan.",
+        sentenceWithBlank = "____ 的 街头 落满 了 金黄 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "树叶:shùyè", "金黄:jīnhuáng", "街头:jiētóu"),
+        correctAnswer = "秋天,树叶",
+        audioToSpeak = "秋天的街头落满了金黄的树叶"
+    ),
+    Exercise(
+        id = "u198_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早高峰时地铁车厢非常拥挤",
+        targetPinyin = "Zǎogāofēng shí dìtiě chēxiāng fēicháng yōngjǐ",
+        targetTranslation = "Saat jam sibuk pagi gerbong MRT sangat padat.",
+        sentenceWithBlank = "____ 时 地铁 车厢 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早高峰:Zǎogāofēng", "拥挤:yōngjǐ", "时:shí", "车厢:chēxiāng"),
+        correctAnswer = "早高峰,拥挤",
+        audioToSpeak = "早高峰时地铁车厢非常拥挤"
+    ),
+    Exercise(
         id = "u198_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

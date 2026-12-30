@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u39_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝大家节日快乐",
+        targetPinyin = "Zhù dàjiā jiérì kuàilè",
+        targetTranslation = "Selamat hari raya untuk semuanya.",
+        dialogueSpeakerText = "过节时全家团聚最开心",
+        dialogueSpeakerPinyin = "Guòjiéshí quánjiā tuánjù zuì kāixīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("节日:jiérì", "祝:Zhù", "大家:dàjiā", "快乐:kuàilè"),
+        correctAnswer = "祝,大家,节日,快乐",
+        audioToSpeak = "祝大家节日快乐。"
+    ),
+    Exercise(
+        id = "u39_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "过节时全家团聚最开心",
+        targetPinyin = "Guòjiéshí quánjiā tuánjù zuì kāixīn",
+        targetTranslation = "Saat hari raya berkumpul sekeluarga paling membahagiakan.",
+        dialogueSpeakerText = "祝大家节日快乐",
+        dialogueSpeakerPinyin = "Zhù dàjiā jiérì kuàilè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("全家:quánjiā", "团聚:tuánjù", "最:zuì", "过节时:Guòjiéshí", "开心:kāixīn"),
+        correctAnswer = "过节时,全家,团聚,最,开心",
+        audioToSpeak = "过节时全家团聚最开心。"
+    ),
+    Exercise(
+        id = "u39_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝大家节日快乐",
+        targetPinyin = "Zhù dàjiā jiérì kuàilè",
+        targetTranslation = "Selamat hari raya untuk semuanya.",
+        sentenceWithBlank = "____ 大家 节日 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "快乐:kuàilè", "节日:jiérì", "大家:dàjiā"),
+        correctAnswer = "祝,快乐",
+        audioToSpeak = "祝大家节日快乐。"
+    ),
+    Exercise(
+        id = "u39_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "过节时全家团聚最开心",
+        targetPinyin = "Guòjiéshí quánjiā tuánjù zuì kāixīn",
+        targetTranslation = "Saat hari raya berkumpul sekeluarga paling membahagiakan.",
+        sentenceWithBlank = "____ 全家 团聚 最 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("过节时:Guòjiéshí", "开心:kāixīn", "全家:quánjiā", "团聚:tuánjù"),
+        correctAnswer = "过节时,开心",
+        audioToSpeak = "过节时全家团聚最开心。"
+    ),
+    Exercise(
         id = "u39_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

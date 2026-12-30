@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u138_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "农民很辛苦。",
+        targetPinyin = "Nóngmín hěn xīnkǔ.",
+        targetTranslation = "Petani sangat bekerja keras.",
+        dialogueSpeakerText = "这个县很美。",
+        dialogueSpeakerPinyin = "Zhège xiàn hěn měi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "辛苦。:xīnkǔ.", "农民:Nóngmín"),
+        correctAnswer = "农民,很,辛苦。",
+        audioToSpeak = "农民很辛苦。"
+    ),
+    Exercise(
+        id = "u138_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个县很美。",
+        targetPinyin = "Zhège xiàn hěn měi.",
+        targetTranslation = "Kabupaten ini sangat indah.",
+        dialogueSpeakerText = "农民很辛苦。",
+        dialogueSpeakerPinyin = "Nóngmín hěn xīnkǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "美。:měi.", "很:hěn", "县:xiàn"),
+        correctAnswer = "这个,县,很,美。",
+        audioToSpeak = "这个县很美。"
+    ),
+    Exercise(
+        id = "u138_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "农民很辛苦。",
+        targetPinyin = "Nóngmín hěn xīnkǔ.",
+        targetTranslation = "Petani sangat bekerja keras.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("农民:Nóngmín", "辛苦。:xīnkǔ.", "很:hěn", "这个:Zhège"),
+        correctAnswer = "农民,辛苦。",
+        audioToSpeak = "农民很辛苦。"
+    ),
+    Exercise(
+        id = "u138_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个县很美。",
+        targetPinyin = "Zhège xiàn hěn měi.",
+        targetTranslation = "Kabupaten ini sangat indah.",
+        sentenceWithBlank = "____ 县 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "美。:měi.", "很:hěn", "县:xiàn"),
+        correctAnswer = "这个,美。",
+        audioToSpeak = "这个县很美。"
+    ),
+    Exercise(
         id = "u138_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

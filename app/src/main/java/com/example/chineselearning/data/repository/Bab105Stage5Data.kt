@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u105_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我写了工作总结。",
+        targetPinyin = "Wǒ xiě le gōngzuò zǒngjié.",
+        targetTranslation = "Aku sudah menulis ringkasan kerja.",
+        dialogueSpeakerText = "问题基本解决了。",
+        dialogueSpeakerPinyin = "Wèntí jīběn jiějué le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("总结。:zǒngjié.", "写:xiě", "工作:gōngzuò", "了:le", "我:Wǒ"),
+        correctAnswer = "我,写,了,工作,总结。",
+        audioToSpeak = "我写了工作总结。"
+    ),
+    Exercise(
+        id = "u105_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "问题基本解决了。",
+        targetPinyin = "Wèntí jīběn jiějué le.",
+        targetTranslation = "Masalahnya pada dasarnya sudah selesai.",
+        dialogueSpeakerText = "我写了工作总结。",
+        dialogueSpeakerPinyin = "Wǒ xiě le gōngzuò zǒngjié.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("解决:jiějué", "了。:le.", "基本:jīběn", "问题:Wèntí"),
+        correctAnswer = "问题,基本,解决,了。",
+        audioToSpeak = "问题基本解决了。"
+    ),
+    Exercise(
+        id = "u105_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我写了工作总结。",
+        targetPinyin = "Wǒ xiě le gōngzuò zǒngjié.",
+        targetTranslation = "Aku sudah menulis ringkasan kerja.",
+        sentenceWithBlank = "____ 写 了 工作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "总结。:zǒngjié.", "写:xiě", "工作:gōngzuò"),
+        correctAnswer = "我,总结。",
+        audioToSpeak = "我写了工作总结。"
+    ),
+    Exercise(
+        id = "u105_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "问题基本解决了。",
+        targetPinyin = "Wèntí jīběn jiějué le.",
+        targetTranslation = "Masalahnya pada dasarnya sudah selesai.",
+        sentenceWithBlank = "____ 基本 解决 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("问题:Wèntí", "了。:le.", "解决:jiějué", "基本:jīběn"),
+        correctAnswer = "问题,了。",
+        audioToSpeak = "问题基本解决了。"
+    ),
+    Exercise(
         id = "u105_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u229_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "把钱存进银行定期可以获得一定利息",
+        targetPinyin = "Bǎ qián cún jìn yínháng dìngqī kěyǐ huòdé yídìng lìxī",
+        targetTranslation = "Menyimpan uang deposito di bank bisa memperoleh bunga tertentu.",
+        dialogueSpeakerText = "你说的这番话非常有理我完全同意",
+        dialogueSpeakerPinyin = "Nǐ shuō de zhè fān huà fēicháng yǒu lǐ wǒ wánquán tóngyì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("钱:qián", "一定:yídìng", "可以:kěyǐ", "存:cún", "进:jìn", "利息:lìxī", "银行:yínháng", "定期:dìngqī", "把:Bǎ", "获得:huòdé"),
+        correctAnswer = "把,钱,存,进,银行,定期,可以,获得,一定,利息",
+        audioToSpeak = "把钱存进银行定期可以获得一定利息"
+    ),
+    Exercise(
+        id = "u229_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你说的这番话非常有理我完全同意",
+        targetPinyin = "Nǐ shuō de zhè fān huà fēicháng yǒu lǐ wǒ wánquán tóngyì",
+        targetTranslation = "Ucapanmu ini sangat masuk akal, saya sepenuhnya setuju.",
+        dialogueSpeakerText = "把钱存进银行定期可以获得一定利息",
+        dialogueSpeakerPinyin = "Bǎ qián cún jìn yínháng dìngqī kěyǐ huòdé yídìng lìxī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "完全:wánquán", "非常:fēicháng", "说:shuō", "你:Nǐ", "同意:tóngyì", "理:lǐ", "我:wǒ", "有:yǒu", "番:fān", "这:zhè", "话:huà"),
+        correctAnswer = "你,说,的,这,番,话,非常,有,理,我,完全,同意",
+        audioToSpeak = "你说的这番话非常有理我完全同意"
+    ),
+    Exercise(
+        id = "u229_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "把钱存进银行定期可以获得一定利息",
+        targetPinyin = "Bǎ qián cún jìn yínháng dìngqī kěyǐ huòdé yídìng lìxī",
+        targetTranslation = "Menyimpan uang deposito di bank bisa memperoleh bunga tertentu.",
+        sentenceWithBlank = "____ 钱 存 进 银行 定期 可以 获得 一定 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("把:Bǎ", "利息:lìxī", "钱:qián", "一定:yídìng"),
+        correctAnswer = "把,利息",
+        audioToSpeak = "把钱存进银行定期可以获得一定利息"
+    ),
+    Exercise(
+        id = "u229_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你说的这番话非常有理我完全同意",
+        targetPinyin = "Nǐ shuō de zhè fān huà fēicháng yǒu lǐ wǒ wánquán tóngyì",
+        targetTranslation = "Ucapanmu ini sangat masuk akal, saya sepenuhnya setuju.",
+        sentenceWithBlank = "____ 说 的 这 番 话 非常 有 理 我 完全 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "同意:tóngyì", "的:de", "完全:wánquán"),
+        correctAnswer = "你,同意",
+        audioToSpeak = "你说的这番话非常有理我完全同意"
+    ),
+    Exercise(
         id = "u229_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

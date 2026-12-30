@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u188_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "纯棉的内衣穿起来更透气",
+        targetPinyin = "Chúnmián de nèiyī chuān qǐlái gèng tòuqì",
+        targetTranslation = "Pakaian dalam katun murni lebih sejuk dipakai.",
+        dialogueSpeakerText = "小心玫瑰花枝上的刺扎手",
+        dialogueSpeakerPinyin = "Xiǎoxīn méigui huā zhī shàng de cì zhā shǒu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("穿:chuān", "更:gèng", "起来:qǐlái", "透气:tòuqì", "内衣:nèiyī", "的:de", "纯棉:Chúnmián"),
+        correctAnswer = "纯棉,的,内衣,穿,起来,更,透气",
+        audioToSpeak = "纯棉的内衣穿起来更透气"
+    ),
+    Exercise(
+        id = "u188_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小心玫瑰花枝上的刺扎手",
+        targetPinyin = "Xiǎoxīn méigui huā zhī shàng de cì zhā shǒu",
+        targetTranslation = "Hati-hati duri di tangkai mawar menusuk tangan.",
+        dialogueSpeakerText = "纯棉的内衣穿起来更透气",
+        dialogueSpeakerPinyin = "Chúnmián de nèiyī chuān qǐlái gèng tòuqì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小心:Xiǎoxīn", "刺:cì", "玫瑰:méigui", "上:shàng", "手:shǒu", "扎:zhā", "的:de", "枝:zhī", "花:huā"),
+        correctAnswer = "小心,玫瑰,花,枝,上,的,刺,扎,手",
+        audioToSpeak = "小心玫瑰花枝上的刺扎手"
+    ),
+    Exercise(
+        id = "u188_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "纯棉的内衣穿起来更透气",
+        targetPinyin = "Chúnmián de nèiyī chuān qǐlái gèng tòuqì",
+        targetTranslation = "Pakaian dalam katun murni lebih sejuk dipakai.",
+        sentenceWithBlank = "____ 的 内衣 穿 起来 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("纯棉:Chúnmián", "透气:tòuqì", "穿:chuān", "更:gèng"),
+        correctAnswer = "纯棉,透气",
+        audioToSpeak = "纯棉的内衣穿起来更透气"
+    ),
+    Exercise(
+        id = "u188_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小心玫瑰花枝上的刺扎手",
+        targetPinyin = "Xiǎoxīn méigui huā zhī shàng de cì zhā shǒu",
+        targetTranslation = "Hati-hati duri di tangkai mawar menusuk tangan.",
+        sentenceWithBlank = "____ 玫瑰 花 枝 上 的 刺 扎 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小心:Xiǎoxīn", "手:shǒu", "刺:cì", "玫瑰:méigui"),
+        correctAnswer = "小心,手",
+        audioToSpeak = "小心玫瑰花枝上的刺扎手"
+    ),
+    Exercise(
         id = "u188_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u34_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这杯饮料加点冰",
+        targetPinyin = "Zhèbēi yǐnliào jiā diǎn bīng",
+        targetTranslation = "Minuman ini tambah sedikit es ya.",
+        dialogueSpeakerText = "孩子们爱吃冰激凌",
+        dialogueSpeakerPinyin = "Háizi men ài chī bīngjīlíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("加:jiā", "饮料:yǐnliào", "冰:bīng", "点:diǎn", "这杯:Zhèbēi"),
+        correctAnswer = "这杯,饮料,加,点,冰",
+        audioToSpeak = "这杯饮料加点冰。"
+    ),
+    Exercise(
+        id = "u34_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们爱吃冰激凌",
+        targetPinyin = "Háizi men ài chī bīngjīlíng",
+        targetTranslation = "Anak-anak suka makan es krim.",
+        dialogueSpeakerText = "这杯饮料加点冰",
+        dialogueSpeakerPinyin = "Zhèbēi yǐnliào jiā diǎn bīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "孩子:Háizi", "们:men", "爱:ài", "冰激凌:bīngjīlíng"),
+        correctAnswer = "孩子,们,爱,吃,冰激凌",
+        audioToSpeak = "孩子们爱吃冰激凌。"
+    ),
+    Exercise(
+        id = "u34_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这杯饮料加点冰",
+        targetPinyin = "Zhèbēi yǐnliào jiā diǎn bīng",
+        targetTranslation = "Minuman ini tambah sedikit es ya.",
+        sentenceWithBlank = "____ 饮料 加 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这杯:Zhèbēi", "冰:bīng", "加:jiā", "饮料:yǐnliào"),
+        correctAnswer = "这杯,冰",
+        audioToSpeak = "这杯饮料加点冰。"
+    ),
+    Exercise(
+        id = "u34_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们爱吃冰激凌",
+        targetPinyin = "Háizi men ài chī bīngjīlíng",
+        targetTranslation = "Anak-anak suka makan es krim.",
+        sentenceWithBlank = "____ 们 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "冰激凌:bīngjīlíng", "吃:chī", "们:men"),
+        correctAnswer = "孩子,冰激凌",
+        audioToSpeak = "孩子们爱吃冰激凌。"
+    ),
+    Exercise(
         id = "u34_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

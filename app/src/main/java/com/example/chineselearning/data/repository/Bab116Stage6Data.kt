@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u116_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这间病房很安静。",
+        targetPinyin = "Zhè jiān bìngfáng hěn ānjìng.",
+        targetTranslation = "Ruang rawat ini sangat tenang.",
+        dialogueSpeakerText = "东西在东边库。",
+        dialogueSpeakerPinyin = "Dōngxi zài dōng biān kù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("安静。:ānjìng.", "很:hěn", "间:jiān", "这:Zhè", "病房:bìngfáng"),
+        correctAnswer = "这,间,病房,很,安静。",
+        audioToSpeak = "这间病房很安静。"
+    ),
+    Exercise(
+        id = "u116_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "东西在东边库。",
+        targetPinyin = "Dōngxi zài dōng biān kù.",
+        targetTranslation = "Barang ada di gudang sebelah timur.",
+        dialogueSpeakerText = "这间病房很安静。",
+        dialogueSpeakerPinyin = "Zhè jiān bìngfáng hěn ānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "东西:Dōngxi", "边:biān", "库。:kù.", "东:dōng"),
+        correctAnswer = "东西,在,东,边,库。",
+        audioToSpeak = "东西在东边库。"
+    ),
+    Exercise(
+        id = "u116_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这间病房很安静。",
+        targetPinyin = "Zhè jiān bìngfáng hěn ānjìng.",
+        targetTranslation = "Ruang rawat ini sangat tenang.",
+        sentenceWithBlank = "____ 间 病房 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "安静。:ānjìng.", "很:hěn", "间:jiān"),
+        correctAnswer = "这,安静。",
+        audioToSpeak = "这间病房很安静。"
+    ),
+    Exercise(
+        id = "u116_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "东西在东边库。",
+        targetPinyin = "Dōngxi zài dōng biān kù.",
+        targetTranslation = "Barang ada di gudang sebelah timur.",
+        sentenceWithBlank = "____ 在 东 边 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("东西:Dōngxi", "库。:kù.", "在:zài", "边:biān"),
+        correctAnswer = "东西,库。",
+        audioToSpeak = "东西在东边库。"
+    ),
+    Exercise(
         id = "u116_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

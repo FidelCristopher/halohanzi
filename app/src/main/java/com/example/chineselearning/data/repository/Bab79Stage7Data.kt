@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u79_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个电影很无聊。",
+        targetPinyin = "Zhège diànyǐng hěn wúliáo.",
+        targetTranslation = "Film ini sangat membosankan.",
+        dialogueSpeakerText = "教室里有很多考生。",
+        dialogueSpeakerPinyin = "Jiàoshì lǐ yǒu hěnduō kǎoshēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电影:diànyǐng", "这个:Zhège", "无聊。:wúliáo.", "很:hěn"),
+        correctAnswer = "这个,电影,很,无聊。",
+        audioToSpeak = "这个电影很无聊。"
+    ),
+    Exercise(
+        id = "u79_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教室里有很多考生。",
+        targetPinyin = "Jiàoshì lǐ yǒu hěnduō kǎoshēng.",
+        targetTranslation = "Di dalam ruang kelas ada banyak peserta ujian.",
+        dialogueSpeakerText = "这个电影很无聊。",
+        dialogueSpeakerPinyin = "Zhège diànyǐng hěn wúliáo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("考生。:kǎoshēng.", "有:yǒu", "教室:Jiàoshì", "很多:hěnduō", "里:lǐ"),
+        correctAnswer = "教室,里,有,很多,考生。",
+        audioToSpeak = "教室里有很多考生。"
+    ),
+    Exercise(
+        id = "u79_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个电影很无聊。",
+        targetPinyin = "Zhège diànyǐng hěn wúliáo.",
+        targetTranslation = "Film ini sangat membosankan.",
+        sentenceWithBlank = "____ 电影 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "无聊。:wúliáo.", "电影:diànyǐng", "很:hěn"),
+        correctAnswer = "这个,无聊。",
+        audioToSpeak = "这个电影很无聊。"
+    ),
+    Exercise(
+        id = "u79_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教室里有很多考生。",
+        targetPinyin = "Jiàoshì lǐ yǒu hěnduō kǎoshēng.",
+        targetTranslation = "Di dalam ruang kelas ada banyak peserta ujian.",
+        sentenceWithBlank = "____ 里 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教室:Jiàoshì", "考生。:kǎoshēng.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "教室,考生。",
+        audioToSpeak = "教室里有很多考生。"
+    ),
+    Exercise(
         id = "u79_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

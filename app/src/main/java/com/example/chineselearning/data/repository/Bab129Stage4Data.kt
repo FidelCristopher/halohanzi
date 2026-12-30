@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u129_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手术非常成功。",
+        targetPinyin = "Shǒushù fēicháng chénggōng.",
+        targetTranslation = "Operasinya sangat berhasil.",
+        dialogueSpeakerText = "医生戴上了手套。",
+        dialogueSpeakerPinyin = "Yīshēng dài shàngle shǒutào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "手术:Shǒushù", "成功。:chénggōng."),
+        correctAnswer = "手术,非常,成功。",
+        audioToSpeak = "手术非常成功。"
+    ),
+    Exercise(
+        id = "u129_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "医生戴上了手套。",
+        targetPinyin = "Yīshēng dài shàngle shǒutào.",
+        targetTranslation = "Dokter memakai sarung tangan.",
+        dialogueSpeakerText = "手术非常成功。",
+        dialogueSpeakerPinyin = "Shǒushù fēicháng chénggōng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("戴:dài", "医生:Yīshēng", "手套。:shǒutào.", "上了:shàngle"),
+        correctAnswer = "医生,戴,上了,手套。",
+        audioToSpeak = "医生戴上了手套。"
+    ),
+    Exercise(
+        id = "u129_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手术非常成功。",
+        targetPinyin = "Shǒushù fēicháng chénggōng.",
+        targetTranslation = "Operasinya sangat berhasil.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手术:Shǒushù", "成功。:chénggōng.", "非常:fēicháng", "戴:dài"),
+        correctAnswer = "手术,成功。",
+        audioToSpeak = "手术非常成功。"
+    ),
+    Exercise(
+        id = "u129_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "医生戴上了手套。",
+        targetPinyin = "Yīshēng dài shàngle shǒutào.",
+        targetTranslation = "Dokter memakai sarung tangan.",
+        sentenceWithBlank = "____ 戴 上了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("医生:Yīshēng", "手套。:shǒutào.", "戴:dài", "上了:shàngle"),
+        correctAnswer = "医生,手套。",
+        audioToSpeak = "医生戴上了手套。"
+    ),
+    Exercise(
         id = "u129_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

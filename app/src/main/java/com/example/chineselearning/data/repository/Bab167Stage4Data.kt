@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u167_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥是一名飞行员。",
+        targetPinyin = "Gēge shì yìmíng fēixíngyuán.",
+        targetTranslation = "Kakak laki-laki adalah seorang pilot.",
+        dialogueSpeakerText = "飞机开始飞行了。",
+        dialogueSpeakerPinyin = "Fēijī kāishǐ fēixíng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一名:yìmíng", "是:shì", "飞行员。:fēixíngyuán.", "哥哥:Gēge"),
+        correctAnswer = "哥哥,是,一名,飞行员。",
+        audioToSpeak = "哥哥是一名飞行员。"
+    ),
+    Exercise(
+        id = "u167_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机开始飞行了。",
+        targetPinyin = "Fēijī kāishǐ fēixíng le.",
+        targetTranslation = "Pesawat sudah mulai terbang.",
+        dialogueSpeakerText = "哥哥是一名飞行员。",
+        dialogueSpeakerPinyin = "Gēge shì yìmíng fēixíngyuán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开始:kāishǐ", "了。:le.", "飞机:Fēijī", "飞行:fēixíng"),
+        correctAnswer = "飞机,开始,飞行,了。",
+        audioToSpeak = "飞机开始飞行了。"
+    ),
+    Exercise(
+        id = "u167_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥是一名飞行员。",
+        targetPinyin = "Gēge shì yìmíng fēixíngyuán.",
+        targetTranslation = "Kakak laki-laki adalah seorang pilot.",
+        sentenceWithBlank = "____ 是 一名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "飞行员。:fēixíngyuán.", "一名:yìmíng", "是:shì"),
+        correctAnswer = "哥哥,飞行员。",
+        audioToSpeak = "哥哥是一名飞行员。"
+    ),
+    Exercise(
+        id = "u167_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机开始飞行了。",
+        targetPinyin = "Fēijī kāishǐ fēixíng le.",
+        targetTranslation = "Pesawat sudah mulai terbang.",
+        sentenceWithBlank = "____ 开始 飞行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "了。:le.", "开始:kāishǐ", "飞行:fēixíng"),
+        correctAnswer = "飞机,了。",
+        audioToSpeak = "飞机开始飞行了。"
+    ),
+    Exercise(
         id = "u167_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

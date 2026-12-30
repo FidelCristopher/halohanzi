@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u121_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我遇到了一位熟人。",
+        targetPinyin = "Wǒ yùdào le yíwèi shúrén.",
+        targetTranslation = "Saya bertemu seorang kenalan.",
+        dialogueSpeakerText = "他没有任何敌人。",
+        dialogueSpeakerPinyin = "Tā méiyǒu rènhé dírén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "遇到:yùdào", "熟人。:shúrén.", "一位:yíwèi", "我:Wǒ"),
+        correctAnswer = "我,遇到,了,一位,熟人。",
+        audioToSpeak = "我遇到了一位熟人。"
+    ),
+    Exercise(
+        id = "u121_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他没有任何敌人。",
+        targetPinyin = "Tā méiyǒu rènhé dírén.",
+        targetTranslation = "Dia tidak memiliki musuh sama sekali.",
+        dialogueSpeakerText = "我遇到了一位熟人。",
+        dialogueSpeakerPinyin = "Wǒ yùdào le yíwèi shúrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("敌人。:dírén.", "任何:rènhé", "没有:méiyǒu", "他:Tā"),
+        correctAnswer = "他,没有,任何,敌人。",
+        audioToSpeak = "他没有任何敌人。"
+    ),
+    Exercise(
+        id = "u121_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我遇到了一位熟人。",
+        targetPinyin = "Wǒ yùdào le yíwèi shúrén.",
+        targetTranslation = "Saya bertemu seorang kenalan.",
+        sentenceWithBlank = "____ 遇到 了 一位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "熟人。:shúrén.", "了:le", "遇到:yùdào"),
+        correctAnswer = "我,熟人。",
+        audioToSpeak = "我遇到了一位熟人。"
+    ),
+    Exercise(
+        id = "u121_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他没有任何敌人。",
+        targetPinyin = "Tā méiyǒu rènhé dírén.",
+        targetTranslation = "Dia tidak memiliki musuh sama sekali.",
+        sentenceWithBlank = "____ 没有 任何 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "敌人。:dírén.", "任何:rènhé", "没有:méiyǒu"),
+        correctAnswer = "他,敌人。",
+        audioToSpeak = "他没有任何敌人。"
+    ),
+    Exercise(
         id = "u121_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

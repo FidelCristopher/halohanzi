@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab252Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u252_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们队在决赛中击败了卫冕冠军",
+        targetPinyin = "Wǒmen duìzài juésài zhōng jībài le wèimiǎn guànjūn",
+        targetTranslation = "Tim kami mengalahkan juara bertahan di babak final.",
+        dialogueSpeakerText = "这包饼干的净含量是两百克",
+        dialogueSpeakerPinyin = "Zhèbāo bǐnggān de jìng hánliàng shì liǎngbǎi kè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冠军:guànjūn", "了:le", "击败:jībài", "中:zhōng", "队在:duìzài", "卫冕:wèimiǎn", "我们:Wǒmen", "决赛:juésài"),
+        correctAnswer = "我们,队在,决赛,中,击败,了,卫冕,冠军",
+        audioToSpeak = "我们队在决赛中击败了卫冕冠军。"
+    ),
+    Exercise(
+        id = "u252_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这包饼干的净含量是两百克",
+        targetPinyin = "Zhèbāo bǐnggān de jìng hánliàng shì liǎngbǎi kè",
+        targetTranslation = "Berat bersih sebungkus biskuit ini adalah dua ratus gram.",
+        dialogueSpeakerText = "我们队在决赛中击败了卫冕冠军",
+        dialogueSpeakerPinyin = "Wǒmen duìzài juésài zhōng jībài le wèimiǎn guànjūn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("两百:liǎngbǎi", "是:shì", "这包:Zhèbāo", "净:jìng", "克:kè", "含量:hánliàng", "饼干:bǐnggān", "的:de"),
+        correctAnswer = "这包,饼干,的,净,含量,是,两百,克",
+        audioToSpeak = "这包饼干的净含量是两百克。"
+    ),
+    Exercise(
+        id = "u252_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们队在决赛中击败了卫冕冠军",
+        targetPinyin = "Wǒmen duìzài juésài zhōng jībài le wèimiǎn guànjūn",
+        targetTranslation = "Tim kami mengalahkan juara bertahan di babak final.",
+        sentenceWithBlank = "____ 队在 决赛 中 击败 了 卫冕 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "冠军:guànjūn", "了:le", "击败:jībài"),
+        correctAnswer = "我们,冠军",
+        audioToSpeak = "我们队在决赛中击败了卫冕冠军。"
+    ),
+    Exercise(
+        id = "u252_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这包饼干的净含量是两百克",
+        targetPinyin = "Zhèbāo bǐnggān de jìng hánliàng shì liǎngbǎi kè",
+        targetTranslation = "Berat bersih sebungkus biskuit ini adalah dua ratus gram.",
+        sentenceWithBlank = "____ 饼干 的 净 含量 是 两百 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这包:Zhèbāo", "克:kè", "两百:liǎngbǎi", "是:shì"),
+        correctAnswer = "这包,克",
+        audioToSpeak = "这包饼干的净含量是两百克。"
+    ),
+    Exercise(
         id = "u252_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

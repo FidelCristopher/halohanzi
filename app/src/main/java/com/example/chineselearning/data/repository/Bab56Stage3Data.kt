@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u56_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "母亲很忙。",
+        targetPinyin = "Mǔqīn hěn máng.",
+        targetTranslation = "Ibu sangat sibuk.",
+        dialogueSpeakerText = "她们是母女。",
+        dialogueSpeakerPinyin = "Tāmen shì mǔnǚ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "母亲:Mǔqīn", "忙。:máng."),
+        correctAnswer = "母亲,很,忙。",
+        audioToSpeak = "母亲很忙。"
+    ),
+    Exercise(
+        id = "u56_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她们是母女。",
+        targetPinyin = "Tāmen shì mǔnǚ.",
+        targetTranslation = "Mereka adalah ibu dan putri.",
+        dialogueSpeakerText = "母亲很忙。",
+        dialogueSpeakerPinyin = "Mǔqīn hěn máng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("母女。:mǔnǚ.", "她们:Tāmen", "是:shì"),
+        correctAnswer = "她们,是,母女。",
+        audioToSpeak = "她们是母女。"
+    ),
+    Exercise(
+        id = "u56_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "母亲很忙。",
+        targetPinyin = "Mǔqīn hěn máng.",
+        targetTranslation = "Ibu sangat sibuk.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("母亲:Mǔqīn", "忙。:máng.", "很:hěn", "母女。:mǔnǚ."),
+        correctAnswer = "母亲,忙。",
+        audioToSpeak = "母亲很忙。"
+    ),
+    Exercise(
+        id = "u56_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她们是母女。",
+        targetPinyin = "Tāmen shì mǔnǚ.",
+        targetTranslation = "Mereka adalah ibu dan putri.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她们:Tāmen", "母女。:mǔnǚ.", "是:shì", "很:hěn"),
+        correctAnswer = "她们,母女。",
+        audioToSpeak = "她们是母女。"
+    ),
+    Exercise(
         id = "u56_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

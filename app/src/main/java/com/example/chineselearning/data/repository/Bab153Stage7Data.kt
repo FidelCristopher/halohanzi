@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u153_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她最近在减肥。",
+        targetPinyin = "Tā zuìjìn zài jiǎnféi.",
+        targetTranslation = "Dia belakangan ini sedang diet.",
+        dialogueSpeakerText = "明天就是除夕了。",
+        dialogueSpeakerPinyin = "Míngtiān jiùshì chúxī le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她:Tā", "最近:zuìjìn", "减肥。:jiǎnféi.", "在:zài"),
+        correctAnswer = "她,最近,在,减肥。",
+        audioToSpeak = "她最近在减肥。"
+    ),
+    Exercise(
+        id = "u153_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天就是除夕了。",
+        targetPinyin = "Míngtiān jiùshì chúxī le.",
+        targetTranslation = "Besok sudah Malam Tahun Baru Imlek.",
+        dialogueSpeakerText = "她最近在减肥。",
+        dialogueSpeakerPinyin = "Tā zuìjìn zài jiǎnféi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("除夕:chúxī", "明天:Míngtiān", "就是:jiùshì", "了。:le."),
+        correctAnswer = "明天,就是,除夕,了。",
+        audioToSpeak = "明天就是除夕了。"
+    ),
+    Exercise(
+        id = "u153_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她最近在减肥。",
+        targetPinyin = "Tā zuìjìn zài jiǎnféi.",
+        targetTranslation = "Dia belakangan ini sedang diet.",
+        sentenceWithBlank = "____ 最近 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "减肥。:jiǎnféi.", "最近:zuìjìn", "在:zài"),
+        correctAnswer = "她,减肥。",
+        audioToSpeak = "她最近在减肥。"
+    ),
+    Exercise(
+        id = "u153_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天就是除夕了。",
+        targetPinyin = "Míngtiān jiùshì chúxī le.",
+        targetTranslation = "Besok sudah Malam Tahun Baru Imlek.",
+        sentenceWithBlank = "____ 就是 除夕 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "了。:le.", "除夕:chúxī", "就是:jiùshì"),
+        correctAnswer = "明天,了。",
+        audioToSpeak = "明天就是除夕了。"
+    ),
+    Exercise(
         id = "u153_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab30Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u30_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下周我有空",
+        targetPinyin = "Xià zhōu wǒ yǒu kòng",
+        targetTranslation = "Pekan depan saya ada waktu luang.",
+        dialogueSpeakerText = "今天晴天很暖和",
+        dialogueSpeakerPinyin = "Jīntiān qíng tiān hěn nuǎnhuo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("空:kòng", "下:Xià", "我:wǒ", "周:zhōu", "有:yǒu"),
+        correctAnswer = "下,周,我,有,空",
+        audioToSpeak = "下周我有空。"
+    ),
+    Exercise(
+        id = "u30_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天晴天很暖和",
+        targetPinyin = "Jīntiān qíng tiān hěn nuǎnhuo",
+        targetTranslation = "Hari ini cerah dan sangat hangat.",
+        dialogueSpeakerText = "下周我有空",
+        dialogueSpeakerPinyin = "Xià zhōu wǒ yǒu kòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "天:tiān", "很:hěn", "暖和:nuǎnhuo", "晴:qíng"),
+        correctAnswer = "今天,晴,天,很,暖和",
+        audioToSpeak = "今天晴天很暖和。"
+    ),
+    Exercise(
+        id = "u30_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下周我有空",
+        targetPinyin = "Xià zhōu wǒ yǒu kòng",
+        targetTranslation = "Pekan depan saya ada waktu luang.",
+        sentenceWithBlank = "____ 周 我 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下:Xià", "空:kòng", "我:wǒ", "周:zhōu"),
+        correctAnswer = "下,空",
+        audioToSpeak = "下周我有空。"
+    ),
+    Exercise(
+        id = "u30_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天晴天很暖和",
+        targetPinyin = "Jīntiān qíng tiān hěn nuǎnhuo",
+        targetTranslation = "Hari ini cerah dan sangat hangat.",
+        sentenceWithBlank = "____ 晴 天 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "暖和:nuǎnhuo", "天:tiān", "很:hěn"),
+        correctAnswer = "今天,暖和",
+        audioToSpeak = "今天晴天很暖和。"
+    ),
+    Exercise(
         id = "u30_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

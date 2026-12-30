@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u4_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下午三点见",
+        targetPinyin = "Xiàwǔ sān diǎn jiàn",
+        targetTranslation = "Sampai jumpa pukul tiga sore.",
+        dialogueSpeakerText = "朋友们明天再见",
+        dialogueSpeakerPinyin = "Péngyou men míngtiān zàijiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("见:jiàn", "点:diǎn", "下午:Xiàwǔ", "三:sān"),
+        correctAnswer = "下午,三,点,见",
+        audioToSpeak = "下午三点见。"
+    ),
+    Exercise(
+        id = "u4_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "朋友们明天再见",
+        targetPinyin = "Péngyou men míngtiān zàijiàn",
+        targetTranslation = "Teman-teman, sampai jumpa besok.",
+        dialogueSpeakerText = "下午三点见",
+        dialogueSpeakerPinyin = "Xiàwǔ sān diǎn jiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("再见:zàijiàn", "们:men", "明天:míngtiān", "朋友:Péngyou"),
+        correctAnswer = "朋友,们,明天,再见",
+        audioToSpeak = "朋友们明天再见。"
+    ),
+    Exercise(
+        id = "u4_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下午三点见",
+        targetPinyin = "Xiàwǔ sān diǎn jiàn",
+        targetTranslation = "Sampai jumpa pukul tiga sore.",
+        sentenceWithBlank = "____ 三 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下午:Xiàwǔ", "见:jiàn", "点:diǎn", "三:sān"),
+        correctAnswer = "下午,见",
+        audioToSpeak = "下午三点见。"
+    ),
+    Exercise(
+        id = "u4_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "朋友们明天再见",
+        targetPinyin = "Péngyou men míngtiān zàijiàn",
+        targetTranslation = "Teman-teman, sampai jumpa besok.",
+        sentenceWithBlank = "____ 们 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("朋友:Péngyou", "再见:zàijiàn", "们:men", "明天:míngtiān"),
+        correctAnswer = "朋友,再见",
+        audioToSpeak = "朋友们明天再见。"
+    ),
+    Exercise(
         id = "u4_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

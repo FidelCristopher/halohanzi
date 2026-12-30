@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u194_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做生意最重要的就是讲诚信",
+        targetPinyin = "Zuò shēngyi zuì zhòngyào de jiùshì jiǎng chéngxìn",
+        targetTranslation = "Berbisnis yang paling penting adalah menjaga integritas.",
+        dialogueSpeakerText = "她是一位非常值得信赖的伙伴",
+        dialogueSpeakerPinyin = "Tā shì yí wèi fēicháng zhídé xìnlài de huǒbàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("做:Zuò", "讲:jiǎng", "诚信:chéngxìn", "就是:jiùshì", "重要:zhòngyào", "的:de", "最:zuì", "生意:shēngyi"),
+        correctAnswer = "做,生意,最,重要,的,就是,讲,诚信",
+        audioToSpeak = "做生意最重要的就是讲诚信"
+    ),
+    Exercise(
+        id = "u194_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是一位非常值得信赖的伙伴",
+        targetPinyin = "Tā shì yí wèi fēicháng zhídé xìnlài de huǒbàn",
+        targetTranslation = "Dia adalah rekan yang sangat layak dipercaya.",
+        dialogueSpeakerText = "做生意最重要的就是讲诚信",
+        dialogueSpeakerPinyin = "Zuò shēngyi zuì zhòngyào de jiùshì jiǎng chéngxìn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "非常:fēicháng", "是:shì", "信赖:xìnlài", "位:wèi", "她:Tā", "一:yí", "值得:zhídé", "伙伴:huǒbàn"),
+        correctAnswer = "她,是,一,位,非常,值得,信赖,的,伙伴",
+        audioToSpeak = "她是一位非常值得信赖的伙伴"
+    ),
+    Exercise(
+        id = "u194_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做生意最重要的就是讲诚信",
+        targetPinyin = "Zuò shēngyi zuì zhòngyào de jiùshì jiǎng chéngxìn",
+        targetTranslation = "Berbisnis yang paling penting adalah menjaga integritas.",
+        sentenceWithBlank = "____ 生意 最 重要 的 就是 讲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做:Zuò", "诚信:chéngxìn", "讲:jiǎng", "就是:jiùshì"),
+        correctAnswer = "做,诚信",
+        audioToSpeak = "做生意最重要的就是讲诚信"
+    ),
+    Exercise(
+        id = "u194_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是一位非常值得信赖的伙伴",
+        targetPinyin = "Tā shì yí wèi fēicháng zhídé xìnlài de huǒbàn",
+        targetTranslation = "Dia adalah rekan yang sangat layak dipercaya.",
+        sentenceWithBlank = "____ 是 一 位 非常 值得 信赖 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "伙伴:huǒbàn", "的:de", "非常:fēicháng"),
+        correctAnswer = "她,伙伴",
+        audioToSpeak = "她是一位非常值得信赖的伙伴"
+    ),
+    Exercise(
         id = "u194_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

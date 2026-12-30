@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u253_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "导游带领我们参观了古老的博物馆",
+        targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
+        targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
+        dialogueSpeakerText = "队长率领全队赢得了联赛冠军",
+        dialogueSpeakerPinyin = "Duìzhǎng shuàilǐng quánduì yíngdé le liánsài guànjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("导游:Dǎoyóu", "带领:dàilǐng", "博物馆:bówùguǎn", "参观:cānguān", "古老的:gǔlǎode", "我们:wǒmen", "了:le"),
+        correctAnswer = "导游,带领,我们,参观,了,古老的,博物馆",
+        audioToSpeak = "导游带领我们参观了古老的博物馆。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "队长率领全队赢得了联赛冠军",
+        targetPinyin = "Duìzhǎng shuàilǐng quánduì yíngdé le liánsài guànjūn",
+        targetTranslation = "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
+        dialogueSpeakerText = "导游带领我们参观了古老的博物馆",
+        dialogueSpeakerPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "全队:quánduì", "赢得:yíngdé", "率领:shuàilǐng", "队长:Duìzhǎng", "联赛:liánsài", "冠军:guànjūn"),
+        correctAnswer = "队长,率领,全队,赢得,了,联赛,冠军",
+        audioToSpeak = "队长率领全队赢得了联赛冠军。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "导游带领我们参观了古老的博物馆",
+        targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
+        targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
+        sentenceWithBlank = "____ 带领 我们 参观 了 古老的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("导游:Dǎoyóu", "博物馆:bówùguǎn", "带领:dàilǐng", "参观:cānguān"),
+        correctAnswer = "导游,博物馆",
+        audioToSpeak = "导游带领我们参观了古老的博物馆。"
+    ),
+    Exercise(
+        id = "u253_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "队长率领全队赢得了联赛冠军",
+        targetPinyin = "Duìzhǎng shuàilǐng quánduì yíngdé le liánsài guànjūn",
+        targetTranslation = "Kapten memimpin seluruh tim memenangkan gelar juara liga.",
+        sentenceWithBlank = "____ 率领 全队 赢得 了 联赛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("队长:Duìzhǎng", "冠军:guànjūn", "了:le", "全队:quánduì"),
+        correctAnswer = "队长,冠军",
+        audioToSpeak = "队长率领全队赢得了联赛冠军。"
+    ),
+    Exercise(
         id = "u253_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

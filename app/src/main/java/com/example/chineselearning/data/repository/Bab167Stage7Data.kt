@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u167_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请输入你的名字。",
+        targetPinyin = "Qǐng shūrù nǐ de míngzi.",
+        targetTranslation = "Silakan masukkan nama kamu.",
+        dialogueSpeakerText = "他们在运东西。",
+        dialogueSpeakerPinyin = "Tāmen zài yùn dōngxi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "输入:shūrù", "的:de", "名字。:míngzi.", "你:nǐ"),
+        correctAnswer = "请,输入,你,的,名字。",
+        audioToSpeak = "请输入你的名字。"
+    ),
+    Exercise(
+        id = "u167_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们在运东西。",
+        targetPinyin = "Tāmen zài yùn dōngxi.",
+        targetTranslation = "Mereka sedang mengangkut barang.",
+        dialogueSpeakerText = "请输入你的名字。",
+        dialogueSpeakerPinyin = "Qǐng shūrù nǐ de míngzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他们:Tāmen", "在:zài", "东西。:dōngxi.", "运:yùn"),
+        correctAnswer = "他们,在,运,东西。",
+        audioToSpeak = "他们在运东西。"
+    ),
+    Exercise(
+        id = "u167_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请输入你的名字。",
+        targetPinyin = "Qǐng shūrù nǐ de míngzi.",
+        targetTranslation = "Silakan masukkan nama kamu.",
+        sentenceWithBlank = "____ 输入 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "名字。:míngzi.", "输入:shūrù", "的:de"),
+        correctAnswer = "请,名字。",
+        audioToSpeak = "请输入你的名字。"
+    ),
+    Exercise(
+        id = "u167_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们在运东西。",
+        targetPinyin = "Tāmen zài yùn dōngxi.",
+        targetTranslation = "Mereka sedang mengangkut barang.",
+        sentenceWithBlank = "____ 在 运 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "东西。:dōngxi.", "在:zài", "运:yùn"),
+        correctAnswer = "他们,东西。",
+        audioToSpeak = "他们在运东西。"
+    ),
+    Exercise(
         id = "u167_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u253_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气转凉了记得及时添衣服",
+        targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
+        targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+        dialogueSpeakerText = "气象局发布了明天有大风的预警",
+        dialogueSpeakerPinyin = "Qìxiàngjú fābùle míngtiān yǒu dàfēng de yùjǐng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("转凉:zhuǎnliáng", "天气:Tiānqì", "记得:jìde", "了:le", "添:tiān", "衣服:yīfu", "及时:jíshí"),
+        correctAnswer = "天气,转凉,了,记得,及时,添,衣服",
+        audioToSpeak = "天气转凉了记得及时添衣服。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "气象局发布了明天有大风的预警",
+        targetPinyin = "Qìxiàngjú fābùle míngtiān yǒu dàfēng de yùjǐng",
+        targetTranslation = "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
+        dialogueSpeakerText = "天气转凉了记得及时添衣服",
+        dialogueSpeakerPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "预警:yùjǐng", "明天:míngtiān", "发布了:fābùle", "大风:dàfēng", "的:de", "气象局:Qìxiàngjú"),
+        correctAnswer = "气象局,发布了,明天,有,大风,的,预警",
+        audioToSpeak = "气象局发布了明天有大风的预警。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气转凉了记得及时添衣服",
+        targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
+        targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
+        sentenceWithBlank = "____ 转凉 了 记得 及时 添 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "衣服:yīfu", "转凉:zhuǎnliáng", "记得:jìde"),
+        correctAnswer = "天气,衣服",
+        audioToSpeak = "天气转凉了记得及时添衣服。"
+    ),
+    Exercise(
+        id = "u253_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "气象局发布了明天有大风的预警",
+        targetPinyin = "Qìxiàngjú fābùle míngtiān yǒu dàfēng de yùjǐng",
+        targetTranslation = "Badan meteorologi mengeluarkan peringatan angin kencang untuk besok.",
+        sentenceWithBlank = "____ 发布了 明天 有 大风 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("气象局:Qìxiàngjú", "预警:yùjǐng", "有:yǒu", "明天:míngtiān"),
+        correctAnswer = "气象局,预警",
+        audioToSpeak = "气象局发布了明天有大风的预警。"
+    ),
+    Exercise(
         id = "u253_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

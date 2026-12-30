@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u64_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他会中国功夫。",
+        targetPinyin = "Tā huì Zhōngguó gōngfu.",
+        targetTranslation = "Dia bisa kungfu Tiongkok.",
+        dialogueSpeakerText = "真巧，又见你！",
+        dialogueSpeakerPinyin = "Zhēn qiǎo, yòu jiàn nǐ!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("功夫。:gōngfu.", "会:huì", "中国:Zhōngguó", "他:Tā"),
+        correctAnswer = "他,会,中国,功夫。",
+        audioToSpeak = "他会中国功夫。"
+    ),
+    Exercise(
+        id = "u64_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真巧，又见你！",
+        targetPinyin = "Zhēn qiǎo, yòu jiàn nǐ!",
+        targetTranslation = "Kebetulan sekali, bertemu kamu lagi!",
+        dialogueSpeakerText = "他会中国功夫。",
+        dialogueSpeakerPinyin = "Tā huì Zhōngguó gōngfu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("巧，:qiǎo,", "真:Zhēn", "你！:nǐ!", "又:yòu", "见:jiàn"),
+        correctAnswer = "真,巧，,又,见,你！",
+        audioToSpeak = "真巧，又见你！"
+    ),
+    Exercise(
+        id = "u64_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他会中国功夫。",
+        targetPinyin = "Tā huì Zhōngguó gōngfu.",
+        targetTranslation = "Dia bisa kungfu Tiongkok.",
+        sentenceWithBlank = "____ 会 中国 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "功夫。:gōngfu.", "会:huì", "中国:Zhōngguó"),
+        correctAnswer = "他,功夫。",
+        audioToSpeak = "他会中国功夫。"
+    ),
+    Exercise(
+        id = "u64_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真巧，又见你！",
+        targetPinyin = "Zhēn qiǎo, yòu jiàn nǐ!",
+        targetTranslation = "Kebetulan sekali, bertemu kamu lagi!",
+        sentenceWithBlank = "____ 巧， 又 见 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真:Zhēn", "你！:nǐ!", "巧，:qiǎo,", "又:yòu"),
+        correctAnswer = "真,你！",
+        audioToSpeak = "真巧，又见你！"
+    ),
+    Exercise(
         id = "u64_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

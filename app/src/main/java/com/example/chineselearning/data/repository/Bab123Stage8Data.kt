@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u123_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她今天发挥很好。",
+        targetPinyin = "Tā jīntiān fāhuī hěn hǎo.",
+        targetTranslation = "Penampilannya hari ini sangat baik.",
+        dialogueSpeakerText = "我明年想去欧洲。",
+        dialogueSpeakerPinyin = "Wǒ míngnián xiǎng qù Ōuzhōu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "她:Tā", "发挥:fāhuī", "好。:hǎo.", "今天:jīntiān"),
+        correctAnswer = "她,今天,发挥,很,好。",
+        audioToSpeak = "她今天发挥很好。"
+    ),
+    Exercise(
+        id = "u123_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我明年想去欧洲。",
+        targetPinyin = "Wǒ míngnián xiǎng qù Ōuzhōu.",
+        targetTranslation = "Tahun depan saya ingin pergi ke Eropa.",
+        dialogueSpeakerText = "她今天发挥很好。",
+        dialogueSpeakerPinyin = "Tā jīntiān fāhuī hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "欧洲。:Ōuzhōu.", "想:xiǎng", "明年:míngnián", "去:qù"),
+        correctAnswer = "我,明年,想,去,欧洲。",
+        audioToSpeak = "我明年想去欧洲。"
+    ),
+    Exercise(
+        id = "u123_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她今天发挥很好。",
+        targetPinyin = "Tā jīntiān fāhuī hěn hǎo.",
+        targetTranslation = "Penampilannya hari ini sangat baik.",
+        sentenceWithBlank = "____ 今天 发挥 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好。:hǎo.", "很:hěn", "发挥:fāhuī"),
+        correctAnswer = "她,好。",
+        audioToSpeak = "她今天发挥很好。"
+    ),
+    Exercise(
+        id = "u123_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我明年想去欧洲。",
+        targetPinyin = "Wǒ míngnián xiǎng qù Ōuzhōu.",
+        targetTranslation = "Tahun depan saya ingin pergi ke Eropa.",
+        sentenceWithBlank = "____ 明年 想 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "欧洲。:Ōuzhōu.", "想:xiǎng", "明年:míngnián"),
+        correctAnswer = "我,欧洲。",
+        audioToSpeak = "我明年想去欧洲。"
+    ),
+    Exercise(
         id = "u123_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

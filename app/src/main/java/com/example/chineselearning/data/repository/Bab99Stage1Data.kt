@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u99_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请改一下时间。",
+        targetPinyin = "Qǐng gǎi yíxià shíjiān.",
+        targetTranslation = "Tolong ubah waktunya sebentar.",
+        dialogueSpeakerText = "前面向左转。",
+        dialogueSpeakerPinyin = "Qiánmiàn xiàng zuǒ zhuǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "时间。:shíjiān.", "改:gǎi", "一下:yíxià"),
+        correctAnswer = "请,改,一下,时间。",
+        audioToSpeak = "请改一下时间。"
+    ),
+    Exercise(
+        id = "u99_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面向左转。",
+        targetPinyin = "Qiánmiàn xiàng zuǒ zhuǎn.",
+        targetTranslation = "Di depan belok ke kiri.",
+        dialogueSpeakerText = "请改一下时间。",
+        dialogueSpeakerPinyin = "Qǐng gǎi yíxià shíjiān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("转。:zhuǎn.", "左:zuǒ", "向:xiàng", "前面:Qiánmiàn"),
+        correctAnswer = "前面,向,左,转。",
+        audioToSpeak = "前面向左转。"
+    ),
+    Exercise(
+        id = "u99_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请改一下时间。",
+        targetPinyin = "Qǐng gǎi yíxià shíjiān.",
+        targetTranslation = "Tolong ubah waktunya sebentar.",
+        sentenceWithBlank = "____ 改 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "时间。:shíjiān.", "改:gǎi", "一下:yíxià"),
+        correctAnswer = "请,时间。",
+        audioToSpeak = "请改一下时间。"
+    ),
+    Exercise(
+        id = "u99_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面向左转。",
+        targetPinyin = "Qiánmiàn xiàng zuǒ zhuǎn.",
+        targetTranslation = "Di depan belok ke kiri.",
+        sentenceWithBlank = "____ 向 左 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "转。:zhuǎn.", "左:zuǒ", "向:xiàng"),
+        correctAnswer = "前面,转。",
+        audioToSpeak = "前面向左转。"
+    ),
+    Exercise(
         id = "u99_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

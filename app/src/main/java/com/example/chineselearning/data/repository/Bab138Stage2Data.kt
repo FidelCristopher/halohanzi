@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u138_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们种植树木。",
+        targetPinyin = "Wǒmen zhòngzhí shùmù.",
+        targetTranslation = "Kami menanam pepohonan.",
+        dialogueSpeakerText = "这是花种子。",
+        dialogueSpeakerPinyin = "Zhè shì huā zhǒngzi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("种植:zhòngzhí", "我们:Wǒmen", "树木。:shùmù."),
+        correctAnswer = "我们,种植,树木。",
+        audioToSpeak = "我们种植树木。"
+    ),
+    Exercise(
+        id = "u138_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是花种子。",
+        targetPinyin = "Zhè shì huā zhǒngzi.",
+        targetTranslation = "Ini adalah benih bunga.",
+        dialogueSpeakerText = "我们种植树木。",
+        dialogueSpeakerPinyin = "Wǒmen zhòngzhí shùmù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "种子。:zhǒngzi.", "花:huā", "是:shì"),
+        correctAnswer = "这,是,花,种子。",
+        audioToSpeak = "这是花种子。"
+    ),
+    Exercise(
+        id = "u138_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们种植树木。",
+        targetPinyin = "Wǒmen zhòngzhí shùmù.",
+        targetTranslation = "Kami menanam pepohonan.",
+        sentenceWithBlank = "____ 种植 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "树木。:shùmù.", "种植:zhòngzhí", "这:Zhè"),
+        correctAnswer = "我们,树木。",
+        audioToSpeak = "我们种植树木。"
+    ),
+    Exercise(
+        id = "u138_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是花种子。",
+        targetPinyin = "Zhè shì huā zhǒngzi.",
+        targetTranslation = "Ini adalah benih bunga.",
+        sentenceWithBlank = "____ 是 花 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "种子。:zhǒngzi.", "花:huā", "是:shì"),
+        correctAnswer = "这,种子。",
+        audioToSpeak = "这是花种子。"
+    ),
+    Exercise(
         id = "u138_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

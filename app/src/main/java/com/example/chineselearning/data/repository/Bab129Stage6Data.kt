@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u129_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的头发湿了。",
+        targetPinyin = "Wǒde tóufa shī le.",
+        targetTranslation = "Rambut saya basah.",
+        dialogueSpeakerText = "绳子突然断了。",
+        dialogueSpeakerPinyin = "Shéngzi tūrán duàn le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "湿:shī", "头发:tóufa", "我的:Wǒde"),
+        correctAnswer = "我的,头发,湿,了。",
+        audioToSpeak = "我的头发湿了。"
+    ),
+    Exercise(
+        id = "u129_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "绳子突然断了。",
+        targetPinyin = "Shéngzi tūrán duàn le.",
+        targetTranslation = "Talinya tiba-tiba putus.",
+        dialogueSpeakerText = "我的头发湿了。",
+        dialogueSpeakerPinyin = "Wǒde tóufa shī le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("突然:tūrán", "断:duàn", "绳子:Shéngzi", "了。:le."),
+        correctAnswer = "绳子,突然,断,了。",
+        audioToSpeak = "绳子突然断了。"
+    ),
+    Exercise(
+        id = "u129_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的头发湿了。",
+        targetPinyin = "Wǒde tóufa shī le.",
+        targetTranslation = "Rambut saya basah.",
+        sentenceWithBlank = "____ 头发 湿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "了。:le.", "湿:shī", "头发:tóufa"),
+        correctAnswer = "我的,了。",
+        audioToSpeak = "我的头发湿了。"
+    ),
+    Exercise(
+        id = "u129_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "绳子突然断了。",
+        targetPinyin = "Shéngzi tūrán duàn le.",
+        targetTranslation = "Talinya tiba-tiba putus.",
+        sentenceWithBlank = "____ 突然 断 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("绳子:Shéngzi", "了。:le.", "突然:tūrán", "断:duàn"),
+        correctAnswer = "绳子,了。",
+        audioToSpeak = "绳子突然断了。"
+    ),
+    Exercise(
         id = "u129_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

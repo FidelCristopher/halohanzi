@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u249_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学好外语有助于开展文化外交交流",
+        targetPinyin = "Xuéhǎo wàiyǔ yǒuzhùyú kāizhǎn wénhuà wàijiāo jiāoliú",
+        targetTranslation = "Menguasai bahasa asing membantu pertukaran diplomasi budaya.",
+        dialogueSpeakerText = "这场国际展会吸引了众多海内外客商",
+        dialogueSpeakerPinyin = "Zhèchǎng guójì zhǎnhuì xīyǐnle zhòngduō hǎinèiwài kèshāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开展:kāizhǎn", "文化:wénhuà", "交流:jiāoliú", "外语:wàiyǔ", "有助于:yǒuzhùyú", "外交:wàijiāo", "学好:Xuéhǎo"),
+        correctAnswer = "学好,外语,有助于,开展,文化,外交,交流",
+        audioToSpeak = "学好外语有助于开展文化外交交流。"
+    ),
+    Exercise(
+        id = "u249_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这场国际展会吸引了众多海内外客商",
+        targetPinyin = "Zhèchǎng guójì zhǎnhuì xīyǐnle zhòngduō hǎinèiwài kèshāng",
+        targetTranslation = "Pameran internasional ini menarik banyak pebisnis dalam dan luar negeri.",
+        dialogueSpeakerText = "学好外语有助于开展文化外交交流",
+        dialogueSpeakerPinyin = "Xuéhǎo wàiyǔ yǒuzhùyú kāizhǎn wénhuà wàijiāo jiāoliú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吸引了:xīyǐnle", "客商:kèshāng", "海内外:hǎinèiwài", "展会:zhǎnhuì", "这场:Zhèchǎng", "国际:guójì", "众多:zhòngduō"),
+        correctAnswer = "这场,国际,展会,吸引了,众多,海内外,客商",
+        audioToSpeak = "这场国际展会吸引了众多海内外客商。"
+    ),
+    Exercise(
+        id = "u249_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学好外语有助于开展文化外交交流",
+        targetPinyin = "Xuéhǎo wàiyǔ yǒuzhùyú kāizhǎn wénhuà wàijiāo jiāoliú",
+        targetTranslation = "Menguasai bahasa asing membantu pertukaran diplomasi budaya.",
+        sentenceWithBlank = "____ 外语 有助于 开展 文化 外交 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学好:Xuéhǎo", "交流:jiāoliú", "开展:kāizhǎn", "文化:wénhuà"),
+        correctAnswer = "学好,交流",
+        audioToSpeak = "学好外语有助于开展文化外交交流。"
+    ),
+    Exercise(
+        id = "u249_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这场国际展会吸引了众多海内外客商",
+        targetPinyin = "Zhèchǎng guójì zhǎnhuì xīyǐnle zhòngduō hǎinèiwài kèshāng",
+        targetTranslation = "Pameran internasional ini menarik banyak pebisnis dalam dan luar negeri.",
+        sentenceWithBlank = "____ 国际 展会 吸引了 众多 海内外 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这场:Zhèchǎng", "客商:kèshāng", "吸引了:xīyǐnle", "海内外:hǎinèiwài"),
+        correctAnswer = "这场,客商",
+        audioToSpeak = "这场国际展会吸引了众多海内外客商。"
+    ),
+    Exercise(
         id = "u249_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

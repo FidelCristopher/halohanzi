@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u135_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他连忙站起来。",
+        targetPinyin = "Tā liánmáng zhàn qǐlái.",
+        targetTranslation = "Dia buru-buru berdiri.",
+        dialogueSpeakerText = "请帮忙称一下苹果。",
+        dialogueSpeakerPinyin = "Qǐng bāngmáng chēng yíxià píngguǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("连忙:liánmáng", "起来。:qǐlái.", "他:Tā", "站:zhàn"),
+        correctAnswer = "他,连忙,站,起来。",
+        audioToSpeak = "他连忙站起来。"
+    ),
+    Exercise(
+        id = "u135_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮忙称一下苹果。",
+        targetPinyin = "Qǐng bāngmáng chēng yíxià píngguǒ.",
+        targetTranslation = "Tolong bantu timbang apelnya sebentar.",
+        dialogueSpeakerText = "他连忙站起来。",
+        dialogueSpeakerPinyin = "Tā liánmáng zhàn qǐlái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("苹果。:píngguǒ.", "称:chēng", "请:Qǐng", "一下:yíxià", "帮忙:bāngmáng"),
+        correctAnswer = "请,帮忙,称,一下,苹果。",
+        audioToSpeak = "请帮忙称一下苹果。"
+    ),
+    Exercise(
+        id = "u135_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他连忙站起来。",
+        targetPinyin = "Tā liánmáng zhàn qǐlái.",
+        targetTranslation = "Dia buru-buru berdiri.",
+        sentenceWithBlank = "____ 连忙 站 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "起来。:qǐlái.", "连忙:liánmáng", "站:zhàn"),
+        correctAnswer = "他,起来。",
+        audioToSpeak = "他连忙站起来。"
+    ),
+    Exercise(
+        id = "u135_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮忙称一下苹果。",
+        targetPinyin = "Qǐng bāngmáng chēng yíxià píngguǒ.",
+        targetTranslation = "Tolong bantu timbang apelnya sebentar.",
+        sentenceWithBlank = "____ 帮忙 称 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "苹果。:píngguǒ.", "称:chēng", "一下:yíxià"),
+        correctAnswer = "请,苹果。",
+        audioToSpeak = "请帮忙称一下苹果。"
+    ),
+    Exercise(
         id = "u135_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

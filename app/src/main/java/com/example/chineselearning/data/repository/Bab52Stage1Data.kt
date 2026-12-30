@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u52_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把桌子收拾干净",
+        targetPinyin = "Qǐng bǎ zhuōzi shōushi gānjìng",
+        targetTranslation = "Tolong bereskan meja hingga bersih.",
+        dialogueSpeakerText = "蛋糕被弟弟吃光了",
+        dialogueSpeakerPinyin = "Dàngāo bèi dìdi chīguāng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("干净:gānjìng", "桌子:zhuōzi", "请:Qǐng", "把:bǎ", "收拾:shōushi"),
+        correctAnswer = "请,把,桌子,收拾,干净",
+        audioToSpeak = "请把桌子收拾干净。"
+    ),
+    Exercise(
+        id = "u52_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "蛋糕被弟弟吃光了",
+        targetPinyin = "Dàngāo bèi dìdi chīguāng le",
+        targetTranslation = "Kue sudah dimakan habis oleh adik.",
+        dialogueSpeakerText = "请把桌子收拾干净",
+        dialogueSpeakerPinyin = "Qǐng bǎ zhuōzi shōushi gānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("蛋糕:Dàngāo", "吃光:chīguāng", "被:bèi", "弟弟:dìdi", "了:le"),
+        correctAnswer = "蛋糕,被,弟弟,吃光,了",
+        audioToSpeak = "蛋糕被弟弟吃光了。"
+    ),
+    Exercise(
+        id = "u52_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把桌子收拾干净",
+        targetPinyin = "Qǐng bǎ zhuōzi shōushi gānjìng",
+        targetTranslation = "Tolong bereskan meja hingga bersih.",
+        sentenceWithBlank = "____ 把 桌子 收拾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "干净:gānjìng", "桌子:zhuōzi", "把:bǎ"),
+        correctAnswer = "请,干净",
+        audioToSpeak = "请把桌子收拾干净。"
+    ),
+    Exercise(
+        id = "u52_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "蛋糕被弟弟吃光了",
+        targetPinyin = "Dàngāo bèi dìdi chīguāng le",
+        targetTranslation = "Kue sudah dimakan habis oleh adik.",
+        sentenceWithBlank = "____ 被 弟弟 吃光 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("蛋糕:Dàngāo", "了:le", "吃光:chīguāng", "被:bèi"),
+        correctAnswer = "蛋糕,了",
+        audioToSpeak = "蛋糕被弟弟吃光了。"
+    ),
+    Exercise(
         id = "u52_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

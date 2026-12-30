@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u227_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款高端智能手表支持多种运动模式",
+        targetPinyin = "Zhèkuǎn gāoduān zhìnéng shǒubiǎo zhīchí duōzhǒng yùndòng móshì",
+        targetTranslation = "Jam pintar kelas atas ini mendukung berbagai mode olahraga.",
+        dialogueSpeakerText = "从这栋高层建筑可以远眺整座城市",
+        dialogueSpeakerPinyin = "Cóng zhè dòng gāocéng jiànzhù kěyǐ yuǎntiào zhěng zuò chéngshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("智能:zhìnéng", "高端:gāoduān", "多种:duōzhǒng", "这款:Zhèkuǎn", "手表:shǒubiǎo", "支持:zhīchí", "运动:yùndòng", "模式:móshì"),
+        correctAnswer = "这款,高端,智能,手表,支持,多种,运动,模式",
+        audioToSpeak = "这款高端智能手表支持多种运动模式"
+    ),
+    Exercise(
+        id = "u227_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "从这栋高层建筑可以远眺整座城市",
+        targetPinyin = "Cóng zhè dòng gāocéng jiànzhù kěyǐ yuǎntiào zhěng zuò chéngshì",
+        targetTranslation = "Dari gedung bertingkat tinggi ini bisa memandang seluruh kota.",
+        dialogueSpeakerText = "这款高端智能手表支持多种运动模式",
+        dialogueSpeakerPinyin = "Zhèkuǎn gāoduān zhìnéng shǒubiǎo zhīchí duōzhǒng yùndòng móshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("栋:dòng", "建筑:jiànzhù", "这:zhè", "座:zuò", "高层:gāocéng", "远眺:yuǎntiào", "城市:chéngshì", "可以:kěyǐ", "整:zhěng", "从:Cóng"),
+        correctAnswer = "从,这,栋,高层,建筑,可以,远眺,整,座,城市",
+        audioToSpeak = "从这栋高层建筑可以远眺整座城市"
+    ),
+    Exercise(
+        id = "u227_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款高端智能手表支持多种运动模式",
+        targetPinyin = "Zhèkuǎn gāoduān zhìnéng shǒubiǎo zhīchí duōzhǒng yùndòng móshì",
+        targetTranslation = "Jam pintar kelas atas ini mendukung berbagai mode olahraga.",
+        sentenceWithBlank = "____ 高端 智能 手表 支持 多种 运动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "模式:móshì", "智能:zhìnéng", "高端:gāoduān"),
+        correctAnswer = "这款,模式",
+        audioToSpeak = "这款高端智能手表支持多种运动模式"
+    ),
+    Exercise(
+        id = "u227_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "从这栋高层建筑可以远眺整座城市",
+        targetPinyin = "Cóng zhè dòng gāocéng jiànzhù kěyǐ yuǎntiào zhěng zuò chéngshì",
+        targetTranslation = "Dari gedung bertingkat tinggi ini bisa memandang seluruh kota.",
+        sentenceWithBlank = "____ 这 栋 高层 建筑 可以 远眺 整 座 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("从:Cóng", "城市:chéngshì", "栋:dòng", "建筑:jiànzhù"),
+        correctAnswer = "从,城市",
+        audioToSpeak = "从这栋高层建筑可以远眺整座城市"
+    ),
+    Exercise(
         id = "u227_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

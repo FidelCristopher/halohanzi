@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab133Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u133_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面发生了车祸。",
+        targetPinyin = "Qiánmiàn fāshēngle chēhuò.",
+        targetTranslation = "Di depan terjadi kecelakaan mobil.",
+        dialogueSpeakerText = "这件事真让人意外。",
+        dialogueSpeakerPinyin = "Zhèjiànshì zhēn ràngrén yìwài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前面:Qiánmiàn", "车祸。:chēhuò.", "发生了:fāshēngle"),
+        correctAnswer = "前面,发生了,车祸。",
+        audioToSpeak = "前面发生了车祸。"
+    ),
+    Exercise(
+        id = "u133_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事真让人意外。",
+        targetPinyin = "Zhèjiànshì zhēn ràngrén yìwài.",
+        targetTranslation = "Hal ini sungguh tidak terduga.",
+        dialogueSpeakerText = "前面发生了车祸。",
+        dialogueSpeakerPinyin = "Qiánmiàn fāshēngle chēhuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("意外。:yìwài.", "让人:ràngrén", "这件事:Zhèjiànshì", "真:zhēn"),
+        correctAnswer = "这件事,真,让人,意外。",
+        audioToSpeak = "这件事真让人意外。"
+    ),
+    Exercise(
+        id = "u133_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面发生了车祸。",
+        targetPinyin = "Qiánmiàn fāshēngle chēhuò.",
+        targetTranslation = "Di depan terjadi kecelakaan mobil.",
+        sentenceWithBlank = "____ 发生了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "车祸。:chēhuò.", "发生了:fāshēngle", "意外。:yìwài."),
+        correctAnswer = "前面,车祸。",
+        audioToSpeak = "前面发生了车祸。"
+    ),
+    Exercise(
+        id = "u133_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事真让人意外。",
+        targetPinyin = "Zhèjiànshì zhēn ràngrén yìwài.",
+        targetTranslation = "Hal ini sungguh tidak terduga.",
+        sentenceWithBlank = "____ 真 让人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件事:Zhèjiànshì", "意外。:yìwài.", "让人:ràngrén", "真:zhēn"),
+        correctAnswer = "这件事,意外。",
+        audioToSpeak = "这件事真让人意外。"
+    ),
+    Exercise(
         id = "u133_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

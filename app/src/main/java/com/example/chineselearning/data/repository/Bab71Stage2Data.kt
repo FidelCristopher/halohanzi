@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u71_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天商场打折。",
+        targetPinyin = "Jīntiān shāngchǎng dǎzhé.",
+        targetTranslation = "Hari ini mal sedang diskon.",
+        dialogueSpeakerText = "这个价格很合理。",
+        dialogueSpeakerPinyin = "Zhège jiàgé hěn hélǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("商场:shāngchǎng", "今天:Jīntiān", "打折。:dǎzhé."),
+        correctAnswer = "今天,商场,打折。",
+        audioToSpeak = "今天商场打折。"
+    ),
+    Exercise(
+        id = "u71_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个价格很合理。",
+        targetPinyin = "Zhège jiàgé hěn hélǐ.",
+        targetTranslation = "Harga ini sangat masuk akal.",
+        dialogueSpeakerText = "今天商场打折。",
+        dialogueSpeakerPinyin = "Jīntiān shāngchǎng dǎzhé.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("合理。:hélǐ.", "这个:Zhège", "价格:jiàgé", "很:hěn"),
+        correctAnswer = "这个,价格,很,合理。",
+        audioToSpeak = "这个价格很合理。"
+    ),
+    Exercise(
+        id = "u71_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天商场打折。",
+        targetPinyin = "Jīntiān shāngchǎng dǎzhé.",
+        targetTranslation = "Hari ini mal sedang diskon.",
+        sentenceWithBlank = "____ 商场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "打折。:dǎzhé.", "商场:shāngchǎng", "合理。:hélǐ."),
+        correctAnswer = "今天,打折。",
+        audioToSpeak = "今天商场打折。"
+    ),
+    Exercise(
+        id = "u71_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个价格很合理。",
+        targetPinyin = "Zhège jiàgé hěn hélǐ.",
+        targetTranslation = "Harga ini sangat masuk akal.",
+        sentenceWithBlank = "____ 价格 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "合理。:hélǐ.", "价格:jiàgé", "很:hěn"),
+        correctAnswer = "这个,合理。",
+        audioToSpeak = "这个价格很合理。"
+    ),
+    Exercise(
         id = "u71_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u219_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天是许多鸟类筑巢繁殖的季节",
+        targetPinyin = "Chūntiān shì xǔduō niǎolèi zhùcháo fánzhí de jìjié",
+        targetTranslation = "Musim semi adalah musim banyak burung bersarang dan berkembang biak.",
+        dialogueSpeakerText = "海洋馆里巨大的鲨鱼吸引了很多小朋友",
+        dialogueSpeakerPinyin = "Hǎiyángguǎn lǐ jùdà de shāyú xīyǐn le hěnduō xiǎopéngyou",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "春天:Chūntiān", "是:shì", "繁殖:fánzhí", "许多:xǔduō", "季节:jìjié", "筑巢:zhùcháo", "鸟类:niǎolèi"),
+        correctAnswer = "春天,是,许多,鸟类,筑巢,繁殖,的,季节",
+        audioToSpeak = "春天是许多鸟类筑巢繁殖的季节"
+    ),
+    Exercise(
+        id = "u219_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "海洋馆里巨大的鲨鱼吸引了很多小朋友",
+        targetPinyin = "Hǎiyángguǎn lǐ jùdà de shāyú xīyǐn le hěnduō xiǎopéngyou",
+        targetTranslation = "Hiu besar di akuarium menarik perhatian banyak anak-anak.",
+        dialogueSpeakerText = "春天是许多鸟类筑巢繁殖的季节",
+        dialogueSpeakerPinyin = "Chūntiān shì xǔduō niǎolèi zhùcháo fánzhí de jìjié",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("海洋馆:Hǎiyángguǎn", "小朋友:xiǎopéngyou", "的:de", "巨大:jùdà", "很多:hěnduō", "了:le", "里:lǐ", "鲨鱼:shāyú", "吸引:xīyǐn"),
+        correctAnswer = "海洋馆,里,巨大,的,鲨鱼,吸引,了,很多,小朋友",
+        audioToSpeak = "海洋馆里巨大的鲨鱼吸引了很多小朋友"
+    ),
+    Exercise(
+        id = "u219_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天是许多鸟类筑巢繁殖的季节",
+        targetPinyin = "Chūntiān shì xǔduō niǎolèi zhùcháo fánzhí de jìjié",
+        targetTranslation = "Musim semi adalah musim banyak burung bersarang dan berkembang biak.",
+        sentenceWithBlank = "____ 是 许多 鸟类 筑巢 繁殖 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "季节:jìjié", "的:de", "是:shì"),
+        correctAnswer = "春天,季节",
+        audioToSpeak = "春天是许多鸟类筑巢繁殖的季节"
+    ),
+    Exercise(
+        id = "u219_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "海洋馆里巨大的鲨鱼吸引了很多小朋友",
+        targetPinyin = "Hǎiyángguǎn lǐ jùdà de shāyú xīyǐn le hěnduō xiǎopéngyou",
+        targetTranslation = "Hiu besar di akuarium menarik perhatian banyak anak-anak.",
+        sentenceWithBlank = "____ 里 巨大 的 鲨鱼 吸引 了 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("海洋馆:Hǎiyángguǎn", "小朋友:xiǎopéngyou", "的:de", "巨大:jùdà"),
+        correctAnswer = "海洋馆,小朋友",
+        audioToSpeak = "海洋馆里巨大的鲨鱼吸引了很多小朋友"
+    ),
+    Exercise(
         id = "u219_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

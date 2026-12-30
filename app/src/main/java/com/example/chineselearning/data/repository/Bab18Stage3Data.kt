@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u18_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天到处是绿色",
+        targetPinyin = "Chūntiān dàochù shì lǜsè",
+        targetTranslation = "Musim semi di mana-mana berwarna hijau.",
+        dialogueSpeakerText = "这条裤子很舒服",
+        dialogueSpeakerPinyin = "Zhè tiáo kùzi hěn shūfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("春天:Chūntiān", "是:shì", "绿色:lǜsè", "到处:dàochù"),
+        correctAnswer = "春天,到处,是,绿色",
+        audioToSpeak = "春天到处是绿色。"
+    ),
+    Exercise(
+        id = "u18_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条裤子很舒服",
+        targetPinyin = "Zhè tiáo kùzi hěn shūfu",
+        targetTranslation = "Celana ini sangat nyaman.",
+        dialogueSpeakerText = "春天到处是绿色",
+        dialogueSpeakerPinyin = "Chūntiān dàochù shì lǜsè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "舒服:shūfu", "裤子:kùzi", "这:Zhè", "条:tiáo"),
+        correctAnswer = "这,条,裤子,很,舒服",
+        audioToSpeak = "这条裤子很舒服。"
+    ),
+    Exercise(
+        id = "u18_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天到处是绿色",
+        targetPinyin = "Chūntiān dàochù shì lǜsè",
+        targetTranslation = "Musim semi di mana-mana berwarna hijau.",
+        sentenceWithBlank = "____ 到处 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "绿色:lǜsè", "是:shì", "到处:dàochù"),
+        correctAnswer = "春天,绿色",
+        audioToSpeak = "春天到处是绿色。"
+    ),
+    Exercise(
+        id = "u18_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条裤子很舒服",
+        targetPinyin = "Zhè tiáo kùzi hěn shūfu",
+        targetTranslation = "Celana ini sangat nyaman.",
+        sentenceWithBlank = "____ 条 裤子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "舒服:shūfu", "很:hěn", "裤子:kùzi"),
+        correctAnswer = "这,舒服",
+        audioToSpeak = "这条裤子很舒服。"
+    ),
+    Exercise(
         id = "u18_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u7_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你想吃什么",
+        targetPinyin = "Nǐ xiǎng chī shénme",
+        targetTranslation = "Kamu mau makan apa?",
+        dialogueSpeakerText = "多喝点热水",
+        dialogueSpeakerPinyin = "Duō hē diǎn rè shuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "想:xiǎng", "吃:chī", "什么:shénme"),
+        correctAnswer = "你,想,吃,什么",
+        audioToSpeak = "你想吃什么。"
+    ),
+    Exercise(
+        id = "u7_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多喝点热水",
+        targetPinyin = "Duō hē diǎn rè shuǐ",
+        targetTranslation = "Banyak-banyak minum air hangat ya.",
+        dialogueSpeakerText = "你想吃什么",
+        dialogueSpeakerPinyin = "Nǐ xiǎng chī shénme",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("多:Duō", "水:shuǐ", "喝:hē", "热:rè", "点:diǎn"),
+        correctAnswer = "多,喝,点,热,水",
+        audioToSpeak = "多喝点热水。"
+    ),
+    Exercise(
+        id = "u7_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你想吃什么",
+        targetPinyin = "Nǐ xiǎng chī shénme",
+        targetTranslation = "Kamu mau makan apa?",
+        sentenceWithBlank = "____ 想 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "什么:shénme", "想:xiǎng", "吃:chī"),
+        correctAnswer = "你,什么",
+        audioToSpeak = "你想吃什么。"
+    ),
+    Exercise(
+        id = "u7_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多喝点热水",
+        targetPinyin = "Duō hē diǎn rè shuǐ",
+        targetTranslation = "Banyak-banyak minum air hangat ya.",
+        sentenceWithBlank = "____ 喝 点 热 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "水:shuǐ", "喝:hē", "热:rè"),
+        correctAnswer = "多,水",
+        audioToSpeak = "多喝点热水。"
+    ),
+    Exercise(
         id = "u7_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

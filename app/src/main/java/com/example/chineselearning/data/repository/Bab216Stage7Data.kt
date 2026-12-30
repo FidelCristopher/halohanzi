@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u216_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "客厅白色的墙壁上挂着一幅风景画",
+        targetPinyin = "Kètīng báisè de qiángbì shàng guàzhe yì fú fēngjǐnghuà",
+        targetTranslation = "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.",
+        dialogueSpeakerText = "古时候人们常常坐小船渡过这条河",
+        dialogueSpeakerPinyin = "Gǔshíhou rénmen chángcháng zuò xiǎochuán dù guò zhè tiáo hé",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yì", "挂着:guàzhe", "客厅:Kètīng", "幅:fú", "上:shàng", "白色:báisè", "墙壁:qiángbì", "风景画:fēngjǐnghuà", "的:de"),
+        correctAnswer = "客厅,白色,的,墙壁,上,挂着,一,幅,风景画",
+        audioToSpeak = "客厅白色的墙壁上挂着一幅风景画"
+    ),
+    Exercise(
+        id = "u216_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "古时候人们常常坐小船渡过这条河",
+        targetPinyin = "Gǔshíhou rénmen chángcháng zuò xiǎochuán dù guò zhè tiáo hé",
+        targetTranslation = "Zaman dahulu orang sering naik perahu menyeberangi sungai ini.",
+        dialogueSpeakerText = "客厅白色的墙壁上挂着一幅风景画",
+        dialogueSpeakerPinyin = "Kètīng báisè de qiángbì shàng guàzhe yì fú fēngjǐnghuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小船:xiǎochuán", "坐:zuò", "渡:dù", "河:hé", "条:tiáo", "常常:chángcháng", "过:guò", "人们:rénmen", "这:zhè", "古时候:Gǔshíhou"),
+        correctAnswer = "古时候,人们,常常,坐,小船,渡,过,这,条,河",
+        audioToSpeak = "古时候人们常常坐小船渡过这条河"
+    ),
+    Exercise(
+        id = "u216_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "客厅白色的墙壁上挂着一幅风景画",
+        targetPinyin = "Kètīng báisè de qiángbì shàng guàzhe yì fú fēngjǐnghuà",
+        targetTranslation = "Di dinding putih ruang tamu tergantung sebuah lukisan pemandangan.",
+        sentenceWithBlank = "____ 白色 的 墙壁 上 挂着 一 幅 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("客厅:Kètīng", "风景画:fēngjǐnghuà", "一:yì", "挂着:guàzhe"),
+        correctAnswer = "客厅,风景画",
+        audioToSpeak = "客厅白色的墙壁上挂着一幅风景画"
+    ),
+    Exercise(
+        id = "u216_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "古时候人们常常坐小船渡过这条河",
+        targetPinyin = "Gǔshíhou rénmen chángcháng zuò xiǎochuán dù guò zhè tiáo hé",
+        targetTranslation = "Zaman dahulu orang sering naik perahu menyeberangi sungai ini.",
+        sentenceWithBlank = "____ 人们 常常 坐 小船 渡 过 这 条 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("古时候:Gǔshíhou", "河:hé", "小船:xiǎochuán", "坐:zuò"),
+        correctAnswer = "古时候,河",
+        audioToSpeak = "古时候人们常常坐小船渡过这条河"
+    ),
+    Exercise(
         id = "u216_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

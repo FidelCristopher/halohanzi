@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u82_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥骑电动车上班。",
+        targetPinyin = "Gēge qí diàndòngchē shàngbān.",
+        targetTranslation = "Kakak naik motor listrik ke kantor.",
+        dialogueSpeakerText = "我坐动车去南京。",
+        dialogueSpeakerPinyin = "Wǒ zuò dòngchē qù Nánjīng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电动车:diàndòngchē", "骑:qí", "上班。:shàngbān.", "哥哥:Gēge"),
+        correctAnswer = "哥哥,骑,电动车,上班。",
+        audioToSpeak = "哥哥骑电动车上班。"
+    ),
+    Exercise(
+        id = "u82_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐动车去南京。",
+        targetPinyin = "Wǒ zuò dòngchē qù Nánjīng.",
+        targetTranslation = "Saya naik kereta cepat ke Nanjing.",
+        dialogueSpeakerText = "哥哥骑电动车上班。",
+        dialogueSpeakerPinyin = "Gēge qí diàndòngchē shàngbān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "动车:dòngchē", "我:Wǒ", "南京。:Nánjīng.", "坐:zuò"),
+        correctAnswer = "我,坐,动车,去,南京。",
+        audioToSpeak = "我坐动车去南京。"
+    ),
+    Exercise(
+        id = "u82_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥骑电动车上班。",
+        targetPinyin = "Gēge qí diàndòngchē shàngbān.",
+        targetTranslation = "Kakak naik motor listrik ke kantor.",
+        sentenceWithBlank = "____ 骑 电动车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "上班。:shàngbān.", "电动车:diàndòngchē", "骑:qí"),
+        correctAnswer = "哥哥,上班。",
+        audioToSpeak = "哥哥骑电动车上班。"
+    ),
+    Exercise(
+        id = "u82_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐动车去南京。",
+        targetPinyin = "Wǒ zuò dòngchē qù Nánjīng.",
+        targetTranslation = "Saya naik kereta cepat ke Nanjing.",
+        sentenceWithBlank = "____ 坐 动车 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "南京。:Nánjīng.", "去:qù", "动车:dòngchē"),
+        correctAnswer = "我,南京。",
+        audioToSpeak = "我坐动车去南京。"
+    ),
+    Exercise(
         id = "u82_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

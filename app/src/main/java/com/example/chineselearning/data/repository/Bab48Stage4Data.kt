@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u48_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清澈的小河流过村庄",
+        targetPinyin = "Qīngchè dexiǎo hé liúguò cūnzhuāng",
+        targetTranslation = "Sungai kecil yang jernih mengalir melewati desa.",
+        dialogueSpeakerText = "夏夜在海边散步很凉快",
+        dialogueSpeakerPinyin = "Xiàyè zàihǎibiān sànbù hěn liángkuai",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("流过:liúguò", "的小:dexiǎo", "村庄:cūnzhuāng", "河:hé", "清澈:Qīngchè"),
+        correctAnswer = "清澈,的小,河,流过,村庄",
+        audioToSpeak = "清澈的小河流过村庄。"
+    ),
+    Exercise(
+        id = "u48_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏夜在海边散步很凉快",
+        targetPinyin = "Xiàyè zàihǎibiān sànbù hěn liángkuai",
+        targetTranslation = "Malam musim panas jalan santai di tepi laut sangat sejuk.",
+        dialogueSpeakerText = "清澈的小河流过村庄",
+        dialogueSpeakerPinyin = "Qīngchè dexiǎo hé liúguò cūnzhuāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在海边:zàihǎibiān", "凉快:liángkuai", "散步:sànbù", "夏夜:Xiàyè", "很:hěn"),
+        correctAnswer = "夏夜,在海边,散步,很,凉快",
+        audioToSpeak = "夏夜在海边散步很凉快。"
+    ),
+    Exercise(
+        id = "u48_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清澈的小河流过村庄",
+        targetPinyin = "Qīngchè dexiǎo hé liúguò cūnzhuāng",
+        targetTranslation = "Sungai kecil yang jernih mengalir melewati desa.",
+        sentenceWithBlank = "____ 的小 河 流过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清澈:Qīngchè", "村庄:cūnzhuāng", "流过:liúguò", "的小:dexiǎo"),
+        correctAnswer = "清澈,村庄",
+        audioToSpeak = "清澈的小河流过村庄。"
+    ),
+    Exercise(
+        id = "u48_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏夜在海边散步很凉快",
+        targetPinyin = "Xiàyè zàihǎibiān sànbù hěn liángkuai",
+        targetTranslation = "Malam musim panas jalan santai di tepi laut sangat sejuk.",
+        sentenceWithBlank = "____ 在海边 散步 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏夜:Xiàyè", "凉快:liángkuai", "在海边:zàihǎibiān", "散步:sànbù"),
+        correctAnswer = "夏夜,凉快",
+        audioToSpeak = "夏夜在海边散步很凉快。"
+    ),
+    Exercise(
         id = "u48_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
