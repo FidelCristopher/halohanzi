@@ -148,7 +148,7 @@ val bab39Stage1Part1Exercises = listOf(
         targetHanzi = "我们 住 在 海边 宾馆",
         targetPinyin = "Wǒmen zhù zài hǎibiān bīnguǎn",
         targetTranslation = "Kami menginap di hotel tepi pantai.",
-        sentenceWithBlank = "Kami menginap di hotel tepi pantai. (arti 宾馆 = ________)",
+        sentenceWithBlank = "Kami menginap di ________ tepi pantai.",
         options = listOf("tamu", "hotel", "paspor", "wisatawan"),
         correctAnswer = "hotel",
         audioToSpeak = "我们住在海边宾馆。"
@@ -318,7 +318,7 @@ val bab39Stage1Part2Exercises = listOf(
         targetHanzi = "黄金周 期间这个 古镇每天 接待 上万名 游客",
         targetPinyin = "Huángjīnzhōu qījiānzhègè gǔzhènměitiān jiēdài shàngwànmíng yóukè",
         targetTranslation = "Selama pekan liburan kota tua ini menerima puluhan ribu wisatawan setiap hari.",
-        sentenceWithBlank = "Selama pekan liburan kota tua ini menerima puluhan ribu wisatawan setiap hari. (arti 护照 = ________)",
+        sentenceWithBlank = "Arti dari 「护照」 adalah ________.",
         options = listOf("wisatawan", "hotel", "paspor", "tamu"),
         correctAnswer = "paspor",
         audioToSpeak = "黄金周期间这个古镇每天接待上万名游客。"

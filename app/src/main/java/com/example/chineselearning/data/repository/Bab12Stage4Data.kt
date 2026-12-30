@@ -148,7 +148,7 @@ val bab12Stage4Part1Exercises = listOf(
         targetHanzi = "我 用 电脑 办公",
         targetPinyin = "Wǒ yòng diànnǎo bàngōng",
         targetTranslation = "Saya bekerja menggunakan komputer.",
-        sentenceWithBlank = "Saya bekerja menggunakan komputer. (arti 电脑 = ________)",
+        sentenceWithBlank = "Saya bekerja menggunakan ________.",
         options = listOf("berangkat kerja", "komputer", "bekerja", "perusahaan"),
         correctAnswer = "komputer",
         audioToSpeak = "我用电脑办公。"
@@ -318,7 +318,7 @@ val bab12Stage4Part2Exercises = listOf(
         targetHanzi = "这台新 电脑 运行 得 非常 快",
         targetPinyin = "Zhètáixīn diànnǎo yùnxíng de fēicháng kuài",
         targetTranslation = "Komputer baru ini berjalan sangat cepat.",
-        sentenceWithBlank = "Komputer baru ini berjalan sangat cepat. (arti 电脑 = ________)",
+        sentenceWithBlank = "________ baru ini berjalan sangat cepat.",
         options = listOf("perusahaan", "bekerja", "berangkat kerja", "komputer"),
         correctAnswer = "komputer",
         audioToSpeak = "这台新电脑运行得非常快。"

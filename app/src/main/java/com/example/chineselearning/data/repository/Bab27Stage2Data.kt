@@ -148,7 +148,7 @@ val bab27Stage2Part1Exercises = listOf(
         targetHanzi = "阳台 上的 花 开 了",
         targetPinyin = "Yángtái shàngde huā kāi le",
         targetTranslation = "Bunga di balkon sudah mekar.",
-        sentenceWithBlank = "Bunga di balkon sudah mekar. (arti 花 = ________)",
+        sentenceWithBlank = "________ di balkon sudah mekar.",
         options = listOf("hobi", "burung", "melukis", "bunga"),
         correctAnswer = "bunga",
         audioToSpeak = "阳台上的花开了。"
@@ -318,7 +318,7 @@ val bab27Stage2Part2Exercises = listOf(
         targetHanzi = "春天 到了 公园里 到处是 鲜艳 的花",
         targetPinyin = "Chūntiān dàole gōngyuánlǐ dàochùshì xiānyàn dehuā",
         targetTranslation = "Musim semi tiba, di taman penuh bunga berwarna cerah.",
-        sentenceWithBlank = "Musim semi tiba, di taman penuh bunga berwarna cerah. (arti 花 = ________)",
+        sentenceWithBlank = "Musim semi tiba, di taman penuh ________ berwarna cerah.",
         options = listOf("hobi", "burung", "bunga", "melukis"),
         correctAnswer = "bunga",
         audioToSpeak = "春天到了公园里到处是鲜艳的花。"

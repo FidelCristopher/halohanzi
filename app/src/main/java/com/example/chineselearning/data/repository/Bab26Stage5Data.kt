@@ -148,7 +148,7 @@ val bab26Stage5Part1Exercises = listOf(
         targetHanzi = "请 稍微 等 我 一下",
         targetPinyin = "Qǐng shāowēi děng wǒ yíxià",
         targetTranslation = "Tolong tunggu saya sebentar.",
-        sentenceWithBlank = "Tolong tunggu saya sebentar. (arti 等 = ________)",
+        sentenceWithBlank = "Arti dari 「等」 adalah ________.",
         options = listOf("nyaman", "sakit", "kepala", "menunggu"),
         correctAnswer = "menunggu",
         audioToSpeak = "请稍微等我一下。"
@@ -318,7 +318,7 @@ val bab26Stage5Part2Exercises = listOf(
         targetHanzi = "身体 不舒服 一定要 马上 告诉 家人",
         targetPinyin = "Shēntǐ bùshūfu yídìngyào mǎshàng gàosu jiārén",
         targetTranslation = "Kalau badan tidak enak wajib segera beritahu keluarga.",
-        sentenceWithBlank = "Kalau badan tidak enak wajib segera beritahu keluarga. (arti 告诉 = ________)",
+        sentenceWithBlank = "Arti dari 「告诉」 adalah ________.",
         options = listOf("sakit", "memberitahu", "kepala", "nyaman"),
         correctAnswer = "memberitahu",
         audioToSpeak = "身体不舒服一定要马上告诉家人。"

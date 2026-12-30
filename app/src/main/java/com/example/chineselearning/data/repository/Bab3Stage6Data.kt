@@ -148,7 +148,7 @@ val bab3Stage6Part1Exercises = listOf(
         targetHanzi = "你 家 有 几 口人",
         targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
         targetTranslation = "Di keluargamu ada berapa orang?",
-        sentenceWithBlank = "Di keluargamu ada berapa orang? (arti 几 = ________)",
+        sentenceWithBlank = "Di keluargamu ada ________ orang?",
         options = listOf("satu", "dua", "berapa (jumlah kecil)", "tiga"),
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "你家有几口人。"
@@ -318,7 +318,7 @@ val bab3Stage6Part2Exercises = listOf(
         targetHanzi = "请问 这 斤 苹果 多少 钱",
         targetPinyin = "Qǐngwèn zhè jīn píngguǒ duōshao qián",
         targetTranslation = "Permisi, satu kati apel ini harganya berapa?",
-        sentenceWithBlank = "Permisi, satu kati apel ini harganya berapa? (arti 几 = ________)",
+        sentenceWithBlank = "Permisi, satu kati apel ini harganya ________?",
         options = listOf("berapa (jumlah kecil)", "tiga", "dua", "satu"),
         correctAnswer = "berapa (jumlah kecil)",
         audioToSpeak = "请问这斤苹果多少钱。"

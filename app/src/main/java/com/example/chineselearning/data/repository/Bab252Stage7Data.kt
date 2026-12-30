@@ -148,7 +148,7 @@ val bab252Stage7Part1Exercises = listOf(
         targetHanzi = "刚 煮好的 汤 非常 烫 喝的时候 小心点",
         targetPinyin = "Gāng zhǔhǎode tāng fēicháng tàng hēdeshíhou xiǎoxīndiǎn",
         targetTranslation = "Sup yang baru matang sangat panas, hati-hati saat meminumnya.",
-        sentenceWithBlank = "Sup yang baru matang sangat panas, hati-hati saat meminumnya. (arti 烫 = ________)",
+        sentenceWithBlank = "Sup yang baru matang ________, hati-hati saat meminumnya.",
         options = listOf("mengawasi", "memantau", "sangat panas", "transparan"),
         correctAnswer = "sangat panas",
         audioToSpeak = "刚煮好的汤非常烫喝的时候小心点。"
@@ -318,7 +318,7 @@ val bab252Stage7Part2Exercises = listOf(
         targetHanzi = "夏天 户外 吃 一根 冰 棍 特别 凉快",
         targetPinyin = "Xiàtiān hùwài chī yìgēn bīng gùn tèbié liángkuai",
         targetTranslation = "Makan sebatang es lilin di luar ruangan saat musim panas sangat segar.",
-        sentenceWithBlank = "Makan sebatang es lilin di luar ruangan saat musim panas sangat segar. (arti 烫 = ________)",
+        sentenceWithBlank = "Arti dari 「烫」 adalah ________.",
         options = listOf("sangat panas", "transparan", "memantau", "mengawasi"),
         correctAnswer = "sangat panas",
         audioToSpeak = "夏天户外吃一根冰棍特别凉快。"

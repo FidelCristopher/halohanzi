@@ -148,7 +148,7 @@ val bab15Stage5Part1Exercises = listOf(
         targetHanzi = "谢谢 你 帮 我 忙",
         targetPinyin = "Xièxie nǐ bāng wǒ máng",
         targetTranslation = "Terima kasih sudah membantu saya.",
-        sentenceWithBlank = "Terima kasih sudah membantu saya. (arti 谢谢 = ________)",
+        sentenceWithBlank = "________ sudah membantu saya.",
         options = listOf("ponsel", "telepon", "terima kasih", "halo (saat menelepon)"),
         correctAnswer = "terima kasih",
         audioToSpeak = "谢谢你帮我忙。"
@@ -318,7 +318,7 @@ val bab15Stage5Part2Exercises = listOf(
         targetHanzi = "谢谢 你教我 这么 多 实用 中文",
         targetPinyin = "Xièxie nǐjiāowǒ zhème duō shíyòng Zhōngwén",
         targetTranslation = "Terima kasih sudah mengajari saya banyak Mandarin praktis.",
-        sentenceWithBlank = "Terima kasih sudah mengajari saya banyak Mandarin praktis. (arti 谢谢 = ________)",
+        sentenceWithBlank = "________ sudah mengajari saya banyak Mandarin praktis.",
         options = listOf("halo (saat menelepon)", "ponsel", "telepon", "terima kasih"),
         correctAnswer = "terima kasih",
         audioToSpeak = "谢谢你教我这么多实用中文。"

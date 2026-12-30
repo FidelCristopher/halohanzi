@@ -148,7 +148,7 @@ val bab241Stage4Part1Exercises = listOf(
         targetHanzi = "这件 衬衫 搭配 牛仔裤 非常 好看",
         targetPinyin = "Zhèjiàn chènshān dāpèi niúzǎikù fēicháng hǎokàn",
         targetTranslation = "Kemeja ini dipadukan dengan celana jins sangat bagus.",
-        sentenceWithBlank = "Kemeja ini dipadukan dengan celana jins sangat bagus. (arti 搭配 = ________)",
+        sentenceWithBlank = "Arti dari 「搭配」 adalah ________.",
         options = listOf("pengawas", "memadukan", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "memadukan",
         audioToSpeak = "这件衬衫搭配牛仔裤非常好看。"
@@ -318,7 +318,7 @@ val bab241Stage4Part2Exercises = listOf(
         targetHanzi = "这个 新小区 周边 的 配套 设施 很 全",
         targetPinyin = "Zhège xīnxiǎoqū zhōubiān de pèitào shèshī hěn quán",
         targetTranslation = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap.",
-        sentenceWithBlank = "Fasilitas pendukung di sekitar kompleks baru ini sangat lengkap. (arti 配备 = ________)",
+        sentenceWithBlank = "Arti dari 「配备」 adalah ________.",
         options = listOf("berkoordinasi", "melengkapi fasilitas", "pembagian kerja", "pengawas"),
         correctAnswer = "melengkapi fasilitas",
         audioToSpeak = "这个新小区周边的配套设施很全。"

@@ -148,7 +148,7 @@ val bab35Stage2Part1Exercises = listOf(
         targetHanzi = "这 张 沙发 非常 软",
         targetPinyin = "Zhè zhāng shāfā fēicháng ruǎn",
         targetTranslation = "Sofa ini sangat empuk.",
-        sentenceWithBlank = "Sofa ini sangat empuk. (arti 室 = ________)",
+        sentenceWithBlank = "Arti dari 「室」 adalah ________.",
         options = listOf("ruangan", "rumah", "ruang (kantor", "kamar mandi"),
         correctAnswer = "ruang (kantor",
         audioToSpeak = "这张沙发非常软。"
@@ -318,7 +318,7 @@ val bab35Stage2Part2Exercises = listOf(
         targetHanzi = "晚饭后 全家 坐在 沙发上 一起看 电视",
         targetPinyin = "Wǎnfànhòu quánjiā zuòzài shāfāshàng yìqǐkàn diànshì",
         targetTranslation = "Setelah makan malam sekeluarga duduk di sofa menonton TV.",
-        sentenceWithBlank = "Setelah makan malam sekeluarga duduk di sofa menonton TV. (arti 沙发 = ________)",
+        sentenceWithBlank = "Setelah makan malam sekeluarga duduk di ________ menonton TV.",
         options = listOf("sofa", "ruangan", "kamar mandi", "rumah"),
         correctAnswer = "sofa",
         audioToSpeak = "晚饭后全家坐在沙发上一起看电视。"

@@ -148,7 +148,7 @@ val bab29Stage2Part1Exercises = listOf(
         targetHanzi = "你 为什么 喜欢 中文",
         targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
         targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
-        sentenceWithBlank = "Mengapa kamu suka bahasa Mandarin? (arti 为什么 = ________)",
+        sentenceWithBlank = "________ kamu suka bahasa Mandarin?",
         options = listOf("maka", "mengapa", "karena", "meskipun"),
         correctAnswer = "mengapa",
         audioToSpeak = "你为什么喜欢中文。"
@@ -318,7 +318,7 @@ val bab29Stage2Part2Exercises = listOf(
         targetHanzi = "请问 今天 路上 为什么 这么 堵车",
         targetPinyin = "Qǐngwèn jīntiān lùshàng wèishénme zhème dǔchē",
         targetTranslation = "Permisi, kenapa hari ini jalanan macet sekali?",
-        sentenceWithBlank = "Permisi, kenapa hari ini jalanan macet sekali? (arti 为什么 = ________)",
+        sentenceWithBlank = "Arti dari 「为什么」 adalah ________.",
         options = listOf("mengapa", "meskipun", "maka", "karena"),
         correctAnswer = "mengapa",
         audioToSpeak = "请问今天路上为什么这么堵车。"

@@ -148,7 +148,7 @@ val bab14Stage6Part1Exercises = listOf(
         targetHanzi = "商场 楼上 有 电影院",
         targetPinyin = "Shāngchǎng lóushàng yǒu diànyǐngyuàn",
         targetTranslation = "Di lantai atas mal ada bioskop.",
-        sentenceWithBlank = "Di lantai atas mal ada bioskop. (arti 电影院 = ________)",
+        sentenceWithBlank = "Di lantai atas mal ada ________.",
         options = listOf("suka", "bermain", "cinta", "bioskop"),
         correctAnswer = "bioskop",
         audioToSpeak = "商场楼上有电影院。"
@@ -318,7 +318,7 @@ val bab14Stage6Part2Exercises = listOf(
         targetHanzi = "周末 我和 朋友去 电影院 看 电影",
         targetPinyin = "Zhōumò wǒhé péngyouqù diànyǐngyuàn kàn diànyǐng",
         targetTranslation = "Akhir pekan saya dan teman pergi ke bioskop menonton film.",
-        sentenceWithBlank = "Akhir pekan saya dan teman pergi ke bioskop menonton film. (arti 电影院 = ________)",
+        sentenceWithBlank = "Akhir pekan saya dan teman pergi ke ________ menonton film.",
         options = listOf("cinta", "bermain", "suka", "bioskop"),
         correctAnswer = "bioskop",
         audioToSpeak = "周末我和朋友去电影院看电影。"

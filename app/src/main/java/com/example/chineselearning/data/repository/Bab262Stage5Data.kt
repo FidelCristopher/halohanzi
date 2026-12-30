@@ -148,7 +148,7 @@ val bab262Stage5Part1Exercises = listOf(
         targetHanzi = "老师 打了 一个 生动的 比方 解释 这个 原理",
         targetPinyin = "Lǎoshī dǎle yígè shēngdòngde bǐfang jiěshì zhège yuánlǐ",
         targetTranslation = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini.",
-        sentenceWithBlank = "Guru memberi perumpamaan yang hidup untuk menjelaskan prinsip ini. (arti 比方 = ________)",
+        sentenceWithBlank = "Guru memberi ________ yang hidup untuk menjelaskan prinsip ini.",
         options = listOf("perumpamaan", "tertulis", "profil singkat", "bahasa ibu"),
         correctAnswer = "perumpamaan",
         audioToSpeak = "老师打了一个生动的比方解释这个原理。"
@@ -318,7 +318,7 @@ val bab262Stage5Part2Exercises = listOf(
         targetHanzi = "清洁 能源 在 城市 用电 中的 占比 越来越高",
         targetPinyin = "Qīngjié néngyuán zài chéngshì yòngdiàn zhōngde zhànbǐ yuèláiyuègāo",
         targetTranslation = "Persentase energi bersih dalam listrik kota semakin tinggi.",
-        sentenceWithBlank = "Persentase energi bersih dalam listrik kota semakin tinggi. (arti 延伸 = ________)",
+        sentenceWithBlank = "Arti dari 「延伸」 adalah ________.",
         options = listOf("tertulis", "profil singkat", "bahasa ibu", "memanjang"),
         correctAnswer = "memanjang",
         audioToSpeak = "清洁能源在城市用电中的占比越来越高。"

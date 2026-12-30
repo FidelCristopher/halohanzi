@@ -148,7 +148,7 @@ val bab54Stage1Part1Exercises = listOf(
         targetHanzi = "开车 必须 系 好 安全带",
         targetPinyin = "Kāichē bìxū jì hǎo ānquándài",
         targetTranslation = "Menyetir wajib mengenakan sabuk pengaman dengan baik.",
-        sentenceWithBlank = "Menyetir wajib mengenakan sabuk pengaman dengan baik. (arti 必须 = ________)",
+        sentenceWithBlank = "Arti dari 「必须」 adalah ________.",
         options = listOf("sepatutnya", "harus", "seharusnya", "tentu saja"),
         correctAnswer = "harus",
         audioToSpeak = "开车必须系好安全带。"
@@ -318,7 +318,7 @@ val bab54Stage1Part2Exercises = listOf(
         targetHanzi = "作为团队 一员我们 应该主动 承担责任 互相配合 支持",
         targetPinyin = "Zuòwéituánduì yìyuánwǒmen yīnggāizhǔdòng chéngdānzérèn hùxiāngpèihé zhīchí",
         targetTranslation = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung.",
-        sentenceWithBlank = "Sebagai anggota tim kita seharusnya proaktif memikul tanggung jawab dan saling mendukung. (arti 应该 = ________)",
+        sentenceWithBlank = "Sebagai anggota tim kita ________ proaktif memikul tanggung jawab dan saling mendukung.",
         options = listOf("sepatutnya", "tentu saja", "seharusnya", "harus"),
         correctAnswer = "seharusnya",
         audioToSpeak = "作为团队一员我们应该主动承担责任互相配合支持。"

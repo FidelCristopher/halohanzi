@@ -148,7 +148,7 @@ val bab4Stage7Part1Exercises = listOf(
         targetHanzi = "你 周末 有 时间 吗",
         targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
         targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
-        sentenceWithBlank = "Apakah kamu ada waktu akhir pekan ini? (arti 时间 = ________)",
+        sentenceWithBlank = "Apakah kamu ada ________ akhir pekan ini?",
         options = listOf("kemarin", "waktu", "besok", "hari ini"),
         correctAnswer = "waktu",
         audioToSpeak = "你周末有时间吗。"
@@ -318,7 +318,7 @@ val bab4Stage7Part2Exercises = listOf(
         targetHanzi = "你 什么 时候 有空 一起 吃饭",
         targetPinyin = "Nǐ shénme shíhou yǒukòng yìqǐ chīfàn",
         targetTranslation = "Kapan kamu ada waktu luang makan bersama?",
-        sentenceWithBlank = "Kapan kamu ada waktu luang makan bersama? (arti 时候 = ________)",
+        sentenceWithBlank = "Arti dari 「时候」 adalah ________.",
         options = listOf("kemarin", "hari ini", "ketika", "besok"),
         correctAnswer = "ketika",
         audioToSpeak = "你什么时候有空一起吃饭。"

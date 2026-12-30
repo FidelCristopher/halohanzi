@@ -148,7 +148,7 @@ val bab269Stage1Part1Exercises = listOf(
         targetHanzi = "当今 社会 终身 学习 变得 越来越 重要",
         targetPinyin = "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào",
         targetTranslation = "Di masyarakat masa kini, belajar sepanjang hayat makin penting.",
-        sentenceWithBlank = "Di masyarakat masa kini, belajar sepanjang hayat makin penting. (arti 当今 = ________)",
+        sentenceWithBlank = "Di masyarakat ________, belajar sepanjang hayat makin penting.",
         options = listOf("seketika", "berlanjut", "masa kini", "sepanjang tahun"),
         correctAnswer = "masa kini",
         audioToSpeak = "当今社会终身学习变得越来越重要。"
@@ -318,7 +318,7 @@ val bab269Stage1Part2Exercises = listOf(
         targetHanzi = "春节 贴 春联 的 习俗 已经 延续 上千年",
         targetPinyin = "Chūnjié tiē chūnlián de xísú yǐjīng yánxù shàngqiānnián",
         targetTranslation = "Tradisi menempel sajak Imlek sudah berlanjut ribuan tahun.",
-        sentenceWithBlank = "Tradisi menempel sajak Imlek sudah berlanjut ribuan tahun. (arti 常年 = ________)",
+        sentenceWithBlank = "Arti dari 「常年」 adalah ________.",
         options = listOf("seketika", "masa kini", "berlanjut", "sepanjang tahun"),
         correctAnswer = "sepanjang tahun",
         audioToSpeak = "春节贴春联的习俗已经延续上千年。"

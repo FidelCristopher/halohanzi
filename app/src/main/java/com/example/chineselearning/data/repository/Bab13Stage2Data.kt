@@ -148,7 +148,7 @@ val bab13Stage2Part1Exercises = listOf(
         targetHanzi = "明天 天气 怎么样",
         targetPinyin = "Míngtiān tiānqì zěnmeyàng",
         targetTranslation = "Besok cuacanya bagaimana?",
-        sentenceWithBlank = "Besok cuacanya bagaimana? (arti 怎么样 = ________)",
+        sentenceWithBlank = "Besok cuacanya ________?",
         options = listOf("cuaca", "panas", "bagaimana", "hari"),
         correctAnswer = "bagaimana",
         audioToSpeak = "明天天气怎么样。"
@@ -318,7 +318,7 @@ val bab13Stage2Part2Exercises = listOf(
         targetHanzi = "雅加达 的天气 怎么样 常年 温暖 吗",
         targetPinyin = "Yǎjiādá detiānqì zěnmeyàng chángnián wēnnuǎn ma",
         targetTranslation = "Cuaca di Jakarta bagaimana, apakah hangat sepanjang tahun?",
-        sentenceWithBlank = "Cuaca di Jakarta bagaimana, apakah hangat sepanjang tahun? (arti 怎么样 = ________)",
+        sentenceWithBlank = "Cuaca di Jakarta ________, apakah hangat sepanjang tahun?",
         options = listOf("bagaimana", "hari", "cuaca", "panas"),
         correctAnswer = "bagaimana",
         audioToSpeak = "雅加达的天气怎么样常年温暖吗。"

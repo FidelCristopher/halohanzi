@@ -148,7 +148,7 @@ val bab252Stage5Part1Exercises = listOf(
         targetHanzi = "阿姨 每天 把 办公室 打扫 得 非常 清洁",
         targetPinyin = "Āyí měitiān bǎ bàngōngshì dǎsǎo de fēicháng qīngjié",
         targetTranslation = "Bibi setiap hari membersihkan kantor dengan sangat bersih.",
-        sentenceWithBlank = "Bibi setiap hari membersihkan kantor dengan sangat bersih. (arti 清洁 = ________)",
+        sentenceWithBlank = "Bibi setiap hari membersihkan kantor dengan sangat ________.",
         options = listOf("transparan", "bersih", "mengawasi", "memantau"),
         correctAnswer = "bersih",
         audioToSpeak = "阿姨每天把办公室打扫得非常清洁。"
@@ -318,7 +318,7 @@ val bab252Stage5Part2Exercises = listOf(
         targetHanzi = "工作 劳累 时 适度 休息 能 提高 效率",
         targetPinyin = "Gōngzuò láolèi shí shìdù xiūxi néng tígāo xiàolǜ",
         targetTranslation = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi.",
-        sentenceWithBlank = "Saat lelah bekerja, istirahat secukupnya dapat meningkatkan efisiensi. (arti 明亮 = ________)",
+        sentenceWithBlank = "Arti dari 「明亮」 adalah ________.",
         options = listOf("memantau", "terang benderang", "transparan", "mengawasi"),
         correctAnswer = "terang benderang",
         audioToSpeak = "工作劳累时适度休息能提高效率。"

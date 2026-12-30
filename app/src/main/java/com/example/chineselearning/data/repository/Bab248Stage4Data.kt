@@ -148,7 +148,7 @@ val bab248Stage4Part1Exercises = listOf(
         targetHanzi = "升旗 仪式 上 大家 齐声 高唱 国歌",
         targetPinyin = "Shēngqí yíshì shàng dàjiā qíshēng gāochàng guógē",
         targetTranslation = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan.",
-        sentenceWithBlank = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan. (arti 祖国 = ________)",
+        sentenceWithBlank = "Arti dari 「祖国」 adalah ________.",
         options = listOf("mekanisme", "kebijakan", "resmi (pemerintah", "tanah air"),
         correctAnswer = "tanah air",
         audioToSpeak = "升旗仪式上大家齐声高唱国歌。"
@@ -318,7 +318,7 @@ val bab248Stage4Part2Exercises = listOf(
         targetHanzi = "暑假 我们 自驾 游览 了 几个 美丽的 州",
         targetPinyin = "Shǔjià wǒmen zìjià yóulǎn le jǐgè měilìde zhōu",
         targetTranslation = "Liburan musim panas kami berwisata menyetir melewati beberapa negara bagian indah.",
-        sentenceWithBlank = "Liburan musim panas kami berwisata menyetir melewati beberapa negara bagian indah. (arti 国歌 = ________)",
+        sentenceWithBlank = "Arti dari 「国歌」 adalah ________.",
         options = listOf("resmi (pemerintah", "lagu kebangsaan", "mekanisme", "kebijakan"),
         correctAnswer = "lagu kebangsaan",
         audioToSpeak = "暑假我们自驾游览了几个美丽的州。"

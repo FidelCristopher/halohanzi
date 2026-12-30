@@ -148,7 +148,7 @@ val bab235Stage5Part1Exercises = listOf(
         targetHanzi = "妈妈 带 发烧的 宝宝 去 医院 挂 儿科",
         targetPinyin = "Māma dài fāshāode bǎobao qù yīyuàn guà érkē",
         targetTranslation = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak.",
-        sentenceWithBlank = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak. (arti 儿科 = ________)",
+        sentenceWithBlank = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di ________.",
         options = listOf("langkah", "awal", "progres", "poli anak"),
         correctAnswer = "poli anak",
         audioToSpeak = "妈妈带发烧的宝宝去医院挂儿科。"
@@ -318,7 +318,7 @@ val bab235Stage5Part2Exercises = listOf(
         targetHanzi = "这 瓶 矿泉水 的 容量 是 五百 毫升",
         targetPinyin = "Zhè píng kuàngquánshuǐ de róngliàng shì wǔbǎi háoshēng",
         targetTranslation = "Kapasitas sebotol air mineral ini adalah lima ratus mililiter.",
-        sentenceWithBlank = "Kapasitas sebotol air mineral ini adalah lima ratus mililiter. (arti 内科 = ________)",
+        sentenceWithBlank = "Arti dari 「内科」 adalah ________.",
         options = listOf("progres", "awal", "penyakit dalam", "langkah"),
         correctAnswer = "penyakit dalam",
         audioToSpeak = "这瓶矿泉水的容量是五百毫升。"

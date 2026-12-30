@@ -148,7 +148,7 @@ val bab31Stage7Part1Exercises = listOf(
         targetHanzi = "谢谢 你 一直 关心 我",
         targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
         targetTranslation = "Terima kasih selalu peduli pada saya.",
-        sentenceWithBlank = "Terima kasih selalu peduli pada saya. (arti 关心 = ________)",
+        sentenceWithBlank = "Terima kasih selalu ________ pada saya.",
         options = listOf("suami istri", "pasangan hidup", "peduli", "menikah"),
         correctAnswer = "peduli",
         audioToSpeak = "谢谢你一直关心我。"
@@ -318,7 +318,7 @@ val bab31Stage7Part2Exercises = listOf(
         targetHanzi = "父母每天 打电话 关心 我在 外地的 生活",
         targetPinyin = "Fùmǔměitiān dǎdiànhuà guānxīn wǒzài wàidìde shēnghuó",
         targetTranslation = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan.",
-        sentenceWithBlank = "Orang tua setiap hari menelepon menanyakan kabar saya di perantauan. (arti 关心 = ________)",
+        sentenceWithBlank = "Arti dari 「关心」 adalah ________.",
         options = listOf("menikah", "suami istri", "peduli", "pasangan hidup"),
         correctAnswer = "peduli",
         audioToSpeak = "父母每天打电话关心我在外地的生活。"

@@ -148,7 +148,7 @@ val bab251Stage4Part1Exercises = listOf(
         targetHanzi = "这家 公司 负责 代理 多个 知名 品牌",
         targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
         targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
-        sentenceWithBlank = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama. (arti 代理 = ________)",
+        sentenceWithBlank = "Arti dari 「代理」 adalah ________.",
         options = listOf("mewakili", "setara", "demokrasi", "warga negara"),
         correctAnswer = "mewakili",
         audioToSpeak = "这家公司负责代理多个知名品牌。"
@@ -318,7 +318,7 @@ val bab251Stage4Part2Exercises = listOf(
         targetHanzi = "别 总 担心 未来 好好 珍惜 当下 吧",
         targetPinyin = "Bié zǒng dānxīn wèilái hǎohāo zhēnxī dāngxià ba",
         targetTranslation = "Jangan terus mencemaskan masa depan, nikmati saja saat ini.",
-        sentenceWithBlank = "Jangan terus mencemaskan masa depan, nikmati saja saat ini. (arti 主办 = ________)",
+        sentenceWithBlank = "Arti dari 「主办」 adalah ________.",
         options = listOf("demokrasi", "setara", "menyelenggarakan", "warga negara"),
         correctAnswer = "menyelenggarakan",
         audioToSpeak = "别总担心未来好好珍惜当下吧。"

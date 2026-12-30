@@ -148,7 +148,7 @@ val bab274Stage6Part1Exercises = listOf(
         targetHanzi = "快 瞧 窗外 天空中 出现了 一道 漂亮的 彩虹",
         targetPinyin = "Kuài qiáo chuāngwài tiānkōngzhōng chūxiànle yídào piàoliangde cǎihóng",
         targetTranslation = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah!",
-        sentenceWithBlank = "Cepat lihat ke luar jendela, di langit muncul pelangi yang indah! (arti 瞧 = ________)",
+        sentenceWithBlank = "Arti dari 「瞧」 adalah ________.",
         options = listOf("sebagaimana diketahui umum", "segala aspek", "sangat krusial", "lihatlah"),
         correctAnswer = "lihatlah",
         audioToSpeak = "快瞧窗外天空中出现了一道漂亮的彩虹。"
@@ -318,7 +318,7 @@ val bab274Stage6Part2Exercises = listOf(
         targetHanzi = "爸爸 拿着 相机帮 孩子 摄像 记录 毕业 典礼",
         targetPinyin = "Bàba názhe xiàngjībāng háizi shèxiàng jìlù bìyè diǎnlǐ",
         targetTranslation = "Ayah memegang kamera merekam video acara kelulusan anaknya.",
-        sentenceWithBlank = "Ayah memegang kamera merekam video acara kelulusan anaknya. (arti 立 = ________)",
+        sentenceWithBlank = "Arti dari 「立」 adalah ________.",
         options = listOf("sebagaimana diketahui umum", "segala aspek", "berdiri", "sangat krusial"),
         correctAnswer = "berdiri",
         audioToSpeak = "爸爸拿着相机帮孩子摄像记录毕业典礼。"

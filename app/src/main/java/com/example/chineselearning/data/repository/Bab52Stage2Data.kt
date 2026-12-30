@@ -148,7 +148,7 @@ val bab52Stage2Part1Exercises = listOf(
         targetHanzi = "垃圾 要 分类 分开 投放",
         targetPinyin = "Lājī yào fēnlèi fēnkāi tóufàng",
         targetTranslation = "Sampah harus dipilah dan dibuang terpisah.",
-        sentenceWithBlank = "Sampah harus dipilah dan dibuang terpisah. (arti 分开 = ________)",
+        sentenceWithBlank = "Arti dari 「分开」 adalah ________.",
         options = listOf("memisahkan", "berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)"),
         correctAnswer = "memisahkan",
         audioToSpeak = "垃圾要分类分开投放。"
@@ -318,7 +318,7 @@ val bab52Stage2Part2Exercises = listOf(
         targetHanzi = "洗衣服 时深色 和浅色 衣物最好 分开洗 以免串色",
         targetPinyin = "Xǐyīfu shíshēnsè héqiǎnsè yīwùzuìhǎo fēnkāixǐ yǐmiǎnchuànsè",
         targetTranslation = "Saat mencuci pakaian, warna gelap dan terang sebaiknya dipisahkan agar tidak luntur.",
-        sentenceWithBlank = "Saat mencuci pakaian, warna gelap dan terang sebaiknya dipisahkan agar tidak luntur. (arti 结束 = ________)",
+        sentenceWithBlank = "Arti dari 「结束」 adalah ________.",
         options = listOf("oleh (penanda pasif)", "berubah menjadi", "selesai", "partikel disposisi bǎ"),
         correctAnswer = "selesai",
         audioToSpeak = "洗衣服时深色和浅色衣物最好分开洗以免串色。"

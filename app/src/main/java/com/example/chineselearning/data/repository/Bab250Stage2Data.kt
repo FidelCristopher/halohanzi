@@ -148,7 +148,7 @@ val bab250Stage2Part1Exercises = listOf(
         targetHanzi = "每周一 早上 学校 操场 都会 升起 国旗",
         targetPinyin = "Měizhōuyī zǎoshang xuéxiào cāochǎng dōuhuì shēngqǐ guóqí",
         targetTranslation = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional.",
-        sentenceWithBlank = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan bendera nasional. (arti 国旗 = ________)",
+        sentenceWithBlank = "Setiap Senin pagi di lapangan sekolah selalu mengibarkan ________.",
         options = listOf("perdamaian", "bendera nasional", "lembut", "harmonis"),
         correctAnswer = "bendera nasional",
         audioToSpeak = "每周一早上学校操场都会升起国旗。"
@@ -318,7 +318,7 @@ val bab250Stage2Part2Exercises = listOf(
         targetHanzi = "制定 发展 规划要 结合 本国 的 实际 国情",
         targetPinyin = "Zhìdìng fāzhǎn guīhuàyào jiéhé běnguó de shíjì guóqíng",
         targetTranslation = "Menyusun rencana pembangunan harus sesuai dengan kondisi nyata negara.",
-        sentenceWithBlank = "Menyusun rencana pembangunan harus sesuai dengan kondisi nyata negara. (arti 国宝 = ________)",
+        sentenceWithBlank = "Arti dari 「国宝」 adalah ________.",
         options = listOf("harmonis", "lembut", "perdamaian", "harta nasional"),
         correctAnswer = "harta nasional",
         audioToSpeak = "制定发展规划要结合本国的实际国情。"

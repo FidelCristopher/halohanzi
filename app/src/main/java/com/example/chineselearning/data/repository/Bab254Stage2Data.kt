@@ -148,7 +148,7 @@ val bab254Stage2Part1Exercises = listOf(
         targetHanzi = "这款 新 咖啡 定价 亲民 很受 学生 欢迎",
         targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
         targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
-        sentenceWithBlank = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa. (arti 定价 = ________)",
+        sentenceWithBlank = "Arti dari 「定价」 adalah ________.",
         options = listOf("salah paham", "sukses sempurna", "krisis", "penetapan harga"),
         correctAnswer = "penetapan harga",
         audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
@@ -318,7 +318,7 @@ val bab254Stage2Part2Exercises = listOf(
         targetHanzi = "打开 手机 定位 就能 看到 附近 的 餐厅",
         targetPinyin = "Dǎkāi shǒujī dìngwèi jiùnéng kàndào fùjìn de cāntīng",
         targetTranslation = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar.",
-        sentenceWithBlank = "Nyalakan lokasi ponsel untuk melihat restoran di sekitar. (arti 定时 = ________)",
+        sentenceWithBlank = "Arti dari 「定时」 adalah ________.",
         options = listOf("salah paham", "krisis", "sukses sempurna", "mengatur pewaktu"),
         correctAnswer = "mengatur pewaktu",
         audioToSpeak = "打开手机定位就能看到附近的餐厅。"

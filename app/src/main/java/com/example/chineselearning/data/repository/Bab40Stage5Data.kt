@@ -148,7 +148,7 @@ val bab40Stage5Part1Exercises = listOf(
         targetHanzi = "不认识 的 字 查 字典",
         targetPinyin = "Búrènshi de zì chá zìdiǎn",
         targetTranslation = "Karakter yang belum dikenal cari di kamus.",
-        sentenceWithBlank = "Karakter yang belum dikenal cari di kamus. (arti 字典 = ________)",
+        sentenceWithBlank = "Arti dari 「字典」 adalah ________.",
         options = listOf("kamus karakter", "SMP", "rombongan belajar", "tingkat kelas"),
         correctAnswer = "kamus karakter",
         audioToSpeak = "不认识的字查字典。"
@@ -318,7 +318,7 @@ val bab40Stage5Part2Exercises = listOf(
         targetHanzi = "老师在 黑板上 仔细写下 了这 道题的 解题步骤",
         targetPinyin = "Lǎoshīzài hēibǎnshàng zǐxìxiěxià lezhè dàotíde jiětíbùzhòu",
         targetTranslation = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis.",
-        sentenceWithBlank = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di papan tulis. (arti 黑板 = ________)",
+        sentenceWithBlank = "Guru menuliskan langkah penyelesaian soal ini dengan teliti di ________.",
         options = listOf("rombongan belajar", "tingkat kelas", "SMP", "papan tulis"),
         correctAnswer = "papan tulis",
         audioToSpeak = "老师在黑板上仔细写下了这道题的解题步骤。"

@@ -148,7 +148,7 @@ val bab31Stage5Part1Exercises = listOf(
         targetHanzi = "我们 邻居 非常 友好",
         targetPinyin = "Wǒmen línjū fēicháng yǒuhǎo",
         targetTranslation = "Tetangga kami sangat ramah.",
-        sentenceWithBlank = "Tetangga kami sangat ramah. (arti 邻居 = ________)",
+        sentenceWithBlank = "________ kami sangat ramah.",
         options = listOf("menikah", "pasangan hidup", "suami istri", "tetangga"),
         correctAnswer = "tetangga",
         audioToSpeak = "我们邻居非常友好。"
@@ -318,7 +318,7 @@ val bab31Stage5Part2Exercises = listOf(
         targetHanzi = "遇到困难 时别怕 麻烦 别人 大家会 帮忙",
         targetPinyin = "Yùdàokùnnan shíbiépà máfan biérén dàjiāhuì bāngmáng",
         targetTranslation = "Saat ada kesulitan jangan takut merepotkan orang lain, semua siap bantu.",
-        sentenceWithBlank = "Saat ada kesulitan jangan takut merepotkan orang lain, semua siap bantu. (arti 别人 = ________)",
+        sentenceWithBlank = "Saat ada kesulitan jangan takut merepotkan ________, semua siap bantu.",
         options = listOf("menikah", "pasangan hidup", "orang lain", "suami istri"),
         correctAnswer = "orang lain",
         audioToSpeak = "遇到困难时别怕麻烦别人大家会帮忙。"

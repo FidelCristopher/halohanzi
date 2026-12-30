@@ -148,7 +148,7 @@ val bab256Stage7Part1Exercises = listOf(
         targetHanzi = "春天 来了 公园 里 盛开 着 五颜六色的 花朵",
         targetPinyin = "Chūntiān láile gōngyuán lǐ shèngkāi zhe wǔyánliùsède huāduǒ",
         targetTranslation = "Musim semi tiba, di taman bermekaran bunga warna-warni.",
-        sentenceWithBlank = "Musim semi tiba, di taman bermekaran bunga warna-warni. (arti 花朵 = ________)",
+        sentenceWithBlank = "Arti dari 「花朵」 adalah ________.",
         options = listOf("melanjutkan studi", "kuntum bunga", "gelar akademik", "dosen pembimbing"),
         correctAnswer = "kuntum bunga",
         audioToSpeak = "春天来了公园里盛开着五颜六色的花朵。"
@@ -318,7 +318,7 @@ val bab256Stage7Part2Exercises = listOf(
         targetHanzi = "清晨 露珠 挂在 娇嫩的 花朵 上 格外 美丽",
         targetPinyin = "Qīngchén lùzhū guàzài jiāonènde huāduǒ shàng géwài měilì",
         targetTranslation = "Embun pagi menempel di kuntum bunga yang lembut terlihat sangat indah.",
-        sentenceWithBlank = "Embun pagi menempel di kuntum bunga yang lembut terlihat sangat indah. (arti 花朵 = ________)",
+        sentenceWithBlank = "Embun pagi menempel di ________ yang lembut terlihat sangat indah.",
         options = listOf("kuntum bunga", "melanjutkan studi", "gelar akademik", "dosen pembimbing"),
         correctAnswer = "kuntum bunga",
         audioToSpeak = "清晨露珠挂在娇嫩的花朵上格外美丽。"

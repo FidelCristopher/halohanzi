@@ -148,7 +148,7 @@ val bab44Stage3Part1Exercises = listOf(
         targetHanzi = "这支 笔三 块 五 毛",
         targetPinyin = "Zhèzhī bǐsān kuài wǔ máo",
         targetTranslation = "Pena ini harganya tiga yuan lima mao.",
-        sentenceWithBlank = "Pena ini harganya tiga yuan lima mao. (arti 角 = ________)",
+        sentenceWithBlank = "Arti dari 「角」 adalah ________.",
         options = listOf("kartu bank", "kartu kredit", "bank", "jiao (satuan uang formal)"),
         correctAnswer = "jiao (satuan uang formal)",
         audioToSpeak = "这支笔三块五毛。"
@@ -318,7 +318,7 @@ val bab44Stage3Part2Exercises = listOf(
         targetHanzi = "超市 标价牌 上写着 五元八角 非常 清楚",
         targetPinyin = "Chāoshì biāojiàpái shàngxiězhe wǔyuánbājiǎo fēicháng qīngchu",
         targetTranslation = "Di label harga supermarket tertulis lima yuan delapan jiao dengan sangat jelas.",
-        sentenceWithBlank = "Di label harga supermarket tertulis lima yuan delapan jiao dengan sangat jelas. (arti 毛 = ________)",
+        sentenceWithBlank = "Arti dari 「毛」 adalah ________.",
         options = listOf("mao (satuan uang lisan)", "kartu kredit", "kartu bank", "bank"),
         correctAnswer = "mao (satuan uang lisan)",
         audioToSpeak = "超市标价牌上写着五元八角非常清楚。"

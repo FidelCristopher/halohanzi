@@ -148,7 +148,7 @@ val bab32Stage1Part1Exercises = listOf(
         targetHanzi = "弟弟 比 哥哥 矮 一点",
         targetPinyin = "Dìdi bǐ gēge ǎi yìdiǎn",
         targetTranslation = "Adik sedikit lebih pendek dari kakak.",
-        sentenceWithBlank = "Adik sedikit lebih pendek dari kakak. (arti 矮 = ________)",
+        sentenceWithBlank = "Adik sedikit lebih ________ dari kakak.",
         options = listOf("kurus", "gemuk", "tinggi badan", "pendek (tinggi)"),
         correctAnswer = "pendek (tinggi)",
         audioToSpeak = "弟弟比哥哥矮一点。"
@@ -318,7 +318,7 @@ val bab32Stage1Part2Exercises = listOf(
         targetHanzi = "不胖 不瘦 身体 健康 才是最 重要的",
         targetPinyin = "Búpàng búshòu shēntǐ jiànkāng cáishìzuì zhòngyàode",
         targetTranslation = "Tidak terlalu gemuk atau kurus, tubuh sehatlah yang paling penting.",
-        sentenceWithBlank = "Tidak terlalu gemuk atau kurus, tubuh sehatlah yang paling penting. (arti 胖 = ________)",
+        sentenceWithBlank = "Tidak terlalu ________ atau kurus, tubuh sehatlah yang paling penting.",
         options = listOf("tinggi badan", "kurus", "gemuk", "pendek (tinggi)"),
         correctAnswer = "gemuk",
         audioToSpeak = "不胖不瘦身体健康才是最重要的。"

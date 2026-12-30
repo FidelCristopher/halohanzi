@@ -148,7 +148,7 @@ val bab234Stage7Part1Exercises = listOf(
         targetHanzi = "切菜 时 小心 别 割 伤 手指",
         targetPinyin = "Qiēcài shí xiǎoxīn bié gē shāng shǒuzhǐ",
         targetTranslation = "Saat memotong sayur, hati-hati jangan sampai jari teriris.",
-        sentenceWithBlank = "Saat memotong sayur, hati-hati jangan sampai jari teriris. (arti 割 = ________)",
+        sentenceWithBlank = "Saat ________ sayur, hati-hati jangan sampai jari teriris.",
         options = listOf("komunikasi", "mengirimkan", "menyampaikan", "memotong"),
         correctAnswer = "memotong",
         audioToSpeak = "切菜时小心别割伤手指。"
@@ -318,7 +318,7 @@ val bab234Stage7Part2Exercises = listOf(
         targetHanzi = "农民 伯伯 正在 田里 割 稻子",
         targetPinyin = "Nóngmín bóbo zhèngzài tiánlǐ gē dàozi",
         targetTranslation = "Paman petani sedang menyabit padi di sawah.",
-        sentenceWithBlank = "Paman petani sedang menyabit padi di sawah. (arti 割 = ________)",
+        sentenceWithBlank = "Arti dari 「割」 adalah ________.",
         options = listOf("menyampaikan", "mengirimkan", "komunikasi", "memotong"),
         correctAnswer = "memotong",
         audioToSpeak = "农民伯伯正在田里割稻子。"

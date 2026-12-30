@@ -148,7 +148,7 @@ val bab15Stage6Part1Exercises = listOf(
         targetHanzi = "对不起 我 来 晚 了",
         targetPinyin = "Duìbuqǐ wǒ lái wǎn le",
         targetTranslation = "Maaf saya datang terlambat.",
-        sentenceWithBlank = "Maaf saya datang terlambat. (arti 对不起 = ________)",
+        sentenceWithBlank = "________ saya datang terlambat.",
         options = listOf("maaf", "halo (saat menelepon)", "ponsel", "telepon"),
         correctAnswer = "maaf",
         audioToSpeak = "对不起我来晚了。"
@@ -318,7 +318,7 @@ val bab15Stage6Part2Exercises = listOf(
         targetHanzi = "对不起 刚才没 听清 请再 说 一遍",
         targetPinyin = "Duìbuqǐ gāngcáiméi tīngqīng qǐngzài shuō yíbiàn",
         targetTranslation = "Maaf barusan kurang jelas, tolong ulangi sekali lagi.",
-        sentenceWithBlank = "Maaf barusan kurang jelas, tolong ulangi sekali lagi. (arti 对不起 = ________)",
+        sentenceWithBlank = "________ barusan kurang jelas, tolong ulangi sekali lagi.",
         options = listOf("ponsel", "maaf", "halo (saat menelepon)", "telepon"),
         correctAnswer = "maaf",
         audioToSpeak = "对不起刚才没听清请再说一遍。"

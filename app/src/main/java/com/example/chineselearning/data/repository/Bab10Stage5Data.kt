@@ -148,7 +148,7 @@ val bab10Stage5Part1Exercises = listOf(
         targetHanzi = "欢迎 你 来 我家",
         targetPinyin = "Huānyíng nǐ lái wǒjiā",
         targetTranslation = "Selamat datang di rumah saya.",
-        sentenceWithBlank = "Selamat datang di rumah saya. (arti 来 = ________)",
+        sentenceWithBlank = "Selamat ________ di rumah saya.",
         options = listOf("taksi", "kendaraan", "datang", "naik"),
         correctAnswer = "datang",
         audioToSpeak = "欢迎你来我家。"
@@ -318,7 +318,7 @@ val bab10Stage5Part2Exercises = listOf(
         targetHanzi = "你 什么 时候 来 印度尼西亚 玩",
         targetPinyin = "Nǐ shénme shíhou lái Yìndùníxīyà wán",
         targetTranslation = "Kapan kamu datang berwisata ke Indonesia?",
-        sentenceWithBlank = "Kapan kamu datang berwisata ke Indonesia? (arti 来 = ________)",
+        sentenceWithBlank = "Kapan kamu ________ berwisata ke Indonesia?",
         options = listOf("datang", "naik", "kendaraan", "taksi"),
         correctAnswer = "datang",
         audioToSpeak = "你什么时候来印度尼西亚玩。"

@@ -148,7 +148,7 @@ val bab253Stage6Part1Exercises = listOf(
         targetHanzi = "写 汉字 时 通常 先写 横再 写 竖",
         targetPinyin = "Xiě Hànzì shí tōngcháng xiānxiě héngzài xiě shù",
         targetTranslation = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak.",
-        sentenceWithBlank = "Saat menulis Hanzi, biasanya tulis garis mendatar dulu baru tegak. (arti 横 = ________)",
+        sentenceWithBlank = "Arti dari 「横」 adalah ________.",
         options = listOf("wilayah perairan laut", "horizontal", "lokal", "wilayah"),
         correctAnswer = "horizontal",
         audioToSpeak = "写汉字时通常先写横再写竖。"
@@ -318,7 +318,7 @@ val bab253Stage6Part2Exercises = listOf(
         targetHanzi = "看 视频 时把 手机 横 过来 画面 更大",
         targetPinyin = "Kàn shìpín shíbǎ shǒujī héng guòlái huàmiàn gèngdà",
         targetTranslation = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar.",
-        sentenceWithBlank = "Saat menonton video, miringkan ponsel mendatar agar layar lebih besar. (arti 竖 = ________)",
+        sentenceWithBlank = "Arti dari 「竖」 adalah ________.",
         options = listOf("wilayah", "lokal", "wilayah perairan laut", "vertikal"),
         correctAnswer = "vertikal",
         audioToSpeak = "看视频时把手机横过来画面更大。"

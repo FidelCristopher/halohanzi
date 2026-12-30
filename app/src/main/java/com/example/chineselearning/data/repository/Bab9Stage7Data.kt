@@ -148,7 +148,7 @@ val bab9Stage7Part1Exercises = listOf(
         targetHanzi = "我 要 买 这个",
         targetPinyin = "Wǒ yào mǎi zhège",
         targetTranslation = "Saya mau membeli yang ini.",
-        sentenceWithBlank = "Saya mau membeli yang ini. (arti 这个 = ________)",
+        sentenceWithBlank = "Saya mau membeli ________.",
         options = listOf("bawah", "dalam", "yang ini", "atas"),
         correctAnswer = "yang ini",
         audioToSpeak = "我要买这个。"
@@ -318,7 +318,7 @@ val bab9Stage7Part2Exercises = listOf(
         targetHanzi = "这个 苹果 比 那个 甜 一点儿",
         targetPinyin = "Zhège píngguǒ bǐ nàge tián yìdiǎnr",
         targetTranslation = "Apel yang ini sedikit lebih manis daripada yang itu.",
-        sentenceWithBlank = "Apel yang ini sedikit lebih manis daripada yang itu. (arti 这个 = ________)",
+        sentenceWithBlank = "Apel ________ sedikit lebih manis daripada yang itu.",
         options = listOf("bawah", "dalam", "yang ini", "atas"),
         correctAnswer = "yang ini",
         audioToSpeak = "这个苹果比那个甜一点儿。"

@@ -148,7 +148,7 @@ val bab253Stage5Part1Exercises = listOf(
         targetHanzi = "中午 写字楼 附近 有 很多 白领 买 咖啡",
         targetPinyin = "Zhōngwǔ xiězìlóu fùjìn yǒu hěnduō báilǐng mǎi kāfēi",
         targetTranslation = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi.",
-        sentenceWithBlank = "Siang hari di dekat gedung kantor banyak pekerja membeli kopi. (arti 白领 = ________)",
+        sentenceWithBlank = "Arti dari 「白领」 adalah ________.",
         options = listOf("pekerja kantoran", "lokal", "wilayah perairan laut", "wilayah"),
         correctAnswer = "pekerja kantoran",
         audioToSpeak = "中午写字楼附近有很多白领买咖啡。"
@@ -318,7 +318,7 @@ val bab253Stage5Part2Exercises = listOf(
         targetHanzi = "寒冬 腊月 喝 一碗 热羊汤 浑身 都 暖和",
         targetPinyin = "Hándōng làyuè hē yìwǎn rèyángtāng húnshēn dōu nuǎnhuo",
         targetTranslation = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh.",
-        sentenceWithBlank = "Di tengah musim dingin beku, minum semangkuk sup hangat menghangatkan tubuh. (arti 浴室 = ________)",
+        sentenceWithBlank = "Arti dari 「浴室」 adalah ________.",
         options = listOf("wilayah perairan laut", "kamar mandi", "lokal", "wilayah"),
         correctAnswer = "kamar mandi",
         audioToSpeak = "寒冬腊月喝一碗热羊汤浑身都暖和。"

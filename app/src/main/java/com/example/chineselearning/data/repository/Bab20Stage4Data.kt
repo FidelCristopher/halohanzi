@@ -148,7 +148,7 @@ val bab20Stage4Part1Exercises = listOf(
         targetHanzi = "请 坐 在 我 旁边",
         targetPinyin = "Qǐng zuò zài wǒ pángbiān",
         targetTranslation = "Silakan duduk di samping saya.",
-        sentenceWithBlank = "Silakan duduk di samping saya. (arti 旁边 = ________)",
+        sentenceWithBlank = "Silakan duduk ________ saya.",
         options = listOf("sebelah kiri", "di samping", "kiri", "kanan"),
         correctAnswer = "di samping",
         audioToSpeak = "请坐在我旁边。"
@@ -318,7 +318,7 @@ val bab20Stage4Part2Exercises = listOf(
         targetHanzi = "医院 旁边 就有 一家 24小时 药店",
         targetPinyin = "Yīyuàn pángbiān jiùyǒu yìjiā èrshísìxiǎoshí yàodiàn",
         targetTranslation = "Di samping rumah sakit langsung ada apotek 24 jam.",
-        sentenceWithBlank = "Di samping rumah sakit langsung ada apotek 24 jam. (arti 旁边 = ________)",
+        sentenceWithBlank = "________ rumah sakit langsung ada apotek 24 jam.",
         options = listOf("kanan", "di samping", "sebelah kiri", "kiri"),
         correctAnswer = "di samping",
         audioToSpeak = "医院旁边就有一家24小时药店。"

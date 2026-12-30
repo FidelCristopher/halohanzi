@@ -148,7 +148,7 @@ val bab251Stage1Part1Exercises = listOf(
         targetHanzi = "爱护 公共 环境 是 每个 公民 的 责任",
         targetPinyin = "Àihù gōnggòng huánjìng shì měigè gōngmín de zérèn",
         targetTranslation = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara.",
-        sentenceWithBlank = "Menjaga lingkungan umum adalah tanggung jawab setiap warga negara. (arti 公民 = ________)",
+        sentenceWithBlank = "Menjaga lingkungan umum adalah tanggung jawab setiap ________.",
         options = listOf("setara", "demokrasi", "terpilih", "warga negara"),
         correctAnswer = "warga negara",
         audioToSpeak = "爱护公共环境是每个公民的责任。"
@@ -318,7 +318,7 @@ val bab251Stage1Part2Exercises = listOf(
         targetHanzi = "朋友 之间 应该 互相 尊重 平等 相处",
         targetPinyin = "Péngyou zhījiān yīnggāi hùxiāng zūnzhòng píngděng xiāngchǔ",
         targetTranslation = "Antarteman harus saling menghormati dan bergaul setara.",
-        sentenceWithBlank = "Antarteman harus saling menghormati dan bergaul setara. (arti 民主 = ________)",
+        sentenceWithBlank = "Arti dari 「民主」 adalah ________.",
         options = listOf("warga negara", "demokrasi", "terpilih", "setara"),
         correctAnswer = "demokrasi",
         audioToSpeak = "朋友之间应该互相尊重平等相处。"

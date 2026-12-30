@@ -148,7 +148,7 @@ val bab25Stage2Part1Exercises = listOf(
         targetHanzi = "早上 我 去 公园 跑步",
         targetPinyin = "Zǎoshang wǒ qù gōngyuán pǎobù",
         targetTranslation = "Pagi hari saya pergi joging di taman.",
-        sentenceWithBlank = "Pagi hari saya pergi joging di taman. (arti 跑步 = ________)",
+        sentenceWithBlank = "Arti dari 「跑步」 adalah ________.",
         options = listOf("lari pagi", "olahraga", "menendang", "berlari"),
         correctAnswer = "lari pagi",
         audioToSpeak = "早上我去公园跑步。"
@@ -318,7 +318,7 @@ val bab25Stage2Part2Exercises = listOf(
         targetHanzi = "周末 早上和 朋友一起 沿湖 跑步很 舒服",
         targetPinyin = "Zhōumò zǎoshanghé péngyouyìqǐ yánhú pǎobùhěn shūfu",
         targetTranslation = "Pagi akhir pekan joging menyusuri danau bersama teman sangat segar.",
-        sentenceWithBlank = "Pagi akhir pekan joging menyusuri danau bersama teman sangat segar. (arti 跑步 = ________)",
+        sentenceWithBlank = "Arti dari 「跑步」 adalah ________.",
         options = listOf("berlari", "olahraga", "lari pagi", "menendang"),
         correctAnswer = "lari pagi",
         audioToSpeak = "周末早上和朋友一起沿湖跑步很舒服。"

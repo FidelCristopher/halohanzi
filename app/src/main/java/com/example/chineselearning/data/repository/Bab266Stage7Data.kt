@@ -148,7 +148,7 @@ val bab266Stage7Part1Exercises = listOf(
         targetHanzi = "过年 时 家里 桌上 摆满了 坚果 和 糖果",
         targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
         targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
-        sentenceWithBlank = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen. (arti 糖果 = ________)",
+        sentenceWithBlank = "Saat tahun baru, meja rumah penuh kacang-kacangan dan ________.",
         options = listOf("makna", "syarat utama", "permen", "andaikan"),
         correctAnswer = "permen",
         audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
@@ -318,7 +318,7 @@ val bab266Stage7Part2Exercises = listOf(
         targetHanzi = "小朋友 少吃 糖果 晚上 睡前 记得 刷牙",
         targetPinyin = "Xiǎopéngyou shǎochī tángguǒ wǎnshang shuìqián jìde shuāyá",
         targetTranslation = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur.",
-        sentenceWithBlank = "Anak-anak kurangi makan permen dan ingat sikat gigi sebelum tidur. (arti 糖果 = ________)",
+        sentenceWithBlank = "Anak-anak kurangi makan ________ dan ingat sikat gigi sebelum tidur.",
         options = listOf("syarat utama", "andaikan", "permen", "makna"),
         correctAnswer = "permen",
         audioToSpeak = "小朋友少吃糖果晚上睡前记得刷牙。"

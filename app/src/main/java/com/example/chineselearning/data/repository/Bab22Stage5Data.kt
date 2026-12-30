@@ -148,7 +148,7 @@ val bab22Stage5Part1Exercises = listOf(
         targetHanzi = "路上 请 注意 安全",
         targetPinyin = "Lùshang qǐng zhùyì ānquán",
         targetTranslation = "Hati-hati di jalan ya.",
-        sentenceWithBlank = "Hati-hati di jalan ya. (arti 路上 = ________)",
+        sentenceWithBlank = "Hati-hati ________ ya.",
         options = listOf("di jalan", "kereta bawah tanah", "halte", "bus kota"),
         correctAnswer = "di jalan",
         audioToSpeak = "路上请注意安全。"
@@ -318,7 +318,7 @@ val bab22Stage5Part2Exercises = listOf(
         targetHanzi = "刚才路上 遇到 一位 多年 未见的 朋友",
         targetPinyin = "Gāngcáilùshang yùdào yíwèi duōnián wèijiànde péngyou",
         targetTranslation = "Barusan di jalan bertemu teman lama yang bertahun-tahun tak jumpa.",
-        sentenceWithBlank = "Barusan di jalan bertemu teman lama yang bertahun-tahun tak jumpa. (arti 路上 = ________)",
+        sentenceWithBlank = "Barusan ________ bertemu teman lama yang bertahun-tahun tak jumpa.",
         options = listOf("kereta bawah tanah", "halte", "di jalan", "bus kota"),
         correctAnswer = "di jalan",
         audioToSpeak = "刚才路上遇到一位多年未见的朋友。"

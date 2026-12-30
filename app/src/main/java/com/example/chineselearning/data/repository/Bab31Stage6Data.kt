@@ -148,7 +148,7 @@ val bab31Stage6Part1Exercises = listOf(
         targetHanzi = "好久 没 见面 了",
         targetPinyin = "Hǎojiǔ méi jiànmiàn le",
         targetTranslation = "Sudah lama sekali tidak bertemu.",
-        sentenceWithBlank = "Sudah lama sekali tidak bertemu. (arti 身边 = ________)",
+        sentenceWithBlank = "Arti dari 「身边」 adalah ________.",
         options = listOf("pasangan hidup", "di sisi", "suami istri", "menikah"),
         correctAnswer = "di sisi",
         audioToSpeak = "好久没见面了。"
@@ -318,7 +318,7 @@ val bab31Stage6Part2Exercises = listOf(
         targetHanzi = "珍惜身边 的每 一位 家人 和好 朋友",
         targetPinyin = "Zhēnxīshēnbiān deměi yíwèi jiārén héhǎo péngyou",
         targetTranslation = "Hargailah setiap anggota keluarga dan sahabat di sekitarmu.",
-        sentenceWithBlank = "Hargailah setiap anggota keluarga dan sahabat di sekitarmu. (arti 见面 = ________)",
+        sentenceWithBlank = "Arti dari 「见面」 adalah ________.",
         options = listOf("pasangan hidup", "bertemu", "menikah", "suami istri"),
         correctAnswer = "bertemu",
         audioToSpeak = "珍惜身边的每一位家人和好朋友。"

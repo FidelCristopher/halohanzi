@@ -148,7 +148,7 @@ val bab248Stage3Part1Exercises = listOf(
         targetHanzi = "我们 正在 为 公司 周年庆 策划 精彩 节目",
         targetPinyin = "Wǒmen zhèngzài wèi gōngsī zhōuniánqìng cèhuà jīngcǎi jiémù",
         targetTranslation = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan.",
-        sentenceWithBlank = "Kami sedang merencanakan acara seru untuk ulang tahun perusahaan. (arti 策划 = ________)",
+        sentenceWithBlank = "Kami sedang ________ seru untuk ulang tahun perusahaan.",
         options = listOf("resmi (pemerintah", "merencanakan acara", "kebijakan", "mekanisme"),
         correctAnswer = "merencanakan acara",
         audioToSpeak = "我们正在为公司周年庆策划精彩节目。"
@@ -318,7 +318,7 @@ val bab248Stage3Part2Exercises = listOf(
         targetHanzi = "看天上 的 乌云 我 推测 下午 会 下雨",
         targetPinyin = "Kàntiānshàng de wūyún wǒ tuīcè xiàwǔ huì xiàyǔ",
         targetTranslation = "Melihat awan gelap di langit, saya perkirakan sore akan hujan.",
-        sentenceWithBlank = "Melihat awan gelap di langit, saya perkirakan sore akan hujan. (arti 改造 = ________)",
+        sentenceWithBlank = "Arti dari 「改造」 adalah ________.",
         options = listOf("merenovasi", "mekanisme", "kebijakan", "resmi (pemerintah"),
         correctAnswer = "merenovasi",
         audioToSpeak = "看天上的乌云我推测下午会下雨。"

@@ -148,7 +148,7 @@ val bab54Stage5Part1Exercises = listOf(
         targetHanzi = "万一 错过 末班车 怎么办",
         targetPinyin = "Wànyī cuòguò mòbānchē zěnmebàn",
         targetTranslation = "Seandainya ketinggalan kereta terakhir bagaimana?",
-        sentenceWithBlank = "Seandainya ketinggalan kereta terakhir bagaimana? (arti 怎么办 = ________)",
+        sentenceWithBlank = "Arti dari 「怎么办」 adalah ________.",
         options = listOf("harus", "bagaimana caranya", "sepatutnya", "seharusnya"),
         correctAnswer = "bagaimana caranya",
         audioToSpeak = "万一错过末班车怎么办。"
@@ -318,7 +318,7 @@ val bab54Stage5Part2Exercises = listOf(
         targetHanzi = "请问怎样 才能在 短期内更 高效地 记住这些 汉字呢",
         targetPinyin = "Qǐngwènzěnyàng cáinéngzài duǎnqīnèigèng gāoxiàode jìzhùzhèxiē Hànzìne",
         targetTranslation = "Permisi, bagaimana caranya agar lebih efektif menghafal aksara Hanzi ini?",
-        sentenceWithBlank = "Permisi, bagaimana caranya agar lebih efektif menghafal aksara Hanzi ini? (arti 怎样 = ________)",
+        sentenceWithBlank = "Permisi, ________ caranya agar lebih efektif menghafal aksara Hanzi ini?",
         options = listOf("sepatutnya", "bagaimana", "seharusnya", "harus"),
         correctAnswer = "bagaimana",
         audioToSpeak = "请问怎样才能在短期内更高效地记住这些汉字呢。"

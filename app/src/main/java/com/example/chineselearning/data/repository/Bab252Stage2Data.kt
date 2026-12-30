@@ -148,7 +148,7 @@ val bab252Stage2Part1Exercises = listOf(
         targetHanzi = "这次 购物 共计 花费 了 两百 元",
         targetPinyin = "Zhècì gòuwù gòngjì huāfèi le liǎngbǎi yuán",
         targetTranslation = "Belanja kali ini berjumlah total dua ratus yuan.",
-        sentenceWithBlank = "Belanja kali ini berjumlah total dua ratus yuan. (arti 共计 = ________)",
+        sentenceWithBlank = "Belanja kali ini ________ dua ratus yuan.",
         options = listOf("memantau", "transparan", "berjumlah total", "mengawasi"),
         correctAnswer = "berjumlah total",
         audioToSpeak = "这次购物共计花费了两百元。"
@@ -318,7 +318,7 @@ val bab252Stage2Part2Exercises = listOf(
         targetHanzi = "今年 报名 参加 马拉松 总计 五千 人",
         targetPinyin = "Jīnnián bàomíng cānjiā mǎlāsōng zǒngjì wǔqiān rén",
         targetTranslation = "Tahun ini total pendaftar maraton mencapai lima ribu orang.",
-        sentenceWithBlank = "Tahun ini total pendaftar maraton mencapai lima ribu orang. (arti 总计 = ________)",
+        sentenceWithBlank = "Arti dari 「总计」 adalah ________.",
         options = listOf("mengawasi", "transparan", "total keseluruhan", "memantau"),
         correctAnswer = "total keseluruhan",
         audioToSpeak = "今年报名参加马拉松总计五千人。"

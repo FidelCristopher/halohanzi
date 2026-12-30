@@ -148,7 +148,7 @@ val bab52Stage1Part1Exercises = listOf(
         targetHanzi = "请 把 桌子 收拾 干净",
         targetPinyin = "Qǐng bǎ zhuōzi shōushi gānjìng",
         targetTranslation = "Tolong bereskan meja hingga bersih.",
-        sentenceWithBlank = "Tolong bereskan meja hingga bersih. (arti 把 = ________)",
+        sentenceWithBlank = "Arti dari 「把」 adalah ________.",
         options = listOf("oleh (penanda pasif)", "berubah menjadi", "memisahkan", "partikel disposisi bǎ"),
         correctAnswer = "partikel disposisi bǎ",
         audioToSpeak = "请把桌子收拾干净。"
@@ -318,7 +318,7 @@ val bab52Stage1Part2Exercises = listOf(
         targetHanzi = "经过几年 改造这片 空地 变成了 漂亮的 社区公园",
         targetPinyin = "Jīngguòjǐnián gǎizàozhèpiàn kòngdì biànchéngle piàoliangde shèqūgōngyuán",
         targetTranslation = "Setelah beberapa tahun penataan, lahan kosong ini berubah menjadi taman warga yang indah.",
-        sentenceWithBlank = "Setelah beberapa tahun penataan, lahan kosong ini berubah menjadi taman warga yang indah. (arti 被 = ________)",
+        sentenceWithBlank = "Arti dari 「被」 adalah ________.",
         options = listOf("partikel disposisi bǎ", "berubah menjadi", "memisahkan", "oleh (penanda pasif)"),
         correctAnswer = "oleh (penanda pasif)",
         audioToSpeak = "经过几年改造这片空地变成了漂亮的社区公园。"

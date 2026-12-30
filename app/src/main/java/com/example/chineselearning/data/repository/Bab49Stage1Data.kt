@@ -148,7 +148,7 @@ val bab49Stage1Part1Exercises = listOf(
         targetHanzi = "傍晚 起风 了 很 凉快",
         targetPinyin = "Bàngwǎn qǐfēng le hěn liángkuai",
         targetTranslation = "Sore hari angin bertiup terasa sangat sejuk.",
-        sentenceWithBlank = "Sore hari angin bertiup terasa sangat sejuk. (arti 风 = ________)",
+        sentenceWithBlank = "Sore hari ________ bertiup terasa sangat sejuk.",
         options = listOf("musim semi", "sejuk", "angin", "bertiup kencang"),
         correctAnswer = "angin",
         audioToSpeak = "傍晚起风了很凉快。"
@@ -318,7 +318,7 @@ val bab49Stage1Part2Exercises = listOf(
         targetHanzi = "一场阵雨 过后 闷热的 空气顿时 变得非常 凉快",
         targetPinyin = "Yìchǎngzhènyǔ guòhòu mēnrède kōngqìdùnshí biàndefēicháng liángkuai",
         targetTranslation = "Setelah hujan deras sebentar, udara yang gerah langsung terasa sangat sejuk.",
-        sentenceWithBlank = "Setelah hujan deras sebentar, udara yang gerah langsung terasa sangat sejuk. (arti 刮 = ________)",
+        sentenceWithBlank = "Arti dari 「刮」 adalah ________.",
         options = listOf("sejuk", "angin", "bertiup kencang", "musim semi"),
         correctAnswer = "bertiup kencang",
         audioToSpeak = "一场阵雨过后闷热的空气顿时变得非常凉快。"

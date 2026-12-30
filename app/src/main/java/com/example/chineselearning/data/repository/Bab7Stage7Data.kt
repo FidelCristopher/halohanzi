@@ -148,7 +148,7 @@ val bab7Stage7Part1Exercises = listOf(
         targetHanzi = "这 道 菜 真 好吃",
         targetPinyin = "Zhè dào cài zhēn hǎochī",
         targetTranslation = "Hidangan ini benar-benar enak.",
-        sentenceWithBlank = "Hidangan ini benar-benar enak. (arti 好吃 = ________)",
+        sentenceWithBlank = "Hidangan ini benar-benar ________.",
         options = listOf("enak", "minum", "air", "makan"),
         correctAnswer = "enak",
         audioToSpeak = "这道菜真好吃。"
@@ -318,7 +318,7 @@ val bab7Stage7Part2Exercises = listOf(
         targetHanzi = "学校 旁边 那家 饭店 的菜很 好吃",
         targetPinyin = "Xuéxiào pángbiān nàjiā fàndiàn decàihěn hǎochī",
         targetTranslation = "Masakan di restoran sebelah sekolah itu sangat enak.",
-        sentenceWithBlank = "Masakan di restoran sebelah sekolah itu sangat enak. (arti 饭店 = ________)",
+        sentenceWithBlank = "Masakan di ________ sebelah sekolah itu sangat enak.",
         options = listOf("restoran", "minum", "makan", "air"),
         correctAnswer = "restoran",
         audioToSpeak = "学校旁边那家饭店的菜很好吃。"

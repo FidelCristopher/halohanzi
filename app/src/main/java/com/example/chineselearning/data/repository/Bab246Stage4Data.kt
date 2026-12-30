@@ -148,7 +148,7 @@ val bab246Stage4Part1Exercises = listOf(
         targetHanzi = "这次 比赛 的 报名 时间 周五 截止",
         targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
         targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
-        sentenceWithBlank = "Waktu pendaftaran lomba kali ini ditutup hari Jumat. (arti 截止 = ________)",
+        sentenceWithBlank = "Arti dari 「截止」 adalah ________.",
         options = listOf("peraturan perundang-undangan", "batas akhir", "standar", "resmi menurut hukum"),
         correctAnswer = "batas akhir",
         audioToSpeak = "这次比赛的报名时间周五截止。"
@@ -318,7 +318,7 @@ val bab246Stage4Part2Exercises = listOf(
         targetHanzi = "这本 精彩的 小说 我 已经 读了 不止 两遍",
         targetPinyin = "Zhèběn jīngcǎide xiǎoshuō wǒ yǐjīng dúle bùzhǐ liǎngbiàn",
         targetTranslation = "Novel menarik ini sudah saya baca lebih dari dua kali.",
-        sentenceWithBlank = "Novel menarik ini sudah saya baca lebih dari dua kali. (arti 为止 = ________)",
+        sentenceWithBlank = "Arti dari 「为止」 adalah ________.",
         options = listOf("sampai", "peraturan perundang-undangan", "standar", "resmi menurut hukum"),
         correctAnswer = "sampai",
         audioToSpeak = "这本精彩的小说我已经读了不止两遍。"

@@ -148,7 +148,7 @@ val bab274Stage4Part1Exercises = listOf(
         targetHanzi = "公司 招聘时 非常 看重 候选人 的 团队 精神",
         targetPinyin = "Gōngsī zhāopìnshí fēicháng kànzhòng hòuxuǎnrén de tuánduì jīngshén",
         targetTranslation = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat.",
-        sentenceWithBlank = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat. (arti 看重 = ________)",
+        sentenceWithBlank = "Saat merekrut, perusahaan ________ semangat kerja sama kandidat.",
         options = listOf("sangat menghargai", "sangat krusial", "segala aspek", "sebagaimana diketahui umum"),
         correctAnswer = "sangat menghargai",
         audioToSpeak = "公司招聘时非常看重候选人的团队精神。"
@@ -318,7 +318,7 @@ val bab274Stage4Part2Exercises = listOf(
         targetHanzi = "我 喜欢 爬山 至于 游泳 我还 不太 擅长",
         targetPinyin = "Wǒ xǐhuan páshān zhìyú yóuyǒng wǒhái bútài shàncháng",
         targetTranslation = "Saya suka mendaki gunung, adapun berenang saya masih belum mahir.",
-        sentenceWithBlank = "Saya suka mendaki gunung, adapun berenang saya masih belum mahir. (arti 弥补 = ________)",
+        sentenceWithBlank = "Arti dari 「弥补」 adalah ________.",
         options = listOf("sebagaimana diketahui umum", "sangat krusial", "menebus", "segala aspek"),
         correctAnswer = "menebus",
         audioToSpeak = "我喜欢爬山至于游泳我还不太擅长。"

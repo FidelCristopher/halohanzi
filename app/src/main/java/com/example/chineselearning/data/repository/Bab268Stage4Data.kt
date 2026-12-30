@@ -148,7 +148,7 @@ val bab268Stage4Part1Exercises = listOf(
         targetHanzi = "不要把 自己 局限 在 舒适圈 里 多去 尝试",
         targetPinyin = "Búyàobǎ zìjǐ júxiàn zài shūshìquān lǐ duōqù chángshì",
         targetTranslation = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru.",
-        sentenceWithBlank = "Jangan membatasi diri di zona nyaman, cobalah hal-hal baru. (arti 局限 = ________)",
+        sentenceWithBlank = "Arti dari 「局限」 adalah ________.",
         options = listOf("keterbatasan", "ekstrem", "sangat amat", "hebat"),
         correctAnswer = "keterbatasan",
         audioToSpeak = "不要把自己局限在舒适圈里多去尝试。"
@@ -318,7 +318,7 @@ val bab268Stage4Part2Exercises = listOf(
         targetHanzi = "这家 超市 商品 齐全 几乎 什么 都能 买到",
         targetPinyin = "Zhèjiā chāoshì shāngpǐn qíquán jīhū shénme dōunéng mǎidào",
         targetTranslation = "Supermarket ini barangnya lengkap, hampir semua bisa dibeli.",
-        sentenceWithBlank = "Supermarket ini barangnya lengkap, hampir semua bisa dibeli. (arti 期限 = ________)",
+        sentenceWithBlank = "Arti dari 「期限」 adalah ________.",
         options = listOf("sangat amat", "hebat", "ekstrem", "batas waktu"),
         correctAnswer = "batas waktu",
         audioToSpeak = "这家超市商品齐全几乎什么都能买到。"

@@ -148,7 +148,7 @@ val bab260Stage4Part1Exercises = listOf(
         targetHanzi = "这条 裤子 的 长短 刚好 不需要 修改",
         targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
         targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
-        sentenceWithBlank = "Panjang celana ini pas sekali, tidak perlu dipotong. (arti 长短 = ________)",
+        sentenceWithBlank = "Arti dari 「长短」 adalah ________.",
         options = listOf("peradaban", "benda cagar budaya", "panjang pendeknya", "situs bersejarah"),
         correctAnswer = "panjang pendeknya",
         audioToSpeak = "这条裤子的长短刚好不需要修改。"
@@ -318,7 +318,7 @@ val bab260Stage4Part2Exercises = listOf(
         targetHanzi = "经过 漫长 的 冬天 春天 终于 来了",
         targetPinyin = "Jīngguò màncháng de dōngtiān chūntiān zhōngyú láile",
         targetTranslation = "Setelah musim dingin yang panjang, musim semi akhirnya tiba.",
-        sentenceWithBlank = "Setelah musim dingin yang panjang, musim semi akhirnya tiba. (arti 长寿 = ________)",
+        sentenceWithBlank = "Arti dari 「长寿」 adalah ________.",
         options = listOf("peradaban", "benda cagar budaya", "panjang umur", "situs bersejarah"),
         correctAnswer = "panjang umur",
         audioToSpeak = "经过漫长的冬天春天终于来了。"

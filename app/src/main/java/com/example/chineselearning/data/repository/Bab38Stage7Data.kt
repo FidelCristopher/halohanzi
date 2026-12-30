@@ -148,7 +148,7 @@ val bab38Stage7Part1Exercises = listOf(
         targetHanzi = "请问 地铁 站在 哪个 方向",
         targetPinyin = "Qǐngwèn dìtiě zhànzài nǎge fāngxiàng",
         targetTranslation = "Permisi, stasiun MRT di arah mana?",
-        sentenceWithBlank = "Permisi, stasiun MRT di arah mana? (arti 方向 = ________)",
+        sentenceWithBlank = "Permisi, stasiun MRT di ________ mana?",
         options = listOf("arah", "kereta cepat", "sepeda", "mobil"),
         correctAnswer = "arah",
         audioToSpeak = "请问地铁站在哪个方向。"
@@ -318,7 +318,7 @@ val bab38Stage7Part2Exercises = listOf(
         targetHanzi = "有手机 导航帮忙 出门再也 不怕 迷失 方向了",
         targetPinyin = "Yǒushǒujī dǎohángbāngmáng chūménzàiyě búpà míshī fāngxiàngle",
         targetTranslation = "Dengan bantuan navigasi ponsel, bepergian tidak takut lagi kehilangan arah.",
-        sentenceWithBlank = "Dengan bantuan navigasi ponsel, bepergian tidak takut lagi kehilangan arah. (arti 方向 = ________)",
+        sentenceWithBlank = "Dengan bantuan navigasi ponsel, bepergian tidak takut lagi kehilangan ________.",
         options = listOf("arah", "sepeda", "kereta cepat", "mobil"),
         correctAnswer = "arah",
         audioToSpeak = "有手机导航帮忙出门再也不怕迷失方向了。"

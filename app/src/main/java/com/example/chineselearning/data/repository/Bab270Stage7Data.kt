@@ -148,7 +148,7 @@ val bab270Stage7Part1Exercises = listOf(
         targetHanzi = "咖啡馆 安静的 角落 很 适合 看书 和 写字",
         targetPinyin = "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì",
         targetTranslation = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.",
-        sentenceWithBlank = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis. (arti 角落 = ________)",
+        sentenceWithBlank = "________ kafe yang tenang sangat cocok untuk membaca dan menulis.",
         options = listOf("mengoptimalkan", "evolusi", "sangat besar", "sudut"),
         correctAnswer = "sudut",
         audioToSpeak = "咖啡馆安静的角落很适合看书和写字。"
@@ -318,7 +318,7 @@ val bab270Stage7Part2Exercises = listOf(
         targetHanzi = "客厅 角落 里 摆着 一盆 绿意盎然 的 琴叶榕",
         targetPinyin = "Kètīng jiǎoluò lǐ bǎizhe yìpén lǜyì'àngrán de qínyèróng",
         targetTranslation = "Di sudut ruang tamu diletakkan sepot tanaman hijau yang segar.",
-        sentenceWithBlank = "Di sudut ruang tamu diletakkan sepot tanaman hijau yang segar. (arti 角落 = ________)",
+        sentenceWithBlank = "Di ________ ruang tamu diletakkan sepot tanaman hijau yang segar.",
         options = listOf("evolusi", "sangat besar", "mengoptimalkan", "sudut"),
         correctAnswer = "sudut",
         audioToSpeak = "客厅角落里摆着一盆绿意盎然的琴叶榕。"

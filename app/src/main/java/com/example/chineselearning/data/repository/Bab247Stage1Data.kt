@@ -148,7 +148,7 @@ val bab247Stage1Part1Exercises = listOf(
         targetHanzi = "老师 在 课上 分析 了 一个 经典 案例",
         targetPinyin = "Lǎoshī zài kèshàng fēnxī le yígè jīngdiǎn ànlì",
         targetTranslation = "Guru menganalisis sebuah studi kasus klasik di kelas.",
-        sentenceWithBlank = "Guru menganalisis sebuah studi kasus klasik di kelas. (arti 案例 = ________)",
+        sentenceWithBlank = "Guru menganalisis sebuah studi ________ klasik di kelas.",
         options = listOf("arsip", "mengecek", "adil", "kasus"),
         correctAnswer = "kasus",
         audioToSpeak = "老师在课上分析了一个经典案例。"
@@ -318,7 +318,7 @@ val bab247Stage1Part2Exercises = listOf(
         targetHanzi = "公司 把 员工 档案 整理 得 井井有条",
         targetPinyin = "Gōngsī bǎ yuángōng dàng'àn zhěnglǐ de jǐngjǐngyǒutiáo",
         targetTranslation = "Perusahaan menata arsip karyawan dengan sangat rapi.",
-        sentenceWithBlank = "Perusahaan menata arsip karyawan dengan sangat rapi. (arti 档案 = ________)",
+        sentenceWithBlank = "Perusahaan menata ________ karyawan dengan sangat rapi.",
         options = listOf("kasus", "adil", "mengecek", "arsip"),
         correctAnswer = "arsip",
         audioToSpeak = "公司把员工档案整理得井井有条。"

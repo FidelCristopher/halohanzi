@@ -148,7 +148,7 @@ val bab265Stage6Part1Exercises = listOf(
         targetHanzi = "钥匙 明明 放在 桌上 怎么 突然 找不到了",
         targetPinyin = "Yàoshi míngmíng fàngzài zhuōshàng zěnme tūrán zhǎobúdàole",
         targetTranslation = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu?",
-        sentenceWithBlank = "Kunci jelas-jelas ditaruh di meja, kok tiba-tiba tidak ketemu? (arti 明明 = ________)",
+        sentenceWithBlank = "Kunci ________ ditaruh di meja, kok tiba-tiba tidak ketemu?",
         options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "jelas-jelas"),
         correctAnswer = "jelas-jelas",
         audioToSpeak = "钥匙明明放在桌上怎么突然找不到了。"
@@ -318,7 +318,7 @@ val bab265Stage6Part2Exercises = listOf(
         targetHanzi = "元宵节 晚上 全家人 一起 煮 黑芝麻 元宵 吃",
         targetPinyin = "Yuánxiāojié wǎnshang quánjiārén yìqǐ zhǔ hēizhīma yuánxiāo chī",
         targetTranslation = "Malam Cap Go Meh sekeluarga merebus onde wijen hitam bersama.",
-        sentenceWithBlank = "Malam Cap Go Meh sekeluarga merebus onde wijen hitam bersama. (arti 棒球 = ________)",
+        sentenceWithBlank = "Arti dari 「棒球」 adalah ________.",
         options = listOf("mewarisi", "melestarikan & meneruskan", "belajar dari pengalaman lain", "bisbol"),
         correctAnswer = "bisbol",
         audioToSpeak = "元宵节晚上全家人一起煮黑芝麻元宵吃。"

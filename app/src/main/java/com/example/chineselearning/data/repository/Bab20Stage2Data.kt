@@ -148,7 +148,7 @@ val bab20Stage2Part1Exercises = listOf(
         targetHanzi = "下个 路口 往 右 拐",
         targetPinyin = "Xiàgè lùkǒu wǎng yòu guǎi",
         targetTranslation = "Persimpangan berikutnya belok kanan.",
-        sentenceWithBlank = "Persimpangan berikutnya belok kanan. (arti 右 = ________)",
+        sentenceWithBlank = "Persimpangan berikutnya belok ________.",
         options = listOf("sebelah kiri", "kiri", "kanan", "sebelah kanan"),
         correctAnswer = "kanan",
         audioToSpeak = "下个路口往右拐。"
@@ -318,7 +318,7 @@ val bab20Stage2Part2Exercises = listOf(
         targetHanzi = "我 习惯 用右 手 写 汉字",
         targetPinyin = "Wǒ xíguàn yòngyòu shǒu xiě Hànzì",
         targetTranslation = "Saya terbiasa menulis aksara Hanzi dengan tangan kanan.",
-        sentenceWithBlank = "Saya terbiasa menulis aksara Hanzi dengan tangan kanan. (arti 右 = ________)",
+        sentenceWithBlank = "Saya terbiasa menulis aksara Hanzi dengan tangan ________.",
         options = listOf("sebelah kiri", "kanan", "kiri", "sebelah kanan"),
         correctAnswer = "kanan",
         audioToSpeak = "我习惯用右手写汉字。"

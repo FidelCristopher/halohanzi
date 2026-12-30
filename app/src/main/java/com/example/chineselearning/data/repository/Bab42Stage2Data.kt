@@ -148,7 +148,7 @@ val bab42Stage2Part1Exercises = listOf(
         targetHanzi = "上午 十点 准时 开会",
         targetPinyin = "Shàngwǔ shídiǎn zhǔnshí kāihuì",
         targetTranslation = "Pagi pukul sepuluh tepat rapat dimulai.",
-        sentenceWithBlank = "Pagi pukul sepuluh tepat rapat dimulai. (arti 工作日 = ________)",
+        sentenceWithBlank = "Arti dari 「工作日」 adalah ________.",
         options = listOf("hari kerja", "manajer", "rekan kerja", "ruang kantor"),
         correctAnswer = "hari kerja",
         audioToSpeak = "上午十点准时开会。"
@@ -318,7 +318,7 @@ val bab42Stage2Part2Exercises = listOf(
         targetHanzi = "请大家 提前把 会议资料 发到 团队 邮箱里",
         targetPinyin = "Qǐngdàjiā tíqiánbǎ huìyìzīliào fādào tuánduì yóuxiānglǐ",
         targetTranslation = "Harap semuanya kirim materi rapat lebih awal ke email tim.",
-        sentenceWithBlank = "Harap semuanya kirim materi rapat lebih awal ke email tim. (arti 会议 = ________)",
+        sentenceWithBlank = "Arti dari 「会议」 adalah ________.",
         options = listOf("manajer", "rapat dinas", "rekan kerja", "ruang kantor"),
         correctAnswer = "rapat dinas",
         audioToSpeak = "请大家提前把会议资料发到团队邮箱里。"

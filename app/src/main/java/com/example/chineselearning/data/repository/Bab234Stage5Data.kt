@@ -148,7 +148,7 @@ val bab234Stage5Part1Exercises = listOf(
         targetHanzi = "社区 号召 居民 一起 做好 垃圾 分类",
         targetPinyin = "Shèqū hàozhào jūmín yìqǐ zuòhǎo lājī fēnlèi",
         targetTranslation = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik.",
-        sentenceWithBlank = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik. (arti 号召 = ________)",
+        sentenceWithBlank = "Komunitas ________ warga agar bersama-sama memilah sampah dengan baik.",
         options = listOf("mengirimkan", "menyerukan", "menyampaikan", "komunikasi"),
         correctAnswer = "menyerukan",
         audioToSpeak = "社区号召居民一起做好垃圾分类。"
@@ -318,7 +318,7 @@ val bab234Stage5Part2Exercises = listOf(
         targetHanzi = "凡是 报名 参加 的 人 都 有 纪念品",
         targetPinyin = "Fánshì bàomíng cānjiā de rén dōu yǒu jìniànpǐn",
         targetTranslation = "Setiap orang yang mendaftar ikut serta akan mendapat suvenir.",
-        sentenceWithBlank = "Setiap orang yang mendaftar ikut serta akan mendapat suvenir. (arti 率先 = ________)",
+        sentenceWithBlank = "Arti dari 「率先」 adalah ________.",
         options = listOf("menyampaikan", "mengirimkan", "komunikasi", "memelopori"),
         correctAnswer = "memelopori",
         audioToSpeak = "凡是报名参加的人都有纪念品。"

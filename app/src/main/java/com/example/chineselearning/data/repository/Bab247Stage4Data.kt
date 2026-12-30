@@ -148,7 +148,7 @@ val bab247Stage4Part1Exercises = listOf(
         targetHanzi = "起初 我 觉得 中文 很难 现在 越来越 喜欢",
         targetPinyin = "Qǐchū wǒ juéde Zhōngwén hěnnán xiànzài yuèláiyuè xǐhuan",
         targetTranslation = "Awalnya saya merasa Mandarin sulit, sekarang makin suka.",
-        sentenceWithBlank = "Awalnya saya merasa Mandarin sulit, sekarang makin suka. (arti 起初 = ________)",
+        sentenceWithBlank = "Arti dari 「起初」 adalah ________.",
         options = listOf("pada awalnya", "kasus", "mengecek", "arsip"),
         correctAnswer = "pada awalnya",
         audioToSpeak = "起初我觉得中文很难现在越来越喜欢。"
@@ -318,7 +318,7 @@ val bab247Stage4Part2Exercises = listOf(
         targetHanzi = "茶 文化 起源 于 中国 已有 几千年 历史",
         targetPinyin = "Chá wénhuà qǐyuán yú Zhōngguó yǐyǒu jǐqiānnián lìshǐ",
         targetTranslation = "Budaya teh berasal dari Tiongkok dengan sejarah ribuan tahun.",
-        sentenceWithBlank = "Budaya teh berasal dari Tiongkok dengan sejarah ribuan tahun. (arti 起点 = ________)",
+        sentenceWithBlank = "Arti dari 「起点」 adalah ________.",
         options = listOf("arsip", "titik awal", "mengecek", "kasus"),
         correctAnswer = "titik awal",
         audioToSpeak = "茶文化起源于中国已有几千年历史。"

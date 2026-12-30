@@ -148,7 +148,7 @@ val bab25Stage6Part1Exercises = listOf(
         targetHanzi = "姐姐 非常 喜欢 跳舞",
         targetPinyin = "Jiějie fēicháng xǐhuan tiàowǔ",
         targetTranslation = "Kakak perempuan sangat suka menari.",
-        sentenceWithBlank = "Kakak perempuan sangat suka menari. (arti 跳舞 = ________)",
+        sentenceWithBlank = "Kakak perempuan sangat suka ________.",
         options = listOf("lari pagi", "olahraga", "menari", "berlari"),
         correctAnswer = "menari",
         audioToSpeak = "姐姐非常喜欢跳舞。"
@@ -318,7 +318,7 @@ val bab25Stage6Part2Exercises = listOf(
         targetHanzi = "傍晚广场 上有很多 市民 一起 跳舞 锻炼",
         targetPinyin = "Bàngwǎnguǎngchǎng shàngyǒuhěnduō shìmín yìqǐ tiàowǔ duànliàn",
         targetTranslation = "Sore hari di alun-alun banyak warga menari bersama berolahraga.",
-        sentenceWithBlank = "Sore hari di alun-alun banyak warga menari bersama berolahraga. (arti 跳舞 = ________)",
+        sentenceWithBlank = "Sore hari di alun-alun banyak warga ________ bersama berolahraga.",
         options = listOf("olahraga", "lari pagi", "menari", "berlari"),
         correctAnswer = "menari",
         audioToSpeak = "傍晚广场上有很多市民一起跳舞锻炼。"

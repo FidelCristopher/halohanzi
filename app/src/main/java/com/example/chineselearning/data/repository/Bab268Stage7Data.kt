@@ -148,7 +148,7 @@ val bab268Stage7Part1Exercises = listOf(
         targetHanzi = "换了 一个 记忆棉 枕头 昨晚 睡得 特别 香",
         targetPinyin = "Huànle yígè jìyìmián zhěntou zuówǎn shuìde tèbié xiāng",
         targetTranslation = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak.",
-        sentenceWithBlank = "Mengganti bantal busa memori membuat tidur semalam sangat nyenyak. (arti 枕头 = ________)",
+        sentenceWithBlank = "Mengganti ________ busa memori membuat tidur semalam sangat nyenyak.",
         options = listOf("ekstrem", "sangat amat", "bantal", "hebat"),
         correctAnswer = "bantal",
         audioToSpeak = "换了一个记忆棉枕头昨晚睡得特别香。"
@@ -318,7 +318,7 @@ val bab268Stage7Part2Exercises = listOf(
         targetHanzi = "周末 天气 好把 被子 和 枕头 拿出去 晒晒",
         targetPinyin = "Zhōumò tiānqì hǎobǎ bèizi hé zhěntou náchūqù shàishai",
         targetTranslation = "Akhir pekan cuaca cerah, jemur selimut dan bantal di luar.",
-        sentenceWithBlank = "Akhir pekan cuaca cerah, jemur selimut dan bantal di luar. (arti 枕头 = ________)",
+        sentenceWithBlank = "Akhir pekan cuaca cerah, jemur selimut dan ________ di luar.",
         options = listOf("hebat", "ekstrem", "sangat amat", "bantal"),
         correctAnswer = "bantal",
         audioToSpeak = "周末天气好把被子和枕头拿出去晒晒。"

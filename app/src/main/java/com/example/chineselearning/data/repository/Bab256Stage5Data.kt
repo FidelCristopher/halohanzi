@@ -148,7 +148,7 @@ val bab256Stage5Part1Exercises = listOf(
         targetHanzi = "图书馆 借的 书请 在 一个月 内 按时 归还",
         targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
         targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
-        sentenceWithBlank = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan. (arti 归还 = ________)",
+        sentenceWithBlank = "Arti dari 「归还」 adalah ________.",
         options = listOf("melanjutkan studi", "gelar akademik", "mengembalikan", "dosen pembimbing"),
         correctAnswer = "mengembalikan",
         audioToSpeak = "图书馆借的书请在一个月内按时归还。"
@@ -318,7 +318,7 @@ val bab256Stage5Part2Exercises = listOf(
         targetHanzi = "服务员 你好 请 把 我们的 账单 拿 过来",
         targetPinyin = "Fúwùyuán nǐhǎo qǐng bǎ wǒmende zhàngdān ná guòlái",
         targetTranslation = "Permisi pelayan, tolong bawakan tagihan kami.",
-        sentenceWithBlank = "Permisi pelayan, tolong bawakan tagihan kami. (arti 出入 = ________)",
+        sentenceWithBlank = "Arti dari 「出入」 adalah ________.",
         options = listOf("melanjutkan studi", "dosen pembimbing", "gelar akademik", "selisih"),
         correctAnswer = "selisih",
         audioToSpeak = "服务员你好请把我们的账单拿过来。"

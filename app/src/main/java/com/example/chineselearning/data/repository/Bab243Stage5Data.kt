@@ -148,7 +148,7 @@ val bab243Stage5Part1Exercises = listOf(
         targetHanzi = "不要 嘲笑 别人 的 失误 要 多 鼓励",
         targetPinyin = "Búyào cháoxiào biérén de shīwù yào duō gǔlì",
         targetTranslation = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat.",
-        sentenceWithBlank = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat. (arti 嘲笑 = ________)",
+        sentenceWithBlank = "Jangan ________ kesalahan orang lain, berilah lebih banyak semangat.",
         options = listOf("bersemangat maju", "memimpin", "pegawai", "mengejek"),
         correctAnswer = "mengejek",
         audioToSpeak = "不要嘲笑别人的失误要多鼓励。"
@@ -318,7 +318,7 @@ val bab243Stage5Part2Exercises = listOf(
         targetHanzi = "在 手机 上 可以 实时 跟踪 快递 位置",
         targetPinyin = "Zài shǒujī shàng kěyǐ shíshí gēnzōng kuàidì wèizhì",
         targetTranslation = "Di ponsel kita bisa melacak posisi paket secara langsung.",
-        sentenceWithBlank = "Di ponsel kita bisa melacak posisi paket secara langsung. (arti 躲避 = ________)",
+        sentenceWithBlank = "Arti dari 「躲避」 adalah ________.",
         options = listOf("bersemangat maju", "pegawai", "memimpin", "menghindari"),
         correctAnswer = "menghindari",
         audioToSpeak = "在手机上可以实时跟踪快递位置。"

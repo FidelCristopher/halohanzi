@@ -148,7 +148,7 @@ val bab271Stage3Part1Exercises = listOf(
         targetHanzi = "社区 志愿者 经常 去 关爱 独居 的 老人",
         targetPinyin = "Shèqū zhìyuànzhě jīngcháng qù guān'ài dújū de lǎorén",
         targetTranslation = "Relawan komunitas sering mengunjungi dan peduli pada lansia.",
-        sentenceWithBlank = "Relawan komunitas sering mengunjungi dan peduli pada lansia. (arti 关爱 = ________)",
+        sentenceWithBlank = "Arti dari 「关爱」 adalah ________.",
         options = listOf("menimbang", "poin utama", "menyayangi", "unsur penting"),
         correctAnswer = "menyayangi",
         audioToSpeak = "社区志愿者经常去关爱独居的老人。"
@@ -318,7 +318,7 @@ val bab271Stage3Part2Exercises = listOf(
         targetHanzi = "生病 时 朋友们的 关怀 让我 很快 好了 起来",
         targetPinyin = "Shēngbìng shí péngyoumende guānhuái ràngwǒ hěnkuài hǎole qǐlái",
         targetTranslation = "Saat sakit, perhatian teman-teman membuat saya cepat pulih.",
-        sentenceWithBlank = "Saat sakit, perhatian teman-teman membuat saya cepat pulih. (arti 关怀 = ________)",
+        sentenceWithBlank = "Arti dari 「关怀」 adalah ________.",
         options = listOf("poin utama", "perhatian hangat", "menimbang", "unsur penting"),
         correctAnswer = "perhatian hangat",
         audioToSpeak = "生病时朋友们的关怀让我很快好了起来。"

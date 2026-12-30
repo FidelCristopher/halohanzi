@@ -148,7 +148,7 @@ val bab8Stage4Part1Exercises = listOf(
         targetHanzi = "一共 多少 钱 呀",
         targetPinyin = "Yígòng duōshao qián ya",
         targetTranslation = "Semuanya total berapa ya?",
-        sentenceWithBlank = "Semuanya total berapa ya? (arti 一共 = ________)",
+        sentenceWithBlank = "Semuanya ________ berapa ya?",
         options = listOf("menjual", "total", "membeli", "barang"),
         correctAnswer = "total",
         audioToSpeak = "一共多少钱呀。"
@@ -318,7 +318,7 @@ val bab8Stage4Part2Exercises = listOf(
         targetHanzi = "这些 水果 一共 三十八 块 钱",
         targetPinyin = "Zhèxiē shuǐguǒ yígòng sānshíbā kuài qián",
         targetTranslation = "Buah-buahan ini total tiga puluh delapan yuan.",
-        sentenceWithBlank = "Buah-buahan ini total tiga puluh delapan yuan. (arti 贵 = ________)",
+        sentenceWithBlank = "Arti dari 「贵」 adalah ________.",
         options = listOf("menjual", "mahal", "membeli", "barang"),
         correctAnswer = "mahal",
         audioToSpeak = "这些水果一共三十八块钱。"

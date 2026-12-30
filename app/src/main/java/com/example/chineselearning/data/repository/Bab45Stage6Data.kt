@@ -148,7 +148,7 @@ val bab45Stage6Part1Exercises = listOf(
         targetHanzi = "请放心 这 件事 交给 我",
         targetPinyin = "Qǐngfàngxīn zhè jiànshì jiāogěi wǒ",
         targetTranslation = "Tenang saja, urusan ini serahkan pada saya.",
-        sentenceWithBlank = "Tenang saja, urusan ini serahkan pada saya. (arti 放心 = ________)",
+        sentenceWithBlank = "________ saja, urusan ini serahkan pada saya.",
         options = listOf("keluar RS (sembuh)", "tenang", "pasien", "rawat inap"),
         correctAnswer = "tenang",
         audioToSpeak = "请放心这件事交给我。"
@@ -318,7 +318,7 @@ val bab45Stage6Part2Exercises = listOf(
         targetHanzi = "听说检查 结果一切 正常全家人 心里终于 踏实 放心了",
         targetPinyin = "Tīngshuōjiǎnchá jiéguǒyíqiè zhèngchángquánjiārén xīnlǐzhōngyú tāshi fàngxīnle",
         targetTranslation = "Mendengar hasil pemeriksaan semuanya normal, seluruh keluarga akhirnya merasa lega.",
-        sentenceWithBlank = "Mendengar hasil pemeriksaan semuanya normal, seluruh keluarga akhirnya merasa lega. (arti 注意 = ________)",
+        sentenceWithBlank = "Arti dari 「注意」 adalah ________.",
         options = listOf("memperhatikan", "keluar RS (sembuh)", "pasien", "rawat inap"),
         correctAnswer = "memperhatikan",
         audioToSpeak = "听说检查结果一切正常全家人心里终于踏实放心了。"

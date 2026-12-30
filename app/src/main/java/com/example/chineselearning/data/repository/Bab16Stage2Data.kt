@@ -148,7 +148,7 @@ val bab16Stage2Part1Exercises = listOf(
         targetHanzi = "这 家 医院 很 大",
         targetPinyin = "Zhè jiā yīyuàn hěn dà",
         targetTranslation = "Rumah sakit ini sangat besar.",
-        sentenceWithBlank = "Rumah sakit ini sangat besar. (arti 医院 = ________)",
+        sentenceWithBlank = "________ ini sangat besar.",
         options = listOf("berobat", "rumah sakit", "penyakit", "sakit"),
         correctAnswer = "rumah sakit",
         audioToSpeak = "这家医院很大。"
@@ -318,7 +318,7 @@ val bab16Stage2Part2Exercises = listOf(
         targetHanzi = "请问离 这里 最近的 医院 在 哪儿",
         targetPinyin = "Qǐngwènlí zhèlǐ zuìjìnde yīyuàn zài nǎr",
         targetTranslation = "Permisi, rumah sakit terdekat dari sini ada di mana?",
-        sentenceWithBlank = "Permisi, rumah sakit terdekat dari sini ada di mana? (arti 医院 = ________)",
+        sentenceWithBlank = "Permisi, ________ terdekat dari sini ada di mana?",
         options = listOf("penyakit", "rumah sakit", "sakit", "berobat"),
         correctAnswer = "rumah sakit",
         audioToSpeak = "请问离这里最近的医院在哪儿。"

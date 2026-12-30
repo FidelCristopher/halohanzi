@@ -148,7 +148,7 @@ val bab269Stage6Part1Exercises = listOf(
         targetHanzi = "这 两栋 教学楼 通过 空中 走廊 彼此 相连",
         targetPinyin = "Zhè liǎngdòng jiàoxuélóu tōngguò kōngzhōng zǒuláng bǐcǐ xiānglián",
         targetTranslation = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor.",
-        sentenceWithBlank = "Kedua gedung kelas ini saling terhubung lewat jembatan koridor. (arti 相连 = ________)",
+        sentenceWithBlank = "Kedua gedung kelas ini ________ lewat jembatan koridor.",
         options = listOf("masa kini", "saling terhubung", "sepanjang tahun", "berlanjut"),
         correctAnswer = "saling terhubung",
         audioToSpeak = "这两栋教学楼通过空中走廊彼此相连。"
@@ -318,7 +318,7 @@ val bab269Stage6Part2Exercises = listOf(
         targetHanzi = "这 两款 手机 价格 相差 不大 功能 各有优势",
         targetPinyin = "Zhè liǎngkuǎn shǒujī jiàgé xiāngchà búdà gōngnéng gèyǒuyōushì",
         targetTranslation = "Harga kedua ponsel ini tidak berselisih jauh, fiturnya punya keunggulan masing-masing.",
-        sentenceWithBlank = "Harga kedua ponsel ini tidak berselisih jauh, fiturnya punya keunggulan masing-masing. (arti 相差 = ________)",
+        sentenceWithBlank = "Harga kedua ponsel ini tidak ________ jauh, fiturnya punya keunggulan masing-masing.",
         options = listOf("berselisih", "berlanjut", "sepanjang tahun", "masa kini"),
         correctAnswer = "berselisih",
         audioToSpeak = "这两款手机价格相差不大功能各有优势。"

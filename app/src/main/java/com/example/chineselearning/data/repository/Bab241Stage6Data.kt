@@ -148,7 +148,7 @@ val bab241Stage6Part1Exercises = listOf(
         targetHanzi = "愤怒 时 先 深呼吸 让自己 冷静 下来",
         targetPinyin = "Fènnù shí xiān shēnhūxī ràngzìjǐ lěngjìng xiàlái",
         targetTranslation = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang.",
-        sentenceWithBlank = "Saat marah, tarik napas dalam dulu agar diri sendiri tenang. (arti 愤怒 = ________)",
+        sentenceWithBlank = "Saat ________, tarik napas dalam dulu agar diri sendiri tenang.",
         options = listOf("marah", "pengawas", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "marah",
         audioToSpeak = "愤怒时先深呼吸让自己冷静下来。"
@@ -318,7 +318,7 @@ val bab241Stage6Part2Exercises = listOf(
         targetHanzi = "妈妈 生日 时 我 送了 她 一条 项链",
         targetPinyin = "Māma shēngrì shí wǒ sòngle tā yìtiáo xiàngliàn",
         targetTranslation = "Saat ulang tahun Ibu, saya memberinya seuntai kalung.",
-        sentenceWithBlank = "Saat ulang tahun Ibu, saya memberinya seuntai kalung. (arti 射击 = ________)",
+        sentenceWithBlank = "Arti dari 「射击」 adalah ________.",
         options = listOf("menembak (olahraga)", "pembagian kerja", "berkoordinasi", "pengawas"),
         correctAnswer = "menembak (olahraga)",
         audioToSpeak = "妈妈生日时我送了她一条项链。"

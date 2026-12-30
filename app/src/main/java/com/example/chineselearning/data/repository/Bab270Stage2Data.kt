@@ -148,7 +148,7 @@ val bab270Stage2Part1Exercises = listOf(
         targetHanzi = "经历 过 挫折 后他 变得 更加 成熟 坚强",
         targetPinyin = "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng",
         targetTranslation = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.",
-        sentenceWithBlank = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh. (arti 挫折 = ________)",
+        sentenceWithBlank = "Arti dari 「挫折」 adalah ________.",
         options = listOf("mengoptimalkan", "sangat besar", "kegagalan", "evolusi"),
         correctAnswer = "kegagalan",
         audioToSpeak = "经历过挫折后他变得更加成熟坚强。"
@@ -318,7 +318,7 @@ val bab270Stage2Part2Exercises = listOf(
         targetHanzi = "周末来 公园 锻炼 的 大都 是 附近 居民",
         targetPinyin = "Zhōumòlái gōngyuán duànliàn de dàdū shì fùjìn jūmín",
         targetTranslation = "Yang berolahraga di taman akhir pekan sebagian besar warga sekitar.",
-        sentenceWithBlank = "Yang berolahraga di taman akhir pekan sebagian besar warga sekitar. (arti 以往 = ________)",
+        sentenceWithBlank = "Arti dari 「以往」 adalah ________.",
         options = listOf("masa lalu", "evolusi", "sangat besar", "mengoptimalkan"),
         correctAnswer = "masa lalu",
         audioToSpeak = "周末来公园锻炼的大都是附近居民。"

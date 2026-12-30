@@ -148,7 +148,7 @@ val bab8Stage6Part1Exercises = listOf(
         targetHanzi = "我 买 两 件 衣服",
         targetPinyin = "Wǒ mǎi liǎng jiàn yīfu",
         targetTranslation = "Saya beli dua potong baju.",
-        sentenceWithBlank = "Saya beli dua potong baju. (arti 件 = ________)",
+        sentenceWithBlank = "Arti dari 「件」 adalah ________.",
         options = listOf("helai", "membeli", "barang", "menjual"),
         correctAnswer = "helai",
         audioToSpeak = "我买两件衣服。"
@@ -318,7 +318,7 @@ val bab8Stage6Part2Exercises = listOf(
         targetHanzi = "我想 给 妈妈 买一 件新 外套",
         targetPinyin = "Wǒxiǎng gěi māma mǎiyí jiànxīn wàitào",
         targetTranslation = "Saya ingin membelikan ibu satu potong jaket baru.",
-        sentenceWithBlank = "Saya ingin membelikan ibu satu potong jaket baru. (arti 件 = ________)",
+        sentenceWithBlank = "Arti dari 「件」 adalah ________.",
         options = listOf("barang", "menjual", "membeli", "helai"),
         correctAnswer = "helai",
         audioToSpeak = "我想给妈妈买一件新外套。"

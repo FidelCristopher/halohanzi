@@ -148,7 +148,7 @@ val bab53Stage5Part1Exercises = listOf(
         targetHanzi = "喝咖啡 或者 喝茶 都 可以",
         targetPinyin = "Hēkāfēi huòzhě hēchá dōu kěyǐ",
         targetTranslation = "Minum kopi atau minum teh sama-sama boleh.",
-        sentenceWithBlank = "Minum kopi atau minum teh sama-sama boleh. (arti 或 = ________)",
+        sentenceWithBlank = "Minum kopi ________ minum teh sama-sama boleh.",
         options = listOf("tidak hanya", "makin bertambah", "atau", "bahkan"),
         correctAnswer = "atau",
         audioToSpeak = "喝咖啡或者喝茶都可以。"
@@ -318,7 +318,7 @@ val bab53Stage5Part2Exercises = listOf(
         targetHanzi = "周末放松 时我喜欢去 公园跑步 或者在家 看一部好 电影",
         targetPinyin = "Zhōumòfàngsōng shíwǒxǐhuanqù gōngyuánpǎobù huòzhězàijiā kànyíbùhǎo diànyǐng",
         targetTranslation = "Saat bersantai akhir pekan saya suka lari di taman atau menonton film bagus di rumah.",
-        sentenceWithBlank = "Saat bersantai akhir pekan saya suka lari di taman atau menonton film bagus di rumah. (arti 或者 = ________)",
+        sentenceWithBlank = "Saat bersantai akhir pekan saya suka lari di taman ________ menonton film bagus di rumah.",
         options = listOf("tidak hanya", "atau (alternatif)", "makin bertambah", "bahkan"),
         correctAnswer = "atau (alternatif)",
         audioToSpeak = "周末放松时我喜欢去公园跑步或者在家看一部好电影。"

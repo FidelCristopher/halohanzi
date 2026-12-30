@@ -148,7 +148,7 @@ val bab46Stage3Part1Exercises = listOf(
         targetHanzi = "每天 坚持 锻炼 半 小时",
         targetPinyin = "Měitiān jiānchí duànliàn bàn xiǎoshí",
         targetTranslation = "Setiap hari rutin berolahraga setengah jam.",
-        sentenceWithBlank = "Setiap hari rutin berolahraga setengah jam. (arti 锻炼 = ________)",
+        sentenceWithBlank = "Setiap hari rutin ________ setengah jam.",
         options = listOf("berolahraga", "atlet", "pekan olahraga", "pertandingan"),
         correctAnswer = "berolahraga",
         audioToSpeak = "每天坚持锻炼半小时。"
@@ -318,7 +318,7 @@ val bab46Stage3Part2Exercises = listOf(
         targetHanzi = "下雨天 不能去 户外跑步 我就去室内 体育馆 锻炼身体",
         targetPinyin = "Xiàyǔtiān bùnéngqù hùwàipǎobù wǒjiùqùshìnèi tǐyùguǎn duànliànshēntǐ",
         targetTranslation = "Hari hujan tidak bisa lari di luar, saya pun pergi ke gedung olahraga dalam ruangan.",
-        sentenceWithBlank = "Hari hujan tidak bisa lari di luar, saya pun pergi ke gedung olahraga dalam ruangan. (arti 体育 = ________)",
+        sentenceWithBlank = "Arti dari 「体育」 adalah ________.",
         options = listOf("pekan olahraga", "atlet", "pertandingan", "olahraga jasmani"),
         correctAnswer = "olahraga jasmani",
         audioToSpeak = "下雨天不能去户外跑步我就去室内体育馆锻炼身体。"

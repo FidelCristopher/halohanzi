@@ -148,7 +148,7 @@ val bab255Stage7Part1Exercises = listOf(
         targetHanzi = "请帮 我 沏 一 壶 热的 乌龙茶 吧",
         targetPinyin = "Qǐngbāng wǒ qī yì hú rède wūlóngchá ba",
         targetTranslation = "Tolong bantu seduhkan seteko teh oolong panas.",
-        sentenceWithBlank = "Tolong bantu seduhkan seteko teh oolong panas. (arti 壶 = ________)",
+        sentenceWithBlank = "Tolong bantu seduhkan se________ teh oolong panas.",
         options = listOf("multimedia", "media baru", "teko", "penyiar"),
         correctAnswer = "teko",
         audioToSpeak = "请帮我沏一壶热的乌龙茶吧。"
@@ -318,7 +318,7 @@ val bab255Stage7Part2Exercises = listOf(
         targetHanzi = "请把 这张 书签 夹 在 刚才 读到的 那页",
         targetPinyin = "Qǐngbǎ zhèzhāng shūqiān jiā zài gāngcái dúdàode nàyè",
         targetTranslation = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca.",
-        sentenceWithBlank = "Tolong selipkan pembatas buku ini di halaman yang barusan dibaca. (arti 壶 = ________)",
+        sentenceWithBlank = "Arti dari 「壶」 adalah ________.",
         options = listOf("multimedia", "penyiar", "media baru", "teko"),
         correctAnswer = "teko",
         audioToSpeak = "请把这张书签夹在刚才读到的那页。"

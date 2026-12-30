@@ -148,7 +148,7 @@ val bab242Stage1Part1Exercises = listOf(
         targetHanzi = "经过 三天 谈判 双方 终于 达成 协议",
         targetPinyin = "Jīngguò sāntiān tánpàn shuāngfāng zhōngyú dáchéng xiéyì",
         targetTranslation = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan.",
-        sentenceWithBlank = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan. (arti 谈判 = ________)",
+        sentenceWithBlank = "Setelah tiga hari ________, kedua pihak akhirnya mencapai kesepakatan.",
         options = listOf("membicarakan", "bernegosiasi", "wawancara", "menjamin"),
         correctAnswer = "bernegosiasi",
         audioToSpeak = "经过三天谈判双方终于达成协议。"
@@ -318,7 +318,7 @@ val bab242Stage1Part2Exercises = listOf(
         targetHanzi = "昨晚 的 人物 访谈 节目 非常 感人",
         targetPinyin = "Zuówǎn de rénwù fǎngtán jiémù fēicháng gǎnrén",
         targetTranslation = "Acara bincang tokoh semalam sangat menyentuh.",
-        sentenceWithBlank = "Acara bincang tokoh semalam sangat menyentuh. (arti 谈论 = ________)",
+        sentenceWithBlank = "Arti dari 「谈论」 adalah ________.",
         options = listOf("bernegosiasi", "membicarakan", "wawancara", "menjamin"),
         correctAnswer = "membicarakan",
         audioToSpeak = "昨晚的人物访谈节目非常感人。"

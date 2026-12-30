@@ -148,7 +148,7 @@ val bab262Stage1Part1Exercises = listOf(
         targetHanzi = "除了 母语 之外 她还能 流利 讲 两种 外语",
         targetPinyin = "Chúle mǔyǔ zhīwài tāháinéng liúlì jiǎng liǎngzhǒng wàiyǔ",
         targetTranslation = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing.",
-        sentenceWithBlank = "Selain bahasa ibu, dia juga fasih berbicara dua bahasa asing. (arti 母语 = ________)",
+        sentenceWithBlank = "Selain ________, dia juga fasih berbicara dua bahasa asing.",
         options = listOf("bahasa ibu", "profil singkat", "tertulis", "secara langsung"),
         correctAnswer = "bahasa ibu",
         audioToSpeak = "除了母语之外她还能流利讲两种外语。"
@@ -318,7 +318,7 @@ val bab262Stage1Part2Exercises = listOf(
         targetHanzi = "这本 书 封底 印着 作者 的 个人 简介",
         targetPinyin = "Zhèběn shū fēngdǐ yìnzhe zuòzhě de gèrén jiǎnjiè",
         targetTranslation = "Di sampul belakang buku ini tercetak profil singkat penulis.",
-        sentenceWithBlank = "Di sampul belakang buku ini tercetak profil singkat penulis. (arti 书面 = ________)",
+        sentenceWithBlank = "Arti dari 「书面」 adalah ________.",
         options = listOf("profil singkat", "bahasa ibu", "secara langsung", "tertulis"),
         correctAnswer = "tertulis",
         audioToSpeak = "这本书封底印着作者的个人简介。"

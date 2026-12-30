@@ -148,7 +148,7 @@ val bab5Stage2Part1Exercises = listOf(
         targetHanzi = "上午 我 有 汉语课",
         targetPinyin = "Shàngwǔ wǒ yǒu Hànyǔkè",
         targetTranslation = "Pagi menjelang siang saya ada kelas Mandarin.",
-        sentenceWithBlank = "Pagi menjelang siang saya ada kelas Mandarin. (arti 上午 = ________)",
+        sentenceWithBlank = "________ saya ada kelas Mandarin.",
         options = listOf("pagi", "pagi hari", "tengah hari", "pagi menjelang siang"),
         correctAnswer = "pagi menjelang siang",
         audioToSpeak = "上午我有汉语课。"
@@ -318,7 +318,7 @@ val bab5Stage2Part2Exercises = listOf(
         targetHanzi = "明天 上午 十 点 我们 开会",
         targetPinyin = "Míngtiān shàngwǔ shí diǎn wǒmen kāihuì",
         targetTranslation = "Besok pagi pukul sepuluh kita rapat.",
-        sentenceWithBlank = "Besok pagi pukul sepuluh kita rapat. (arti 上午 = ________)",
+        sentenceWithBlank = "Arti dari 「上午」 adalah ________.",
         options = listOf("pagi menjelang siang", "tengah hari", "pagi hari", "pagi"),
         correctAnswer = "pagi menjelang siang",
         audioToSpeak = "明天上午十点我们开会。"

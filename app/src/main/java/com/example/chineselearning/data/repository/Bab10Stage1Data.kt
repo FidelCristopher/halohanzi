@@ -148,7 +148,7 @@ val bab10Stage1Part1Exercises = listOf(
         targetHanzi = "路上 车 很 多",
         targetPinyin = "Lùshàng chē hěn duō",
         targetTranslation = "Di jalan kendaraan sangat banyak.",
-        sentenceWithBlank = "Di jalan kendaraan sangat banyak. (arti 车 = ________)",
+        sentenceWithBlank = "Di jalan ________ sangat banyak.",
         options = listOf("menyetir", "naik", "kendaraan", "taksi"),
         correctAnswer = "kendaraan",
         audioToSpeak = "路上车很多。"
@@ -318,7 +318,7 @@ val bab10Stage1Part2Exercises = listOf(
         targetHanzi = "早高峰 路上 的 车 有点儿 堵",
         targetPinyin = "Zǎogāofēng lùshàng de chē yǒudiǎnr dǔ",
         targetTranslation = "Jam sibuk pagi kendaraan di jalan agak macet.",
-        sentenceWithBlank = "Jam sibuk pagi kendaraan di jalan agak macet. (arti 车 = ________)",
+        sentenceWithBlank = "Jam sibuk pagi ________ di jalan agak macet.",
         options = listOf("kendaraan", "naik", "menyetir", "taksi"),
         correctAnswer = "kendaraan",
         audioToSpeak = "早高峰路上的车有点儿堵。"

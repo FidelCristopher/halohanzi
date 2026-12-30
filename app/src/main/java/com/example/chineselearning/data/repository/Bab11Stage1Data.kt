@@ -148,7 +148,7 @@ val bab11Stage1Part1Exercises = listOf(
         targetHanzi = "我们 学校 很 漂亮",
         targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
         targetTranslation = "Sekolah kami sangat indah.",
-        sentenceWithBlank = "Sekolah kami sangat indah. (arti 学校 = ________)",
+        sentenceWithBlank = "________ kami sangat indah.",
         options = listOf("sekolah dasar (SD)", "sekolah menengah", "universitas", "sekolah"),
         correctAnswer = "sekolah",
         audioToSpeak = "我们学校很漂亮。"
@@ -318,7 +318,7 @@ val bab11Stage1Part2Exercises = listOf(
         targetHanzi = "学校 操场 上有 很多 学生 跑步",
         targetPinyin = "Xuéxiào cāochǎng shàngyǒu hěnduō xuéshēng pǎobù",
         targetTranslation = "Di lapangan sekolah ada banyak siswa berlari.",
-        sentenceWithBlank = "Di lapangan sekolah ada banyak siswa berlari. (arti 学校 = ________)",
+        sentenceWithBlank = "Di lapangan ________ ada banyak siswa berlari.",
         options = listOf("sekolah dasar (SD)", "universitas", "sekolah menengah", "sekolah"),
         correctAnswer = "sekolah",
         audioToSpeak = "学校操场上有很多学生跑步。"

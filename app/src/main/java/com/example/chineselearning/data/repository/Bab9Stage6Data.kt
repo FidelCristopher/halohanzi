@@ -148,7 +148,7 @@ val bab9Stage6Part1Exercises = listOf(
         targetHanzi = "车站 就 在 那儿",
         targetPinyin = "Chēzhàn jiù zài nàr",
         targetTranslation = "Haltenya tepat di sana.",
-        sentenceWithBlank = "Haltenya tepat di sana. (arti 那儿 = ________)",
+        sentenceWithBlank = "Haltenya tepat ________.",
         options = listOf("dalam", "atas", "di sana", "bawah"),
         correctAnswer = "di sana",
         audioToSpeak = "车站就在那儿。"
@@ -318,7 +318,7 @@ val bab9Stage6Part2Exercises = listOf(
         targetHanzi = "我们 明天去 那儿 喝 咖啡 吧",
         targetPinyin = "Wǒmen míngtiānqù nàr hē kāfēi ba",
         targetTranslation = "Besok kita pergi minum kopi di sana yuk.",
-        sentenceWithBlank = "Besok kita pergi minum kopi di sana yuk. (arti 那儿 = ________)",
+        sentenceWithBlank = "Besok kita pergi minum kopi ________ yuk.",
         options = listOf("atas", "bawah", "di sana", "dalam"),
         correctAnswer = "di sana",
         audioToSpeak = "我们明天去那儿喝咖啡吧。"

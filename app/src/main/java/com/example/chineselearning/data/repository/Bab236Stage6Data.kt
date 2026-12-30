@@ -148,7 +148,7 @@ val bab236Stage6Part1Exercises = listOf(
         targetHanzi = "出了 问题 应该 解决 而不是 互相 指责",
         targetPinyin = "Chūle wèntí yīnggāi jiějué érbúshì hùxiāng zhǐzé",
         targetTranslation = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan.",
-        sentenceWithBlank = "Jika muncul masalah harus diselesaikan, bukan saling menyalahkan. (arti 指责 = ________)",
+        sentenceWithBlank = "Jika muncul masalah harus diselesaikan, bukan saling ________.",
         options = listOf("suasana", "menikmati pemandangan", "jumlah sesi", "menyalahkan"),
         correctAnswer = "menyalahkan",
         audioToSpeak = "出了问题应该解决而不是互相指责。"
@@ -318,7 +318,7 @@ val bab236Stage6Part2Exercises = listOf(
         targetHanzi = "听完 这番话 他 陷入 了 深深 的 思考",
         targetPinyin = "Tīngwán zhèfānhuà tā xiànrù le shēnshēn de sīkǎo",
         targetTranslation = "Setelah mendengar perkataan itu, dia tenggelam dalam pemikiran mendalam.",
-        sentenceWithBlank = "Setelah mendengar perkataan itu, dia tenggelam dalam pemikiran mendalam. (arti 历经 = ________)",
+        sentenceWithBlank = "Arti dari 「历经」 adalah ________.",
         options = listOf("menikmati pemandangan", "melewati", "suasana", "jumlah sesi"),
         correctAnswer = "melewati",
         audioToSpeak = "听完这番话他陷入了深深的思考。"

@@ -148,7 +148,7 @@ val bab23Stage4Part1Exercises = listOf(
         targetHanzi = "请 提前 准备 好 票",
         targetPinyin = "Qǐng tíqián zhǔnbèi hǎo piào",
         targetTranslation = "Harap siapkan tiket terlebih dahulu.",
-        sentenceWithBlank = "Harap siapkan tiket terlebih dahulu. (arti 票 = ________)",
+        sentenceWithBlank = "Harap siapkan ________ terlebih dahulu.",
         options = listOf("berwisata", "tiket", "luar negeri", "pergi ke luar negeri"),
         correctAnswer = "tiket",
         audioToSpeak = "请提前准备好票。"
@@ -318,7 +318,7 @@ val bab23Stage4Part2Exercises = listOf(
         targetHanzi = "周末电影 票很 紧张 最好 网上 先买",
         targetPinyin = "Zhōumòdiànyǐng piàohěn jǐnzhāng zuìhǎo wǎngshàng xiānmǎi",
         targetTranslation = "Tiket bioskop akhir pekan cepat habis, sebaiknya beli online dulu.",
-        sentenceWithBlank = "Tiket bioskop akhir pekan cepat habis, sebaiknya beli online dulu. (arti 票 = ________)",
+        sentenceWithBlank = "________ bioskop akhir pekan cepat habis, sebaiknya beli online dulu.",
         options = listOf("tiket", "pergi ke luar negeri", "luar negeri", "berwisata"),
         correctAnswer = "tiket",
         audioToSpeak = "周末电影票很紧张最好网上先买。"

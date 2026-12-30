@@ -148,7 +148,7 @@ val bab19Stage2Part1Exercises = listOf(
         targetHanzi = "这 道 肉 很 香",
         targetPinyin = "Zhè dào ròu hěn xiāng",
         targetTranslation = "Hidangan daging ini sangat harum.",
-        sentenceWithBlank = "Hidangan daging ini sangat harum. (arti 肉 = ________)",
+        sentenceWithBlank = "Hidangan ________ ini sangat harum.",
         options = listOf("ikan", "daging", "rumah makan", "memesan (makanan)"),
         correctAnswer = "daging",
         audioToSpeak = "这道肉很香。"
@@ -318,7 +318,7 @@ val bab19Stage2Part2Exercises = listOf(
         targetHanzi = "妈妈 做的 红烧 肉 特别 好吃",
         targetPinyin = "Māma zuòde hóngshāo ròu tèbié hǎochī",
         targetTranslation = "Daging semur buatan ibu luar biasa enak.",
-        sentenceWithBlank = "Daging semur buatan ibu luar biasa enak. (arti 肉 = ________)",
+        sentenceWithBlank = "________ semur buatan ibu luar biasa enak.",
         options = listOf("ikan", "memesan (makanan)", "rumah makan", "daging"),
         correctAnswer = "daging",
         audioToSpeak = "妈妈做的红烧肉特别好吃。"

@@ -148,7 +148,7 @@ val bab31Stage2Part1Exercises = listOf(
         targetHanzi = "她们 是 亲 姐妹",
         targetPinyin = "Tāmen shì qīn jiěmèi",
         targetTranslation = "Mereka adalah kakak beradik kandung.",
-        sentenceWithBlank = "Mereka adalah kakak beradik kandung. (arti 姐妹 = ________)",
+        sentenceWithBlank = "Arti dari 「姐妹」 adalah ________.",
         options = listOf("suami istri", "saudara perempuan", "pasangan hidup", "menikah"),
         correctAnswer = "saudara perempuan",
         audioToSpeak = "她们是亲姐妹。"
@@ -318,7 +318,7 @@ val bab31Stage2Part2Exercises = listOf(
         targetHanzi = "王叔叔 每天 早上 都去 公园打 太极拳",
         targetPinyin = "Wángshūshu měitiān zǎoshang dōuqù gōngyuándǎ tàijíquán",
         targetTranslation = "Paman Wang setiap pagi selalu ke taman berlatih taichi.",
-        sentenceWithBlank = "Paman Wang setiap pagi selalu ke taman berlatih taichi. (arti 阿姨 = ________)",
+        sentenceWithBlank = "Arti dari 「阿姨」 adalah ________.",
         options = listOf("suami istri", "pasangan hidup", "menikah", "bibi"),
         correctAnswer = "bibi",
         audioToSpeak = "王叔叔每天早上都去公园打太极拳。"

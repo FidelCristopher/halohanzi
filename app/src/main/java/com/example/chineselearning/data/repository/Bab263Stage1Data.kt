@@ -148,7 +148,7 @@ val bab263Stage1Part1Exercises = listOf(
         targetHanzi = "周末 我 喜欢 在家 泡杯茶 听 古典 音乐",
         targetPinyin = "Zhōumò wǒ xǐhuan zàijiā pàobēichá tīng gǔdiǎn yīnyuè",
         targetTranslation = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah.",
-        sentenceWithBlank = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah. (arti 古典 = ________)",
+        sentenceWithBlank = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik ________ di rumah.",
         options = listOf("bepergian wisata", "istana", "klasik", "warisan budaya"),
         correctAnswer = "klasik",
         audioToSpeak = "周末我喜欢在家泡杯茶听古典音乐。"
@@ -318,7 +318,7 @@ val bab263Stage1Part2Exercises = listOf(
         targetHanzi = "去 北京 旅游 一定要 参观 宏伟的 故 宫",
         targetPinyin = "Qù Běijīng lǚyóu yídìngyào cānguān hóngwěide Gù gōng",
         targetTranslation = "Berwisata ke Beijing wajib mengunjungi Istana Terlarang yang megah.",
-        sentenceWithBlank = "Berwisata ke Beijing wajib mengunjungi Istana Terlarang yang megah. (arti 宫 = ________)",
+        sentenceWithBlank = "Berwisata ke Beijing wajib mengunjungi ________ Terlarang yang megah.",
         options = listOf("klasik", "warisan budaya", "istana", "bepergian wisata"),
         correctAnswer = "istana",
         audioToSpeak = "去北京旅游一定要参观宏伟的故宫。"

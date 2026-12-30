@@ -148,7 +148,7 @@ val bab260Stage7Part1Exercises = listOf(
         targetHanzi = "爬了 半天 山 大家 又累 又 感到 饥饿",
         targetPinyin = "Pále bàntiān shān dàjiā yòulèi yòu gǎndào jī'è",
         targetTranslation = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar.",
-        sentenceWithBlank = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar. (arti 饥饿 = ________)",
+        sentenceWithBlank = "Mendaki gunung setengah hari, semua orang lelah dan me________.",
         options = listOf("benda cagar budaya", "situs bersejarah", "peradaban", "rasa lapar"),
         correctAnswer = "rasa lapar",
         audioToSpeak = "爬了半天山大家又累又感到饥饿。"
@@ -318,7 +318,7 @@ val bab260Stage7Part2Exercises = listOf(
         targetHanzi = "别 等到 极度 饥饿 时才 想起 吃 午饭",
         targetPinyin = "Bié děngdào jídù jī'è shícái xiǎngqǐ chī wǔfàn",
         targetTranslation = "Jangan menunggu sangat lapar baru ingat makan siang.",
-        sentenceWithBlank = "Jangan menunggu sangat lapar baru ingat makan siang. (arti 饥饿 = ________)",
+        sentenceWithBlank = "Arti dari 「饥饿」 adalah ________.",
         options = listOf("rasa lapar", "peradaban", "situs bersejarah", "benda cagar budaya"),
         correctAnswer = "rasa lapar",
         audioToSpeak = "别等到极度饥饿时才想起吃午饭。"

@@ -148,7 +148,7 @@ val bab49Stage7Part1Exercises = listOf(
         targetHanzi = "天 阴了 好像 要 下雨",
         targetPinyin = "Tiān yīnle hǎoxiàng yào xiàyǔ",
         targetTranslation = "Langit mendung, tampaknya mau turun hujan.",
-        sentenceWithBlank = "Langit mendung, tampaknya mau turun hujan. (arti 好像 = ________)",
+        sentenceWithBlank = "Langit mendung, ________ mau turun hujan.",
         options = listOf("tampaknya", "bertiup kencang", "sejuk", "angin"),
         correctAnswer = "tampaknya",
         audioToSpeak = "天阴了好像要下雨。"
@@ -318,7 +318,7 @@ val bab49Stage7Part2Exercises = listOf(
         targetHanzi = "窗外乌云 越聚越多 看来这场 大雨马上 就要下 下来了",
         targetPinyin = "Chuāngwàiwūyún yuèjùyuèduō kànláizhèchǎng dàyǔmǎshàng jiùyàoxià xiàláile",
         targetTranslation = "Awan gelap di luar makin berkumpul, rupanya hujan deras segera turun.",
-        sentenceWithBlank = "Awan gelap di luar makin berkumpul, rupanya hujan deras segera turun. (arti 好像 = ________)",
+        sentenceWithBlank = "Arti dari 「好像」 adalah ________.",
         options = listOf("bertiup kencang", "angin", "sejuk", "tampaknya"),
         correctAnswer = "tampaknya",
         audioToSpeak = "窗外乌云越聚越多看来这场大雨马上就要下下来了。"

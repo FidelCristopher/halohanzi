@@ -148,7 +148,7 @@ val bab241Stage2Part1Exercises = listOf(
         targetHanzi = "团队 下周 去 外地 考察 新 工厂",
         targetPinyin = "Tuánduì xiàzhōu qù wàidì kǎochá xīn gōngchǎng",
         targetTranslation = "Tim minggu depan pergi ke luar kota meninjau pabrik baru.",
-        sentenceWithBlank = "Tim minggu depan pergi ke luar kota meninjau pabrik baru. (arti 考察 = ________)",
+        sentenceWithBlank = "Tim minggu depan pergi ke luar kota ________ pabrik baru.",
         options = listOf("meninjau", "berkoordinasi", "pembagian kerja", "pengawas"),
         correctAnswer = "meninjau",
         audioToSpeak = "团队下周去外地考察新工厂。"
@@ -318,7 +318,7 @@ val bab241Stage2Part2Exercises = listOf(
         targetHanzi = "做 决定 前 要 充分 评估 潜在 风险",
         targetPinyin = "Zuò juédìng qián yào chōngfèn pínggū qiánzài fēngxiǎn",
         targetTranslation = "Sebelum mengambil keputusan, harus mengevaluasi risiko secara menyeluruh.",
-        sentenceWithBlank = "Sebelum mengambil keputusan, harus mengevaluasi risiko secara menyeluruh. (arti 考核 = ________)",
+        sentenceWithBlank = "Arti dari 「考核」 adalah ________.",
         options = listOf("pengawas", "penilaian kinerja", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "penilaian kinerja",
         audioToSpeak = "做决定前要充分评估潜在风险。"

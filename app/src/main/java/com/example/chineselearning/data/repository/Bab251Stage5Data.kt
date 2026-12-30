@@ -148,7 +148,7 @@ val bab251Stage5Part1Exercises = listOf(
         targetHanzi = "这是 一道 非常 典型 的 四川 家常菜",
         targetPinyin = "Zhèshì yídào fēicháng diǎnxíng de Sìchuān jiāchángcài",
         targetTranslation = "Ini adalah hidangan rumahan yang sangat khas Sichuan.",
-        sentenceWithBlank = "Ini adalah hidangan rumahan yang sangat khas Sichuan. (arti 典型 = ________)",
+        sentenceWithBlank = "Ini adalah hidangan rumahan yang sangat ________ Sichuan.",
         options = listOf("demokrasi", "setara", "warga negara", "khas"),
         correctAnswer = "khas",
         audioToSpeak = "这是一道非常典型的四川家常菜。"
@@ -318,7 +318,7 @@ val bab251Stage5Part2Exercises = listOf(
         targetHanzi = "正方形 的 四条 边 长度 完全 相等",
         targetPinyin = "Zhèngfāngxíng de sìtiáo biān chángdù wánquán xiāngděng",
         targetTranslation = "Keempat sisi persegi memiliki panjang yang sama persis.",
-        sentenceWithBlank = "Keempat sisi persegi memiliki panjang yang sama persis. (arti 恰好 = ________)",
+        sentenceWithBlank = "Arti dari 「恰好」 adalah ________.",
         options = listOf("demokrasi", "warga negara", "setara", "kebetulan"),
         correctAnswer = "kebetulan",
         audioToSpeak = "正方形的四条边长度完全相等。"

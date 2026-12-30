@@ -148,7 +148,7 @@ val bab38Stage5Part1Exercises = listOf(
         targetHanzi = "这里 交通 非常 方便",
         targetPinyin = "Zhèlǐ jiāotōng fēicháng fāngbiàn",
         targetTranslation = "Transportasi di sini sangat praktis.",
-        sentenceWithBlank = "Transportasi di sini sangat praktis. (arti 方便 = ________)",
+        sentenceWithBlank = "Transportasi di sini sangat ________.",
         options = listOf("kereta cepat", "mobil", "sepeda", "praktis"),
         correctAnswer = "praktis",
         audioToSpeak = "这里交通非常方便。"
@@ -318,7 +318,7 @@ val bab38Stage5Part2Exercises = listOf(
         targetHanzi = "我家门口 新停 了一辆 共享 自行车 很方便",
         targetPinyin = "Wǒjiāménkǒu xīntíng leyíliàng gòngxiǎng zìxíngchē hěnfāngbiàn",
         targetTranslation = "Di depan rumah baru terparkir satu unit sepeda sewa, sangat praktis.",
-        sentenceWithBlank = "Di depan rumah baru terparkir satu unit sepeda sewa, sangat praktis. (arti 辆 = ________)",
+        sentenceWithBlank = "Di depan rumah baru terparkir satu ________ sepeda sewa, sangat praktis.",
         options = listOf("mobil", "kereta cepat", "unit (kendaraan)", "sepeda"),
         correctAnswer = "unit (kendaraan)",
         audioToSpeak = "我家门口新停了一辆共享自行车很方便。"

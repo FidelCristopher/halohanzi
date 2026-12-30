@@ -148,7 +148,7 @@ val bab23Stage1Part1Exercises = listOf(
         targetHanzi = "我 非常 喜欢 旅游",
         targetPinyin = "Wǒ fēicháng xǐhuan lǚyóu",
         targetTranslation = "Saya sangat suka berwisata.",
-        sentenceWithBlank = "Saya sangat suka berwisata. (arti 旅游 = ________)",
+        sentenceWithBlank = "Saya sangat suka ________.",
         options = listOf("luar negeri", "pergi ke luar negeri", "berwisata", "bandara"),
         correctAnswer = "berwisata",
         audioToSpeak = "我非常喜欢旅游。"
@@ -318,7 +318,7 @@ val bab23Stage1Part2Exercises = listOf(
         targetHanzi = "今年 暑假我 打算 去 巴厘岛 旅游",
         targetPinyin = "Jīnnián shǔjiàwǒ dǎsuàn qù Bālídǎo lǚyóu",
         targetTranslation = "Liburan musim panas tahun ini saya berencana wisata ke Bali.",
-        sentenceWithBlank = "Liburan musim panas tahun ini saya berencana wisata ke Bali. (arti 旅游 = ________)",
+        sentenceWithBlank = "Arti dari 「旅游」 adalah ________.",
         options = listOf("luar negeri", "berwisata", "bandara", "pergi ke luar negeri"),
         correctAnswer = "berwisata",
         audioToSpeak = "今年暑假我打算去巴厘岛旅游。"

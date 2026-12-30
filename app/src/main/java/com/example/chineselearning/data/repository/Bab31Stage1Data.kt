@@ -148,7 +148,7 @@ val bab31Stage1Part1Exercises = listOf(
         targetHanzi = "他 是 我 爱人",
         targetPinyin = "Tā shì wǒ àiren",
         targetTranslation = "Dia adalah pasangan hidup saya.",
-        sentenceWithBlank = "Dia adalah pasangan hidup saya. (arti 爱人 = ________)",
+        sentenceWithBlank = "Dia adalah ________ saya.",
         options = listOf("menikah", "saudara perempuan", "pasangan hidup", "suami istri"),
         correctAnswer = "pasangan hidup",
         audioToSpeak = "他是我爱人。"
@@ -318,7 +318,7 @@ val bab31Stage1Part2Exercises = listOf(
         targetHanzi = "这对夫妻 平时总是 互相 照顾 非常 恩爱",
         targetPinyin = "Zhèduìfūqī píngshízǒngshì hùxiāng zhàogù fēicháng ēnài",
         targetTranslation = "Pasangan suami istri ini selalu saling menjaga dan sangat harmonis.",
-        sentenceWithBlank = "Pasangan suami istri ini selalu saling menjaga dan sangat harmonis. (arti 夫妻 = ________)",
+        sentenceWithBlank = "Pasangan ________ ini selalu saling menjaga dan sangat harmonis.",
         options = listOf("pasangan hidup", "menikah", "saudara perempuan", "suami istri"),
         correctAnswer = "suami istri",
         audioToSpeak = "这对夫妻平时总是互相照顾非常恩爱。"

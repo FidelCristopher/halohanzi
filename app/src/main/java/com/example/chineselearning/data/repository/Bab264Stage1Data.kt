@@ -148,7 +148,7 @@ val bab264Stage1Part1Exercises = listOf(
         targetHanzi = "阅读 好书 能够 滋养 心灵 带来 内心 平静",
         targetPinyin = "Yuèdú hǎoshū nénggòu zīyǎng xīnlíng dàilái nèixīn píngjìng",
         targetTranslation = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan.",
-        sentenceWithBlank = "Membaca buku bermutu dapat menyegarkan jiwa dan memberi ketenangan. (arti 心灵 = ________)",
+        sentenceWithBlank = "Membaca buku bermutu dapat menyegarkan ________ dan memberi ketenangan.",
         options = listOf("ajaib", "jiwa", "cerita dongeng", "keyakinan teguh"),
         correctAnswer = "jiwa",
         audioToSpeak = "阅读好书能够滋养心灵带来内心平静。"
@@ -318,7 +318,7 @@ val bab264Stage1Part2Exercises = listOf(
         targetHanzi = "大自然的 变化 真是 既 美丽 又 神奇",
         targetPinyin = "Dàzìránde biànhuà zhēnshì jì měilì yòu shénqí",
         targetTranslation = "Keajaiban alam sungguh indah sekaligus menakjubkan.",
-        sentenceWithBlank = "Keajaiban alam sungguh indah sekaligus menakjubkan. (arti 信念 = ________)",
+        sentenceWithBlank = "Arti dari 「信念」 adalah ________.",
         options = listOf("ajaib", "cerita dongeng", "jiwa", "keyakinan teguh"),
         correctAnswer = "keyakinan teguh",
         audioToSpeak = "大自然的变化真是既美丽又神奇。"

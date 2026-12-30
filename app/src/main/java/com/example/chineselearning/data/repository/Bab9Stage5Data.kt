@@ -148,7 +148,7 @@ val bab9Stage5Part1Exercises = listOf(
         targetHanzi = "请 坐 在 这儿",
         targetPinyin = "Qǐng zuò zài zhèr",
         targetTranslation = "Silakan duduk di sini.",
-        sentenceWithBlank = "Silakan duduk di sini. (arti 这儿 = ________)",
+        sentenceWithBlank = "Silakan duduk ________.",
         options = listOf("atas", "dalam", "bawah", "di sini (lisan)"),
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "请坐在这儿。"
@@ -318,7 +318,7 @@ val bab9Stage5Part2Exercises = listOf(
         targetHanzi = "你先 在 这儿 稍微 等 我",
         targetPinyin = "Nǐxiān zài zhèr shāowēi děng wǒ",
         targetTranslation = "Kamu tunggu saya sebentar di sini dulu.",
-        sentenceWithBlank = "Kamu tunggu saya sebentar di sini dulu. (arti 这儿 = ________)",
+        sentenceWithBlank = "Kamu tunggu saya sebentar ________ dulu.",
         options = listOf("dalam", "atas", "di sini (lisan)", "bawah"),
         correctAnswer = "di sini (lisan)",
         audioToSpeak = "你先在这儿稍微等我。"

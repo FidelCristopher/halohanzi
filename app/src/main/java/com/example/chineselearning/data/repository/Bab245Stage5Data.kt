@@ -148,7 +148,7 @@ val bab245Stage5Part1Exercises = listOf(
         targetHanzi = "面对 突发 情况 大家 要 保持 冷静",
         targetPinyin = "Miànduì tūfā qíngkuàng dàjiā yào bǎochí lěngjìng",
         targetTranslation = "Menghadapi situasi mendadak, semua orang harus tetap tenang.",
-        sentenceWithBlank = "Menghadapi situasi mendadak, semua orang harus tetap tenang. (arti 突发 = ________)",
+        sentenceWithBlank = "Menghadapi situasi ________, semua orang harus tetap tenang.",
         options = listOf("gudang", "mendadak", "menyimpan persediaan", "menyimpan data"),
         correctAnswer = "mendadak",
         audioToSpeak = "面对突发情况大家要保持冷静。"
@@ -318,7 +318,7 @@ val bab245Stage5Part2Exercises = listOf(
         targetHanzi = "这部 电影 带动 了 当地 的 旅游 效应",
         targetPinyin = "Zhèbù diànyǐng dàidòng le dāngdì de lǚyóu xiàoyìng",
         targetTranslation = "Film ini mendorong efek positif bagi pariwisata setempat.",
-        sentenceWithBlank = "Film ini mendorong efek positif bagi pariwisata setempat. (arti 爆发 = ________)",
+        sentenceWithBlank = "Arti dari 「爆发」 adalah ________.",
         options = listOf("meledak", "menyimpan persediaan", "gudang", "menyimpan data"),
         correctAnswer = "meledak",
         audioToSpeak = "这部电影带动了当地的旅游效应。"

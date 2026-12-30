@@ -148,7 +148,7 @@ val bab265Stage1Part1Exercises = listOf(
         targetHanzi = "年轻 一代 正在 用新 方式 传承 传统 文化",
         targetPinyin = "Niánqīng yídài zhèngzài yòngxīn fāngshì chuánchéng chuántǒng wénhuà",
         targetTranslation = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru.",
-        sentenceWithBlank = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru. (arti 传承 = ________)",
+        sentenceWithBlank = "Arti dari 「传承」 adalah ________.",
         options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "beragam"),
         correctAnswer = "melestarikan & meneruskan",
         audioToSpeak = "年轻一代正在用新方式传承传统文化。"
@@ -318,7 +318,7 @@ val bab265Stage1Part2Exercises = listOf(
         targetHanzi = "儿子 继承 了 父亲 经营 多年的 老茶馆",
         targetPinyin = "Érzi jìchéng le fùqīn jīngyíng duōniánde lǎocháguǎn",
         targetTranslation = "Anak laki-laki mewarisi kedai teh tua yang dikelola ayahnya bertahun-tahun.",
-        sentenceWithBlank = "Anak laki-laki mewarisi kedai teh tua yang dikelola ayahnya bertahun-tahun. (arti 继承 = ________)",
+        sentenceWithBlank = "Anak laki-laki ________ kedai teh tua yang dikelola ayahnya bertahun-tahun.",
         options = listOf("beragam", "mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan"),
         correctAnswer = "mewarisi",
         audioToSpeak = "儿子继承了父亲经营多年的老茶馆。"

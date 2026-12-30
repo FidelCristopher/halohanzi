@@ -148,7 +148,7 @@ val bab7Stage3Part1Exercises = listOf(
         targetHanzi = "我 爱 吃 米饭",
         targetPinyin = "Wǒ ài chī mǐfàn",
         targetTranslation = "Saya suka makan nasi.",
-        sentenceWithBlank = "Saya suka makan nasi. (arti 米饭 = ________)",
+        sentenceWithBlank = "Saya suka makan ________.",
         options = listOf("air", "minum", "makan", "nasi"),
         correctAnswer = "nasi",
         audioToSpeak = "我爱吃米饭。"
@@ -318,7 +318,7 @@ val bab7Stage3Part2Exercises = listOf(
         targetHanzi = "老板 请给 我来 一 碗 面条儿",
         targetPinyin = "Lǎobǎn qǐnggěi wǒlái yì wǎn miàntiáor",
         targetTranslation = "Bos, tolong beri saya semangkuk mi.",
-        sentenceWithBlank = "Bos, tolong beri saya semangkuk mi. (arti 面条儿 = ________)",
+        sentenceWithBlank = "Bos, tolong beri saya semangkuk ________.",
         options = listOf("mi", "minum", "air", "makan"),
         correctAnswer = "mi",
         audioToSpeak = "老板请给我来一碗面条儿。"

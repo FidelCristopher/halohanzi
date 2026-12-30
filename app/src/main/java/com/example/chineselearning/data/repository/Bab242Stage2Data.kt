@@ -148,7 +148,7 @@ val bab242Stage2Part1Exercises = listOf(
         targetHanzi = "完善 的 制度 能 保障 消费者 权益",
         targetPinyin = "Wánshàn de zhìdù néng bǎozhàng xiāofèizhě quányì",
         targetTranslation = "Sistem yang baik dapat menjamin hak-hak konsumen.",
-        sentenceWithBlank = "Sistem yang baik dapat menjamin hak-hak konsumen. (arti 保障 = ________)",
+        sentenceWithBlank = "Sistem yang baik dapat ________ hak-hak konsumen.",
         options = listOf("membicarakan", "menjamin", "bernegosiasi", "wawancara"),
         correctAnswer = "menjamin",
         audioToSpeak = "完善的制度能保障消费者权益。"
@@ -318,7 +318,7 @@ val bab242Stage2Part2Exercises = listOf(
         targetHanzi = "在 路边 违规 停车 会 被 贴 罚单",
         targetPinyin = "Zài lùbiān wéiguī tíngchē huì bèi tiē fádān",
         targetTranslation = "Parkir melanggar aturan di pinggir jalan akan kena surat tilang.",
-        sentenceWithBlank = "Parkir melanggar aturan di pinggir jalan akan kena surat tilang. (arti 给予 = ________)",
+        sentenceWithBlank = "Arti dari 「给予」 adalah ________.",
         options = listOf("bernegosiasi", "membicarakan", "memberikan", "wawancara"),
         correctAnswer = "memberikan",
         audioToSpeak = "在路边违规停车会被贴罚单。"

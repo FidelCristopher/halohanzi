@@ -148,7 +148,7 @@ val bab50Stage2Part1Exercises = listOf(
         targetHanzi = "你 最近 工作 忙不 忙",
         targetPinyin = "Nǐ zuìjìn gōngzuò mángbù máng",
         targetTranslation = "Akhir-akhir ini pekerjaanmu sibuk tidak?",
-        sentenceWithBlank = "Akhir-akhir ini pekerjaanmu sibuk tidak? (arti 过去 = ________)",
+        sentenceWithBlank = "Arti dari 「过去」 adalah ________.",
         options = listOf("kemudian", "setelah", "dahulu", "masa lalu"),
         correctAnswer = "masa lalu",
         audioToSpeak = "你最近工作忙不忙。"
@@ -318,7 +318,7 @@ val bab50Stage2Part2Exercises = listOf(
         targetHanzi = "时间过得 真快 转眼 间一个 学期又 过去了",
         targetPinyin = "Shíjiānguòde zhēnkuài zhuǎnyǎn jiānyígè xuéqīyòu guòqùle",
         targetTranslation = "Waktu berlalu begitu cepat, sekejap satu semester sudah lewat lagi.",
-        sentenceWithBlank = "Waktu berlalu begitu cepat, sekejap satu semester sudah lewat lagi. (arti 最近 = ________)",
+        sentenceWithBlank = "Arti dari 「最近」 adalah ________.",
         options = listOf("setelah", "kemudian", "dahulu", "akhir-akhir ini"),
         correctAnswer = "akhir-akhir ini",
         audioToSpeak = "时间过得真快转眼间一个学期又过去了。"

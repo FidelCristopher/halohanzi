@@ -148,7 +148,7 @@ val bab13Stage4Part1Exercises = listOf(
         targetHanzi = "外面 开始 下雨 了",
         targetPinyin = "Wàimiàn kāishǐ xiàyǔ le",
         targetTranslation = "Di luar mulai turun hujan.",
-        sentenceWithBlank = "Di luar mulai turun hujan. (arti 下雨 = ________)",
+        sentenceWithBlank = "Di luar mulai ________.",
         options = listOf("turun hujan", "hari", "cuaca", "bagaimana"),
         correctAnswer = "turun hujan",
         audioToSpeak = "外面开始下雨了。"
@@ -318,7 +318,7 @@ val bab13Stage4Part2Exercises = listOf(
         targetHanzi = "下午 可能会 下雨 记得 带把 雨伞",
         targetPinyin = "Xiàwǔ kěnénghuì xiàyǔ jìde dàibǎ yǔsǎn",
         targetTranslation = "Sore mungkin turun hujan, ingat bawa payung.",
-        sentenceWithBlank = "Sore mungkin turun hujan, ingat bawa payung. (arti 下雨 = ________)",
+        sentenceWithBlank = "Sore mungkin ________, ingat bawa payung.",
         options = listOf("cuaca", "bagaimana", "turun hujan", "hari"),
         correctAnswer = "turun hujan",
         audioToSpeak = "下午可能会下雨记得带把雨伞。"

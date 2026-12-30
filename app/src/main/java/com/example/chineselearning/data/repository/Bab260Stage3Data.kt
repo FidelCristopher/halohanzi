@@ -148,7 +148,7 @@ val bab260Stage3Part1Exercises = listOf(
         targetHanzi = "这处 古城 遗址 见证 了 千年前 的 繁华",
         targetPinyin = "Zhèchù gǔchéng yízhǐ jiànzhèng le qiānniánqián de fánhuá",
         targetTranslation = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu.",
-        sentenceWithBlank = "Situs kota kuno ini menjadi saksi kejayaan seribu tahun lalu. (arti 遗址 = ________)",
+        sentenceWithBlank = "Arti dari 「遗址」 adalah ________.",
         options = listOf("benda cagar budaya", "peradaban", "situs reruntuhan kuno", "situs bersejarah"),
         correctAnswer = "situs reruntuhan kuno",
         audioToSpeak = "这处古城遗址见证了千年前的繁华。"
@@ -318,7 +318,7 @@ val bab260Stage3Part2Exercises = listOf(
         targetHanzi = "你 知道 端午节 吃 粽子 的 由来 吗",
         targetPinyin = "Nǐ zhīdào Duānwǔjié chī zòngzi de yóulái ma",
         targetTranslation = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga?",
-        sentenceWithBlank = "Apakah kamu tahu asal mula tradisi makan bakcang saat Festival Perahu Naga? (arti 痕迹 = ________)",
+        sentenceWithBlank = "Arti dari 「痕迹」 adalah ________.",
         options = listOf("benda cagar budaya", "situs bersejarah", "peradaban", "jejak"),
         correctAnswer = "jejak",
         audioToSpeak = "你知道端午节吃粽子的由来吗。"

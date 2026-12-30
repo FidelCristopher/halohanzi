@@ -148,7 +148,7 @@ val bab245Stage4Part1Exercises = listOf(
         targetHanzi = "他 每天 要 处理 很多 日常 行政 事务",
         targetPinyin = "Tā měitiān yào chǔlǐ hěnduō rìcháng xíngzhèng shìwù",
         targetTranslation = "Dia setiap hari harus menangani banyak urusan administrasi harian.",
-        sentenceWithBlank = "Dia setiap hari harus menangani banyak urusan administrasi harian. (arti 事务 = ________)",
+        sentenceWithBlank = "Dia setiap hari harus menangani banyak ________ administrasi harian.",
         options = listOf("urusan", "menyimpan data", "gudang", "menyimpan persediaan"),
         correctAnswer = "urusan",
         audioToSpeak = "他每天要处理很多日常行政事务。"
@@ -318,7 +318,7 @@ val bab245Stage4Part2Exercises = listOf(
         targetHanzi = "父母 要 为 孩子 树立 良好的 榜样",
         targetPinyin = "Fùmǔ yào wèi háizi shùlì liánghǎode bǎngyàng",
         targetTranslation = "Orang tua harus memberikan teladan yang baik bagi anak-anak.",
-        sentenceWithBlank = "Orang tua harus memberikan teladan yang baik bagi anak-anak. (arti 职务 = ________)",
+        sentenceWithBlank = "Arti dari 「职务」 adalah ________.",
         options = listOf("gudang", "jabatan", "menyimpan persediaan", "menyimpan data"),
         correctAnswer = "jabatan",
         audioToSpeak = "父母要为孩子树立良好的榜样。"

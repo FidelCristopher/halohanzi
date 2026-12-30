@@ -148,7 +148,7 @@ val bab12Stage5Part1Exercises = listOf(
         targetHanzi = "陈 女士 请 进",
         targetPinyin = "Chén nǚshì qǐng jìn",
         targetTranslation = "Ibu Chen, silakan masuk.",
-        sentenceWithBlank = "Ibu Chen, silakan masuk. (arti 女士 = ________)",
+        sentenceWithBlank = "Arti dari 「女士」 adalah ________.",
         options = listOf("bekerja", "berangkat kerja", "perusahaan", "Nyonya"),
         correctAnswer = "Nyonya",
         audioToSpeak = "陈女士请进。"
@@ -318,7 +318,7 @@ val bab12Stage5Part2Exercises = listOf(
         targetHanzi = "张女士 是 我们 部门 的 经理",
         targetPinyin = "Zhāngnǚshì shì wǒmen bùmén de jīnglǐ",
         targetTranslation = "Ibu Zhang adalah manajer departemen kami.",
-        sentenceWithBlank = "Ibu Zhang adalah manajer departemen kami. (arti 女士 = ________)",
+        sentenceWithBlank = "Arti dari 「女士」 adalah ________.",
         options = listOf("bekerja", "perusahaan", "berangkat kerja", "Nyonya"),
         correctAnswer = "Nyonya",
         audioToSpeak = "张女士是我们部门的经理。"

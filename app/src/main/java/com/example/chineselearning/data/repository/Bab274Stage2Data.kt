@@ -148,7 +148,7 @@ val bab274Stage2Part1Exercises = listOf(
         targetHanzi = "看到 老朋友 突然 出现 我 真是 大吃一惊",
         targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
         targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
-        sentenceWithBlank = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut. (arti 大吃一惊 = ________)",
+        sentenceWithBlank = "Melihat teman lama tiba-tiba muncul, saya sungguh ________.",
         options = listOf("sangat terkejut", "sebagaimana diketahui umum", "segala aspek", "sangat krusial"),
         correctAnswer = "sangat terkejut",
         audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
@@ -318,7 +318,7 @@ val bab274Stage2Part2Exercises = listOf(
         targetHanzi = "他 看着 菜单 一边 思考 一边 自言自语",
         targetPinyin = "Tā kànzhe càidān yìbiān sīkǎo yìbiān zìyánzìyǔ",
         targetTranslation = "Dia melihat menu sambil berpikir dan bergumam sendiri.",
-        sentenceWithBlank = "Dia melihat menu sambil berpikir dan bergumam sendiri. (arti 人山人海 = ________)",
+        sentenceWithBlank = "Arti dari 「人山人海」 adalah ________.",
         options = listOf("sangat krusial", "lautan manusia", "sebagaimana diketahui umum", "segala aspek"),
         correctAnswer = "lautan manusia",
         audioToSpeak = "他看着菜单一边思考一边自言自语。"

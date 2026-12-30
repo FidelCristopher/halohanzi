@@ -148,7 +148,7 @@ val bab273Stage5Part1Exercises = listOf(
         targetHanzi = "您好 请问 我 应该 怎么 称呼 您 呢",
         targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
         targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
-        sentenceWithBlank = "Halo permisi, bagaimana saya sebaiknya menyapa Anda? (arti 称呼 = ________)",
+        sentenceWithBlank = "Arti dari 「称呼」 adalah ________.",
         options = listOf("lancar jaya tanpa hambatan", "sapaan", "idiom", "serba bisa"),
         correctAnswer = "sapaan",
         audioToSpeak = "您好请问我应该怎么称呼您呢。"
@@ -318,7 +318,7 @@ val bab273Stage5Part2Exercises = listOf(
         targetHanzi = "新 学期 预计 在 九月 上旬 正式 开学",
         targetPinyin = "Xīn xuéqī yùjì zài jiǔyuè shàngxún zhèngshì kāixué",
         targetTranslation = "Semester baru diperkirakan resmi dimulai pada awal bulan September.",
-        sentenceWithBlank = "Semester baru diperkirakan resmi dimulai pada awal bulan September. (arti 模样 = ________)",
+        sentenceWithBlank = "Arti dari 「模样」 adalah ________.",
         options = listOf("lancar jaya tanpa hambatan", "serba bisa", "idiom", "penampilan"),
         correctAnswer = "penampilan",
         audioToSpeak = "新学期预计在九月上旬正式开学。"

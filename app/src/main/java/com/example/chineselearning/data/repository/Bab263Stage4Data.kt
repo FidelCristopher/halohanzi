@@ -148,7 +148,7 @@ val bab263Stage4Part1Exercises = listOf(
         targetHanzi = "办事 流程 简化 以后 群众 省了 很多 时间",
         targetPinyin = "Bànshì liúchéng jiǎnhuà yǐhòu qúnzhòng shěngle hěnduō shíjiān",
         targetTranslation = "Setelah prosedur disederhanakan, warga menghemat banyak waktu.",
-        sentenceWithBlank = "Setelah prosedur disederhanakan, warga menghemat banyak waktu. (arti 简化 = ________)",
+        sentenceWithBlank = "Arti dari 「简化」 adalah ________.",
         options = listOf("klasik", "warisan budaya", "istana", "menyederhanakan"),
         correctAnswer = "menyederhanakan",
         audioToSpeak = "办事流程简化以后群众省了很多时间。"
@@ -318,7 +318,7 @@ val bab263Stage4Part2Exercises = listOf(
         targetHanzi = "遇到 解决 不了的 难题 及时 寻求 团队 帮助",
         targetPinyin = "Yùdào jiějué bùliǎode nántí jíshí xúnqiú tuánduì bāngzhù",
         targetTranslation = "Saat menemui masalah sulit, segera cari bantuan tim.",
-        sentenceWithBlank = "Saat menemui masalah sulit, segera cari bantuan tim. (arti 强化 = ________)",
+        sentenceWithBlank = "Arti dari 「强化」 adalah ________.",
         options = listOf("klasik", "memperkuat", "warisan budaya", "istana"),
         correctAnswer = "memperkuat",
         audioToSpeak = "遇到解决不了的难题及时寻求团队帮助。"

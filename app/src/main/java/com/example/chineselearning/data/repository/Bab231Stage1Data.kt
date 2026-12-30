@@ -148,7 +148,7 @@ val bab231Stage1Part1Exercises = listOf(
         targetHanzi = "这座 港口 每天 都 有 很多 货船",
         targetPinyin = "Zhèzuò gǎngkǒu měitiān dōu yǒu hěnduō huòchuán",
         targetTranslation = "Pelabuhan ini setiap hari kedatangan banyak kapal barang.",
-        sentenceWithBlank = "Pelabuhan ini setiap hari kedatangan banyak kapal barang. (arti 港口 = ________)",
+        sentenceWithBlank = "________ ini setiap hari kedatangan banyak kapal barang.",
         options = listOf("praktis dan cepat", "truk barang", "pelabuhan", "penerbangan"),
         correctAnswer = "pelabuhan",
         audioToSpeak = "这座港口每天都有很多货船。"
@@ -318,7 +318,7 @@ val bab231Stage1Part2Exercises = listOf(
         targetHanzi = "那 辆 货车 正 往 港口 开 去",
         targetPinyin = "Nà liàng huòchē zhèng wǎng gǎngkǒu kāi qù",
         targetTranslation = "Truk barang itu sedang melaju menuju pelabuhan.",
-        sentenceWithBlank = "Truk barang itu sedang melaju menuju pelabuhan. (arti 航空 = ________)",
+        sentenceWithBlank = "Arti dari 「航空」 adalah ________.",
         options = listOf("pelabuhan", "penerbangan", "truk barang", "praktis dan cepat"),
         correctAnswer = "penerbangan",
         audioToSpeak = "那辆货车正往港口开去。"

@@ -148,7 +148,7 @@ val bab47Stage6Part1Exercises = listOf(
         targetHanzi = "这个 小朋友 又聪明 又 礼貌",
         targetPinyin = "Zhègè xiǎopéngyou yòucōngming yòu lǐmào",
         targetTranslation = "Anak kecil ini selain cerdas juga sopan.",
-        sentenceWithBlank = "Anak kecil ini selain cerdas juga sopan. (arti 聪明 = ________)",
+        sentenceWithBlank = "Anak kecil ini selain ________ juga sopan.",
         options = listOf("pesta gala malam", "acara pertunjukan", "cerdas", "musik"),
         correctAnswer = "cerdas",
         audioToSpeak = "这个小朋友又聪明又礼貌。"
@@ -318,7 +318,7 @@ val bab47Stage6Part2Exercises = listOf(
         targetHanzi = "她不仅 天资聪明 而且做任何 事情都 非常认真 细致",
         targetPinyin = "Tābùjǐn tiānzīcōngming érqiězuòrènhé shìqingdōu fēichángrènzhēn xìzhì",
         targetTranslation = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal.",
-        sentenceWithBlank = "Ia bukan hanya cerdas tapi juga selalu tekun dan teliti dalam segala hal. (arti 认真 = ________)",
+        sentenceWithBlank = "Arti dari 「认真」 adalah ________.",
         options = listOf("acara pertunjukan", "musik", "sungguh-sungguh", "pesta gala malam"),
         correctAnswer = "sungguh-sungguh",
         audioToSpeak = "她不仅天资聪明而且做任何事情都非常认真细致。"

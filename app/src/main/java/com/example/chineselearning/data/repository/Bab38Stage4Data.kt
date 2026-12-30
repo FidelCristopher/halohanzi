@@ -148,7 +148,7 @@ val bab38Stage4Part1Exercises = listOf(
         targetHanzi = "我们 明早 八点 出发",
         targetPinyin = "Wǒmen míngzǎo bādiǎn chūfā",
         targetTranslation = "Kita berangkat besok pagi jam delapan.",
-        sentenceWithBlank = "Kita berangkat besok pagi jam delapan. (arti 离开 = ________)",
+        sentenceWithBlank = "Arti dari 「离开」 adalah ________.",
         options = listOf("kereta cepat", "meninggalkan", "sepeda", "mobil"),
         correctAnswer = "meninggalkan",
         audioToSpeak = "我们明早八点出发。"
@@ -318,7 +318,7 @@ val bab38Stage4Part2Exercises = listOf(
         targetHanzi = "离开房间 前请确认 空调和 电灯 都已 关闭",
         targetPinyin = "Líkāifángjiān qiánqǐngquèrèn kōngtiáohé diàndēng dōuyǐ guānbì",
         targetTranslation = "Sebelum meninggalkan ruangan harap pastikan AC dan lampu sudah dimatikan.",
-        sentenceWithBlank = "Sebelum meninggalkan ruangan harap pastikan AC dan lampu sudah dimatikan. (arti 出发 = ________)",
+        sentenceWithBlank = "Arti dari 「出发」 adalah ________.",
         options = listOf("kereta cepat", "mobil", "sepeda", "berangkat"),
         correctAnswer = "berangkat",
         audioToSpeak = "离开房间前请确认空调和电灯都已关闭。"

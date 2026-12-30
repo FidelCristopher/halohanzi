@@ -148,7 +148,7 @@ val bab36Stage7Part1Exercises = listOf(
         targetHanzi = "出门 保管好 东西 别丢 了",
         targetPinyin = "Chūmén bǎoguǎnhǎo dōngxi biédiū le",
         targetTranslation = "Saat keluar jaga barang baik-baik jangan sampai hilang.",
-        sentenceWithBlank = "Saat keluar jaga barang baik-baik jangan sampai hilang. (arti 丢 = ________)",
+        sentenceWithBlank = "Saat keluar jaga barang baik-baik jangan sampai ________.",
         options = listOf("hilang", "tangga", "kompleks perumahan", "di sekitar"),
         correctAnswer = "hilang",
         audioToSpeak = "出门保管好东西别丢了。"
@@ -318,7 +318,7 @@ val bab36Stage7Part2Exercises = listOf(
         targetHanzi = "请 小心 拿好 玻璃杯 别摔 碎了",
         targetPinyin = "Qǐng xiǎoxīn náhǎo bōlibēi biéshuāi suìle",
         targetTranslation = "Tolong pegang gelas kaca dengan hati-hati jangan sampai pecah.",
-        sentenceWithBlank = "Tolong pegang gelas kaca dengan hati-hati jangan sampai pecah. (arti 丢 = ________)",
+        sentenceWithBlank = "Arti dari 「丢」 adalah ________.",
         options = listOf("hilang", "tangga", "kompleks perumahan", "di sekitar"),
         correctAnswer = "hilang",
         audioToSpeak = "请小心拿好玻璃杯别摔碎了。"

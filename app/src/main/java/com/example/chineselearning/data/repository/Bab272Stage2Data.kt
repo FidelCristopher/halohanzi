@@ -148,7 +148,7 @@ val bab272Stage2Part1Exercises = listOf(
         targetHanzi = "为了 这次 婚礼 他们 提前 半年 开始 筹备",
         targetPinyin = "Wèile zhècì hūnlǐ tāmen tíqián bànnián kāishǐ chóubèi",
         targetTranslation = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu.",
-        sentenceWithBlank = "Demi pernikahan ini, mereka mulai mempersiapkan sejak setengah tahun lalu. (arti 筹备 = ________)",
+        sentenceWithBlank = "Arti dari 「筹备」 adalah ________.",
         options = listOf("membuka babak baru", "mempersiapkan acara", "merintis", "memulai"),
         correctAnswer = "mempersiapkan acara",
         audioToSpeak = "为了这次婚礼他们提前半年开始筹备。"
@@ -318,7 +318,7 @@ val bab272Stage2Part2Exercises = listOf(
         targetHanzi = "双方 认真 履行 合同 条款 合作 非常 愉快",
         targetPinyin = "Shuāngfāng rènzhēn lǚxíng hétong tiáokuǎn hézuò fēicháng yúkuài",
         targetTranslation = "Kedua pihak memenuhi isi kontrak dengan baik sehingga kerja sama lancar.",
-        sentenceWithBlank = "Kedua pihak memenuhi isi kontrak dengan baik sehingga kerja sama lancar. (arti 推行 = ________)",
+        sentenceWithBlank = "Arti dari 「推行」 adalah ________.",
         options = listOf("memulai", "membuka babak baru", "merintis", "menerapkan kebijakan"),
         correctAnswer = "menerapkan kebijakan",
         audioToSpeak = "双方认真履行合同条款合作非常愉快。"

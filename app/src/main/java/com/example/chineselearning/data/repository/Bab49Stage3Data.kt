@@ -148,7 +148,7 @@ val bab49Stage3Part1Exercises = listOf(
         targetHanzi = "这 座 城市 四季 分明",
         targetPinyin = "Zhè zuò chéngshì sìjì fēnmíng",
         targetTranslation = "Kota ini memiliki empat musim yang jelas.",
-        sentenceWithBlank = "Kota ini memiliki empat musim yang jelas. (arti 冬天 = ________)",
+        sentenceWithBlank = "Arti dari 「冬天」 adalah ________.",
         options = listOf("angin", "bertiup kencang", "musim dingin", "sejuk"),
         correctAnswer = "musim dingin",
         audioToSpeak = "这座城市四季分明。"
@@ -318,7 +318,7 @@ val bab49Stage3Part2Exercises = listOf(
         targetHanzi = "昆明气候 温和四季 如春每年 吸引无数 游客前来 度假",
         targetPinyin = "Kūnmíngqìhòu wēnhésìjì rúchūnměinián xīyǐnwúshù yóukèqiánlái dùjià",
         targetTranslation = "Iklim Kunming sejuk seperti musim semi sepanjang tahun, menarik banyak wisatawan.",
-        sentenceWithBlank = "Iklim Kunming sejuk seperti musim semi sepanjang tahun, menarik banyak wisatawan. (arti 四季 = ________)",
+        sentenceWithBlank = "Arti dari 「四季」 adalah ________.",
         options = listOf("angin", "empat musim", "sejuk", "bertiup kencang"),
         correctAnswer = "empat musim",
         audioToSpeak = "昆明气候温和四季如春每年吸引无数游客前来度假。"

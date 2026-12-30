@@ -148,7 +148,7 @@ val bab6Stage7Part1Exercises = listOf(
         targetHanzi = "我 房间 很 干净",
         targetPinyin = "Wǒ fángjiān hěn gānjìng",
         targetTranslation = "Kamar saya sangat bersih.",
-        sentenceWithBlank = "Kamar saya sangat bersih. (arti 房间 = ________)",
+        sentenceWithBlank = "________ saya sangat bersih.",
         options = listOf("kakak laki-laki", "ayah", "ibu", "kamar"),
         correctAnswer = "kamar",
         audioToSpeak = "我房间很干净。"
@@ -318,7 +318,7 @@ val bab6Stage7Part2Exercises = listOf(
         targetHanzi = "我 房间 里有 一张 大 桌子",
         targetPinyin = "Wǒ fángjiān lǐyǒu yìzhāng dà zhuōzi",
         targetTranslation = "Di kamar saya ada sebuah meja besar.",
-        sentenceWithBlank = "Di kamar saya ada sebuah meja besar. (arti 房间 = ________)",
+        sentenceWithBlank = "Di ________ saya ada sebuah meja besar.",
         options = listOf("kamar", "ibu", "kakak laki-laki", "ayah"),
         correctAnswer = "kamar",
         audioToSpeak = "我房间里有一张大桌子。"

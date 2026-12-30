@@ -148,7 +148,7 @@ val bab35Stage6Part1Exercises = listOf(
         targetHanzi = "出门 记得 关 窗户",
         targetPinyin = "Chūmén jìde guān chuānghu",
         targetTranslation = "Keluar rumah ingat tutup jendela.",
-        sentenceWithBlank = "Keluar rumah ingat tutup jendela. (arti 关 = ________)",
+        sentenceWithBlank = "Arti dari 「关」 adalah ________.",
         options = listOf("menutup", "ruangan", "kamar mandi", "rumah"),
         correctAnswer = "menutup",
         audioToSpeak = "出门记得关窗户。"
@@ -318,7 +318,7 @@ val bab35Stage6Part2Exercises = listOf(
         targetHanzi = "从 图书馆 借的书 记得 按时还 回去",
         targetPinyin = "Cóng túshūguǎn jièdeshū jìde ànshíhuán huíqù",
         targetTranslation = "Buku yang dipinjam dari perpustakaan ingat dikembalikan tepat waktu.",
-        sentenceWithBlank = "Buku yang dipinjam dari perpustakaan ingat dikembalikan tepat waktu. (arti 借 = ________)",
+        sentenceWithBlank = "Arti dari 「借」 adalah ________.",
         options = listOf("rumah", "kamar mandi", "ruangan", "meminjam"),
         correctAnswer = "meminjam",
         audioToSpeak = "从图书馆借的书记得按时还回去。"

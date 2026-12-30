@@ -148,7 +148,7 @@ val bab46Stage1Part1Exercises = listOf(
         targetHanzi = "明天 学校 举办 秋季 运动会",
         targetPinyin = "Míngtiān xuéxiào jǔbàn qiūjì yùndònghuì",
         targetTranslation = "Besok sekolah mengadakan pekan olahraga musim gugur.",
-        sentenceWithBlank = "Besok sekolah mengadakan pekan olahraga musim gugur. (arti 比赛 = ________)",
+        sentenceWithBlank = "Arti dari 「比赛」 adalah ________.",
         options = listOf("atlet", "pekan olahraga", "lapangan bola", "pertandingan"),
         correctAnswer = "pertandingan",
         audioToSpeak = "明天学校举办秋季运动会。"
@@ -318,7 +318,7 @@ val bab46Stage1Part2Exercises = listOf(
         targetHanzi = "这场篮球 比赛非常 精彩全场 观众不断 鼓掌 欢呼",
         targetPinyin = "Zhèchǎnglánqiú bǐsàifēicháng jīngcǎiquánchǎng guānzhòngbúduàn gǔzhǎng huānhū",
         targetTranslation = "Pertandingan basket ini sangat seru, seluruh penonton terus bertepuk tangan bersorak.",
-        sentenceWithBlank = "Pertandingan basket ini sangat seru, seluruh penonton terus bertepuk tangan bersorak. (arti 运动会 = ________)",
+        sentenceWithBlank = "Arti dari 「运动会」 adalah ________.",
         options = listOf("pertandingan", "pekan olahraga", "atlet", "lapangan bola"),
         correctAnswer = "pekan olahraga",
         audioToSpeak = "这场篮球比赛非常精彩全场观众不断鼓掌欢呼。"

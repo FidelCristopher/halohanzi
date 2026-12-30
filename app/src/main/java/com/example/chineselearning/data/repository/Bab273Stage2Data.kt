@@ -148,7 +148,7 @@ val bab273Stage2Part1Exercises = listOf(
         targetHanzi = "每年 春天 成千上万 的 游客 来 杭州 赏花",
         targetPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
         targetTranslation = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
-        sentenceWithBlank = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga. (arti 成千上万 = ________)",
+        sentenceWithBlank = "Setiap musim semi ________ wisatawan datang ke Hangzhou menikmati bunga.",
         options = listOf("serba bisa", "lancar jaya tanpa hambatan", "beribu-ribu", "idiom"),
         correctAnswer = "beribu-ribu",
         audioToSpeak = "每年春天成千上万的游客来杭州赏花。"
@@ -318,7 +318,7 @@ val bab273Stage2Part2Exercises = listOf(
         targetHanzi = "这对 双胞胎 姐妹 长得 几乎 一模一样",
         targetPinyin = "Zhèduì shuāngbāotāi jiěmèi zhǎngde jīhū yīmúyīyàng",
         targetTranslation = "Pasangan saudari kembar ini wajahnya hampir sama persis.",
-        sentenceWithBlank = "Pasangan saudari kembar ini wajahnya hampir sama persis. (arti 家家户户 = ________)",
+        sentenceWithBlank = "Arti dari 「家家户户」 adalah ________.",
         options = listOf("setiap rumah tangga", "serba bisa", "lancar jaya tanpa hambatan", "idiom"),
         correctAnswer = "setiap rumah tangga",
         audioToSpeak = "这对双胞胎姐妹长得几乎一模一样。"

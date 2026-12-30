@@ -148,7 +148,7 @@ val bab266Stage2Part1Exercises = listOf(
         targetHanzi = "按照 屏幕 上 的 提示 操作 非常 简单",
         targetPinyin = "Ànzhào píngmù shàng de tíshì cāozuò fēicháng jiǎndān",
         targetTranslation = "Mengikuti petunjuk di layar sangat mudah dilakukan.",
-        sentenceWithBlank = "Mengikuti petunjuk di layar sangat mudah dilakukan. (arti 暗示 = ________)",
+        sentenceWithBlank = "Arti dari 「暗示」 adalah ________.",
         options = listOf("mengisyaratkan", "andaikan", "makna", "syarat utama"),
         correctAnswer = "mengisyaratkan",
         audioToSpeak = "按照屏幕上的提示操作非常简单。"
@@ -318,7 +318,7 @@ val bab266Stage2Part2Exercises = listOf(
         targetHanzi = "他 眼神 暗示 我 会议 马上 要 结束了",
         targetPinyin = "Tā yǎnshén ànshì wǒ huìyì mǎshàng yào jiéshùle",
         targetTranslation = "Tatapannya mengisyaratkan bahwa rapat segera berakhir.",
-        sentenceWithBlank = "Tatapannya mengisyaratkan bahwa rapat segera berakhir. (arti 提示 = ________)",
+        sentenceWithBlank = "Arti dari 「提示」 adalah ________.",
         options = listOf("makna", "andaikan", "syarat utama", "petunjuk"),
         correctAnswer = "petunjuk",
         audioToSpeak = "他眼神暗示我会议马上要结束了。"

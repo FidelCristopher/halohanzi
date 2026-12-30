@@ -148,7 +148,7 @@ val bab235Stage1Part1Exercises = listOf(
         targetHanzi = "按照 说明书 的 步骤 安装 很 简单",
         targetPinyin = "Ànzhào shuōmíngshū de bùzhòu ānzhuāng hěn jiǎndān",
         targetTranslation = "Memasang sesuai langkah di buku petunjuk sangat mudah.",
-        sentenceWithBlank = "Memasang sesuai langkah di buku petunjuk sangat mudah. (arti 步骤 = ________)",
+        sentenceWithBlank = "Memasang sesuai ________ di buku petunjuk sangat mudah.",
         options = listOf("langkah", "perkembangan", "awal", "progres"),
         correctAnswer = "langkah",
         audioToSpeak = "按照说明书的步骤安装很简单。"
@@ -318,7 +318,7 @@ val bab235Stage1Part2Exercises = listOf(
         targetHanzi = "这个 项目 的 进度 比 预计 的 快",
         targetPinyin = "Zhège xiàngmù de jìndù bǐ yùjì de kuài",
         targetTranslation = "Progres proyek ini lebih cepat dari yang diperkirakan.",
-        sentenceWithBlank = "Progres proyek ini lebih cepat dari yang diperkirakan. (arti 初步 = ________)",
+        sentenceWithBlank = "Arti dari 「初步」 adalah ________.",
         options = listOf("perkembangan", "awal", "progres", "langkah"),
         correctAnswer = "awal",
         audioToSpeak = "这个项目的进度比预计的快。"

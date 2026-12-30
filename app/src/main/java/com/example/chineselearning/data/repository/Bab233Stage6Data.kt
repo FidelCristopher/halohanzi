@@ -148,7 +148,7 @@ val bab233Stage6Part1Exercises = listOf(
         targetHanzi = "校园 里 新 盖 了 一 栋 教学楼",
         targetPinyin = "Xiàoyuán lǐ xīn gài le yí dòng jiàoxuélóu",
         targetTranslation = "Di dalam kampus baru dibangun satu gedung perkuliahan.",
-        sentenceWithBlank = "Di dalam kampus baru dibangun satu gedung perkuliahan. (arti 栋 = ________)",
+        sentenceWithBlank = "Di dalam kampus baru dibangun satu ________ perkuliahan.",
         options = listOf("gedung (satuan)", "mengukur", "menguji", "akurat dan tepat"),
         correctAnswer = "gedung (satuan)",
         audioToSpeak = "校园里新盖了一栋教学楼。"
@@ -318,7 +318,7 @@ val bab233Stage6Part2Exercises = listOf(
         targetHanzi = "比赛 已经 进行 到 最后 一 轮 了",
         targetPinyin = "Bǐsài yǐjīng jìnxíng dào zuìhòu yì lún le",
         targetTranslation = "Pertandingan sudah memasuki putaran terakhir.",
-        sentenceWithBlank = "Pertandingan sudah memasuki putaran terakhir. (arti 番 = ________)",
+        sentenceWithBlank = "Arti dari 「番」 adalah ________.",
         options = listOf("kali", "akurat dan tepat", "mengukur", "menguji"),
         correctAnswer = "kali",
         audioToSpeak = "比赛已经进行到最后一轮了。"

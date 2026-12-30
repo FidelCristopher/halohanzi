@@ -148,7 +148,7 @@ val bab256Stage4Part1Exercises = listOf(
         targetHanzi = "团队 齐心协力 打造 出了 一款 爆款 应用",
         targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
         targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
-        sentenceWithBlank = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer. (arti 打造 = ________)",
+        sentenceWithBlank = "Tim bekerja kompak ________ sebuah aplikasi yang sangat populer.",
         options = listOf("gelar akademik", "membangun", "melanjutkan studi", "dosen pembimbing"),
         correctAnswer = "membangun",
         audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
@@ -318,7 +318,7 @@ val bab256Stage4Part2Exercises = listOf(
         targetHanzi = "他在 招聘 网站 申请 了 产品 经理 职位",
         targetPinyin = "Tāzài zhāopìn wǎngzhàn shēnqǐng le chǎnpǐn jīnglǐ zhíwèi",
         targetTranslation = "Dia melamar posisi manajer produk di situs lowongan kerja.",
-        sentenceWithBlank = "Dia melamar posisi manajer produk di situs lowongan kerja. (arti 热门 = ________)",
+        sentenceWithBlank = "Arti dari 「热门」 adalah ________.",
         options = listOf("gelar akademik", "populer", "dosen pembimbing", "melanjutkan studi"),
         correctAnswer = "populer",
         audioToSpeak = "他在招聘网站申请了产品经理职位。"

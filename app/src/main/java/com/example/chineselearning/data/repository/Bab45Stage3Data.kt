@@ -148,7 +148,7 @@ val bab45Stage3Part1Exercises = listOf(
         targetHanzi = "每年 最好做 一次 体检 检查",
         targetPinyin = "Měinián zuìhǎozuò yícì tǐjiǎn jiǎnchá",
         targetTranslation = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali.",
-        sentenceWithBlank = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali. (arti 检查 = ________)",
+        sentenceWithBlank = "Arti dari 「检查」 adalah ________.",
         options = listOf("keluar RS (sembuh)", "memeriksa", "rawat inap", "pasien"),
         correctAnswer = "memeriksa",
         audioToSpeak = "每年最好做一次体检检查。"
@@ -318,7 +318,7 @@ val bab45Stage3Part2Exercises = listOf(
         targetHanzi = "这个可爱的 小宝宝 是去年 春天在 北京 出生的",
         targetPinyin = "Zhègèkěàide xiǎobǎobao shìqùnián chūntiānzài Běijīng chūshēngde",
         targetTranslation = "Bayi mungil lucu ini lahir musim semi tahun lalu di Beijing.",
-        sentenceWithBlank = "Bayi mungil lucu ini lahir musim semi tahun lalu di Beijing. (arti 感到 = ________)",
+        sentenceWithBlank = "Arti dari 「感到」 adalah ________.",
         options = listOf("keluar RS (sembuh)", "pasien", "rawat inap", "merasa"),
         correctAnswer = "merasa",
         audioToSpeak = "这个可爱的小宝宝是去年春天在北京出生的。"

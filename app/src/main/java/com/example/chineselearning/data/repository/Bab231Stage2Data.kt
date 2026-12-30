@@ -148,7 +148,7 @@ val bab231Stage2Part1Exercises = listOf(
         targetHanzi = "坐 高铁 去 机场 非常 便捷",
         targetPinyin = "Zuò gāotiě qù jīchǎng fēicháng biànjié",
         targetTranslation = "Naik kereta cepat ke bandara sangat praktis dan cepat.",
-        sentenceWithBlank = "Naik kereta cepat ke bandara sangat praktis dan cepat. (arti 便捷 = ________)",
+        sentenceWithBlank = "Naik kereta cepat ke bandara sangat ________.",
         options = listOf("truk barang", "pelabuhan", "penerbangan", "praktis dan cepat"),
         correctAnswer = "praktis dan cepat",
         audioToSpeak = "坐高铁去机场非常便捷。"
@@ -318,7 +318,7 @@ val bab231Stage2Part2Exercises = listOf(
         targetHanzi = "网上 订 机票 既 省时 又 快捷",
         targetPinyin = "Wǎngshàng dìng jīpiào jì shěngshí yòu kuàijié",
         targetTranslation = "Memesan tiket pesawat secara daring hemat waktu dan cepat.",
-        sentenceWithBlank = "Memesan tiket pesawat secara daring hemat waktu dan cepat. (arti 畅通 = ________)",
+        sentenceWithBlank = "Arti dari 「畅通」 adalah ________.",
         options = listOf("truk barang", "lancar tanpa hambatan", "pelabuhan", "penerbangan"),
         correctAnswer = "lancar tanpa hambatan",
         audioToSpeak = "网上订机票既省时又快捷。"

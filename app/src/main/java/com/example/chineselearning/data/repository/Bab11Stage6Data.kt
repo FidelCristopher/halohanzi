@@ -148,7 +148,7 @@ val bab11Stage6Part1Exercises = listOf(
         targetHanzi = "请 跟 我 一起 读",
         targetPinyin = "Qǐng gēn wǒ yìqǐ dú",
         targetTranslation = "Silakan baca bersama saya.",
-        sentenceWithBlank = "Silakan baca bersama saya. (arti 读 = ________)",
+        sentenceWithBlank = "Arti dari 「读」 adalah ________.",
         options = listOf("sekolah", "sekolah menengah", "membaca nyaring", "sekolah dasar (SD)"),
         correctAnswer = "membaca nyaring",
         audioToSpeak = "请跟我一起读。"
@@ -318,7 +318,7 @@ val bab11Stage6Part2Exercises = listOf(
         targetHanzi = "这个 生词 请你 再 读 一遍",
         targetPinyin = "Zhège shēngcí qǐngnǐ zài dú yíbiàn",
         targetTranslation = "Kosakata baru ini tolong kamu baca sekali lagi.",
-        sentenceWithBlank = "Kosakata baru ini tolong kamu baca sekali lagi. (arti 读 = ________)",
+        sentenceWithBlank = "Arti dari 「读」 adalah ________.",
         options = listOf("sekolah", "sekolah dasar (SD)", "membaca nyaring", "sekolah menengah"),
         correctAnswer = "membaca nyaring",
         audioToSpeak = "这个生词请你再读一遍。"

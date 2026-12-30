@@ -148,7 +148,7 @@ val bab46Stage6Part1Exercises = listOf(
         targetHanzi = "这次 比赛是 难得 的 机会",
         targetPinyin = "Zhècì bǐsàishì nándé de jīhuì",
         targetTranslation = "Pertandingan ini adalah kesempatan yang langka.",
-        sentenceWithBlank = "Pertandingan ini adalah kesempatan yang langka. (arti 机会 = ________)",
+        sentenceWithBlank = "Arti dari 「机会」 adalah ________.",
         options = listOf("pekan olahraga", "peluang", "atlet", "pertandingan"),
         correctAnswer = "peluang",
         audioToSpeak = "这次比赛是难得的机会。"
@@ -318,7 +318,7 @@ val bab46Stage6Part2Exercises = listOf(
         targetHanzi = "平时认真 准备机会 来临 时才能 稳稳 抓住",
         targetPinyin = "Píngshírènzhēn zhǔnbèijīhuì láilín shícáinéng wěnwěn zhuāzhù",
         targetTranslation = "Persiapkan diri dengan tekun sehari-hari agar bisa menangkap peluang saat datang.",
-        sentenceWithBlank = "Persiapkan diri dengan tekun sehari-hari agar bisa menangkap peluang saat datang. (arti 得到 = ________)",
+        sentenceWithBlank = "Arti dari 「得到」 adalah ________.",
         options = listOf("pertandingan", "atlet", "pekan olahraga", "mendapatkan"),
         correctAnswer = "mendapatkan",
         audioToSpeak = "平时认真准备机会来临时才能稳稳抓住。"

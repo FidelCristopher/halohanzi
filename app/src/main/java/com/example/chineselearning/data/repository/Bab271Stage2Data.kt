@@ -148,7 +148,7 @@ val bab271Stage2Part1Exercises = listOf(
         targetHanzi = "做决定 前 我们 要 虚心 听取 大家 建议",
         targetPinyin = "Zuòjuédìng qián wǒmen yào xūxīn tīngqǔ dàjiā jiànyì",
         targetTranslation = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang.",
-        sentenceWithBlank = "Sebelum memutuskan, kita harus rendah hati mendengar saran semua orang. (arti 听取 = ________)",
+        sentenceWithBlank = "Arti dari 「听取」 adalah ________.",
         options = listOf("mendengarkan masukan", "menimbang", "unsur penting", "poin utama"),
         correctAnswer = "mendengarkan masukan",
         audioToSpeak = "做决定前我们要虚心听取大家建议。"
@@ -318,7 +318,7 @@ val bab271Stage2Part2Exercises = listOf(
         targetHanzi = "从失败 中 吸取 经验 下次 一定 做得 更好",
         targetPinyin = "Cóngshībài zhōng xīqǔ jīngyàn xiàcì yídìng zuòde gènghǎo",
         targetTranslation = "Serap pengalaman dari kegagalan agar lain kali lebih baik.",
-        sentenceWithBlank = "Serap pengalaman dari kegagalan agar lain kali lebih baik. (arti 吸取 = ________)",
+        sentenceWithBlank = "Arti dari 「吸取」 adalah ________.",
         options = listOf("menimbang", "unsur penting", "menyerap pelajaran", "poin utama"),
         correctAnswer = "menyerap pelajaran",
         audioToSpeak = "从失败中吸取经验下次一定做得更好。"

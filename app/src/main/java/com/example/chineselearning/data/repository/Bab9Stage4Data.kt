@@ -148,7 +148,7 @@ val bab9Stage4Part1Exercises = listOf(
         targetHanzi = "饭 后 去 散步",
         targetPinyin = "Fàn hòu qù sànbù",
         targetTranslation = "Setelah makan pergi jalan santai.",
-        sentenceWithBlank = "Setelah makan pergi jalan santai. (arti 后 = ________)",
+        sentenceWithBlank = "Arti dari 「后」 adalah ________.",
         options = listOf("belakang", "bawah", "dalam", "atas"),
         correctAnswer = "belakang",
         audioToSpeak = "饭后去散步。"
@@ -318,7 +318,7 @@ val bab9Stage4Part2Exercises = listOf(
         targetHanzi = "下课后 我们 一起 去 食堂 吃饭",
         targetPinyin = "Xiàkèhòu wǒmen yìqǐ qù shítáng chīfàn",
         targetTranslation = "Setelah kelas selesai kita makan bersama di kantin.",
-        sentenceWithBlank = "Setelah kelas selesai kita makan bersama di kantin. (arti 后 = ________)",
+        sentenceWithBlank = "Arti dari 「后」 adalah ________.",
         options = listOf("bawah", "atas", "dalam", "belakang"),
         correctAnswer = "belakang",
         audioToSpeak = "下课后我们一起去食堂吃饭。"

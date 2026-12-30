@@ -148,7 +148,7 @@ val bab24Stage7Part1Exercises = listOf(
         targetHanzi = "她 这次 考得 很 好",
         targetPinyin = "Tā zhècì kǎode hěn hǎo",
         targetTranslation = "Kali ini nilai ujiannya sangat bagus.",
-        sentenceWithBlank = "Kali ini nilai ujiannya sangat bagus. (arti 考 = ________)",
+        sentenceWithBlank = "Arti dari 「考」 adalah ________.",
         options = listOf("kelas", "mengikuti ujian", "ruang kelas", "SMA"),
         correctAnswer = "mengikuti ujian",
         audioToSpeak = "她这次考得很好。"
@@ -318,7 +318,7 @@ val bab24Stage7Part2Exercises = listOf(
         targetHanzi = "认真复习 之后我对 这次 考试 很有 信心",
         targetPinyin = "Rènzhēnfùxí zhīhòuwǒduì zhècì kǎoshì hěnyǒu xìnxīn",
         targetTranslation = "Setelah giat mengulang saya sangat percaya diri menghadapi ujian ini.",
-        sentenceWithBlank = "Setelah giat mengulang saya sangat percaya diri menghadapi ujian ini. (arti 考 = ________)",
+        sentenceWithBlank = "Arti dari 「考」 adalah ________.",
         options = listOf("kelas", "SMA", "ruang kelas", "mengikuti ujian"),
         correctAnswer = "mengikuti ujian",
         audioToSpeak = "认真复习之后我对这次考试很有信心。"

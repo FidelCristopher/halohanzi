@@ -148,7 +148,7 @@ val bab38Stage2Part1Exercises = listOf(
         targetHanzi = "我们 坐 船 去 对岸",
         targetPinyin = "Wǒmen zuò chuán qù duìàn",
         targetTranslation = "Kami naik perahu ke seberang.",
-        sentenceWithBlank = "Kami naik perahu ke seberang. (arti 船 = ________)",
+        sentenceWithBlank = "Arti dari 「船」 adalah ________.",
         options = listOf("sepeda", "kereta cepat", "mobil", "kapal"),
         correctAnswer = "kapal",
         audioToSpeak = "我们坐船去对岸。"
@@ -318,7 +318,7 @@ val bab38Stage2Part2Exercises = listOf(
         targetHanzi = "这趟 公交车 经过市 中心和 火车 站",
         targetPinyin = "Zhètàng gōngjiāochē jīngguòshì zhōngxīnhé huǒchē zhàn",
         targetTranslation = "Bus ini melewati pusat kota dan stasiun kereta api.",
-        sentenceWithBlank = "Bus ini melewati pusat kota dan stasiun kereta api. (arti 站 = ________)",
+        sentenceWithBlank = "Bus ini melewati pusat kota dan ________ kereta api.",
         options = listOf("kereta cepat", "sepeda", "stasiun", "mobil"),
         correctAnswer = "stasiun",
         audioToSpeak = "这趟公交车经过市中心和火车站。"

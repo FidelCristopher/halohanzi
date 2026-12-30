@@ -148,7 +148,7 @@ val bab237Stage2Part1Exercises = listOf(
         targetHanzi = "买 团体 门票 可以 享受 八折 优惠",
         targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
         targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
-        sentenceWithBlank = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen. (arti 团体 = ________)",
+        sentenceWithBlank = "Arti dari 「团体」 adalah ________.",
         options = listOf("menggabungkan", "mengelola", "kelompok", "grup perusahaan"),
         correctAnswer = "kelompok",
         audioToSpeak = "买团体门票可以享受八折优惠。"
@@ -318,7 +318,7 @@ val bab237Stage2Part2Exercises = listOf(
         targetHanzi = "老 师傅 耐心地 教 徒弟 做 木工",
         targetPinyin = "Lǎo shīfu nàixīnde jiāo túdì zuò mùgōng",
         targetTranslation = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu.",
-        sentenceWithBlank = "Pengrajin senior dengan sabar mengajari muridnya bertukang kayu. (arti 团圆 = ________)",
+        sentenceWithBlank = "Arti dari 「团圆」 adalah ________.",
         options = listOf("mengelola", "menggabungkan", "berkumpul kembali", "grup perusahaan"),
         correctAnswer = "berkumpul kembali",
         audioToSpeak = "老师傅耐心地教徒弟做木工。"

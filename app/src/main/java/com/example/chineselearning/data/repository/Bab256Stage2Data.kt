@@ -148,7 +148,7 @@ val bab256Stage2Part1Exercises = listOf(
         targetHanzi = "这本 教材 非常 适合 初等 水平 的 学习者",
         targetPinyin = "Zhèběn jiàocái fēicháng shìhé chūděng shuǐpíng de xuéxízhě",
         targetTranslation = "Buku ajar ini sangat cocok bagi pembelajar tingkat dasar.",
-        sentenceWithBlank = "Buku ajar ini sangat cocok bagi pembelajar tingkat dasar. (arti 初等 = ________)",
+        sentenceWithBlank = "Buku ajar ini sangat cocok bagi pembelajar ________.",
         options = listOf("tingkat dasar", "dosen pembimbing", "melanjutkan studi", "gelar akademik"),
         correctAnswer = "tingkat dasar",
         audioToSpeak = "这本教材非常适合初等水平的学习者。"
@@ -318,7 +318,7 @@ val bab256Stage2Part2Exercises = listOf(
         targetHanzi = "学 吉他 其实 很 容易 入门 难在 坚持",
         targetPinyin = "Xué jítā qíshí hěn róngyì rùmén nánzài jiānchí",
         targetTranslation = "Belajar gitar sebenarnya mudah di tahap pemula, sulitnya di konsistensi.",
-        sentenceWithBlank = "Belajar gitar sebenarnya mudah di tahap pemula, sulitnya di konsistensi. (arti 高等 = ________)",
+        sentenceWithBlank = "Arti dari 「高等」 adalah ________.",
         options = listOf("melanjutkan studi", "gelar akademik", "tingkat tinggi", "dosen pembimbing"),
         correctAnswer = "tingkat tinggi",
         audioToSpeak = "学吉他其实很容易入门难在坚持。"

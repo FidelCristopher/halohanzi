@@ -148,7 +148,7 @@ val bab234Stage4Part1Exercises = listOf(
         targetHanzi = "天气预报 说 明天 下雨 的 概率 很 高",
         targetPinyin = "Tiānqìyùbào shuō míngtiān xiàyǔ de gàilǜ hěn gāo",
         targetTranslation = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi.",
-        sentenceWithBlank = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi. (arti 概率 = ________)",
+        sentenceWithBlank = "Prakiraan cuaca mengatakan ________ hujan besok sangat tinggi.",
         options = listOf("komunikasi", "kemungkinan", "mengirimkan", "menyampaikan"),
         correctAnswer = "kemungkinan",
         audioToSpeak = "天气预报说明天下雨的概率很高。"
@@ -318,7 +318,7 @@ val bab234Stage4Part2Exercises = listOf(
         targetHanzi = "这 台 音响 的 声音 输出 很 清晰",
         targetPinyin = "Zhè tái yīnxiǎng de shēngyīn shūchū hěn qīngxī",
         targetTranslation = "Keluaran suara pengeras suara ini sangat jernih.",
-        sentenceWithBlank = "Keluaran suara pengeras suara ini sangat jernih. (arti 率 = ________)",
+        sentenceWithBlank = "Arti dari 「率」 adalah ________.",
         options = listOf("mengirimkan", "menyampaikan", "komunikasi", "laju"),
         correctAnswer = "laju",
         audioToSpeak = "这台音响的声音输出很清晰。"

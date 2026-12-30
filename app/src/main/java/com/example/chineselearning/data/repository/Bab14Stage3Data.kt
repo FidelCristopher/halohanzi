@@ -148,7 +148,7 @@ val bab14Stage3Part1Exercises = listOf(
         targetHanzi = "我 喜欢 听 中文 歌",
         targetPinyin = "Wǒ xǐhuan tīng Zhōngwén gē",
         targetTranslation = "Saya suka mendengarkan lagu Mandarin.",
-        sentenceWithBlank = "Saya suka mendengarkan lagu Mandarin. (arti 听 = ________)",
+        sentenceWithBlank = "Saya suka ________ lagu Mandarin.",
         options = listOf("bermain", "cinta", "suka", "mendengarkan"),
         correctAnswer = "mendengarkan",
         audioToSpeak = "我喜欢听中文歌。"
@@ -318,7 +318,7 @@ val bab14Stage3Part2Exercises = listOf(
         targetHanzi = "坐地铁 时我 习惯 戴 耳机 听歌",
         targetPinyin = "Zuòdìtiě shíwǒ xíguàn dài ěrjī tīnggē",
         targetTranslation = "Saat naik MRT saya terbiasa memakai earphone mendengar lagu.",
-        sentenceWithBlank = "Saat naik MRT saya terbiasa memakai earphone mendengar lagu. (arti 听 = ________)",
+        sentenceWithBlank = "Arti dari 「听」 adalah ________.",
         options = listOf("mendengarkan", "cinta", "suka", "bermain"),
         correctAnswer = "mendengarkan",
         audioToSpeak = "坐地铁时我习惯戴耳机听歌。"

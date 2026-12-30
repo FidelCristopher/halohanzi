@@ -148,7 +148,7 @@ val bab235Stage6Part1Exercises = listOf(
         targetHanzi = "请 帮我 给 汽车 加 三十升 油",
         targetPinyin = "Qǐng bāngwǒ gěi qìchē jiā sānshíshēng yóu",
         targetTranslation = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil.",
-        sentenceWithBlank = "Tolong bantu saya mengisi tiga puluh liter bahan bakar untuk mobil. (arti 升 = ________)",
+        sentenceWithBlank = "Tolong bantu saya mengisi tiga puluh ________ bahan bakar untuk mobil.",
         options = listOf("progres", "awal", "langkah", "liter"),
         correctAnswer = "liter",
         audioToSpeak = "请帮我给汽车加三十升油。"
@@ -318,7 +318,7 @@ val bab235Stage6Part2Exercises = listOf(
         targetHanzi = "喝茶 和 喝咖啡 我 更 喜欢 前者",
         targetPinyin = "Hēchá hé hēkāfēi wǒ gèng xǐhuan qiánzhě",
         targetTranslation = "Antara minum teh dan minum kopi, saya lebih suka yang pertama.",
-        sentenceWithBlank = "Antara minum teh dan minum kopi, saya lebih suka yang pertama. (arti 跟前 = ________)",
+        sentenceWithBlank = "Arti dari 「跟前」 adalah ________.",
         options = listOf("awal", "di hadapan", "langkah", "progres"),
         correctAnswer = "di hadapan",
         audioToSpeak = "喝茶和喝咖啡我更喜欢前者。"

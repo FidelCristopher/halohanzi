@@ -148,7 +148,7 @@ val bab236Stage2Part1Exercises = listOf(
         targetHanzi = "这座 新 体育场 的 规模 十分 宏大",
         targetPinyin = "Zhèzuò xīn tǐyùchǎng de guīmó shífēn hóngdà",
         targetTranslation = "Skala stadion baru ini sangat megah.",
-        sentenceWithBlank = "Skala stadion baru ini sangat megah. (arti 宏大 = ________)",
+        sentenceWithBlank = "Skala stadion baru ini sangat ________.",
         options = listOf("megah", "suasana", "jumlah sesi", "menikmati pemandangan"),
         correctAnswer = "megah",
         audioToSpeak = "这座新体育场的规模十分宏大。"
@@ -318,7 +318,7 @@ val bab236Stage2Part2Exercises = listOf(
         targetHanzi = "这个 新 产品 的 研发 周期 很 短",
         targetPinyin = "Zhège xīn chǎnpǐn de yánfā zhōuqī hěn duǎn",
         targetTranslation = "Siklus riset dan pengembangan produk baru ini sangat singkat.",
-        sentenceWithBlank = "Siklus riset dan pengembangan produk baru ini sangat singkat. (arti 均匀 = ________)",
+        sentenceWithBlank = "Arti dari 「均匀」 adalah ________.",
         options = listOf("menikmati pemandangan", "merata", "jumlah sesi", "suasana"),
         correctAnswer = "merata",
         audioToSpeak = "这个新产品的研发周期很短。"

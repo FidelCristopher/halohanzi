@@ -148,7 +148,7 @@ val bab26Stage3Part1Exercises = listOf(
         targetHanzi = "前面 路口 有 家 药店",
         targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yàodiàn",
         targetTranslation = "Di persimpangan depan ada apotek.",
-        sentenceWithBlank = "Di persimpangan depan ada apotek. (arti 药店 = ________)",
+        sentenceWithBlank = "Di persimpangan depan ada ________.",
         options = listOf("apotek", "sakit", "nyaman", "kepala"),
         correctAnswer = "apotek",
         audioToSpeak = "前面路口有家药店。"
@@ -318,7 +318,7 @@ val bab26Stage3Part2Exercises = listOf(
         targetHanzi = "我去 楼下 药店给 妈妈 买盒 创可贴",
         targetPinyin = "Wǒqù lóuxià yàodiàngěi māma mǎihé chuāngkětiē",
         targetTranslation = "Saya ke apotek bawah membelikan ibu sekotak plester luka.",
-        sentenceWithBlank = "Saya ke apotek bawah membelikan ibu sekotak plester luka. (arti 药店 = ________)",
+        sentenceWithBlank = "Saya ke ________ bawah membelikan ibu sekotak plester luka.",
         options = listOf("sakit", "kepala", "apotek", "nyaman"),
         correctAnswer = "apotek",
         audioToSpeak = "我去楼下药店给妈妈买盒创可贴。"

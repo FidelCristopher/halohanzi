@@ -148,7 +148,7 @@ val bab3Stage5Part1Exercises = listOf(
         targetHanzi = "这 件 一 百 块",
         targetPinyin = "Zhè jiàn yì bǎi kuài",
         targetTranslation = "Baju ini seratus yuan.",
-        sentenceWithBlank = "Baju ini seratus yuan. (arti 百 = ________)",
+        sentenceWithBlank = "Baju ini se________ yuan.",
         options = listOf("dua", "ratus", "tiga", "satu"),
         correctAnswer = "ratus",
         audioToSpeak = "这件一百块。"
@@ -318,7 +318,7 @@ val bab3Stage5Part2Exercises = listOf(
         targetHanzi = "这双 运动鞋 只卖 两 百 块",
         targetPinyin = "Zhèshuāng yùndòngxié zhǐmài liǎng bǎi kuài",
         targetTranslation = "Sepatu olahraga ini hanya dijual dua ratus yuan.",
-        sentenceWithBlank = "Sepatu olahraga ini hanya dijual dua ratus yuan. (arti 百 = ________)",
+        sentenceWithBlank = "Sepatu olahraga ini hanya dijual dua ________ yuan.",
         options = listOf("tiga", "satu", "dua", "ratus"),
         correctAnswer = "ratus",
         audioToSpeak = "这双运动鞋只卖两百块。"

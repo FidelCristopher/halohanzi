@@ -148,7 +148,7 @@ val bab266Stage4Part1Exercises = listOf(
         targetHanzi = "学校 这学期 新 开设 了 人工智能 兴趣课",
         targetPinyin = "Xuéxiào zhèxuéqī xīn kāishè le réngōngzhìnéng xìngqùkè",
         targetTranslation = "Sekolah semester ini membuka kelas minat kecerdasan buatan.",
-        sentenceWithBlank = "Sekolah semester ini membuka kelas minat kecerdasan buatan. (arti 开设 = ________)",
+        sentenceWithBlank = "Sekolah semester ini ________ minat kecerdasan buatan.",
         options = listOf("andaikan", "makna", "membuka kelas", "syarat utama"),
         correctAnswer = "membuka kelas",
         audioToSpeak = "学校这学期新开设了人工智能兴趣课。"
@@ -318,7 +318,7 @@ val bab266Stage4Part2Exercises = listOf(
         targetHanzi = "带着 身份证 可以 去 银行 柜台 提取 现金",
         targetPinyin = "Dàizhe shēnfènzhèng kěyǐ qù yínháng guìtái tíqǔ xiànjīn",
         targetTranslation = "Membawa kartu identitas bisa mengambil uang tunai di loket bank.",
-        sentenceWithBlank = "Membawa kartu identitas bisa mengambil uang tunai di loket bank. (arti 链接 = ________)",
+        sentenceWithBlank = "Arti dari 「链接」 adalah ________.",
         options = listOf("andaikan", "makna", "tautan", "syarat utama"),
         correctAnswer = "tautan",
         audioToSpeak = "带着身份证可以去银行柜台提取现金。"

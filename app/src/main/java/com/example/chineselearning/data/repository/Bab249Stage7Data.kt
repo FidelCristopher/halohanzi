@@ -148,7 +148,7 @@ val bab249Stage7Part1Exercises = listOf(
         targetHanzi = "客厅 天花板 上 吊 着 一盏 漂亮的 水晶灯",
         targetPinyin = "Kètīng tiānhuābǎn shàng diào zhe yìzhǎn piàoliangde shuǐjīngdēng",
         targetTranslation = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah.",
-        sentenceWithBlank = "Di langit-langit ruang tamu tergantung sebuah lampu kristal yang indah. (arti 吊 = ________)",
+        sentenceWithBlank = "Arti dari 「吊」 adalah ________.",
         options = listOf("diplomasi", "menggantung", "interaksi sosial", "dalam dan luar negeri"),
         correctAnswer = "menggantung",
         audioToSpeak = "客厅天花板上吊着一盏漂亮的水晶灯。"
@@ -318,7 +318,7 @@ val bab249Stage7Part2Exercises = listOf(
         targetHanzi = "出门 时 奶奶 往我 包里 塞了 好多 零食",
         targetPinyin = "Chūmén shí nǎinai wǎngwǒ bāolǐ sāile hǎoduō língshí",
         targetTranslation = "Saat hendak pergi, Nenek memasukkan banyak camilan ke tas saya.",
-        sentenceWithBlank = "Saat hendak pergi, Nenek memasukkan banyak camilan ke tas saya. (arti 吊 = ________)",
+        sentenceWithBlank = "Arti dari 「吊」 adalah ________.",
         options = listOf("dalam dan luar negeri", "diplomasi", "menggantung", "interaksi sosial"),
         correctAnswer = "menggantung",
         audioToSpeak = "出门时奶奶往我包里塞了好多零食。"

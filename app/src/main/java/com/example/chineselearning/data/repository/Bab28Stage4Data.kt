@@ -148,7 +148,7 @@ val bab28Stage4Part1Exercises = listOf(
         targetHanzi = "今天 天气 这么 好",
         targetPinyin = "Jīntiān tiānqì zhème hǎo",
         targetTranslation = "Cuaca hari ini secerah ini.",
-        sentenceWithBlank = "Cuaca hari ini secerah ini. (arti 这么 = ________)",
+        sentenceWithBlank = "Arti dari 「这么」 adalah ________.",
         options = listOf("paling", "sebegini", "dibandingkan dengan", "partikel derajat"),
         correctAnswer = "sebegini",
         audioToSpeak = "今天天气这么好。"
@@ -318,7 +318,7 @@ val bab28Stage4Part2Exercises = listOf(
         targetHanzi = "没想到 这碗 面条儿 这么 便宜又 大碗",
         targetPinyin = "Méixiǎngdào zhèwǎn miàntiáor zhème piányiyòu dàwǎn",
         targetTranslation = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar.",
-        sentenceWithBlank = "Tak disangka semangkuk mi ini semurah ini dan porsinya besar. (arti 这么 = ________)",
+        sentenceWithBlank = "Arti dari 「这么」 adalah ________.",
         options = listOf("paling", "dibandingkan dengan", "partikel derajat", "sebegini"),
         correctAnswer = "sebegini",
         audioToSpeak = "没想到这碗面条儿这么便宜又大碗。"

@@ -148,7 +148,7 @@ val bab34Stage3Part1Exercises = listOf(
         targetHanzi = "请尝 一口 这 道 菜",
         targetPinyin = "Qǐngcháng yìkǒu zhè dào cài",
         targetTranslation = "Silakan cicipi sesendok hidangan ini.",
-        sentenceWithBlank = "Silakan cicipi sesendok hidangan ini. (arti 尝 = ________)",
+        sentenceWithBlank = "Arti dari 「尝」 adalah ________.",
         options = listOf("kue tart", "kenyang", "haus", "mencicipi"),
         correctAnswer = "mencicipi",
         audioToSpeak = "请尝一口这道菜。"
@@ -318,7 +318,7 @@ val bab34Stage3Part2Exercises = listOf(
         targetHanzi = "我现在 用筷子 夹菜 已经 非常 熟练了",
         targetPinyin = "Wǒxiànzài yòngkuàizi jiācài yǐjīng fēicháng shúliànle",
         targetTranslation = "Saya sekarang sudah sangat terampil mengambil lauk memakai sumpit.",
-        sentenceWithBlank = "Saya sekarang sudah sangat terampil mengambil lauk memakai sumpit. (arti 菜单 = ________)",
+        sentenceWithBlank = "Arti dari 「菜单」 adalah ________.",
         options = listOf("kenyang", "kue tart", "haus", "buku menu"),
         correctAnswer = "buku menu",
         audioToSpeak = "我现在用筷子夹菜已经非常熟练了。"

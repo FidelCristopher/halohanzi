@@ -148,7 +148,7 @@ val bab261Stage6Part1Exercises = listOf(
         targetHanzi = "最近 市区 的 房价 趋于 平稳 没怎么 涨",
         targetPinyin = "Zuìjìn shìqū de fángjià qūyú píngwěn méizěnme zhǎng",
         targetTranslation = "Belakangan harga rumah di pusat kota cenderung stabil.",
-        sentenceWithBlank = "Belakangan harga rumah di pusat kota cenderung stabil. (arti 房价 = ________)",
+        sentenceWithBlank = "Arti dari 「房价」 adalah ________.",
         options = listOf("membayangkan", "harga properti", "alur pemikiran", "konsep"),
         correctAnswer = "harga properti",
         audioToSpeak = "最近市区的房价趋于平稳没怎么涨。"
@@ -318,7 +318,7 @@ val bab261Stage6Part2Exercises = listOf(
         targetHanzi = "信息 爆炸的 时代 我们 要 学会 辨别 真假",
         targetPinyin = "Xìnxī bàozhàde shídài wǒmen yào xuéhuì biànbié zhēnjiǎ",
         targetTranslation = "Di era ledakan informasi, kita harus pintar memilah benar dan salah.",
-        sentenceWithBlank = "Di era ledakan informasi, kita harus pintar memilah benar dan salah. (arti 滑雪 = ________)",
+        sentenceWithBlank = "Arti dari 「滑雪」 adalah ________.",
         options = listOf("alur pemikiran", "konsep", "membayangkan", "bermain ski"),
         correctAnswer = "bermain ski",
         audioToSpeak = "信息爆炸的时代我们要学会辨别真假。"

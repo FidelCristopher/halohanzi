@@ -148,7 +148,7 @@ val bab242Stage6Part1Exercises = listOf(
         targetHanzi = "明天 的 会议 由 副 经理 主持",
         targetPinyin = "Míngtiān de huìyì yóu fù jīnglǐ zhǔchí",
         targetTranslation = "Rapat besok akan dipimpin oleh wakil manajer.",
-        sentenceWithBlank = "Rapat besok akan dipimpin oleh wakil manajer. (arti 副 = ________)",
+        sentenceWithBlank = "Rapat besok akan dipimpin oleh ________ manajer.",
         options = listOf("bernegosiasi", "membicarakan", "wawancara", "wakil"),
         correctAnswer = "wakil",
         audioToSpeak = "明天的会议由副经理主持。"
@@ -318,7 +318,7 @@ val bab242Stage6Part2Exercises = listOf(
         targetHanzi = "暑假 儿子 报名 参加 了 科技 夏令营",
         targetPinyin = "Shǔjià érzi bàomíng cānjiā le kējì xiàlìngyíng",
         targetTranslation = "Liburan musim panas anak laki-laki mendaftar perkemahan sains.",
-        sentenceWithBlank = "Liburan musim panas anak laki-laki mendaftar perkemahan sains. (arti 混合 = ________)",
+        sentenceWithBlank = "Arti dari 「混合」 adalah ________.",
         options = listOf("mencampur", "bernegosiasi", "wawancara", "membicarakan"),
         correctAnswer = "mencampur",
         audioToSpeak = "暑假儿子报名参加了科技夏令营。"

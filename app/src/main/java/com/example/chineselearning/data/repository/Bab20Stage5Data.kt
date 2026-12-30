@@ -148,7 +148,7 @@ val bab20Stage5Part1Exercises = listOf(
         targetHanzi = "盒子 里面 是 什么",
         targetPinyin = "Hézi lǐmiàn shì shénme",
         targetTranslation = "Di dalam kotak ada apa?",
-        sentenceWithBlank = "Di dalam kotak ada apa? (arti 里面 = ________)",
+        sentenceWithBlank = "________ kotak ada apa?",
         options = listOf("kiri", "di dalam", "kanan", "sebelah kiri"),
         correctAnswer = "di dalam",
         audioToSpeak = "盒子里面是什么。"
@@ -318,7 +318,7 @@ val bab20Stage5Part2Exercises = listOf(
         targetHanzi = "屋子 里面 开着 空调 非常 凉快",
         targetPinyin = "Wūzi lǐmiàn kāizhe kōngtiáo fēicháng liángkuai",
         targetTranslation = "Di dalam ruangan AC menyala, sangat sejuk.",
-        sentenceWithBlank = "Di dalam ruangan AC menyala, sangat sejuk. (arti 里面 = ________)",
+        sentenceWithBlank = "________ ruangan AC menyala, sangat sejuk.",
         options = listOf("sebelah kiri", "kiri", "di dalam", "kanan"),
         correctAnswer = "di dalam",
         audioToSpeak = "屋子里面开着空调非常凉快。"

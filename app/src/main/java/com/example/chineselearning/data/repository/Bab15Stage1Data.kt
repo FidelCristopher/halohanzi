@@ -148,7 +148,7 @@ val bab15Stage1Part1Exercises = listOf(
         targetHanzi = "我 给 妈妈 打 电话",
         targetPinyin = "Wǒ gěi māma dǎ diànhuà",
         targetTranslation = "Saya menelepon ibu.",
-        sentenceWithBlank = "Saya menelepon ibu. (arti 电话 = ________)",
+        sentenceWithBlank = "Arti dari 「电话」 adalah ________.",
         options = listOf("halo (saat menelepon)", "ponsel", "berbicara", "telepon"),
         correctAnswer = "telepon",
         audioToSpeak = "我给妈妈打电话。"
@@ -318,7 +318,7 @@ val bab15Stage1Part2Exercises = listOf(
         targetHanzi = "到家 后请 给我 打 个 电话",
         targetPinyin = "Dàojiā hòuqǐng gěiwǒ dǎ gè diànhuà",
         targetTranslation = "Setelah sampai rumah tolong telepon saya ya.",
-        sentenceWithBlank = "Setelah sampai rumah tolong telepon saya ya. (arti 电话 = ________)",
+        sentenceWithBlank = "Setelah sampai rumah tolong ________ saya ya.",
         options = listOf("berbicara", "telepon", "ponsel", "halo (saat menelepon)"),
         correctAnswer = "telepon",
         audioToSpeak = "到家后请给我打个电话。"

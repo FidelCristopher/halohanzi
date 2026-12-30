@@ -148,7 +148,7 @@ val bab233Stage7Part1Exercises = listOf(
         targetHanzi = "桌子上 摆 了 五 样 家常菜",
         targetPinyin = "Zhuōzishàng bǎi le wǔ yàng jiāchángcài",
         targetTranslation = "Di atas meja tersaji lima macam masakan rumahan.",
-        sentenceWithBlank = "Di atas meja tersaji lima macam masakan rumahan. (arti 样 = ________)",
+        sentenceWithBlank = "Di atas meja tersaji lima ________ masakan rumahan.",
         options = listOf("macam", "mengukur", "akurat dan tepat", "menguji"),
         correctAnswer = "macam",
         audioToSpeak = "桌子上摆了五样家常菜。"
@@ -318,7 +318,7 @@ val bab233Stage7Part2Exercises = listOf(
         targetHanzi = "这 家 乐器 店 可以 试 弹 吉他",
         targetPinyin = "Zhè jiā yuèqì diàn kěyǐ shì tán jítā",
         targetTranslation = "Toko alat musik ini memperbolehkan mencoba bermain gitar.",
-        sentenceWithBlank = "Toko alat musik ini memperbolehkan mencoba bermain gitar. (arti 样 = ________)",
+        sentenceWithBlank = "Arti dari 「样」 adalah ________.",
         options = listOf("akurat dan tepat", "macam", "mengukur", "menguji"),
         correctAnswer = "macam",
         audioToSpeak = "这家乐器店可以试弹吉他。"

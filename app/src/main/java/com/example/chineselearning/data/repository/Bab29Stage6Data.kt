@@ -148,7 +148,7 @@ val bab29Stage6Part1Exercises = listOf(
         targetHanzi = "这个 词 是 什么 意思",
         targetPinyin = "Zhège cí shì shénme yìsi",
         targetTranslation = "Kata ini artinya apa?",
-        sentenceWithBlank = "Kata ini artinya apa? (arti 意思 = ________)",
+        sentenceWithBlank = "Kata ini ________nya apa?",
         options = listOf("karena", "arti", "mengapa", "maka"),
         correctAnswer = "arti",
         audioToSpeak = "这个词是什么意思。"
@@ -318,7 +318,7 @@ val bab29Stage6Part2Exercises = listOf(
         targetHanzi = "请问 这句 中文 谚语是 什么 意思",
         targetPinyin = "Qǐngwèn zhèjù Zhōngwén yànyǔshì shénme yìsi",
         targetTranslation = "Permisi, pepatah Mandarin ini apa artinya?",
-        sentenceWithBlank = "Permisi, pepatah Mandarin ini apa artinya? (arti 意思 = ________)",
+        sentenceWithBlank = "Permisi, pepatah Mandarin ini apa ________nya?",
         options = listOf("karena", "maka", "mengapa", "arti"),
         correctAnswer = "arti",
         audioToSpeak = "请问这句中文谚语是什么意思。"

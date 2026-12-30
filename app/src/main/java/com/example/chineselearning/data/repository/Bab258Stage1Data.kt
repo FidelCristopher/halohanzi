@@ -148,7 +148,7 @@ val bab258Stage1Part1Exercises = listOf(
         targetHanzi = "妹妹 从小 就 展现 出 极高的 绘画 天赋",
         targetPinyin = "Mèimei cóngxiǎo jiù zhǎnxiàn chū jígāode huìhuà tiānfù",
         targetTranslation = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi.",
-        sentenceWithBlank = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi. (arti 绘画 = ________)",
+        sentenceWithBlank = "Arti dari 「绘画」 adalah ________.",
         options = listOf("kreativitas", "komik", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "seni lukis",
         audioToSpeak = "妹妹从小就展现出极高的绘画天赋。"
@@ -318,7 +318,7 @@ val bab258Stage1Part2Exercises = listOf(
         targetHanzi = "周末 博物馆 举办 了 传统 书画 艺术展",
         targetPinyin = "Zhōumò bówùguǎn jǔbàn le chuántǒng shūhuà yìshùzhǎn",
         targetTranslation = "Akhir pekan museum mengadakan pameran seni kaligrafi dan lukisan tradisional.",
-        sentenceWithBlank = "Akhir pekan museum mengadakan pameran seni kaligrafi dan lukisan tradisional. (arti 漫画 = ________)",
+        sentenceWithBlank = "Arti dari 「漫画」 adalah ________.",
         options = listOf("komik", "kaligrafi dan lukisan", "kreativitas", "seni lukis"),
         correctAnswer = "komik",
         audioToSpeak = "周末博物馆举办了传统书画艺术展。"

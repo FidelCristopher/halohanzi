@@ -148,7 +148,7 @@ val bab257Stage7Part1Exercises = listOf(
         targetHanzi = "秋天 到了 银杏 树叶 全部 变 黄 了",
         targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
         targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
-        sentenceWithBlank = "Musim gugur tiba, daun ginkgo semuanya berubah kuning. (arti 黄 = ________)",
+        sentenceWithBlank = "Musim gugur tiba, daun ginkgo semuanya berubah ________.",
         options = listOf("kuning", "prosa", "puisi", "puisi klasik"),
         correctAnswer = "kuning",
         audioToSpeak = "秋天到了银杏树叶全部变黄了。"
@@ -318,7 +318,7 @@ val bab257Stage7Part2Exercises = listOf(
         targetHanzi = "小朋友 很勇敢 打 预防 针 一点 也 没哭",
         targetPinyin = "Xiǎopéngyou hěnyǒnggǎn dǎ yùfáng zhēn yìdiǎn yě méikū",
         targetTranslation = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali.",
-        sentenceWithBlank = "Anak kecil itu sangat berani, disuntik vaksin tidak menangis sama sekali. (arti 黄 = ________)",
+        sentenceWithBlank = "Arti dari 「黄」 adalah ________.",
         options = listOf("puisi", "puisi klasik", "kuning", "prosa"),
         correctAnswer = "kuning",
         audioToSpeak = "小朋友很勇敢打预防针一点也没哭。"

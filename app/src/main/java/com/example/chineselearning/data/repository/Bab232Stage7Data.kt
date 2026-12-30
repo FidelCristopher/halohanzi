@@ -148,7 +148,7 @@ val bab232Stage7Part1Exercises = listOf(
         targetHanzi = "这碗 面 的 料 给得 非常 足",
         targetPinyin = "Zhèwǎn miàn de liào gěide fēicháng zú",
         targetTranslation = "Isian bahan semangkuk mi ini diberikan sangat melimpah.",
-        sentenceWithBlank = "Isian bahan semangkuk mi ini diberikan sangat melimpah. (arti 料 = ________)",
+        sentenceWithBlank = "Isian ________ semangkuk mi ini diberikan sangat melimpah.",
         options = listOf("bahan", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "bahan",
         audioToSpeak = "这碗面的料给得非常足。"
@@ -318,7 +318,7 @@ val bab232Stage7Part2Exercises = listOf(
         targetHanzi = "厨师 提前 准备 好 了 各种 调料",
         targetPinyin = "Chúshī tíqián zhǔnbèi hǎo le gèzhǒng tiáoliào",
         targetTranslation = "Koki menyiapkan berbagai bahan bumbu lebih awal.",
-        sentenceWithBlank = "Koki menyiapkan berbagai bahan bumbu lebih awal. (arti 料 = ________)",
+        sentenceWithBlank = "Koki menyiapkan berbagai ________ bumbu lebih awal.",
         options = listOf("bahan", "bahan mentah", "bahan dan tekstur", "bahan baku"),
         correctAnswer = "bahan",
         audioToSpeak = "厨师提前准备好了各种调料。"

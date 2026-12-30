@@ -148,7 +148,7 @@ val bab34Stage1Part1Exercises = listOf(
         targetHanzi = "这 块 蛋糕 真 香",
         targetPinyin = "Zhè kuài dàngāo zhēn xiāng",
         targetTranslation = "Potongan kue ini harum sekali.",
-        sentenceWithBlank = "Potongan kue ini harum sekali. (arti 蛋糕 = ________)",
+        sentenceWithBlank = "Arti dari 「蛋糕」 adalah ________.",
         options = listOf("kue tart", "kenyang", "lapar", "haus"),
         correctAnswer = "kue tart",
         audioToSpeak = "这块蛋糕真香。"
@@ -318,7 +318,7 @@ val bab34Stage1Part2Exercises = listOf(
         targetHanzi = "走了 半天路 有点儿 渴想 喝口 水",
         targetPinyin = "Zǒule bàntiānlù yǒudiǎnr kěxiǎng hēkǒu shuǐ",
         targetTranslation = "Sudah lama berjalan agak haus, ingin minum seteguk air.",
-        sentenceWithBlank = "Sudah lama berjalan agak haus, ingin minum seteguk air. (arti 饱 = ________)",
+        sentenceWithBlank = "Arti dari 「饱」 adalah ________.",
         options = listOf("haus", "kue tart", "lapar", "kenyang"),
         correctAnswer = "kenyang",
         audioToSpeak = "走了半天路有点儿渴想喝口水。"

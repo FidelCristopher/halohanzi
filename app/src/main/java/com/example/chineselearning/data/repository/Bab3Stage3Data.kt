@@ -148,7 +148,7 @@ val bab3Stage3Part1Exercises = listOf(
         targetHanzi = "我 买 五 个",
         targetPinyin = "Wǒ mǎi wǔ gè",
         targetTranslation = "Saya beli lima buah.",
-        sentenceWithBlank = "Saya beli lima buah. (arti 五 = ________)",
+        sentenceWithBlank = "Saya beli ________ buah.",
         options = listOf("satu", "lima", "dua", "tiga"),
         correctAnswer = "lima",
         audioToSpeak = "我买五个。"
@@ -318,7 +318,7 @@ val bab3Stage3Part2Exercises = listOf(
         targetHanzi = "请帮 我 拿 五 个 苹果",
         targetPinyin = "Qǐngbāng wǒ ná wǔ gè píngguǒ",
         targetTranslation = "Tolong ambilkan saya lima buah apel.",
-        sentenceWithBlank = "Tolong ambilkan saya lima buah apel. (arti 五 = ________)",
+        sentenceWithBlank = "Tolong ambilkan saya ________ buah apel.",
         options = listOf("dua", "tiga", "satu", "lima"),
         correctAnswer = "lima",
         audioToSpeak = "请帮我拿五个苹果。"

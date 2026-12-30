@@ -148,7 +148,7 @@ val bab260Stage1Part1Exercises = listOf(
         targetHanzi = "外出 旅游 时 我们 要 做到 文明 游览",
         targetPinyin = "Wàichū lǚyóu shí wǒmen yào zuòdào wénmíng yóulǎn",
         targetTranslation = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab.",
-        sentenceWithBlank = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab. (arti 文明 = ________)",
+        sentenceWithBlank = "Arti dari 「文明」 adalah ________.",
         options = listOf("situs bersejarah", "benda cagar budaya", "peradaban", "dinasti"),
         correctAnswer = "peradaban",
         audioToSpeak = "外出旅游时我们要做到文明游览。"
@@ -318,7 +318,7 @@ val bab260Stage1Part2Exercises = listOf(
         targetHanzi = "西安 拥有 兵马俑 等 众多 著名的 名胜 古迹",
         targetPinyin = "Xī'ān yōngyǒu Bīngmǎyǒng děng zhòngduō zhùmíngde míngshèng gǔjì",
         targetTranslation = "Xi'an memiliki banyak situs bersejarah terkenal seperti Prajurit Terakota.",
-        sentenceWithBlank = "Xi'an memiliki banyak situs bersejarah terkenal seperti Prajurit Terakota. (arti 文物 = ________)",
+        sentenceWithBlank = "Arti dari 「文物」 adalah ________.",
         options = listOf("benda cagar budaya", "situs bersejarah", "dinasti", "peradaban"),
         correctAnswer = "benda cagar budaya",
         audioToSpeak = "西安拥有兵马俑等众多著名的名胜古迹。"

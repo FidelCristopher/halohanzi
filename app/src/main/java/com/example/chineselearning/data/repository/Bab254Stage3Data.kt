@@ -148,7 +148,7 @@ val bab254Stage3Part1Exercises = listOf(
         targetHanzi = "每个 人对 幸福 的 定义 都 不太 一样",
         targetPinyin = "Měigè rénduì xìngfú de dìngyì dōu bútài yíyàng",
         targetTranslation = "Definisi kebahagiaan bagi setiap orang berbeda-beda.",
-        sentenceWithBlank = "Definisi kebahagiaan bagi setiap orang berbeda-beda. (arti 定义 = ________)",
+        sentenceWithBlank = "________ kebahagiaan bagi setiap orang berbeda-beda.",
         options = listOf("salah paham", "definisi", "krisis", "sukses sempurna"),
         correctAnswer = "definisi",
         audioToSpeak = "每个人对幸福的定义都不太一样。"
@@ -318,7 +318,7 @@ val bab254Stage3Part2Exercises = listOf(
         targetHanzi = "这张 优惠券 只 在 特定 门店 才能 使用",
         targetPinyin = "Zhèzhāng yōuhuìquàn zhǐ zài tèdìng méndiàn cáinéng shǐyòng",
         targetTranslation = "Kupon diskon ini hanya bisa digunakan di gerai tertentu.",
-        sentenceWithBlank = "Kupon diskon ini hanya bisa digunakan di gerai tertentu. (arti 认定 = ________)",
+        sentenceWithBlank = "Arti dari 「认定」 adalah ________.",
         options = listOf("krisis", "sukses sempurna", "meyakini", "salah paham"),
         correctAnswer = "meyakini",
         audioToSpeak = "这张优惠券只在特定门店才能使用。"

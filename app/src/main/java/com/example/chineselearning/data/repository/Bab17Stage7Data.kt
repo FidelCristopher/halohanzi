@@ -148,7 +148,7 @@ val bab17Stage7Part1Exercises = listOf(
         targetHanzi = "我 是 一 名 学生",
         targetPinyin = "Wǒ shì yì míng xuéshēng",
         targetTranslation = "Saya adalah seorang pelajar.",
-        sentenceWithBlank = "Saya adalah seorang pelajar. (arti 名 = ________)",
+        sentenceWithBlank = "Arti dari 「名」 adalah ________.",
         options = listOf("nenek", "suami", "kakek", "nama"),
         correctAnswer = "nama",
         audioToSpeak = "我是一名学生。"
@@ -318,7 +318,7 @@ val bab17Stage7Part2Exercises = listOf(
         targetHanzi = "我们 班有 二十名 热爱 中文的 学生",
         targetPinyin = "Wǒmen bānyǒu èrshímíng rèài Zhōngwénde xuéshēng",
         targetTranslation = "Kelas kami punya dua puluh siswa pecinta Mandarin.",
-        sentenceWithBlank = "Kelas kami punya dua puluh siswa pecinta Mandarin. (arti 名 = ________)",
+        sentenceWithBlank = "Arti dari 「名」 adalah ________.",
         options = listOf("kakek", "nama", "suami", "nenek"),
         correctAnswer = "nama",
         audioToSpeak = "我们班有二十名热爱中文的学生。"

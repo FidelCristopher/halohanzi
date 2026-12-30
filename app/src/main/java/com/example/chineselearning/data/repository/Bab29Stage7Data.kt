@@ -148,7 +148,7 @@ val bab29Stage7Part1Exercises = listOf(
         targetHanzi = "别 客气 像 在 自己家",
         targetPinyin = "Bié kèqi xiàng zài zìjǐjiā",
         targetTranslation = "Jangan sungkan, anggap seperti rumah sendiri.",
-        sentenceWithBlank = "Jangan sungkan, anggap seperti rumah sendiri. (arti 别 = ________)",
+        sentenceWithBlank = "________ sungkan, anggap seperti rumah sendiri.",
         options = listOf("mengapa", "maka", "karena", "jangan"),
         correctAnswer = "jangan",
         audioToSpeak = "别客气像在自己家。"
@@ -318,7 +318,7 @@ val bab29Stage7Part2Exercises = listOf(
         targetHanzi = "周末 我跟 朋友 一起 去逛 书店了",
         targetPinyin = "Zhōumò wǒgēn péngyou yìqǐ qùguàng shūdiànle",
         targetTranslation = "Akhir pekan saya pergi jalan-jalan ke toko buku bersama teman.",
-        sentenceWithBlank = "Akhir pekan saya pergi jalan-jalan ke toko buku bersama teman. (arti 啊 = ________)",
+        sentenceWithBlank = "Arti dari 「啊」 adalah ________.",
         options = listOf("partikel seruan", "karena", "mengapa", "maka"),
         correctAnswer = "partikel seruan",
         audioToSpeak = "周末我跟朋友一起去逛书店了。"

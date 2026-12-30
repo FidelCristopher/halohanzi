@@ -148,7 +148,7 @@ val bab262Stage6Part1Exercises = listOf(
         targetHanzi = "弟弟 现在 在 外地 上 大学 念书",
         targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
         targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
-        sentenceWithBlank = "Adik laki-laki sekarang sedang kuliah di luar kota. (arti 念书 = ________)",
+        sentenceWithBlank = "Arti dari 「念书」 adalah ________.",
         options = listOf("bersekolah", "bahasa ibu", "profil singkat", "tertulis"),
         correctAnswer = "bersekolah",
         audioToSpeak = "弟弟现在在外地上大学念书。"
@@ -318,7 +318,7 @@ val bab262Stage6Part2Exercises = listOf(
         targetHanzi = "冬天 空气 干燥 要 注意 做好 面部 保湿",
         targetPinyin = "Dōngtiān kōngqì gānzào yào zhùyì zuòhǎo miànbù bǎoshī",
         targetTranslation = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah.",
-        sentenceWithBlank = "Udara musim dingin kering, ingat jaga kelembapan kulit wajah. (arti 艰难 = ________)",
+        sentenceWithBlank = "Arti dari 「艰难」 adalah ________.",
         options = listOf("bahasa ibu", "tertulis", "profil singkat", "berat dan sulit"),
         correctAnswer = "berat dan sulit",
         audioToSpeak = "冬天空气干燥要注意做好面部保湿。"

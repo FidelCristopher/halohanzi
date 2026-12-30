@@ -148,7 +148,7 @@ val bab274Stage1Part1Exercises = listOf(
         targetHanzi = "团队 配合 对 比赛 获胜 至关重要",
         targetPinyin = "Tuánduì pèihé duì bǐsài huòshèng zhìguānzhòngyào",
         targetTranslation = "Kekompakan tim sangat krusial bagi kemenangan pertandingan.",
-        sentenceWithBlank = "Kekompakan tim sangat krusial bagi kemenangan pertandingan. (arti 至关重要 = ________)",
+        sentenceWithBlank = "Kekompakan tim ________ bagi kemenangan pertandingan.",
         options = listOf("segala aspek", "sangat krusial", "sangat terkejut", "sebagaimana diketahui umum"),
         correctAnswer = "sangat krusial",
         audioToSpeak = "团队配合对比赛获胜至关重要。"
@@ -318,7 +318,7 @@ val bab274Stage1Part2Exercises = listOf(
         targetHanzi = "智能手机 已经 深入 我们 生活 的 方方面面",
         targetPinyin = "Zhìnéngshǒujī yǐjīng shēnrù wǒmen shēnghuó de fāngfāngmiànmiàn",
         targetTranslation = "Ponsel pintar sudah merasuk ke segala aspek kehidupan kita.",
-        sentenceWithBlank = "Ponsel pintar sudah merasuk ke segala aspek kehidupan kita. (arti 众所周知 = ________)",
+        sentenceWithBlank = "Arti dari 「众所周知」 adalah ________.",
         options = listOf("sangat krusial", "segala aspek", "sebagaimana diketahui umum", "sangat terkejut"),
         correctAnswer = "sebagaimana diketahui umum",
         audioToSpeak = "智能手机已经深入我们生活的方方面面。"

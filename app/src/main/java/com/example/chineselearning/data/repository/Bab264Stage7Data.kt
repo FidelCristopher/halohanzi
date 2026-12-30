@@ -148,7 +148,7 @@ val bab264Stage7Part1Exercises = listOf(
         targetHanzi = "外出 吃饭 前用 酒精 湿巾 擦擦 手更 卫生",
         targetPinyin = "Wàichū chīfàn qiányòng jiǔjīng shījīn cāca shǒugèng wèishēng",
         targetTranslation = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis.",
-        sentenceWithBlank = "Sebelum makan di luar, lap tangan dengan tisu alkohol agar lebih higienis. (arti 酒精 = ________)",
+        sentenceWithBlank = "Sebelum makan di luar, lap tangan dengan tisu ________ agar lebih higienis.",
         options = listOf("ajaib", "keyakinan teguh", "alkohol", "jiwa"),
         correctAnswer = "alkohol",
         audioToSpeak = "外出吃饭前用酒精湿巾擦擦手更卫生。"
@@ -318,7 +318,7 @@ val bab264Stage7Part2Exercises = listOf(
         targetHanzi = "客厅 这张 棕色 皮沙发 坐着 非常 柔软 舒适",
         targetPinyin = "Kètīng zhèzhāng zōngsè píshāfā zuòzhe fēicháng róuruǎn shūshì",
         targetTranslation = "Sofa kulit warna cokelat di ruang tamu ini sangat empuk dan nyaman.",
-        sentenceWithBlank = "Sofa kulit warna cokelat di ruang tamu ini sangat empuk dan nyaman. (arti 酒精 = ________)",
+        sentenceWithBlank = "Arti dari 「酒精」 adalah ________.",
         options = listOf("keyakinan teguh", "alkohol", "jiwa", "ajaib"),
         correctAnswer = "alkohol",
         audioToSpeak = "客厅这张棕色皮沙发坐着非常柔软舒适。"

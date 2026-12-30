@@ -148,7 +148,7 @@ val bab51Stage4Part1Exercises = listOf(
         targetHanzi = "我相信 你 一定 能 成功",
         targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
         targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
-        sentenceWithBlank = "Saya percaya kamu pasti bisa berhasil. (arti 相信 = ________)",
+        sentenceWithBlank = "Saya ________ kamu pasti bisa berhasil.",
         options = listOf("sedih", "marah", "gembira", "percaya"),
         correctAnswer = "percaya",
         audioToSpeak = "我相信你一定能成功。"
@@ -318,7 +318,7 @@ val bab51Stage4Part2Exercises = listOf(
         targetHanzi = "我认为 每天坚持 阅读半 小时是最 值得的 自我投资",
         targetPinyin = "Wǒrènwéi měitiānjiānchí yuèdúbàn xiǎoshíshìzuì zhídede zìwǒtóuzī",
         targetTranslation = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik.",
-        sentenceWithBlank = "Saya berpendapat membaca rutin setengah jam tiap hari adalah investasi diri terbaik. (arti 奇怪 = ________)",
+        sentenceWithBlank = "Arti dari 「奇怪」 adalah ________.",
         options = listOf("gembira", "aneh", "marah", "sedih"),
         correctAnswer = "aneh",
         audioToSpeak = "我认为每天坚持阅读半小时是最值得的自我投资。"

@@ -148,7 +148,7 @@ val bab16Stage8Part1Exercises = listOf(
         targetHanzi = "我 也 想 去 看",
         targetPinyin = "Wǒ yě xiǎng qù kàn",
         targetTranslation = "Saya juga ingin pergi melihat.",
-        sentenceWithBlank = "Saya juga ingin pergi melihat. (arti 也 = ________)",
+        sentenceWithBlank = "Saya ________ ingin pergi melihat.",
         options = listOf("juga", "berobat", "sakit", "rumah sakit"),
         correctAnswer = "juga",
         audioToSpeak = "我也想去看。"
@@ -318,7 +318,7 @@ val bab16Stage8Part2Exercises = listOf(
         targetHanzi = "你怎么 了 脸色 看起来 有点儿 累",
         targetPinyin = "Nǐzěnme le liǎnsè kànqǐlái yǒudiǎnr lèi",
         targetTranslation = "Kamu kenapa, wajahmu kelihatan agak lelah?",
-        sentenceWithBlank = "Kamu kenapa, wajahmu kelihatan agak lelah? (arti 怎么 = ________)",
+        sentenceWithBlank = "Arti dari 「怎么」 adalah ________.",
         options = listOf("sakit", "bagaimana", "rumah sakit", "berobat"),
         correctAnswer = "bagaimana",
         audioToSpeak = "你怎么了脸色看起来有点儿累。"

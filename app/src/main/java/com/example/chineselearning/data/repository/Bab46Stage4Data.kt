@@ -148,7 +148,7 @@ val bab46Stage4Part1Exercises = listOf(
         targetHanzi = "周末 我们 约好 去爬 山",
         targetPinyin = "Zhōumò wǒmen yuēhǎo qùpá shān",
         targetTranslation = "Akhir pekan kami janjian pergi mendaki gunung.",
-        sentenceWithBlank = "Akhir pekan kami janjian pergi mendaki gunung. (arti 跳 = ________)",
+        sentenceWithBlank = "Arti dari 「跳」 adalah ________.",
         options = listOf("atlet", "pekan olahraga", "melompat", "pertandingan"),
         correctAnswer = "melompat",
         audioToSpeak = "周末我们约好去爬山。"
@@ -318,7 +318,7 @@ val bab46Stage4Part2Exercises = listOf(
         targetHanzi = "每天早上跳 十分钟 绳对提升 心肺功能 特别有 帮助",
         targetPinyin = "Měitiānzǎoshangtiào shífēnzhōng shéngduìtíshēng xīnfèigōngnéng tèbiéyǒu bāngzhù",
         targetTranslation = "Lompat tali sepuluh menit tiap pagi sangat membantu meningkatkan stamina jantung.",
-        sentenceWithBlank = "Lompat tali sepuluh menit tiap pagi sangat membantu meningkatkan stamina jantung. (arti 爬 = ________)",
+        sentenceWithBlank = "Arti dari 「爬」 adalah ________.",
         options = listOf("mendaki", "pekan olahraga", "pertandingan", "atlet"),
         correctAnswer = "mendaki",
         audioToSpeak = "每天早上跳十分钟绳对提升心肺功能特别有帮助。"

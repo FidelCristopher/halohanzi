@@ -148,7 +148,7 @@ val bab232Stage5Part1Exercises = listOf(
         targetHanzi = "白雪 覆盖 了 整个 小 村庄",
         targetPinyin = "Báixuě fùgài le zhěnggè xiǎo cūnzhuāng",
         targetTranslation = "Salju putih menutupi seluruh desa kecil itu.",
-        sentenceWithBlank = "Salju putih menutupi seluruh desa kecil itu. (arti 覆盖 = ________)",
+        sentenceWithBlank = "Salju putih ________ seluruh desa kecil itu.",
         options = listOf("menutupi", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "menutupi",
         audioToSpeak = "白雪覆盖了整个小村庄。"
@@ -318,7 +318,7 @@ val bab232Stage5Part2Exercises = listOf(
         targetHanzi = "请 保存 好 这 份 原始 数据",
         targetPinyin = "Qǐng bǎocún hǎo zhè fèn yuánshǐ shùjù",
         targetTranslation = "Mohon simpan data asli ini dengan baik.",
-        sentenceWithBlank = "Mohon simpan data asli ini dengan baik. (arti 加倍 = ________)",
+        sentenceWithBlank = "Arti dari 「加倍」 adalah ________.",
         options = listOf("berlipat ganda", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "berlipat ganda",
         audioToSpeak = "请保存好这份原始数据。"

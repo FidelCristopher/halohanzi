@@ -148,7 +148,7 @@ val bab240Stage3Part1Exercises = listOf(
         targetHanzi = "明天 我 去 和 合作方 对接 活动 细节",
         targetPinyin = "Míngtiān wǒ qù hé hézuòfāng duìjiē huódòng xìjié",
         targetTranslation = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara.",
-        sentenceWithBlank = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara. (arti 对接 = ________)",
+        sentenceWithBlank = "Arti dari 「对接」 adalah ________.",
         options = listOf("produk olahan", "mempromosikan", "laris manis", "menghubungkan"),
         correctAnswer = "menghubungkan",
         audioToSpeak = "明天我去和合作方对接活动细节。"
@@ -318,7 +318,7 @@ val bab240Stage3Part2Exercises = listOf(
         targetHanzi = "刚才 突然 停电 导致 会议 暂时 中断",
         targetPinyin = "Gāngcái tūrán tíngdiàn dǎozhì huìyì zànshí zhōngduàn",
         targetTranslation = "Barusan listrik padam mendadak sehingga rapat terhenti sementara.",
-        sentenceWithBlank = "Barusan listrik padam mendadak sehingga rapat terhenti sementara. (arti 漏洞 = ________)",
+        sentenceWithBlank = "Arti dari 「漏洞」 adalah ________.",
         options = listOf("produk olahan", "laris manis", "mempromosikan", "celah"),
         correctAnswer = "celah",
         audioToSpeak = "刚才突然停电导致会议暂时中断。"

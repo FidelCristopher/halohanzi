@@ -148,7 +148,7 @@ val bab242Stage7Part1Exercises = listOf(
         targetHanzi = "换季 时 注意 保暖 防止 患 感冒",
         targetPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
         targetTranslation = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
-        sentenceWithBlank = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu. (arti 患 = ________)",
+        sentenceWithBlank = "Arti dari 「患」 adalah ________.",
         options = listOf("menderita (penyakit)", "bernegosiasi", "membicarakan", "wawancara"),
         correctAnswer = "menderita (penyakit)",
         audioToSpeak = "换季时注意保暖防止患感冒。"
@@ -318,7 +318,7 @@ val bab242Stage7Part2Exercises = listOf(
         targetHanzi = "你 知道 自己 是 什么 血型 吗",
         targetPinyin = "Nǐ zhīdào zìjǐ shì shénme xuèxíng ma",
         targetTranslation = "Apakah kamu tahu apa golongan darahmu?",
-        sentenceWithBlank = "Apakah kamu tahu apa golongan darahmu? (arti 患 = ________)",
+        sentenceWithBlank = "Arti dari 「患」 adalah ________.",
         options = listOf("menderita (penyakit)", "bernegosiasi", "membicarakan", "wawancara"),
         correctAnswer = "menderita (penyakit)",
         audioToSpeak = "你知道自己是什么血型吗。"

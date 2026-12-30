@@ -148,7 +148,7 @@ val bab10Stage2Part1Exercises = listOf(
         targetHanzi = "我们 打 出租车 去",
         targetPinyin = "Wǒmen dǎ chūzūchē qù",
         targetTranslation = "Kita naik taksi ke sana.",
-        sentenceWithBlank = "Kita naik taksi ke sana. (arti 出租车 = ________)",
+        sentenceWithBlank = "Kita naik ________ ke sana.",
         options = listOf("menyetir", "naik", "kendaraan", "taksi"),
         correctAnswer = "taksi",
         audioToSpeak = "我们打出租车去。"
@@ -318,7 +318,7 @@ val bab10Stage2Part2Exercises = listOf(
         targetHanzi = "外面 下大雨 了咱们 坐 出租车 吧",
         targetPinyin = "Wàimiàn xiàdàyǔ lezánmen zuò chūzūchē ba",
         targetTranslation = "Di luar hujan deras, kita naik taksi saja ya.",
-        sentenceWithBlank = "Di luar hujan deras, kita naik taksi saja ya. (arti 出租车 = ________)",
+        sentenceWithBlank = "Di luar hujan deras, kita naik ________ saja ya.",
         options = listOf("kendaraan", "naik", "menyetir", "taksi"),
         correctAnswer = "taksi",
         audioToSpeak = "外面下大雨了咱们坐出租车吧。"

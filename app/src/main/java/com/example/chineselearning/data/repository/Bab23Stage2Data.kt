@@ -148,7 +148,7 @@ val bab23Stage2Part1Exercises = listOf(
         targetHanzi = "姐姐 明年 出国 留学",
         targetPinyin = "Jiějie míngtiān chūguó liúxué",
         targetTranslation = "Kakak tahun depan kuliah ke luar negeri.",
-        sentenceWithBlank = "Kakak tahun depan kuliah ke luar negeri. (arti 出国 = ________)",
+        sentenceWithBlank = "Arti dari 「出国」 adalah ________.",
         options = listOf("berwisata", "luar negeri", "bandara", "pergi ke luar negeri"),
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "姐姐明年出国留学。"
@@ -318,7 +318,7 @@ val bab23Stage2Part2Exercises = listOf(
         targetHanzi = "出国前 记得 检查 护照 和 签证",
         targetPinyin = "Chūguóqián jìde jiǎnchá hùzhào hé qiānzhèng",
         targetTranslation = "Sebelum ke luar negeri ingat periksa paspor dan visa.",
-        sentenceWithBlank = "Sebelum ke luar negeri ingat periksa paspor dan visa. (arti 出国 = ________)",
+        sentenceWithBlank = "Arti dari 「出国」 adalah ________.",
         options = listOf("bandara", "pergi ke luar negeri", "luar negeri", "berwisata"),
         correctAnswer = "pergi ke luar negeri",
         audioToSpeak = "出国前记得检查护照和签证。"

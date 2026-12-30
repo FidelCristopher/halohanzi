@@ -148,7 +148,7 @@ val bab247Stage6Part1Exercises = listOf(
         targetHanzi = "公司 总裁在 年会 上 发表 了 热情 演讲",
         targetPinyin = "Gōngsī zǒngcáizài niánhuì shàng fābiǎo le rèqíng yǎnjiǎng",
         targetTranslation = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan.",
-        sentenceWithBlank = "Presiden direktur perusahaan menyampaikan pidato hangat di acara tahunan. (arti 总裁 = ________)",
+        sentenceWithBlank = "________ perusahaan menyampaikan pidato hangat di acara tahunan.",
         options = listOf("presiden direktur", "arsip", "mengecek", "kasus"),
         correctAnswer = "presiden direktur",
         audioToSpeak = "公司总裁在年会上发表了热情演讲。"
@@ -318,7 +318,7 @@ val bab247Stage6Part2Exercises = listOf(
         targetHanzi = "这枚 银 胸针 是我 在 云南 旅游 买的",
         targetPinyin = "Zhèméi yín xiōngzhēn shìwǒ zài Yúnnán lǚyóu mǎide",
         targetTranslation = "Bros perak ini saya beli saat berwisata ke Yunnan.",
-        sentenceWithBlank = "Bros perak ini saya beli saat berwisata ke Yunnan. (arti 图案 = ________)",
+        sentenceWithBlank = "Arti dari 「图案」 adalah ________.",
         options = listOf("motif", "arsip", "kasus", "mengecek"),
         correctAnswer = "motif",
         audioToSpeak = "这枚银胸针是我在云南旅游买的。"

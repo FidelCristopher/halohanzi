@@ -148,7 +148,7 @@ val bab6Stage2Part1Exercises = listOf(
         targetHanzi = "哥哥 在 北京 工作",
         targetPinyin = "Gēge zài Běijīng gōngzuò",
         targetTranslation = "Kakak laki-laki bekerja di Beijing.",
-        sentenceWithBlank = "Kakak laki-laki bekerja di Beijing. (arti 哥哥 = ________)",
+        sentenceWithBlank = "________ bekerja di Beijing.",
         options = listOf("kakak perempuan", "ibu", "ayah", "kakak laki-laki"),
         correctAnswer = "kakak laki-laki",
         audioToSpeak = "哥哥在北京工作。"
@@ -318,7 +318,7 @@ val bab6Stage2Part2Exercises = listOf(
         targetHanzi = "我 哥哥 比我 大 三 岁",
         targetPinyin = "Wǒ gēge bǐwǒ dà sān suì",
         targetTranslation = "Kakak laki-laki saya lebih tua tiga tahun dari saya.",
-        sentenceWithBlank = "Kakak laki-laki saya lebih tua tiga tahun dari saya. (arti 哥哥 = ________)",
+        sentenceWithBlank = "________ saya lebih tua tiga tahun dari saya.",
         options = listOf("kakak laki-laki", "ibu", "ayah", "kakak perempuan"),
         correctAnswer = "kakak laki-laki",
         audioToSpeak = "我哥哥比我大三岁。"

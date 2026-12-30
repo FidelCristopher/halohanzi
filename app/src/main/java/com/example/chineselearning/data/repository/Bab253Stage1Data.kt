@@ -148,7 +148,7 @@ val bab253Stage1Part1Exercises = listOf(
         targetHanzi = "这几年 本土 咖啡 品牌 发展 得 很 快",
         targetPinyin = "Zhèjǐnián běntǔ kāfēi pǐnpái fāzhǎn de hěn kuài",
         targetTranslation = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat.",
-        sentenceWithBlank = "Beberapa tahun ini merek kopi lokal berkembang sangat cepat. (arti 本土 = ________)",
+        sentenceWithBlank = "Beberapa tahun ini merek kopi ________ berkembang sangat cepat.",
         options = listOf("keluar negeri", "lokal", "wilayah", "wilayah perairan laut"),
         correctAnswer = "lokal",
         audioToSpeak = "这几年本土咖啡品牌发展得很快。"
@@ -318,7 +318,7 @@ val bab253Stage1Part2Exercises = listOf(
         targetHanzi = "这片 海域 水质 清澈 很 适合 潜水",
         targetPinyin = "Zhèpiàn hǎiyù shuǐzhì qīngchè hěn shìhé qiánshuǐ",
         targetTranslation = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam.",
-        sentenceWithBlank = "Perairan laut ini airnya jernih, sangat cocok untuk menyelam. (arti 地域 = ________)",
+        sentenceWithBlank = "Arti dari 「地域」 adalah ________.",
         options = listOf("wilayah", "wilayah perairan laut", "lokal", "keluar negeri"),
         correctAnswer = "wilayah",
         audioToSpeak = "这片海域水质清澈很适合潜水。"

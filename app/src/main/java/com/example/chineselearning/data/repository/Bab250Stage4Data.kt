@@ -148,7 +148,7 @@ val bab250Stage4Part1Exercises = listOf(
         targetHanzi = "洪水 来临 时 救援 部队 第一时间 赶到",
         targetPinyin = "Hóngshuǐ láilín shí jiùyuán bùduì dìyīshíjiān gǎndào",
         targetTranslation = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali.",
-        sentenceWithBlank = "Saat banjir datang, pasukan penyelamat segera tiba pertama kali. (arti 部队 = ________)",
+        sentenceWithBlank = "Saat banjir datang, ________ penyelamat segera tiba pertama kali.",
         options = listOf("perdamaian", "lembut", "harmonis", "pasukan"),
         correctAnswer = "pasukan",
         audioToSpeak = "洪水来临时救援部队第一时间赶到。"
@@ -318,7 +318,7 @@ val bab250Stage4Part2Exercises = listOf(
         targetHanzi = "历史书 里记载 了 这位 古代 将军 的 故事",
         targetPinyin = "Lìshǐshū lǐjìzǎi le zhèwèi gǔdài jiāngjūn de gùshi",
         targetTranslation = "Di buku sejarah tercatat kisah jenderal zaman kuno ini.",
-        sentenceWithBlank = "Di buku sejarah tercatat kisah jenderal zaman kuno ini. (arti 军队 = ________)",
+        sentenceWithBlank = "Arti dari 「军队」 adalah ________.",
         options = listOf("harmonis", "tentara", "lembut", "perdamaian"),
         correctAnswer = "tentara",
         audioToSpeak = "历史书里记载了这位古代将军的故事。"

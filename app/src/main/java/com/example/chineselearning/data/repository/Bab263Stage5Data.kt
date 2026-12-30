@@ -148,7 +148,7 @@ val bab263Stage5Part1Exercises = listOf(
         targetHanzi = "由于 大雾 封路 户外 活动 被迫 临时 取消",
         targetPinyin = "Yóuyú dàwù fēnglù hùwài huódòng bèipò línshí qǔxiāo",
         targetTranslation = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan.",
-        sentenceWithBlank = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan. (arti 被迫 = ________)",
+        sentenceWithBlank = "Akibat kabut tebal menutup jalan, acara luar ruangan ________ dibatalkan.",
         options = listOf("istana", "terpaksa", "klasik", "warisan budaya"),
         correctAnswer = "terpaksa",
         audioToSpeak = "由于大雾封路户外活动被迫临时取消。"
@@ -318,7 +318,7 @@ val bab263Stage5Part2Exercises = listOf(
         targetHanzi = "把这段 文字 复制 后 粘贴 到 文档 里",
         targetPinyin = "Bǎzhèduàn wénzì fùzhì hòu zhāntiē dào wéndàng lǐ",
         targetTranslation = "Salin paragraf ini lalu tempelkan ke dalam dokumen.",
-        sentenceWithBlank = "Salin paragraf ini lalu tempelkan ke dalam dokumen. (arti 犹如 = ________)",
+        sentenceWithBlank = "Arti dari 「犹如」 adalah ________.",
         options = listOf("klasik", "bagaikan", "istana", "warisan budaya"),
         correctAnswer = "bagaikan",
         audioToSpeak = "把这段文字复制后粘贴到文档里。"

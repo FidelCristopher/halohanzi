@@ -148,7 +148,7 @@ val bab43Stage6Part1Exercises = listOf(
         targetHanzi = "大家 很 关注 环保 问题",
         targetPinyin = "Dàjiā hěn guānzhù huánbǎo wèntí",
         targetTranslation = "Semua orang sangat memperhatikan isu lingkungan.",
-        sentenceWithBlank = "Semua orang sangat memperhatikan isu lingkungan. (arti 关注 = ________)",
+        sentenceWithBlank = "Arti dari 「关注」 adalah ________.",
         options = listOf("situs web", "menaruh perhatian", "headphone", "buku elektronik"),
         correctAnswer = "menaruh perhatian",
         audioToSpeak = "大家很关注环保问题。"
@@ -318,7 +318,7 @@ val bab43Stage6Part2Exercises = listOf(
         targetHanzi = "关于明早的 行程 安排请 关注 群里的 最新通知",
         targetPinyin = "Guānyúmíngzǎode xíngchéng ānpáiqǐng guānzhù qúnlǐde zuìxīntōngzhī",
         targetTranslation = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup.",
-        sentenceWithBlank = "Mengenai jadwal besok pagi harap pantau pengumuman terbaru di grup. (arti 关于 = ________)",
+        sentenceWithBlank = "Arti dari 「关于」 adalah ________.",
         options = listOf("tentang", "headphone", "situs web", "buku elektronik"),
         correctAnswer = "tentang",
         audioToSpeak = "关于明早的行程安排请关注群里的最新通知。"

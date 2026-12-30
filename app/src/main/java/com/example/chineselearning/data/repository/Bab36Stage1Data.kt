@@ -148,7 +148,7 @@ val bab36Stage1Part1Exercises = listOf(
         targetHanzi = "附近 有家 好吃 的 面馆",
         targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
         targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
-        sentenceWithBlank = "Di sekitar sini ada kedai mi yang enak. (arti 附近 = ________)",
+        sentenceWithBlank = "________ sini ada kedai mi yang enak.",
         options = listOf("tangga", "kompleks perumahan", "di sekitar", "lift"),
         correctAnswer = "di sekitar",
         audioToSpeak = "附近有家好吃的面馆。"
@@ -318,7 +318,7 @@ val bab36Stage1Part2Exercises = listOf(
         targetHanzi = "住在二楼 平时走 楼梯既 方便又 锻炼 身体",
         targetPinyin = "Zhùzàièrlóu píngshízǒu lóutījì fāngbiànyòu duànliàn shēntǐ",
         targetTranslation = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga.",
-        sentenceWithBlank = "Tinggal di lantai dua, naik tangga praktis sekaligus olahraga. (arti 小区 = ________)",
+        sentenceWithBlank = "Arti dari 「小区」 adalah ________.",
         options = listOf("lift", "kompleks perumahan", "tangga", "di sekitar"),
         correctAnswer = "kompleks perumahan",
         audioToSpeak = "住在二楼平时走楼梯既方便又锻炼身体。"

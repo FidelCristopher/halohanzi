@@ -148,7 +148,7 @@ val bab34Stage6Part1Exercises = listOf(
         targetHanzi = "开车 千万 不能 喝 酒",
         targetPinyin = "Kāichē qiānwàn bùnéng hē jiǔ",
         targetTranslation = "Saat menyetir sama sekali tidak boleh minum alkohol.",
-        sentenceWithBlank = "Saat menyetir sama sekali tidak boleh minum alkohol. (arti 酒 = ________)",
+        sentenceWithBlank = "Arti dari 「酒」 adalah ________.",
         options = listOf("kue tart", "haus", "kenyang", "minuman beralkohol"),
         correctAnswer = "minuman beralkohol",
         audioToSpeak = "开车千万不能喝酒。"
@@ -318,7 +318,7 @@ val bab34Stage6Part2Exercises = listOf(
         targetHanzi = "晚上加班 饿了 偶尔 泡一碗 方便面 充饥",
         targetPinyin = "Wǎnshangjiābān èle ǒuěr pàoyìwǎn fāngbiànmiàn chōngjī",
         targetTranslation = "Malam lembur lapar, sesekali menyeduh semangkuk mi instan.",
-        sentenceWithBlank = "Malam lembur lapar, sesekali menyeduh semangkuk mi instan. (arti 矿泉水 = ________)",
+        sentenceWithBlank = "Arti dari 「矿泉水」 adalah ________.",
         options = listOf("air mineral", "kenyang", "kue tart", "haus"),
         correctAnswer = "air mineral",
         audioToSpeak = "晚上加班饿了偶尔泡一碗方便面充饥。"

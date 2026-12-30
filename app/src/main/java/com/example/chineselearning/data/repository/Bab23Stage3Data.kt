@@ -148,7 +148,7 @@ val bab23Stage3Part1Exercises = listOf(
         targetHanzi = "我 买好 往返 机票 了",
         targetPinyin = "Wǒ mǎihǎo wǎngfǎn jīpiào le",
         targetTranslation = "Saya sudah membeli tiket pesawat pulang-pergi.",
-        sentenceWithBlank = "Saya sudah membeli tiket pesawat pulang-pergi. (arti 机票 = ________)",
+        sentenceWithBlank = "Saya sudah membeli ________ pulang-pergi.",
         options = listOf("berwisata", "luar negeri", "tiket pesawat", "pergi ke luar negeri"),
         correctAnswer = "tiket pesawat",
         audioToSpeak = "我买好往返机票了。"
@@ -318,7 +318,7 @@ val bab23Stage3Part2Exercises = listOf(
         targetHanzi = "提前 一个 月订 机票会 便宜 不少",
         targetPinyin = "Tíqián yígè yuèdìng jīpiàohuì piányi bùshǎo",
         targetTranslation = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah.",
-        sentenceWithBlank = "Pesan tiket pesawat sebulan sebelumnya jauh lebih murah. (arti 机票 = ________)",
+        sentenceWithBlank = "Pesan ________ sebulan sebelumnya jauh lebih murah.",
         options = listOf("tiket pesawat", "pergi ke luar negeri", "luar negeri", "berwisata"),
         correctAnswer = "tiket pesawat",
         audioToSpeak = "提前一个月订机票会便宜不少。"

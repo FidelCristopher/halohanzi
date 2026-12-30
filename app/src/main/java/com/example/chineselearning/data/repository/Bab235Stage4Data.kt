@@ -148,7 +148,7 @@ val bab235Stage4Part1Exercises = listOf(
         targetHanzi = "买 水果 时 我 喜欢 看看 产地",
         targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
         targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
-        sentenceWithBlank = "Saat membeli buah, saya suka melihat daerah asal produksinya. (arti 产地 = ________)",
+        sentenceWithBlank = "Saat membeli buah, saya suka melihat ________nya.",
         options = listOf("awal", "progres", "langkah", "daerah asal produksi"),
         correctAnswer = "daerah asal produksi",
         audioToSpeak = "买水果时我喜欢看看产地。"
@@ -318,7 +318,7 @@ val bab235Stage4Part2Exercises = listOf(
         targetHanzi = "这 件 事情 归 我 负责 请 放心",
         targetPinyin = "Zhè jiàn shìqing guī wǒ fùzé qǐng fàngxīn",
         targetTranslation = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja.",
-        sentenceWithBlank = "Urusan ini menjadi tanggung jawab saya, silakan tenang saja. (arti 趁 = ________)",
+        sentenceWithBlank = "Arti dari 「趁」 adalah ________.",
         options = listOf("awal", "langkah", "mumpung", "progres"),
         correctAnswer = "mumpung",
         audioToSpeak = "这件事情归我负责请放心。"

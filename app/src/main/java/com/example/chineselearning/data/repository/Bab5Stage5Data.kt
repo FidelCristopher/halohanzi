@@ -148,7 +148,7 @@ val bab5Stage5Part1Exercises = listOf(
         targetHanzi = "太 晚 了 快 睡觉",
         targetPinyin = "Tài wǎn le kuài shuìjiào",
         targetTranslation = "Sudah malam sekali, cepat tidur.",
-        sentenceWithBlank = "Sudah malam sekali, cepat tidur. (arti 睡觉 = ________)",
+        sentenceWithBlank = "Sudah malam sekali, cepat ________.",
         options = listOf("pagi hari", "pagi menjelang siang", "pagi", "tidur"),
         correctAnswer = "tidur",
         audioToSpeak = "太晚了快睡觉。"
@@ -318,7 +318,7 @@ val bab5Stage5Part2Exercises = listOf(
         targetHanzi = "昨晚 我睡 了 八 个 小时",
         targetPinyin = "Zuówǎn wǒshuì le bā gè xiǎoshí",
         targetTranslation = "Semalam saya tidur delapan jam.",
-        sentenceWithBlank = "Semalam saya tidur delapan jam. (arti 睡 = ________)",
+        sentenceWithBlank = "Semalam saya ________ delapan jam.",
         options = listOf("tidur (singkat)", "pagi hari", "pagi menjelang siang", "pagi"),
         correctAnswer = "tidur (singkat)",
         audioToSpeak = "昨晚我睡了八个小时。"

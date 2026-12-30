@@ -148,7 +148,7 @@ val bab234Stage3Part1Exercises = listOf(
         targetHanzi = "请 不要 在 安全 通道 里 堆放 物品",
         targetPinyin = "Qǐng búyào zài ānquán tōngdào lǐ duīfàng wùpǐn",
         targetTranslation = "Mohon jangan menumpuk barang di jalur evakuasi.",
-        sentenceWithBlank = "Mohon jangan menumpuk barang di jalur evakuasi. (arti 通道 = ________)",
+        sentenceWithBlank = "Arti dari 「通道」 adalah ________.",
         options = listOf("mengirimkan", "menyampaikan", "komunikasi", "lorong"),
         correctAnswer = "lorong",
         audioToSpeak = "请不要在安全通道里堆放物品。"
@@ -318,7 +318,7 @@ val bab234Stage3Part2Exercises = listOf(
         targetHanzi = "这 种 充电 接口 几乎 全球 通用",
         targetPinyin = "Zhè zhǒng chōngdiàn jiēkǒu jīhū quánqiú tōngyòng",
         targetTranslation = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia.",
-        sentenceWithBlank = "Port pengisi daya jenis ini hampir berlaku umum di seluruh dunia. (arti 途径 = ________)",
+        sentenceWithBlank = "Arti dari 「途径」 adalah ________.",
         options = listOf("komunikasi", "menyampaikan", "mengirimkan", "cara"),
         correctAnswer = "cara",
         audioToSpeak = "这种充电接口几乎全球通用。"

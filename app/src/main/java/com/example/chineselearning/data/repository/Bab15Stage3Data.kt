@@ -148,7 +148,7 @@ val bab15Stage3Part1Exercises = listOf(
         targetHanzi = "请 进 请 坐 喝茶",
         targetPinyin = "Qǐng jìn qǐng zuò hēchá",
         targetTranslation = "Silakan masuk, silakan duduk minum teh.",
-        sentenceWithBlank = "Silakan masuk, silakan duduk minum teh. (arti 请 = ________)",
+        sentenceWithBlank = "________ masuk, silakan duduk minum teh.",
         options = listOf("telepon", "silakan", "ponsel", "halo (saat menelepon)"),
         correctAnswer = "silakan",
         audioToSpeak = "请进请坐喝茶。"
@@ -318,7 +318,7 @@ val bab15Stage3Part2Exercises = listOf(
         targetHanzi = "今天 我请 你吃 午饭 别 客气",
         targetPinyin = "Jīntiān wǒqǐng nǐchī wǔfàn bié kèqi",
         targetTranslation = "Hari ini saya traktir kamu makan siang, jangan sungkan.",
-        sentenceWithBlank = "Hari ini saya traktir kamu makan siang, jangan sungkan. (arti 请 = ________)",
+        sentenceWithBlank = "Arti dari 「请」 adalah ________.",
         options = listOf("silakan", "ponsel", "telepon", "halo (saat menelepon)"),
         correctAnswer = "silakan",
         audioToSpeak = "今天我请你吃午饭别客气。"

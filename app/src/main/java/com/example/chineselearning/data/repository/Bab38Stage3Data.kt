@@ -148,7 +148,7 @@ val bab38Stage3Part1Exercises = listOf(
         targetHanzi = "我 去 机场 接 朋友",
         targetPinyin = "Wǒ qù jīchǎng jiē péngyou",
         targetTranslation = "Saya pergi ke bandara menjemput teman.",
-        sentenceWithBlank = "Saya pergi ke bandara menjemput teman. (arti 骑 = ________)",
+        sentenceWithBlank = "Arti dari 「骑」 adalah ________.",
         options = listOf("sepeda", "kereta cepat", "mengendarai (sepeda", "mobil"),
         correctAnswer = "mengendarai (sepeda",
         audioToSpeak = "我去机场接朋友。"
@@ -318,7 +318,7 @@ val bab38Stage3Part2Exercises = listOf(
         targetHanzi = "周末沿着 湖边骑车 吹风 感觉 特别 轻松",
         targetPinyin = "Zhōumòyánzhe húbiānqíchē chuīfēng gǎnjué tèbié qīngsōng",
         targetTranslation = "Akhir pekan bersepeda menyusuri tepi danau terasa sangat santai.",
-        sentenceWithBlank = "Akhir pekan bersepeda menyusuri tepi danau terasa sangat santai. (arti 接 = ________)",
+        sentenceWithBlank = "Arti dari 「接」 adalah ________.",
         options = listOf("mobil", "sepeda", "kereta cepat", "menjemput"),
         correctAnswer = "menjemput",
         audioToSpeak = "周末沿着湖边骑车吹风感觉特别轻松。"

@@ -148,7 +148,7 @@ val bab268Stage6Part1Exercises = listOf(
         targetHanzi = "万事 开头 难 迈出 第一步 就 成功 一半",
         targetPinyin = "Wànshì kāitóu nán màichū dìyībù jiù chénggōng yíbàn",
         targetTranslation = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil.",
-        sentenceWithBlank = "Segala sesuatu sulit di permulaan, melangkah pertama sudah setengah berhasil. (arti 开头 = ________)",
+        sentenceWithBlank = "Segala sesuatu sulit di ________, melangkah pertama sudah setengah berhasil.",
         options = listOf("permulaan", "sangat amat", "hebat", "ekstrem"),
         correctAnswer = "permulaan",
         audioToSpeak = "万事开头难迈出第一步就成功一半。"
@@ -318,7 +318,7 @@ val bab268Stage6Part2Exercises = listOf(
         targetHanzi = "从家坐 地铁 到 机场 大约 需要 一个 钟头",
         targetPinyin = "Cóngjiāzuò dìtiě dào jīchǎng dàyuē xūyào yígè zhōngtóu",
         targetTranslation = "Dari rumah naik MRT ke bandara butuh sekitar satu jam.",
-        sentenceWithBlank = "Dari rumah naik MRT ke bandara butuh sekitar satu jam. (arti 头脑 = ________)",
+        sentenceWithBlank = "Arti dari 「头脑」 adalah ________.",
         options = listOf("sangat amat", "ekstrem", "hebat", "pikiran"),
         correctAnswer = "pikiran",
         audioToSpeak = "从家坐地铁到机场大约需要一个钟头。"

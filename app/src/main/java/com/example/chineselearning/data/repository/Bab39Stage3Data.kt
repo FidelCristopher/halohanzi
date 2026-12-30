@@ -148,7 +148,7 @@ val bab39Stage3Part1Exercises = listOf(
         targetHanzi = "热烈 欢迎 大家 到来",
         targetPinyin = "Rèliè huānyíng dàjiā dàolái",
         targetTranslation = "Selamat datang hangat atas kehadiran semua.",
-        sentenceWithBlank = "Selamat datang hangat atas kehadiran semua. (arti 欢迎 = ________)",
+        sentenceWithBlank = "Arti dari 「欢迎」 adalah ________.",
         options = listOf("wisatawan", "hotel", "menyambut", "paspor"),
         correctAnswer = "menyambut",
         audioToSpeak = "热烈欢迎大家到来。"
@@ -318,7 +318,7 @@ val bab39Stage3Part2Exercises = listOf(
         targetHanzi = "我从旅游 景点给 朋友 们挑了 当地特色 礼物",
         targetPinyin = "Wǒcónglǚyóu jǐngdiǎngěi péngyou mentiāole dāngdìtèsè lǐwù",
         targetTranslation = "Saya memilihkan oleh-oleh khas daerah dari tempat wisata untuk teman-teman.",
-        sentenceWithBlank = "Saya memilihkan oleh-oleh khas daerah dari tempat wisata untuk teman-teman. (arti 礼物 = ________)",
+        sentenceWithBlank = "Arti dari 「礼物」 adalah ________.",
         options = listOf("paspor", "hadiah", "hotel", "wisatawan"),
         correctAnswer = "hadiah",
         audioToSpeak = "我从旅游景点给朋友们挑了当地特色礼物。"

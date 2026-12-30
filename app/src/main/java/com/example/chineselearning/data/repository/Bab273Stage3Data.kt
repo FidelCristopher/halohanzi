@@ -148,7 +148,7 @@ val bab273Stage3Part1Exercises = listOf(
         targetHanzi = "学校 为 新生 安排 了 一系列 迎新 活动",
         targetPinyin = "Xuéxiào wèi xīnshēng ānpái le yíxìliè yíngxīn huódòng",
         targetTranslation = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru.",
-        sentenceWithBlank = "Sekolah menyiapkan serangkaian acara penyambutan mahasiswa baru. (arti 一系列 = ________)",
+        sentenceWithBlank = "Sekolah menyiapkan ________ acara penyambutan mahasiswa baru.",
         options = listOf("idiom", "lancar jaya tanpa hambatan", "serangkaian", "serba bisa"),
         correctAnswer = "serangkaian",
         audioToSpeak = "学校为新生安排了一系列迎新活动。"
@@ -318,7 +318,7 @@ val bab273Stage3Part2Exercises = listOf(
         targetHanzi = "吹来 一阵 清凉的 晚风 大家 觉得 舒服 多了",
         targetPinyin = "Chuīlái yízhèn qīngliángde wǎnfēng dàjiā juéde shūfu duōle",
         targetTranslation = "Berhembus seberkas angin malam yang sejuk, semua merasa jauh lebih nyaman.",
-        sentenceWithBlank = "Berhembus seberkas angin malam yang sejuk, semua merasa jauh lebih nyaman. (arti 同类 = ________)",
+        sentenceWithBlank = "Arti dari 「同类」 adalah ________.",
         options = listOf("serba bisa", "lancar jaya tanpa hambatan", "idiom", "sejenis"),
         correctAnswer = "sejenis",
         audioToSpeak = "吹来一阵清凉的晚风大家觉得舒服多了。"

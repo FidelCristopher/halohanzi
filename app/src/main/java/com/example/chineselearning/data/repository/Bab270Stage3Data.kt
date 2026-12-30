@@ -148,7 +148,7 @@ val bab270Stage3Part1Exercises = listOf(
         targetHanzi = "游乐园 的 旋转 木马 亮起了 温暖的 灯光",
         targetPinyin = "Yóulèyuán de xuánzhuǎn mùmǎ liàngqǐle wēnnuǎnde dēngguāng",
         targetTranslation = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat.",
-        sentenceWithBlank = "Komidi putar di taman hiburan menyalakan lampu-lampu hangat. (arti 旋转 = ________)",
+        sentenceWithBlank = "Arti dari 「旋转」 adalah ________.",
         options = listOf("sangat besar", "evolusi", "berputar melingkar", "mengoptimalkan"),
         correctAnswer = "berputar melingkar",
         audioToSpeak = "游乐园的旋转木马亮起了温暖的灯光。"
@@ -318,7 +318,7 @@ val bab270Stage3Part2Exercises = listOf(
         targetHanzi = "听到 有人叫 自己 名字 他 立刻 转身 微笑",
         targetPinyin = "Tīngdào yǒurénjiào zìjǐ míngzi tā lìkè zhuǎnshēn wēixiào",
         targetTranslation = "Mendengar ada yang memanggil namanya, dia langsung berbalik tersenyum.",
-        sentenceWithBlank = "Mendengar ada yang memanggil namanya, dia langsung berbalik tersenyum. (arti 转动 = ________)",
+        sentenceWithBlank = "Arti dari 「转动」 adalah ________.",
         options = listOf("sangat besar", "mengoptimalkan", "evolusi", "memutar"),
         correctAnswer = "memutar",
         audioToSpeak = "听到有人叫自己名字他立刻转身微笑。"

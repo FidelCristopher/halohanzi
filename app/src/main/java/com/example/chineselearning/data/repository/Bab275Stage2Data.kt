@@ -148,7 +148,7 @@ val bab275Stage2Part1Exercises = listOf(
         targetHanzi = "早上 八点 是 上班 交通 高峰 容易 堵车",
         targetPinyin = "Zǎoshang bādiǎn shì shàngbān jiāotōng gāofēng róngyì dǔchē",
         targetTranslation = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet.",
-        sentenceWithBlank = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet. (arti 高峰 = ________)",
+        sentenceWithBlank = "Arti dari 「高峰」 adalah ________.",
         options = listOf("puncak", "konsisten", "menguasai dengan mahir", "tingkatan"),
         correctAnswer = "puncak",
         audioToSpeak = "早上八点是上班交通高峰容易堵车。"
@@ -318,7 +318,7 @@ val bab275Stage2Part2Exercises = listOf(
         targetHanzi = "坚持 跑完 最后 一公里 我 终于 冲过 终点",
         targetPinyin = "Jiānchí pǎowán zuìhòu yìgōnglǐ wǒ zhōngyú chōngguò zhōngdiǎn",
         targetTranslation = "Bertahan berlari satu kilometer terakhir, saya akhirnya melewati garis finis.",
-        sentenceWithBlank = "Bertahan berlari satu kilometer terakhir, saya akhirnya melewati garis finis. (arti 山峰 = ________)",
+        sentenceWithBlank = "Arti dari 「山峰」 adalah ________.",
         options = listOf("puncak gunung", "konsisten", "menguasai dengan mahir", "tingkatan"),
         correctAnswer = "puncak gunung",
         audioToSpeak = "坚持跑完最后一公里我终于冲过终点。"

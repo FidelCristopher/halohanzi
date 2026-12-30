@@ -148,7 +148,7 @@ val bab262Stage2Part1Exercises = listOf(
         targetHanzi = "有 重要的 事情 我们 最好 当面 沟通 清楚",
         targetPinyin = "Yǒu zhòngyàode shìqing wǒmen zuìhǎo dāngmiàn gōutōng qīngchu",
         targetTranslation = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka.",
-        sentenceWithBlank = "Untuk urusan penting, sebaiknya kita berkomunikasi langsung tatap muka. (arti 当面 = ________)",
+        sentenceWithBlank = "Arti dari 「当面」 adalah ________.",
         options = listOf("tertulis", "profil singkat", "bahasa ibu", "secara langsung"),
         correctAnswer = "secara langsung",
         audioToSpeak = "有重要的事情我们最好当面沟通清楚。"
@@ -318,7 +318,7 @@ val bab262Stage2Part2Exercises = listOf(
         targetHanzi = "这个 方案 在 技术 层面 已经 完全 可行",
         targetPinyin = "Zhège fāng'àn zài jìshù céngmiàn yǐjīng wánquán kěxíng",
         targetTranslation = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan.",
-        sentenceWithBlank = "Rencana ini dari aspek teknis sudah sepenuhnya dapat dijalankan. (arti 层面 = ________)",
+        sentenceWithBlank = "Arti dari 「层面」 adalah ________.",
         options = listOf("profil singkat", "tingkatan", "tertulis", "bahasa ibu"),
         correctAnswer = "tingkatan",
         audioToSpeak = "这个方案在技术层面已经完全可行。"

@@ -148,7 +148,7 @@ val bab8Stage3Part1Exercises = listOf(
         targetHanzi = "这 个 多少 钱",
         targetPinyin = "Zhè gè duōshao qián",
         targetTranslation = "Ini harganya berapa?",
-        sentenceWithBlank = "Ini harganya berapa? (arti 钱 = ________)",
+        sentenceWithBlank = "Arti dari 「钱」 adalah ________.",
         options = listOf("membeli", "menjual", "uang", "barang"),
         correctAnswer = "uang",
         audioToSpeak = "这个多少钱。"
@@ -318,7 +318,7 @@ val bab8Stage3Part2Exercises = listOf(
         targetHanzi = "我忘 带钱了 可以 手机 支付 吗",
         targetPinyin = "Wǒwàng dàiqiánle kěyǐ shǒujī zhīfù ma",
         targetTranslation = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel?",
-        sentenceWithBlank = "Saya lupa bawa uang tunai, boleh bayar pakai ponsel? (arti 块 = ________)",
+        sentenceWithBlank = "Arti dari 「块」 adalah ________.",
         options = listOf("menjual", "membeli", "barang", "yuan (lisan)"),
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "我忘带钱了可以手机支付吗。"

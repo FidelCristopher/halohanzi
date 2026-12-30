@@ -148,7 +148,7 @@ val bab267Stage7Part1Exercises = listOf(
         targetHanzi = "那座 破旧的 老仓库 上个月 已经 拆除 了",
         targetPinyin = "Nàzuò pòjiùde lǎocāngkù shànggèyuè yǐjīng chāichú le",
         targetTranslation = "Gudang tua yang rusak itu bulan lalu sudah dibongkar.",
-        sentenceWithBlank = "Gudang tua yang rusak itu bulan lalu sudah dibongkar. (arti 拆除 = ________)",
+        sentenceWithBlank = "Arti dari 「拆除」 adalah ________.",
         options = listOf("walaupun", "kalaupun", "meskipun", "membongkar"),
         correctAnswer = "membongkar",
         audioToSpeak = "那座破旧的老仓库上个月已经拆除了。"
@@ -318,7 +318,7 @@ val bab267Stage7Part2Exercises = listOf(
         targetHanzi = "我有 两张 音乐会 门票 临时 去不了 想 转让",
         targetPinyin = "Wǒyǒu liǎngzhāng yīnyuèhuì ménpiào línshí qùbùliǎo xiǎng zhuǎnràng",
         targetTranslation = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper.",
-        sentenceWithBlank = "Saya punya dua tiket konser tapi berhalangan hadir, ingin saya oper. (arti 拆除 = ________)",
+        sentenceWithBlank = "Arti dari 「拆除」 adalah ________.",
         options = listOf("kalaupun", "meskipun", "membongkar", "walaupun"),
         correctAnswer = "membongkar",
         audioToSpeak = "我有两张音乐会门票临时去不了想转让。"

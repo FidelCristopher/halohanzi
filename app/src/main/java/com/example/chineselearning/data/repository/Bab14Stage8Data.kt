@@ -148,7 +148,7 @@ val bab14Stage8Part1Exercises = listOf(
         targetHanzi = "树上 有 两 只 小鸟",
         targetPinyin = "Shùshàng yǒu liǎng zhī xiǎoniǎo",
         targetTranslation = "Di atas pohon ada dua ekor burung kecil.",
-        sentenceWithBlank = "Di atas pohon ada dua ekor burung kecil. (arti 只 = ________)",
+        sentenceWithBlank = "Di atas pohon ada dua ________ burung kecil.",
         options = listOf("cinta", "bermain", "suka", "ekor (kata satuan hewan)"),
         correctAnswer = "ekor (kata satuan hewan)",
         audioToSpeak = "树上有两只小鸟。"
@@ -318,7 +318,7 @@ val bab14Stage8Part2Exercises = listOf(
         targetHanzi = "邻居 家养 了一只 聪明 的 小狗",
         targetPinyin = "Línjū jiāyǎng leyìzhī cōngming de xiǎogǒu",
         targetTranslation = "Tetangga memelihara seekor anak anjing yang pintar.",
-        sentenceWithBlank = "Tetangga memelihara seekor anak anjing yang pintar. (arti 只 = ________)",
+        sentenceWithBlank = "Tetangga memelihara se________ anak anjing yang pintar.",
         options = listOf("suka", "ekor (kata satuan hewan)", "cinta", "bermain"),
         correctAnswer = "ekor (kata satuan hewan)",
         audioToSpeak = "邻居家养了一只聪明的小狗。"

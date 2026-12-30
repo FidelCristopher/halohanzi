@@ -148,7 +148,7 @@ val bab40Stage6Part1Exercises = listOf(
         targetHanzi = "考前 要 认真 复习",
         targetPinyin = "Kǎoqián yào rènzhēn fùxí",
         targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
-        sentenceWithBlank = "Sebelum ujian harus tekun mengulang pelajaran. (arti 复习 = ________)",
+        sentenceWithBlank = "Sebelum ujian harus tekun ________.",
         options = listOf("tingkat kelas", "rombongan belajar", "mengulang pelajaran", "SMP"),
         correctAnswer = "mengulang pelajaran",
         audioToSpeak = "考前要认真复习。"
@@ -318,7 +318,7 @@ val bab40Stage6Part2Exercises = listOf(
         targetHanzi = "遇到数学 难题别 急着放弃 多和同学 讨论 一下",
         targetPinyin = "Yùdàoshùxué nántíbié jízhefàngqì duōhétóngxué tǎolùn yíxià",
         targetTranslation = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman.",
-        sentenceWithBlank = "Menemui soal matematika sulit jangan cepat menyerah, diskusikan dengan teman. (arti 难题 = ________)",
+        sentenceWithBlank = "Arti dari 「难题」 adalah ________.",
         options = listOf("SMP", "tingkat kelas", "soal sulit", "rombongan belajar"),
         correctAnswer = "soal sulit",
         audioToSpeak = "遇到数学难题别急着放弃多和同学讨论一下。"

@@ -148,7 +148,7 @@ val bab39Stage4Part1Exercises = listOf(
         targetHanzi = "我们 在 门口 照相 吧",
         targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
         targetTranslation = "Yuk kita berfoto di depan pintu.",
-        sentenceWithBlank = "Yuk kita berfoto di depan pintu. (arti 照相 = ________)",
+        sentenceWithBlank = "Yuk kita ________ di depan pintu.",
         options = listOf("hotel", "wisatawan", "paspor", "berfoto"),
         correctAnswer = "berfoto",
         audioToSpeak = "我们在门口照相吧。"
@@ -318,7 +318,7 @@ val bab39Stage4Part2Exercises = listOf(
         targetHanzi = "出门 旅游我 习惯带上 轻便的 相机记录 美景",
         targetPinyin = "Chūmén lǚyóuwǒ xíguàndàishàng qīngbiànde xiàngjījìlù měijǐng",
         targetTranslation = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan.",
-        sentenceWithBlank = "Bepergian wisata saya terbiasa membawa kamera ringan untuk mengabadikan pemandangan. (arti 照片 = ________)",
+        sentenceWithBlank = "Arti dari 「照片」 adalah ________.",
         options = listOf("wisatawan", "foto", "paspor", "hotel"),
         correctAnswer = "foto",
         audioToSpeak = "出门旅游我习惯带上轻便的相机记录美景。"

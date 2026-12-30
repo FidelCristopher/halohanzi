@@ -148,7 +148,7 @@ val bab32Stage7Part1Exercises = listOf(
         targetHanzi = "孩子 长 得 真 快",
         targetPinyin = "Háizi zhǎng de zhēn kuài",
         targetTranslation = "Anak-anak tumbuhnya cepat sekali.",
-        sentenceWithBlank = "Anak-anak tumbuhnya cepat sekali. (arti 长 = ________)",
+        sentenceWithBlank = "Anak-anak ________nya cepat sekali.",
         options = listOf("pendek (tinggi)", "gemuk", "kurus", "tumbuh"),
         correctAnswer = "tumbuh",
         audioToSpeak = "孩子长得真快。"
@@ -318,7 +318,7 @@ val bab32Stage7Part2Exercises = listOf(
         targetHanzi = "春雨过后 院子 里的 小草 长得很 茂盛",
         targetPinyin = "Chūnyǔguòhòu yuànzi lǐde xiǎocǎo zhǎngdehěn màoshèng",
         targetTranslation = "Setelah hujan musim semi rumput di halaman tumbuh sangat subur.",
-        sentenceWithBlank = "Setelah hujan musim semi rumput di halaman tumbuh sangat subur. (arti 长 = ________)",
+        sentenceWithBlank = "Setelah hujan musim semi rumput di halaman ________ sangat subur.",
         options = listOf("pendek (tinggi)", "gemuk", "tumbuh", "kurus"),
         correctAnswer = "tumbuh",
         audioToSpeak = "春雨过后院子里的小草长得很茂盛。"

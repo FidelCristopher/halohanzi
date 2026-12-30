@@ -148,7 +148,7 @@ val bab3Stage8Part1Exercises = listOf(
         targetHanzi = "妹妹 今年 八 岁",
         targetPinyin = "Mèimei jīnnián bā suì",
         targetTranslation = "Adik perempuan tahun ini delapan tahun.",
-        sentenceWithBlank = "Adik perempuan tahun ini delapan tahun. (arti 岁 = ________)",
+        sentenceWithBlank = "Adik perempuan ________ ini delapan tahun.",
         options = listOf("tahun (usia)", "dua", "tiga", "satu"),
         correctAnswer = "tahun (usia)",
         audioToSpeak = "妹妹今年八岁。"
@@ -318,7 +318,7 @@ val bab3Stage8Part2Exercises = listOf(
         targetHanzi = "请问 你 儿子 今年 几岁 了",
         targetPinyin = "Qǐngwèn nǐ érzi jīnnián jǐsuì le",
         targetTranslation = "Permisi, anak laki-lakimu tahun ini umur berapa?",
-        sentenceWithBlank = "Permisi, anak laki-lakimu tahun ini umur berapa? (arti 岁 = ________)",
+        sentenceWithBlank = "Permisi, anak laki-lakimu ________ ini umur berapa?",
         options = listOf("tiga", "tahun (usia)", "satu", "dua"),
         correctAnswer = "tahun (usia)",
         audioToSpeak = "请问你儿子今年几岁了。"

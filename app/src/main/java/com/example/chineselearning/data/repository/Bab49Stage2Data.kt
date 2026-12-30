@@ -148,7 +148,7 @@ val bab49Stage2Part1Exercises = listOf(
         targetHanzi = "春天 百花 盛开 真 漂亮",
         targetPinyin = "Chūntiān bǎihuā shèngkāi zhēn piàoliang",
         targetTranslation = "Musim semi aneka bunga mekar sungguh indah.",
-        sentenceWithBlank = "Musim semi aneka bunga mekar sungguh indah. (arti 春天 = ________)",
+        sentenceWithBlank = "________ aneka bunga mekar sungguh indah.",
         options = listOf("bertiup kencang", "sejuk", "angin", "musim semi"),
         correctAnswer = "musim semi",
         audioToSpeak = "春天百花盛开真漂亮。"
@@ -318,7 +318,7 @@ val bab49Stage2Part2Exercises = listOf(
         targetHanzi = "夏天虽然 气温 较高但 傍晚去 海边吹风 非常惬意",
         targetPinyin = "Xiàtiānsuīrán qìwēn jiàogāodàn bàngwǎnqù hǎibiānchuīfēng fēichángqièyì",
         targetTranslation = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
-        sentenceWithBlank = "Meski suhu musim panas cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman. (arti 夏天 = ________)",
+        sentenceWithBlank = "Meski suhu ________ cukup tinggi, sore hari ke pantai menikmati angin sangat nyaman.",
         options = listOf("sejuk", "musim panas", "bertiup kencang", "angin"),
         correctAnswer = "musim panas",
         audioToSpeak = "夏天虽然气温较高但傍晚去海边吹风非常惬意。"

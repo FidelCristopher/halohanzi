@@ -148,7 +148,7 @@ val bab234Stage1Part1Exercises = listOf(
         targetHanzi = "请 帮我 把 这个 通知 传达 给 大家",
         targetPinyin = "Qǐng bāngwǒ bǎ zhège tōngzhī chuándá gěi dàjiā",
         targetTranslation = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang.",
-        sentenceWithBlank = "Tolong bantu saya menyampaikan pengumuman ini kepada semua orang. (arti 传达 = ________)",
+        sentenceWithBlank = "Tolong bantu saya ________ pengumuman ini kepada semua orang.",
         options = listOf("mengirimkan", "saluran", "menyampaikan", "komunikasi"),
         correctAnswer = "menyampaikan",
         audioToSpeak = "请帮我把这个通知传达给大家。"
@@ -318,7 +318,7 @@ val bab234Stage1Part2Exercises = listOf(
         targetHanzi = "卫星 通信 让 远洋 船只 随时 联系",
         targetPinyin = "Wèixīng tōngxìn ràng yuǎnyáng chuánzhī suíshí liánxì",
         targetTranslation = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja.",
-        sentenceWithBlank = "Komunikasi satelit memungkinkan kapal samudra terhubung kapan saja. (arti 传输 = ________)",
+        sentenceWithBlank = "Arti dari 「传输」 adalah ________.",
         options = listOf("menyampaikan", "komunikasi", "saluran", "mengirimkan"),
         correctAnswer = "mengirimkan",
         audioToSpeak = "卫星通信让远洋船只随时联系。"

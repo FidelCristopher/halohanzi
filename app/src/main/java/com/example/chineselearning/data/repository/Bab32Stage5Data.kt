@@ -148,7 +148,7 @@ val bab32Stage5Part1Exercises = listOf(
         targetHanzi = "她的 声音 非常 温柔",
         targetPinyin = "Tāde shēngyīn fēicháng wēnróu",
         targetTranslation = "Suaranya sangat lembut.",
-        sentenceWithBlank = "Suaranya sangat lembut. (arti 声音 = ________)",
+        sentenceWithBlank = "________nya sangat lembut.",
         options = listOf("pendek (tinggi)", "kurus", "gemuk", "suara"),
         correctAnswer = "suara",
         audioToSpeak = "她的声音非常温柔。"
@@ -318,7 +318,7 @@ val bab32Stage5Part2Exercises = listOf(
         targetHanzi = "汉语 有四 个声调 发音 准确很 重要",
         targetPinyin = "Hànyǔ yǒusì gèshēngdiào fāyīn zhǔnquèhěn zhòngyào",
         targetTranslation = "Bahasa Mandarin punya empat nada, pelafalan tepat sangat penting.",
-        sentenceWithBlank = "Bahasa Mandarin punya empat nada, pelafalan tepat sangat penting. (arti 声 = ________)",
+        sentenceWithBlank = "Arti dari 「声」 adalah ________.",
         options = listOf("kurus", "pendek (tinggi)", "gemuk", "bunyi"),
         correctAnswer = "bunyi",
         audioToSpeak = "汉语有四个声调发音准确很重要。"

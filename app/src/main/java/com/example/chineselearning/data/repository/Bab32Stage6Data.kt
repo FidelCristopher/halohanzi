@@ -148,7 +148,7 @@ val bab32Stage6Part1Exercises = listOf(
         targetHanzi = "房间 打扫 得 真 干净",
         targetPinyin = "Fángjiān dǎsǎo de zhēn gānjìng",
         targetTranslation = "Kamarnya dibersihkan hingga sangat bersih.",
-        sentenceWithBlank = "Kamarnya dibersihkan hingga sangat bersih. (arti 难听 = ________)",
+        sentenceWithBlank = "Arti dari 「难听」 adalah ________.",
         options = listOf("gemuk", "tidak enak didengar", "pendek (tinggi)", "kurus"),
         correctAnswer = "tidak enak didengar",
         audioToSpeak = "房间打扫得真干净。"
@@ -318,7 +318,7 @@ val bab32Stage6Part2Exercises = listOf(
         targetHanzi = "街上 汽车 喇叭 声音 太吵真 难听",
         targetPinyin = "Jiēshàng qìchē lǎba shēngyīn tàichǎozhēn nántīng",
         targetTranslation = "Suara klakson mobil di jalan terlalu bising, tidak enak didengar.",
-        sentenceWithBlank = "Suara klakson mobil di jalan terlalu bising, tidak enak didengar. (arti 干净 = ________)",
+        sentenceWithBlank = "Arti dari 「干净」 adalah ________.",
         options = listOf("gemuk", "pendek (tinggi)", "kurus", "bersih"),
         correctAnswer = "bersih",
         audioToSpeak = "街上汽车喇叭声音太吵真难听。"

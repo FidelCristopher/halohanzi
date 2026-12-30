@@ -148,7 +148,7 @@ val bab29Stage3Part1Exercises = listOf(
         targetHanzi = "你 喝 茶 还是 咖啡",
         targetPinyin = "Nǐ hē chá háishi kāfēi",
         targetTranslation = "Kamu minum teh atau kopi?",
-        sentenceWithBlank = "Kamu minum teh atau kopi? (arti 但是 = ________)",
+        sentenceWithBlank = "Arti dari 「但是」 adalah ________.",
         options = listOf("karena", "mengapa", "tetapi", "maka"),
         correctAnswer = "tetapi",
         audioToSpeak = "你喝茶还是咖啡。"
@@ -318,7 +318,7 @@ val bab29Stage3Part2Exercises = listOf(
         targetHanzi = "我想去 旅游 但是 最近 工作 太忙了",
         targetPinyin = "Wǒxiǎngqù lǚyóu dànshì zuìjìn gōngzuò tàimángle",
         targetTranslation = "Saya ingin berwisata, tetapi belakangan pekerjaan terlalu sibuk.",
-        sentenceWithBlank = "Saya ingin berwisata, tetapi belakangan pekerjaan terlalu sibuk. (arti 但 = ________)",
+        sentenceWithBlank = "Saya ingin berwisata, te________ belakangan pekerjaan terlalu sibuk.",
         options = listOf("tapi", "maka", "mengapa", "karena"),
         correctAnswer = "tapi",
         audioToSpeak = "我想去旅游但是最近工作太忙了。"

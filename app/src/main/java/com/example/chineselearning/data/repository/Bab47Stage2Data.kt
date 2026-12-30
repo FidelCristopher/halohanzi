@@ -148,7 +148,7 @@ val bab47Stage2Part1Exercises = listOf(
         targetHanzi = "他们的 舞台 表演 很 精彩",
         targetPinyin = "Tāmende wǔtái biǎoyǎn hěn jīngcǎi",
         targetTranslation = "Penampilan panggung mereka sangat memukau.",
-        sentenceWithBlank = "Penampilan panggung mereka sangat memukau. (arti 表演 = ________)",
+        sentenceWithBlank = "Arti dari 「表演」 adalah ________.",
         options = listOf("acara pertunjukan", "musik", "menampilkan", "pesta gala malam"),
         correctAnswer = "menampilkan",
         audioToSpeak = "他们的舞台表演很精彩。"
@@ -318,7 +318,7 @@ val bab47Stage2Part2Exercises = listOf(
         targetHanzi = "这位著名 画家的 山水画 展吸引 了许多艺术 爱好者",
         targetPinyin = "Zhèwèizhùmíng huàjiāde shānshuǐhuà zhǎnxīyǐn lexǔduōyìshù àihàozhě",
         targetTranslation = "Pameran lukisan pemandangan pelukis terkenal ini menarik banyak pecinta seni.",
-        sentenceWithBlank = "Pameran lukisan pemandangan pelukis terkenal ini menarik banyak pecinta seni. (arti 画家 = ________)",
+        sentenceWithBlank = "Pameran lukisan pemandangan ________ terkenal ini menarik banyak pecinta seni.",
         options = listOf("pesta gala malam", "pelukis", "musik", "acara pertunjukan"),
         correctAnswer = "pelukis",
         audioToSpeak = "这位著名画家的山水画展吸引了许多艺术爱好者。"

@@ -148,7 +148,7 @@ val bab266Stage6Part1Exercises = listOf(
         targetHanzi = "邻里 之间 发生 小 纠纷 最好 友好 协商",
         targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
         targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
-        sentenceWithBlank = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik. (arti 纠纷 = ________)",
+        sentenceWithBlank = "Jika terjadi ________ kecil antartetangga, sebaiknya musyawarah baik-baik.",
         options = listOf("makna", "perselisihan", "andaikan", "syarat utama"),
         correctAnswer = "perselisihan",
         audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
@@ -318,7 +318,7 @@ val bab266Stage6Part2Exercises = listOf(
         targetHanzi = "瓶盖 拧得 太紧 我 使劲 才把 它 打开",
         targetPinyin = "Pínggài nǐngde tàijǐn wǒ shǐjìn cáibǎ tā dǎkāi",
         targetTranslation = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya.",
-        sentenceWithBlank = "Tutup botol terlalu kencang, saya mengerahkan tenaga baru bisa membukanya. (arti 大使 = ________)",
+        sentenceWithBlank = "Arti dari 「大使」 adalah ________.",
         options = listOf("duta besar", "makna", "andaikan", "syarat utama"),
         correctAnswer = "duta besar",
         audioToSpeak = "瓶盖拧得太紧我使劲才把它打开。"

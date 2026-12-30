@@ -148,7 +148,7 @@ val bab42Stage6Part1Exercises = listOf(
         targetHanzi = "文件 已经 发给 你 了",
         targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
         targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
-        sentenceWithBlank = "Dokumen sudah dikirimkan kepada kamu. (arti 发 = ________)",
+        sentenceWithBlank = "Arti dari 「发」 adalah ________.",
         options = listOf("rekan kerja", "mengirim", "ruang kantor", "manajer"),
         correctAnswer = "mengirim",
         audioToSpeak = "文件已经发给你了。"
@@ -318,7 +318,7 @@ val bab42Stage6Part2Exercises = listOf(
         targetHanzi = "财务部 已经收到 发票 下周会 安排 报销",
         targetPinyin = "Cáiwùbù yǐjīngshōudào fāpiào xiàzhōuhuì ānpái bàoxiāo",
         targetTranslation = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya.",
-        sentenceWithBlank = "Bagian keuangan sudah menerima kwitansi, minggu depan diproses penggantiannya. (arti 收 = ________)",
+        sentenceWithBlank = "Bagian keuangan sudah ________ kwitansi, minggu depan diproses penggantiannya.",
         options = listOf("manajer", "rekan kerja", "ruang kantor", "menerima"),
         correctAnswer = "menerima",
         audioToSpeak = "财务部已经收到发票下周会安排报销。"

@@ -148,7 +148,7 @@ val bab274Stage3Part1Exercises = listOf(
         targetHanzi = "得知 好友 结婚的 好消息 我 立刻 送上 祝福",
         targetPinyin = "Dézhī hǎoyǒu jiéhūnde hǎoxiāoxi wǒ lìkè sòngshàng zhùfú",
         targetTranslation = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat.",
-        sentenceWithBlank = "Mengetahui kabar baik sahabat menikah, saya langsung mengirim ucapan selamat. (arti 得知 = ________)",
+        sentenceWithBlank = "Arti dari 「得知」 adalah ________.",
         options = listOf("mendengar kabar", "segala aspek", "sangat krusial", "sebagaimana diketahui umum"),
         correctAnswer = "mendengar kabar",
         audioToSpeak = "得知好友结婚的好消息我立刻送上祝福。"
@@ -318,7 +318,7 @@ val bab274Stage3Part2Exercises = listOf(
         targetHanzi = "多出去 旅游 可以 刷新 我们对 世界 的 认知",
         targetPinyin = "Duōchūqù lǚyóu kěyǐ shuāxīn wǒmenduì shìjiè de rènzhī",
         targetTranslation = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia.",
-        sentenceWithBlank = "Banyak bepergian wisata dapat memperluas pemahaman kita tentang dunia. (arti 回顾 = ________)",
+        sentenceWithBlank = "Arti dari 「回顾」 adalah ________.",
         options = listOf("segala aspek", "mengenang", "sebagaimana diketahui umum", "sangat krusial"),
         correctAnswer = "mengenang",
         audioToSpeak = "多出去旅游可以刷新我们对世界的认知。"

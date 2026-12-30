@@ -148,7 +148,7 @@ val bab34Stage7Part1Exercises = listOf(
         targetHanzi = "这杯 饮料 加 点 冰",
         targetPinyin = "Zhèbēi yǐnliào jiā diǎn bīng",
         targetTranslation = "Minuman ini tambah sedikit es ya.",
-        sentenceWithBlank = "Minuman ini tambah sedikit es ya. (arti 冰 = ________)",
+        sentenceWithBlank = "Minuman ini tambah sedikit ________ ya.",
         options = listOf("haus", "kenyang", "kue tart", "es"),
         correctAnswer = "es",
         audioToSpeak = "这杯饮料加点冰。"
@@ -318,7 +318,7 @@ val bab34Stage7Part2Exercises = listOf(
         targetHanzi = "天气这么 热来 一个 芒果 冰激凌 真爽",
         targetPinyin = "Tiānqìzhème rèlái yígè mángguǒ bīngjīlíng zhēnshuǎng",
         targetTranslation = "Cuaca sepanas ini makan es krim mangga sungguh menyegarkan.",
-        sentenceWithBlank = "Cuaca sepanas ini makan es krim mangga sungguh menyegarkan. (arti 冰 = ________)",
+        sentenceWithBlank = "Cuaca sepanas ini makan ________ krim mangga sungguh menyegarkan.",
         options = listOf("kue tart", "es", "haus", "kenyang"),
         correctAnswer = "es",
         audioToSpeak = "天气这么热来一个芒果冰激凌真爽。"

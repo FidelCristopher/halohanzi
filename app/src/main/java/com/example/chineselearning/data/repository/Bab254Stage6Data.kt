@@ -148,7 +148,7 @@ val bab254Stage6Part1Exercises = listOf(
         targetHanzi = "我 这里 有 一张 多余 的 电影票 你去吗",
         targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
         targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
-        sentenceWithBlank = "Saya punya satu tiket bioskop lebih, kamu mau ikut? (arti 多余 = ________)",
+        sentenceWithBlank = "Arti dari 「多余」 adalah ________.",
         options = listOf("sukses sempurna", "salah paham", "berlebihan", "krisis"),
         correctAnswer = "berlebihan",
         audioToSpeak = "我这里有一张多余的电影票你去吗。"
@@ -318,7 +318,7 @@ val bab254Stage6Part2Exercises = listOf(
         targetHanzi = "地铁站 周边 开了 很多 便利店 和 咖啡馆",
         targetPinyin = "Dìtiězhàn zhōubiān kāile hěnduō biànlìdiàn hé kāfēiguǎn",
         targetTranslation = "Di sekitar stasiun MRT buka banyak minimarket dan kafe.",
-        sentenceWithBlank = "Di sekitar stasiun MRT buka banyak minimarket dan kafe. (arti 拐弯 = ________)",
+        sentenceWithBlank = "Arti dari 「拐弯」 adalah ________.",
         options = listOf("krisis", "salah paham", "sukses sempurna", "berbelok"),
         correctAnswer = "berbelok",
         audioToSpeak = "地铁站周边开了很多便利店和咖啡馆。"

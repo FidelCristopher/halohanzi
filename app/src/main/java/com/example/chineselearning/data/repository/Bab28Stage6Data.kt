@@ -148,7 +148,7 @@ val bab28Stage6Part1Exercises = listOf(
         targetHanzi = "我 休息 一会儿 就 来",
         targetPinyin = "Wǒ xiūxi yíhuìér jiù lái",
         targetTranslation = "Saya istirahat sebentar lalu datang.",
-        sentenceWithBlank = "Saya istirahat sebentar lalu datang. (arti 一会儿 = ________)",
+        sentenceWithBlank = "Saya istirahat ________ lalu datang.",
         options = listOf("partikel derajat", "paling", "sebentar", "dibandingkan dengan"),
         correctAnswer = "sebentar",
         audioToSpeak = "我休息一会儿就来。"
@@ -318,7 +318,7 @@ val bab28Stage6Part2Exercises = listOf(
         targetHanzi = "请坐 一会儿 菜马上 就端 上来 了",
         targetPinyin = "Qǐngzuò yíhuìér càimǎshàng jiùduān shànglái le",
         targetTranslation = "Silakan duduk sebentar, makanannya segera dihidangkan.",
-        sentenceWithBlank = "Silakan duduk sebentar, makanannya segera dihidangkan. (arti 一会儿 = ________)",
+        sentenceWithBlank = "Silakan duduk ________, makanannya segera dihidangkan.",
         options = listOf("dibandingkan dengan", "paling", "partikel derajat", "sebentar"),
         correctAnswer = "sebentar",
         audioToSpeak = "请坐一会儿菜马上就端上来了。"

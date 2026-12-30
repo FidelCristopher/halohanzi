@@ -148,7 +148,7 @@ val bab34Stage2Part1Exercises = listOf(
         targetHanzi = "我饿 了 先 吃饭 吧",
         targetPinyin = "Wǒè le xiān chīfàn ba",
         targetTranslation = "Saya lapar, makan dulu yuk.",
-        sentenceWithBlank = "Saya lapar, makan dulu yuk. (arti 饿 = ________)",
+        sentenceWithBlank = "Saya ________, makan dulu yuk.",
         options = listOf("kue tart", "haus", "lapar", "kenyang"),
         correctAnswer = "lapar",
         audioToSpeak = "我饿了先吃饭吧。"
@@ -318,7 +318,7 @@ val bab34Stage2Part2Exercises = listOf(
         targetHanzi = "这杯 咖啡 我不 加糖 喜欢 原味的",
         targetPinyin = "Zhèbēi kāfēi wǒbù jiātáng xǐhuan yuánwèide",
         targetTranslation = "Kopi ini saya tidak pakai gula, suka rasa aslinya.",
-        sentenceWithBlank = "Kopi ini saya tidak pakai gula, suka rasa aslinya. (arti 甜 = ________)",
+        sentenceWithBlank = "Arti dari 「甜」 adalah ________.",
         options = listOf("kenyang", "haus", "kue tart", "manis"),
         correctAnswer = "manis",
         audioToSpeak = "这杯咖啡我不加糖喜欢原味的。"

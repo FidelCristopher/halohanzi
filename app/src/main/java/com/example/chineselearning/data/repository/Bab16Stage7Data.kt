@@ -148,7 +148,7 @@ val bab16Stage7Part1Exercises = listOf(
         targetHanzi = "大家 晚上 好 呀",
         targetPinyin = "Dàjiā wǎnshang hǎo ya",
         targetTranslation = "Selamat malam semuanya.",
-        sentenceWithBlank = "Selamat malam semuanya. (arti 大家 = ________)",
+        sentenceWithBlank = "Arti dari 「大家」 adalah ________.",
         options = listOf("semua orang", "rumah sakit", "sakit", "berobat"),
         correctAnswer = "semua orang",
         audioToSpeak = "大家晚上好呀。"
@@ -318,7 +318,7 @@ val bab16Stage7Part2Exercises = listOf(
         targetHanzi = "下课后 有的 同学 聊天 有的 看书",
         targetPinyin = "Xiàkèhòu yǒude tóngxué liáotiān yǒude kànshū",
         targetTranslation = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca.",
-        sentenceWithBlank = "Setelah kelas, sebagian siswa mengobrol dan sebagian membaca. (arti 有的 = ________)",
+        sentenceWithBlank = "Setelah kelas, ________ siswa mengobrol dan sebagian membaca.",
         options = listOf("sakit", "berobat", "sebagian", "rumah sakit"),
         correctAnswer = "sebagian",
         audioToSpeak = "下课后有的同学聊天有的看书。"

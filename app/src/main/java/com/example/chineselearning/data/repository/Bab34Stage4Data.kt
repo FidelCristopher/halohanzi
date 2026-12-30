@@ -148,7 +148,7 @@ val bab34Stage4Part1Exercises = listOf(
         targetHanzi = "请再 来 一 碗 汤",
         targetPinyin = "Qǐngzài lái yì wǎn tāng",
         targetTranslation = "Tolong tambah semangkuk sup lagi.",
-        sentenceWithBlank = "Tolong tambah semangkuk sup lagi. (arti 碗 = ________)",
+        sentenceWithBlank = "Tolong tambah se________ sup lagi.",
         options = listOf("kenyang", "haus", "kue tart", "mangkuk"),
         correctAnswer = "mangkuk",
         audioToSpeak = "请再来一碗汤。"
@@ -318,7 +318,7 @@ val bab34Stage4Part2Exercises = listOf(
         targetHanzi = "我把刚 洗好的 盘子 和碗 放进 橱柜里",
         targetPinyin = "Wǒbǎgāng xǐhǎode pánzi héwǎn fàngjìn chúguìlǐ",
         targetTranslation = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur.",
-        sentenceWithBlank = "Saya menaruh piring dan mangkuk yang baru dicuci ke lemari dapur. (arti 勺子 = ________)",
+        sentenceWithBlank = "Arti dari 「勺子」 adalah ________.",
         options = listOf("kenyang", "haus", "kue tart", "sendok"),
         correctAnswer = "sendok",
         audioToSpeak = "我把刚洗好的盘子和碗放进橱柜里。"

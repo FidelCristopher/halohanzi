@@ -148,7 +148,7 @@ val bab255Stage4Part1Exercises = listOf(
         targetHanzi = "周末 广场上 聚集 了 很多 散步 的 民众",
         targetPinyin = "Zhōumò guǎngchǎngshàng jùjí le hěnduō sànbù de mínzhòng",
         targetTranslation = "Akhir pekan di alun-alun berkumpul banyak warga yang berjalan santai.",
-        sentenceWithBlank = "Akhir pekan di alun-alun berkumpul banyak warga yang berjalan santai. (arti 民众 = ________)",
+        sentenceWithBlank = "Arti dari 「民众」 adalah ________.",
         options = listOf("rakyat", "multimedia", "media baru", "penyiar"),
         correctAnswer = "rakyat",
         audioToSpeak = "周末广场上聚集了很多散步的民众。"
@@ -318,7 +318,7 @@ val bab255Stage4Part2Exercises = listOf(
         targetHanzi = "处理 团队 事务 一定要 做到 公平 公 正",
         targetPinyin = "Chǔlǐ tuánduì shìwù yídìngyào zuòdào gōngpíng gōng zhèng",
         targetTranslation = "Menangani urusan tim harus dilakukan secara adil dan objektif.",
-        sentenceWithBlank = "Menangani urusan tim harus dilakukan secara adil dan objektif. (arti 群众 = ________)",
+        sentenceWithBlank = "Arti dari 「群众」 adalah ________.",
         options = listOf("penyiar", "massa", "media baru", "multimedia"),
         correctAnswer = "massa",
         audioToSpeak = "处理团队事务一定要做到公平公正。"

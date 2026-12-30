@@ -148,7 +148,7 @@ val bab265Stage2Part1Exercises = listOf(
         targetHanzi = "这座 国际化 都市 拥有 非常 多元的 饮食 文化",
         targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
         targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
-        sentenceWithBlank = "Kota internasional ini memiliki budaya kuliner yang sangat beragam. (arti 多元 = ________)",
+        sentenceWithBlank = "Kota internasional ini memiliki budaya kuliner yang sangat ________.",
         options = listOf("melestarikan & meneruskan", "belajar dari pengalaman lain", "mewarisi", "beragam"),
         correctAnswer = "beragam",
         audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
@@ -318,7 +318,7 @@ val bab265Stage2Part2Exercises = listOf(
         targetHanzi = "他 性格 热情 很快就 融入 了 新 集体",
         targetPinyin = "Tā xìnggé rèqíng hěnkuàijiù róngrù le xīn jítǐ",
         targetTranslation = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru.",
-        sentenceWithBlank = "Dia berkepribadian hangat sehingga cepat berbaur dengan tim baru. (arti 融合 = ________)",
+        sentenceWithBlank = "Arti dari 「融合」 adalah ________.",
         options = listOf("belajar dari pengalaman lain", "mewarisi", "melestarikan & meneruskan", "berpadu"),
         correctAnswer = "berpadu",
         audioToSpeak = "他性格热情很快就融入了新集体。"

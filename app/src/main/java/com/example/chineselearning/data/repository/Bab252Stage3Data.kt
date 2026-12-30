@@ -148,7 +148,7 @@ val bab252Stage3Part1Exercises = listOf(
         targetHanzi = "表姐 大学 毕业 后 考取 了 会计 证书",
         targetPinyin = "Biǎojiě dàxué bìyè hòu kǎoqǔ le kuàijì zhèngshū",
         targetTranslation = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan.",
-        sentenceWithBlank = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan. (arti 会计 = ________)",
+        sentenceWithBlank = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat ________.",
         options = listOf("memantau", "transparan", "mengawasi", "akuntan"),
         correctAnswer = "akuntan",
         audioToSpeak = "表姐大学毕业后考取了会计证书。"
@@ -318,7 +318,7 @@ val bab252Stage3Part2Exercises = listOf(
         targetHanzi = "今天 降温 幅度 很大 出门 多穿 衣服",
         targetPinyin = "Jīntiān jiàngwēn fúdù hěndà chūmén duōchuān yīfu",
         targetTranslation = "Penurunan suhu hari ini besar sekali, pakai baju lebih tebal.",
-        sentenceWithBlank = "Penurunan suhu hari ini besar sekali, pakai baju lebih tebal. (arti 年度 = ________)",
+        sentenceWithBlank = "Arti dari 「年度」 adalah ________.",
         options = listOf("memantau", "tahunan", "transparan", "mengawasi"),
         correctAnswer = "tahunan",
         audioToSpeak = "今天降温幅度很大出门多穿衣服。"

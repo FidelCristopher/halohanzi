@@ -148,7 +148,7 @@ val bab37Stage5Part1Exercises = listOf(
         targetHanzi = "桌子 中间 放着 花瓶",
         targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
         targetTranslation = "Di tengah meja diletakkan vas bunga.",
-        sentenceWithBlank = "Di tengah meja diletakkan vas bunga. (arti 中 = ________)",
+        sentenceWithBlank = "Di ________ meja diletakkan vas bunga.",
         options = listOf("barat", "tengah", "arah timur", "timur"),
         correctAnswer = "tengah",
         audioToSpeak = "桌子中间放着花瓶。"
@@ -318,7 +318,7 @@ val bab37Stage5Part2Exercises = listOf(
         targetHanzi = "请站在 队伍中间 方便 大家 一起拍 合照",
         targetPinyin = "Qǐngzhànzài duìwuzhōngjiān fāngbiàn dàjiā yìqǐpāi hézhào",
         targetTranslation = "Silakan berdiri di tengah barisan agar mudah berfoto bersama.",
-        sentenceWithBlank = "Silakan berdiri di tengah barisan agar mudah berfoto bersama. (arti 中间 = ________)",
+        sentenceWithBlank = "Silakan berdiri ________ barisan agar mudah berfoto bersama.",
         options = listOf("timur", "di tengah", "barat", "arah timur"),
         correctAnswer = "di tengah",
         audioToSpeak = "请站在队伍中间方便大家一起拍合照。"

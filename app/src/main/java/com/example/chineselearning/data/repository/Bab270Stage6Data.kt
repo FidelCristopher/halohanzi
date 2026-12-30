@@ -148,7 +148,7 @@ val bab270Stage6Part1Exercises = listOf(
         targetHanzi = "小提琴家 在 音乐厅 精彩 演奏 了 经典 名曲",
         targetPinyin = "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ",
         targetTranslation = "Pemain biola memainkan karya klasik dengan memukau di gedung konser.",
-        sentenceWithBlank = "Pemain biola memainkan karya klasik dengan memukau di gedung konser. (arti 演奏 = ________)",
+        sentenceWithBlank = "Arti dari 「演奏」 adalah ________.",
         options = listOf("sangat besar", "evolusi", "memainkan alat musik", "mengoptimalkan"),
         correctAnswer = "memainkan alat musik",
         audioToSpeak = "小提琴家在音乐厅精彩演奏了经典名曲。"
@@ -318,7 +318,7 @@ val bab270Stage6Part2Exercises = listOf(
         targetHanzi = "周末 舅舅 开车带 我们 去 郊外 摘 草莓",
         targetPinyin = "Zhōumò jiùjiu kāichēdài wǒmen qù jiāowài zhāi cǎoméi",
         targetTranslation = "Akhir pekan Paman menyetir mengajak kami memetik stroberi di pinggiran kota.",
-        sentenceWithBlank = "Akhir pekan Paman menyetir mengajak kami memetik stroberi di pinggiran kota. (arti 就读 = ________)",
+        sentenceWithBlank = "Arti dari 「就读」 adalah ________.",
         options = listOf("evolusi", "menempuh pendidikan di", "sangat besar", "mengoptimalkan"),
         correctAnswer = "menempuh pendidikan di",
         audioToSpeak = "周末舅舅开车带我们去郊外摘草莓。"

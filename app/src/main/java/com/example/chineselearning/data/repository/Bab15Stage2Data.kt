@@ -148,7 +148,7 @@ val bab15Stage2Part1Exercises = listOf(
         targetHanzi = "喂 请问 您 是 哪位",
         targetPinyin = "Wèi qǐngwèn nín shì nǎwèi",
         targetTranslation = "Halo, permisi ini dengan siapa?",
-        sentenceWithBlank = "Halo, permisi ini dengan siapa? (arti 喂 = ________)",
+        sentenceWithBlank = "________, permisi ini dengan siapa?",
         options = listOf("telepon", "ponsel", "halo (saat menelepon)", "berbicara"),
         correctAnswer = "halo (saat menelepon)",
         audioToSpeak = "喂请问您是哪位。"
@@ -318,7 +318,7 @@ val bab15Stage2Part2Exercises = listOf(
         targetHanzi = "喂你好 现在 方便 接 电话 吗",
         targetPinyin = "Wèinǐhǎo xiànzài fāngbiàn jiē diànhuà ma",
         targetTranslation = "Halo, apakah sekarang sedang sempat angkat telepon?",
-        sentenceWithBlank = "Halo, apakah sekarang sedang sempat angkat telepon? (arti 喂 = ________)",
+        sentenceWithBlank = "________, apakah sekarang sedang sempat angkat telepon?",
         options = listOf("berbicara", "telepon", "halo (saat menelepon)", "ponsel"),
         correctAnswer = "halo (saat menelepon)",
         audioToSpeak = "喂你好现在方便接电话吗。"

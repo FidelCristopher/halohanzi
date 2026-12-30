@@ -148,7 +148,7 @@ val bab255Stage6Part1Exercises = listOf(
         targetHanzi = "只要 踏实 付出 努力 总会 有 回报 的",
         targetPinyin = "Zhǐyào tāshi fùchū nǔlì zǒnghuì yǒu huíbào de",
         targetTranslation = "Asal berusaha dengan tekun, pasti akan ada hasilnya.",
-        sentenceWithBlank = "Asal berusaha dengan tekun, pasti akan ada hasilnya. (arti 回报 = ________)",
+        sentenceWithBlank = "Arti dari 「回报」 adalah ________.",
         options = listOf("media baru", "balasan", "multimedia", "penyiar"),
         correctAnswer = "balasan",
         audioToSpeak = "只要踏实付出努力总会有回报的。"
@@ -318,7 +318,7 @@ val bab255Stage6Part2Exercises = listOf(
         targetHanzi = "书房 里的 杂物 太多 周末 得 整理 一下",
         targetPinyin = "Shūfáng lǐde záwù tàiduō zhōumò děi zhěnglǐ yíxià",
         targetTranslation = "Barang campur aduk di ruang belajar terlalu banyak, akhir pekan harus dirapikan.",
-        sentenceWithBlank = "Barang campur aduk di ruang belajar terlalu banyak, akhir pekan harus dirapikan. (arti 听话 = ________)",
+        sentenceWithBlank = "Arti dari 「听话」 adalah ________.",
         options = listOf("penyiar", "patuh", "multimedia", "media baru"),
         correctAnswer = "patuh",
         audioToSpeak = "书房里的杂物太多周末得整理一下。"

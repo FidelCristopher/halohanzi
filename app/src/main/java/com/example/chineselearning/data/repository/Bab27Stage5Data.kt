@@ -148,7 +148,7 @@ val bab27Stage5Part1Exercises = listOf(
         targetHanzi = "祝 大家 周末 快乐",
         targetPinyin = "Zhù dàjiā zhōumò kuàilè",
         targetTranslation = "Selamat berakhir pekan semuanya.",
-        sentenceWithBlank = "Selamat berakhir pekan semuanya. (arti 快乐 = ________)",
+        sentenceWithBlank = "Arti dari 「快乐」 adalah ________.",
         options = listOf("bunga", "melukis", "bahagia", "hobi"),
         correctAnswer = "bahagia",
         audioToSpeak = "祝大家周末快乐。"
@@ -318,7 +318,7 @@ val bab27Stage5Part2Exercises = listOf(
         targetHanzi = "和家人 在一起 的时光 总是 简单又 快乐",
         targetPinyin = "Héjiārén zàiyìqǐ deshíguāng zǒngshì jiǎndānyòu kuàilè",
         targetTranslation = "Waktu bersama keluarga selalu sederhana dan membahagiakan.",
-        sentenceWithBlank = "Waktu bersama keluarga selalu sederhana dan membahagiakan. (arti 快乐 = ________)",
+        sentenceWithBlank = "Waktu bersama keluarga selalu sederhana dan mem________kan.",
         options = listOf("hobi", "bahagia", "bunga", "melukis"),
         correctAnswer = "bahagia",
         audioToSpeak = "和家人在一起的时光总是简单又快乐。"

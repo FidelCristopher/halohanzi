@@ -148,7 +148,7 @@ val bab3Stage2Part1Exercises = listOf(
         targetHanzi = "下午 三 点 见",
         targetPinyin = "Xiàwǔ sān diǎn jiàn",
         targetTranslation = "Sampai jumpa pukul tiga sore.",
-        sentenceWithBlank = "Sampai jumpa pukul tiga sore. (arti 三 = ________)",
+        sentenceWithBlank = "Sampai jumpa pukul ________ sore.",
         options = listOf("dua", "tiga", "satu", "empat"),
         correctAnswer = "tiga",
         audioToSpeak = "下午三点见。"
@@ -318,7 +318,7 @@ val bab3Stage2Part2Exercises = listOf(
         targetHanzi = "我们 班有 三 位 印尼 同学",
         targetPinyin = "Wǒmen bānyǒu sān wèi Yìnní tóngxué",
         targetTranslation = "Di kelas kami ada tiga teman dari Indonesia.",
-        sentenceWithBlank = "Di kelas kami ada tiga teman dari Indonesia. (arti 三 = ________)",
+        sentenceWithBlank = "Di kelas kami ada ________ teman dari Indonesia.",
         options = listOf("dua", "tiga", "empat", "satu"),
         correctAnswer = "tiga",
         audioToSpeak = "我们班有三位印尼同学。"

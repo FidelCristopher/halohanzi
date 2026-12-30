@@ -148,7 +148,7 @@ val bab5Stage6Part1Exercises = listOf(
         targetHanzi = "你 吃 早饭 了 吗",
         targetPinyin = "Nǐ chī zǎofàn le ma",
         targetTranslation = "Kamu sudah sarapan?",
-        sentenceWithBlank = "Kamu sudah sarapan? (arti 早饭 = ________)",
+        sentenceWithBlank = "Kamu sudah ________?",
         options = listOf("pagi hari", "sarapan", "pagi menjelang siang", "pagi"),
         correctAnswer = "sarapan",
         audioToSpeak = "你吃早饭了吗。"
@@ -318,7 +318,7 @@ val bab5Stage6Part2Exercises = listOf(
         targetHanzi = "中午 我和 同学 一起 吃 午饭",
         targetPinyin = "Zhōngwǔ wǒhé tóngxué yìqǐ chī wǔfàn",
         targetTranslation = "Siang ini saya makan siang bersama teman sekelas.",
-        sentenceWithBlank = "Siang ini saya makan siang bersama teman sekelas. (arti 午饭 = ________)",
+        sentenceWithBlank = "Siang ini saya ________ bersama teman sekelas.",
         options = listOf("pagi hari", "makan siang", "pagi", "pagi menjelang siang"),
         correctAnswer = "makan siang",
         audioToSpeak = "中午我和同学一起吃午饭。"

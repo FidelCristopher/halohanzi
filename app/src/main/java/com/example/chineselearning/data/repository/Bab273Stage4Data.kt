@@ -148,7 +148,7 @@ val bab273Stage4Part1Exercises = listOf(
         targetHanzi = "许多 专家 非常 看好 新能源 产业 的 未来",
         targetPinyin = "Xǔduō zhuānjiā fēicháng kànhǎo xīnnéngyuán chǎnyè de wèilái",
         targetTranslation = "Banyak pakar sangat optimis terhadap masa depan industri energi baru.",
-        sentenceWithBlank = "Banyak pakar sangat optimis terhadap masa depan industri energi baru. (arti 看好 = ________)",
+        sentenceWithBlank = "Banyak pakar sangat ________ terhadap masa depan industri energi baru.",
         options = listOf("lancar jaya tanpa hambatan", "serba bisa", "optimis", "idiom"),
         correctAnswer = "optimis",
         audioToSpeak = "许多专家非常看好新能源产业的未来。"
@@ -318,7 +318,7 @@ val bab273Stage4Part2Exercises = listOf(
         targetHanzi = "网上 遇到 陌生 链接别 乱点 以免 上当 受骗",
         targetPinyin = "Wǎngshàng yùdào mòshēng liànjiēbié luàndiǎn yǐmiǎn shàngdàng shòupiàn",
         targetTranslation = "Jangan sembarang klik tautan asing di internet agar tidak tertipu.",
-        sentenceWithBlank = "Jangan sembarang klik tautan asing di internet agar tidak tertipu. (arti 不至于 = ________)",
+        sentenceWithBlank = "Arti dari 「不至于」 adalah ________.",
         options = listOf("idiom", "serba bisa", "lancar jaya tanpa hambatan", "tidak sampai"),
         correctAnswer = "tidak sampai",
         audioToSpeak = "网上遇到陌生链接别乱点以免上当受骗。"

@@ -148,7 +148,7 @@ val bab54Stage3Part1Exercises = listOf(
         targetHanzi = "我 几乎 每天 都喝 绿茶",
         targetPinyin = "Wǒ jīhū měitiān dōuhē lǜchá",
         targetTranslation = "Saya hampir setiap hari minum teh hijau.",
-        sentenceWithBlank = "Saya hampir setiap hari minum teh hijau. (arti 几乎 = ________)",
+        sentenceWithBlank = "Saya ________ setiap hari minum teh hijau.",
         options = listOf("harus", "sepatutnya", "seharusnya", "hampir"),
         correctAnswer = "hampir",
         audioToSpeak = "我几乎每天都喝绿茶。"
@@ -318,7 +318,7 @@ val bab54Stage3Part2Exercises = listOf(
         targetHanzi = "只要用心 准备明天的 面试你 一定能够 发挥出 最佳水平",
         targetPinyin = "Zhǐyàoyòngxīn zhǔnbèimíngtiānde miànshìnǐ yídìngnénggòu fāhuīchū zuìjiāshuǐpíng",
         targetTranslation = "Asalkan disiapkan sungguh-sungguh, wawancara besok kamu pasti bisa tampil maksimal.",
-        sentenceWithBlank = "Asalkan disiapkan sungguh-sungguh, wawancara besok kamu pasti bisa tampil maksimal. (arti 一定 = ________)",
+        sentenceWithBlank = "Asalkan disiapkan sungguh-sungguh, wawancara besok kamu ________ bisa tampil maksimal.",
         options = listOf("harus", "sepatutnya", "pasti", "seharusnya"),
         correctAnswer = "pasti",
         audioToSpeak = "只要用心准备明天的面试你一定能够发挥出最佳水平。"

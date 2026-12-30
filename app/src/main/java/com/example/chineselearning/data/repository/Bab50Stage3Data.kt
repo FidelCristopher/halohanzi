@@ -148,7 +148,7 @@ val bab50Stage3Part1Exercises = listOf(
         targetHanzi = "祝 你 新年 快乐 万事如意",
         targetPinyin = "Zhù nǐ xīnnián kuàilè wànshìrúyì",
         targetTranslation = "Selamat Tahun Baru, semoga segala urusan lancar.",
-        sentenceWithBlank = "Selamat Tahun Baru, semoga segala urusan lancar. (arti 新年 = ________)",
+        sentenceWithBlank = "Selamat ________, semoga segala urusan lancar.",
         options = listOf("setelah", "dahulu", "kemudian", "tahun baru"),
         correctAnswer = "tahun baru",
         audioToSpeak = "祝你新年快乐万事如意。"
@@ -318,7 +318,7 @@ val bab50Stage3Part2Exercises = listOf(
         targetHanzi = "每逢新年 前夕 家家户户 都会认真 打扫卫生贴 春联",
         targetPinyin = "Měiféngxīnnián qiánxī jiājiāhùhù dōuhuìrènzhēn dǎsǎowèishēngtiē chūnlián",
         targetTranslation = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi.",
-        sentenceWithBlank = "Menjelang Tahun Baru setiap keluarga membersihkan rumah dan menempel bait musim semi. (arti 周末 = ________)",
+        sentenceWithBlank = "Arti dari 「周末」 adalah ________.",
         options = listOf("kemudian", "akhir pekan", "setelah", "dahulu"),
         correctAnswer = "akhir pekan",
         audioToSpeak = "每逢新年前夕家家户户都会认真打扫卫生贴春联。"

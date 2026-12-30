@@ -148,7 +148,7 @@ val bab244Stage5Part1Exercises = listOf(
         targetHanzi = "借阅 图书馆 的 书籍 要 爱护 别 损坏",
         targetPinyin = "Jièyuè túshūguǎn de shūjí yào àihù bié sǔnhuài",
         targetTranslation = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak.",
-        sentenceWithBlank = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak. (arti 损坏 = ________)",
+        sentenceWithBlank = "Arti dari 「损坏」 adalah ________.",
         options = listOf("merusak", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "merusak",
         audioToSpeak = "借阅图书馆的书籍要爱护别损坏。"
@@ -318,7 +318,7 @@ val bab244Stage5Part2Exercises = listOf(
         targetHanzi = "他 讲 故事 时的 表情 非常 夸张 有趣",
         targetPinyin = "Tā jiǎng gùshi shíde biǎoqíng fēicháng kuāzhāng yǒuqù",
         targetTranslation = "Ekspresinya saat bercerita sangat berlebihan dan lucu.",
-        sentenceWithBlank = "Ekspresinya saat bercerita sangat berlebihan dan lucu. (arti 损伤 = ________)",
+        sentenceWithBlank = "Arti dari 「损伤」 adalah ________.",
         options = listOf("pabrikan", "memperluas", "cedera", "mendirikan usaha"),
         correctAnswer = "cedera",
         audioToSpeak = "他讲故事时的表情非常夸张有趣。"

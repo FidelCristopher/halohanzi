@@ -148,7 +148,7 @@ val bab30Stage5Part1Exercises = listOf(
         targetHanzi = "门开 着 呢 请 进",
         targetPinyin = "Ménkāi zhe ne qǐng jìn",
         targetTranslation = "Pintunya terbuka, silakan masuk.",
-        sentenceWithBlank = "Pintunya terbuka, silakan masuk. (arti 时 = ________)",
+        sentenceWithBlank = "Arti dari 「时」 adalah ________.",
         options = listOf("pekan", "mal", "saat", "sepuluh ribu"),
         correctAnswer = "saat",
         audioToSpeak = "门开着呢请进。"
@@ -318,7 +318,7 @@ val bab30Stage5Part2Exercises = listOf(
         targetHanzi = "晚上 看书时 记得 打开 书桌 台灯",
         targetPinyin = "Wǎnshang kànshūshí jìde dǎkāi shūzhuō táidēng",
         targetTranslation = "Saat membaca malam ingat nyalakan lampu meja belajar.",
-        sentenceWithBlank = "Saat membaca malam ingat nyalakan lampu meja belajar. (arti 时 = ________)",
+        sentenceWithBlank = "________ membaca malam ingat nyalakan lampu meja belajar.",
         options = listOf("saat", "sepuluh ribu", "pekan", "mal"),
         correctAnswer = "saat",
         audioToSpeak = "晚上看书时记得打开书桌台灯。"

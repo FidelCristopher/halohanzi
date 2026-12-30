@@ -148,7 +148,7 @@ val bab231Stage5Part1Exercises = listOf(
         targetHanzi = "我 刚才 和 司机 通话 了 五分钟",
         targetPinyin = "Wǒ gāngcái hé sījī tōnghuà le wǔfēnzhōng",
         targetTranslation = "Saya barusan berbicara di telepon dengan sopir selama lima menit.",
-        sentenceWithBlank = "Saya barusan berbicara di telepon dengan sopir selama lima menit. (arti 通话 = ________)",
+        sentenceWithBlank = "Saya barusan ________ dengan sopir selama lima menit.",
         options = listOf("truk barang", "penerbangan", "berbicara di telepon", "pelabuhan"),
         correctAnswer = "berbicara di telepon",
         audioToSpeak = "我刚才和司机通话了五分钟。"
@@ -318,7 +318,7 @@ val bab231Stage5Part2Exercises = listOf(
         targetHanzi = "我们 在 候机室 里 愉快 地 交谈",
         targetPinyin = "Wǒmen zài hòujīshì lǐ yúkuài de jiāotán",
         targetTranslation = "Kami berbincang dengan santai di ruang tunggu bandara.",
-        sentenceWithBlank = "Kami berbincang dengan santai di ruang tunggu bandara. (arti 通讯 = ________)",
+        sentenceWithBlank = "Arti dari 「通讯」 adalah ________.",
         options = listOf("komunikasi", "penerbangan", "truk barang", "pelabuhan"),
         correctAnswer = "komunikasi",
         audioToSpeak = "我们在候机室里愉快地交谈。"

@@ -148,7 +148,7 @@ val bab239Stage5Part1Exercises = listOf(
         targetHanzi = "周末 我们 开车 去 郊外 露营 野餐",
         targetPinyin = "Zhōumò wǒmen kāichē qù jiāowài lùyíng yěcān",
         targetTranslation = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik.",
-        sentenceWithBlank = "Akhir pekan kami menyetir ke pinggiran kota untuk berkemah dan piknik. (arti 外来 = ________)",
+        sentenceWithBlank = "Arti dari 「外来」 adalah ________.",
         options = listOf("dari luar", "merek dagang", "pengeluaran", "perdagangan"),
         correctAnswer = "dari luar",
         audioToSpeak = "周末我们开车去郊外露营野餐。"
@@ -318,7 +318,7 @@ val bab239Stage5Part2Exercises = listOf(
         targetHanzi = "我 的 小 外甥 今年 刚 上 小学",
         targetPinyin = "Wǒ de xiǎo wàisheng jīnnián gāng shàng xiǎoxué",
         targetTranslation = "Keponakan laki-laki saya tahun ini baru masuk sekolah dasar.",
-        sentenceWithBlank = "Keponakan laki-laki saya tahun ini baru masuk sekolah dasar. (arti 郊外 = ________)",
+        sentenceWithBlank = "Arti dari 「郊外」 adalah ________.",
         options = listOf("merek dagang", "perdagangan", "pinggiran kota", "pengeluaran"),
         correctAnswer = "pinggiran kota",
         audioToSpeak = "我的小外甥今年刚上小学。"

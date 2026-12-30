@@ -148,7 +148,7 @@ val bab40Stage1Part1Exercises = listOf(
         targetHanzi = "我们 班级 气氛 很 好",
         targetPinyin = "Wǒmen bānjí qìfēn hěn hǎo",
         targetTranslation = "Suasana kelas kami sangat baik.",
-        sentenceWithBlank = "Suasana kelas kami sangat baik. (arti 班级 = ________)",
+        sentenceWithBlank = "Arti dari 「班级」 adalah ________.",
         options = listOf("tingkat kelas", "lingkungan sekolah", "rombongan belajar", "SMP"),
         correctAnswer = "rombongan belajar",
         audioToSpeak = "我们班级气氛很好。"
@@ -318,7 +318,7 @@ val bab40Stage1Part2Exercises = listOf(
         targetHanzi = "他在八 年级三班 学习 成绩 一直很 优秀",
         targetPinyin = "Tāzàibā niánjísānbān xuéxí chéngjì yìzhíhěn yōuxiù",
         targetTranslation = "Ia di kelas delapan tiga, prestasi belajarnya selalu sangat baik.",
-        sentenceWithBlank = "Ia di kelas delapan tiga, prestasi belajarnya selalu sangat baik. (arti 年级 = ________)",
+        sentenceWithBlank = "Arti dari 「年级」 adalah ________.",
         options = listOf("SMP", "lingkungan sekolah", "tingkat kelas", "rombongan belajar"),
         correctAnswer = "tingkat kelas",
         audioToSpeak = "他在八年级三班学习成绩一直很优秀。"

@@ -148,7 +148,7 @@ val bab11Stage8Part1Exercises = listOf(
         targetHanzi = "我 正在 学 汉语",
         targetPinyin = "Wǒ zhèngzài xué Hànyǔ",
         targetTranslation = "Saya sedang belajar bahasa Mandarin.",
-        sentenceWithBlank = "Saya sedang belajar bahasa Mandarin. (arti 汉语 = ________)",
+        sentenceWithBlank = "Saya sedang belajar ________.",
         options = listOf("bahasa Mandarin (lisan)", "sekolah menengah", "sekolah", "sekolah dasar (SD)"),
         correctAnswer = "bahasa Mandarin (lisan)",
         audioToSpeak = "我正在学汉语。"
@@ -318,7 +318,7 @@ val bab11Stage8Part2Exercises = listOf(
         targetHanzi = "学汉语 让我 认识了 很多 新 朋友",
         targetPinyin = "XuéHànyǔ ràngwǒ rènshile hěnduō xīn péngyou",
         targetTranslation = "Belajar bahasa Mandarin membuat saya mengenal banyak teman baru.",
-        sentenceWithBlank = "Belajar bahasa Mandarin membuat saya mengenal banyak teman baru. (arti 汉语 = ________)",
+        sentenceWithBlank = "Belajar ________ membuat saya mengenal banyak teman baru.",
         options = listOf("sekolah dasar (SD)", "bahasa Mandarin (lisan)", "sekolah menengah", "sekolah"),
         correctAnswer = "bahasa Mandarin (lisan)",
         audioToSpeak = "学汉语让我认识了很多新朋友。"

@@ -148,7 +148,7 @@ val bab39Stage5Part1Exercises = listOf(
         targetHanzi = "请帮 我们 拍张 照 吧",
         targetPinyin = "Qǐngbāng wǒmen pāizhāng zhào ba",
         targetTranslation = "Tolong bantu ambilkan foto kami ya.",
-        sentenceWithBlank = "Tolong bantu ambilkan foto kami ya. (arti 拍照 = ________)",
+        sentenceWithBlank = "Arti dari 「拍照」 adalah ________.",
         options = listOf("paspor", "wisatawan", "mengambil foto", "hotel"),
         correctAnswer = "mengambil foto",
         audioToSpeak = "请帮我们拍张照吧。"
@@ -318,7 +318,7 @@ val bab39Stage5Part2Exercises = listOf(
         targetHanzi = "博物馆 部分展厅 禁止 拍照请 大家留意 提示牌",
         targetPinyin = "Bówùguǎn bùfenzhǎntīng jìnzhǐ pāizhàoqǐng dàjiāliúyì tíshìpái",
         targetTranslation = "Sebagian ruang pamer museum dilarang memotret, harap perhatikan papan petunjuk.",
-        sentenceWithBlank = "Sebagian ruang pamer museum dilarang memotret, harap perhatikan papan petunjuk. (arti 国家 = ________)",
+        sentenceWithBlank = "Arti dari 「国家」 adalah ________.",
         options = listOf("paspor", "negara", "wisatawan", "hotel"),
         correctAnswer = "negara",
         audioToSpeak = "博物馆部分展厅禁止拍照请大家留意提示牌。"

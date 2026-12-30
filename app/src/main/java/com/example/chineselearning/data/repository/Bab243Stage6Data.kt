@@ -148,7 +148,7 @@ val bab243Stage6Part1Exercises = listOf(
         targetHanzi = "没带伞 他 在 路上 淋得 浑身 湿透",
         targetPinyin = "Méidàisǎn tā zài lùshàng línde húnshēn shītòu",
         targetTranslation = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan.",
-        sentenceWithBlank = "Tidak membawa payung, dia kehujanan sampai basah kuyup di jalan. (arti 淋 = ________)",
+        sentenceWithBlank = "Tidak membawa payung, dia ________ sampai basah kuyup di jalan.",
         options = listOf("bersemangat maju", "memimpin", "kehujanan", "pegawai"),
         correctAnswer = "kehujanan",
         audioToSpeak = "没带伞他在路上淋得浑身湿透。"
@@ -318,7 +318,7 @@ val bab243Stage6Part2Exercises = listOf(
         targetHanzi = "保护 森林 严禁 随意 乱 砍 树木",
         targetPinyin = "Bǎohù sēnlín yánjìn suíyì luàn kǎn shùmù",
         targetTranslation = "Lindungi hutan, dilarang keras menebang pohon sembarangan.",
-        sentenceWithBlank = "Lindungi hutan, dilarang keras menebang pohon sembarangan. (arti 灭 = ________)",
+        sentenceWithBlank = "Arti dari 「灭」 adalah ________.",
         options = listOf("memimpin", "pegawai", "padam", "bersemangat maju"),
         correctAnswer = "padam",
         audioToSpeak = "保护森林严禁随意乱砍树木。"

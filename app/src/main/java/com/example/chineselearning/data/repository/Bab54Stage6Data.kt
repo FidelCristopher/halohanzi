@@ -148,7 +148,7 @@ val bab54Stage6Part1Exercises = listOf(
         targetHanzi = "为了 健康我 开始 坚持 早睡",
         targetPinyin = "Wèile jiànkāngwǒ kāishǐ jiānchí zǎoshuì",
         targetTranslation = "Demi kesehatan saya mulai rutin tidur lebih awal.",
-        sentenceWithBlank = "Demi kesehatan saya mulai rutin tidur lebih awal. (arti 为了 = ________)",
+        sentenceWithBlank = "________ kesehatan saya mulai rutin tidur lebih awal.",
         options = listOf("sepatutnya", "harus", "demi", "seharusnya"),
         correctAnswer = "demi",
         audioToSpeak = "为了健康我开始坚持早睡。"
@@ -318,7 +318,7 @@ val bab54Stage6Part2Exercises = listOf(
         targetHanzi = "我喜欢 很多户外 运动比如 徒步 骑行和 羽毛球",
         targetPinyin = "Wǒxǐhuan hěnduōhùwài yùndòngbǐrú túbù qíxínghé yǔmáoqiú",
         targetTranslation = "Saya menyukai banyak olahraga luar ruangan, misalnya trekking, bersepeda, dan bulu tangkis.",
-        sentenceWithBlank = "Saya menyukai banyak olahraga luar ruangan, misalnya trekking, bersepeda, dan bulu tangkis. (arti 根据 = ________)",
+        sentenceWithBlank = "Arti dari 「根据」 adalah ________.",
         options = listOf("harus", "sepatutnya", "berdasarkan pada", "seharusnya"),
         correctAnswer = "berdasarkan pada",
         audioToSpeak = "我喜欢很多户外运动比如徒步骑行和羽毛球。"

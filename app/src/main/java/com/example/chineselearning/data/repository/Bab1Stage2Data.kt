@@ -148,7 +148,7 @@ val bab1Stage2Part1Exercises = listOf(
         targetHanzi = "我 是 大学 学生",
         targetPinyin = "Wǒ shì dàxué xuéshēng",
         targetTranslation = "Saya adalah mahasiswa.",
-        sentenceWithBlank = "Saya adalah mahasiswa. (arti 学生 = ________)",
+        sentenceWithBlank = "Arti dari 「学生」 adalah ________.",
         options = listOf("guru", "pelajar", "Indonesia", "halo"),
         correctAnswer = "pelajar",
         audioToSpeak = "我是大学学生。"
@@ -318,7 +318,7 @@ val bab1Stage2Part2Exercises = listOf(
         targetHanzi = "老师 好 我 是 新 学生",
         targetPinyin = "Lǎoshī hǎo wǒ shì xīn xuéshēng",
         targetTranslation = "Halo Guru, saya siswa baru.",
-        sentenceWithBlank = "Halo Guru, saya siswa baru. (arti 学生 = ________)",
+        sentenceWithBlank = "Arti dari 「学生」 adalah ________.",
         options = listOf("pelajar", "Indonesia", "halo", "guru"),
         correctAnswer = "pelajar",
         audioToSpeak = "老师好我是新学生。"

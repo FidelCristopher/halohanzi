@@ -148,7 +148,7 @@ val bab268Stage5Part1Exercises = listOf(
         targetHanzi = "地图 软件 的 路线 导航 非常 精准 好用",
         targetPinyin = "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng",
         targetTranslation = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.",
-        sentenceWithBlank = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai. (arti 精准 = ________)",
+        sentenceWithBlank = "Navigasi rute di aplikasi peta sangat ________ dan mudah dipakai.",
         options = listOf("ekstrem", "akurat", "hebat", "sangat amat"),
         correctAnswer = "akurat",
         audioToSpeak = "地图软件的路线导航非常精准好用。"
@@ -318,7 +318,7 @@ val bab268Stage5Part2Exercises = listOf(
         targetHanzi = "视频 会议 开始 前请 先 打开 电脑 摄像头",
         targetPinyin = "Shìpín huìyì kāishǐ qiánqǐng xiān dǎkāi diànnǎo shèxiàngtóu",
         targetTranslation = "Sebelum rapat video dimulai, nyalakan kamera komputer terlebih dahulu.",
-        sentenceWithBlank = "Sebelum rapat video dimulai, nyalakan kamera komputer terlebih dahulu. (arti 镜头 = ________)",
+        sentenceWithBlank = "Arti dari 「镜头」 adalah ________.",
         options = listOf("sangat amat", "hebat", "lensa kamera", "ekstrem"),
         correctAnswer = "lensa kamera",
         audioToSpeak = "视频会议开始前请先打开电脑摄像头。"

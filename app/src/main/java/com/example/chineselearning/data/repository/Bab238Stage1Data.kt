@@ -148,7 +148,7 @@ val bab238Stage1Part1Exercises = listOf(
         targetHanzi = "姐姐 在 金融 中心 的 银行 工作",
         targetPinyin = "Jiějie zài jīnróng zhōngxīn de yínháng gōngzuò",
         targetTranslation = "Kakak perempuan bekerja di bank di pusat keuangan.",
-        sentenceWithBlank = "Kakak perempuan bekerja di bank di pusat keuangan. (arti 金融 = ________)",
+        sentenceWithBlank = "Kakak perempuan bekerja di bank di pusat ________.",
         options = listOf("kekayaan", "keuangan", "urusan keuangan", "harta"),
         correctAnswer = "keuangan",
         audioToSpeak = "姐姐在金融中心的银行工作。"
@@ -318,7 +318,7 @@ val bab238Stage1Part2Exercises = listOf(
         targetHanzi = "健康 是 人生 最 宝贵 的 财富",
         targetPinyin = "Jiànkāng shì rénshēng zuì bǎoguì de cáifù",
         targetTranslation = "Kesehatan adalah kekayaan paling berharga dalam hidup.",
-        sentenceWithBlank = "Kesehatan adalah kekayaan paling berharga dalam hidup. (arti 财产 = ________)",
+        sentenceWithBlank = "Arti dari 「财产」 adalah ________.",
         options = listOf("urusan keuangan", "harta", "keuangan", "kekayaan"),
         correctAnswer = "harta",
         audioToSpeak = "健康是人生最宝贵的财富。"

@@ -148,7 +148,7 @@ val bab240Stage6Part1Exercises = listOf(
         targetHanzi = "中国 传统 建筑 非常 讲究 左右 对称",
         targetPinyin = "Zhōngguó chuántǒng jiànzhù fēicháng jiǎngjiu zuǒyòu duìchèn",
         targetTranslation = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan.",
-        sentenceWithBlank = "Arsitektur tradisional Tiongkok sangat mengutamakan simetri kiri-kanan. (arti 对称 = ________)",
+        sentenceWithBlank = "Arti dari 「对称」 adalah ________.",
         options = listOf("produk olahan", "laris manis", "mempromosikan", "simetris"),
         correctAnswer = "simetris",
         audioToSpeak = "中国传统建筑非常讲究左右对称。"
@@ -318,7 +318,7 @@ val bab240Stage6Part2Exercises = listOf(
         targetHanzi = "请 用 胶水 把 这张 照片 粘在 本子上",
         targetPinyin = "Qǐng yòng jiāoshuǐ bǎ zhèzhāng zhàopiàn zhānzài běnzishàng",
         targetTranslation = "Tolong tempel foto ini di buku catatan dengan lem.",
-        sentenceWithBlank = "Tolong tempel foto ini di buku catatan dengan lem. (arti 粉 = ________)",
+        sentenceWithBlank = "Arti dari 「粉」 adalah ________.",
         options = listOf("mempromosikan", "bubuk", "laris manis", "produk olahan"),
         correctAnswer = "bubuk",
         audioToSpeak = "请用胶水把这张照片粘在本子上。"

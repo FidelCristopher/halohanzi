@@ -148,7 +148,7 @@ val bab19Stage5Part1Exercises = listOf(
         targetHanzi = "这 家 店 味道 不错",
         targetPinyin = "Zhè jiā diàn wèidào búcuò",
         targetTranslation = "Rasa di kedai ini lumayan enak.",
-        sentenceWithBlank = "Rasa di kedai ini lumayan enak. (arti 不错 = ________)",
+        sentenceWithBlank = "Rasa di kedai ini ________ enak.",
         options = listOf("rumah makan", "memesan (makanan)", "lumayan", "daging"),
         correctAnswer = "lumayan",
         audioToSpeak = "这家店味道不错。"
@@ -318,7 +318,7 @@ val bab19Stage5Part2Exercises = listOf(
         targetHanzi = "今天 天气真 不错 咱们去 公园 吧",
         targetPinyin = "Jīntiān tiānqìzhēn búcuò zánmenqù gōngyuán ba",
         targetTranslation = "Cuaca hari ini bagus sekali, yuk kita ke taman.",
-        sentenceWithBlank = "Cuaca hari ini bagus sekali, yuk kita ke taman. (arti 不错 = ________)",
+        sentenceWithBlank = "Arti dari 「不错」 adalah ________.",
         options = listOf("daging", "rumah makan", "lumayan", "memesan (makanan)"),
         correctAnswer = "lumayan",
         audioToSpeak = "今天天气真不错咱们去公园吧。"

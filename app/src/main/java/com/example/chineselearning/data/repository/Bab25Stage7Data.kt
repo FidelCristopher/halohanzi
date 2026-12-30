@@ -148,7 +148,7 @@ val bab25Stage7Part1Exercises = listOf(
         targetHanzi = "坐久 了 起来 动一 动",
         targetPinyin = "Zuòjiǔ le qǐlái dòngyí dòng",
         targetTranslation = "Sudah lama duduk, berdirilah bergerak sebentar.",
-        sentenceWithBlank = "Sudah lama duduk, berdirilah bergerak sebentar. (arti 动 = ________)",
+        sentenceWithBlank = "Sudah lama duduk, berdirilah ________ sebentar.",
         options = listOf("lari pagi", "olahraga", "berlari", "bergerak"),
         correctAnswer = "bergerak",
         audioToSpeak = "坐久了起来动一动。"
@@ -318,7 +318,7 @@ val bab25Stage7Part2Exercises = listOf(
         targetHanzi = "规律锻炼 能让 我们的 身体 越来越 强壮",
         targetPinyin = "Guīlǜduànliàn néngràng wǒmende shēntǐ yuèláiyuè qiángzhuàng",
         targetTranslation = "Olahraga teratur membuat tubuh kita semakin kuat.",
-        sentenceWithBlank = "Olahraga teratur membuat tubuh kita semakin kuat. (arti 身体 = ________)",
+        sentenceWithBlank = "Olahraga teratur membuat ________ kita semakin kuat.",
         options = listOf("lari pagi", "tubuh", "berlari", "olahraga"),
         correctAnswer = "tubuh",
         audioToSpeak = "规律锻炼能让我们的身体越来越强壮。"

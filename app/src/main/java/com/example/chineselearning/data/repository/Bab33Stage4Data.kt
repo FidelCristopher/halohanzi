@@ -148,7 +148,7 @@ val bab33Stage4Part1Exercises = listOf(
         targetHanzi = "我 买了 一 双 新鞋",
         targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
         targetTranslation = "Saya membeli sepasang sepatu baru.",
-        sentenceWithBlank = "Saya membeli sepasang sepatu baru. (arti 双 = ________)",
+        sentenceWithBlank = "Saya membeli sepasang ________ baru.",
         options = listOf("mantel panjang", "baju atasan", "pasang (sepatu", "kemeja"),
         correctAnswer = "pasang (sepatu",
         audioToSpeak = "我买了一双新鞋。"
@@ -318,7 +318,7 @@ val bab33Stage4Part2Exercises = listOf(
         targetHanzi = "坐地铁 可以 直接刷 手机进站 非常 方便",
         targetPinyin = "Zuòdìtiě kěyǐ zhíjiēshuā shǒujījìnzhàn fēicháng fāngbiàn",
         targetTranslation = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis.",
-        sentenceWithBlank = "Naik MRT bisa langsung tap ponsel masuk stasiun, sangat praktis. (arti 刷 = ________)",
+        sentenceWithBlank = "Arti dari 「刷」 adalah ________.",
         options = listOf("baju atasan", "menyikat", "mantel panjang", "kemeja"),
         correctAnswer = "menyikat",
         audioToSpeak = "坐地铁可以直接刷手机进站非常方便。"

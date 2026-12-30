@@ -148,7 +148,7 @@ val bab269Stage3Part1Exercises = listOf(
         targetHanzi = "早高峰 地铁 发车 间隔 只有 两 分钟",
         targetPinyin = "Zǎogāofēng dìtiě fāchē jiàngé zhǐyǒu liǎng fēnzhōng",
         targetTranslation = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit.",
-        sentenceWithBlank = "Saat jam sibuk pagi, jeda keberangkatan MRT hanya dua menit. (arti 间隔 = ________)",
+        sentenceWithBlank = "Arti dari 「间隔」 adalah ________.",
         options = listOf("masa kini", "sepanjang tahun", "jarak waktu", "berlanjut"),
         correctAnswer = "jarak waktu",
         audioToSpeak = "早高峰地铁发车间隔只有两分钟。"
@@ -318,7 +318,7 @@ val bab269Stage3Part2Exercises = listOf(
         targetHanzi = "他在 上海 住了 三年 其间 结识 很多 好友",
         targetPinyin = "Tāzài Shànghǎi zhùle sānnián qíjiān jiéshí hěnduō hǎoyǒu",
         targetTranslation = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat.",
-        sentenceWithBlank = "Dia tinggal di Shanghai tiga tahun, selama itu mengenal banyak sahabat. (arti 轮流 = ________)",
+        sentenceWithBlank = "Arti dari 「轮流」 adalah ________.",
         options = listOf("masa kini", "bergiliran", "sepanjang tahun", "berlanjut"),
         correctAnswer = "bergiliran",
         audioToSpeak = "他在上海住了三年其间结识很多好友。"

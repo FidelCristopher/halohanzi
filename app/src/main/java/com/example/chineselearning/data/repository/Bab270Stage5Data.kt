@@ -148,7 +148,7 @@ val bab270Stage5Part1Exercises = listOf(
         targetHanzi = "妹妹 灵巧地 用 彩纸 折 了 一只 千纸鹤",
         targetPinyin = "Mèimei língqiǎode yòng cǎizhǐ zhé le yìzhī qiānzhǐhè",
         targetTranslation = "Adik dengan terampil melipat kertas warna menjadi bangau kertas.",
-        sentenceWithBlank = "Adik dengan terampil melipat kertas warna menjadi bangau kertas. (arti 折 = ________)",
+        sentenceWithBlank = "Adik dengan terampil ________ kertas warna menjadi bangau kertas.",
         options = listOf("sangat besar", "evolusi", "mengoptimalkan", "melipat"),
         correctAnswer = "melipat",
         audioToSpeak = "妹妹灵巧地用彩纸折了一只千纸鹤。"
@@ -318,7 +318,7 @@ val bab270Stage5Part2Exercises = listOf(
         targetHanzi = "妈妈 给我 盛 了 一大碗 热乎乎 的 鸡汤",
         targetPinyin = "Māma gěiwǒ chéng le yídàwǎn rèhūhū de jītāng",
         targetTranslation = "Ibu menyendokkan saya semangkuk besar sup ayam hangat.",
-        sentenceWithBlank = "Ibu menyendokkan saya semangkuk besar sup ayam hangat. (arti 睁 = ________)",
+        sentenceWithBlank = "Arti dari 「睁」 adalah ________.",
         options = listOf("mengoptimalkan", "membuka mata", "evolusi", "sangat besar"),
         correctAnswer = "membuka mata",
         audioToSpeak = "妈妈给我盛了一大碗热乎乎的鸡汤。"

@@ -148,7 +148,7 @@ val bab55Stage1Part1Exercises = listOf(
         targetHanzi = "我 一般 早上 七点 起床",
         targetPinyin = "Wǒ yìbān zǎoshang qīdiǎn qǐchuáng",
         targetTranslation = "Saya biasanya bangun pukul tujuh pagi.",
-        sentenceWithBlank = "Saya biasanya bangun pukul tujuh pagi. (arti 主要 = ________)",
+        sentenceWithBlank = "Arti dari 「主要」 adalah ________.",
         options = listOf("terus-menerus", "umumnya", "sambil", "utama"),
         correctAnswer = "utama",
         audioToSpeak = "我一般早上七点起床。"
@@ -318,7 +318,7 @@ val bab55Stage1Part2Exercises = listOf(
         targetHanzi = "这次会议 主要讨论 下半年的 产品 研发与 推广计划",
         targetPinyin = "Zhècìhuìyì zhǔyàotǎolùn xiàbànniánde chǎnpǐn yánfāyǔ tuīguǎngjìhuà",
         targetTranslation = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan.",
-        sentenceWithBlank = "Rapat kali ini utamanya membahas rencana pengembangan dan promosi produk semester depan. (arti 一般 = ________)",
+        sentenceWithBlank = "Arti dari 「一般」 adalah ________.",
         options = listOf("terus-menerus", "sambil", "umumnya", "utama"),
         correctAnswer = "umumnya",
         audioToSpeak = "这次会议主要讨论下半年的产品研发与推广计划。"

@@ -148,7 +148,7 @@ val bab14Stage5Part1Exercises = listOf(
         targetHanzi = "晚饭 后 看 一会儿 电视",
         targetPinyin = "Wǎnfàn hòu kàn yíhuìr diànshì",
         targetTranslation = "Setelah makan malam menonton TV sebentar.",
-        sentenceWithBlank = "Setelah makan malam menonton TV sebentar. (arti 电视 = ________)",
+        sentenceWithBlank = "Arti dari 「电视」 adalah ________.",
         options = listOf("televisi", "cinta", "bermain", "suka"),
         correctAnswer = "televisi",
         audioToSpeak = "晚饭后看一会儿电视。"
@@ -318,7 +318,7 @@ val bab14Stage5Part2Exercises = listOf(
         targetHanzi = "爸爸 晚上 喜欢在 客厅看 体育 电视",
         targetPinyin = "Bàba wǎnshang xǐhuanzài kètīngkàn tǐyù diànshì",
         targetTranslation = "Ayah malam hari suka menonton acara olahraga di TV ruang tamu.",
-        sentenceWithBlank = "Ayah malam hari suka menonton acara olahraga di TV ruang tamu. (arti 电视 = ________)",
+        sentenceWithBlank = "Arti dari 「电视」 adalah ________.",
         options = listOf("bermain", "suka", "televisi", "cinta"),
         correctAnswer = "televisi",
         audioToSpeak = "爸爸晚上喜欢在客厅看体育电视。"

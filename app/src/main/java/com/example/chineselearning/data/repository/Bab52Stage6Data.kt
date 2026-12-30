@@ -148,7 +148,7 @@ val bab52Stage6Part1Exercises = listOf(
         targetHanzi = "坚持 每天 练习 其实不 容易",
         targetPinyin = "Jiānchí měitiān liànxí qíshíbù róngyì",
         targetTranslation = "Konsisten berlatih setiap hari sebenarnya tidak mudah.",
-        sentenceWithBlank = "Konsisten berlatih setiap hari sebenarnya tidak mudah. (arti 容易 = ________)",
+        sentenceWithBlank = "Konsisten berlatih setiap hari sebenarnya tidak ________.",
         options = listOf("mudah", "partikel disposisi bǎ", "berubah menjadi", "oleh (penanda pasif)"),
         correctAnswer = "mudah",
         audioToSpeak = "坚持每天练习其实不容易。"
@@ -318,7 +318,7 @@ val bab52Stage6Part2Exercises = listOf(
         targetHanzi = "刚才 还放在 桌上的 眼镜怎么 转眼就 不见了呢",
         targetPinyin = "Gāngcái háifàngzài zhuōshàngde yǎnjìngzěnme zhuǎnyǎnjiù bújiànlene",
         targetTranslation = "Kacamata yang tadi masih di atas meja kenapa sekejap sudah hilang ya?",
-        sentenceWithBlank = "Kacamata yang tadi masih di atas meja kenapa sekejap sudah hilang ya? (arti 选择 = ________)",
+        sentenceWithBlank = "Arti dari 「选择」 adalah ________.",
         options = listOf("berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)", "memilih"),
         correctAnswer = "memilih",
         audioToSpeak = "刚才还放在桌上的眼镜怎么转眼就不见了呢。"

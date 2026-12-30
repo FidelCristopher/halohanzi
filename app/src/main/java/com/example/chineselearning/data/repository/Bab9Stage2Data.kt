@@ -148,7 +148,7 @@ val bab9Stage2Part1Exercises = listOf(
         targetHanzi = "水 在 杯子 里",
         targetPinyin = "Shuǐ zài bēizi lǐ",
         targetTranslation = "Air ada di dalam gelas.",
-        sentenceWithBlank = "Air ada di dalam gelas. (arti 里 = ________)",
+        sentenceWithBlank = "Air ada di ________ gelas.",
         options = listOf("luar", "bawah", "atas", "dalam"),
         correctAnswer = "dalam",
         audioToSpeak = "水在杯子里。"
@@ -318,7 +318,7 @@ val bab9Stage2Part2Exercises = listOf(
         targetHanzi = "书包 里有 两 本 汉语 书",
         targetPinyin = "Shūbāo lǐyǒu liǎng běn Hànyǔ shū",
         targetTranslation = "Di dalam tas ada dua buku bahasa Mandarin.",
-        sentenceWithBlank = "Di dalam tas ada dua buku bahasa Mandarin. (arti 里 = ________)",
+        sentenceWithBlank = "Di ________ tas ada dua buku bahasa Mandarin.",
         options = listOf("luar", "bawah", "atas", "dalam"),
         correctAnswer = "dalam",
         audioToSpeak = "书包里有两本汉语书。"

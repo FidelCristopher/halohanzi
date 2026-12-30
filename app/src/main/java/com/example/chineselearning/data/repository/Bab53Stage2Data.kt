@@ -148,7 +148,7 @@ val bab53Stage2Part1Exercises = listOf(
         targetHanzi = "只要 坚持 努力 就会 成功",
         targetPinyin = "Zhǐyào jiānchí nǔlì jiùhuì chénggōng",
         targetTranslation = "Asalkan tekun berusaha pasti akan berhasil.",
-        sentenceWithBlank = "Asalkan tekun berusaha pasti akan berhasil. (arti 只有 = ________)",
+        sentenceWithBlank = "Arti dari 「只有」 adalah ________.",
         options = listOf("tidak hanya", "makin bertambah", "bahkan", "hanya jika"),
         correctAnswer = "hanya jika",
         audioToSpeak = "只要坚持努力就会成功。"
@@ -318,7 +318,7 @@ val bab53Stage2Part2Exercises = listOf(
         targetHanzi = "只有自己 真正动手 实践才能 彻底掌握 这项 技能",
         targetPinyin = "Zhǐyǒuzìjǐ zhēnzhèngdòngshǒu shíjiàncáinéng chèdǐzhǎngwò zhèxiàng jìnéng",
         targetTranslation = "Hanya jika benar-benar praktik langsung baru bisa menguasai keterampilan ini sepenuhnya.",
-        sentenceWithBlank = "Hanya jika benar-benar praktik langsung baru bisa menguasai keterampilan ini sepenuhnya. (arti 只要 = ________)",
+        sentenceWithBlank = "Arti dari 「只要」 adalah ________.",
         options = listOf("bahkan", "makin bertambah", "asalkan", "tidak hanya"),
         correctAnswer = "asalkan",
         audioToSpeak = "只有自己真正动手实践才能彻底掌握这项技能。"

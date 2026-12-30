@@ -148,7 +148,7 @@ val bab259Stage6Part1Exercises = listOf(
         targetHanzi = "店庆 期间 全场 图书 一律 八折 优惠",
         targetPinyin = "Diànqìng qījiān quánchǎng túshū yílǜ bāzhé yōuhuì",
         targetTranslation = "Selama ulang tahun toko, semua buku tanpa kecuali diskon dua puluh persen.",
-        sentenceWithBlank = "Selama ulang tahun toko, semua buku tanpa kecuali diskon dua puluh persen. (arti 一律 = ________)",
+        sentenceWithBlank = "Arti dari 「一律」 adalah ________.",
         options = listOf("memerankan tokoh", "pemeran utama", "naik ke atas panggung", "semua sama"),
         correctAnswer = "semua sama",
         audioToSpeak = "店庆期间全场图书一律八折优惠。"
@@ -318,7 +318,7 @@ val bab259Stage6Part2Exercises = listOf(
         targetHanzi = "他嫌 这双 鞋子 颜色 太 亮 换了 黑色的",
         targetPinyin = "Tāxián zhèshuāng xiézi yánsè tài liàng huànle hēisède",
         targetTranslation = "Dia merasa warna sepatu ini terlalu mencolok lalu menukar yang hitam.",
-        sentenceWithBlank = "Dia merasa warna sepatu ini terlalu mencolok lalu menukar yang hitam. (arti 只得 = ________)",
+        sentenceWithBlank = "Arti dari 「只得」 adalah ________.",
         options = listOf("pemeran utama", "terpaksa", "naik ke atas panggung", "memerankan tokoh"),
         correctAnswer = "terpaksa",
         audioToSpeak = "他嫌这双鞋子颜色太亮换了黑色的。"

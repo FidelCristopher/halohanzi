@@ -148,7 +148,7 @@ val bab236Stage7Part1Exercises = listOf(
         targetHanzi = "周末 爸爸 经常 和 邻居 下 围棋",
         targetPinyin = "Zhōumò bàba jīngcháng hé línjū xià wéiqí",
         targetTranslation = "Akhir pekan Ayah sering bermain catur Go bersama tetangga.",
-        sentenceWithBlank = "Akhir pekan Ayah sering bermain catur Go bersama tetangga. (arti 围棋 = ________)",
+        sentenceWithBlank = "Arti dari 「围棋」 adalah ________.",
         options = listOf("menikmati pemandangan", "jumlah sesi", "permainan catur Go", "suasana"),
         correctAnswer = "permainan catur Go",
         audioToSpeak = "周末爸爸经常和邻居下围棋。"
@@ -318,7 +318,7 @@ val bab236Stage7Part2Exercises = listOf(
         targetHanzi = "学 下 围棋 可以 锻炼 逻辑 思维",
         targetPinyin = "Xué xià wéiqí kěyǐ duànliàn luójí sīwéi",
         targetTranslation = "Belajar bermain catur Go dapat melatih pola pikir logis.",
-        sentenceWithBlank = "Belajar bermain catur Go dapat melatih pola pikir logis. (arti 围棋 = ________)",
+        sentenceWithBlank = "Arti dari 「围棋」 adalah ________.",
         options = listOf("suasana", "permainan catur Go", "jumlah sesi", "menikmati pemandangan"),
         correctAnswer = "permainan catur Go",
         audioToSpeak = "学下围棋可以锻炼逻辑思维。"

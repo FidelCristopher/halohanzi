@@ -148,7 +148,7 @@ val bab8Stage1Part1Exercises = listOf(
         targetHanzi = "我 想 买 些 水果",
         targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
         targetTranslation = "Saya ingin membeli sedikit buah.",
-        sentenceWithBlank = "Saya ingin membeli sedikit buah. (arti 买 = ________)",
+        sentenceWithBlank = "Saya ingin ________ sedikit buah.",
         options = listOf("toko", "barang", "menjual", "membeli"),
         correctAnswer = "membeli",
         audioToSpeak = "我想买些水果。"
@@ -318,7 +318,7 @@ val bab8Stage1Part2Exercises = listOf(
         targetHanzi = "周末 我和 朋友去 商场 买 东西",
         targetPinyin = "Zhōumò wǒhé péngyouqù shāngchǎng mǎi dōngxi",
         targetTranslation = "Akhir pekan saya dan teman pergi belanja ke mal.",
-        sentenceWithBlank = "Akhir pekan saya dan teman pergi belanja ke mal. (arti 卖 = ________)",
+        sentenceWithBlank = "Arti dari 「卖」 adalah ________.",
         options = listOf("barang", "menjual", "membeli", "toko"),
         correctAnswer = "menjual",
         audioToSpeak = "周末我和朋友去商场买东西。"

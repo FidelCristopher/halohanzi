@@ -148,7 +148,7 @@ val bab45Stage1Part1Exercises = listOf(
         targetHanzi = "护士 细心 照顾 每位 病人",
         targetPinyin = "Hùshi xìxīn zhàogù měiwèi bìngrén",
         targetTranslation = "Perawat merawat setiap pasien dengan teliti.",
-        sentenceWithBlank = "Perawat merawat setiap pasien dengan teliti. (arti 病人 = ________)",
+        sentenceWithBlank = "Perawat merawat setiap ________ dengan teliti.",
         options = listOf("sehat", "pasien", "keluar RS (sembuh)", "rawat inap"),
         correctAnswer = "pasien",
         audioToSpeak = "护士细心照顾每位病人。"
@@ -318,7 +318,7 @@ val bab45Stage1Part2Exercises = listOf(
         targetHanzi = "叔叔住院 期间 亲友们 轮流去 医院探望 陪伴他",
         targetPinyin = "Shūshuzhùyuàn qījiān qīnyǒumen lúnliúqù yīyuàntànwàng péibàntā",
         targetTranslation = "Selama paman dirawat inap, kerabat bergantian menjenguk dan menemani di rumah sakit.",
-        sentenceWithBlank = "Selama paman dirawat inap, kerabat bergantian menjenguk dan menemani di rumah sakit. (arti 住院 = ________)",
+        sentenceWithBlank = "Selama paman di________, kerabat bergantian menjenguk dan menemani di rumah sakit.",
         options = listOf("rawat inap", "sehat", "pasien", "keluar RS (sembuh)"),
         correctAnswer = "rawat inap",
         audioToSpeak = "叔叔住院期间亲友们轮流去医院探望陪伴他。"

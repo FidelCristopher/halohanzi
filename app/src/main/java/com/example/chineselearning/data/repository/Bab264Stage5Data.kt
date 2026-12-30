@@ -148,7 +148,7 @@ val bab264Stage5Part1Exercises = listOf(
         targetHanzi = "夜晚 我们 躺在 草地 上仰 望 满天 繁星",
         targetPinyin = "Yèwǎn wǒmen tǎngzài cǎodì shàngyǎng wàng mǎntiān fánxīng",
         targetTranslation = "Malam hari kami berbaring di rumput menengadah memandang bintang.",
-        sentenceWithBlank = "Malam hari kami berbaring di rumput menengadah memandang bintang. (arti 仰 = ________)",
+        sentenceWithBlank = "Malam hari kami berbaring di rumput ________ memandang bintang.",
         options = listOf("keyakinan teguh", "ajaib", "menengadah", "jiwa"),
         correctAnswer = "menengadah",
         audioToSpeak = "夜晚我们躺在草地上仰望满天繁星。"
@@ -318,7 +318,7 @@ val bab264Stage5Part2Exercises = listOf(
         targetHanzi = "表姐 去年嫁 给了 一位 温柔 体贴 的 医生",
         targetPinyin = "Biǎojiě qùniánjià gěile yíwèi wēnróu tǐtiē de yīshēng",
         targetTranslation = "Sepupu perempuan tahun lalu menikah dengan seorang dokter yang lembut.",
-        sentenceWithBlank = "Sepupu perempuan tahun lalu menikah dengan seorang dokter yang lembut. (arti 脚印 = ________)",
+        sentenceWithBlank = "Arti dari 「脚印」 adalah ________.",
         options = listOf("jiwa", "jejak kaki", "keyakinan teguh", "ajaib"),
         correctAnswer = "jejak kaki",
         audioToSpeak = "表姐去年嫁给了一位温柔体贴的医生。"

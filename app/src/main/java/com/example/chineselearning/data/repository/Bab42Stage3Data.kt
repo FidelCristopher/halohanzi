@@ -148,7 +148,7 @@ val bab42Stage3Part1Exercises = listOf(
         targetHanzi = "大家 都 同意 这个 方案",
         targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
         targetTranslation = "Semua orang setuju dengan rencana ini.",
-        sentenceWithBlank = "Semua orang setuju dengan rencana ini. (arti 会 = ________)",
+        sentenceWithBlank = "Arti dari 「会」 adalah ________.",
         options = listOf("rekan kerja", "bisa", "ruang kantor", "manajer"),
         correctAnswer = "bisa",
         audioToSpeak = "大家都同意这个方案。"
@@ -318,7 +318,7 @@ val bab42Stage3Part2Exercises = listOf(
         targetHanzi = "经过认真 讨论团队 最终决定 下周 启动新 项目",
         targetPinyin = "Jīngguòrènzhēn tǎolùntuánduì zuìzhōngjuédìng xiàzhōu qǐdòngxīn xiàngmù",
         targetTranslation = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan.",
-        sentenceWithBlank = "Setelah diskusi serius, tim akhirnya memutuskan memulai proyek baru minggu depan. (arti 同意 = ________)",
+        sentenceWithBlank = "Arti dari 「同意」 adalah ________.",
         options = listOf("setuju", "manajer", "ruang kantor", "rekan kerja"),
         correctAnswer = "setuju",
         audioToSpeak = "经过认真讨论团队最终决定下周启动新项目。"

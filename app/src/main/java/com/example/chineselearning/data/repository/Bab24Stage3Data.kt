@@ -148,7 +148,7 @@ val bab24Stage3Part1Exercises = listOf(
         targetHanzi = "请 拿 出 你的 本子",
         targetPinyin = "Qǐng ná chū nǐde běnzi",
         targetTranslation = "Silakan keluarkan buku catatanmu.",
-        sentenceWithBlank = "Silakan keluarkan buku catatanmu. (arti 本子 = ________)",
+        sentenceWithBlank = "Arti dari 「本子」 adalah ________.",
         options = listOf("buku tulis", "ruang kelas", "SMA", "kelas"),
         correctAnswer = "buku tulis",
         audioToSpeak = "请拿出你的本子。"
@@ -318,7 +318,7 @@ val bab24Stage3Part2Exercises = listOf(
         targetHanzi = "我把新 学的 生词 都记在 本子 上",
         targetPinyin = "Wǒbǎxīn xuéde shēngcí dōujìzài běnzi shàng",
         targetTranslation = "Semua kosakata baru saya catat di buku catatan.",
-        sentenceWithBlank = "Semua kosakata baru saya catat di buku catatan. (arti 笔 = ________)",
+        sentenceWithBlank = "Arti dari 「笔」 adalah ________.",
         options = listOf("kelas", "SMA", "ruang kelas", "pena"),
         correctAnswer = "pena",
         audioToSpeak = "我把新学的生词都记在本子上。"

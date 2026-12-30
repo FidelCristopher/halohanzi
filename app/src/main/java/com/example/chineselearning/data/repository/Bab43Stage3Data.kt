@@ -148,7 +148,7 @@ val bab43Stage3Part1Exercises = listOf(
         targetHanzi = "我给 你发 了 封 邮件",
         targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
         targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
-        sentenceWithBlank = "Saya sudah mengirimkan sepucuk email kepadamu. (arti 封 = ________)",
+        sentenceWithBlank = "Saya sudah mengirimkan se________ email kepadamu.",
         options = listOf("buku elektronik", "pucuk (surat", "situs web", "headphone"),
         correctAnswer = "pucuk (surat",
         audioToSpeak = "我给你发了封邮件。"
@@ -318,7 +318,7 @@ val bab43Stage3Part2Exercises = listOf(
         targetHanzi = "合同附件 已经通过 邮件发到 您的 邮箱 里了",
         targetPinyin = "Hétongfùjiàn yǐjīngtōngguò yóujiànfādào nínde yóuxiāng lǐle",
         targetTranslation = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda.",
-        sentenceWithBlank = "Lampiran kontrak sudah dikirim lewat email ke kotak masuk Anda. (arti 邮件 = ________)",
+        sentenceWithBlank = "Lampiran kontrak sudah dikirim lewat ________ ke kotak masuk Anda.",
         options = listOf("headphone", "situs web", "email", "buku elektronik"),
         correctAnswer = "email",
         audioToSpeak = "合同附件已经通过邮件发到您的邮箱里了。"

@@ -148,7 +148,7 @@ val bab11Stage4Part1Exercises = listOf(
         targetHanzi = "八 点 准时 上课",
         targetPinyin = "Bā diǎn zhǔnshí shàngkè",
         targetTranslation = "Masuk kelas tepat pukul delapan.",
-        sentenceWithBlank = "Masuk kelas tepat pukul delapan. (arti 上课 = ________)",
+        sentenceWithBlank = "________ tepat pukul delapan.",
         options = listOf("sekolah dasar (SD)", "sekolah", "masuk kelas", "sekolah menengah"),
         correctAnswer = "masuk kelas",
         audioToSpeak = "八点准时上课。"
@@ -318,7 +318,7 @@ val bab11Stage4Part2Exercises = listOf(
         targetHanzi = "上课的 时候请 认真 听 老师 讲",
         targetPinyin = "Shàngkède shíhouqǐng rènzhēn tīng lǎoshī jiǎng",
         targetTranslation = "Saat di kelas harap dengarkan penjelasan guru dengan saksama.",
-        sentenceWithBlank = "Saat di kelas harap dengarkan penjelasan guru dengan saksama. (arti 上课 = ________)",
+        sentenceWithBlank = "Arti dari 「上课」 adalah ________.",
         options = listOf("sekolah", "sekolah dasar (SD)", "masuk kelas", "sekolah menengah"),
         correctAnswer = "masuk kelas",
         audioToSpeak = "上课的时候请认真听老师讲。"

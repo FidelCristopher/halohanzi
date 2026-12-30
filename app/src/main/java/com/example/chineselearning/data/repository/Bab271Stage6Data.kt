@@ -148,7 +148,7 @@ val bab271Stage6Part1Exercises = listOf(
         targetHanzi = "这部 优质 纪录片 上映 后 热度 一直 很高",
         targetPinyin = "Zhèbù yōuzhì jìlùpiàn shàngyìng hòu rèdù yìzhí hěngāo",
         targetTranslation = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang.",
-        sentenceWithBlank = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang. (arti 热度 = ________)",
+        sentenceWithBlank = "Arti dari 「热度」 adalah ________.",
         options = listOf("unsur penting", "poin utama", "tingkat kepopuleran", "menimbang"),
         correctAnswer = "tingkat kepopuleran",
         audioToSpeak = "这部优质纪录片上映后热度一直很高。"
@@ -318,7 +318,7 @@ val bab271Stage6Part2Exercises = listOf(
         targetHanzi = "周末 我们在 公园 草坪 上支 起了 一顶 帐篷",
         targetPinyin = "Zhōumò wǒmenzài gōngyuán cǎopíng shàngzhī qǐle yìdǐng zhàngpeng",
         targetTranslation = "Akhir pekan kami mendirikan sebuah tenda di rumput taman.",
-        sentenceWithBlank = "Akhir pekan kami mendirikan sebuah tenda di rumput taman. (arti 尖 = ________)",
+        sentenceWithBlank = "Arti dari 「尖」 adalah ________.",
         options = listOf("runcing", "poin utama", "menimbang", "unsur penting"),
         correctAnswer = "runcing",
         audioToSpeak = "周末我们在公园草坪上支起了一顶帐篷。"

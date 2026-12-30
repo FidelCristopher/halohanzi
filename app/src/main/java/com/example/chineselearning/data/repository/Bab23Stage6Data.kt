@@ -148,7 +148,7 @@ val bab23Stage6Part1Exercises = listOf(
         targetHanzi = "过年 全家 一起 团圆",
         targetPinyin = "Guònián quánjiā yìqǐ tuányuán",
         targetTranslation = "Saat Imlek seluruh keluarga berkumpul bersama.",
-        sentenceWithBlank = "Saat Imlek seluruh keluarga berkumpul bersama. (arti 过年 = ________)",
+        sentenceWithBlank = "Arti dari 「过年」 adalah ________.",
         options = listOf("berwisata", "luar negeri", "pergi ke luar negeri", "merayakan Tahun Baru Imlek"),
         correctAnswer = "merayakan Tahun Baru Imlek",
         audioToSpeak = "过年全家一起团圆。"
@@ -318,7 +318,7 @@ val bab23Stage6Part2Exercises = listOf(
         targetHanzi = "快过年 了 街上 到处 挂着 红灯笼",
         targetPinyin = "Kuàiguònián le jiēshàng dàochù guàzhe hóngdēnglong",
         targetTranslation = "Sebentar lagi Imlek, di jalanan terpasang banyak lampion merah.",
-        sentenceWithBlank = "Sebentar lagi Imlek, di jalanan terpasang banyak lampion merah. (arti 过年 = ________)",
+        sentenceWithBlank = "Arti dari 「过年」 adalah ________.",
         options = listOf("pergi ke luar negeri", "merayakan Tahun Baru Imlek", "berwisata", "luar negeri"),
         correctAnswer = "merayakan Tahun Baru Imlek",
         audioToSpeak = "快过年了街上到处挂着红灯笼。"

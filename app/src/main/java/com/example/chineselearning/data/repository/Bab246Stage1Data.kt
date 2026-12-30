@@ -148,7 +148,7 @@ val bab246Stage1Part1Exercises = listOf(
         targetHanzi = "国庆节 是 全国 放假 的 法定 节假日",
         targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
         targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
-        sentenceWithBlank = "Hari Nasional adalah hari libur resmi nasional. (arti 法定 = ________)",
+        sentenceWithBlank = "Arti dari 「法定」 adalah ________.",
         options = listOf("menghukum", "resmi menurut hukum", "standar", "peraturan perundang-undangan"),
         correctAnswer = "resmi menurut hukum",
         audioToSpeak = "国庆节是全国放假的法定节假日。"
@@ -318,7 +318,7 @@ val bab246Stage1Part2Exercises = listOf(
         targetHanzi = "写 汉字 时 笔画 顺序 要 尽量 规范",
         targetPinyin = "Xiě Hànzì shí bǐhuà shùnxù yào jǐnliàng guīfàn",
         targetTranslation = "Saat menulis Hanzi, urutan goresan harus sesuai standar.",
-        sentenceWithBlank = "Saat menulis Hanzi, urutan goresan harus sesuai standar. (arti 法规 = ________)",
+        sentenceWithBlank = "Arti dari 「法规」 adalah ________.",
         options = listOf("peraturan perundang-undangan", "standar", "resmi menurut hukum", "menghukum"),
         correctAnswer = "peraturan perundang-undangan",
         audioToSpeak = "写汉字时笔画顺序要尽量规范。"

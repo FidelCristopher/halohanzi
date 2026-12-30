@@ -148,7 +148,7 @@ val bab237Stage4Part1Exercises = listOf(
         targetHanzi = "小区 门口 贴了 一张 寻物 启事",
         targetPinyin = "Xiǎoqū ménkǒu tiēle yìzhāng xúnwù qǐshì",
         targetTranslation = "Di gerbang kompleks ditempel selembar pengumuman barang hilang.",
-        sentenceWithBlank = "Di gerbang kompleks ditempel selembar pengumuman barang hilang. (arti 启事 = ________)",
+        sentenceWithBlank = "Di gerbang kompleks ditempel selembar ________ barang hilang.",
         options = listOf("mengelola", "pengumuman", "grup perusahaan", "menggabungkan"),
         correctAnswer = "pengumuman",
         audioToSpeak = "小区门口贴了一张寻物启事。"
@@ -318,7 +318,7 @@ val bab237Stage4Part2Exercises = listOf(
         targetHanzi = "事后 他 才 发现 自己 忘带 钥匙 了",
         targetPinyin = "Shìhòu tā cái fāxiàn zìjǐ wàngdài yàoshi le",
         targetTranslation = "Setelah kejadian itu, dia baru sadar lupa membawa kunci.",
-        sentenceWithBlank = "Setelah kejadian itu, dia baru sadar lupa membawa kunci. (arti 事项 = ________)",
+        sentenceWithBlank = "Arti dari 「事项」 adalah ________.",
         options = listOf("mengelola", "menggabungkan", "grup perusahaan", "hal"),
         correctAnswer = "hal",
         audioToSpeak = "事后他才发现自己忘带钥匙了。"

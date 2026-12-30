@@ -148,7 +148,7 @@ val bab2Stage3Part1Exercises = listOf(
         targetHanzi = "她 是 我 女朋友",
         targetPinyin = "Tā shì wǒ nǚpéngyou",
         targetTranslation = "Dia adalah pacar perempuan saya.",
-        sentenceWithBlank = "Dia adalah pacar perempuan saya. (arti 女朋友 = ________)",
+        sentenceWithBlank = "Dia adalah ________ saya.",
         options = listOf("teman sekelas", "pacar perempuan", "teman", "akhiran jamak"),
         correctAnswer = "pacar perempuan",
         audioToSpeak = "她是我女朋友。"
@@ -318,7 +318,7 @@ val bab2Stage3Part2Exercises = listOf(
         targetHanzi = "我 女朋友 很 喜欢 喝 奶茶",
         targetPinyin = "Wǒ nǚpéngyou hěn xǐhuan hē nǎichá",
         targetTranslation = "Pacar saya sangat suka minum teh susu.",
-        sentenceWithBlank = "Pacar saya sangat suka minum teh susu. (arti 女朋友 = ________)",
+        sentenceWithBlank = "Arti dari 「女朋友」 adalah ________.",
         options = listOf("akhiran jamak", "teman", "pacar perempuan", "teman sekelas"),
         correctAnswer = "pacar perempuan",
         audioToSpeak = "我女朋友很喜欢喝奶茶。"

@@ -148,7 +148,7 @@ val bab44Stage1Part1Exercises = listOf(
         targetHanzi = "前面 路口 有 家 银行",
         targetPinyin = "Qiánmiàn lùkǒu yǒu jiā yínháng",
         targetTranslation = "Di persimpangan depan ada sebuah bank.",
-        sentenceWithBlank = "Di persimpangan depan ada sebuah bank. (arti 银行 = ________)",
+        sentenceWithBlank = "Di persimpangan depan ada sebuah ________.",
         options = listOf("kartu", "kartu bank", "bank", "kartu kredit"),
         correctAnswer = "bank",
         audioToSpeak = "前面路口有家银行。"
@@ -318,7 +318,7 @@ val bab44Stage1Part2Exercises = listOf(
         targetHanzi = "请妥善 保管好 银行卡 和密码 不要随便 告诉别人",
         targetPinyin = "Qǐngtuǒshàn bǎoguǎnhǎo yínhángkǎ hémìmǎ búyàosuíbiàn gàosubiérén",
         targetTranslation = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang.",
-        sentenceWithBlank = "Harap simpan kartu bank dan PIN dengan aman, jangan beri tahu sembarang orang. (arti 银行卡 = ________)",
+        sentenceWithBlank = "Harap simpan ________ dan PIN dengan aman, jangan beri tahu sembarang orang.",
         options = listOf("kartu kredit", "kartu", "kartu bank", "bank"),
         correctAnswer = "kartu bank",
         audioToSpeak = "请妥善保管好银行卡和密码不要随便告诉别人。"

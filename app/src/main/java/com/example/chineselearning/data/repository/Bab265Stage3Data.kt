@@ -148,7 +148,7 @@ val bab265Stage3Part1Exercises = listOf(
         targetHanzi = "既然 对 朋友 做出了 承诺 就 一定要 做到",
         targetPinyin = "Jìrán duì péngyou zuòchūle chéngnuò jiù yídìngyào zuòdào",
         targetTranslation = "Jika sudah berjanji kepada teman, harus benar-benar ditepati.",
-        sentenceWithBlank = "Jika sudah berjanji kepada teman, harus benar-benar ditepati. (arti 承诺 = ________)",
+        sentenceWithBlank = "Jika sudah ________ kepada teman, harus benar-benar ditepati.",
         options = listOf("melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain", "berjanji"),
         correctAnswer = "berjanji",
         audioToSpeak = "既然对朋友做出了承诺就一定要做到。"
@@ -318,7 +318,7 @@ val bab265Stage3Part2Exercises = listOf(
         targetHanzi = "这家 医院的 医疗 设备和 服务 都是 一流 的",
         targetPinyin = "Zhèjiā yīyuànde yīliáo shèbèihé fúwù dōushì yīliú de",
         targetTranslation = "Peralatan medis dan layanan rumah sakit ini semuanya kelas satu.",
-        sentenceWithBlank = "Peralatan medis dan layanan rumah sakit ini semuanya kelas satu. (arti 成交 = ________)",
+        sentenceWithBlank = "Arti dari 「成交」 adalah ________.",
         options = listOf("melestarikan & meneruskan", "mewarisi", "sepakat transaksi", "belajar dari pengalaman lain"),
         correctAnswer = "sepakat transaksi",
         audioToSpeak = "这家医院的医疗设备和服务都是一流的。"

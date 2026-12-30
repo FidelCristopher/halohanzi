@@ -148,7 +148,7 @@ val bab271Stage7Part1Exercises = listOf(
         targetHanzi = "秋天 公园 里 举办 了 盛大的 菊花 展览",
         targetPinyin = "Qiūtiān gōngyuán lǐ jǔbàn le shèngdàde júhuā zhǎnlǎn",
         targetTranslation = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah.",
-        sentenceWithBlank = "Di musim gugur taman mengadakan pameran bunga krisan yang meriah. (arti 菊花 = ________)",
+        sentenceWithBlank = "Di musim gugur taman mengadakan pameran ________ yang meriah.",
         options = listOf("poin utama", "unsur penting", "menimbang", "bunga krisan"),
         correctAnswer = "bunga krisan",
         audioToSpeak = "秋天公园里举办了盛大的菊花展览。"
@@ -318,7 +318,7 @@ val bab271Stage7Part2Exercises = listOf(
         targetHanzi = "下午 办公 累了 泡 一杯 菊花茶 非常 舒服",
         targetPinyin = "Xiàwǔ bàngōng lèile pào yìbēi júhuāchá fēicháng shūfu",
         targetTranslation = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman.",
-        sentenceWithBlank = "Sore hari lelah bekerja, menyeduh secangkir teh krisan sangat nyaman. (arti 菊花 = ________)",
+        sentenceWithBlank = "Arti dari 「菊花」 adalah ________.",
         options = listOf("unsur penting", "menimbang", "bunga krisan", "poin utama"),
         correctAnswer = "bunga krisan",
         audioToSpeak = "下午办公累了泡一杯菊花茶非常舒服。"

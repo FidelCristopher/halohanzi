@@ -148,7 +148,7 @@ val bab18Stage3Part1Exercises = listOf(
         targetHanzi = "春天 到处 是 绿色",
         targetPinyin = "Chūntiān dàochù shì lǜsè",
         targetTranslation = "Musim semi di mana-mana berwarna hijau.",
-        sentenceWithBlank = "Musim semi di mana-mana berwarna hijau. (arti 绿色 = ________)",
+        sentenceWithBlank = "Musim semi di mana-mana ber________.",
         options = listOf("warna merah", "warna hijau", "warna", "warna putih"),
         correctAnswer = "warna hijau",
         audioToSpeak = "春天到处是绿色。"
@@ -318,7 +318,7 @@ val bab18Stage3Part2Exercises = listOf(
         targetHanzi = "多看 绿色 植物 对 眼睛 很好",
         targetPinyin = "Duōkàn lǜsè zhíwù duì yǎnjing hěnhǎo",
         targetTranslation = "Sering melihat tanaman hijau sangat baik bagi mata.",
-        sentenceWithBlank = "Sering melihat tanaman hijau sangat baik bagi mata. (arti 绿色 = ________)",
+        sentenceWithBlank = "Arti dari 「绿色」 adalah ________.",
         options = listOf("warna putih", "warna merah", "warna hijau", "warna"),
         correctAnswer = "warna hijau",
         audioToSpeak = "多看绿色植物对眼睛很好。"

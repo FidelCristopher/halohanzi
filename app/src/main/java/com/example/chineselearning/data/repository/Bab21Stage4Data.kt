@@ -148,7 +148,7 @@ val bab21Stage4Part1Exercises = listOf(
         targetHanzi = "出门 记得 带 钥匙",
         targetPinyin = "Chūmén jìde dài yàoshi",
         targetTranslation = "Keluar rumah ingat bawa kunci.",
-        sentenceWithBlank = "Keluar rumah ingat bawa kunci. (arti 出门 = ________)",
+        sentenceWithBlank = "________ ingat bawa kunci.",
         options = listOf("masuk", "masuk ke sana", "masuk ke sini", "keluar rumah"),
         correctAnswer = "keluar rumah",
         audioToSpeak = "出门记得带钥匙。"
@@ -318,7 +318,7 @@ val bab21Stage4Part2Exercises = listOf(
         targetHanzi = "每天 早上 我七 点半 准时 出门",
         targetPinyin = "Měitiān zǎoshang wǒqī diǎnbàn zhǔnshí chūmén",
         targetTranslation = "Setiap pagi saya keluar rumah tepat pukul setengah delapan.",
-        sentenceWithBlank = "Setiap pagi saya keluar rumah tepat pukul setengah delapan. (arti 出门 = ________)",
+        sentenceWithBlank = "Setiap pagi saya ________ tepat pukul setengah delapan.",
         options = listOf("masuk", "keluar rumah", "masuk ke sini", "masuk ke sana"),
         correctAnswer = "keluar rumah",
         audioToSpeak = "每天早上我七点半准时出门。"

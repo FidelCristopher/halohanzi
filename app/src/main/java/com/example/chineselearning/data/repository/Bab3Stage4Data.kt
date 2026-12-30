@@ -148,7 +148,7 @@ val bab3Stage4Part1Exercises = listOf(
         targetHanzi = "我 有 两 个 哥哥",
         targetPinyin = "Wǒ yǒu liǎng gè gēge",
         targetTranslation = "Saya punya dua kakak laki-laki.",
-        sentenceWithBlank = "Saya punya dua kakak laki-laki. (arti 两 = ________)",
+        sentenceWithBlank = "Saya punya ________ kakak laki-laki.",
         options = listOf("dua (kuantitas)", "dua", "tiga", "satu"),
         correctAnswer = "dua (kuantitas)",
         audioToSpeak = "我有两个哥哥。"
@@ -318,7 +318,7 @@ val bab3Stage4Part2Exercises = listOf(
         targetHanzi = "请给 我们 来 两 碗 米饭",
         targetPinyin = "Qǐnggěi wǒmen lái liǎng wǎn mǐfàn",
         targetTranslation = "Tolong beri kami dua mangkuk nasi.",
-        sentenceWithBlank = "Tolong beri kami dua mangkuk nasi. (arti 两 = ________)",
+        sentenceWithBlank = "Tolong beri kami ________ mangkuk nasi.",
         options = listOf("tiga", "satu", "dua", "dua (kuantitas)"),
         correctAnswer = "dua (kuantitas)",
         audioToSpeak = "请给我们来两碗米饭。"

@@ -148,7 +148,7 @@ val bab247Stage5Part1Exercises = listOf(
         targetHanzi = "任何 职业 都 值得 尊重 别 看不起 别人",
         targetPinyin = "Rènhé zhíyè dōu zhídé zūnzhòng bié kànbuqǐ biérén",
         targetTranslation = "Profesi apa pun layak dihormati, jangan meremehkan orang lain.",
-        sentenceWithBlank = "Profesi apa pun layak dihormati, jangan meremehkan orang lain. (arti 看得起 = ________)",
+        sentenceWithBlank = "Arti dari 「看得起」 adalah ________.",
         options = listOf("arsip", "menghargai", "mengecek", "kasus"),
         correctAnswer = "menghargai",
         audioToSpeak = "任何职业都值得尊重别看不起别人。"
@@ -318,7 +318,7 @@ val bab247Stage5Part2Exercises = listOf(
         targetHanzi = "近几年 户外 露营 在 年轻人 中 迅速 兴起",
         targetPinyin = "Jìnjǐnián hùwài lùyíng zài niánqīngrén zhōng xùnsù xīngqǐ",
         targetTranslation = "Beberapa tahun ini berkemah di alam terbuka cepat populer di kalangan anak muda.",
-        sentenceWithBlank = "Beberapa tahun ini berkemah di alam terbuka cepat populer di kalangan anak muda. (arti 看不起 = ________)",
+        sentenceWithBlank = "Arti dari 「看不起」 adalah ________.",
         options = listOf("mengecek", "meremehkan", "kasus", "arsip"),
         correctAnswer = "meremehkan",
         audioToSpeak = "近几年户外露营在年轻人中迅速兴起。"

@@ -148,7 +148,7 @@ val bab8Stage7Part1Exercises = listOf(
         targetHanzi = "请 便宜 一点儿 吧",
         targetPinyin = "Qǐng piányi yìdiǎnr ba",
         targetTranslation = "Tolong murahkan sedikit ya.",
-        sentenceWithBlank = "Tolong murahkan sedikit ya. (arti 一点儿 = ________)",
+        sentenceWithBlank = "Tolong murahkan ________ ya.",
         options = listOf("menjual", "barang", "sedikit", "membeli"),
         correctAnswer = "sedikit",
         audioToSpeak = "请便宜一点儿吧。"
@@ -318,7 +318,7 @@ val bab8Stage7Part2Exercises = listOf(
         targetHanzi = "这件衣服 有点儿 贵能 便宜 一点儿 吗",
         targetPinyin = "Zhèjiànyīfu yǒudiǎnr guìnéng piányi yìdiǎnr ma",
         targetTranslation = "Baju ini agak mahal, bisa kurang sedikit harganya?",
-        sentenceWithBlank = "Baju ini agak mahal, bisa kurang sedikit harganya? (arti 一点儿 = ________)",
+        sentenceWithBlank = "Baju ini agak mahal, bisa kurang ________ harganya?",
         options = listOf("barang", "menjual", "membeli", "sedikit"),
         correctAnswer = "sedikit",
         audioToSpeak = "这件衣服有点儿贵能便宜一点儿吗。"

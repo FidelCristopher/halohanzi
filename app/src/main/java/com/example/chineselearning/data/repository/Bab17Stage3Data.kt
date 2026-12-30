@@ -148,7 +148,7 @@ val bab17Stage3Part1Exercises = listOf(
         targetHanzi = "那个 男孩儿 很 活泼",
         targetPinyin = "Nàge nánháiér hěn huópō",
         targetTranslation = "Anak laki-laki itu sangat aktif.",
-        sentenceWithBlank = "Anak laki-laki itu sangat aktif. (arti 男孩儿 = ________)",
+        sentenceWithBlank = "________ itu sangat aktif.",
         options = listOf("kakek", "suami", "nenek", "anak laki-laki"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "那个男孩儿很活泼。"
@@ -318,7 +318,7 @@ val bab17Stage3Part2Exercises = listOf(
         targetHanzi = "操场上 踢球 的 男孩儿 是我 弟弟",
         targetPinyin = "Cāochǎngshàng tīqiú de nánháiér shìwǒ dìdi",
         targetTranslation = "Anak laki-laki yang main bola di lapangan itu adik saya.",
-        sentenceWithBlank = "Anak laki-laki yang main bola di lapangan itu adik saya. (arti 男孩儿 = ________)",
+        sentenceWithBlank = "________ yang main bola di lapangan itu adik saya.",
         options = listOf("nenek", "kakek", "anak laki-laki", "suami"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "操场上踢球的男孩儿是我弟弟。"

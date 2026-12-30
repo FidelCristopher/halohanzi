@@ -148,7 +148,7 @@ val bab23Stage5Part1Exercises = listOf(
         targetHanzi = "这 家 酒店 很 干净",
         targetPinyin = "Zhè jiā jiǔdiàn hěn gānjìng",
         targetTranslation = "Hotel ini sangat bersih.",
-        sentenceWithBlank = "Hotel ini sangat bersih. (arti 酒店 = ________)",
+        sentenceWithBlank = "________ ini sangat bersih.",
         options = listOf("luar negeri", "hotel", "pergi ke luar negeri", "berwisata"),
         correctAnswer = "hotel",
         audioToSpeak = "这家酒店很干净。"
@@ -318,7 +318,7 @@ val bab23Stage5Part2Exercises = listOf(
         targetHanzi = "我们订的 海景 酒店 早餐 非常 丰富",
         targetPinyin = "Wǒmendìngde hǎijǐng jiǔdiàn zǎocān fēicháng fēngfù",
         targetTranslation = "Hotel pemandangan laut yang kami pesan sarapannya sangat lengkap.",
-        sentenceWithBlank = "Hotel pemandangan laut yang kami pesan sarapannya sangat lengkap. (arti 酒店 = ________)",
+        sentenceWithBlank = "________ pemandangan laut yang kami pesan sarapannya sangat lengkap.",
         options = listOf("luar negeri", "pergi ke luar negeri", "berwisata", "hotel"),
         correctAnswer = "hotel",
         audioToSpeak = "我们订的海景酒店早餐非常丰富。"

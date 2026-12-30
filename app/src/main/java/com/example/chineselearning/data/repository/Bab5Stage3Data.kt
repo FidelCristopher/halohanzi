@@ -148,7 +148,7 @@ val bab5Stage3Part1Exercises = listOf(
         targetHanzi = "下午 我 去 图书馆",
         targetPinyin = "Xiàwǔ wǒ qù túshūguǎn",
         targetTranslation = "Sore ini saya pergi ke perpustakaan.",
-        sentenceWithBlank = "Sore ini saya pergi ke perpustakaan. (arti 下午 = ________)",
+        sentenceWithBlank = "Arti dari 「下午」 adalah ________.",
         options = listOf("sore hari", "pagi menjelang siang", "pagi hari", "pagi"),
         correctAnswer = "sore hari",
         audioToSpeak = "下午我去图书馆。"
@@ -318,7 +318,7 @@ val bab5Stage3Part2Exercises = listOf(
         targetHanzi = "下午 四点 我们 去 打 篮球",
         targetPinyin = "Xiàwǔ sìdiǎn wǒmen qù dǎ lánqiú",
         targetTranslation = "Pukul empat sore kita pergi main basket.",
-        sentenceWithBlank = "Pukul empat sore kita pergi main basket. (arti 下午 = ________)",
+        sentenceWithBlank = "Arti dari 「下午」 adalah ________.",
         options = listOf("sore hari", "pagi menjelang siang", "pagi", "pagi hari"),
         correctAnswer = "sore hari",
         audioToSpeak = "下午四点我们去打篮球。"

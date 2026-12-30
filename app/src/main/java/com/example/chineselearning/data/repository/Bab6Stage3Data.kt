@@ -148,7 +148,7 @@ val bab6Stage3Part1Exercises = listOf(
         targetHanzi = "弟弟 正在 上 小学",
         targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
         targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
-        sentenceWithBlank = "Adik laki-laki sedang bersekolah di SD. (arti 弟弟 = ________)",
+        sentenceWithBlank = "________ sedang bersekolah di SD.",
         options = listOf("kakak laki-laki", "ibu", "adik laki-laki", "ayah"),
         correctAnswer = "adik laki-laki",
         audioToSpeak = "弟弟正在上小学。"
@@ -318,7 +318,7 @@ val bab6Stage3Part2Exercises = listOf(
         targetHanzi = "弟弟 每天 放学 后都 去 踢球",
         targetPinyin = "Dìdi měitiān fàngxué hòudōu qù tīqiú",
         targetTranslation = "Adik laki-laki setiap pulang sekolah selalu main bola.",
-        sentenceWithBlank = "Adik laki-laki setiap pulang sekolah selalu main bola. (arti 弟弟 = ________)",
+        sentenceWithBlank = "________ setiap pulang sekolah selalu main bola.",
         options = listOf("kakak laki-laki", "adik laki-laki", "ayah", "ibu"),
         correctAnswer = "adik laki-laki",
         audioToSpeak = "弟弟每天放学后都去踢球。"

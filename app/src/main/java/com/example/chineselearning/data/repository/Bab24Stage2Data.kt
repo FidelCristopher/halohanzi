@@ -148,7 +148,7 @@ val bab24Stage2Part1Exercises = listOf(
         targetHanzi = "教室 里 非常 明亮",
         targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
         targetTranslation = "Di dalam ruang kelas sangat terang.",
-        sentenceWithBlank = "Di dalam ruang kelas sangat terang. (arti 教室 = ________)",
+        sentenceWithBlank = "Di dalam ________ sangat terang.",
         options = listOf("kelas", "SMA", "ruang kelas", "masuk sekolah"),
         correctAnswer = "ruang kelas",
         audioToSpeak = "教室里非常明亮。"
@@ -318,7 +318,7 @@ val bab24Stage2Part2Exercises = listOf(
         targetHanzi = "下课 后请 把 教室 的灯 关掉",
         targetPinyin = "Xiàkè hòuqǐng bǎ jiàoshì dedēng guāndiào",
         targetTranslation = "Setelah kelas selesai harap matikan lampu ruang kelas.",
-        sentenceWithBlank = "Setelah kelas selesai harap matikan lampu ruang kelas. (arti 教室 = ________)",
+        sentenceWithBlank = "Setelah kelas selesai harap matikan lampu ________.",
         options = listOf("SMA", "ruang kelas", "masuk sekolah", "kelas"),
         correctAnswer = "ruang kelas",
         audioToSpeak = "下课后请把教室的灯关掉。"

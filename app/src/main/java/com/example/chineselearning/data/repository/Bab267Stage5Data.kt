@@ -148,7 +148,7 @@ val bab267Stage5Part1Exercises = listOf(
         targetHanzi = "早上 还是 大晴天 不料 下午 突然 下雨 了",
         targetPinyin = "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le",
         targetTranslation = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.",
-        sentenceWithBlank = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan. (arti 不料 = ________)",
+        sentenceWithBlank = "Pagi masih cerah, ________ sore tiba-tiba turun hujan.",
         options = listOf("tak disangka", "kalaupun", "meskipun", "walaupun"),
         correctAnswer = "tak disangka",
         audioToSpeak = "早上还是大晴天不料下午突然下雨了。"
@@ -318,7 +318,7 @@ val bab267Stage5Part2Exercises = listOf(
         targetHanzi = "只要 尽了 最大 努力 就 不会 留下 遗憾",
         targetPinyin = "Zhǐyào jìnle zuìdà nǔlì jiù búhuì liúxià yíhàn",
         targetTranslation = "Asal sudah berusaha semaksimal mungkin, tidak akan ada penyesalan.",
-        sentenceWithBlank = "Asal sudah berusaha semaksimal mungkin, tidak akan ada penyesalan. (arti 回头 = ________)",
+        sentenceWithBlank = "Arti dari 「回头」 adalah ________.",
         options = listOf("walaupun", "meskipun", "nanti", "kalaupun"),
         correctAnswer = "nanti",
         audioToSpeak = "只要尽了最大努力就不会留下遗憾。"

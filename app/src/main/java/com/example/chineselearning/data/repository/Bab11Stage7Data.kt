@@ -148,7 +148,7 @@ val bab11Stage7Part1Exercises = listOf(
         targetHanzi = "请 写 你 的 名字",
         targetPinyin = "Qǐng xiě nǐ de míngzi",
         targetTranslation = "Silakan tulis namamu.",
-        sentenceWithBlank = "Silakan tulis namamu. (arti 写 = ________)",
+        sentenceWithBlank = "Arti dari 「写」 adalah ________.",
         options = listOf("sekolah dasar (SD)", "sekolah", "menulis", "sekolah menengah"),
         correctAnswer = "menulis",
         audioToSpeak = "请写你的名字。"
@@ -318,7 +318,7 @@ val bab11Stage7Part2Exercises = listOf(
         targetHanzi = "她写的 汉字 又 整齐 又 漂亮",
         targetPinyin = "Tāxiěde Hànzì yòu zhěngqí yòu piàoliang",
         targetTranslation = "Aksara Hanzi yang ditulisnya rapi sekaligus indah.",
-        sentenceWithBlank = "Aksara Hanzi yang ditulisnya rapi sekaligus indah. (arti 写 = ________)",
+        sentenceWithBlank = "Arti dari 「写」 adalah ________.",
         options = listOf("menulis", "sekolah", "sekolah menengah", "sekolah dasar (SD)"),
         correctAnswer = "menulis",
         audioToSpeak = "她写的汉字又整齐又漂亮。"

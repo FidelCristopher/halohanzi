@@ -148,7 +148,7 @@ val bab246Stage2Part1Exercises = listOf(
         targetHanzi = "开车 闯红灯 会 受到 严厉的 交通 处罚",
         targetPinyin = "Kāichē chuǎnghóngdēng huì shòudào yánlìde jiāotōng chǔfá",
         targetTranslation = "Menerobos lampu merah saat menyetir akan mendapat sanksi lalu lintas.",
-        sentenceWithBlank = "Menerobos lampu merah saat menyetir akan mendapat sanksi lalu lintas. (arti 惩罚 = ________)",
+        sentenceWithBlank = "Arti dari 「惩罚」 adalah ________.",
         options = listOf("standar", "peraturan perundang-undangan", "menghukum", "resmi menurut hukum"),
         correctAnswer = "menghukum",
         audioToSpeak = "开车闯红灯会受到严厉的交通处罚。"
@@ -318,7 +318,7 @@ val bab246Stage2Part2Exercises = listOf(
         targetHanzi = "游戏 输了 的人 要 接受 唱歌 的 惩罚",
         targetPinyin = "Yóuxì shūle derén yào jiēshòu chànggē de chéngfá",
         targetTranslation = "Orang yang kalah permainan harus menerima hukuman bernyanyi.",
-        sentenceWithBlank = "Orang yang kalah permainan harus menerima hukuman bernyanyi. (arti 处罚 = ________)",
+        sentenceWithBlank = "Arti dari 「处罚」 adalah ________.",
         options = listOf("peraturan perundang-undangan", "resmi menurut hukum", "standar", "memberi sanksi"),
         correctAnswer = "memberi sanksi",
         audioToSpeak = "游戏输了的人要接受唱歌的惩罚。"

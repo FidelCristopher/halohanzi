@@ -148,7 +148,7 @@ val bab232Stage6Part1Exercises = listOf(
         targetHanzi = "今天 天气 恶劣 航班 临时 取消",
         targetPinyin = "Jīntiān tiānqì èliè hángbān línshí qǔxiāo",
         targetTranslation = "Cuaca hari ini buruk, penerbangan dibatalkan sementara.",
-        sentenceWithBlank = "Cuaca hari ini buruk, penerbangan dibatalkan sementara. (arti 恶劣 = ________)",
+        sentenceWithBlank = "Cuaca hari ini ________, penerbangan dibatalkan sementara.",
         options = listOf("bahan baku", "bahan dan tekstur", "buruk", "bahan mentah"),
         correctAnswer = "buruk",
         audioToSpeak = "今天天气恶劣航班临时取消。"
@@ -318,7 +318,7 @@ val bab232Stage6Part2Exercises = listOf(
         targetHanzi = "这幅 画 挂歪 了 我 来 扶正",
         targetPinyin = "Zhèfú huà guàwāi le wǒ lái fúzhèng",
         targetTranslation = "Lukisan ini tergantung miring, biar saya luruskan.",
-        sentenceWithBlank = "Lukisan ini tergantung miring, biar saya luruskan. (arti 闪 = ________)",
+        sentenceWithBlank = "Arti dari 「闪」 adalah ________.",
         options = listOf("bahan dan tekstur", "berkedip", "bahan baku", "bahan mentah"),
         correctAnswer = "berkedip",
         audioToSpeak = "这幅画挂歪了我来扶正。"

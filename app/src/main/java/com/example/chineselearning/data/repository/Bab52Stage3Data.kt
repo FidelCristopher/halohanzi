@@ -148,7 +148,7 @@ val bab52Stage3Part1Exercises = listOf(
         targetHanzi = "在书店 巧合 遇见 老 同学",
         targetPinyin = "Zàishūdiàn qiǎohé yùjiàn lǎo tóngxué",
         targetTranslation = "Di toko buku kebetulan bertemu teman lama.",
-        sentenceWithBlank = "Di toko buku kebetulan bertemu teman lama. (arti 遇见 = ________)",
+        sentenceWithBlank = "Arti dari 「遇见」 adalah ________.",
         options = listOf("partikel disposisi bǎ", "berubah menjadi", "bertemu kebetulan", "oleh (penanda pasif)"),
         correctAnswer = "bertemu kebetulan",
         audioToSpeak = "在书店巧合遇见老同学。"
@@ -318,7 +318,7 @@ val bab52Stage3Part2Exercises = listOf(
         targetHanzi = "今天早上买 早餐时 竟然在街角 遇见了 小学 班主任",
         targetPinyin = "Jīntiānzǎoshangmǎi zǎocānshí jìngránzàijiējiǎo yùjiànle xiǎoxué bānzhǔrèn",
         targetTranslation = "Pagi ini saat beli sarapan ternyata bertemu wali kelas SD di sudut jalan.",
-        sentenceWithBlank = "Pagi ini saat beli sarapan ternyata bertemu wali kelas SD di sudut jalan. (arti 起 = ________)",
+        sentenceWithBlank = "Arti dari 「起」 adalah ________.",
         options = listOf("oleh (penanda pasif)", "berubah menjadi", "bangkit", "partikel disposisi bǎ"),
         correctAnswer = "bangkit",
         audioToSpeak = "今天早上买早餐时竟然在街角遇见了小学班主任。"

@@ -148,7 +148,7 @@ val bab241Stage1Part1Exercises = listOf(
         targetHanzi = "大家 分工 明确 工作 效率 提高 很多",
         targetPinyin = "Dàjiā fēngōng míngquè gōngzuò xiàolǜ tígāo hěnduō",
         targetTranslation = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat.",
-        sentenceWithBlank = "Pembagian kerja semua orang jelas sehingga efisiensi meningkat pesat. (arti 分工 = ________)",
+        sentenceWithBlank = "________ semua orang jelas sehingga efisiensi meningkat pesat.",
         options = listOf("berkoordinasi", "pembagian kerja", "pengawas", "meninjau"),
         correctAnswer = "pembagian kerja",
         audioToSpeak = "大家分工明确工作效率提高很多。"
@@ -318,7 +318,7 @@ val bab241Stage1Part2Exercises = listOf(
         targetHanzi = "请假 前 要 先 告诉 部门 主管",
         targetPinyin = "Qǐngjià qián yào xiān gàosu bùmén zhǔguǎn",
         targetTranslation = "Sebelum izin cuti, harus memberi tahu kepala bagian dulu.",
-        sentenceWithBlank = "Sebelum izin cuti, harus memberi tahu kepala bagian dulu. (arti 协调 = ________)",
+        sentenceWithBlank = "Arti dari 「协调」 adalah ________.",
         options = listOf("pengawas", "pembagian kerja", "berkoordinasi", "meninjau"),
         correctAnswer = "berkoordinasi",
         audioToSpeak = "请假前要先告诉部门主管。"

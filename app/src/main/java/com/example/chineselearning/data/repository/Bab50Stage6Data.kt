@@ -148,7 +148,7 @@ val bab50Stage6Part1Exercises = listOf(
         targetHanzi = "我 刚 到 办公室 坐下",
         targetPinyin = "Wǒ gāng dào bàngōngshì zuòxià",
         targetTranslation = "Saya baru saja sampai kantor dan duduk.",
-        sentenceWithBlank = "Saya baru saja sampai kantor dan duduk. (arti 刚 = ________)",
+        sentenceWithBlank = "Saya ________ sampai kantor dan duduk.",
         options = listOf("baru saja", "kemudian", "setelah", "dahulu"),
         correctAnswer = "baru saja",
         audioToSpeak = "我刚到办公室坐下。"
@@ -318,7 +318,7 @@ val bab50Stage6Part2Exercises = listOf(
         targetHanzi = "雨刚刚 停地面 还有点湿骑 自行车 时要注意 安全",
         targetPinyin = "Yǔgānggāng tíngdìmiàn háiyǒudiǎnshīqí zìxíngchē shíyàozhùyì ānquán",
         targetTranslation = "Hujan baru saja reda dan jalan masih agak basah, hati-hati saat bersepeda.",
-        sentenceWithBlank = "Hujan baru saja reda dan jalan masih agak basah, hati-hati saat bersepeda. (arti 刚刚 = ________)",
+        sentenceWithBlank = "Hujan ________ reda dan jalan masih agak basah, hati-hati saat bersepeda.",
         options = listOf("setelah", "baru saja", "kemudian", "dahulu"),
         correctAnswer = "baru saja",
         audioToSpeak = "雨刚刚停地面还有点湿骑自行车时要注意安全。"

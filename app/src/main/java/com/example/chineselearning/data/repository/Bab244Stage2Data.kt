@@ -148,7 +148,7 @@ val bab244Stage2Part1Exercises = listOf(
         targetHanzi = "经过 调整 这家 店 终于 扭转 了 亏损",
         targetPinyin = "Jīngguò tiáozhěng zhèjiā diàn zhōngyú niǔzhuǎn le kuīsǔn",
         targetTranslation = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian.",
-        sentenceWithBlank = "Setelah penyesuaian, toko ini akhirnya berhasil membalikkan kerugian. (arti 亏损 = ________)",
+        sentenceWithBlank = "Arti dari 「亏损」 adalah ________.",
         options = listOf("mendirikan usaha", "mengalami kerugian", "memperluas", "pabrikan"),
         correctAnswer = "mengalami kerugian",
         audioToSpeak = "经过调整这家店终于扭转了亏损。"
@@ -318,7 +318,7 @@ val bab244Stage2Part2Exercises = listOf(
         targetHanzi = "如果 盲目 扩张 企业 很 容易 面临 破产",
         targetPinyin = "Rúguǒ mángmù kuòzhāng qǐyè hěn róngyì miànlín pòchǎn",
         targetTranslation = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut.",
-        sentenceWithBlank = "Jika ekspansi tanpa perhitungan, perusahaan mudah terancam bangkrut. (arti 倒闭 = ________)",
+        sentenceWithBlank = "Arti dari 「倒闭」 adalah ________.",
         options = listOf("tutup usaha", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "tutup usaha",
         audioToSpeak = "如果盲目扩张企业很容易面临破产。"

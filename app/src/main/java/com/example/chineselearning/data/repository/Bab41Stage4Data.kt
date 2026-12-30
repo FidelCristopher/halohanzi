@@ -148,7 +148,7 @@ val bab41Stage4Part1Exercises = listOf(
         targetHanzi = "听说 你 会 说 中文",
         targetPinyin = "Tīngshuō nǐ huì shuō Zhōngwén",
         targetTranslation = "Kabarnya kamu bisa berbicara bahasa Mandarin.",
-        sentenceWithBlank = "Kabarnya kamu bisa berbicara bahasa Mandarin. (arti 听说 = ________)",
+        sentenceWithBlank = "________ kamu bisa berbicara bahasa Mandarin.",
         options = listOf("kalimat (satuan)", "kamus bahasa", "bahasa", "kabarnya"),
         correctAnswer = "kabarnya",
         audioToSpeak = "听说你会说中文。"
@@ -318,7 +318,7 @@ val bab41Stage4Part2Exercises = listOf(
         targetHanzi = "长大 后我才 真正懂得 父母 当年的 一片苦心",
         targetPinyin = "Zhǎngdà hòuwǒcái zhēnzhèngdǒngde fùmǔ dāngniánde yípiànkǔxīn",
         targetTranslation = "Setelah dewasa barulah saya benar-benar memahami ketulusan orang tua dulu.",
-        sentenceWithBlank = "Setelah dewasa barulah saya benar-benar memahami ketulusan orang tua dulu. (arti 清楚 = ________)",
+        sentenceWithBlank = "Arti dari 「清楚」 adalah ________.",
         options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "jelas"),
         correctAnswer = "jelas",
         audioToSpeak = "长大后我才真正懂得父母当年的一片苦心。"

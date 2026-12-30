@@ -148,7 +148,7 @@ val bab260Stage5Part1Exercises = listOf(
         targetHanzi = "考前 多做 历年 真题 能 熟悉 考试 题型",
         targetPinyin = "Kǎoqián duōzuò lìnián zhēntí néng shúxī kǎoshì tíxíng",
         targetTranslation = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal.",
-        sentenceWithBlank = "Sebelum ujian, banyak berlatih soal tahun-tahun lalu membantu mengenali pola soal. (arti 历年 = ________)",
+        sentenceWithBlank = "Arti dari 「历年」 adalah ________.",
         options = listOf("peradaban", "situs bersejarah", "benda cagar budaya", "tahun-tahun sebelumnya"),
         correctAnswer = "tahun-tahun sebelumnya",
         audioToSpeak = "考前多做历年真题能熟悉考试题型。"
@@ -318,7 +318,7 @@ val bab260Stage5Part2Exercises = listOf(
         targetHanzi = "每个 孩子 都有 自己 独特的 兴趣 和 特长",
         targetPinyin = "Měigè háizi dōuyǒu zìjǐ dútède xìngqù hé tècháng",
         targetTranslation = "Setiap anak memiliki minat dan keahlian uniknya masing-masing.",
-        sentenceWithBlank = "Setiap anak memiliki minat dan keahlian uniknya masing-masing. (arti 取代 = ________)",
+        sentenceWithBlank = "Arti dari 「取代」 adalah ________.",
         options = listOf("peradaban", "situs bersejarah", "menggantikan", "benda cagar budaya"),
         correctAnswer = "menggantikan",
         audioToSpeak = "每个孩子都有自己独特的兴趣和特长。"

@@ -148,7 +148,7 @@ val bab51Stage5Part1Exercises = listOf(
         targetHanzi = "这位老 同学 你还 认得 吗",
         targetPinyin = "Zhèwèilǎo tóngxué nǐhái rènde ma",
         targetTranslation = "Apakah kamu masih mengenali teman lama ini?",
-        sentenceWithBlank = "Apakah kamu masih mengenali teman lama ini? (arti 认得 = ________)",
+        sentenceWithBlank = "Arti dari 「认得」 adalah ________.",
         options = listOf("marah", "sedih", "mengenali rupa", "gembira"),
         correctAnswer = "mengenali rupa",
         audioToSpeak = "这位老同学你还认得吗。"
@@ -318,7 +318,7 @@ val bab51Stage5Part2Exercises = listOf(
         targetHanzi = "重要的 日程最好 记在手机 日历里 以免忙 起来忘记",
         targetPinyin = "Zhòngyàode rìchéngzuìhǎo jìzàishǒujī rìlìlǐ yǐmiǎnmáng qǐláiwàngjì",
         targetTranslation = "Jadwal penting sebaiknya dicatat di kalender ponsel agar tidak lupa saat sibuk.",
-        sentenceWithBlank = "Jadwal penting sebaiknya dicatat di kalender ponsel agar tidak lupa saat sibuk. (arti 记 = ________)",
+        sentenceWithBlank = "Arti dari 「记」 adalah ________.",
         options = listOf("mengingat", "marah", "gembira", "sedih"),
         correctAnswer = "mengingat",
         audioToSpeak = "重要的日程最好记在手机日历里以免忙起来忘记。"

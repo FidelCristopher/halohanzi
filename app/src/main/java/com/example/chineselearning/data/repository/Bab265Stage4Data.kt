@@ -148,7 +148,7 @@ val bab265Stage4Part1Exercises = listOf(
         targetHanzi = "去 古镇 旅游 我更 喜欢 住 温馨的 民宿",
         targetPinyin = "Qù gǔzhèn lǚyóu wǒgèng xǐhuan zhù wēnxīnde mínsù",
         targetTranslation = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat.",
-        sentenceWithBlank = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat. (arti 民宿 = ________)",
+        sentenceWithBlank = "Arti dari 「民宿」 adalah ________.",
         options = listOf("melestarikan & meneruskan", "penginapan homestay", "belajar dari pengalaman lain", "mewarisi"),
         correctAnswer = "penginapan homestay",
         audioToSpeak = "去古镇旅游我更喜欢住温馨的民宿。"
@@ -318,7 +318,7 @@ val bab265Stage4Part2Exercises = listOf(
         targetHanzi = "教学楼 的 走廊 墙壁 上 挂满了 学生 画作",
         targetPinyin = "Jiàoxuélóu de zǒuláng qiángbì shàng guàmǎnle xuésheng huàzuò",
         targetTranslation = "Dinding koridor gedung sekolah penuh dengan lukisan karya siswa.",
-        sentenceWithBlank = "Dinding koridor gedung sekolah penuh dengan lukisan karya siswa. (arti 走廊 = ________)",
+        sentenceWithBlank = "Dinding ________ gedung sekolah penuh dengan lukisan karya siswa.",
         options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "koridor"),
         correctAnswer = "koridor",
         audioToSpeak = "教学楼的走廊墙壁上挂满了学生画作。"

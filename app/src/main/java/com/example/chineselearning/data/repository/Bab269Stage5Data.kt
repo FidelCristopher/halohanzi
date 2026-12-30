@@ -148,7 +148,7 @@ val bab269Stage5Part1Exercises = listOf(
         targetHanzi = "请 点击 屏幕 右下角 的 按钮 确认 提交",
         targetPinyin = "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo",
         targetTranslation = "Silakan klik tombol di pojok kanan bawah layar untuk mengirim.",
-        sentenceWithBlank = "Silakan klik tombol di pojok kanan bawah layar untuk mengirim. (arti 点击 = ________)",
+        sentenceWithBlank = "Arti dari 「点击」 adalah ________.",
         options = listOf("berlanjut", "masa kini", "mengklik", "sepanjang tahun"),
         correctAnswer = "mengklik",
         audioToSpeak = "请点击屏幕右下角的按钮确认提交。"
@@ -318,7 +318,7 @@ val bab269Stage5Part2Exercises = listOf(
         targetHanzi = "父母 要多 倾听 青春期 孩子 的 内心 想法",
         targetPinyin = "Fùmǔ yàoduō qīngtīng qīngchūnqī háizi de nèixīn xiǎngfǎ",
         targetTranslation = "Orang tua perlu banyak mendengarkan isi hati anak di masa remaja.",
-        sentenceWithBlank = "Orang tua perlu banyak mendengarkan isi hati anak di masa remaja. (arti 点燃 = ________)",
+        sentenceWithBlank = "Arti dari 「点燃」 adalah ________.",
         options = listOf("sepanjang tahun", "berlanjut", "menyalakan api", "masa kini"),
         correctAnswer = "menyalakan api",
         audioToSpeak = "父母要多倾听青春期孩子的内心想法。"

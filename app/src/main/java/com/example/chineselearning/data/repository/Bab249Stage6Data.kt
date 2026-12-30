@@ -148,7 +148,7 @@ val bab249Stage6Part1Exercises = listOf(
         targetHanzi = "外面 起风 了快 把 外套 扣子 扣 好",
         targetPinyin = "Wàimiàn qǐfēng lekuài bǎ wàitào kòuzi kòu hǎo",
         targetTranslation = "Di luar berangin, cepat kancingkan jaketmu dengan baik.",
-        sentenceWithBlank = "Di luar berangin, cepat kancingkan jaketmu dengan baik. (arti 扣 = ________)",
+        sentenceWithBlank = "Arti dari 「扣」 adalah ________.",
         options = listOf("interaksi sosial", "diplomasi", "dalam dan luar negeri", "mengancingkan"),
         correctAnswer = "mengancingkan",
         audioToSpeak = "外面起风了快把外套扣子扣好。"
@@ -318,7 +318,7 @@ val bab249Stage6Part2Exercises = listOf(
         targetHanzi = "妈妈 牵 着 孩子 的 小手 过 马路",
         targetPinyin = "Māma qiān zhe háizi de xiǎoshǒu guò mǎlù",
         targetTranslation = "Ibu menggandeng tangan kecil anaknya menyeberang jalan.",
-        sentenceWithBlank = "Ibu menggandeng tangan kecil anaknya menyeberang jalan. (arti 扭 = ________)",
+        sentenceWithBlank = "Arti dari 「扭」 adalah ________.",
         options = listOf("diplomasi", "interaksi sosial", "memutar", "dalam dan luar negeri"),
         correctAnswer = "memutar",
         audioToSpeak = "妈妈牵着孩子的小手过马路。"

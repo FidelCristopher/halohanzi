@@ -148,7 +148,7 @@ val bab259Stage4Part1Exercises = listOf(
         targetHanzi = "我 加入了 公司 的 羽毛球 俱乐部 每周 打球",
         targetPinyin = "Wǒ jiārùle gōngsī de yǔmáoqiú jùlèbù měizhōu dǎqiú",
         targetTranslation = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu.",
-        sentenceWithBlank = "Saya bergabung dengan klub bulu tangkis kantor dan main tiap minggu. (arti 俱乐部 = ________)",
+        sentenceWithBlank = "Saya bergabung dengan ________ bulu tangkis kantor dan main tiap minggu.",
         options = listOf("klub", "pemeran utama", "naik ke atas panggung", "memerankan tokoh"),
         correctAnswer = "klub",
         audioToSpeak = "我加入了公司的羽毛球俱乐部每周打球。"
@@ -318,7 +318,7 @@ val bab259Stage4Part2Exercises = listOf(
         targetHanzi = "下班后 我们 偶尔 去 附近 打 一会儿 台球",
         targetPinyin = "Xiàbānhòu wǒmen ǒu'ěr qù fùjìn dǎ yíhuìr táiqiú",
         targetTranslation = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini.",
-        sentenceWithBlank = "Sepulang kerja kami sesekali bermain biliar sebentar di dekat sini. (arti 滑冰 = ________)",
+        sentenceWithBlank = "Arti dari 「滑冰」 adalah ________.",
         options = listOf("memerankan tokoh", "naik ke atas panggung", "pemeran utama", "bermain seluncur es"),
         correctAnswer = "bermain seluncur es",
         audioToSpeak = "下班后我们偶尔去附近打一会儿台球。"

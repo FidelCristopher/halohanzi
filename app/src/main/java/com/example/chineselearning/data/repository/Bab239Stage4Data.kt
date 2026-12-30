@@ -148,7 +148,7 @@ val bab239Stage4Part1Exercises = listOf(
         targetHanzi = "出于 安全 考虑 请 大家 系好 安全带",
         targetPinyin = "Chūyú ānquán kǎolǜ qǐng dàjiā jìhǎo ānquándài",
         targetTranslation = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman.",
-        sentenceWithBlank = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman. (arti 出于 = ________)",
+        sentenceWithBlank = "Arti dari 「出于」 adalah ________.",
         options = listOf("pengeluaran", "perdagangan", "merek dagang", "karena"),
         correctAnswer = "karena",
         audioToSpeak = "出于安全考虑请大家系好安全带。"
@@ -318,7 +318,7 @@ val bab239Stage4Part2Exercises = listOf(
         targetHanzi = "妈妈 昨天 去 银行 给 弟弟 汇了 学费",
         targetPinyin = "Māma zuótiān qù yínháng gěi dìdi huìle xuéfèi",
         targetTranslation = "Kemarin Ibu pergi ke bank untuk mentransfer uang kuliah adik.",
-        sentenceWithBlank = "Kemarin Ibu pergi ke bank untuk mentransfer uang kuliah adik. (arti 易于 = ________)",
+        sentenceWithBlank = "Arti dari 「易于」 adalah ________.",
         options = listOf("merek dagang", "mudah untuk", "pengeluaran", "perdagangan"),
         correctAnswer = "mudah untuk",
         audioToSpeak = "妈妈昨天去银行给弟弟汇了学费。"

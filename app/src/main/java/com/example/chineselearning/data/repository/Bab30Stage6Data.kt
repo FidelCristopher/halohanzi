@@ -148,7 +148,7 @@ val bab30Stage6Part1Exercises = listOf(
         targetHanzi = "作业 已经 写 完 了",
         targetPinyin = "Zuòyè yǐjīng xiě wán le",
         targetTranslation = "PR-nya sudah selesai ditulis.",
-        sentenceWithBlank = "PR-nya sudah selesai ditulis. (arti 完 = ________)",
+        sentenceWithBlank = "PR-nya sudah ________ ditulis.",
         options = listOf("sepuluh ribu", "pekan", "selesai", "mal"),
         correctAnswer = "selesai",
         audioToSpeak = "作业已经写完了。"
@@ -318,7 +318,7 @@ val bab30Stage6Part2Exercises = listOf(
         targetHanzi = "做完 作业 记得 整理好 自己的 书桌",
         targetPinyin = "Zuòwán zuòyè jìde zhěnglǐhǎo zìjǐde shūzhuō",
         targetTranslation = "Selesai mengerjakan PR ingat rapikan meja belajar sendiri.",
-        sentenceWithBlank = "Selesai mengerjakan PR ingat rapikan meja belajar sendiri. (arti 完 = ________)",
+        sentenceWithBlank = "________ mengerjakan PR ingat rapikan meja belajar sendiri.",
         options = listOf("pekan", "mal", "sepuluh ribu", "selesai"),
         correctAnswer = "selesai",
         audioToSpeak = "做完作业记得整理好自己的书桌。"

@@ -148,7 +148,7 @@ val bab32Stage4Part1Exercises = listOf(
         targetHanzi = "走 累 了 歇歇 脚",
         targetPinyin = "Zǒu lèi le xiēxie jiǎo",
         targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
-        sentenceWithBlank = "Capek berjalan, istirahatkan kaki sebentar. (arti 脚 = ________)",
+        sentenceWithBlank = "Arti dari 「脚」 adalah ________.",
         options = listOf("gemuk", "kurus", "telapak kaki", "pendek (tinggi)"),
         correctAnswer = "telapak kaki",
         audioToSpeak = "走累了歇歇脚。"
@@ -318,7 +318,7 @@ val bab32Stage4Part2Exercises = listOf(
         targetHanzi = "跑完 步做做 拉伸 腿就 不会 酸痛了",
         targetPinyin = "Pǎowán bùzuòzuò lāshēn tuǐjiù búhuì suāntòngle",
         targetTranslation = "Selesai lari lakukan peregangan agar kaki tidak pegal.",
-        sentenceWithBlank = "Selesai lari lakukan peregangan agar kaki tidak pegal. (arti 腿 = ________)",
+        sentenceWithBlank = "Selesai lari lakukan peregangan agar ________ tidak pegal.",
         options = listOf("kaki", "gemuk", "kurus", "pendek (tinggi)"),
         correctAnswer = "kaki",
         audioToSpeak = "跑完步做做拉伸腿就不会酸痛了。"

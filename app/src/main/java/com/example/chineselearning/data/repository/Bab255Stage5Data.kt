@@ -148,7 +148,7 @@ val bab255Stage5Part1Exercises = listOf(
         targetHanzi = "人工智能 是 当下 发展 最快 的 新兴 行业",
         targetPinyin = "Réngōngzhìnéng shì dāngxià fāzhǎn zuìkuài de xīnxīng hángyè",
         targetTranslation = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini.",
-        sentenceWithBlank = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini. (arti 新兴 = ________)",
+        sentenceWithBlank = "Kecerdasan buatan adalah industri ________ tercepat saat ini.",
         options = listOf("media baru", "penyiar", "multimedia", "baru berkembang"),
         correctAnswer = "baru berkembang",
         audioToSpeak = "人工智能是当下发展最快的新兴行业。"
@@ -318,7 +318,7 @@ val bab255Stage5Part2Exercises = listOf(
         targetHanzi = "今天能 完成的 事情 千万 别 拖延 到 明天",
         targetPinyin = "Jīntiānnéng wánchéngde shìqing qiānwàn bié tuōyán dào míngtiān",
         targetTranslation = "Pekerjaan yang bisa selesai hari ini jangan ditunda sampai besok.",
-        sentenceWithBlank = "Pekerjaan yang bisa selesai hari ini jangan ditunda sampai besok. (arti 迫切 = ________)",
+        sentenceWithBlank = "Arti dari 「迫切」 adalah ________.",
         options = listOf("multimedia", "media baru", "mendesak", "penyiar"),
         correctAnswer = "mendesak",
         audioToSpeak = "今天能完成的事情千万别拖延到明天。"

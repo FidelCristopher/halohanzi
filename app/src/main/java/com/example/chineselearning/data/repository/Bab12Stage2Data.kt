@@ -148,7 +148,7 @@ val bab12Stage2Part1Exercises = listOf(
         targetHanzi = "我 九 点 上班",
         targetPinyin = "Wǒ jiǔ diǎn shàngbān",
         targetTranslation = "Saya masuk kerja pukul sembilan.",
-        sentenceWithBlank = "Saya masuk kerja pukul sembilan. (arti 上班 = ________)",
+        sentenceWithBlank = "Arti dari 「上班」 adalah ________.",
         options = listOf("berangkat kerja", "pulang kerja", "perusahaan", "bekerja"),
         correctAnswer = "berangkat kerja",
         audioToSpeak = "我九点上班。"
@@ -318,7 +318,7 @@ val bab12Stage2Part2Exercises = listOf(
         targetHanzi = "我每天 坐 地铁 去 公司 上班",
         targetPinyin = "Wǒměitiān zuò dìtiě qù gōngsī shàngbān",
         targetTranslation = "Saya setiap hari naik MRT pergi kerja ke kantor.",
-        sentenceWithBlank = "Saya setiap hari naik MRT pergi kerja ke kantor. (arti 上班 = ________)",
+        sentenceWithBlank = "Arti dari 「上班」 adalah ________.",
         options = listOf("berangkat kerja", "perusahaan", "pulang kerja", "bekerja"),
         correctAnswer = "berangkat kerja",
         audioToSpeak = "我每天坐地铁去公司上班。"

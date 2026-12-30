@@ -148,7 +148,7 @@ val bab252Stage4Part1Exercises = listOf(
         targetHanzi = "温暖的 阳光 透过 窗户 照 在 书桌 上",
         targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
         targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
-        sentenceWithBlank = "Sinar matahari hangat menembus jendela menyinari meja belajar. (arti 透过 = ________)",
+        sentenceWithBlank = "Arti dari 「透过」 adalah ________.",
         options = listOf("melalui", "mengawasi", "memantau", "transparan"),
         correctAnswer = "melalui",
         audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
@@ -318,7 +318,7 @@ val bab252Stage4Part2Exercises = listOf(
         targetHanzi = "外面的 大雨 把他 的 鞋子 淋 透 了",
         targetPinyin = "Wàimiànde dàyǔ bǎtā de xiézi lín tòu le",
         targetTranslation = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam.",
-        sentenceWithBlank = "Hujan deras di luar membuat sepatunya basah kuyup menembus ke dalam. (arti 透露 = ________)",
+        sentenceWithBlank = "Arti dari 「透露」 adalah ________.",
         options = listOf("memantau", "transparan", "mengungkapkan", "mengawasi"),
         correctAnswer = "mengungkapkan",
         audioToSpeak = "外面的大雨把他的鞋子淋透了。"

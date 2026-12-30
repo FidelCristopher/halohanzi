@@ -148,7 +148,7 @@ val bab267Stage4Part1Exercises = listOf(
         targetHanzi = "他 之所以 进步 快是 因为 每天 坚持 练习",
         targetPinyin = "Tā zhīsuǒyǐ jìnbù kuàishì yīnwèi měitiān jiānchí liànxí",
         targetTranslation = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari.",
-        sentenceWithBlank = "Alasan mengapa dia maju cepat adalah karena tekun berlatih tiap hari. (arti 之所以 = ________)",
+        sentenceWithBlank = "________ dia maju cepat adalah karena tekun berlatih tiap hari.",
         options = listOf("kalaupun", "walaupun", "meskipun", "alasan mengapa"),
         correctAnswer = "alasan mengapa",
         audioToSpeak = "他之所以进步快是因为每天坚持练习。"
@@ -318,7 +318,7 @@ val bab267Stage4Part2Exercises = listOf(
         targetHanzi = "先 听懂 基本 对话 进而 提升 口语 表达",
         targetPinyin = "Xiān tīngdǒng jīběn duìhuà jìn'ér tíshēng kǒuyǔ biǎodá",
         targetTranslation = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara.",
-        sentenceWithBlank = "Pahami percakapan dasar dulu, lalu tingkatkan kemampuan berbicara. (arti 为此 = ________)",
+        sentenceWithBlank = "Arti dari 「为此」 adalah ________.",
         options = listOf("meskipun", "walaupun", "kalaupun", "untuk itu"),
         correctAnswer = "untuk itu",
         audioToSpeak = "先听懂基本对话进而提升口语表达。"

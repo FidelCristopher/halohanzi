@@ -148,7 +148,7 @@ val bab258Stage5Part1Exercises = listOf(
         targetHanzi = "阅读 优秀 书籍 可以 让 内心 更加 充实",
         targetPinyin = "Yuèdú yōuxiù shūjí kěyǐ ràng nèixīn gèngjiā chōngshí",
         targetTranslation = "Membaca buku-buku bermutu dapat membuat batin lebih kaya.",
-        sentenceWithBlank = "Membaca buku-buku bermutu dapat membuat batin lebih kaya. (arti 书籍 = ________)",
+        sentenceWithBlank = "Membaca ________ bermutu dapat membuat batin lebih kaya.",
         options = listOf("seni lukis", "kaligrafi dan lukisan", "komik", "buku-buku"),
         correctAnswer = "buku-buku",
         audioToSpeak = "阅读优秀书籍可以让内心更加充实。"
@@ -318,7 +318,7 @@ val bab258Stage5Part2Exercises = listOf(
         targetHanzi = "此刻 窗外 下着 小雨 室内 却 格外 温暖",
         targetPinyin = "Cǐkè chuāngwài xiàzhe xiǎoyǔ shìnèi què géwài wēnnuǎn",
         targetTranslation = "Saat ini di luar jendela turun hujan rintik, namun di dalam sangat hangat.",
-        sentenceWithBlank = "Saat ini di luar jendela turun hujan rintik, namun di dalam sangat hangat. (arti 好学 = ________)",
+        sentenceWithBlank = "Arti dari 「好学」 adalah ________.",
         options = listOf("gemar belajar", "komik", "kaligrafi dan lukisan", "seni lukis"),
         correctAnswer = "gemar belajar",
         audioToSpeak = "此刻窗外下着小雨室内却格外温暖。"

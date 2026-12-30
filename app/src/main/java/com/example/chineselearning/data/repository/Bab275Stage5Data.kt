@@ -148,7 +148,7 @@ val bab275Stage5Part1Exercises = listOf(
         targetHanzi = "这个 创新 提案 很快 获得了 上级 的 批准",
         targetPinyin = "Zhège chuàngxīn tí'àn hěnkuài huòdéle shàngjí de pīzhǔn",
         targetTranslation = "Proposal inovasi ini segera mendapat persetujuan dari atasan.",
-        sentenceWithBlank = "Proposal inovasi ini segera mendapat persetujuan dari atasan. (arti 上级 = ________)",
+        sentenceWithBlank = "Proposal inovasi ini segera mendapat persetujuan dari ________.",
         options = listOf("konsisten", "tingkatan", "menguasai dengan mahir", "atasan"),
         correctAnswer = "atasan",
         audioToSpeak = "这个创新提案很快获得了上级的批准。"
@@ -318,7 +318,7 @@ val bab275Stage5Part2Exercises = listOf(
         targetHanzi = "哥哥 喜欢 运动 弟弟 则更 喜欢 安静 看书",
         targetPinyin = "Gēge xǐhuan yùndòng dìdi zégèng xǐhuan ānjìng kànshū",
         targetTranslation = "Kakak suka olahraga, sedangkan adik lebih suka membaca buku dengan tenang.",
-        sentenceWithBlank = "Kakak suka olahraga, sedangkan adik lebih suka membaca buku dengan tenang. (arti 所 = ________)",
+        sentenceWithBlank = "Arti dari 「所」 adalah ________.",
         options = listOf("yang (partikel kata kerja)", "menguasai dengan mahir", "konsisten", "tingkatan"),
         correctAnswer = "yang (partikel kata kerja)",
         audioToSpeak = "哥哥喜欢运动弟弟则更喜欢安静看书。"

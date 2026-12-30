@@ -148,7 +148,7 @@ val bab45Stage4Part1Exercises = listOf(
         targetHanzi = "奶奶 心态 依然 很 年轻",
         targetPinyin = "Nǎinai xīntài yīrán hěn niánqīng",
         targetTranslation = "Semangat nenek tetap sangat muda.",
-        sentenceWithBlank = "Semangat nenek tetap sangat muda. (arti 老 = ________)",
+        sentenceWithBlank = "Arti dari 「老」 adalah ________.",
         options = listOf("tua", "rawat inap", "pasien", "keluar RS (sembuh)"),
         correctAnswer = "tua",
         audioToSpeak = "奶奶心态依然很年轻。"
@@ -318,7 +318,7 @@ val bab45Stage4Part2Exercises = listOf(
         targetHanzi = "无论年轻 还是 年老都 应该养成 每天散步 的好习惯",
         targetPinyin = "Wúlùnniánqīng háishì niánlǎodōu yīnggāiyǎngchéng měitiānsànbù dehǎoxíguàn",
         targetTranslation = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari.",
-        sentenceWithBlank = "Baik muda maupun tua seharusnya membiasakan jalan santai setiap hari. (arti 年轻 = ________)",
+        sentenceWithBlank = "Baik ________ maupun tua seharusnya membiasakan jalan santai setiap hari.",
         options = listOf("pasien", "keluar RS (sembuh)", "rawat inap", "muda"),
         correctAnswer = "muda",
         audioToSpeak = "无论年轻还是年老都应该养成每天散步的好习惯。"

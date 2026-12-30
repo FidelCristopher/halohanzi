@@ -148,7 +148,7 @@ val bab239Stage6Part1Exercises = listOf(
         targetHanzi = "多 呼吸 新鲜 空气 对 肺 很 有好处",
         targetPinyin = "Duō hūxī xīnxiān kōngqì duì fèi hěn yǒuhǎochù",
         targetTranslation = "Banyak menghirup udara segar sangat baik bagi paru-paru.",
-        sentenceWithBlank = "Banyak menghirup udara segar sangat baik bagi paru-paru. (arti 肺 = ________)",
+        sentenceWithBlank = "Banyak menghirup udara segar sangat baik bagi ________.",
         options = listOf("pengeluaran", "perdagangan", "paru-paru", "merek dagang"),
         correctAnswer = "paru-paru",
         audioToSpeak = "多呼吸新鲜空气对肺很有好处。"
@@ -318,7 +318,7 @@ val bab239Stage6Part2Exercises = listOf(
         targetHanzi = "北方 农田 里 种着 大片 金黄的 小麦",
         targetPinyin = "Běifāng nóngtián lǐ zhòngzhe dàpiàn jīnhuángde xiǎomài",
         targetTranslation = "Di ladang utara terhampar luas tanaman gandum berwarna keemasan.",
-        sentenceWithBlank = "Di ladang utara terhampar luas tanaman gandum berwarna keemasan. (arti 外科 = ________)",
+        sentenceWithBlank = "Arti dari 「外科」 adalah ________.",
         options = listOf("perdagangan", "pengeluaran", "merek dagang", "bedah"),
         correctAnswer = "bedah",
         audioToSpeak = "北方农田里种着大片金黄的小麦。"

@@ -148,7 +148,7 @@ val bab25Stage3Part1Exercises = listOf(
         targetHanzi = "昨晚 的 足球赛 真 精彩",
         targetPinyin = "Zuówǎn de zúqiúsài zhēn jīngcǎi",
         targetTranslation = "Pertandingan sepak bola semalam sungguh seru.",
-        sentenceWithBlank = "Pertandingan sepak bola semalam sungguh seru. (arti 足球 = ________)",
+        sentenceWithBlank = "Pertandingan ________ semalam sungguh seru.",
         options = listOf("olahraga", "sepak bola", "berlari", "lari pagi"),
         correctAnswer = "sepak bola",
         audioToSpeak = "昨晚的足球赛真精彩。"
@@ -318,7 +318,7 @@ val bab25Stage3Part2Exercises = listOf(
         targetHanzi = "足球是 全世界 最受 欢迎的 运动 之一",
         targetPinyin = "Zúqiúshì quánshìjiè zuìshòu huānyíngde yùndòng zhīyī",
         targetTranslation = "Sepak bola adalah salah satu olahraga paling populer di dunia.",
-        sentenceWithBlank = "Sepak bola adalah salah satu olahraga paling populer di dunia. (arti 足球 = ________)",
+        sentenceWithBlank = "________ adalah salah satu olahraga paling populer di dunia.",
         options = listOf("lari pagi", "sepak bola", "olahraga", "berlari"),
         correctAnswer = "sepak bola",
         audioToSpeak = "足球是全世界最受欢迎的运动之一。"

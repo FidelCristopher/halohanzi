@@ -148,7 +148,7 @@ val bab267Stage3Part1Exercises = listOf(
         targetHanzi = "与其 在家 焦虑 不如 立刻 行动 起来",
         targetPinyin = "Yǔqí zàijiā jiāolǜ bùrú lìkè xíngdòng qǐlái",
         targetTranslation = "Daripada cemas di rumah, lebih baik segera mulai bertindak.",
-        sentenceWithBlank = "Daripada cemas di rumah, lebih baik segera mulai bertindak. (arti 与其 = ________)",
+        sentenceWithBlank = "________ cemas di rumah, lebih baik segera mulai bertindak.",
         options = listOf("meskipun", "kalaupun", "walaupun", "daripada"),
         correctAnswer = "daripada",
         audioToSpeak = "与其在家焦虑不如立刻行动起来。"
@@ -318,7 +318,7 @@ val bab267Stage3Part2Exercises = listOf(
         targetHanzi = "出门 带把 雨伞 以免 下午 突然 下雨 淋湿",
         targetPinyin = "Chūmén dàibǎ yǔsǎn yǐmiǎn xiàwǔ tūrán xiàyǔ línshī",
         targetTranslation = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan.",
-        sentenceWithBlank = "Bawa payung saat keluar agar tidak kehujanan jika sore tiba-tiba hujan. (arti 要么 = ________)",
+        sentenceWithBlank = "Arti dari 「要么」 adalah ________.",
         options = listOf("meskipun", "kalaupun", "entah... atau...", "walaupun"),
         correctAnswer = "entah... atau...",
         audioToSpeak = "出门带把雨伞以免下午突然下雨淋湿。"

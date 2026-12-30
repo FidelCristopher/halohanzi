@@ -148,7 +148,7 @@ val bab9Stage3Part1Exercises = listOf(
         targetHanzi = "前 边 是 公园",
         targetPinyin = "Qián biān shì gōngyuán",
         targetTranslation = "Di depan adalah taman.",
-        sentenceWithBlank = "Di depan adalah taman. (arti 前 = ________)",
+        sentenceWithBlank = "Di ________ adalah taman.",
         options = listOf("bawah", "depan", "atas", "dalam"),
         correctAnswer = "depan",
         audioToSpeak = "前边是公园。"
@@ -318,7 +318,7 @@ val bab9Stage3Part2Exercises = listOf(
         targetHanzi = "请往 前 走 两 百 米",
         targetPinyin = "Qǐngwǎng qián zǒu liǎng bǎi mǐ",
         targetTranslation = "Silakan jalan lurus ke depan dua ratus meter.",
-        sentenceWithBlank = "Silakan jalan lurus ke depan dua ratus meter. (arti 前 = ________)",
+        sentenceWithBlank = "Silakan jalan lurus ke ________ dua ratus meter.",
         options = listOf("dalam", "bawah", "atas", "depan"),
         correctAnswer = "depan",
         audioToSpeak = "请往前走两百米。"

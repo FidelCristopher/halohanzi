@@ -148,7 +148,7 @@ val bab237Stage5Part1Exercises = listOf(
         targetHanzi = "夫妻 之间 偶尔 吵架 很 正常",
         targetPinyin = "Fūqī zhījiān ǒu'ěr chǎojià hěn zhèngcháng",
         targetTranslation = "Pasangan suami istri sesekali bertengkar itu hal biasa.",
-        sentenceWithBlank = "Pasangan suami istri sesekali bertengkar itu hal biasa. (arti 吵架 = ________)",
+        sentenceWithBlank = "Arti dari 「吵架」 adalah ________.",
         options = listOf("grup perusahaan", "bertengkar mulut", "mengelola", "menggabungkan"),
         correctAnswer = "bertengkar mulut",
         audioToSpeak = "夫妻之间偶尔吵架很正常。"
@@ -318,7 +318,7 @@ val bab237Stage5Part2Exercises = listOf(
         targetHanzi = "这个 绳结 系得 很 牢 不 会 松开",
         targetPinyin = "Zhège shéngjié jìde hěn láo bù huì sōngkāi",
         targetTranslation = "Simpul tali ini diikat sangat kuat, tidak akan lepas.",
-        sentenceWithBlank = "Simpul tali ini diikat sangat kuat, tidak akan lepas. (arti 打架 = ________)",
+        sentenceWithBlank = "Arti dari 「打架」 adalah ________.",
         options = listOf("menggabungkan", "grup perusahaan", "mengelola", "berkelahi"),
         correctAnswer = "berkelahi",
         audioToSpeak = "这个绳结系得很牢不会松开。"

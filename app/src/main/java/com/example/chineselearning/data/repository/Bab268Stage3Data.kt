@@ -148,7 +148,7 @@ val bab268Stage3Part1Exercises = listOf(
         targetHanzi = "这款 特价 咖啡 每人 限 购 两杯",
         targetPinyin = "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi",
         targetTranslation = "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang.",
-        sentenceWithBlank = "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang. (arti 限 = ________)",
+        sentenceWithBlank = "Arti dari 「限」 adalah ________.",
         options = listOf("ekstrem", "hebat", "sangat amat", "membatasi"),
         correctAnswer = "membatasi",
         audioToSpeak = "这款特价咖啡每人限购两杯。"
@@ -318,7 +318,7 @@ val bab268Stage3Part2Exercises = listOf(
         targetHanzi = "限于 时间 关系 今天 我们先 讨论 到 这里",
         targetPinyin = "Xiànyú shíjiān guānxi jīntiān wǒmenxiān tǎolùn dào zhèlǐ",
         targetTranslation = "Karena keterbatasan waktu, hari ini diskusi kita cukup sampai di sini.",
-        sentenceWithBlank = "Karena keterbatasan waktu, hari ini diskusi kita cukup sampai di sini. (arti 限度 = ________)",
+        sentenceWithBlank = "Arti dari 「限度」 adalah ________.",
         options = listOf("sangat amat", "ekstrem", "batas maksimal", "hebat"),
         correctAnswer = "batas maksimal",
         audioToSpeak = "限于时间关系今天我们先讨论到这里。"

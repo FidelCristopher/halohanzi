@@ -148,7 +148,7 @@ val bab232Stage3Part1Exercises = listOf(
         targetHanzi = "这 种 新 材料 是 人工 合成 的",
         targetPinyin = "Zhè zhǒng xīn cáiliào shì réngōng héchéng de",
         targetTranslation = "Bahan baru ini dibuat secara sintesis buatan.",
-        sentenceWithBlank = "Bahan baru ini dibuat secara sintesis buatan. (arti 合成 = ________)",
+        sentenceWithBlank = "Arti dari 「合成」 adalah ________.",
         options = listOf("bahan dan tekstur", "bahan mentah", "bahan baku", "menyusun"),
         correctAnswer = "menyusun",
         audioToSpeak = "这种新材料是人工合成的。"
@@ -318,7 +318,7 @@ val bab232Stage3Part2Exercises = listOf(
         targetHanzi = "请 不要 在 饮料 里 添加 太多 糖",
         targetPinyin = "Qǐng búyào zài yǐnliào lǐ tiānjiā tàiduō táng",
         targetTranslation = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman.",
-        sentenceWithBlank = "Tolong jangan menambahkan terlalu banyak gula ke dalam minuman. (arti 生成 = ________)",
+        sentenceWithBlank = "Arti dari 「生成」 adalah ________.",
         options = listOf("menghasilkan", "bahan dan tekstur", "bahan baku", "bahan mentah"),
         correctAnswer = "menghasilkan",
         audioToSpeak = "请不要在饮料里添加太多糖。"

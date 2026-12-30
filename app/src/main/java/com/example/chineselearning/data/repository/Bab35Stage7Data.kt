@@ -148,7 +148,7 @@ val bab35Stage7Part1Exercises = listOf(
         targetHanzi = "现在 生活 越来越 方便",
         targetPinyin = "Xiànzài shēnghuó yuèláiyuè fāngbiàn",
         targetTranslation = "Sekarang kehidupan semakin lama semakin praktis.",
-        sentenceWithBlank = "Sekarang kehidupan semakin lama semakin praktis. (arti 生活 = ________)",
+        sentenceWithBlank = "Sekarang ________ semakin lama semakin praktis.",
         options = listOf("ruangan", "kehidupan", "rumah", "kamar mandi"),
         correctAnswer = "kehidupan",
         audioToSpeak = "现在生活越来越方便。"
@@ -318,7 +318,7 @@ val bab35Stage7Part2Exercises = listOf(
         targetHanzi = "我已经 完全习惯 了这座 城市的 生活 节奏",
         targetPinyin = "Wǒyǐjīng wánquánxíguàn lezhèzuò chéngshìde shēnghuó jiézòu",
         targetTranslation = "Saya sudah sepenuhnya terbiasa dengan ritme kehidupan kota ini.",
-        sentenceWithBlank = "Saya sudah sepenuhnya terbiasa dengan ritme kehidupan kota ini. (arti 生活 = ________)",
+        sentenceWithBlank = "Saya sudah sepenuhnya terbiasa dengan ritme ________ kota ini.",
         options = listOf("rumah", "kehidupan", "kamar mandi", "ruangan"),
         correctAnswer = "kehidupan",
         audioToSpeak = "我已经完全习惯了这座城市的生活节奏。"

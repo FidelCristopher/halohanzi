@@ -148,7 +148,7 @@ val bab18Stage2Part1Exercises = listOf(
         targetHanzi = "白色 衬衫 很 干净",
         targetPinyin = "Báisè chènshān hěn gānjìng",
         targetTranslation = "Kemeja putih sangat rapi.",
-        sentenceWithBlank = "Kemeja putih sangat rapi. (arti 白色 = ________)",
+        sentenceWithBlank = "Arti dari 「白色」 adalah ________.",
         options = listOf("warna hitam", "warna putih", "warna", "warna merah"),
         correctAnswer = "warna putih",
         audioToSpeak = "白色衬衫很干净。"
@@ -318,7 +318,7 @@ val bab18Stage2Part2Exercises = listOf(
         targetHanzi = "桌子 上 放着 一只 白色 咖啡杯",
         targetPinyin = "Zhuōzi shàng fàngzhe yìzhī báisè kāfēibēi",
         targetTranslation = "Di atas meja ada sebuah cangkir kopi putih.",
-        sentenceWithBlank = "Di atas meja ada sebuah cangkir kopi putih. (arti 白色 = ________)",
+        sentenceWithBlank = "Arti dari 「白色」 adalah ________.",
         options = listOf("warna hitam", "warna putih", "warna merah", "warna"),
         correctAnswer = "warna putih",
         audioToSpeak = "桌子上放着一只白色咖啡杯。"

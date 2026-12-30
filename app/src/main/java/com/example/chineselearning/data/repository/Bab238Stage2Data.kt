@@ -148,7 +148,7 @@ val bab238Stage2Part1Exercises = listOf(
         targetHanzi = "月底 财务 部门 通常 非常 忙碌",
         targetPinyin = "Yuèdǐ cáiwù bùmén tōngcháng fēicháng mánglù",
         targetTranslation = "Di akhir bulan, departemen keuangan biasanya sangat sibuk.",
-        sentenceWithBlank = "Di akhir bulan, departemen keuangan biasanya sangat sibuk. (arti 财务 = ________)",
+        sentenceWithBlank = "Arti dari 「财务」 adalah ________.",
         options = listOf("urusan keuangan", "kekayaan", "harta", "keuangan"),
         correctAnswer = "urusan keuangan",
         audioToSpeak = "月底财务部门通常非常忙碌。"
@@ -318,7 +318,7 @@ val bab238Stage2Part2Exercises = listOf(
         targetHanzi = "创业 初期 需要 准备 充足 的 资本",
         targetPinyin = "Chuàngyè chūqī xūyào zhǔnbèi chōngzú de zīběn",
         targetTranslation = "Pada tahap awal merintis usaha, perlu menyiapkan modal yang cukup.",
-        sentenceWithBlank = "Pada tahap awal merintis usaha, perlu menyiapkan modal yang cukup. (arti 理财 = ________)",
+        sentenceWithBlank = "Arti dari 「理财」 adalah ________.",
         options = listOf("kekayaan", "keuangan", "harta", "mengelola keuangan"),
         correctAnswer = "mengelola keuangan",
         audioToSpeak = "创业初期需要准备充足的资本。"

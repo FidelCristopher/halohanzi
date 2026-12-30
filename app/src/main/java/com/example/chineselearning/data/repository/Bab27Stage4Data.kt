@@ -148,7 +148,7 @@ val bab27Stage4Part1Exercises = listOf(
         targetHanzi = "请 打开 窗户 透透气",
         targetPinyin = "Qǐng dǎkāi chuānghu tòutòuqì",
         targetTranslation = "Tolong buka jendela agar udara segar masuk.",
-        sentenceWithBlank = "Tolong buka jendela agar udara segar masuk. (arti 打开 = ________)",
+        sentenceWithBlank = "Arti dari 「打开」 adalah ________.",
         options = listOf("bunga", "melukis", "membuka", "hobi"),
         correctAnswer = "membuka",
         audioToSpeak = "请打开窗户透透气。"
@@ -318,7 +318,7 @@ val bab27Stage4Part2Exercises = listOf(
         targetHanzi = "早起第一 件事 就是 打开 窗帘晒 太阳",
         targetPinyin = "Zǎoqǐdìyī jiànshì jiùshì dǎkāi chuāngliánshài tàiyáng",
         targetTranslation = "Hal pertama saat bangun pagi adalah membuka tirai menyambut matahari.",
-        sentenceWithBlank = "Hal pertama saat bangun pagi adalah membuka tirai menyambut matahari. (arti 打开 = ________)",
+        sentenceWithBlank = "Hal pertama saat bangun pagi adalah ________ tirai menyambut matahari.",
         options = listOf("membuka", "hobi", "bunga", "melukis"),
         correctAnswer = "membuka",
         audioToSpeak = "早起第一件事就是打开窗帘晒太阳。"

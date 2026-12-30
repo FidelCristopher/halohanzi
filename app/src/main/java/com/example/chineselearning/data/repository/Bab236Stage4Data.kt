@@ -148,7 +148,7 @@ val bab236Stage4Part1Exercises = listOf(
         targetHanzi = "遇到 困难 时 别 害怕 向 朋友 求助",
         targetPinyin = "Yùdào kùnnan shí bié hàipà xiàng péngyou qiúzhù",
         targetTranslation = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman.",
-        sentenceWithBlank = "Saat menghadapi kesulitan, jangan takut meminta bantuan teman. (arti 求 = ________)",
+        sentenceWithBlank = "Saat menghadapi kesulitan, jangan takut ________ bantuan teman.",
         options = listOf("jumlah sesi", "suasana", "meminta", "menikmati pemandangan"),
         correctAnswer = "meminta",
         audioToSpeak = "遇到困难时别害怕向朋友求助。"
@@ -318,7 +318,7 @@ val bab236Stage4Part2Exercises = listOf(
         targetHanzi = "做事 不要 只求 快 不求 好",
         targetPinyin = "Zuòshì búyào zhǐqiú kuài bùqiú hǎo",
         targetTranslation = "Mengerjakan sesuatu jangan hanya mengejar cepat tanpa kualitas.",
-        sentenceWithBlank = "Mengerjakan sesuatu jangan hanya mengejar cepat tanpa kualitas. (arti 求助 = ________)",
+        sentenceWithBlank = "Arti dari 「求助」 adalah ________.",
         options = listOf("suasana", "jumlah sesi", "menikmati pemandangan", "meminta bantuan"),
         correctAnswer = "meminta bantuan",
         audioToSpeak = "做事不要只求快不求好。"

@@ -148,7 +148,7 @@ val bab244Stage3Part1Exercises = listOf(
         targetHanzi = "天色 已经 晚了 别 冒险 走 山路 了",
         targetPinyin = "Tiānsè yǐjīng wǎnle bié màoxiǎn zǒu shānlù le",
         targetTranslation = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung.",
-        sentenceWithBlank = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung. (arti 冒险 = ________)",
+        sentenceWithBlank = "Hari sudah gelap, jangan ________ melewati jalan gunung.",
         options = listOf("mengambil risiko", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "mengambil risiko",
         audioToSpeak = "天色已经晚了别冒险走山路了。"
@@ -318,7 +318,7 @@ val bab244Stage3Part2Exercises = listOf(
         targetHanzi = "多亏 你 提醒 我 差点 忘了 带 护照",
         targetPinyin = "Duōkuī nǐ tíxǐng wǒ chàdiǎn wàngle dài hùzhào",
         targetTranslation = "Untungnya kamu mengingatkan, saya hampir lupa membawa paspor.",
-        sentenceWithBlank = "Untungnya kamu mengingatkan, saya hampir lupa membawa paspor. (arti 冒 = ________)",
+        sentenceWithBlank = "Arti dari 「冒」 adalah ________.",
         options = listOf("menerjang", "memperluas", "pabrikan", "mendirikan usaha"),
         correctAnswer = "menerjang",
         audioToSpeak = "多亏你提醒我差点忘了带护照。"

@@ -148,7 +148,7 @@ val bab238Stage5Part1Exercises = listOf(
         targetHanzi = "付款 前 请 核对 一下 账单 金额",
         targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
         targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
-        sentenceWithBlank = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu. (arti 金额 = ________)",
+        sentenceWithBlank = "Arti dari 「金额」 adalah ________.",
         options = listOf("harta", "keuangan", "kekayaan", "jumlah nominal uang"),
         correctAnswer = "jumlah nominal uang",
         audioToSpeak = "付款前请核对一下账单金额。"
@@ -318,7 +318,7 @@ val bab238Stage5Part2Exercises = listOf(
         targetHanzi = "我 领了 一张 咖啡店 的 优惠 券",
         targetPinyin = "Wǒ lǐngle yìzhāng kāfēidiàn de yōuhuì quàn",
         targetTranslation = "Saya mendapatkan selembar kupon diskon kedai kopi.",
-        sentenceWithBlank = "Saya mendapatkan selembar kupon diskon kedai kopi. (arti 金钱 = ________)",
+        sentenceWithBlank = "Arti dari 「金钱」 adalah ________.",
         options = listOf("keuangan", "harta", "kekayaan", "uang"),
         correctAnswer = "uang",
         audioToSpeak = "我领了一张咖啡店的优惠券。"

@@ -148,7 +148,7 @@ val bab24Stage4Part1Exercises = listOf(
         targetHanzi = "请 随手 关 一下 门",
         targetPinyin = "Qǐng suíshǒu guān yíxià mén",
         targetTranslation = "Tolong tutup pintu setelah lewat.",
-        sentenceWithBlank = "Tolong tutup pintu setelah lewat. (arti 门 = ________)",
+        sentenceWithBlank = "Tolong tutup ________ setelah lewat.",
         options = listOf("ruang kelas", "SMA", "pintu", "kelas"),
         correctAnswer = "pintu",
         audioToSpeak = "请随手关一下门。"
@@ -318,7 +318,7 @@ val bab24Stage4Part2Exercises = listOf(
         targetHanzi = "这门 中文 选修课 非常受 学生 欢迎",
         targetPinyin = "Zhèmén Zhōngwén xuǎnxiūkè fēichángshòu xuéshēng huānyíng",
         targetTranslation = "Mata kuliah pilihan bahasa Mandarin ini sangat diminati siswa.",
-        sentenceWithBlank = "Mata kuliah pilihan bahasa Mandarin ini sangat diminati siswa. (arti 门 = ________)",
+        sentenceWithBlank = "Arti dari 「门」 adalah ________.",
         options = listOf("ruang kelas", "SMA", "kelas", "pintu"),
         correctAnswer = "pintu",
         audioToSpeak = "这门中文选修课非常受学生欢迎。"

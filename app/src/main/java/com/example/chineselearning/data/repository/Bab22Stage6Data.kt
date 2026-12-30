@@ -148,7 +148,7 @@ val bab22Stage6Part1Exercises = listOf(
         targetHanzi = "机场 离 市中心 有点儿 远",
         targetPinyin = "Jīchǎng lí shìzhōngxīn yǒudiǎnr yuǎn",
         targetTranslation = "Bandara agak jauh dari pusat kota.",
-        sentenceWithBlank = "Bandara agak jauh dari pusat kota. (arti 远 = ________)",
+        sentenceWithBlank = "Bandara agak ________ dari pusat kota.",
         options = listOf("jauh", "kereta bawah tanah", "bus kota", "halte"),
         correctAnswer = "jauh",
         audioToSpeak = "机场离市中心有点儿远。"
@@ -318,7 +318,7 @@ val bab22Stage6Part2Exercises = listOf(
         targetHanzi = "虽然 新家 有点儿 远但是 交通很 方便",
         targetPinyin = "Suīrán xīnjiā yǒudiǎnr yuǎndànshì jiāotōnghěn fāngbiàn",
         targetTranslation = "Meski rumah baru agak jauh, transportasinya sangat praktis.",
-        sentenceWithBlank = "Meski rumah baru agak jauh, transportasinya sangat praktis. (arti 远 = ________)",
+        sentenceWithBlank = "Meski rumah baru agak ________, transportasinya sangat praktis.",
         options = listOf("bus kota", "halte", "jauh", "kereta bawah tanah"),
         correctAnswer = "jauh",
         audioToSpeak = "虽然新家有点儿远但是交通很方便。"

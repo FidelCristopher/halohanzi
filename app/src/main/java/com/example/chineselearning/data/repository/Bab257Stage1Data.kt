@@ -148,7 +148,7 @@ val bab257Stage1Part1Exercises = listOf(
         targetHanzi = "妈妈 从小 就 教 我 背诵 古代 诗词",
         targetPinyin = "Māma cóngxiǎo jiù jiāo wǒ bèisòng gǔdài shīcí",
         targetTranslation = "Ibu sejak kecil mengajari saya menghafal puisi klasik.",
-        sentenceWithBlank = "Ibu sejak kecil mengajari saya menghafal puisi klasik. (arti 诗词 = ________)",
+        sentenceWithBlank = "Ibu sejak kecil mengajari saya menghafal ________.",
         options = listOf("puisi", "prosa", "puisi klasik", "naskah artikel"),
         correctAnswer = "puisi klasik",
         audioToSpeak = "妈妈从小就教我背诵古代诗词。"
@@ -318,7 +318,7 @@ val bab257Stage1Part2Exercises = listOf(
         targetHanzi = "这位 作家的 散文 语言 优美 读着 很 温暖",
         targetPinyin = "Zhèwèi zuòjiāde sǎnwén yǔyán yōuměi dúzhe hěn wēnnuǎn",
         targetTranslation = "Prosa penulis ini bahasanya indah dan terasa hangat saat dibaca.",
-        sentenceWithBlank = "Prosa penulis ini bahasanya indah dan terasa hangat saat dibaca. (arti 诗歌 = ________)",
+        sentenceWithBlank = "Arti dari 「诗歌」 adalah ________.",
         options = listOf("prosa", "naskah artikel", "puisi klasik", "puisi"),
         correctAnswer = "puisi",
         audioToSpeak = "这位作家的散文语言优美读着很温暖。"

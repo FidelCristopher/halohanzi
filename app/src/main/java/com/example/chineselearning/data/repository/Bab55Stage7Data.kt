@@ -148,7 +148,7 @@ val bab55Stage7Part1Exercises = listOf(
         targetHanzi = "每个人 的 想法 都 不同",
         targetPinyin = "Měigèrén de xiǎngfǎ dōu bùtóng",
         targetTranslation = "Pemikiran setiap orang berbeda-beda.",
-        sentenceWithBlank = "Pemikiran setiap orang berbeda-beda. (arti 不同 = ________)",
+        sentenceWithBlank = "Pemikiran setiap orang ________-beda.",
         options = listOf("umumnya", "berbeda", "utama", "terus-menerus"),
         correctAnswer = "berbeda",
         audioToSpeak = "每个人的想法都不同。"
@@ -318,7 +318,7 @@ val bab55Stage7Part2Exercises = listOf(
         targetHanzi = "尊重不同 文化之间的 差异能让 世界变得 更加丰富 多彩",
         targetPinyin = "Zūnzhòngbùtóng wénhuàzhījiānde chāyìnéngràng shìjièbiànde gèngjiāfēngfù duōcǎi",
         targetTranslation = "Menghormati perbedaan antar budaya membuat dunia menjadi jauh lebih kaya warna.",
-        sentenceWithBlank = "Menghormati perbedaan antar budaya membuat dunia menjadi jauh lebih kaya warna. (arti 不同 = ________)",
+        sentenceWithBlank = "Arti dari 「不同」 adalah ________.",
         options = listOf("utama", "terus-menerus", "berbeda", "umumnya"),
         correctAnswer = "berbeda",
         audioToSpeak = "尊重不同文化之间的差异能让世界变得更加丰富多彩。"

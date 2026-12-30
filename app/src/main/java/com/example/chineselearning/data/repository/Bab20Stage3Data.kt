@@ -148,7 +148,7 @@ val bab20Stage3Part1Exercises = listOf(
         targetHanzi = "前面 就是 地铁站",
         targetPinyin = "Qiánmiàn jiùshì dìtiězhàn",
         targetTranslation = "Di depan persis stasiun MRT.",
-        sentenceWithBlank = "Di depan persis stasiun MRT. (arti 前面 = ________)",
+        sentenceWithBlank = "________ persis stasiun MRT.",
         options = listOf("di depan", "sebelah kiri", "kanan", "kiri"),
         correctAnswer = "di depan",
         audioToSpeak = "前面就是地铁站。"
@@ -318,7 +318,7 @@ val bab20Stage3Part2Exercises = listOf(
         targetHanzi = "请往前 走前面 红绿灯 那里 过 马路",
         targetPinyin = "Qǐngwǎngqián zǒuqiánmiàn hónglǜdēng nàlǐ guò mǎlù",
         targetTranslation = "Jalan lurus saja, menyeberang di lampu merah depan.",
-        sentenceWithBlank = "Jalan lurus saja, menyeberang di lampu merah depan. (arti 前面 = ________)",
+        sentenceWithBlank = "Arti dari 「前面」 adalah ________.",
         options = listOf("sebelah kiri", "di depan", "kiri", "kanan"),
         correctAnswer = "di depan",
         audioToSpeak = "请往前走前面红绿灯那里过马路。"

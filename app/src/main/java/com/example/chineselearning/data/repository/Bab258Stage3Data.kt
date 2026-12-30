@@ -148,7 +148,7 @@ val bab258Stage3Part1Exercises = listOf(
         targetHanzi = "这幅画 细腻地 描绘 了 江南 水乡 的 秋景",
         targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
         targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
-        sentenceWithBlank = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus. (arti 描绘 = ________)",
+        sentenceWithBlank = "Lukisan ini ________ pemandangan musim gugur desa air Jiangnan dengan halus.",
         options = listOf("menggambarkan", "kaligrafi dan lukisan", "seni lukis", "komik"),
         correctAnswer = "menggambarkan",
         audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
@@ -318,7 +318,7 @@ val bab258Stage3Part2Exercises = listOf(
         targetHanzi = "这个 运动 品牌 创立 于 三十 年 前",
         targetPinyin = "Zhège yùndòng pǐnpái chuànglì yú sānshí nián qián",
         targetTranslation = "Merek olahraga ini didirikan tiga puluh tahun yang lalu.",
-        sentenceWithBlank = "Merek olahraga ini didirikan tiga puluh tahun yang lalu. (arti 塑造 = ________)",
+        sentenceWithBlank = "Arti dari 「塑造」 adalah ________.",
         options = listOf("seni lukis", "membentuk karakter", "komik", "kaligrafi dan lukisan"),
         correctAnswer = "membentuk karakter",
         audioToSpeak = "这个运动品牌创立于三十年前。"

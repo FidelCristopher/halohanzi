@@ -148,7 +148,7 @@ val bab33Stage6Part1Exercises = listOf(
         targetHanzi = "今天 天空 非常 蓝",
         targetPinyin = "Jīntiān tiānkōng fēicháng lán",
         targetTranslation = "Langit hari ini sangat biru.",
-        sentenceWithBlank = "Langit hari ini sangat biru. (arti 蓝 = ________)",
+        sentenceWithBlank = "Langit hari ini sangat ________.",
         options = listOf("kemeja", "baju atasan", "biru", "mantel panjang"),
         correctAnswer = "biru",
         audioToSpeak = "今天天空非常蓝。"
@@ -318,7 +318,7 @@ val bab33Stage6Part2Exercises = listOf(
         targetHanzi = "这个 蓝色的 拉杆 箱子 质量很 结实",
         targetPinyin = "Zhège lánsède lāgǎn xiāngzi zhìliànghěn jiēshi",
         targetTranslation = "Koper dorong warna biru ini kualitasnya sangat kokoh.",
-        sentenceWithBlank = "Koper dorong warna biru ini kualitasnya sangat kokoh. (arti 箱子 = ________)",
+        sentenceWithBlank = "________ dorong warna biru ini kualitasnya sangat kokoh.",
         options = listOf("kemeja", "baju atasan", "mantel panjang", "koper"),
         correctAnswer = "koper",
         audioToSpeak = "这个蓝色的拉杆箱子质量很结实。"

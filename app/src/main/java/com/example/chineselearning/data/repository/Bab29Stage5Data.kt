@@ -148,7 +148,7 @@ val bab29Stage5Part1Exercises = listOf(
         targetHanzi = "出门 记得 带 手机",
         targetPinyin = "Chūmén jìde dài shǒujī",
         targetTranslation = "Keluar rumah ingat bawa ponsel.",
-        sentenceWithBlank = "Keluar rumah ingat bawa ponsel. (arti 记得 = ________)",
+        sentenceWithBlank = "Keluar rumah ________ bawa ponsel.",
         options = listOf("mengapa", "karena", "ingat", "maka"),
         correctAnswer = "ingat",
         audioToSpeak = "出门记得带手机。"
@@ -318,7 +318,7 @@ val bab29Stage5Part2Exercises = listOf(
         targetHanzi = "我还 记得 第一次 来北京 时的 情景",
         targetPinyin = "Wǒhái jìde dìyīcì láiBěijīng shíde qíngjǐng",
         targetTranslation = "Saya masih ingat suasana saat pertama kali datang ke Beijing.",
-        sentenceWithBlank = "Saya masih ingat suasana saat pertama kali datang ke Beijing. (arti 记得 = ________)",
+        sentenceWithBlank = "Saya masih ________ suasana saat pertama kali datang ke Beijing.",
         options = listOf("ingat", "maka", "karena", "mengapa"),
         correctAnswer = "ingat",
         audioToSpeak = "我还记得第一次来北京时的情景。"

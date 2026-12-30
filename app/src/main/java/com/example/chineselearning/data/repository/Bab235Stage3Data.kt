@@ -148,7 +148,7 @@ val bab235Stage3Part1Exercises = listOf(
         targetHanzi = "网购 给 传统 商店 带来 了 很大 冲击",
         targetPinyin = "Wǎnggòu gěi chuántǒng shāngdiàn dàilái le hěndà chōngjī",
         targetTranslation = "Belanja daring membawa dampak besar bagi toko tradisional.",
-        sentenceWithBlank = "Belanja daring membawa dampak besar bagi toko tradisional. (arti 冲击 = ________)",
+        sentenceWithBlank = "Belanja daring membawa ________ besar bagi toko tradisional.",
         options = listOf("dampak", "progres", "awal", "langkah"),
         correctAnswer = "dampak",
         audioToSpeak = "网购给传统商店带来了很大冲击。"
@@ -318,7 +318,7 @@ val bab235Stage3Part2Exercises = listOf(
         targetHanzi = "这个 茶叶 按 质量 分为 三个 等级",
         targetPinyin = "Zhège cháyè àn zhìliàng fēnwéi sāngè děngjí",
         targetTranslation = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya.",
-        sentenceWithBlank = "Teh ini dibagi menjadi tiga tingkatan berdasarkan kualitasnya. (arti 科普 = ________)",
+        sentenceWithBlank = "Arti dari 「科普」 adalah ________.",
         options = listOf("progres", "awal", "langkah", "edukasi sains populer"),
         correctAnswer = "edukasi sains populer",
         audioToSpeak = "这个茶叶按质量分为三个等级。"

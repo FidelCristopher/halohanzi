@@ -148,7 +148,7 @@ val bab43Stage1Part1Exercises = listOf(
         targetHanzi = "这个 网站 资料 很 全",
         targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
         targetTranslation = "Materi di situs web ini sangat lengkap.",
-        sentenceWithBlank = "Materi di situs web ini sangat lengkap. (arti 网站 = ________)",
+        sentenceWithBlank = "Materi di ________ ini sangat lengkap.",
         options = listOf("koran cetak", "buku elektronik", "situs web", "headphone"),
         correctAnswer = "situs web",
         audioToSpeak = "这个网站资料很全。"
@@ -318,7 +318,7 @@ val bab43Stage1Part2Exercises = listOf(
         targetHanzi = "出差时在 平板上看 电子书 既轻便 又省 空间",
         targetPinyin = "Chūchāishízài píngbǎnshàngkàn diànzǐshū jìqīngbiàn yòushěng kōngjiān",
         targetTranslation = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang.",
-        sentenceWithBlank = "Saat dinas baca e-book di tablet selain ringan juga hemat ruang. (arti 电子书 = ________)",
+        sentenceWithBlank = "Arti dari 「电子书」 adalah ________.",
         options = listOf("koran cetak", "buku elektronik", "headphone", "situs web"),
         correctAnswer = "buku elektronik",
         audioToSpeak = "出差时在平板上看电子书既轻便又省空间。"

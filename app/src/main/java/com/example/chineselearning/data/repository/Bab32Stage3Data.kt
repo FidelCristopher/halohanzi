@@ -148,7 +148,7 @@ val bab32Stage3Part1Exercises = listOf(
         targetHanzi = "小兔 的 耳朵 长长的",
         targetPinyin = "Xiǎotù de ěrduo chángchángde",
         targetTranslation = "Telinga kelinci kecil panjang-panjang.",
-        sentenceWithBlank = "Telinga kelinci kecil panjang-panjang. (arti 耳朵 = ________)",
+        sentenceWithBlank = "________ kelinci kecil panjang-panjang.",
         options = listOf("kurus", "pendek (tinggi)", "gemuk", "telinga"),
         correctAnswer = "telinga",
         audioToSpeak = "小兔的耳朵长长的。"
@@ -318,7 +318,7 @@ val bab32Stage3Part2Exercises = listOf(
         targetHanzi = "少吃 甜食 多刷牙 才能 保护好 牙齿",
         targetPinyin = "Shǎochī tiánshí duōshuāyá cáinéng bǎohùhǎo yáchǐ",
         targetTranslation = "Kurangi makanan manis dan rajin sikat gigi agar gigi sehat.",
-        sentenceWithBlank = "Kurangi makanan manis dan rajin sikat gigi agar gigi sehat. (arti 嘴 = ________)",
+        sentenceWithBlank = "Arti dari 「嘴」 adalah ________.",
         options = listOf("pendek (tinggi)", "mulut", "gemuk", "kurus"),
         correctAnswer = "mulut",
         audioToSpeak = "少吃甜食多刷牙才能保护好牙齿。"

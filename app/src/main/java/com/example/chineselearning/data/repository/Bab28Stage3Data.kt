@@ -148,7 +148,7 @@ val bab28Stage3Part1Exercises = listOf(
         targetHanzi = "外面 风 那么 大",
         targetPinyin = "Wàimiàn fēng nàme dà",
         targetTranslation = "Angin di luar sebegitu kencang.",
-        sentenceWithBlank = "Angin di luar sebegitu kencang. (arti 那么 = ________)",
+        sentenceWithBlank = "Angin di luar ________ kencang.",
         options = listOf("sebegitu", "partikel derajat", "paling", "dibandingkan dengan"),
         correctAnswer = "sebegitu",
         audioToSpeak = "外面风那么大。"
@@ -318,7 +318,7 @@ val bab28Stage3Part2Exercises = listOf(
         targetHanzi = "既然 你累了 那么 咱们 明天 再聊吧",
         targetPinyin = "Jìrán nǐlèile nàme zánmen míngtiān zàiliáoba",
         targetTranslation = "Kalau kamu sudah lelah, kita lanjut ngobrol besok saja ya.",
-        sentenceWithBlank = "Kalau kamu sudah lelah, kita lanjut ngobrol besok saja ya. (arti 那么 = ________)",
+        sentenceWithBlank = "Arti dari 「那么」 adalah ________.",
         options = listOf("dibandingkan dengan", "paling", "sebegitu", "partikel derajat"),
         correctAnswer = "sebegitu",
         audioToSpeak = "既然你累了那么咱们明天再聊吧。"

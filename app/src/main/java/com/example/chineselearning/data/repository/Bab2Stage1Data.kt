@@ -148,7 +148,7 @@ val bab2Stage1Part1Exercises = listOf(
         targetHanzi = "他 是 我 同学",
         targetPinyin = "Tā shì wǒ tóngxué",
         targetTranslation = "Dia adalah teman sekelas saya.",
-        sentenceWithBlank = "Dia adalah teman sekelas saya. (arti 同学 = ________)",
+        sentenceWithBlank = "Dia adalah ________ saya.",
         options = listOf("teman", "teman sekelas", "akhiran jamak", "pacar laki-laki"),
         correctAnswer = "teman sekelas",
         audioToSpeak = "他是我同学。"
@@ -318,7 +318,7 @@ val bab2Stage1Part2Exercises = listOf(
         targetHanzi = "这位 是 我 的 大学 同学",
         targetPinyin = "Zhèwèi shì wǒ de dàxué tóngxué",
         targetTranslation = "Ini adalah teman sekampus saya.",
-        sentenceWithBlank = "Ini adalah teman sekampus saya. (arti 同学 = ________)",
+        sentenceWithBlank = "Arti dari 「同学」 adalah ________.",
         options = listOf("akhiran jamak", "teman", "pacar laki-laki", "teman sekelas"),
         correctAnswer = "teman sekelas",
         audioToSpeak = "这位是我的大学同学。"

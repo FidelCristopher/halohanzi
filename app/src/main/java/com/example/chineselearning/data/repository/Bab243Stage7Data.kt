@@ -148,7 +148,7 @@ val bab243Stage7Part1Exercises = listOf(
         targetHanzi = "请 不要 把 生食 和 熟食 混 在一起",
         targetPinyin = "Qǐng búyào bǎ shēngshí hé shúshí hùn zàiyìqǐ",
         targetTranslation = "Tolong jangan mencampur makanan mentah dan matang jadi satu.",
-        sentenceWithBlank = "Tolong jangan mencampur makanan mentah dan matang jadi satu. (arti 混 = ________)",
+        sentenceWithBlank = "Arti dari 「混」 adalah ________.",
         options = listOf("bercampur", "memimpin", "bersemangat maju", "pegawai"),
         correctAnswer = "bercampur",
         audioToSpeak = "请不要把生食和熟食混在一起。"
@@ -318,7 +318,7 @@ val bab243Stage7Part2Exercises = listOf(
         targetHanzi = "他 刚来 公司 几天 就 和 大家 混熟了",
         targetPinyin = "Tā gānglái gōngsī jǐtiān jiù hé dàjiā hùnshúle",
         targetTranslation = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang.",
-        sentenceWithBlank = "Dia baru beberapa hari di kantor sudah akrab membaur dengan semua orang. (arti 混 = ________)",
+        sentenceWithBlank = "Arti dari 「混」 adalah ________.",
         options = listOf("memimpin", "bercampur", "pegawai", "bersemangat maju"),
         correctAnswer = "bercampur",
         audioToSpeak = "他刚来公司几天就和大家混熟了。"

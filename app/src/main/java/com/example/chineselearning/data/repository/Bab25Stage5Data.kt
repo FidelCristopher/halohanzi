@@ -148,7 +148,7 @@ val bab25Stage5Part1Exercises = listOf(
         targetHanzi = "夏天 游 一会儿 很 凉快",
         targetPinyin = "Xiàtiān yóu yíhuìr hěn liángkuai",
         targetTranslation = "Musim panas berenang sebentar sangat segar.",
-        sentenceWithBlank = "Musim panas berenang sebentar sangat segar. (arti 游 = ________)",
+        sentenceWithBlank = "Musim panas ________ sebentar sangat segar.",
         options = listOf("berlari", "lari pagi", "berenang (singkat)", "olahraga"),
         correctAnswer = "berenang (singkat)",
         audioToSpeak = "夏天游一会儿很凉快。"
@@ -318,7 +318,7 @@ val bab25Stage5Part2Exercises = listOf(
         targetHanzi = "小鱼在 清澈的 池水里 自由 地游 着",
         targetPinyin = "Xiǎoyúzài qīngchède chíshuǐlǐ zìyóu deyóu zhe",
         targetTranslation = "Ikan kecil berenang bebas di air kolam yang jernih.",
-        sentenceWithBlank = "Ikan kecil berenang bebas di air kolam yang jernih. (arti 游 = ________)",
+        sentenceWithBlank = "Ikan kecil ________ bebas di air kolam yang jernih.",
         options = listOf("lari pagi", "olahraga", "berenang (singkat)", "berlari"),
         correctAnswer = "berenang (singkat)",
         audioToSpeak = "小鱼在清澈的池水里自由地游着。"

@@ -148,7 +148,7 @@ val bab15Stage8Part1Exercises = listOf(
         targetHanzi = "我 知道 那个 地方",
         targetPinyin = "Wǒ zhīdào nàge dìfang",
         targetTranslation = "Saya tahu tempat itu.",
-        sentenceWithBlank = "Saya tahu tempat itu. (arti 知道 = ________)",
+        sentenceWithBlank = "Saya ________ tempat itu.",
         options = listOf("halo (saat menelepon)", "ponsel", "telepon", "tahu"),
         correctAnswer = "tahu",
         audioToSpeak = "我知道那个地方。"
@@ -318,7 +318,7 @@ val bab15Stage8Part2Exercises = listOf(
         targetHanzi = "你知道 附近 哪儿 有 书店 吗",
         targetPinyin = "Nǐzhīdào fùjìn nǎr yǒu shūdiàn ma",
         targetTranslation = "Apakah kamu tahu di dekat sini mana ada toko buku?",
-        sentenceWithBlank = "Apakah kamu tahu di dekat sini mana ada toko buku? (arti 知道 = ________)",
+        sentenceWithBlank = "Apakah kamu ________ di dekat sini mana ada toko buku?",
         options = listOf("ponsel", "tahu", "halo (saat menelepon)", "telepon"),
         correctAnswer = "tahu",
         audioToSpeak = "你知道附近哪儿有书店吗。"

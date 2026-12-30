@@ -148,7 +148,7 @@ val bab48Stage6Part1Exercises = listOf(
         targetHanzi = "出门 郊游 记得 带 水壶",
         targetPinyin = "Chūmén jiāoyóu jìde dài shuǐhú",
         targetTranslation = "Saat piknik ke luar kota ingat bawa botol air.",
-        sentenceWithBlank = "Saat piknik ke luar kota ingat bawa botol air. (arti 带 = ________)",
+        sentenceWithBlank = "Arti dari 「带」 adalah ________.",
         options = listOf("panda raksasa", "membawa", "hewan", "kebun binatang"),
         correctAnswer = "membawa",
         audioToSpeak = "出门郊游记得带水壶。"
@@ -318,7 +318,7 @@ val bab48Stage6Part2Exercises = listOf(
         targetHanzi = "站在壮丽的 瀑布面前 大家都被 大自然 的力量 震撼了",
         targetPinyin = "Zhànzàizhuànglìde pùbùmiànqián dàjiādōubèi dàzìrán delìliàng zhènhànle",
         targetTranslation = "Berdiri di hadapan air terjun yang megah semua terpesona oleh kekuatan alam.",
-        sentenceWithBlank = "Berdiri di hadapan air terjun yang megah semua terpesona oleh kekuatan alam. (arti 面前 = ________)",
+        sentenceWithBlank = "Berdiri ________ air terjun yang megah semua terpesona oleh kekuatan alam.",
         options = listOf("hewan", "panda raksasa", "kebun binatang", "di hadapan"),
         correctAnswer = "di hadapan",
         audioToSpeak = "站在壮丽的瀑布面前大家都被大自然的力量震撼了。"

@@ -148,7 +148,7 @@ val bab14Stage2Part1Exercises = listOf(
         targetHanzi = "周末 去 公园 玩",
         targetPinyin = "Zhōumò qù gōngyuán wán",
         targetTranslation = "Akhir pekan pergi main ke taman.",
-        sentenceWithBlank = "Akhir pekan pergi main ke taman. (arti 玩 = ________)",
+        sentenceWithBlank = "Arti dari 「玩」 adalah ________.",
         options = listOf("seru", "cinta", "bermain", "suka"),
         correctAnswer = "bermain",
         audioToSpeak = "周末去公园玩。"
@@ -318,7 +318,7 @@ val bab14Stage2Part2Exercises = listOf(
         targetHanzi = "朋友们 一起去 海边 玩得 很 开心",
         targetPinyin = "Péngyoumen yìqǐqù hǎibiān wánde hěn kāixīn",
         targetTranslation = "Teman-teman bermain bersama di pantai dengan sangat gembira.",
-        sentenceWithBlank = "Teman-teman bermain bersama di pantai dengan sangat gembira. (arti 玩 = ________)",
+        sentenceWithBlank = "Teman-teman ________ bersama di pantai dengan sangat gembira.",
         options = listOf("bermain", "seru", "cinta", "suka"),
         correctAnswer = "bermain",
         audioToSpeak = "朋友们一起去海边玩得很开心。"

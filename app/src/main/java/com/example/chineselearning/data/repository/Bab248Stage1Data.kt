@@ -148,7 +148,7 @@ val bab248Stage1Part1Exercises = listOf(
         targetHanzi = "新 出台 的 环保 政策 受到 市民 欢迎",
         targetPinyin = "Xīn chūtái de huánbǎo zhèngcè shòudào shìmín huānyíng",
         targetTranslation = "Kebijakan lingkungan yang baru terbit disambut baik warga.",
-        sentenceWithBlank = "Kebijakan lingkungan yang baru terbit disambut baik warga. (arti 政策 = ________)",
+        sentenceWithBlank = "________ lingkungan yang baru terbit disambut baik warga.",
         options = listOf("mekanisme", "kebijakan", "pejabat", "resmi (pemerintah"),
         correctAnswer = "kebijakan",
         audioToSpeak = "新出台的环保政策受到市民欢迎。"
@@ -318,7 +318,7 @@ val bab248Stage1Part2Exercises = listOf(
         targetHanzi = "良好的 奖励 机制 能 激发 员工 热情",
         targetPinyin = "Liánghǎode jiǎnglì jīzhì néng jīfā yuángōng rèqíng",
         targetTranslation = "Mekanisme penghargaan yang baik dapat memacu semangat karyawan.",
-        sentenceWithBlank = "Mekanisme penghargaan yang baik dapat memacu semangat karyawan. (arti 官方 = ________)",
+        sentenceWithBlank = "Arti dari 「官方」 adalah ________.",
         options = listOf("pejabat", "mekanisme", "kebijakan", "resmi (pemerintah"),
         correctAnswer = "resmi (pemerintah",
         audioToSpeak = "良好的奖励机制能激发员工热情。"

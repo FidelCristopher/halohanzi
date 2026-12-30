@@ -148,7 +148,7 @@ val bab6Stage5Part1Exercises = listOf(
         targetHanzi = "你 家 有 几 口人",
         targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
         targetTranslation = "Keluargamu ada berapa orang?",
-        sentenceWithBlank = "Keluargamu ada berapa orang? (arti 孩子 = ________)",
+        sentenceWithBlank = "Arti dari 「孩子」 adalah ________.",
         options = listOf("ibu", "anak", "kakak laki-laki", "ayah"),
         correctAnswer = "anak",
         audioToSpeak = "你家有几口人。"
@@ -318,7 +318,7 @@ val bab6Stage5Part2Exercises = listOf(
         targetHanzi = "我家 一共 有 四 口 人",
         targetPinyin = "Wǒjiā yígòng yǒu sì kǒu rén",
         targetTranslation = "Keluarga saya total terdiri dari empat orang.",
-        sentenceWithBlank = "Keluarga saya total terdiri dari empat orang. (arti 小朋友 = ________)",
+        sentenceWithBlank = "Arti dari 「小朋友」 adalah ________.",
         options = listOf("ibu", "kakak laki-laki", "anak kecil", "ayah"),
         correctAnswer = "anak kecil",
         audioToSpeak = "我家一共有四口人。"

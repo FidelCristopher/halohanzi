@@ -148,7 +148,7 @@ val bab261Stage1Part1Exercises = listOf(
         targetHanzi = "这家 餐厅 坚持 健康 环保 的 经营 理念",
         targetPinyin = "Zhèjiā cāntīng jiānchí jiànkāng huánbǎo de jīngyíng lǐniàn",
         targetTranslation = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan.",
-        sentenceWithBlank = "Restoran ini memegang prinsip usaha yang sehat dan ramah lingkungan. (arti 理念 = ________)",
+        sentenceWithBlank = "Arti dari 「理念」 adalah ________.",
         options = listOf("mengenang dengan rindu", "membayangkan", "alur pemikiran", "konsep"),
         correctAnswer = "konsep",
         audioToSpeak = "这家餐厅坚持健康环保的经营理念。"
@@ -318,7 +318,7 @@ val bab261Stage1Part2Exercises = listOf(
         targetHanzi = "这个 改造 设想 很 有趣 我们可以 试试看",
         targetPinyin = "Zhège gǎizào shèxiǎng hěn yǒuqù wǒmenkěyǐ shìshìkàn",
         targetTranslation = "Gagasan renovasi ini sangat menarik, kita bisa mencobanya.",
-        sentenceWithBlank = "Gagasan renovasi ini sangat menarik, kita bisa mencobanya. (arti 思路 = ________)",
+        sentenceWithBlank = "Arti dari 「思路」 adalah ________.",
         options = listOf("mengenang dengan rindu", "alur pemikiran", "membayangkan", "konsep"),
         correctAnswer = "alur pemikiran",
         audioToSpeak = "这个改造设想很有趣我们可以试试看。"

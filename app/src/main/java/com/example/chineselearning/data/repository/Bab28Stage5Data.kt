@@ -148,7 +148,7 @@ val bab28Stage5Part1Exercises = listOf(
         targetHanzi = "周末 我 经常 去 爬山",
         targetPinyin = "Zhōumò wǒ jīngcháng qù páshān",
         targetTranslation = "Akhir pekan saya sering pergi mendaki.",
-        sentenceWithBlank = "Akhir pekan saya sering pergi mendaki. (arti 经常 = ________)",
+        sentenceWithBlank = "Akhir pekan saya ________ pergi mendaki.",
         options = listOf("partikel derajat", "paling", "sering", "dibandingkan dengan"),
         correctAnswer = "sering",
         audioToSpeak = "周末我经常去爬山。"
@@ -318,7 +318,7 @@ val bab28Stage5Part2Exercises = listOf(
         targetHanzi = "我们 经常在 咖啡馆 一起讨论 学习 问题",
         targetPinyin = "Wǒmen jīngchángzài kāfēiguǎn yìqǐtǎolùn xuéxí wèntí",
         targetTranslation = "Kami sering berdiskusi pelajaran bersama di kafe.",
-        sentenceWithBlank = "Kami sering berdiskusi pelajaran bersama di kafe. (arti 经常 = ________)",
+        sentenceWithBlank = "Kami ________ berdiskusi pelajaran bersama di kafe.",
         options = listOf("sering", "paling", "dibandingkan dengan", "partikel derajat"),
         correctAnswer = "sering",
         audioToSpeak = "我们经常在咖啡馆一起讨论学习问题。"

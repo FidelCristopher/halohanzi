@@ -148,7 +148,7 @@ val bab20Stage7Part1Exercises = listOf(
         targetHanzi = "我们 住 在 五 楼",
         targetPinyin = "Wǒmen zhù zài wǔ lóu",
         targetTranslation = "Kami tinggal di lantai lima.",
-        sentenceWithBlank = "Kami tinggal di lantai lima. (arti 楼 = ________)",
+        sentenceWithBlank = "Arti dari 「楼」 adalah ________.",
         options = listOf("gedung", "kiri", "kanan", "sebelah kiri"),
         correctAnswer = "gedung",
         audioToSpeak = "我们住在五楼。"
@@ -318,7 +318,7 @@ val bab20Stage7Part2Exercises = listOf(
         targetHanzi = "图书馆 那栋 新 楼 非常 气派",
         targetPinyin = "Túshūguǎn nàdòng xīn lóu fēicháng qìpài",
         targetTranslation = "Gedung perpustakaan baru itu sangat megah.",
-        sentenceWithBlank = "Gedung perpustakaan baru itu sangat megah. (arti 楼 = ________)",
+        sentenceWithBlank = "________ perpustakaan baru itu sangat megah.",
         options = listOf("kiri", "gedung", "kanan", "sebelah kiri"),
         correctAnswer = "gedung",
         audioToSpeak = "图书馆那栋新楼非常气派。"

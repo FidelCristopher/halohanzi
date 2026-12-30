@@ -148,7 +148,7 @@ val bab7Stage1Part1Exercises = listOf(
         targetHanzi = "你 想 吃 什么",
         targetPinyin = "Nǐ xiǎng chī shénme",
         targetTranslation = "Kamu mau makan apa?",
-        sentenceWithBlank = "Kamu mau makan apa? (arti 吃 = ________)",
+        sentenceWithBlank = "Kamu mau ________ apa?",
         options = listOf("makan", "air", "teh", "minum"),
         correctAnswer = "makan",
         audioToSpeak = "你想吃什么。"
@@ -318,7 +318,7 @@ val bab7Stage1Part2Exercises = listOf(
         targetHanzi = "我饿 了 咱们 去吃 午饭 吧",
         targetPinyin = "Wǒè le zánmen qùchī wǔfàn ba",
         targetTranslation = "Saya lapar, yuk kita pergi makan siang.",
-        sentenceWithBlank = "Saya lapar, yuk kita pergi makan siang. (arti 喝 = ________)",
+        sentenceWithBlank = "Arti dari 「喝」 adalah ________.",
         options = listOf("teh", "air", "makan", "minum"),
         correctAnswer = "minum",
         audioToSpeak = "我饿了咱们去吃午饭吧。"

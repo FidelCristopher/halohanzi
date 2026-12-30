@@ -148,7 +148,7 @@ val bab232Stage1Part1Exercises = listOf(
         targetHanzi = "这件 外套 的 材质 摸起来 很 舒服",
         targetPinyin = "Zhèjiàn wàitào de cáizhì mōqǐlái hěn shūfu",
         targetTranslation = "Bahan jaket ini terasa sangat nyaman saat disentuh.",
-        sentenceWithBlank = "Bahan jaket ini terasa sangat nyaman saat disentuh. (arti 材质 = ________)",
+        sentenceWithBlank = "Arti dari 「材质」 adalah ________.",
         options = listOf("bahan dan tekstur", "bahan mentah", "tahap pengerjaan", "bahan baku"),
         correctAnswer = "bahan dan tekstur",
         audioToSpeak = "这件外套的材质摸起来很舒服。"
@@ -318,7 +318,7 @@ val bab232Stage1Part2Exercises = listOf(
         targetHanzi = "做 面包 的 原料 必须 保持 新鲜",
         targetPinyin = "Zuò miànbāo de yuánliào bìxū bǎochí xīnxiān",
         targetTranslation = "Bahan baku membuat roti harus tetap segar.",
-        sentenceWithBlank = "Bahan baku membuat roti harus tetap segar. (arti 原材料 = ________)",
+        sentenceWithBlank = "Arti dari 「原材料」 adalah ________.",
         options = listOf("tahap pengerjaan", "bahan baku", "bahan dan tekstur", "bahan mentah"),
         correctAnswer = "bahan mentah",
         audioToSpeak = "做面包的原料必须保持新鲜。"

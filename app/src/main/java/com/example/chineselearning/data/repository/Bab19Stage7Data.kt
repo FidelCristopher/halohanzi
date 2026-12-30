@@ -148,7 +148,7 @@ val bab19Stage7Part1Exercises = listOf(
         targetHanzi = "苹果 已经 洗 干净 了",
         targetPinyin = "Píngguǒ yǐjīng xǐ gānjìng le",
         targetTranslation = "Apelnya sudah dicuci bersih.",
-        sentenceWithBlank = "Apelnya sudah dicuci bersih. (arti 洗 = ________)",
+        sentenceWithBlank = "Arti dari 「洗」 adalah ________.",
         options = listOf("rumah makan", "memesan (makanan)", "mencuci", "daging"),
         correctAnswer = "mencuci",
         audioToSpeak = "苹果已经洗干净了。"
@@ -318,7 +318,7 @@ val bab19Stage7Part2Exercises = listOf(
         targetHanzi = "晚饭 后我 帮 妈妈 一起 洗碗",
         targetPinyin = "Wǎnfàn hòuwǒ bāng māma yìqǐ xǐwǎn",
         targetTranslation = "Setelah makan malam saya membantu ibu mencuci piring.",
-        sentenceWithBlank = "Setelah makan malam saya membantu ibu mencuci piring. (arti 洗 = ________)",
+        sentenceWithBlank = "Setelah makan malam saya membantu ibu ________ piring.",
         options = listOf("mencuci", "memesan (makanan)", "rumah makan", "daging"),
         correctAnswer = "mencuci",
         audioToSpeak = "晚饭后我帮妈妈一起洗碗。"

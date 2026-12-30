@@ -148,7 +148,7 @@ val bab51Stage3Part1Exercises = listOf(
         targetHanzi = "客户 对 方案 非常 满意",
         targetPinyin = "Kèhù duì fāngàn fēicháng mǎnyì",
         targetTranslation = "Klien sangat puas dengan rencana tersebut.",
-        sentenceWithBlank = "Klien sangat puas dengan rencana tersebut. (arti 急 = ________)",
+        sentenceWithBlank = "Arti dari 「急」 adalah ________.",
         options = listOf("gembira", "mendesak", "marah", "sedih"),
         correctAnswer = "mendesak",
         audioToSpeak = "客户对方案非常满意。"
@@ -318,7 +318,7 @@ val bab51Stage3Part2Exercises = listOf(
         targetHanzi = "这件事不 急你 可以先 休息一下 明天再 慢慢处理",
         targetPinyin = "Zhèjiànshìbù jínǐ kěyǐxiān xiūxiyíxià míngtiānzài mànmànchǔlǐ",
         targetTranslation = "Urusan ini tidak mendesak, kamu bisa istirahat dulu dan kerjakan santai besok.",
-        sentenceWithBlank = "Urusan ini tidak mendesak, kamu bisa istirahat dulu dan kerjakan santai besok. (arti 哭 = ________)",
+        sentenceWithBlank = "Arti dari 「哭」 adalah ________.",
         options = listOf("marah", "sedih", "menangis", "gembira"),
         correctAnswer = "menangis",
         audioToSpeak = "这件事不急你可以先休息一下明天再慢慢处理。"

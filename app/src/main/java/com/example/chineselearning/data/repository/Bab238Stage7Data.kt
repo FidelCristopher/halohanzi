@@ -148,7 +148,7 @@ val bab238Stage7Part1Exercises = listOf(
         targetHanzi = "他 偶尔 买 一张 彩票 碰碰 运气",
         targetPinyin = "Tā ǒu'ěr mǎi yìzhāng cǎipiào pèngpeng yùnqì",
         targetTranslation = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan.",
-        sentenceWithBlank = "Dia sesekali membeli selembar tiket lotere untuk mengadu peruntungan. (arti 彩票 = ________)",
+        sentenceWithBlank = "Dia sesekali membeli selembar ________ untuk mengadu peruntungan.",
         options = listOf("tiket lotere", "keuangan", "kekayaan", "harta"),
         correctAnswer = "tiket lotere",
         audioToSpeak = "他偶尔买一张彩票碰碰运气。"
@@ -318,7 +318,7 @@ val bab238Stage7Part2Exercises = listOf(
         targetHanzi = "冰箱 里 还 剩下 两根 广式 香肠",
         targetPinyin = "Bīngxiāng lǐ hái shèngxià liǎnggēn Guǎngshì xiāngcháng",
         targetTranslation = "Di dalam kulkas masih tersisa dua batang sosis gaya Kanton.",
-        sentenceWithBlank = "Di dalam kulkas masih tersisa dua batang sosis gaya Kanton. (arti 彩票 = ________)",
+        sentenceWithBlank = "Arti dari 「彩票」 adalah ________.",
         options = listOf("harta", "keuangan", "kekayaan", "tiket lotere"),
         correctAnswer = "tiket lotere",
         audioToSpeak = "冰箱里还剩下两根广式香肠。"

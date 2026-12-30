@@ -148,7 +148,7 @@ val bab242Stage4Part1Exercises = listOf(
         targetHanzi = "他们 夫妻 申请 了 银行 贷款 买 新房",
         targetPinyin = "Tāmen fūqī shēnqǐng le yínháng dàikuǎn mǎi xīnfáng",
         targetTranslation = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru.",
-        sentenceWithBlank = "Pasangan suami istri itu mengajukan kredit bank untuk membeli rumah baru. (arti 贷款 = ________)",
+        sentenceWithBlank = "Arti dari 「贷款」 adalah ________.",
         options = listOf("membicarakan", "wawancara", "pinjaman", "bernegosiasi"),
         correctAnswer = "pinjaman",
         audioToSpeak = "他们夫妻申请了银行贷款买新房。"
@@ -318,7 +318,7 @@ val bab242Stage4Part2Exercises = listOf(
         targetHanzi = "距离 考试 结束 还有 剩余 十 分钟",
         targetPinyin = "Jùlí kǎoshì jiéshù háiyǒu shèngyú shí fēnzhōng",
         targetTranslation = "Menjelang ujian selesai masih tersisa sepuluh menit.",
-        sentenceWithBlank = "Menjelang ujian selesai masih tersisa sepuluh menit. (arti 汇款 = ________)",
+        sentenceWithBlank = "Arti dari 「汇款」 adalah ________.",
         options = listOf("membicarakan", "bernegosiasi", "mengirim uang", "wawancara"),
         correctAnswer = "mengirim uang",
         audioToSpeak = "距离考试结束还有剩余十分钟。"

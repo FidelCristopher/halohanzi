@@ -148,7 +148,7 @@ val bab14Stage7Part1Exercises = listOf(
         targetHanzi = "我家 养 了 小 狗",
         targetPinyin = "Wǒjiā yǎng le xiǎo gǒu",
         targetTranslation = "Rumah saya memelihara anak anjing.",
-        sentenceWithBlank = "Rumah saya memelihara anak anjing. (arti 狗 = ________)",
+        sentenceWithBlank = "Rumah saya memelihara anak ________.",
         options = listOf("cinta", "anjing", "bermain", "suka"),
         correctAnswer = "anjing",
         audioToSpeak = "我家养了小狗。"
@@ -318,7 +318,7 @@ val bab14Stage7Part2Exercises = listOf(
         targetHanzi = "傍晚奶奶 经常 带小 狗去 公园 散步",
         targetPinyin = "Bàngwǎnnǎinai jīngcháng dàixiǎo gǒuqù gōngyuán sànbù",
         targetTranslation = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman.",
-        sentenceWithBlank = "Menjelang sore nenek sering mengajak anjing kecil jalan di taman. (arti 狗 = ________)",
+        sentenceWithBlank = "Menjelang sore nenek sering mengajak ________ kecil jalan di taman.",
         options = listOf("bermain", "suka", "cinta", "anjing"),
         correctAnswer = "anjing",
         audioToSpeak = "傍晚奶奶经常带小狗去公园散步。"

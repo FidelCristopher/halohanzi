@@ -148,7 +148,7 @@ val bab47Stage5Part1Exercises = listOf(
         targetHanzi = "下午 还有 两节 音乐 课",
         targetPinyin = "Xiàwǔ háiyǒu liǎngjié yīnyuè kè",
         targetTranslation = "Sore hari masih ada dua sesi pelajaran musik.",
-        sentenceWithBlank = "Sore hari masih ada dua sesi pelajaran musik. (arti 节 = ________)",
+        sentenceWithBlank = "Arti dari 「节」 adalah ________.",
         options = listOf("jam pelajaran", "acara pertunjukan", "pesta gala malam", "musik"),
         correctAnswer = "jam pelajaran",
         audioToSpeak = "下午还有两节音乐课。"
@@ -318,7 +318,7 @@ val bab47Stage5Part2Exercises = listOf(
         targetHanzi = "读一读历史 名人的 传记 总能给 我们带来 不少启发",
         targetPinyin = "Dúyìdúlìshǐ míngrénde zhuànjì zǒngnénggěi wǒmendàilái bùshǎoqǐfā",
         targetTranslation = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi.",
-        sentenceWithBlank = "Membaca biografi tokoh sejarah ternama selalu memberi banyak inspirasi. (arti 名人 = ________)",
+        sentenceWithBlank = "Arti dari 「名人」 adalah ________.",
         options = listOf("acara pertunjukan", "tokoh ternama", "musik", "pesta gala malam"),
         correctAnswer = "tokoh ternama",
         audioToSpeak = "读一读历史名人的传记总能给我们带来不少启发。"

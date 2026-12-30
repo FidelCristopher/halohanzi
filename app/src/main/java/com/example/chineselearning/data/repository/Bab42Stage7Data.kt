@@ -148,7 +148,7 @@ val bab42Stage7Part1Exercises = listOf(
         targetHanzi = "这个 难题 终于 解决 了",
         targetPinyin = "Zhègè nántí zhōngyú jiějué le",
         targetTranslation = "Masalah sulit ini akhirnya terselesaikan.",
-        sentenceWithBlank = "Masalah sulit ini akhirnya terselesaikan. (arti 员 = ________)",
+        sentenceWithBlank = "Arti dari 「员」 adalah ________.",
         options = listOf("pegawai", "manajer", "ruang kantor", "rekan kerja"),
         correctAnswer = "pegawai",
         audioToSpeak = "这个难题终于解决了。"
@@ -318,7 +318,7 @@ val bab42Stage7Part2Exercises = listOf(
         targetHanzi = "遇到突发 状况时 保持冷静 才能快速 解决 问题",
         targetPinyin = "Yùdàotūfā zhuàngkuàngshí bǎochílěngjìng cáinéngkuàisù jiějué wèntí",
         targetTranslation = "Saat menghadapi situasi mendadak, tetap tenang baru bisa cepat menyelesaikan masalah.",
-        sentenceWithBlank = "Saat menghadapi situasi mendadak, tetap tenang baru bisa cepat menyelesaikan masalah. (arti 员 = ________)",
+        sentenceWithBlank = "Arti dari 「员」 adalah ________.",
         options = listOf("manajer", "ruang kantor", "pegawai", "rekan kerja"),
         correctAnswer = "pegawai",
         audioToSpeak = "遇到突发状况时保持冷静才能快速解决问题。"

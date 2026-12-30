@@ -148,7 +148,7 @@ val bab257Stage3Part1Exercises = listOf(
         targetHanzi = "这位老 教授 一生 出版 了 多部 学术 著作",
         targetPinyin = "Zhèwèilǎo jiàoshòu yìshēng chūbǎn le duōbù xuéshù zhùzuò",
         targetTranslation = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya.",
-        sentenceWithBlank = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya. (arti 著作 = ________)",
+        sentenceWithBlank = "Profesor senior ini menerbitkan banyak ________ ilmiah sepanjang hidupnya.",
         options = listOf("prosa", "puisi klasik", "karya tulis", "puisi"),
         correctAnswer = "karya tulis",
         audioToSpeak = "这位老教授一生出版了多部学术著作。"
@@ -318,7 +318,7 @@ val bab257Stage3Part2Exercises = listOf(
         targetHanzi = "别看 做菜 简单 其实 里面 学问 很大",
         targetPinyin = "Biékàn zuòcài jiǎndān qíshí lǐmiàn xuéwen hěndà",
         targetTranslation = "Jangan anggap memasak itu mudah, sebenarnya ilmunya sangat dalam.",
-        sentenceWithBlank = "Jangan anggap memasak itu mudah, sebenarnya ilmunya sangat dalam. (arti 文献 = ________)",
+        sentenceWithBlank = "Arti dari 「文献」 adalah ________.",
         options = listOf("puisi klasik", "literatur", "prosa", "puisi"),
         correctAnswer = "literatur",
         audioToSpeak = "别看做菜简单其实里面学问很大。"

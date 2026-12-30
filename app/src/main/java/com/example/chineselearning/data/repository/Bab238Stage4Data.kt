@@ -148,7 +148,7 @@ val bab238Stage4Part1Exercises = listOf(
         targetHanzi = "我 每月 定投 一点 指数 基金",
         targetPinyin = "Wǒ měiyuè dìngtóu yìdiǎn zhǐshù jījīn",
         targetTranslation = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan.",
-        sentenceWithBlank = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan. (arti 基金 = ________)",
+        sentenceWithBlank = "Saya rutin menabung sedikit di ________ indeks setiap bulan.",
         options = listOf("kekayaan", "reksa dana", "keuangan", "harta"),
         correctAnswer = "reksa dana",
         audioToSpeak = "我每月定投一点指数基金。"
@@ -318,7 +318,7 @@ val bab238Stage4Part2Exercises = listOf(
         targetHanzi = "房子 和 存款 都 属于 家庭 资产",
         targetPinyin = "Fángzi hé cúnkuǎn dōu shǔyú jiātíng zīchǎn",
         targetTranslation = "Rumah dan tabungan semuanya termasuk aset keluarga.",
-        sentenceWithBlank = "Rumah dan tabungan semuanya termasuk aset keluarga. (arti 上市 = ________)",
+        sentenceWithBlank = "Arti dari 「上市」 adalah ________.",
         options = listOf("harta", "melantai di bursa", "kekayaan", "keuangan"),
         correctAnswer = "melantai di bursa",
         audioToSpeak = "房子和存款都属于家庭资产。"
