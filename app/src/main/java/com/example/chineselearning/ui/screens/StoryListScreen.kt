@@ -7,6 +7,7 @@ import androidx.compose.animation.fadeOut
 import androidx.compose.animation.scaleIn
 import androidx.compose.animation.scaleOut
 import androidx.compose.foundation.BorderStroke
+import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
@@ -32,9 +33,14 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.Path
 import androidx.compose.ui.graphics.SolidColor
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.StrokeJoin
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.TextStyle
@@ -276,17 +282,95 @@ fun StoryListScreen(
                             .padding(start = 22.dp, end = 0.dp)
                             .zIndex(0f)
                     ) {
-                        // Unified illustration: hugs/bleeds right edge & tucks 16.dp behind Search Bar
+                        // Curved brown branch with small forks + 2 lush green foliage clusters behind Red Panda (exact a62feea8 composition)
+                        Canvas(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .zIndex(0f)
+                        ) {
+                            val w = size.width
+                            val h = size.height
+
+                            // Cluster 1: Lush layered green foliage at the left tip of the branch (behind panda's head)
+                            val c1x = w - 182.dp.toPx()
+                            val c1y = h * 0.48f
+                            drawCircle(Color(0xFF1F6F4A), radius = 28.dp.toPx(), center = Offset(c1x - 16.dp.toPx(), c1y + 8.dp.toPx()))
+                            drawCircle(Color(0xFF1F6F4A), radius = 32.dp.toPx(), center = Offset(c1x + 12.dp.toPx(), c1y - 4.dp.toPx()))
+                            drawCircle(Color(0xFF2E8B57), radius = 26.dp.toPx(), center = Offset(c1x - 4.dp.toPx(), c1y - 10.dp.toPx()))
+                            drawCircle(Color(0xFF2E8B57), radius = 22.dp.toPx(), center = Offset(c1x + 28.dp.toPx(), c1y + 6.dp.toPx()))
+                            drawCircle(Color(0xFF4CAF50), radius = 16.dp.toPx(), center = Offset(c1x + 4.dp.toPx(), c1y - 14.dp.toPx()))
+                            drawCircle(Color(0xFF4CAF50), radius = 14.dp.toPx(), center = Offset(c1x - 24.dp.toPx(), c1y + 2.dp.toPx()))
+
+                            // Cluster 2: Lush layered green foliage peeking in from the top-right screen edge
+                            val c2x = w - 10.dp.toPx()
+                            val c2y = h * 0.34f
+                            drawCircle(Color(0xFF1F6F4A), radius = 32.dp.toPx(), center = Offset(c2x + 4.dp.toPx(), c2y + 4.dp.toPx()))
+                            drawCircle(Color(0xFF2E8B57), radius = 26.dp.toPx(), center = Offset(c2x - 16.dp.toPx(), c2y + 10.dp.toPx()))
+                            drawCircle(Color(0xFF2E8B57), radius = 24.dp.toPx(), center = Offset(c2x - 6.dp.toPx(), c2y - 14.dp.toPx()))
+                            drawCircle(Color(0xFF4CAF50), radius = 16.dp.toPx(), center = Offset(c2x - 20.dp.toPx(), c2y - 4.dp.toPx()))
+
+                            // Main curved brown branch entering from bottom-right up-left
+                            val mainBranch = Path().apply {
+                                moveTo(w + 12.dp.toPx(), h + 8.dp.toPx())
+                                quadraticTo(
+                                    w - 42.dp.toPx(), h * 0.78f,
+                                    w - 110.dp.toPx(), h * 0.72f
+                                )
+                                quadraticTo(
+                                    w - 150.dp.toPx(), h * 0.68f,
+                                    w - 186.dp.toPx(), h * 0.56f
+                                )
+                            }
+                            drawPath(
+                                path = mainBranch,
+                                color = Color(0xFF7B4B2A),
+                                style = Stroke(
+                                    width = 11.dp.toPx(),
+                                    cap = StrokeCap.Round,
+                                    join = StrokeJoin.Round
+                                )
+                            )
+
+                            // Small twig fork 1: branching left-downward
+                            val lowerTwig = Path().apply {
+                                moveTo(w - 134.dp.toPx(), h * 0.69f)
+                                quadraticTo(
+                                    w - 156.dp.toPx(), h * 0.74f,
+                                    w - 172.dp.toPx(), h * 0.80f
+                                )
+                            }
+                            drawPath(
+                                path = lowerTwig,
+                                color = Color(0xFF7B4B2A),
+                                style = Stroke(width = 4.5.dp.toPx(), cap = StrokeCap.Round)
+                            )
+
+                            // Small twig fork 2: branching left-upward into Cluster 1
+                            val upperTwig = Path().apply {
+                                moveTo(w - 152.dp.toPx(), h * 0.66f)
+                                quadraticTo(
+                                    w - 166.dp.toPx(), h * 0.60f,
+                                    w - 176.dp.toPx(), h * 0.52f
+                                )
+                            }
+                            drawPath(
+                                path = upperTwig,
+                                color = Color(0xFF7B4B2A),
+                                style = Stroke(width = 4.dp.toPx(), cap = StrokeCap.Round)
+                            )
+                        }
+
+                        // Transparent Red Panda on branch sitting neatly on top of the drawn branch
                         Image(
                             painter = painterResource(id = R.drawable.mascot_red_panda_branch),
                             contentDescription = "Maskot Red Panda di Dahan Pohon",
                             contentScale = ContentScale.Fit,
                             modifier = Modifier
                                 .align(Alignment.BottomEnd)
-                                .offset(x = 44.dp, y = 16.dp)
-                                .zIndex(0f)
-                                .width(265.dp)
-                                .height(195.dp)
+                                .offset(x = 22.dp, y = 12.dp)
+                                .zIndex(1f)
+                                .width(250.dp)
+                                .height(180.dp)
                         )
 
                         // Left Title & Subtitle positioned cleanly at BottomStart
