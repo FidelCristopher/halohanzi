@@ -170,7 +170,7 @@ fun HomeScreen(
                                                         fontFamily = AppFontFamily,
                                                         fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Bold,
                                                         fontSize = 14.sp,
-                                                        color = if (isSelected) HaloOrange else InkDark
+                                                        color = if (isSelected) Color(0xFFFF7A1A) else InkDark
                                                     )
                                                     Text(
                                                         text = info.second,
