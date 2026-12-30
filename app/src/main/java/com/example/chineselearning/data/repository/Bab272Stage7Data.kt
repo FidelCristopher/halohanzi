@@ -148,7 +148,7 @@ val bab272Stage7Part1Exercises = listOf(
         targetHanzi = "飞机 正在 跑道 上 缓缓 滑行 准备 起飞",
         targetPinyin = "Fēijī zhèngzài pǎodào shàng huǎnhuǎn huáxíng zhǔnbèi qǐfēi",
         targetTranslation = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas.",
-        sentenceWithBlank = "Pesawat sedang meluncur pelan di landasan bersiap lepas landas. (arti 滑行 = ________)",
+        sentenceWithBlank = "Arti dari 「滑行」 adalah ________.",
         options = listOf("membuka babak baru", "memulai", "merintis", "meluncur di landasan"),
         correctAnswer = "meluncur di landasan",
         audioToSpeak = "飞机正在跑道上缓缓滑行准备起飞。"
@@ -318,7 +318,7 @@ val bab272Stage7Part2Exercises = listOf(
         targetHanzi = "下车 前请 检查 座位 别把 东西 落 下",
         targetPinyin = "Xiàchē qiánqǐng jiǎnchá zuòwèi biébǎ dōngxi là xià",
         targetTranslation = "Sebelum turun kendaraan periksa kursi agar tidak ada barang tertinggal.",
-        sentenceWithBlank = "Sebelum turun kendaraan periksa kursi agar tidak ada barang tertinggal. (arti 滑行 = ________)",
+        sentenceWithBlank = "Arti dari 「滑行」 adalah ________.",
         options = listOf("memulai", "merintis", "meluncur di landasan", "membuka babak baru"),
         correctAnswer = "meluncur di landasan",
         audioToSpeak = "下车前请检查座位别把东西落下。"

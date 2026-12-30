@@ -148,7 +148,7 @@ val bab270Stage4Part1Exercises = listOf(
         targetHanzi = "小狗 在 绿油油 的 草坪 上 欢快地 奔跑",
         targetPinyin = "Xiǎogǒu zài lǜyóuyóu de cǎopíng shàng huānkuàide bēnpǎo",
         targetTranslation = "Anak anjing berlari riang di atas rumput yang hijau segar.",
-        sentenceWithBlank = "Anak anjing berlari riang di atas rumput yang hijau segar. (arti 奔跑 = ________)",
+        sentenceWithBlank = "Arti dari 「奔跑」 adalah ________.",
         options = listOf("evolusi", "sangat besar", "mengoptimalkan", "berlari kencang"),
         correctAnswer = "berlari kencang",
         audioToSpeak = "小狗在绿油油的草坪上欢快地奔跑。"
@@ -318,7 +318,7 @@ val bab270Stage4Part2Exercises = listOf(
         targetHanzi = "晚饭 后我 喜欢 去 附近 商场 随便 转转",
         targetPinyin = "Wǎnfàn hòuwǒ xǐhuan qù fùjìn shāngchǎng suíbiàn zhuànzhuàn",
         targetTranslation = "Setelah makan malam saya suka jalan-jalan santai di mal dekat sini.",
-        sentenceWithBlank = "Setelah makan malam saya suka jalan-jalan santai di mal dekat sini. (arti 拐 = ________)",
+        sentenceWithBlank = "Arti dari 「拐」 adalah ________.",
         options = listOf("evolusi", "berbelok", "sangat besar", "mengoptimalkan"),
         correctAnswer = "berbelok",
         audioToSpeak = "晚饭后我喜欢去附近商场随便转转。"

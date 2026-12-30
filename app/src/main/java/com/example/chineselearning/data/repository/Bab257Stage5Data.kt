@@ -148,7 +148,7 @@ val bab257Stage5Part1Exercises = listOf(
         targetHanzi = "设计师 为 这座 老建筑 赋予 了 新的 生命",
         targetPinyin = "Shèjìshī wèi zhèzuò lǎojiànzhù fùyǔ le xīnde shēngmìng",
         targetTranslation = "Desainer memberikan kehidupan baru bagi bangunan tua ini.",
-        sentenceWithBlank = "Desainer memberikan kehidupan baru bagi bangunan tua ini. (arti 赋予 = ________)",
+        sentenceWithBlank = "Arti dari 「赋予」 adalah ________.",
         options = listOf("prosa", "puisi klasik", "puisi", "memberikan makna"),
         correctAnswer = "memberikan makna",
         audioToSpeak = "设计师为这座老建筑赋予了新的生命。"
@@ -318,7 +318,7 @@ val bab257Stage5Part2Exercises = listOf(
         targetHanzi = "每天 坚持 练习 口语 三个月 效果 非常 显著",
         targetPinyin = "Měitiān jiānchí liànxí kǒuyǔ sāngèyuè xiàoguǒ fēicháng xiǎnzhù",
         targetTranslation = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan.",
-        sentenceWithBlank = "Rutin berlatih berbicara setiap hari selama tiga bulan hasilnya sangat signifikan. (arti 过渡 = ________)",
+        sentenceWithBlank = "Arti dari 「过渡」 adalah ________.",
         options = listOf("puisi", "transisi", "prosa", "puisi klasik"),
         correctAnswer = "transisi",
         audioToSpeak = "每天坚持练习口语三个月效果非常显著。"

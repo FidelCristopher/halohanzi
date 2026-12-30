@@ -148,7 +148,7 @@ val bab249Stage1Part1Exercises = listOf(
         targetHanzi = "学好 外语 有助于 开展 文化 外交 交流",
         targetPinyin = "Xuéhǎo wàiyǔ yǒuzhùyú kāizhǎn wénhuà wàijiāo jiāoliú",
         targetTranslation = "Menguasai bahasa asing membantu pertukaran diplomasi budaya.",
-        sentenceWithBlank = "Menguasai bahasa asing membantu pertukaran diplomasi budaya. (arti 外交 = ________)",
+        sentenceWithBlank = "Menguasai bahasa asing membantu pertukaran ________ budaya.",
         options = listOf("diplomasi", "dalam dan luar negeri", "buatan dalam negeri", "interaksi sosial"),
         correctAnswer = "diplomasi",
         audioToSpeak = "学好外语有助于开展文化外交交流。"
@@ -318,7 +318,7 @@ val bab249Stage1Part2Exercises = listOf(
         targetHanzi = "真诚 倾听 是 日常 交际 中很 重要的 技巧",
         targetPinyin = "Zhēnchéng qīngtīng shì rìcháng jiāojì zhōnghěn zhòngyàode jìqiǎo",
         targetTranslation = "Mendengarkan dengan tulus adalah keterampilan penting dalam pergaulan.",
-        sentenceWithBlank = "Mendengarkan dengan tulus adalah keterampilan penting dalam pergaulan. (arti 海内外 = ________)",
+        sentenceWithBlank = "Arti dari 「海内外」 adalah ________.",
         options = listOf("interaksi sosial", "dalam dan luar negeri", "diplomasi", "buatan dalam negeri"),
         correctAnswer = "dalam dan luar negeri",
         audioToSpeak = "真诚倾听是日常交际中很重要的技巧。"

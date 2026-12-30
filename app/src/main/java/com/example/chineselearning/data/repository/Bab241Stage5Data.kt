@@ -148,7 +148,7 @@ val bab241Stage5Part1Exercises = listOf(
         targetHanzi = "这款 耳机 音质 好 而且 性价比 很 高",
         targetPinyin = "Zhèkuǎn ěrjī yīnzhì hǎo érqiě xìngjiàbǐ hěn gāo",
         targetTranslation = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi.",
-        sentenceWithBlank = "Headset ini suaranya bagus dan rasio harga-kualitasnya sangat tinggi. (arti 性价比 = ________)",
+        sentenceWithBlank = "Headset ini suaranya bagus dan ________nya sangat tinggi.",
         options = listOf("rasio harga-kualitas", "pembagian kerja", "pengawas", "berkoordinasi"),
         correctAnswer = "rasio harga-kualitas",
         audioToSpeak = "这款耳机音质好而且性价比很高。"
@@ -318,7 +318,7 @@ val bab241Stage5Part2Exercises = listOf(
         targetHanzi = "这学期 我 最 喜欢 的 科目 是 历史",
         targetPinyin = "Zhèxuéqī wǒ zuì xǐhuan de kēmù shì lìshǐ",
         targetTranslation = "Semester ini mata pelajaran yang paling saya sukai adalah sejarah.",
-        sentenceWithBlank = "Semester ini mata pelajaran yang paling saya sukai adalah sejarah. (arti 目录 = ________)",
+        sentenceWithBlank = "Arti dari 「目录」 adalah ________.",
         options = listOf("berkoordinasi", "pembagian kerja", "pengawas", "daftar isi"),
         correctAnswer = "daftar isi",
         audioToSpeak = "这学期我最喜欢的科目是历史。"

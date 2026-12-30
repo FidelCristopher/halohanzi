@@ -148,7 +148,7 @@ val bab44Stage4Part1Exercises = listOf(
         targetHanzi = "早市 的 蔬菜 特别 新鲜",
         targetPinyin = "Zǎoshì de shūcài tèbié xīnxiān",
         targetTranslation = "Sayuran di pasar pagi sangat segar.",
-        sentenceWithBlank = "Sayuran di pasar pagi sangat segar. (arti 新鲜 = ________)",
+        sentenceWithBlank = "Sayuran di pasar pagi sangat ________.",
         options = listOf("kartu kredit", "kartu bank", "bank", "segar"),
         correctAnswer = "segar",
         audioToSpeak = "早市的蔬菜特别新鲜。"
@@ -318,7 +318,7 @@ val bab44Stage4Part2Exercises = listOf(
         targetHanzi = "我把家里 不再看的 旧书 捐给了 社区 图书馆",
         targetPinyin = "Wǒbǎjiālǐ búzàikànde jiùshū juāngěile shèqū túshūguǎn",
         targetTranslation = "Saya menyumbangkan buku lama yang tidak dibaca lagi ke perpustakaan warga.",
-        sentenceWithBlank = "Saya menyumbangkan buku lama yang tidak dibaca lagi ke perpustakaan warga. (arti 旧 = ________)",
+        sentenceWithBlank = "Saya menyumbangkan buku ________ yang tidak dibaca lagi ke perpustakaan warga.",
         options = listOf("lama", "kartu kredit", "bank", "kartu bank"),
         correctAnswer = "lama",
         audioToSpeak = "我把家里不再看的旧书捐给了社区图书馆。"

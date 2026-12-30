@@ -148,7 +148,7 @@ val bab259Stage7Part1Exercises = listOf(
         targetHanzi = "书架 很久 没 擦 上面 落了 一层 灰尘",
         targetPinyin = "Shūjià hěnjiǔ méi cā shàngmiàn luòle yìcéng huīchén",
         targetTranslation = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu.",
-        sentenceWithBlank = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis debu. (arti 灰尘 = ________)",
+        sentenceWithBlank = "Rak buku sudah lama tidak dilap, di atasnya tertutup selapis ________.",
         options = listOf("naik ke atas panggung", "pemeran utama", "debu", "memerankan tokoh"),
         correctAnswer = "debu",
         audioToSpeak = "书架很久没擦上面落了一层灰尘。"
@@ -318,7 +318,7 @@ val bab259Stage7Part2Exercises = listOf(
         targetHanzi = "大扫除 时 记得 把 窗台 上的 灰尘 擦干净",
         targetPinyin = "Dàsǎochú shí jìde bǎ chuāngtái shàngde huīchén cāgānjìng",
         targetTranslation = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela.",
-        sentenceWithBlank = "Saat bersih-bersih besar, ingat lap bersih debu di ambang jendela. (arti 灰尘 = ________)",
+        sentenceWithBlank = "Saat bersih-bersih besar, ingat lap bersih ________ di ambang jendela.",
         options = listOf("naik ke atas panggung", "memerankan tokoh", "debu", "pemeran utama"),
         correctAnswer = "debu",
         audioToSpeak = "大扫除时记得把窗台上的灰尘擦干净。"

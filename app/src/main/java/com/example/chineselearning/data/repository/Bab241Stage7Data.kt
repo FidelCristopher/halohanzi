@@ -148,7 +148,7 @@ val bab241Stage7Part1Exercises = listOf(
         targetHanzi = "走路 时 要 挺起 胸 保持 良好 姿势",
         targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
         targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
-        sentenceWithBlank = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik. (arti 胸 = ________)",
+        sentenceWithBlank = "Saat berjalan, busungkan ________ untuk menjaga postur tubuh yang baik.",
         options = listOf("dada", "pembagian kerja", "pengawas", "berkoordinasi"),
         correctAnswer = "dada",
         audioToSpeak = "走路时要挺起胸保持良好姿势。"
@@ -318,7 +318,7 @@ val bab241Stage7Part2Exercises = listOf(
         targetHanzi = "适度 运动 能 让 血管 更 有 弹性",
         targetPinyin = "Shìdù yùndòng néng ràng xuèguǎn gèng yǒu tánxìng",
         targetTranslation = "Olahraga teratur dapat membuat pembuluh darah lebih elastis.",
-        sentenceWithBlank = "Olahraga teratur dapat membuat pembuluh darah lebih elastis. (arti 胸 = ________)",
+        sentenceWithBlank = "Arti dari 「胸」 adalah ________.",
         options = listOf("pembagian kerja", "dada", "berkoordinasi", "pengawas"),
         correctAnswer = "dada",
         audioToSpeak = "适度运动能让血管更有弹性。"

@@ -148,7 +148,7 @@ val bab48Stage5Part1Exercises = listOf(
         targetHanzi = "出发 前先 看看 景区 地图",
         targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
         targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
-        sentenceWithBlank = "Sebelum berangkat lihat dulu peta kawasan wisata. (arti 地图 = ________)",
+        sentenceWithBlank = "Sebelum berangkat lihat dulu ________ kawasan wisata.",
         options = listOf("peta", "panda raksasa", "hewan", "kebun binatang"),
         correctAnswer = "peta",
         audioToSpeak = "出发前先看看景区地图。"
@@ -318,7 +318,7 @@ val bab48Stage5Part2Exercises = listOf(
         targetHanzi = "出门徒步 旅行时 手机里 提前下载 离线地图 非常实用",
         targetPinyin = "Chūméntúbù lǚxíngshí shǒujīlǐ tíqiánxiàzài líxiàndìtú fēichángshíyòng",
         targetTranslation = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal.",
-        sentenceWithBlank = "Saat trekking sangat berguna mengunduh peta luring di ponsel lebih awal. (arti 到处 = ________)",
+        sentenceWithBlank = "Arti dari 「到处」 adalah ________.",
         options = listOf("hewan", "panda raksasa", "kebun binatang", "di mana-mana"),
         correctAnswer = "di mana-mana",
         audioToSpeak = "出门徒步旅行时手机里提前下载离线地图非常实用。"

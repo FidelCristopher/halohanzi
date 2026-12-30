@@ -148,7 +148,7 @@ val bab244Stage4Part1Exercises = listOf(
         targetHanzi = "学 外语 时 多 模仿 母语者 的 发音",
         targetPinyin = "Xué wàiyǔ shí duō mófǎng mǔyǔzhě de fāyīn",
         targetTranslation = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli.",
-        sentenceWithBlank = "Saat belajar bahasa asing, perbanyak meniru pelafalan penutur asli. (arti 模仿 = ________)",
+        sentenceWithBlank = "Saat belajar bahasa asing, perbanyak ________ pelafalan penutur asli.",
         options = listOf("meniru", "memperluas", "pabrikan", "mendirikan usaha"),
         correctAnswer = "meniru",
         audioToSpeak = "学外语时多模仿母语者的发音。"
@@ -318,7 +318,7 @@ val bab244Stage4Part2Exercises = listOf(
         targetHanzi = "弟弟 书架 上 摆满了 各种 飞机 模型",
         targetPinyin = "Dìdi shūjià shàng bǎimǎnle gèzhǒng fēijī móxíng",
         targetTranslation = "Di rak buku adik penuh dengan berbagai miniatur pesawat terbang.",
-        sentenceWithBlank = "Di rak buku adik penuh dengan berbagai miniatur pesawat terbang. (arti 模特儿 = ________)",
+        sentenceWithBlank = "Arti dari 「模特儿」 adalah ________.",
         options = listOf("mendirikan usaha", "memperluas", "model peraga", "pabrikan"),
         correctAnswer = "model peraga",
         audioToSpeak = "弟弟书架上摆满了各种飞机模型。"

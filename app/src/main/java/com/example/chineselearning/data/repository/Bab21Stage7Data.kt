@@ -148,7 +148,7 @@ val bab21Stage7Part1Exercises = listOf(
         targetHanzi = "我 马上 过去 找 你",
         targetPinyin = "Wǒ mǎshàng guòqù zhǎo nǐ",
         targetTranslation = "Saya segera ke sana menemuimu.",
-        sentenceWithBlank = "Saya segera ke sana menemuimu. (arti 过去 = ________)",
+        sentenceWithBlank = "Saya segera ________ menemuimu.",
         options = listOf("ke sana", "masuk ke sini", "masuk ke sana", "masuk"),
         correctAnswer = "ke sana",
         audioToSpeak = "我马上过去找你。"
@@ -318,7 +318,7 @@ val bab21Stage7Part2Exercises = listOf(
         targetHanzi = "你先等 一下 我拿 完书 就 过去",
         targetPinyin = "Nǐxiānděng yíxià wǒná wánshū jiù guòqù",
         targetTranslation = "Tunggu sebentar, selesai ambil buku saya langsung ke sana.",
-        sentenceWithBlank = "Tunggu sebentar, selesai ambil buku saya langsung ke sana. (arti 回来 = ________)",
+        sentenceWithBlank = "Arti dari 「回来」 adalah ________.",
         options = listOf("kembali ke sini", "masuk", "masuk ke sana", "masuk ke sini"),
         correctAnswer = "kembali ke sini",
         audioToSpeak = "你先等一下我拿完书就过去。"

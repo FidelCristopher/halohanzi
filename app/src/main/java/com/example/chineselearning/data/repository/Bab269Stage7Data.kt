@@ -148,7 +148,7 @@ val bab269Stage7Part1Exercises = listOf(
         targetHanzi = "清澈的 溪水 顺着 山谷 缓缓 流入 大河",
         targetPinyin = "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé",
         targetTranslation = "Air sungai kecil yang jernih mengalir pelan ke sungai besar.",
-        sentenceWithBlank = "Air sungai kecil yang jernih mengalir pelan ke sungai besar. (arti 流入 = ________)",
+        sentenceWithBlank = "Arti dari 「流入」 adalah ________.",
         options = listOf("masa kini", "berlanjut", "sepanjang tahun", "mengalir masuk"),
         correctAnswer = "mengalir masuk",
         audioToSpeak = "清澈的溪水顺着山谷缓缓流入大河。"
@@ -318,7 +318,7 @@ val bab269Stage7Part2Exercises = listOf(
         targetHanzi = "大雨 来临 前 工作人员 及时 转移 了 物资",
         targetPinyin = "Dàyǔ láilín qián gōngzuòrényuán jíshí zhuǎnyí le wùzī",
         targetTranslation = "Sebelum hujan deras datang, petugas segera memindahkan barang persediaan.",
-        sentenceWithBlank = "Sebelum hujan deras datang, petugas segera memindahkan barang persediaan. (arti 流入 = ________)",
+        sentenceWithBlank = "Arti dari 「流入」 adalah ________.",
         options = listOf("masa kini", "berlanjut", "sepanjang tahun", "mengalir masuk"),
         correctAnswer = "mengalir masuk",
         audioToSpeak = "大雨来临前工作人员及时转移了物资。"

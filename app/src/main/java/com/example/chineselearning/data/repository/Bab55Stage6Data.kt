@@ -148,7 +148,7 @@ val bab55Stage6Part1Exercises = listOf(
         targetHanzi = "哥哥 明年 去 上海 留学",
         targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
         targetTranslation = "Kakak tahun depan studi ke Shanghai.",
-        sentenceWithBlank = "Kakak tahun depan studi ke Shanghai. (arti 留学 = ________)",
+        sentenceWithBlank = "Arti dari 「留学」 adalah ________.",
         options = listOf("studi luar negeri", "terus-menerus", "umumnya", "utama"),
         correctAnswer = "studi luar negeri",
         audioToSpeak = "哥哥明年去上海留学。"
@@ -318,7 +318,7 @@ val bab55Stage6Part2Exercises = listOf(
         targetHanzi = "大学校园里 来自世界各地 的留学生 们经常 一起交流 文化",
         targetPinyin = "Dàxuéxiàoyuánlǐ láizìshìjiègèdì deliúxuéshēng menjīngcháng yìqǐjiāoliú wénhuà",
         targetTranslation = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama.",
-        sentenceWithBlank = "Di kampus para mahasiswa asing dari berbagai negara sering bertukar budaya bersama. (arti 留学生 = ________)",
+        sentenceWithBlank = "Di kampus para ________ dari berbagai negara sering bertukar budaya bersama.",
         options = listOf("mahasiswa asing", "umumnya", "utama", "terus-menerus"),
         correctAnswer = "mahasiswa asing",
         audioToSpeak = "大学校园里来自世界各地的留学生们经常一起交流文化。"

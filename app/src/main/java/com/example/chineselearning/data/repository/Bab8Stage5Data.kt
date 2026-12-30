@@ -148,7 +148,7 @@ val bab8Stage5Part1Exercises = listOf(
         targetHanzi = "这 个 太 贵 了",
         targetPinyin = "Zhè gè tài guì le",
         targetTranslation = "Ini terlalu mahal.",
-        sentenceWithBlank = "Ini terlalu mahal. (arti 太 = ________)",
+        sentenceWithBlank = "Ini ________ mahal.",
         options = listOf("menjual", "membeli", "barang", "terlalu"),
         correctAnswer = "terlalu",
         audioToSpeak = "这个太贵了。"
@@ -318,7 +318,7 @@ val bab8Stage5Part2Exercises = listOf(
         targetHanzi = "这件 衣服太 好看 了我 想 试穿",
         targetPinyin = "Zhèjiàn yīfutài hǎokàn lewǒ xiǎng shìchuān",
         targetTranslation = "Baju ini bagus sekali, saya ingin mencobanya.",
-        sentenceWithBlank = "Baju ini bagus sekali, saya ingin mencobanya. (arti 衣服 = ________)",
+        sentenceWithBlank = "Arti dari 「衣服」 adalah ________.",
         options = listOf("membeli", "pakaian", "barang", "menjual"),
         correctAnswer = "pakaian",
         audioToSpeak = "这件衣服太好看了我想试穿。"

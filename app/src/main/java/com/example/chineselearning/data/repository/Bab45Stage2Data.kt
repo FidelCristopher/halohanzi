@@ -148,7 +148,7 @@ val bab45Stage2Part1Exercises = listOf(
         targetHanzi = "多 喝 温水 预防 感冒",
         targetPinyin = "Duō hē wēnshuǐ yùfáng gǎnmào",
         targetTranslation = "Banyak minum air hangat untuk mencegah flu.",
-        sentenceWithBlank = "Banyak minum air hangat untuk mencegah flu. (arti 健康 = ________)",
+        sentenceWithBlank = "Arti dari 「健康」 adalah ________.",
         options = listOf("sehat", "keluar RS (sembuh)", "pasien", "rawat inap"),
         correctAnswer = "sehat",
         audioToSpeak = "多喝温水预防感冒。"
@@ -318,7 +318,7 @@ val bab45Stage2Part2Exercises = listOf(
         targetHanzi = "如果感冒 伴随持续 发烧 一定要 及时去 医院就诊",
         targetPinyin = "Rúguǒgǎnmào bànsuíchíxù fāshāo yídìngyào jíshíqù yīyuànjiùzhěn",
         targetTranslation = "Jika flu disertai demam berkepanjangan wajib segera periksa ke rumah sakit.",
-        sentenceWithBlank = "Jika flu disertai demam berkepanjangan wajib segera periksa ke rumah sakit. (arti 发烧 = ________)",
+        sentenceWithBlank = "Arti dari 「发烧」 adalah ________.",
         options = listOf("rawat inap", "demam tinggi", "pasien", "keluar RS (sembuh)"),
         correctAnswer = "demam tinggi",
         audioToSpeak = "如果感冒伴随持续发烧一定要及时去医院就诊。"

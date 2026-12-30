@@ -148,7 +148,7 @@ val bab31Stage3Part1Exercises = listOf(
         targetHanzi = "坐车 要 照顾 老人",
         targetPinyin = "Zuòchē yào zhàogù lǎorén",
         targetTranslation = "Saat naik kendaraan harus mendahulukan lansia.",
-        sentenceWithBlank = "Saat naik kendaraan harus mendahulukan lansia. (arti 大人 = ________)",
+        sentenceWithBlank = "Arti dari 「大人」 adalah ________.",
         options = listOf("menikah", "suami istri", "pasangan hidup", "orang dewasa"),
         correctAnswer = "orang dewasa",
         audioToSpeak = "坐车要照顾老人。"
@@ -318,7 +318,7 @@ val bab31Stage3Part2Exercises = listOf(
         targetHanzi = "公交车 上看到 老人 请 主动 让座",
         targetPinyin = "Gōngjiāochē shàngkàndào lǎorén qǐng zhǔdòng ràngzuò",
         targetTranslation = "Di dalam bus jika melihat lansia harap sukarela memberi kursi.",
-        sentenceWithBlank = "Di dalam bus jika melihat lansia harap sukarela memberi kursi. (arti 老人 = ________)",
+        sentenceWithBlank = "Arti dari 「老人」 adalah ________.",
         options = listOf("orang lanjut usia", "menikah", "pasangan hidup", "suami istri"),
         correctAnswer = "orang lanjut usia",
         audioToSpeak = "公交车上看到老人请主动让座。"

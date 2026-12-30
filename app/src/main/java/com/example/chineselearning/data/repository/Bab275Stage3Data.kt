@@ -148,7 +148,7 @@ val bab275Stage3Part1Exercises = listOf(
         targetHanzi = "去北极 亲眼 看 一次 极光 是我 的 梦想",
         targetPinyin = "Qùběijí qīnyǎn kàn yícì jíguāng shìwǒ de mèngxiǎng",
         targetTranslation = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya.",
-        sentenceWithBlank = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya. (arti 北极 = ________)",
+        sentenceWithBlank = "Pergi ke ________ melihat aurora langsung adalah impian saya.",
         options = listOf("menguasai dengan mahir", "Kutub Utara", "tingkatan", "konsisten"),
         correctAnswer = "Kutub Utara",
         audioToSpeak = "去北极亲眼看一次极光是我的梦想。"
@@ -318,7 +318,7 @@ val bab275Stage3Part2Exercises = listOf(
         targetHanzi = "全球 变暖 导致 地球 两极的 冰川 逐渐 融化",
         targetPinyin = "Quánqiú biànnuǎn dǎozhì dìqiú liǎngjíde bīngchuān zhújiàn rónghuà",
         targetTranslation = "Pemanasan global menyebabkan gletser di kedua kutub perlahan mencair.",
-        sentenceWithBlank = "Pemanasan global menyebabkan gletser di kedua kutub perlahan mencair. (arti 南极洲 = ________)",
+        sentenceWithBlank = "Arti dari 「南极洲」 adalah ________.",
         options = listOf("Benua Antartika", "konsisten", "tingkatan", "menguasai dengan mahir"),
         correctAnswer = "Benua Antartika",
         audioToSpeak = "全球变暖导致地球两极的冰川逐渐融化。"

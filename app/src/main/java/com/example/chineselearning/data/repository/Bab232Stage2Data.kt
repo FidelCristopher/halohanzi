@@ -148,7 +148,7 @@ val bab232Stage2Part1Exercises = listOf(
         targetHanzi = "每 一 道 工序 都 要 严格 检查",
         targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
         targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
-        sentenceWithBlank = "Setiap tahap pengerjaan harus diperiksa dengan ketat. (arti 工序 = ________)",
+        sentenceWithBlank = "Setiap ________ harus diperiksa dengan ketat.",
         options = listOf("bahan dan tekstur", "tahap pengerjaan", "bahan mentah", "bahan baku"),
         correctAnswer = "tahap pengerjaan",
         audioToSpeak = "每一道工序都要严格检查。"
@@ -318,7 +318,7 @@ val bab232Stage2Part2Exercises = listOf(
         targetHanzi = "公司 建立 了 完善 的 质量 体系",
         targetPinyin = "Gōngsī jiànlì le wánshàn de zhìliàng tǐxì",
         targetTranslation = "Perusahaan membangun sistem kualitas yang lengkap.",
-        sentenceWithBlank = "Perusahaan membangun sistem kualitas yang lengkap. (arti 流程 = ________)",
+        sentenceWithBlank = "Arti dari 「流程」 adalah ________.",
         options = listOf("alur kerja", "bahan baku", "bahan mentah", "bahan dan tekstur"),
         correctAnswer = "alur kerja",
         audioToSpeak = "公司建立了完善的质量体系。"

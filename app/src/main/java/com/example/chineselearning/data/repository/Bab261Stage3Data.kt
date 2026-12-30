@@ -148,7 +148,7 @@ val bab261Stage3Part1Exercises = listOf(
         targetHanzi = "说 实话 这道 菜的 味道 真的 非常 不错",
         targetPinyin = "Shuō shíhuà zhèdào càide wèidào zhēnde fēicháng búcuò",
         targetTranslation = "Jujur saja, rasa masakan ini benar-benar sangat enak.",
-        sentenceWithBlank = "Jujur saja, rasa masakan ini benar-benar sangat enak. (arti 实话 = ________)",
+        sentenceWithBlank = "Arti dari 「实话」 adalah ________.",
         options = listOf("konsep", "membayangkan", "perkataan jujur", "alur pemikiran"),
         correctAnswer = "perkataan jujur",
         audioToSpeak = "说实话这道菜的味道真的非常不错。"
@@ -318,7 +318,7 @@ val bab261Stage3Part2Exercises = listOf(
         targetHanzi = "不要 太 在意 外界 的 评价 做好 自己",
         targetPinyin = "Búyào tài zàiyì wàijiè de píngjià zuòhǎo zìjǐ",
         targetTranslation = "Jangan terlalu memikirkan penilaian luar, lakukan yang terbaik saja.",
-        sentenceWithBlank = "Jangan terlalu memikirkan penilaian luar, lakukan yang terbaik saja. (arti 真相 = ________)",
+        sentenceWithBlank = "Arti dari 「真相」 adalah ________.",
         options = listOf("konsep", "membayangkan", "alur pemikiran", "fakta sebenarnya"),
         correctAnswer = "fakta sebenarnya",
         audioToSpeak = "不要太在意外界的评价做好自己。"

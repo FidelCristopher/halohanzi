@@ -148,7 +148,7 @@ val bab16Stage5Part1Exercises = listOf(
         targetHanzi = "太 晚 了 不要 熬夜",
         targetPinyin = "Tài wǎn le búyào áoyè",
         targetTranslation = "Sudah larut, jangan begadang.",
-        sentenceWithBlank = "Sudah larut, jangan begadang. (arti 不要 = ________)",
+        sentenceWithBlank = "Sudah larut, ________ begadang.",
         options = listOf("sakit", "rumah sakit", "jangan", "berobat"),
         correctAnswer = "jangan",
         audioToSpeak = "太晚了不要熬夜。"
@@ -318,7 +318,7 @@ val bab16Stage5Part2Exercises = listOf(
         targetHanzi = "生病时 不要 喝 冰水 多喝 温水",
         targetPinyin = "Shēngbìngshí búyào hē bīngshuǐ duōhē wēnshuǐ",
         targetTranslation = "Saat sakit jangan minum air es, perbanyak air hangat.",
-        sentenceWithBlank = "Saat sakit jangan minum air es, perbanyak air hangat. (arti 不要 = ________)",
+        sentenceWithBlank = "Saat sakit ________ minum air es, perbanyak air hangat.",
         options = listOf("sakit", "berobat", "rumah sakit", "jangan"),
         correctAnswer = "jangan",
         audioToSpeak = "生病时不要喝冰水多喝温水。"

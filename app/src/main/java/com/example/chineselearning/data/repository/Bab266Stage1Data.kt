@@ -148,7 +148,7 @@ val bab266Stage1Part1Exercises = listOf(
         targetHanzi = "安全 是 我们 出行 旅游 的 第一 前提",
         targetPinyin = "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí",
         targetTranslation = "Keamanan adalah syarat utama kita saat bepergian wisata.",
-        sentenceWithBlank = "Keamanan adalah syarat utama kita saat bepergian wisata. (arti 前提 = ________)",
+        sentenceWithBlank = "Keamanan adalah ________ kita saat bepergian wisata.",
         options = listOf("andaikan", "makna", "syarat utama", "mengisyaratkan"),
         correctAnswer = "syarat utama",
         audioToSpeak = "安全是我们出行旅游的第一前提。"
@@ -318,7 +318,7 @@ val bab266Stage1Part2Exercises = listOf(
         targetHanzi = "这句 古代 诗句 蕴含 着 深刻 的 含义",
         targetPinyin = "Zhèjù gǔdài shījù yùnhán zhe shēnkè de hányì",
         targetTranslation = "Bait puisi kuno ini mengandung makna yang sangat mendalam.",
-        sentenceWithBlank = "Bait puisi kuno ini mengandung makna yang sangat mendalam. (arti 假设 = ________)",
+        sentenceWithBlank = "Arti dari 「假设」 adalah ________.",
         options = listOf("mengisyaratkan", "makna", "andaikan", "syarat utama"),
         correctAnswer = "andaikan",
         audioToSpeak = "这句古代诗句蕴含着深刻的含义。"

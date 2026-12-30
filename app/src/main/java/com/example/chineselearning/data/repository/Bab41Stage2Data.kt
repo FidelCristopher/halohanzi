@@ -148,7 +148,7 @@ val bab41Stage2Part1Exercises = listOf(
         targetHanzi = "请用 新词 造 个 句子",
         targetPinyin = "Qǐngyòng xīncí zào gè jùzi",
         targetTranslation = "Silakan buat satu kalimat dengan kata baru.",
-        sentenceWithBlank = "Silakan buat satu kalimat dengan kata baru. (arti 句子 = ________)",
+        sentenceWithBlank = "Silakan buat satu ________ dengan kata baru.",
         options = listOf("bahasa", "kalimat (satuan)", "kamus bahasa", "kalimat"),
         correctAnswer = "kalimat",
         audioToSpeak = "请用新词造个句子。"
@@ -318,7 +318,7 @@ val bab41Stage2Part2Exercises = listOf(
         targetHanzi = "请朗读 这篇 文章的 第三段 注意语调 自然",
         targetPinyin = "Qǐnglǎngdú zhèpiān wénzhāngde dìsānduàn zhùyìyǔdiào zìrán",
         targetTranslation = "Silakan baca lantang paragraf ketiga artikel ini dengan intonasi alami.",
-        sentenceWithBlank = "Silakan baca lantang paragraf ketiga artikel ini dengan intonasi alami. (arti 段 = ________)",
+        sentenceWithBlank = "Silakan baca lantang ________ ketiga artikel ini dengan intonasi alami.",
         options = listOf("paragraf", "kalimat (satuan)", "kamus bahasa", "bahasa"),
         correctAnswer = "paragraf",
         audioToSpeak = "请朗读这篇文章的第三段注意语调自然。"

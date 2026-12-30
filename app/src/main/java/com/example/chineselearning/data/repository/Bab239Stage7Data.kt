@@ -148,7 +148,7 @@ val bab239Stage7Part1Exercises = listOf(
         targetHanzi = "童话 故事 里 有一位 善良的 国王",
         targetPinyin = "Tónghuà gùshi lǐ yǒuyíwèi shànliángde guówáng",
         targetTranslation = "Di dalam cerita dongeng ada seorang raja yang baik hati.",
-        sentenceWithBlank = "Di dalam cerita dongeng ada seorang raja yang baik hati. (arti 国王 = ________)",
+        sentenceWithBlank = "Di dalam cerita dongeng ada seorang ________ yang baik hati.",
         options = listOf("perdagangan", "merek dagang", "raja", "pengeluaran"),
         correctAnswer = "raja",
         audioToSpeak = "童话故事里有一位善良的国王。"
@@ -318,7 +318,7 @@ val bab239Stage7Part2Exercises = listOf(
         targetHanzi = "用 望远镜 可以 清楚 看到 月球 表面",
         targetPinyin = "Yòng wàngyuǎnjìng kěyǐ qīngchu kàndào yuèqiú biǎomiàn",
         targetTranslation = "Dengan teleskop kita bisa melihat permukaan bulan dengan jelas.",
-        sentenceWithBlank = "Dengan teleskop kita bisa melihat permukaan bulan dengan jelas. (arti 国王 = ________)",
+        sentenceWithBlank = "Arti dari 「国王」 adalah ________.",
         options = listOf("perdagangan", "raja", "pengeluaran", "merek dagang"),
         correctAnswer = "raja",
         audioToSpeak = "用望远镜可以清楚看到月球表面。"

@@ -148,7 +148,7 @@ val bab241Stage3Part1Exercises = listOf(
         targetHanzi = "坚持 运动 一个月 已经 看到 明显 成效",
         targetPinyin = "Jiānchí yùndòng yígèyuè yǐjīng kàndào míngxiǎn chéngxiào",
         targetTranslation = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya.",
-        sentenceWithBlank = "Rutin berolahraga sebulan sudah terlihat hasil nyatanya. (arti 成效 = ________)",
+        sentenceWithBlank = "Rutin berolahraga sebulan sudah terlihat ________nya.",
         options = listOf("hasil nyata", "pengawas", "pembagian kerja", "berkoordinasi"),
         correctAnswer = "hasil nyata",
         audioToSpeak = "坚持运动一个月已经看到明显成效。"
@@ -318,7 +318,7 @@ val bab241Stage3Part2Exercises = listOf(
         targetHanzi = "网购 前 我 习惯 先 看看 买家 评论",
         targetPinyin = "Wǎnggòu qián wǒ xíguàn xiān kànkan mǎijiā pínglùn",
         targetTranslation = "Sebelum belanja daring, saya terbiasa melihat ulasan pembeli dulu.",
-        sentenceWithBlank = "Sebelum belanja daring, saya terbiasa melihat ulasan pembeli dulu. (arti 功效 = ________)",
+        sentenceWithBlank = "Arti dari 「功效」 adalah ________.",
         options = listOf("berkoordinasi", "pengawas", "pembagian kerja", "khasiat"),
         correctAnswer = "khasiat",
         audioToSpeak = "网购前我习惯先看看买家评论。"

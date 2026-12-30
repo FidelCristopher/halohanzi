@@ -148,7 +148,7 @@ val bab37Stage3Part1Exercises = listOf(
         targetHanzi = "大门 朝 北 开着",
         targetPinyin = "Dàmén cháo běi kāizhe",
         targetTranslation = "Pintu gerbang utama menghadap ke utara.",
-        sentenceWithBlank = "Pintu gerbang utama menghadap ke utara. (arti 北 = ________)",
+        sentenceWithBlank = "Pintu gerbang utama menghadap ke ________.",
         options = listOf("arah timur", "barat", "utara", "timur"),
         correctAnswer = "utara",
         audioToSpeak = "大门朝北开着。"
@@ -318,7 +318,7 @@ val bab37Stage3Part2Exercises = listOf(
         targetHanzi = "听说东北 冬天的 冰雪 世界 非常 壮观",
         targetPinyin = "Tīngshuōdōngběi dōngtiānde bīngxuě shìjiè fēicháng zhuàngguān",
         targetTranslation = "Kabarnya dunia es dan salju musim dingin di timur laut sangat megah.",
-        sentenceWithBlank = "Kabarnya dunia es dan salju musim dingin di timur laut sangat megah. (arti 北方 = ________)",
+        sentenceWithBlank = "Arti dari 「北方」 adalah ________.",
         options = listOf("barat", "timur", "arah timur", "daerah utara"),
         correctAnswer = "daerah utara",
         audioToSpeak = "听说东北冬天的冰雪世界非常壮观。"

@@ -148,7 +148,7 @@ val bab48Stage3Part1Exercises = listOf(
         targetHanzi = "今晚 的 月亮 又圆 又亮",
         targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
         targetTranslation = "Bulan malam ini bulat dan sangat terang.",
-        sentenceWithBlank = "Bulan malam ini bulat dan sangat terang. (arti 太阳 = ________)",
+        sentenceWithBlank = "Arti dari 「太阳」 adalah ________.",
         options = listOf("panda raksasa", "kebun binatang", "matahari", "hewan"),
         correctAnswer = "matahari",
         audioToSpeak = "今晚的月亮又圆又亮。"
@@ -318,7 +318,7 @@ val bab48Stage3Part2Exercises = listOf(
         targetHanzi = "雨过天晴 太阳出来了 远处 的青山 显得格外 清晰",
         targetPinyin = "Yǔguòtiānqíng tàiyángchūláile yuǎnchù deqīngshān xiǎndegéwài qīngxī",
         targetTranslation = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas.",
-        sentenceWithBlank = "Usai hujan matahari bersinar cerah, gunung hijau di kejauhan tampak sangat jelas. (arti 月亮 = ________)",
+        sentenceWithBlank = "Arti dari 「月亮」 adalah ________.",
         options = listOf("kebun binatang", "hewan", "panda raksasa", "bulan"),
         correctAnswer = "bulan",
         audioToSpeak = "雨过天晴太阳出来了远处的青山显得格外清晰。"

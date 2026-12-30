@@ -148,7 +148,7 @@ val bab51Stage1Part1Exercises = listOf(
         targetHanzi = "今天 见到老 朋友 真 开心",
         targetPinyin = "Jīntiān jiàndàolǎo péngyou zhēn kāixīn",
         targetTranslation = "Hari ini bertemu teman lama sungguh gembira.",
-        sentenceWithBlank = "Hari ini bertemu teman lama sungguh gembira. (arti 开心 = ________)",
+        sentenceWithBlank = "Hari ini bertemu teman lama sungguh ________.",
         options = listOf("cemas tergesa", "marah", "sedih", "gembira"),
         correctAnswer = "gembira",
         audioToSpeak = "今天见到老朋友真开心。"
@@ -318,7 +318,7 @@ val bab51Stage1Part2Exercises = listOf(
         targetHanzi = "考试没 考好心里 难过很正常 调整好心态 下次再 加油",
         targetPinyin = "Kǎoshìméi kǎohǎoxīnlǐ nánguòhěnzhèngcháng tiáozhěnghǎoxīntài xiàcìzài jiāyóu",
         targetTranslation = "Sedih saat hasil ujian kurang baik itu wajar, atur hati dan semangat lagi nanti.",
-        sentenceWithBlank = "Sedih saat hasil ujian kurang baik itu wajar, atur hati dan semangat lagi nanti. (arti 难过 = ________)",
+        sentenceWithBlank = "________ saat hasil ujian kurang baik itu wajar, atur hati dan semangat lagi nanti.",
         options = listOf("gembira", "cemas tergesa", "sedih", "marah"),
         correctAnswer = "sedih",
         audioToSpeak = "考试没考好心里难过很正常调整好心态下次再加油。"

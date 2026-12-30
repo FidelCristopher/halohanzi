@@ -148,7 +148,7 @@ val bab50Stage1Part1Exercises = listOf(
         targetHanzi = "以前 这里 是一 片 农田",
         targetPinyin = "Yǐqián zhèlǐ shìyí piàn nóngtián",
         targetTranslation = "Dahulu di sini adalah hamparan sawah.",
-        sentenceWithBlank = "Dahulu di sini adalah hamparan sawah. (arti 以前 = ________)",
+        sentenceWithBlank = "________ di sini adalah hamparan sawah.",
         options = listOf("setelah", "masa lalu", "dahulu", "kemudian"),
         correctAnswer = "dahulu",
         audioToSpeak = "以前这里是一片农田。"
@@ -318,7 +318,7 @@ val bab50Stage1Part2Exercises = listOf(
         targetHanzi = "我以前 不太会 做饭后来 跟着妈妈 慢慢学会了 很多拿手菜",
         targetPinyin = "Wǒyǐqián bútàihuì zuòfànhòulái gēnzhemāma mànmànxuéhuìle hěnduōnáshǒucài",
         targetTranslation = "Dulu saya kurang bisa memasak, belakangan belajar dari ibu sampai mahir banyak menu.",
-        sentenceWithBlank = "Dulu saya kurang bisa memasak, belakangan belajar dari ibu sampai mahir banyak menu. (arti 以后 = ________)",
+        sentenceWithBlank = "Arti dari 「以后」 adalah ________.",
         options = listOf("setelah", "masa lalu", "dahulu", "kemudian"),
         correctAnswer = "setelah",
         audioToSpeak = "我以前不太会做饭后来跟着妈妈慢慢学会了很多拿手菜。"

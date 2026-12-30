@@ -148,7 +148,7 @@ val bab40Stage7Part1Exercises = listOf(
         targetHanzi = "这次 考试 成绩 进步 了",
         targetPinyin = "Zhècì kǎoshì chéngjì jìnbù le",
         targetTranslation = "Nilai ujian kali ini mengalami kemajuan.",
-        sentenceWithBlank = "Nilai ujian kali ini mengalami kemajuan. (arti 成绩 = ________)",
+        sentenceWithBlank = "Arti dari 「成绩」 adalah ________.",
         options = listOf("SMP", "rombongan belajar", "tingkat kelas", "nilai prestasi"),
         correctAnswer = "nilai prestasi",
         audioToSpeak = "这次考试成绩进步了。"
@@ -318,7 +318,7 @@ val bab40Stage7Part2Exercises = listOf(
         targetHanzi = "只要平时 踏实努力 期末成绩 一定不会 让你 失望",
         targetPinyin = "Zhǐyàopíngshí tāshínǔlì qīmòchéngjì yídìngbúhuì ràngnǐ shīwàng",
         targetTranslation = "Asalkan sehari-hari tekun berusaha, nilai akhir semester pasti tidak mengecewakan.",
-        sentenceWithBlank = "Asalkan sehari-hari tekun berusaha, nilai akhir semester pasti tidak mengecewakan. (arti 成绩 = ________)",
+        sentenceWithBlank = "Arti dari 「成绩」 adalah ________.",
         options = listOf("nilai prestasi", "tingkat kelas", "rombongan belajar", "SMP"),
         correctAnswer = "nilai prestasi",
         audioToSpeak = "只要平时踏实努力期末成绩一定不会让你失望。"

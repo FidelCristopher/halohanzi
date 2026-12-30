@@ -148,7 +148,7 @@ val bab33Stage1Part1Exercises = listOf(
         targetHanzi = "这件 白 衬衫 很 精神",
         targetPinyin = "Zhèjiàn bái chènshān hěn jīngshen",
         targetTranslation = "Kemeja putih ini kelihatan sangat rapi.",
-        sentenceWithBlank = "Kemeja putih ini kelihatan sangat rapi. (arti 衬衫 = ________)",
+        sentenceWithBlank = "________ putih ini kelihatan sangat rapi.",
         options = listOf("pendek (ukuran", "baju atasan", "kemeja", "mantel panjang"),
         correctAnswer = "kemeja",
         audioToSpeak = "这件白衬衫很精神。"
@@ -318,7 +318,7 @@ val bab33Stage1Part2Exercises = listOf(
         targetHanzi = "面试时穿 一件 整洁的 衬衫 显得很 专业",
         targetPinyin = "Miànshìshíchuān yíjiàn zhěngjiéde chènshān xiǎndehěn zhuānyè",
         targetTranslation = "Saat wawancara memakai kemeja rapi terlihat sangat profesional.",
-        sentenceWithBlank = "Saat wawancara memakai kemeja rapi terlihat sangat profesional. (arti 大衣 = ________)",
+        sentenceWithBlank = "Arti dari 「大衣」 adalah ________.",
         options = listOf("baju atasan", "kemeja", "pendek (ukuran", "mantel panjang"),
         correctAnswer = "mantel panjang",
         audioToSpeak = "面试时穿一件整洁的衬衫显得很专业。"

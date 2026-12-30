@@ -148,7 +148,7 @@ val bab245Stage1Part1Exercises = listOf(
         targetHanzi = "这批 货物 昨晚 已经 全部 运进 仓库",
         targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
         targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
-        sentenceWithBlank = "Barang-barang ini semalam sudah semuanya masuk ke gudang. (arti 仓库 = ________)",
+        sentenceWithBlank = "Barang-barang ini semalam sudah semuanya masuk ke ________.",
         options = listOf("gudang", "menyimpan persediaan", "memasok", "menyimpan data"),
         correctAnswer = "gudang",
         audioToSpeak = "这批货物昨晚已经全部运进仓库。"
@@ -318,7 +318,7 @@ val bab245Stage1Part2Exercises = listOf(
         targetHanzi = "云盘 可以 方便 地 存储 照片 和 文档",
         targetPinyin = "Yúnpán kěyǐ fāngbiàn de cúnchǔ zhàopiàn hé wéndàng",
         targetTranslation = "Penyimpanan awan memudahkan menyimpan foto dan dokumen.",
-        sentenceWithBlank = "Penyimpanan awan memudahkan menyimpan foto dan dokumen. (arti 储存 = ________)",
+        sentenceWithBlank = "Arti dari 「储存」 adalah ________.",
         options = listOf("gudang", "menyimpan persediaan", "memasok", "menyimpan data"),
         correctAnswer = "menyimpan persediaan",
         audioToSpeak = "云盘可以方便地存储照片和文档。"

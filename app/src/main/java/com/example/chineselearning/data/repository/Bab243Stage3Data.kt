@@ -148,7 +148,7 @@ val bab243Stage3Part1Exercises = listOf(
         targetHanzi = "服务员 端 来 两碗 热腾腾 的 牛肉面",
         targetPinyin = "Fúwùyuán duān lái liǎngwǎn rèténgténg de niúròumiàn",
         targetTranslation = "Pelayan membawakan dua mangkuk mi daging sapi yang masih panas.",
-        sentenceWithBlank = "Pelayan membawakan dua mangkuk mi daging sapi yang masih panas. (arti 端 = ________)",
+        sentenceWithBlank = "Pelayan ________kan dua mangkuk mi daging sapi yang masih panas.",
         options = listOf("membawa (dengan tangan)", "pegawai", "memimpin", "bersemangat maju"),
         correctAnswer = "membawa (dengan tangan)",
         audioToSpeak = "服务员端来两碗热腾腾的牛肉面。"
@@ -318,7 +318,7 @@ val bab243Stage3Part2Exercises = listOf(
         targetHanzi = "妈妈 给 餐桌 铺 上 了 新 桌布",
         targetPinyin = "Māma gěi cānzhuō pū shàng le xīn zhuōbù",
         targetTranslation = "Ibu membentangkan taplak meja baru di atas meja makan.",
-        sentenceWithBlank = "Ibu membentangkan taplak meja baru di atas meja makan. (arti 穿过 = ________)",
+        sentenceWithBlank = "Arti dari 「穿过」 adalah ________.",
         options = listOf("melewati", "memimpin", "pegawai", "bersemangat maju"),
         correctAnswer = "melewati",
         audioToSpeak = "妈妈给餐桌铺上了新桌布。"

@@ -148,7 +148,7 @@ val bab37Stage1Part1Exercises = listOf(
         targetHanzi = "太阳 从 东 边 升起",
         targetPinyin = "Tàiyáng cóng dōng biān shēngqǐ",
         targetTranslation = "Matahari terbit dari arah timur.",
-        sentenceWithBlank = "Matahari terbit dari arah timur. (arti 东 = ________)",
+        sentenceWithBlank = "Matahari terbit dari arah ________.",
         options = listOf("arah timur", "barat", "arah barat", "timur"),
         correctAnswer = "timur",
         audioToSpeak = "太阳从东边升起。"
@@ -318,7 +318,7 @@ val bab37Stage1Part2Exercises = listOf(
         targetHanzi = "清晨东方 天空 慢慢 出现了 美丽的 朝霞",
         targetPinyin = "Qīngchéndōngfāng tiānkōng mànmàn chūxiànle měilìde zhāoxiá",
         targetTranslation = "Pagi hari langit arah timur perlahan memunculkan cahaya fajar yang indah.",
-        sentenceWithBlank = "Pagi hari langit arah timur perlahan memunculkan cahaya fajar yang indah. (arti 东方 = ________)",
+        sentenceWithBlank = "Pagi hari langit ________ perlahan memunculkan cahaya fajar yang indah.",
         options = listOf("barat", "timur", "arah timur", "arah barat"),
         correctAnswer = "arah timur",
         audioToSpeak = "清晨东方天空慢慢出现了美丽的朝霞。"

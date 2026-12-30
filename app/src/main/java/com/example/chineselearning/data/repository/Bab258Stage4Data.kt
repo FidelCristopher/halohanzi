@@ -148,7 +148,7 @@ val bab258Stage4Part1Exercises = listOf(
         targetHanzi = "这部 科幻 大片 的 视觉 效果 非常 震撼",
         targetPinyin = "Zhèbù kēhuàn dàpiàn de shìjué xiàoguǒ fēicháng zhènhàn",
         targetTranslation = "Efek visual film fiksi ilmiah ini sangat memukau.",
-        sentenceWithBlank = "Efek visual film fiksi ilmiah ini sangat memukau. (arti 视觉 = ________)",
+        sentenceWithBlank = "Arti dari 「视觉」 adalah ________.",
         options = listOf("indra penglihatan", "komik", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "indra penglihatan",
         audioToSpeak = "这部科幻大片的视觉效果非常震撼。"
@@ -318,7 +318,7 @@ val bab258Stage4Part2Exercises = listOf(
         targetHanzi = "现在 大家 习惯 打字 平时 很少 提笔 书写",
         targetPinyin = "Xiànzài dàjiā xíguàn dǎzì píngshí hěnshǎo tíbǐ shūxiě",
         targetTranslation = "Sekarang orang terbiasa mengetik sehingga jarang menulis tangan.",
-        sentenceWithBlank = "Sekarang orang terbiasa mengetik sehingga jarang menulis tangan. (arti 听觉 = ________)",
+        sentenceWithBlank = "Arti dari 「听觉」 adalah ________.",
         options = listOf("kaligrafi dan lukisan", "seni lukis", "indra pendengaran", "komik"),
         correctAnswer = "indra pendengaran",
         audioToSpeak = "现在大家习惯打字平时很少提笔书写。"

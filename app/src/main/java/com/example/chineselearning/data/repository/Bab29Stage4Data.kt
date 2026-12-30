@@ -148,7 +148,7 @@ val bab29Stage4Part1Exercises = listOf(
         targetHanzi = "这 首歌 让 人 放松",
         targetPinyin = "Zhè shǒugē ràng rén fàngsōng",
         targetTranslation = "Lagu ini membuat orang rileks.",
-        sentenceWithBlank = "Lagu ini membuat orang rileks. (arti 让 = ________)",
+        sentenceWithBlank = "Lagu ini ________ orang rileks.",
         options = listOf("membuat", "maka", "karena", "mengapa"),
         correctAnswer = "membuat",
         audioToSpeak = "这首歌让人放松。"
@@ -318,7 +318,7 @@ val bab29Stage4Part2Exercises = listOf(
         targetHanzi = "妈妈 让我 放学后 顺路 买点 水果",
         targetPinyin = "Māma ràngwǒ fàngxuéhòu shùnlù mǎidiǎn shuǐguǒ",
         targetTranslation = "Ibu meminta saya sekalian beli buah sepulang sekolah.",
-        sentenceWithBlank = "Ibu meminta saya sekalian beli buah sepulang sekolah. (arti 让 = ________)",
+        sentenceWithBlank = "Arti dari 「让」 adalah ________.",
         options = listOf("karena", "membuat", "mengapa", "maka"),
         correctAnswer = "membuat",
         audioToSpeak = "妈妈让我放学后顺路买点水果。"

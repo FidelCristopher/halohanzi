@@ -148,7 +148,7 @@ val bab234Stage2Part1Exercises = listOf(
         targetHanzi = "爷爷 每天 晚上 都 看 新闻 频道",
         targetPinyin = "Yéye měitiān wǎnshang dōu kàn xīnwén píndào",
         targetTranslation = "Kakek setiap malam menonton saluran berita.",
-        sentenceWithBlank = "Kakek setiap malam menonton saluran berita. (arti 频道 = ________)",
+        sentenceWithBlank = "Kakek setiap malam menonton ________ berita.",
         options = listOf("saluran", "komunikasi", "menyampaikan", "mengirimkan"),
         correctAnswer = "saluran",
         audioToSpeak = "爷爷每天晚上都看新闻频道。"
@@ -318,7 +318,7 @@ val bab234Stage2Part2Exercises = listOf(
         targetHanzi = "有 问题 可以 拨打 客服 热线",
         targetPinyin = "Yǒu wèntí kěyǐ bōdǎ kèfú rèxiàn",
         targetTranslation = "Jika ada masalah, Anda dapat menghubungi saluran layanan pelanggan.",
-        sentenceWithBlank = "Jika ada masalah, Anda dapat menghubungi saluran layanan pelanggan. (arti 频率 = ________)",
+        sentenceWithBlank = "Arti dari 「频率」 adalah ________.",
         options = listOf("menyampaikan", "frekuensi", "mengirimkan", "komunikasi"),
         correctAnswer = "frekuensi",
         audioToSpeak = "有问题可以拨打客服热线。"

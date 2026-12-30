@@ -148,7 +148,7 @@ val bab1Stage4Part1Exercises = listOf(
         targetHanzi = "他 是 我 哥哥",
         targetPinyin = "Tā shì wǒ gēge",
         targetTranslation = "Dia adalah kakak laki-laki saya.",
-        sentenceWithBlank = "Dia adalah kakak laki-laki saya. (arti 他 = ________)",
+        sentenceWithBlank = "________ adalah kakak laki-laki saya.",
         options = listOf("pelajar", "halo", "Indonesia", "dia (laki-laki)"),
         correctAnswer = "dia (laki-laki)",
         audioToSpeak = "他是我哥哥。"
@@ -318,7 +318,7 @@ val bab1Stage4Part2Exercises = listOf(
         targetHanzi = "他是 你 的 汉语 老师 吗",
         targetPinyin = "Tāshì nǐ de Hànyǔ lǎoshī ma",
         targetTranslation = "Apakah dia guru bahasa Mandarinmu?",
-        sentenceWithBlank = "Apakah dia guru bahasa Mandarinmu? (arti 他 = ________)",
+        sentenceWithBlank = "Apakah ________ guru bahasa Mandarinmu?",
         options = listOf("halo", "dia (laki-laki)", "Indonesia", "pelajar"),
         correctAnswer = "dia (laki-laki)",
         audioToSpeak = "他是你的汉语老师吗。"

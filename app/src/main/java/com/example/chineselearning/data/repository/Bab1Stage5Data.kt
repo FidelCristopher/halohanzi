@@ -148,7 +148,7 @@ val bab1Stage5Part1Exercises = listOf(
         targetHanzi = "她 是 我 姐姐",
         targetPinyin = "Tā shì wǒ jiějie",
         targetTranslation = "Dia adalah kakak perempuan saya.",
-        sentenceWithBlank = "Dia adalah kakak perempuan saya. (arti 她 = ________)",
+        sentenceWithBlank = "________ adalah kakak perempuan saya.",
         options = listOf("pelajar", "Indonesia", "halo", "dia (perempuan)"),
         correctAnswer = "dia (perempuan)",
         audioToSpeak = "她是我姐姐。"
@@ -318,7 +318,7 @@ val bab1Stage5Part2Exercises = listOf(
         targetHanzi = "她不 是 学生 她 是 老师",
         targetPinyin = "Tābú shì xuéshēng tā shì lǎoshī",
         targetTranslation = "Dia bukan siswa, dia adalah guru.",
-        sentenceWithBlank = "Dia bukan siswa, dia adalah guru. (arti 她 = ________)",
+        sentenceWithBlank = "________ bukan siswa, dia adalah guru.",
         options = listOf("pelajar", "halo", "dia (perempuan)", "Indonesia"),
         correctAnswer = "dia (perempuan)",
         audioToSpeak = "她不是学生她是老师。"

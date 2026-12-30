@@ -148,7 +148,7 @@ val bab273Stage6Part1Exercises = listOf(
         targetHanzi = "客厅 茶几 上 摆 着 一盆 新鲜的 向日葵",
         targetPinyin = "Kètīng chájī shàng bǎi zhe yìpén xīnxiānde xiàngrìkuí",
         targetTranslation = "Di atas meja tamu diletakkan sepot bunga matahari segar.",
-        sentenceWithBlank = "Di atas meja tamu diletakkan sepot bunga matahari segar. (arti 摆 = ________)",
+        sentenceWithBlank = "Arti dari 「摆」 adalah ________.",
         options = listOf("lancar jaya tanpa hambatan", "menata", "serba bisa", "idiom"),
         correctAnswer = "menata",
         audioToSpeak = "客厅茶几上摆着一盆新鲜的向日葵。"
@@ -318,7 +318,7 @@ val bab273Stage6Part2Exercises = listOf(
         targetHanzi = "节约 用水 可以 有效 缓解 水资源 短缺 问题",
         targetPinyin = "Jiéyuē yòngshuǐ kěyǐ yǒuxiào huǎnjiě shuǐzīyuán duǎnquē wèntí",
         targetTranslation = "Menghemat air efektif membantu mengatasi kekurangan sumber air.",
-        sentenceWithBlank = "Menghemat air efektif membantu mengatasi kekurangan sumber air. (arti 冲 = ________)",
+        sentenceWithBlank = "Arti dari 「冲」 adalah ________.",
         options = listOf("menyeduh", "serba bisa", "lancar jaya tanpa hambatan", "idiom"),
         correctAnswer = "menyeduh",
         audioToSpeak = "节约用水可以有效缓解水资源短缺问题。"

@@ -148,7 +148,7 @@ val bab237Stage6Part1Exercises = listOf(
         targetHanzi = "大学 四年 是 我 最 美好 的 青春",
         targetPinyin = "Dàxué sìnián shì wǒ zuì měihǎo de qīngchūn",
         targetTranslation = "Empat tahun kuliah adalah masa muda terindah saya.",
-        sentenceWithBlank = "Empat tahun kuliah adalah masa muda terindah saya. (arti 青春 = ________)",
+        sentenceWithBlank = "Empat tahun kuliah adalah ________ terindah saya.",
         options = listOf("mengelola", "masa muda", "grup perusahaan", "menggabungkan"),
         correctAnswer = "masa muda",
         audioToSpeak = "大学四年是我最美好的青春。"
@@ -318,7 +318,7 @@ val bab237Stage6Part2Exercises = listOf(
         targetHanzi = "运动员 拉开 弓 把 箭 射向 靶心",
         targetPinyin = "Yùndòngyuán lākāi gōng bǎ jiàn shèxiàng bǎxīn",
         targetTranslation = "Atlet menarik busur dan melesatkan anak panah ke titik tengah sasaran.",
-        sentenceWithBlank = "Atlet menarik busur dan melesatkan anak panah ke titik tengah sasaran. (arti 公元 = ________)",
+        sentenceWithBlank = "Arti dari 「公元」 adalah ________.",
         options = listOf("grup perusahaan", "menggabungkan", "tarikh Masehi", "mengelola"),
         correctAnswer = "tarikh Masehi",
         audioToSpeak = "运动员拉开弓把箭射向靶心。"

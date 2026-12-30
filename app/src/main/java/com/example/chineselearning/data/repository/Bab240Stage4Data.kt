@@ -148,7 +148,7 @@ val bab240Stage4Part1Exercises = listOf(
         targetHanzi = "他 勇敢地 与 病魔 斗争 终于 康复 了",
         targetPinyin = "Tā yǒnggǎnde yǔ bìngmó dòuzhēng zhōngyú kāngfù le",
         targetTranslation = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh.",
-        sentenceWithBlank = "Dia berjuang dengan berani melawan penyakit hingga akhirnya sembuh. (arti 斗争 = ________)",
+        sentenceWithBlank = "Dia ________ dengan berani melawan penyakit hingga akhirnya sembuh.",
         options = listOf("laris manis", "mempromosikan", "produk olahan", "berjuang"),
         correctAnswer = "berjuang",
         audioToSpeak = "他勇敢地与病魔斗争终于康复了。"
@@ -318,7 +318,7 @@ val bab240Stage4Part2Exercises = listOf(
         targetHanzi = "其实 我们 的 观点 并不 完全 对立",
         targetPinyin = "Qíshí wǒmen de guāndiǎn bìngbù wánquán duìlì",
         targetTranslation = "Sebenarnya pandangan kita tidak sepenuhnya bertentangan.",
-        sentenceWithBlank = "Sebenarnya pandangan kita tidak sepenuhnya bertentangan. (arti 对抗 = ________)",
+        sentenceWithBlank = "Arti dari 「对抗」 adalah ________.",
         options = listOf("menghadapi", "mempromosikan", "laris manis", "produk olahan"),
         correctAnswer = "menghadapi",
         audioToSpeak = "其实我们的观点并不完全对立。"

@@ -148,7 +148,7 @@ val bab267Stage2Part1Exercises = listOf(
         targetHanzi = "除非 提前 预约 否则 周末 很难 排到 位子",
         targetPinyin = "Chúfēi tíqián yùyuē fǒuzé zhōumò hěnnán páidào wèizi",
         targetTranslation = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja.",
-        sentenceWithBlank = "Kecuali pesan tempat lebih awal, akhir pekan sulit dapat meja. (arti 除非 = ________)",
+        sentenceWithBlank = "Arti dari 「除非」 adalah ________.",
         options = listOf("meskipun", "kalaupun", "kecuali jika", "walaupun"),
         correctAnswer = "kecuali jika",
         audioToSpeak = "除非提前预约否则周末很难排到位子。"
@@ -318,7 +318,7 @@ val bab267Stage2Part2Exercises = listOf(
         targetHanzi = "除 星期一 闭馆 外 博物馆 每天 都 开放",
         targetPinyin = "Chú xīngqīyī bìguǎn wài bówùguǎn měitiān dōu kāifàng",
         targetTranslation = "Selain hari Senin tutup, museum buka setiap hari.",
-        sentenceWithBlank = "Selain hari Senin tutup, museum buka setiap hari. (arti 除 = ________)",
+        sentenceWithBlank = "Arti dari 「除」 adalah ________.",
         options = listOf("meskipun", "kalaupun", "kecuali", "walaupun"),
         correctAnswer = "kecuali",
         audioToSpeak = "除星期一闭馆外博物馆每天都开放。"

@@ -148,7 +148,7 @@ val bab22Stage1Part1Exercises = listOf(
         targetHanzi = "我 坐 公交车 去 学校",
         targetPinyin = "Wǒ zuò gōngjiāochē qù xuéxiào",
         targetTranslation = "Saya naik bus kota pergi ke sekolah.",
-        sentenceWithBlank = "Saya naik bus kota pergi ke sekolah. (arti 公交车 = ________)",
+        sentenceWithBlank = "Saya naik ________ pergi ke sekolah.",
         options = listOf("stasiun", "halte", "bus kota", "kereta bawah tanah"),
         correctAnswer = "bus kota",
         audioToSpeak = "我坐公交车去学校。"
@@ -318,7 +318,7 @@ val bab22Stage1Part2Exercises = listOf(
         targetHanzi = "这路 公交车 每天 早上 六点 首班车",
         targetPinyin = "Zhèlù gōngjiāochē měitiān zǎoshang liùdiǎn shǒubānchē",
         targetTranslation = "Bus jalur ini berangkat pertama setiap pukul enam pagi.",
-        sentenceWithBlank = "Bus jalur ini berangkat pertama setiap pukul enam pagi. (arti 公交车 = ________)",
+        sentenceWithBlank = "Arti dari 「公交车」 adalah ________.",
         options = listOf("stasiun", "kereta bawah tanah", "bus kota", "halte"),
         correctAnswer = "bus kota",
         audioToSpeak = "这路公交车每天早上六点首班车。"

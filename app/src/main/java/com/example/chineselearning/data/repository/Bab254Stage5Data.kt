@@ -148,7 +148,7 @@ val bab254Stage5Part1Exercises = listOf(
         targetHanzi = "现在 手机 刷脸 识别 支付 非常 快捷",
         targetPinyin = "Xiànzài shǒujī shuāliǎn shíbié zhīfù fēicháng kuàijié",
         targetTranslation = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat.",
-        sentenceWithBlank = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat. (arti 识 = ________)",
+        sentenceWithBlank = "Arti dari 「识」 adalah ________.",
         options = listOf("mengenal", "salah paham", "sukses sempurna", "krisis"),
         correctAnswer = "mengenal",
         audioToSpeak = "现在手机刷脸识别支付非常快捷。"
@@ -318,7 +318,7 @@ val bab254Stage5Part2Exercises = listOf(
         targetHanzi = "弟弟才 五岁 就 已经 识 很多 汉字 了",
         targetPinyin = "Dìdicái wǔsuì jiù yǐjīng shí hěnduō Hànzì le",
         targetTranslation = "Adik baru lima tahun sudah mengenal banyak aksara Hanzi.",
-        sentenceWithBlank = "Adik baru lima tahun sudah mengenal banyak aksara Hanzi. (arti 识别 = ________)",
+        sentenceWithBlank = "Arti dari 「识别」 adalah ________.",
         options = listOf("krisis", "sukses sempurna", "salah paham", "mengenali"),
         correctAnswer = "mengenali",
         audioToSpeak = "弟弟才五岁就已经识很多汉字了。"

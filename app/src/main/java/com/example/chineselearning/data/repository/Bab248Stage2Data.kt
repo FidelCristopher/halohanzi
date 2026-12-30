@@ -148,7 +148,7 @@ val bab248Stage2Part1Exercises = listOf(
         targetHanzi = "各地 官员 来到 这里 交流 城市 建设 经验",
         targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
         targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
-        sentenceWithBlank = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota. (arti 官 = ________)",
+        sentenceWithBlank = "________ dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
         options = listOf("pejabat", "kebijakan", "mekanisme", "resmi (pemerintah"),
         correctAnswer = "pejabat",
         audioToSpeak = "各地官员来到这里交流城市建设经验。"
@@ -318,7 +318,7 @@ val bab248Stage2Part2Exercises = listOf(
         targetHanzi = "他担任 了这次 公益 活动 的 形象 推广 官",
         targetPinyin = "Tādānrèn lezhècì gōngyì huódòng de xíngxiàng tuīguǎng guān",
         targetTranslation = "Dia menjabat sebagai duta promosi acara sosial kali ini.",
-        sentenceWithBlank = "Dia menjabat sebagai duta promosi acara sosial kali ini. (arti 官员 = ________)",
+        sentenceWithBlank = "Arti dari 「官员」 adalah ________.",
         options = listOf("pejabat pemerintah", "resmi (pemerintah", "kebijakan", "mekanisme"),
         correctAnswer = "pejabat pemerintah",
         audioToSpeak = "他担任了这次公益活动的形象推广官。"

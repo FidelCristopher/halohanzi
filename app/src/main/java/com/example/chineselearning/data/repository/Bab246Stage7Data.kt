@@ -148,7 +148,7 @@ val bab246Stage7Part1Exercises = listOf(
         targetHanzi = "婆婆 逢人 就 夸 自己 的 媳妇 勤快",
         targetPinyin = "Pópo féngrén jiù kuā zìjǐ de xífu qínkuài",
         targetTranslation = "Ibu mertua selalu memuji menantu perempuannya yang rajin.",
-        sentenceWithBlank = "Ibu mertua selalu memuji menantu perempuannya yang rajin. (arti 媳妇 = ________)",
+        sentenceWithBlank = "Ibu mertua selalu memuji ________nya yang rajin.",
         options = listOf("peraturan perundang-undangan", "standar", "menantu perempuan", "resmi menurut hukum"),
         correctAnswer = "menantu perempuan",
         audioToSpeak = "婆婆逢人就夸自己的媳妇勤快。"
@@ -318,7 +318,7 @@ val bab246Stage7Part2Exercises = listOf(
         targetHanzi = "小姨 每次 来看 我都 会 带 好吃的 点心",
         targetPinyin = "Xiǎoyí měicì láikàn wǒdōu huì dài hǎochīde diǎnxin",
         targetTranslation = "Tante setiap kali menjenguk saya selalu membawa camilan enak.",
-        sentenceWithBlank = "Tante setiap kali menjenguk saya selalu membawa camilan enak. (arti 媳妇 = ________)",
+        sentenceWithBlank = "Arti dari 「媳妇」 adalah ________.",
         options = listOf("menantu perempuan", "standar", "resmi menurut hukum", "peraturan perundang-undangan"),
         correctAnswer = "menantu perempuan",
         audioToSpeak = "小姨每次来看我都会带好吃的点心。"

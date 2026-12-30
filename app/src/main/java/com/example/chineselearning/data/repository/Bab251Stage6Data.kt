@@ -148,7 +148,7 @@ val bab251Stage6Part1Exercises = listOf(
         targetHanzi = "他 凭借 优异 的 成绩 获得了 奖学金",
         targetPinyin = "Tā píngjiè yōuyì de chéngjì huòdéle jiǎngxuéjīn",
         targetTranslation = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang.",
-        sentenceWithBlank = "Dia meraih beasiswa berkat prestasi yang sangat cemerlang. (arti 优异 = ________)",
+        sentenceWithBlank = "Arti dari 「优异」 adalah ________.",
         options = listOf("demokrasi", "warga negara", "setara", "sangat unggul"),
         correctAnswer = "sangat unggul",
         audioToSpeak = "他凭借优异的成绩获得了奖学金。"
@@ -318,7 +318,7 @@ val bab251Stage6Part2Exercises = listOf(
         targetHanzi = "梅雨 季节 空气 湿度 很大 衣服 难干",
         targetPinyin = "Méiyǔ jìjié kōngqì shīdù hěndà yīfu nángān",
         targetTranslation = "Musim hujan kelembapan udara tinggi sehingga baju sulit kering.",
-        sentenceWithBlank = "Musim hujan kelembapan udara tinggi sehingga baju sulit kering. (arti 中等 = ________)",
+        sentenceWithBlank = "Arti dari 「中等」 adalah ________.",
         options = listOf("demokrasi", "warga negara", "menengah", "setara"),
         correctAnswer = "menengah",
         audioToSpeak = "梅雨季节空气湿度很大衣服难干。"

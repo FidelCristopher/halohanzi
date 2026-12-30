@@ -148,7 +148,7 @@ val bab11Stage5Part1Exercises = listOf(
         targetHanzi = "这 本 书 很 好看",
         targetPinyin = "Zhè běn shū hěn hǎokàn",
         targetTranslation = "Buku ini sangat menarik.",
-        sentenceWithBlank = "Buku ini sangat menarik. (arti 书 = ________)",
+        sentenceWithBlank = "________ ini sangat menarik.",
         options = listOf("sekolah", "sekolah menengah", "sekolah dasar (SD)", "buku"),
         correctAnswer = "buku",
         audioToSpeak = "这本书很好看。"
@@ -318,7 +318,7 @@ val bab11Stage5Part2Exercises = listOf(
         targetHanzi = "我在 书店 买了 两本 中文 书",
         targetPinyin = "Wǒzài shūdiàn mǎile liǎngběn Zhōngwén shū",
         targetTranslation = "Saya membeli dua buku Mandarin di toko buku.",
-        sentenceWithBlank = "Saya membeli dua buku Mandarin di toko buku. (arti 本 = ________)",
+        sentenceWithBlank = "Arti dari 「本」 adalah ________.",
         options = listOf("sekolah dasar (SD)", "sekolah", "jilid", "sekolah menengah"),
         correctAnswer = "jilid",
         audioToSpeak = "我在书店买了两本中文书。"

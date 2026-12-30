@@ -148,7 +148,7 @@ val bab27Stage3Part1Exercises = listOf(
         targetHanzi = "我 喜欢 上网 查 资料",
         targetPinyin = "Wǒ xǐhuan shàngwǎng chá zīliào",
         targetTranslation = "Saya suka mencari materi di internet.",
-        sentenceWithBlank = "Saya suka mencari materi di internet. (arti 上网 = ________)",
+        sentenceWithBlank = "Arti dari 「上网」 adalah ________.",
         options = listOf("melukis", "hobi", "bunga", "berselancar internet"),
         correctAnswer = "berselancar internet",
         audioToSpeak = "我喜欢上网查资料。"
@@ -318,7 +318,7 @@ val bab27Stage3Part2Exercises = listOf(
         targetHanzi = "晚上上网 时间 别太长 注意 保护 视力",
         targetPinyin = "Wǎnshangshàngwǎng shíjiān biétàicháng zhùyì bǎohù shìlì",
         targetTranslation = "Malam hari jangan terlalu lama internetan, jaga kesehatan mata.",
-        sentenceWithBlank = "Malam hari jangan terlalu lama internetan, jaga kesehatan mata. (arti 上网 = ________)",
+        sentenceWithBlank = "Arti dari 「上网」 adalah ________.",
         options = listOf("bunga", "hobi", "melukis", "berselancar internet"),
         correctAnswer = "berselancar internet",
         audioToSpeak = "晚上上网时间别太长注意保护视力。"

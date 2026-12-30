@@ -148,7 +148,7 @@ val bab30Stage3Part1Exercises = listOf(
         targetHanzi = "我 去过 上海 两 次",
         targetPinyin = "Wǒ qùguò Shànghǎi liǎng cì",
         targetTranslation = "Saya pernah ke Shanghai dua kali.",
-        sentenceWithBlank = "Saya pernah ke Shanghai dua kali. (arti 次 = ________)",
+        sentenceWithBlank = "Saya pernah ke Shanghai dua ________.",
         options = listOf("kali (frekuensi)", "mal", "pekan", "sepuluh ribu"),
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "我去过上海两次。"
@@ -318,7 +318,7 @@ val bab30Stage3Part2Exercises = listOf(
         targetHanzi = "这是我 第一次 自己 做 印尼 炒饭",
         targetPinyin = "Zhèshìwǒ dìyīcì zìjǐ zuò Yìnní chǎofàn",
         targetTranslation = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri.",
-        sentenceWithBlank = "Ini pertama kalinya saya memasak nasi goreng Indonesia sendiri. (arti 次 = ________)",
+        sentenceWithBlank = "Ini pertama ________nya saya memasak nasi goreng Indonesia sendiri.",
         options = listOf("pekan", "mal", "kali (frekuensi)", "sepuluh ribu"),
         correctAnswer = "kali (frekuensi)",
         audioToSpeak = "这是我第一次自己做印尼炒饭。"

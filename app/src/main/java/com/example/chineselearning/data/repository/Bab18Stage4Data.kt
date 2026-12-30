@@ -148,7 +148,7 @@ val bab18Stage4Part1Exercises = listOf(
         targetHanzi = "这 条 街 很 热闹",
         targetPinyin = "Zhè tiáo jiē hěn rènao",
         targetTranslation = "Jalan ini sangat ramai.",
-        sentenceWithBlank = "Jalan ini sangat ramai. (arti 条 = ________)",
+        sentenceWithBlank = "Arti dari 「条」 adalah ________.",
         options = listOf("warna merah", "warna", "warna putih", "helai"),
         correctAnswer = "helai",
         audioToSpeak = "这条街很热闹。"
@@ -318,7 +318,7 @@ val bab18Stage4Part2Exercises = listOf(
         targetHanzi = "妈妈 给我 织了 一条 暖和 围巾",
         targetPinyin = "Māma gěiwǒ zhīle yìtiáo nuǎnhuo wéijīn",
         targetTranslation = "Ibu merajutkan saya sehelai syal yang hangat.",
-        sentenceWithBlank = "Ibu merajutkan saya sehelai syal yang hangat. (arti 条 = ________)",
+        sentenceWithBlank = "Ibu merajutkan saya se________ syal yang hangat.",
         options = listOf("warna putih", "warna", "helai", "warna merah"),
         correctAnswer = "helai",
         audioToSpeak = "妈妈给我织了一条暖和围巾。"

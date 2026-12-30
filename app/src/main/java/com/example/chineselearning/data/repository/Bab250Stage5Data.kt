@@ -148,7 +148,7 @@ val bab250Stage5Part1Exercises = listOf(
         targetHanzi = "只要 保持 信心 我们 一定 能 战胜 困难",
         targetPinyin = "Zhǐyào bǎochí xìnxīn wǒmen yídìng néng zhànshèng kùnnan",
         targetTranslation = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan.",
-        sentenceWithBlank = "Asal menjaga keyakinan, kita pasti bisa mengatasi kesulitan. (arti 战胜 = ________)",
+        sentenceWithBlank = "Arti dari 「战胜」 adalah ________.",
         options = listOf("perdamaian", "mengalahkan", "lembut", "harmonis"),
         correctAnswer = "mengalahkan",
         audioToSpeak = "只要保持信心我们一定能战胜困难。"
@@ -318,7 +318,7 @@ val bab250Stage5Part2Exercises = listOf(
         targetHanzi = "医护 人员 始终 战斗 在 救死扶伤 的 一线",
         targetPinyin = "Yīhù rényuán shǐzhōng zhàndòu zài jiùsǐfúshāng de yíxiàn",
         targetTranslation = "Tenaga medis selalu berjuang di garis depan menyelamatkan nyawa.",
-        sentenceWithBlank = "Tenaga medis selalu berjuang di garis depan menyelamatkan nyawa. (arti 战斗 = ________)",
+        sentenceWithBlank = "Arti dari 「战斗」 adalah ________.",
         options = listOf("lembut", "bertempur", "harmonis", "perdamaian"),
         correctAnswer = "bertempur",
         audioToSpeak = "医护人员始终战斗在救死扶伤的一线。"

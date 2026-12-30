@@ -148,7 +148,7 @@ val bab7Stage4Part1Exercises = listOf(
         targetHanzi = "爸爸 很 会 做饭",
         targetPinyin = "Bàba hěn huì zuòfàn",
         targetTranslation = "Ayah sangat pandai memasak.",
-        sentenceWithBlank = "Ayah sangat pandai memasak. (arti 做饭 = ________)",
+        sentenceWithBlank = "Ayah sangat pandai ________.",
         options = listOf("memasak", "minum", "makan", "air"),
         correctAnswer = "memasak",
         audioToSpeak = "爸爸很会做饭。"
@@ -318,7 +318,7 @@ val bab7Stage4Part2Exercises = listOf(
         targetHanzi = "过年时 全家 一起包 饺子 很 热闹",
         targetPinyin = "Guòniánshí quánjiā yìqǐbāo jiǎozi hěn rènao",
         targetTranslation = "Saat Imlek seluruh keluarga membuat pangsit bersama sangat meriah.",
-        sentenceWithBlank = "Saat Imlek seluruh keluarga membuat pangsit bersama sangat meriah. (arti 包子 = ________)",
+        sentenceWithBlank = "Arti dari 「包子」 adalah ________.",
         options = listOf("minum", "makan", "air", "bakpao"),
         correctAnswer = "bakpao",
         audioToSpeak = "过年时全家一起包饺子很热闹。"

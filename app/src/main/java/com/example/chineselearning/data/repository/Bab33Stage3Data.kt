@@ -148,7 +148,7 @@ val bab33Stage3Part1Exercises = listOf(
         targetHanzi = "请问 可以 试 一下 吗",
         targetPinyin = "Qǐngwèn kěyǐ shì yíxià ma",
         targetTranslation = "Permisi, boleh saya coba sebentar?",
-        sentenceWithBlank = "Permisi, boleh saya coba sebentar? (arti 合适 = ________)",
+        sentenceWithBlank = "Arti dari 「合适」 adalah ________.",
         options = listOf("baju atasan", "kemeja", "cocok", "mantel panjang"),
         correctAnswer = "cocok",
         audioToSpeak = "请问可以试一下吗。"
@@ -318,7 +318,7 @@ val bab33Stage3Part2Exercises = listOf(
         targetHanzi = "这件衣服 大小 刚刚 合适 我就 买它了",
         targetPinyin = "Zhèjiànyīfu dàxiǎo gānggāng héshì wǒjiù mǎitāle",
         targetTranslation = "Ukuran baju ini pas sekali, saya langsung beli ini.",
-        sentenceWithBlank = "Ukuran baju ini pas sekali, saya langsung beli ini. (arti 试 = ________)",
+        sentenceWithBlank = "Arti dari 「试」 adalah ________.",
         options = listOf("mencoba", "baju atasan", "mantel panjang", "kemeja"),
         correctAnswer = "mencoba",
         audioToSpeak = "这件衣服大小刚刚合适我就买它了。"

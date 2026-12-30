@@ -148,7 +148,7 @@ val bab263Stage6Part1Exercises = listOf(
         targetHanzi = "请 保持 公共 楼道 畅通 不要 堆放 杂物",
         targetPinyin = "Qǐng bǎochí gōnggòng lóudào chàngtōng búyào duīfàng záwù",
         targetTranslation = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang.",
-        sentenceWithBlank = "Mohon jaga lorong gedung tetap lancar, jangan menumpuk barang. (arti 楼道 = ________)",
+        sentenceWithBlank = "Arti dari 「楼道」 adalah ________.",
         options = listOf("istana", "lorong tangga gedung", "warisan budaya", "klasik"),
         correctAnswer = "lorong tangga gedung",
         audioToSpeak = "请保持公共楼道畅通不要堆放杂物。"
@@ -318,7 +318,7 @@ val bab263Stage6Part2Exercises = listOf(
         targetHanzi = "周末 我们 去 北海 公园 租条 小船 划船",
         targetPinyin = "Zhōumò wǒmen qù Běihǎi gōngyuán zūtiáo xiǎochuán huáchuán",
         targetTranslation = "Akhir pekan kami menyewa perahu kecil untuk mendayung di Taman Beihai.",
-        sentenceWithBlank = "Akhir pekan kami menyewa perahu kecil untuk mendayung di Taman Beihai. (arti 财物 = ________)",
+        sentenceWithBlank = "Arti dari 「财物」 adalah ________.",
         options = listOf("klasik", "barang berharga", "istana", "warisan budaya"),
         correctAnswer = "barang berharga",
         audioToSpeak = "周末我们去北海公园租条小船划船。"

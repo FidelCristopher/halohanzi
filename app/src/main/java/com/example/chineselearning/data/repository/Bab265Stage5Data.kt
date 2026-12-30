@@ -148,7 +148,7 @@ val bab265Stage5Part1Exercises = listOf(
         targetHanzi = "春天去 野外 露营 呼吸 新鲜 空气 真 惬意",
         targetPinyin = "Chūntiānqù yěwài lùyíng hūxī xīnxiān kōngqì zhēn qièyì",
         targetTranslation = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat.",
-        sentenceWithBlank = "Musim semi berkemah di alam terbuka menghirup udara segar sungguh nikmat. (arti 野外 = ________)",
+        sentenceWithBlank = "Musim semi berkemah di ________ menghirup udara segar sungguh nikmat.",
         options = listOf("mewarisi", "belajar dari pengalaman lain", "melestarikan & meneruskan", "alam terbuka"),
         correctAnswer = "alam terbuka",
         audioToSpeak = "春天去野外露营呼吸新鲜空气真惬意。"
@@ -318,7 +318,7 @@ val bab265Stage5Part2Exercises = listOf(
         targetHanzi = "山谷 里 这条 小河 水流 清澈 而 湍急",
         targetPinyin = "Shāngǔ lǐ zhètiáo xiǎohé shuǐliú qīngchè ér tuānjí",
         targetTranslation = "Sungai kecil di lembah ini aliran airnya jernih dan deras.",
-        sentenceWithBlank = "Sungai kecil di lembah ini aliran airnya jernih dan deras. (arti 野 = ________)",
+        sentenceWithBlank = "Arti dari 「野」 adalah ________.",
         options = listOf("liar", "mewarisi", "melestarikan & meneruskan", "belajar dari pengalaman lain"),
         correctAnswer = "liar",
         audioToSpeak = "山谷里这条小河水流清澈而湍急。"

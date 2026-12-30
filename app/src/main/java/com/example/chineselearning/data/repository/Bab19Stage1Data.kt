@@ -148,7 +148,7 @@ val bab19Stage1Part1Exercises = listOf(
         targetHanzi = "这 家 饭馆 很 干净",
         targetPinyin = "Zhè jiā fànguǎn hěn gānjìng",
         targetTranslation = "Rumah makan ini sangat bersih.",
-        sentenceWithBlank = "Rumah makan ini sangat bersih. (arti 饭馆 = ________)",
+        sentenceWithBlank = "________ ini sangat bersih.",
         options = listOf("ikan", "rumah makan", "daging", "memesan (makanan)"),
         correctAnswer = "rumah makan",
         audioToSpeak = "这家饭馆很干净。"
@@ -318,7 +318,7 @@ val bab19Stage1Part2Exercises = listOf(
         targetHanzi = "学校 门口 那家小 饭馆 味道 不错",
         targetPinyin = "Xuéxiào ménkǒu nàjiāxiǎo fànguǎn wèidào búcuò",
         targetTranslation = "Rumah makan kecil depan sekolah itu rasanya lumayan enak.",
-        sentenceWithBlank = "Rumah makan kecil depan sekolah itu rasanya lumayan enak. (arti 饭馆 = ________)",
+        sentenceWithBlank = "________ kecil depan sekolah itu rasanya lumayan enak.",
         options = listOf("rumah makan", "ikan", "memesan (makanan)", "daging"),
         correctAnswer = "rumah makan",
         audioToSpeak = "学校门口那家小饭馆味道不错。"

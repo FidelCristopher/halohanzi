@@ -148,7 +148,7 @@ val bab273Stage7Part1Exercises = listOf(
         targetHanzi = "社会 各界 都 应该 共同 保护 未成年人 成长",
         targetPinyin = "Shèhuì gèjiè dōu yīnggāi gòngtóng bǎohù wèichéngniánrén chéngzhǎng",
         targetTranslation = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak.",
-        sentenceWithBlank = "Seluruh lapisan masyarakat harus bersama melindungi tumbuh kembang anak. (arti 未成年人 = ________)",
+        sentenceWithBlank = "Arti dari 「未成年人」 adalah ________.",
         options = listOf("idiom", "lancar jaya tanpa hambatan", "anak di bawah umur", "serba bisa"),
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "社会各界都应该共同保护未成年人成长。"
@@ -318,7 +318,7 @@ val bab273Stage7Part2Exercises = listOf(
         targetHanzi = "绿色 出行 能 减少 汽车 排放 的 二氧化碳",
         targetPinyin = "Lǜsè chūxíng néng jiǎnshǎo qìchē páifàng de èryǎnghuàtàn",
         targetTranslation = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil.",
-        sentenceWithBlank = "Transportasi ramah lingkungan mengurangi emisi karbon dioksida mobil. (arti 未成年人 = ________)",
+        sentenceWithBlank = "Arti dari 「未成年人」 adalah ________.",
         options = listOf("idiom", "lancar jaya tanpa hambatan", "anak di bawah umur", "serba bisa"),
         correctAnswer = "anak di bawah umur",
         audioToSpeak = "绿色出行能减少汽车排放的二氧化碳。"

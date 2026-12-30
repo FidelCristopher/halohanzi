@@ -148,7 +148,7 @@ val bab26Stage2Part1Exercises = listOf(
         targetHanzi = "喝 杯 热茶 很 舒服",
         targetPinyin = "Hē bēi rèchá hěn shūfu",
         targetTranslation = "Minum secangkir teh hangat sangat nyaman.",
-        sentenceWithBlank = "Minum secangkir teh hangat sangat nyaman. (arti 舒服 = ________)",
+        sentenceWithBlank = "Minum secangkir teh hangat sangat ________.",
         options = listOf("obat", "sakit", "kepala", "nyaman"),
         correctAnswer = "nyaman",
         audioToSpeak = "喝杯热茶很舒服。"
@@ -318,7 +318,7 @@ val bab26Stage2Part2Exercises = listOf(
         targetHanzi = "吃了药睡 一觉 现在 感觉 舒服 多了",
         targetPinyin = "Chīleyàoshuì yíjiào xiànzài gǎnjué shūfu duōle",
         targetTranslation = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman.",
-        sentenceWithBlank = "Setelah minum obat dan tidur, sekarang terasa jauh lebih nyaman. (arti 舒服 = ________)",
+        sentenceWithBlank = "Setelah minum obat dan tidur, sekarang terasa jauh lebih ________.",
         options = listOf("sakit", "nyaman", "obat", "kepala"),
         correctAnswer = "nyaman",
         audioToSpeak = "吃了药睡一觉现在感觉舒服多了。"

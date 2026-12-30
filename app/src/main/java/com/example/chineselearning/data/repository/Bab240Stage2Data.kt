@@ -148,7 +148,7 @@ val bab240Stage2Part1Exercises = listOf(
         targetHanzi = "今天 股市 行情 不错 很多 板块 上涨",
         targetPinyin = "Jīntiān gǔshì hángqíng búcuò hěnduō bǎnkuài shàngzhǎng",
         targetTranslation = "Kondisi pasar saham hari ini bagus, banyak sektor naik.",
-        sentenceWithBlank = "Kondisi pasar saham hari ini bagus, banyak sektor naik. (arti 股市 = ________)",
+        sentenceWithBlank = "Kondisi ________ hari ini bagus, banyak sektor naik.",
         options = listOf("laris manis", "mempromosikan", "produk olahan", "pasar saham"),
         correctAnswer = "pasar saham",
         audioToSpeak = "今天股市行情不错很多板块上涨。"
@@ -318,7 +318,7 @@ val bab240Stage2Part2Exercises = listOf(
         targetHanzi = "这家 新开 的 书店 正在 招 兼职 店员",
         targetPinyin = "Zhèjiā xīnkāi de shūdiàn zhèngzài zhāo jiānzhí diànyuán",
         targetTranslation = "Toko buku yang baru buka ini sedang merekrut pegawai paruh waktu.",
-        sentenceWithBlank = "Toko buku yang baru buka ini sedang merekrut pegawai paruh waktu. (arti 撤销 = ________)",
+        sentenceWithBlank = "Arti dari 「撤销」 adalah ________.",
         options = listOf("membatalkan", "mempromosikan", "produk olahan", "laris manis"),
         correctAnswer = "membatalkan",
         audioToSpeak = "这家新开的书店正在招兼职店员。"

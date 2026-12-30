@@ -148,7 +148,7 @@ val bab25Stage4Part1Exercises = listOf(
         targetHanzi = "请把 球 传 给 我",
         targetPinyin = "Qǐngbǎ qiú chuán gěi wǒ",
         targetTranslation = "Tolong oper bolanya kepadaku.",
-        sentenceWithBlank = "Tolong oper bolanya kepadaku. (arti 球 = ________)",
+        sentenceWithBlank = "Tolong oper ________nya kepadaku.",
         options = listOf("berlari", "bola", "lari pagi", "olahraga"),
         correctAnswer = "bola",
         audioToSpeak = "请把球传给我。"
@@ -318,7 +318,7 @@ val bab25Stage4Part2Exercises = listOf(
         targetHanzi = "这个 球踢 得太 漂亮了 全场 鼓掌",
         targetPinyin = "Zhègè qiútī detài piàoliangle quánchǎng gǔzhǎng",
         targetTranslation = "Tendangan bola ini indah sekali, seluruh penonton bertepuk tangan.",
-        sentenceWithBlank = "Tendangan bola ini indah sekali, seluruh penonton bertepuk tangan. (arti 球 = ________)",
+        sentenceWithBlank = "Tendangan ________ ini indah sekali, seluruh penonton bertepuk tangan.",
         options = listOf("berlari", "bola", "lari pagi", "olahraga"),
         correctAnswer = "bola",
         audioToSpeak = "这个球踢得太漂亮了全场鼓掌。"

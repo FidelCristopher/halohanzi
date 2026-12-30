@@ -148,7 +148,7 @@ val bab256Stage6Part1Exercises = listOf(
         targetHanzi = "他 跟着 师父 学了 五年 传统 木雕 手艺",
         targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
         targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
-        sentenceWithBlank = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya. (arti 师父 = ________)",
+        sentenceWithBlank = "Arti dari 「师父」 adalah ________.",
         options = listOf("guru seni", "gelar akademik", "melanjutkan studi", "dosen pembimbing"),
         correctAnswer = "guru seni",
         audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
@@ -318,7 +318,7 @@ val bab256Stage6Part2Exercises = listOf(
         targetHanzi = "已经 深夜 了 大家 都 早点 休息 吧",
         targetPinyin = "Yǐjīng shēnyè le dàjiā dōu zǎodiǎn xiūxi ba",
         targetTranslation = "Sudah larut malam, ayo semua segera beristirahat.",
-        sentenceWithBlank = "Sudah larut malam, ayo semua segera beristirahat. (arti 造型 = ________)",
+        sentenceWithBlank = "Arti dari 「造型」 adalah ________.",
         options = listOf("dosen pembimbing", "melanjutkan studi", "desain bentuk", "gelar akademik"),
         correctAnswer = "desain bentuk",
         audioToSpeak = "已经深夜了大家都早点休息吧。"

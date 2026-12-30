@@ -148,7 +148,7 @@ val bab248Stage7Part1Exercises = listOf(
         targetHanzi = "摇篮 里 的 小 婴儿 睡得 真 香甜",
         targetPinyin = "Yáolán lǐ de xiǎo yīng'ér shuìde zhēn xiāngtián",
         targetTranslation = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak.",
-        sentenceWithBlank = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak. (arti 婴儿 = ________)",
+        sentenceWithBlank = "________ kecil di dalam buaian tidur dengan sangat nyenyak.",
         options = listOf("mekanisme", "kebijakan", "resmi (pemerintah", "bayi"),
         correctAnswer = "bayi",
         audioToSpeak = "摇篮里的小婴儿睡得真香甜。"
@@ -318,7 +318,7 @@ val bab248Stage7Part2Exercises = listOf(
         targetHanzi = "商场 二楼 设有 干净 舒适的 婴儿 护理室",
         targetPinyin = "Shāngchǎng èrlóu shèyǒu gānjìng shūshìde yīng'ér hùlǐshì",
         targetTranslation = "Di lantai dua mal tersedia ruang perawatan bayi yang bersih dan nyaman.",
-        sentenceWithBlank = "Di lantai dua mal tersedia ruang perawatan bayi yang bersih dan nyaman. (arti 婴儿 = ________)",
+        sentenceWithBlank = "Di lantai dua mal tersedia ruang perawatan ________ yang bersih dan nyaman.",
         options = listOf("resmi (pemerintah", "kebijakan", "bayi", "mekanisme"),
         correctAnswer = "bayi",
         audioToSpeak = "商场二楼设有干净舒适的婴儿护理室。"

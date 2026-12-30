@@ -148,7 +148,7 @@ val bab239Stage1Part1Exercises = listOf(
         targetHanzi = "两国 之间 的 贸易 往来 越来越 频繁",
         targetPinyin = "Liǎngguó zhījiān de màoyì wǎnglái yuèláiyuè pínfán",
         targetTranslation = "Hubungan perdagangan antara kedua negara semakin sering.",
-        sentenceWithBlank = "Hubungan perdagangan antara kedua negara semakin sering. (arti 贸易 = ________)",
+        sentenceWithBlank = "Hubungan ________ antara kedua negara semakin sering.",
         options = listOf("perdagangan", "hasil produksi", "merek dagang", "pengeluaran"),
         correctAnswer = "perdagangan",
         audioToSpeak = "两国之间的贸易往来越来越频繁。"
@@ -318,7 +318,7 @@ val bab239Stage1Part2Exercises = listOf(
         targetHanzi = "记账 能 帮 我们 控制 日常 支出",
         targetPinyin = "Jìzhàng néng bāng wǒmen kòngzhì rìcháng zhīchū",
         targetTranslation = "Mencatat keuangan dapat membantu kita mengontrol pengeluaran harian.",
-        sentenceWithBlank = "Mencatat keuangan dapat membantu kita mengontrol pengeluaran harian. (arti 商标 = ________)",
+        sentenceWithBlank = "Arti dari 「商标」 adalah ________.",
         options = listOf("merek dagang", "hasil produksi", "pengeluaran", "perdagangan"),
         correctAnswer = "merek dagang",
         audioToSpeak = "记账能帮我们控制日常支出。"

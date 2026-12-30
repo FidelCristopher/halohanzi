@@ -148,7 +148,7 @@ val bab274Stage7Part1Exercises = listOf(
         targetHanzi = "冬天 晒着 太阳喝 热茶 心里 暖 烘烘 的",
         targetPinyin = "Dōngtiān shàizhe tàiyánghē rèchá xīnlǐ nuǎn hōnghōng de",
         targetTranslation = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali.",
-        sentenceWithBlank = "Musim dingin berjemur sambil minum teh panas, hati terasa hangat sekali. (arti 暖 = ________)",
+        sentenceWithBlank = "Musim dingin berjemur sambil minum teh panas, hati terasa ________ sekali.",
         options = listOf("sangat krusial", "hangat", "segala aspek", "sebagaimana diketahui umum"),
         correctAnswer = "hangat",
         audioToSpeak = "冬天晒着太阳喝热茶心里暖烘烘的。"
@@ -318,7 +318,7 @@ val bab274Stage7Part2Exercises = listOf(
         targetHanzi = "这碗 老北京 炸酱 面 香味 扑鼻 非常 地道",
         targetPinyin = "Zhèwǎn LǎoBěijīng zhájiàng miàn xiāngwèi pūbí fēicháng dìdào",
         targetTranslation = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik.",
-        sentenceWithBlank = "Semangkuk mi saus khas Beijing ini aromanya harum dan sangat autentik. (arti 暖 = ________)",
+        sentenceWithBlank = "Arti dari 「暖」 adalah ________.",
         options = listOf("segala aspek", "sangat krusial", "hangat", "sebagaimana diketahui umum"),
         correctAnswer = "hangat",
         audioToSpeak = "这碗老北京炸酱面香味扑鼻非常地道。"

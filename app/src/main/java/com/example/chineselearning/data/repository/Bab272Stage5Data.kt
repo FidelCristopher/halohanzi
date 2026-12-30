@@ -148,7 +148,7 @@ val bab272Stage5Part1Exercises = listOf(
         targetHanzi = "有趣的 课堂 游戏 充分 调动 了 学生 积极性",
         targetPinyin = "Yǒuqùde kètáng yóuxì chōngfèn diàodòng le xuésheng jījíxìng",
         targetTranslation = "Permainan kelas yang seru membangkitkan semangat belajar siswa.",
-        sentenceWithBlank = "Permainan kelas yang seru membangkitkan semangat belajar siswa. (arti 调动 = ________)",
+        sentenceWithBlank = "Permainan kelas yang seru ________ semangat belajar siswa.",
         options = listOf("merintis", "memulai", "membuka babak baru", "membangkitkan"),
         correctAnswer = "membangkitkan",
         audioToSpeak = "有趣的课堂游戏充分调动了学生积极性。"
@@ -318,7 +318,7 @@ val bab272Stage5Part2Exercises = listOf(
         targetHanzi = "保护 家乡 环境 需要 每个 人 一起 出力",
         targetPinyin = "Bǎohù jiāxiāng huánjìng xūyào měigè rén yìqǐ chūlì",
         targetTranslation = "Menjaga lingkungan kampung halaman butuh kontribusi tenaga semua orang.",
-        sentenceWithBlank = "Menjaga lingkungan kampung halaman butuh kontribusi tenaga semua orang. (arti 发动 = ________)",
+        sentenceWithBlank = "Arti dari 「发动」 adalah ________.",
         options = listOf("menyalakan mesin", "membuka babak baru", "memulai", "merintis"),
         correctAnswer = "menyalakan mesin",
         audioToSpeak = "保护家乡环境需要每个人一起出力。"

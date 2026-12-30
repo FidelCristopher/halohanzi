@@ -148,7 +148,7 @@ val bab21Stage3Part1Exercises = listOf(
         targetHanzi = "雨停 了 太阳 出来 了",
         targetPinyin = "Yǔtíng le tàiyáng chūlái le",
         targetTranslation = "Hujan berhenti, matahari sudah keluar.",
-        sentenceWithBlank = "Hujan berhenti, matahari sudah keluar. (arti 出来 = ________)",
+        sentenceWithBlank = "Arti dari 「出来」 adalah ________.",
         options = listOf("masuk ke sini", "masuk", "masuk ke sana", "keluar ke sini"),
         correctAnswer = "keluar ke sini",
         audioToSpeak = "雨停了太阳出来了。"
@@ -318,7 +318,7 @@ val bab21Stage3Part2Exercises = listOf(
         targetHanzi = "我在 楼下 等你 你快 出来 吧",
         targetPinyin = "Wǒzài lóuxià děngnǐ nǐkuài chūlái ba",
         targetTranslation = "Saya menunggu di bawah, kamu cepat keluar ya.",
-        sentenceWithBlank = "Saya menunggu di bawah, kamu cepat keluar ya. (arti 出来 = ________)",
+        sentenceWithBlank = "Arti dari 「出来」 adalah ________.",
         options = listOf("masuk", "keluar ke sini", "masuk ke sini", "masuk ke sana"),
         correctAnswer = "keluar ke sini",
         audioToSpeak = "我在楼下等你你快出来吧。"

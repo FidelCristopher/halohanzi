@@ -148,7 +148,7 @@ val bab258Stage2Part1Exercises = listOf(
         targetHanzi = "这个 环保 包装 的 设计 创意 真 巧妙",
         targetPinyin = "Zhège huánbǎo bāozhuāng de shèjì chuàngyì zhēn qiǎomiào",
         targetTranslation = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas.",
-        sentenceWithBlank = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas. (arti 创意 = ________)",
+        sentenceWithBlank = "Arti dari 「创意」 adalah ________.",
         options = listOf("seni lukis", "kreativitas", "kaligrafi dan lukisan", "komik"),
         correctAnswer = "kreativitas",
         audioToSpeak = "这个环保包装的设计创意真巧妙。"
@@ -318,7 +318,7 @@ val bab258Stage2Part2Exercises = listOf(
         targetHanzi = "这把 书桌 椅子 既 实用 又 简洁 美观",
         targetPinyin = "Zhèbǎ shūzhuō yǐzi jì shíyòng yòu jiǎnjié měiguān",
         targetTranslation = "Kursi meja belajar ini praktis sekaligus simpel dan indah dipandang.",
-        sentenceWithBlank = "Kursi meja belajar ini praktis sekaligus simpel dan indah dipandang. (arti 参展 = ________)",
+        sentenceWithBlank = "Arti dari 「参展」 adalah ________.",
         options = listOf("ikut serta pameran", "seni lukis", "kaligrafi dan lukisan", "komik"),
         correctAnswer = "ikut serta pameran",
         audioToSpeak = "这把书桌椅子既实用又简洁美观。"

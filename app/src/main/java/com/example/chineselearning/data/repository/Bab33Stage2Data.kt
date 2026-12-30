@@ -148,7 +148,7 @@ val bab33Stage2Part1Exercises = listOf(
         targetHanzi = "这条 裤子 有点儿 短",
         targetPinyin = "Zhètiáo kùzi yǒudiǎnr duǎn",
         targetTranslation = "Celana ini agak kependekan.",
-        sentenceWithBlank = "Celana ini agak kependekan. (arti 短 = ________)",
+        sentenceWithBlank = "Celana ini agak ke________an.",
         options = listOf("kemeja", "pendek (ukuran", "mantel panjang", "baju atasan"),
         correctAnswer = "pendek (ukuran",
         audioToSpeak = "这条裤子有点儿短。"
@@ -318,7 +318,7 @@ val bab33Stage2Part2Exercises = listOf(
         targetHanzi = "妹妹穿着 新买的 碎花 裙子 非常 开心",
         targetPinyin = "Mèimeichuānzhe xīnmǎide suìhuā qúnzi fēicháng kāixīn",
         targetTranslation = "Adik mengenakan rok bermotif bunga yang baru dibeli dengan gembira.",
-        sentenceWithBlank = "Adik mengenakan rok bermotif bunga yang baru dibeli dengan gembira. (arti 裙子 = ________)",
+        sentenceWithBlank = "Adik mengenakan ________ bermotif bunga yang baru dibeli dengan gembira.",
         options = listOf("rok", "kemeja", "baju atasan", "mantel panjang"),
         correctAnswer = "rok",
         audioToSpeak = "妹妹穿着新买的碎花裙子非常开心。"

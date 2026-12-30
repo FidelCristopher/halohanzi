@@ -148,7 +148,7 @@ val bab36Stage4Part1Exercises = listOf(
         targetHanzi = "集合 地点 在 校门口",
         targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
         targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
-        sentenceWithBlank = "Titik kumpul ada di depan gerbang sekolah. (arti 地点 = ________)",
+        sentenceWithBlank = "Arti dari 「地点」 adalah ________.",
         options = listOf("lokasi", "tangga", "di sekitar", "kompleks perumahan"),
         correctAnswer = "lokasi",
         audioToSpeak = "集合地点在校门口。"
@@ -318,7 +318,7 @@ val bab36Stage4Part2Exercises = listOf(
         targetHanzi = "明天 活动的 时间和 地点已经 发在 群里了",
         targetPinyin = "Míngtiān huódòngde shíjiānhé dìdiǎnyǐjīng fāzài qúnlǐle",
         targetTranslation = "Waktu dan lokasi acara besok sudah dikirim di grup.",
-        sentenceWithBlank = "Waktu dan lokasi acara besok sudah dikirim di grup. (arti 园 = ________)",
+        sentenceWithBlank = "Arti dari 「园」 adalah ________.",
         options = listOf("taman", "kompleks perumahan", "tangga", "di sekitar"),
         correctAnswer = "taman",
         audioToSpeak = "明天活动的时间和地点已经发在群里了。"

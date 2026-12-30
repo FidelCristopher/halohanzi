@@ -148,7 +148,7 @@ val bab266Stage3Part1Exercises = listOf(
         targetHanzi = "前期 准备 做得 越 充分 后面 越 顺利",
         targetPinyin = "Qiánqī zhǔnbèi zuòde yuè chōngfèn hòumiàn yuè shùnlì",
         targetTranslation = "Semakin matang persiapan tahap awal, selanjutnya makin lancar.",
-        sentenceWithBlank = "Semakin matang persiapan tahap awal, selanjutnya makin lancar. (arti 前期 = ________)",
+        sentenceWithBlank = "Semakin matang persiapan ________, selanjutnya makin lancar.",
         options = listOf("makna", "tahap awal", "andaikan", "syarat utama"),
         correctAnswer = "tahap awal",
         audioToSpeak = "前期准备做得越充分后面越顺利。"
@@ -318,7 +318,7 @@ val bab266Stage3Part2Exercises = listOf(
         targetHanzi = "院子里 那棵 苹果树 今年 终于 开花 结果 了",
         targetPinyin = "Yuànzilǐ nàkē píngguǒshù jīnnián zhōngyú kāihuā jiēguǒ le",
         targetTranslation = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah.",
-        sentenceWithBlank = "Pohon apel di halaman tahun ini akhirnya berbunga dan berbuah. (arti 先前 = ________)",
+        sentenceWithBlank = "Arti dari 「先前」 adalah ________.",
         options = listOf("syarat utama", "andaikan", "sebelumnya", "makna"),
         correctAnswer = "sebelumnya",
         audioToSpeak = "院子里那棵苹果树今年终于开花结果了。"

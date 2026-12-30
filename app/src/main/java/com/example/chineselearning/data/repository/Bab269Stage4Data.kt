@@ -148,7 +148,7 @@ val bab269Stage4Part1Exercises = listOf(
         targetHanzi = "新能源汽车 是 今年 车展 的 关注 热点",
         targetPinyin = "Xīnnéngyuánqìchē shì jīnnián chēzhǎn de guānzhù rèdiǎn",
         targetTranslation = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini.",
-        sentenceWithBlank = "Mobil energi baru menjadi topik hangat di pameran otomotif tahun ini. (arti 热点 = ________)",
+        sentenceWithBlank = "Mobil energi baru menjadi ________ di pameran otomotif tahun ini.",
         options = listOf("masa kini", "sepanjang tahun", "topik hangat", "berlanjut"),
         correctAnswer = "topik hangat",
         audioToSpeak = "新能源汽车是今年车展的关注热点。"
@@ -318,7 +318,7 @@ val bab269Stage4Part2Exercises = listOf(
         targetHanzi = "了解 自己 的 弱点 才能 有针对性地 提升",
         targetPinyin = "Liǎojiě zìjǐ de ruòdiǎn cáinéng yǒuzhēnduìxìngde tíshēng",
         targetTranslation = "Mengenali kelemahan diri sendiri membuat kita bisa berkembang terarah.",
-        sentenceWithBlank = "Mengenali kelemahan diri sendiri membuat kita bisa berkembang terarah. (arti 难点 = ________)",
+        sentenceWithBlank = "Arti dari 「难点」 adalah ________.",
         options = listOf("masa kini", "berlanjut", "sepanjang tahun", "bagian tersulit"),
         correctAnswer = "bagian tersulit",
         audioToSpeak = "了解自己的弱点才能有针对性地提升。"

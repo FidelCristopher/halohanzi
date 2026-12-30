@@ -148,7 +148,7 @@ val bab237Stage7Part1Exercises = listOf(
         targetHanzi = "池塘 边 有 两只 小 乌龟 在 晒太阳",
         targetPinyin = "Chítáng biān yǒu liǎngzhī xiǎo wūguī zài shàitàiyáng",
         targetTranslation = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur.",
-        sentenceWithBlank = "Di tepi kolam ada dua ekor kura-kura kecil sedang berjemur. (arti 乌龟 = ________)",
+        sentenceWithBlank = "Di tepi kolam ada dua ekor ________ kecil sedang berjemur.",
         options = listOf("kura-kura", "menggabungkan", "mengelola", "grup perusahaan"),
         correctAnswer = "kura-kura",
         audioToSpeak = "池塘边有两只小乌龟在晒太阳。"
@@ -318,7 +318,7 @@ val bab237Stage7Part2Exercises = listOf(
         targetHanzi = "热烈的 掌声 淹没 了 主持人 的 声音",
         targetPinyin = "Rèliède zhǎngshēng yānmò le zhǔchírén de shēngyīn",
         targetTranslation = "Tepuk tangan meriah menenggelamkan suara pembawa acara.",
-        sentenceWithBlank = "Tepuk tangan meriah menenggelamkan suara pembawa acara. (arti 乌龟 = ________)",
+        sentenceWithBlank = "Arti dari 「乌龟」 adalah ________.",
         options = listOf("mengelola", "menggabungkan", "grup perusahaan", "kura-kura"),
         correctAnswer = "kura-kura",
         audioToSpeak = "热烈的掌声淹没了主持人的声音。"

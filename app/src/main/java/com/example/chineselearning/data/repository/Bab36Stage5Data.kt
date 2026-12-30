@@ -148,7 +148,7 @@ val bab36Stage5Part1Exercises = listOf(
         targetHanzi = "周末 去 公园 散散步",
         targetPinyin = "Zhōumò qù gōngyuán sànsanbù",
         targetTranslation = "Akhir pekan jalan santai di taman kota.",
-        sentenceWithBlank = "Akhir pekan jalan santai di taman kota. (arti 公园 = ________)",
+        sentenceWithBlank = "Akhir pekan jalan santai di ________.",
         options = listOf("di sekitar", "tangga", "kompleks perumahan", "taman kota"),
         correctAnswer = "taman kota",
         audioToSpeak = "周末去公园散散步。"
@@ -318,7 +318,7 @@ val bab36Stage5Part2Exercises = listOf(
         targetHanzi = "晴天时 很多 家庭在 公园草地 上铺垫子 野餐",
         targetPinyin = "Qíngtiānshí hěnduō jiātíngzài gōngyuáncǎodì shàngpūdiànzi yěcān",
         targetTranslation = "Saat cerah banyak keluarga menggelar tikar piknik di rumput taman.",
-        sentenceWithBlank = "Saat cerah banyak keluarga menggelar tikar piknik di rumput taman. (arti 草 = ________)",
+        sentenceWithBlank = "Saat cerah banyak keluarga menggelar tikar piknik di ________ taman.",
         options = listOf("tangga", "kompleks perumahan", "di sekitar", "rumput"),
         correctAnswer = "rumput",
         audioToSpeak = "晴天时很多家庭在公园草地上铺垫子野餐。"

@@ -148,7 +148,7 @@ val bab259Stage5Part1Exercises = listOf(
         targetHanzi = "航班 准点 起飞 预计 下午 三点 抵达 北京",
         targetPinyin = "Hángbān zhǔndiǎn qǐfēi yùjì xiàwǔ sāndiǎn dǐdá Běijīng",
         targetTranslation = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore.",
-        sentenceWithBlank = "Pesawat lepas landas tepat waktu, diperkirakan tiba di Beijing pukul tiga sore. (arti 抵达 = ________)",
+        sentenceWithBlank = "Pesawat lepas landas tepat waktu, diperkirakan ________ di Beijing pukul tiga sore.",
         options = listOf("tiba", "naik ke atas panggung", "memerankan tokoh", "pemeran utama"),
         correctAnswer = "tiba",
         audioToSpeak = "航班准点起飞预计下午三点抵达北京。"
@@ -318,7 +318,7 @@ val bab259Stage5Part2Exercises = listOf(
         targetHanzi = "早高峰 加上 下雨 让 市区 拥堵 进一步 加剧",
         targetPinyin = "Zǎogāofēng jiāshàng xiàyǔ ràng shìqū yōngdǔ jìnyíbù jiājù",
         targetTranslation = "Jam sibuk pagi ditambah hujan membuat kemacetan kota makin parah.",
-        sentenceWithBlank = "Jam sibuk pagi ditambah hujan membuat kemacetan kota makin parah. (arti 台风 = ________)",
+        sentenceWithBlank = "Arti dari 「台风」 adalah ________.",
         options = listOf("naik ke atas panggung", "pemeran utama", "memerankan tokoh", "angin topan"),
         correctAnswer = "angin topan",
         audioToSpeak = "早高峰加上下雨让市区拥堵进一步加剧。"

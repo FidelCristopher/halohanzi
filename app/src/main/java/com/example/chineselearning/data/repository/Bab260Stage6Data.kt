@@ -148,7 +148,7 @@ val bab260Stage6Part1Exercises = listOf(
         targetHanzi = "女儿 卷卷的 头发 是 遗传 了 妈妈",
         targetPinyin = "Nǚ'ér juǎnjuǎnde tóufa shì yíchuán le māma",
         targetTranslation = "Rambut keriting putrinya adalah warisan genetik dari ibunya.",
-        sentenceWithBlank = "Rambut keriting putrinya adalah warisan genetik dari ibunya. (arti 遗传 = ________)",
+        sentenceWithBlank = "Rambut keriting putrinya adalah ________ dari ibunya.",
         options = listOf("situs bersejarah", "warisan genetik", "benda cagar budaya", "peradaban"),
         correctAnswer = "warisan genetik",
         audioToSpeak = "女儿卷卷的头发是遗传了妈妈。"
@@ -318,7 +318,7 @@ val bab260Stage6Part2Exercises = listOf(
         targetHanzi = "广场 中央 建有 一座 漂亮的 音乐 喷泉",
         targetPinyin = "Guǎngchǎng zhōngyāng jiànyǒu yízuò piàoliangde yīnyuè pēnquán",
         targetTranslation = "Di tengah alun-alun terdapat air mancur musik yang indah.",
-        sentenceWithBlank = "Di tengah alun-alun terdapat air mancur musik yang indah. (arti 照明 = ________)",
+        sentenceWithBlank = "Arti dari 「照明」 adalah ________.",
         options = listOf("peradaban", "situs bersejarah", "benda cagar budaya", "penerangan"),
         correctAnswer = "penerangan",
         audioToSpeak = "广场中央建有一座漂亮的音乐喷泉。"

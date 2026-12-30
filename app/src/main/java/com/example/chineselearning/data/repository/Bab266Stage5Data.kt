@@ -148,7 +148,7 @@ val bab266Stage5Part1Exercises = listOf(
         targetHanzi = "外面 雨 越下越大 我们 干脆 在家 做饭 吧",
         targetPinyin = "Wàimiàn yǔ yuèxiàyuèdà wǒmen gāncuì zàijiā zuòfàn ba",
         targetTranslation = "Di luar hujan makin deras, langsung saja kita masak di rumah.",
-        sentenceWithBlank = "Di luar hujan makin deras, langsung saja kita masak di rumah. (arti 干脆 = ________)",
+        sentenceWithBlank = "Di luar hujan makin deras, ________ kita masak di rumah.",
         options = listOf("andaikan", "langsung saja", "makna", "syarat utama"),
         correctAnswer = "langsung saja",
         audioToSpeak = "外面雨越下越大我们干脆在家做饭吧。"
@@ -318,7 +318,7 @@ val bab266Stage5Part2Exercises = listOf(
         targetHanzi = "下课 后 同学们 都在 热烈 议论 这部 新电影",
         targetPinyin = "Xiàkè hòu tóngxuémen dōuzài rèliè yìlùn zhèbù xīndiànyǐng",
         targetTranslation = "Seusai kelas, siswa ramai memperbincangkan film baru ini.",
-        sentenceWithBlank = "Seusai kelas, siswa ramai memperbincangkan film baru ini. (arti 异常 = ________)",
+        sentenceWithBlank = "Arti dari 「异常」 adalah ________.",
         options = listOf("syarat utama", "tidak biasa", "makna", "andaikan"),
         correctAnswer = "tidak biasa",
         audioToSpeak = "下课后同学们都在热烈议论这部新电影。"

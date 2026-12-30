@@ -148,7 +148,7 @@ val bab39Stage6Part1Exercises = listOf(
         targetHanzi = "他刚 从 外地 出差 回来",
         targetPinyin = "Tāgāng cóng wàidì chūchāi huílái",
         targetTranslation = "Ia baru pulang dinas dari luar kota.",
-        sentenceWithBlank = "Ia baru pulang dinas dari luar kota. (arti 外地 = ________)",
+        sentenceWithBlank = "Ia baru pulang dinas dari ________.",
         options = listOf("paspor", "hotel", "wisatawan", "luar kota"),
         correctAnswer = "luar kota",
         audioToSpeak = "他刚从外地出差回来。"
@@ -318,7 +318,7 @@ val bab39Stage6Part2Exercises = listOf(
         targetHanzi = "这个 假期你 打算待在 家里休息 还是去 外地玩",
         targetPinyin = "Zhège jiàqīnǐ dǎsuàndāizài jiālǐxiūxi háishìqù wàidìwán",
         targetTranslation = "Liburan ini kamu berencana istirahat di rumah atau jalan-jalan ke luar kota?",
-        sentenceWithBlank = "Liburan ini kamu berencana istirahat di rumah atau jalan-jalan ke luar kota? (arti 假期 = ________)",
+        sentenceWithBlank = "Arti dari 「假期」 adalah ________.",
         options = listOf("hotel", "masa liburan", "wisatawan", "paspor"),
         correctAnswer = "masa liburan",
         audioToSpeak = "这个假期你打算待在家里休息还是去外地玩。"

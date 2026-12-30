@@ -148,7 +148,7 @@ val bab12Stage7Part1Exercises = listOf(
         targetHanzi = "没关系 下次 注意 就 好",
         targetPinyin = "Méiguānxi xiàcì zhùyì jiù hǎo",
         targetTranslation = "Tidak apa-apa, lain kali hati-hati saja.",
-        sentenceWithBlank = "Tidak apa-apa, lain kali hati-hati saja. (arti 没关系 = ________)",
+        sentenceWithBlank = "________, lain kali hati-hati saja.",
         options = listOf("berangkat kerja", "perusahaan", "bekerja", "tidak apa-apa"),
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "没关系下次注意就好。"
@@ -318,7 +318,7 @@ val bab12Stage7Part2Exercises = listOf(
         targetHanzi = "对不起 来晚 了 没关系 请坐 吧",
         targetPinyin = "Duìbuqǐ láiwǎn le méiguānxi qǐngzuò ba",
         targetTranslation = "Maaf datang terlambat. Tidak apa-apa, silakan duduk.",
-        sentenceWithBlank = "Maaf datang terlambat. Tidak apa-apa, silakan duduk. (arti 没关系 = ________)",
+        sentenceWithBlank = "Maaf datang terlambat. ________, silakan duduk.",
         options = listOf("tidak apa-apa", "berangkat kerja", "bekerja", "perusahaan"),
         correctAnswer = "tidak apa-apa",
         audioToSpeak = "对不起来晚了没关系请坐吧。"

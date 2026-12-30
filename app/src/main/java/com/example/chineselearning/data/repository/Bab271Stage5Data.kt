@@ -148,7 +148,7 @@ val bab271Stage5Part1Exercises = listOf(
         targetHanzi = "遇到 困难 别太 悲观 办法 总比 困难 多",
         targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
         targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
-        sentenceWithBlank = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar. (arti 悲观 = ________)",
+        sentenceWithBlank = "Saat menemui kesulitan jangan terlalu ________, selalu ada jalan keluar.",
         options = listOf("poin utama", "unsur penting", "pesimis", "menimbang"),
         correctAnswer = "pesimis",
         audioToSpeak = "遇到困难别太悲观办法总比困难多。"
@@ -318,7 +318,7 @@ val bab271Stage5Part2Exercises = listOf(
         targetHanzi = "球队 团结 拼搏 最终 夺取 了 本赛季 冠军",
         targetPinyin = "Qiúduì tuánjié pīnbó zuìzhōng duóqǔ le běnsàijì guànjūn",
         targetTranslation = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini.",
-        sentenceWithBlank = "Tim berjuang kompak dan akhirnya meraih gelar juara musim ini. (arti 加重 = ________)",
+        sentenceWithBlank = "Arti dari 「加重」 adalah ________.",
         options = listOf("poin utama", "memperberat", "menimbang", "unsur penting"),
         correctAnswer = "memperberat",
         audioToSpeak = "球队团结拼搏最终夺取了本赛季冠军。"

@@ -148,7 +148,7 @@ val bab2Stage5Part1Exercises = listOf(
         targetHanzi = "那 是 我 老师",
         targetPinyin = "Nà shì wǒ lǎoshī",
         targetTranslation = "Itu adalah guru saya.",
-        sentenceWithBlank = "Itu adalah guru saya. (arti 那 = ________)",
+        sentenceWithBlank = "________ adalah guru saya.",
         options = listOf("teman", "teman sekelas", "akhiran jamak", "itu"),
         correctAnswer = "itu",
         audioToSpeak = "那是我老师。"
@@ -318,7 +318,7 @@ val bab2Stage5Part2Exercises = listOf(
         targetHanzi = "门口 站着 的那 个人 是 谁",
         targetPinyin = "Ménkǒu zhànzhe denà gèrén shì shéi",
         targetTranslation = "Siapa orang yang berdiri di depan pintu itu?",
-        sentenceWithBlank = "Siapa orang yang berdiri di depan pintu itu? (arti 那 = ________)",
+        sentenceWithBlank = "Siapa orang yang berdiri di depan pintu ________?",
         options = listOf("teman", "teman sekelas", "akhiran jamak", "itu"),
         correctAnswer = "itu",
         audioToSpeak = "门口站着的那个人是谁。"

@@ -148,7 +148,7 @@ val bab7Stage5Part1Exercises = listOf(
         targetHanzi = "我 每天 吃 个 鸡蛋",
         targetPinyin = "Wǒ měitiān chī gè jīdàn",
         targetTranslation = "Saya setiap hari makan sebutir telur.",
-        sentenceWithBlank = "Saya setiap hari makan sebutir telur. (arti 鸡蛋 = ________)",
+        sentenceWithBlank = "Arti dari 「鸡蛋」 adalah ________.",
         options = listOf("makan", "air", "telur ayam", "minum"),
         correctAnswer = "telur ayam",
         audioToSpeak = "我每天吃个鸡蛋。"
@@ -318,7 +318,7 @@ val bab7Stage5Part2Exercises = listOf(
         targetHanzi = "早饭 吃一 个煮 鸡蛋 很有 营养",
         targetPinyin = "Zǎofàn chīyí gèzhǔ jīdàn hěnyǒu yíngyǎng",
         targetTranslation = "Sarapan sebutir telur rebus sangat bergizi.",
-        sentenceWithBlank = "Sarapan sebutir telur rebus sangat bergizi. (arti 鸡蛋 = ________)",
+        sentenceWithBlank = "Arti dari 「鸡蛋」 adalah ________.",
         options = listOf("telur ayam", "air", "makan", "minum"),
         correctAnswer = "telur ayam",
         audioToSpeak = "早饭吃一个煮鸡蛋很有营养。"

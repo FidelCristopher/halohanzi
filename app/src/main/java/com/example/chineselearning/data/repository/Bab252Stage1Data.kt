@@ -148,7 +148,7 @@ val bab252Stage1Part1Exercises = listOf(
         targetHanzi = "环保 部门 每天 监测 城市 空气 质量",
         targetPinyin = "Huánbǎo bùmén měitiān jiāncè chéngshì kōngqì zhìliàng",
         targetTranslation = "Dinas lingkungan setiap hari memantau kualitas udara kota.",
-        sentenceWithBlank = "Dinas lingkungan setiap hari memantau kualitas udara kota. (arti 监测 = ________)",
+        sentenceWithBlank = "Dinas lingkungan setiap hari ________ kualitas udara kota.",
         options = listOf("mengawasi", "berjumlah total", "memantau", "transparan"),
         correctAnswer = "memantau",
         audioToSpeak = "环保部门每天监测城市空气质量。"
@@ -318,7 +318,7 @@ val bab252Stage1Part2Exercises = listOf(
         targetHanzi = "这家 店 价格 公开 透明 大家 买得 放心",
         targetPinyin = "Zhèjiā diàn jiàgé gōngkāi tòumíng dàjiā mǎide fàngxīn",
         targetTranslation = "Harga di toko ini terbuka dan transparan sehingga pembeli tenang.",
-        sentenceWithBlank = "Harga di toko ini terbuka dan transparan sehingga pembeli tenang. (arti 监督 = ________)",
+        sentenceWithBlank = "Arti dari 「监督」 adalah ________.",
         options = listOf("berjumlah total", "memantau", "mengawasi", "transparan"),
         correctAnswer = "mengawasi",
         audioToSpeak = "这家店价格公开透明大家买得放心。"

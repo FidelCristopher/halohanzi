@@ -148,7 +148,7 @@ val bab231Stage6Part1Exercises = listOf(
         targetHanzi = "周末 我 想 去 百货 商场 逛逛",
         targetPinyin = "Zhōumò wǒ xiǎng qù bǎihuò shāngchǎng guàngguang",
         targetTranslation = "Akhir pekan saya ingin jalan-jalan ke toko serba ada.",
-        sentenceWithBlank = "Akhir pekan saya ingin jalan-jalan ke toko serba ada. (arti 百货 = ________)",
+        sentenceWithBlank = "Akhir pekan saya ingin jalan-jalan ke ________.",
         options = listOf("toko serba ada", "pelabuhan", "truk barang", "penerbangan"),
         correctAnswer = "toko serba ada",
         audioToSpeak = "周末我想去百货商场逛逛。"
@@ -318,7 +318,7 @@ val bab231Stage6Part2Exercises = listOf(
         targetHanzi = "这 款 耳机 店里 现在 有 现货",
         targetPinyin = "Zhè kuǎn ěrjī diànlǐ xiànzài yǒu xiànhuò",
         targetTranslation = "Headset model ini sekarang tersedia stok siap kirim di toko.",
-        sentenceWithBlank = "Headset model ini sekarang tersedia stok siap kirim di toko. (arti 货币 = ________)",
+        sentenceWithBlank = "Arti dari 「货币」 adalah ________.",
         options = listOf("pelabuhan", "penerbangan", "truk barang", "mata uang"),
         correctAnswer = "mata uang",
         audioToSpeak = "这款耳机店里现在有现货。"

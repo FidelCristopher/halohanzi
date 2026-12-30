@@ -148,7 +148,7 @@ val bab256Stage1Part1Exercises = listOf(
         targetHanzi = "姐姐 明年 夏天 就 拿到 硕士 学位 了",
         targetPinyin = "Jiějie míngnián xiàtiān jiù nádào shuòshì xuéwèi le",
         targetTranslation = "Musim panas tahun depan kakak sudah meraih gelar magister.",
-        sentenceWithBlank = "Musim panas tahun depan kakak sudah meraih gelar magister. (arti 学位 = ________)",
+        sentenceWithBlank = "Arti dari 「学位」 adalah ________.",
         options = listOf("dosen pembimbing", "gelar akademik", "tingkat dasar", "melanjutkan studi"),
         correctAnswer = "gelar akademik",
         audioToSpeak = "姐姐明年夏天就拿到硕士学位了。"
@@ -318,7 +318,7 @@ val bab256Stage1Part2Exercises = listOf(
         targetHanzi = "初三 学生 最近 都在 认真 准备 升学 考试",
         targetPinyin = "Chūsān xuésheng zuìjìn dōuzài rènzhēn zhǔnbèi shēngxué kǎoshì",
         targetTranslation = "Siswa kelas sembilan sedang giat menyiapkan ujian masuk sekolah lanjut.",
-        sentenceWithBlank = "Siswa kelas sembilan sedang giat menyiapkan ujian masuk sekolah lanjut. (arti 导师 = ________)",
+        sentenceWithBlank = "Arti dari 「导师」 adalah ________.",
         options = listOf("melanjutkan studi", "tingkat dasar", "gelar akademik", "dosen pembimbing"),
         correctAnswer = "dosen pembimbing",
         audioToSpeak = "初三学生最近都在认真准备升学考试。"

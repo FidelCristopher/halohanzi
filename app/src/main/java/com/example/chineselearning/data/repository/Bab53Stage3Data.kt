@@ -148,7 +148,7 @@ val bab53Stage3Part1Exercises = listOf(
         targetHanzi = "如果 明早 下雨 就坐 地铁",
         targetPinyin = "Rúguǒ míngzǎo xiàyǔ jiùzuò dìtiě",
         targetTranslation = "Jika besok pagi hujan naik MRT saja.",
-        sentenceWithBlank = "Jika besok pagi hujan naik MRT saja. (arti 只是 = ________)",
+        sentenceWithBlank = "Arti dari 「只是」 adalah ________.",
         options = listOf("tidak hanya", "makin bertambah", "bahkan", "hanya saja"),
         correctAnswer = "hanya saja",
         audioToSpeak = "如果明早下雨就坐地铁。"
@@ -318,7 +318,7 @@ val bab53Stage3Part2Exercises = listOf(
         targetHanzi = "这双 运动鞋 款式很 好看只是 尺码稍微 有点偏小",
         targetPinyin = "Zhèshuāng yùndòngxié kuǎnshìhěn hǎokànzhǐshì chǐmǎshāowēi yǒudiǎnpiānxiǎo",
         targetTranslation = "Sepatu olahraga ini modelnya bagus, hanya saja ukurannya agak sedikit kecil.",
-        sentenceWithBlank = "Sepatu olahraga ini modelnya bagus, hanya saja ukurannya agak sedikit kecil. (arti 只 = ________)",
+        sentenceWithBlank = "Sepatu olahraga ini modelnya bagus, ________ saja ukurannya agak sedikit kecil.",
         options = listOf("hanya", "makin bertambah", "tidak hanya", "bahkan"),
         correctAnswer = "hanya",
         audioToSpeak = "这双运动鞋款式很好看只是尺码稍微有点偏小。"

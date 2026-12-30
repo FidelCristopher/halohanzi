@@ -148,7 +148,7 @@ val bab39Stage7Part1Exercises = listOf(
         targetHanzi = "祝 大家 节日 快乐",
         targetPinyin = "Zhù dàjiā jiérì kuàilè",
         targetTranslation = "Selamat hari raya untuk semuanya.",
-        sentenceWithBlank = "Selamat hari raya untuk semuanya. (arti 过节 = ________)",
+        sentenceWithBlank = "Arti dari 「过节」 adalah ________.",
         options = listOf("merayakan festival", "paspor", "wisatawan", "hotel"),
         correctAnswer = "merayakan festival",
         audioToSpeak = "祝大家节日快乐。"
@@ -318,7 +318,7 @@ val bab39Stage7Part2Exercises = listOf(
         targetHanzi = "每逢传统 节日 街头巷尾 都挂满了 喜庆的红 灯笼",
         targetPinyin = "Měiféngchuántǒng jiérì jiētóuxiàngwěi dōuguàmǎnle xǐqìngdehóng dēnglong",
         targetTranslation = "Setiap hari raya tradisional sepanjang jalan dihiasi lampion merah meriah.",
-        sentenceWithBlank = "Setiap hari raya tradisional sepanjang jalan dihiasi lampion merah meriah. (arti 过节 = ________)",
+        sentenceWithBlank = "Arti dari 「过节」 adalah ________.",
         options = listOf("hotel", "paspor", "merayakan festival", "wisatawan"),
         correctAnswer = "merayakan festival",
         audioToSpeak = "每逢传统节日街头巷尾都挂满了喜庆的红灯笼。"

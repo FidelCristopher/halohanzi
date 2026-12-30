@@ -148,7 +148,7 @@ val bab249Stage3Part1Exercises = listOf(
         targetHanzi = "发错 消息 后 两分钟 内 可以 撤回",
         targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
         targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
-        sentenceWithBlank = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali. (arti 撤回 = ________)",
+        sentenceWithBlank = "Arti dari 「撤回」 adalah ________.",
         options = listOf("diplomasi", "interaksi sosial", "dalam dan luar negeri", "menarik kembali pesan"),
         correctAnswer = "menarik kembali pesan",
         audioToSpeak = "发错消息后两分钟内可以撤回。"
@@ -318,7 +318,7 @@ val bab249Stage3Part2Exercises = listOf(
         targetHanzi = "因为 道路 维修 这个 路口 暂时 封闭",
         targetPinyin = "Yīnwèi dàolù wéixiū zhège lùkǒu zànshí fēngbì",
         targetTranslation = "Karena perbaikan jalan, persimpangan ini ditutup sementara.",
-        sentenceWithBlank = "Karena perbaikan jalan, persimpangan ini ditutup sementara. (arti 减弱 = ________)",
+        sentenceWithBlank = "Arti dari 「减弱」 adalah ________.",
         options = listOf("diplomasi", "interaksi sosial", "dalam dan luar negeri", "melemah"),
         correctAnswer = "melemah",
         audioToSpeak = "因为道路维修这个路口暂时封闭。"

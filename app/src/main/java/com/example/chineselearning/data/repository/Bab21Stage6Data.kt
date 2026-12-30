@@ -148,7 +148,7 @@ val bab21Stage6Part1Exercises = listOf(
         targetHanzi = "我 下去 拿 个 快递",
         targetPinyin = "Wǒ xiàqù ná gè kuàidì",
         targetTranslation = "Saya turun sebentar mengambil paket.",
-        sentenceWithBlank = "Saya turun sebentar mengambil paket. (arti 下去 = ________)",
+        sentenceWithBlank = "Arti dari 「下去」 adalah ________.",
         options = listOf("turun ke sana", "masuk ke sana", "masuk ke sini", "masuk"),
         correctAnswer = "turun ke sana",
         audioToSpeak = "我下去拿个快递。"
@@ -318,7 +318,7 @@ val bab21Stage6Part2Exercises = listOf(
         targetHanzi = "楼梯 有点儿 滑下去 时 扶好 扶手",
         targetPinyin = "Lóutī yǒudiǎnr huáxiàqù shí fúhǎo fúshǒu",
         targetTranslation = "Tangga agak licin, saat turun pegang pegangannya.",
-        sentenceWithBlank = "Tangga agak licin, saat turun pegang pegangannya. (arti 下去 = ________)",
+        sentenceWithBlank = "Arti dari 「下去」 adalah ________.",
         options = listOf("turun ke sana", "masuk ke sana", "masuk", "masuk ke sini"),
         correctAnswer = "turun ke sana",
         audioToSpeak = "楼梯有点儿滑下去时扶好扶手。"

@@ -148,7 +148,7 @@ val bab249Stage2Part1Exercises = listOf(
         targetHanzi = "现在 很多 国产 电子 产品 质量 非常 好",
         targetPinyin = "Xiànzài hěnduō guóchǎn diànzǐ chǎnpǐn zhìliàng fēicháng hǎo",
         targetTranslation = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus.",
-        sentenceWithBlank = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus. (arti 国产 = ________)",
+        sentenceWithBlank = "Arti dari 「国产」 adalah ________.",
         options = listOf("diplomasi", "dalam dan luar negeri", "buatan dalam negeri", "interaksi sosial"),
         correctAnswer = "buatan dalam negeri",
         audioToSpeak = "现在很多国产电子产品质量非常好。"
@@ -318,7 +318,7 @@ val bab249Stage2Part2Exercises = listOf(
         targetHanzi = "过年前 全家 把 房子 内外 打扫 得很 干净",
         targetPinyin = "Guòniánqián quánjiā bǎ fángzi nèiwài dǎsǎo dehěn gānjìng",
         targetTranslation = "Sebelum tahun baru, sekeluarga membersihkan rumah luar dalam hingga bersih.",
-        sentenceWithBlank = "Sebelum tahun baru, sekeluarga membersihkan rumah luar dalam hingga bersih. (arti 同行 = ________)",
+        sentenceWithBlank = "Arti dari 「同行」 adalah ________.",
         options = listOf("diplomasi", "rekan seprofesi", "interaksi sosial", "dalam dan luar negeri"),
         correctAnswer = "rekan seprofesi",
         audioToSpeak = "过年前全家把房子内外打扫得很干净。"

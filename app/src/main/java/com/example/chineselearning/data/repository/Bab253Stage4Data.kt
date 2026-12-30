@@ -148,7 +148,7 @@ val bab253Stage4Part1Exercises = listOf(
         targetHanzi = "经过 大家 努力 终于 打开 了 新 局面",
         targetPinyin = "Jīngguò dàjiā nǔlì zhōngyú dǎkāi le xīn júmiàn",
         targetTranslation = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah.",
-        sentenceWithBlank = "Berkat usaha semua orang, akhirnya terbuka situasi baru yang cerah. (arti 局面 = ________)",
+        sentenceWithBlank = "Berkat usaha semua orang, akhirnya terbuka ________ baru yang cerah.",
         options = listOf("wilayah perairan laut", "situasi", "wilayah", "lokal"),
         correctAnswer = "situasi",
         audioToSpeak = "经过大家努力终于打开了新局面。"
@@ -318,7 +318,7 @@ val bab253Stage4Part2Exercises = listOf(
         targetHanzi = "这部 电影 的 主角 演技 非常 自然 感人",
         targetPinyin = "Zhèbù diànyǐng de zhǔjué yǎnjì fēicháng zìrán gǎnrén",
         targetTranslation = "Akting tokoh utama film ini sangat alami dan menyentuh.",
-        sentenceWithBlank = "Akting tokoh utama film ini sangat alami dan menyentuh. (arti 局 = ________)",
+        sentenceWithBlank = "Arti dari 「局」 adalah ________.",
         options = listOf("babak", "wilayah", "lokal", "wilayah perairan laut"),
         correctAnswer = "babak",
         audioToSpeak = "这部电影的主角演技非常自然感人。"

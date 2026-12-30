@@ -148,7 +148,7 @@ val bab231Stage4Part1Exercises = listOf(
         targetHanzi = "这 批 水果 连夜 运送 到 市场",
         targetPinyin = "Zhè pī shuǐguǒ liányè yùnsòng dào shìchǎng",
         targetTranslation = "Buah-buahan ini diangkut semalaman ke pasar.",
-        sentenceWithBlank = "Buah-buahan ini diangkut semalaman ke pasar. (arti 运送 = ________)",
+        sentenceWithBlank = "Arti dari 「运送」 adalah ________.",
         options = listOf("penerbangan", "pelabuhan", "mengangkut", "truk barang"),
         correctAnswer = "mengangkut",
         audioToSpeak = "这批水果连夜运送到市场。"
@@ -318,7 +318,7 @@ val bab231Stage4Part2Exercises = listOf(
         targetHanzi = "商品 流通 加快 让 购物 更 方便",
         targetPinyin = "Shāngpǐn liútōng jiākuài ràng gòuwù gèng fāngbiàn",
         targetTranslation = "Peredaran barang yang makin cepat membuat belanja lebih mudah.",
-        sentenceWithBlank = "Peredaran barang yang makin cepat membuat belanja lebih mudah. (arti 运行 = ________)",
+        sentenceWithBlank = "Arti dari 「运行」 adalah ________.",
         options = listOf("truk barang", "penerbangan", "pelabuhan", "beroperasi"),
         correctAnswer = "beroperasi",
         audioToSpeak = "商品流通加快让购物更方便。"

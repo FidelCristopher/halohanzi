@@ -148,7 +148,7 @@ val bab21Stage1Part1Exercises = listOf(
         targetHanzi = "请 进 别 客气",
         targetPinyin = "Qǐng jìn bié kèqi",
         targetTranslation = "Silakan masuk, jangan sungkan.",
-        sentenceWithBlank = "Silakan masuk, jangan sungkan. (arti 进 = ________)",
+        sentenceWithBlank = "Silakan ________, jangan sungkan.",
         options = listOf("masuk", "masuk ke sini", "keluar", "masuk ke sana"),
         correctAnswer = "masuk",
         audioToSpeak = "请进别客气。"
@@ -318,7 +318,7 @@ val bab21Stage1Part2Exercises = listOf(
         targetHanzi = "进门 前请 先 敲 一下 门",
         targetPinyin = "Jìnmén qiánqǐng xiān qiāo yíxià mén",
         targetTranslation = "Sebelum masuk pintu harap ketuk pintu terlebih dahulu.",
-        sentenceWithBlank = "Sebelum masuk pintu harap ketuk pintu terlebih dahulu. (arti 进 = ________)",
+        sentenceWithBlank = "Sebelum ________ pintu harap ketuk pintu terlebih dahulu.",
         options = listOf("keluar", "masuk ke sini", "masuk ke sana", "masuk"),
         correctAnswer = "masuk",
         audioToSpeak = "进门前请先敲一下门。"

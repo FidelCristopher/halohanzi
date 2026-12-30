@@ -148,7 +148,7 @@ val bab258Stage7Part1Exercises = listOf(
         targetHanzi = "我 每天 早上 七点 起床 洗漱 吃 早饭",
         targetPinyin = "Wǒ měitiān zǎoshang qīdiǎn qǐchuáng xǐshù chī zǎofàn",
         targetTranslation = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan.",
-        sentenceWithBlank = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan. (arti 洗漱 = ________)",
+        sentenceWithBlank = "Arti dari 「洗漱」 adalah ________.",
         options = listOf("seni lukis", "kaligrafi dan lukisan", "cuci muka dan gosok gigi", "komik"),
         correctAnswer = "cuci muka dan gosok gigi",
         audioToSpeak = "我每天早上七点起床洗漱吃早饭。"
@@ -318,7 +318,7 @@ val bab258Stage7Part2Exercises = listOf(
         targetHanzi = "出差前 记得 带上 牙刷 毛巾 等 洗漱 用品",
         targetPinyin = "Chūchāiqián jìde dàishàng yáshuā máojīn děng xǐshù yòngpǐn",
         targetTranslation = "Sebelum dinas, ingat bawa perlengkapan mandi seperti sikat gigi dan handuk.",
-        sentenceWithBlank = "Sebelum dinas, ingat bawa perlengkapan mandi seperti sikat gigi dan handuk. (arti 洗漱 = ________)",
+        sentenceWithBlank = "Arti dari 「洗漱」 adalah ________.",
         options = listOf("seni lukis", "komik", "cuci muka dan gosok gigi", "kaligrafi dan lukisan"),
         correctAnswer = "cuci muka dan gosok gigi",
         audioToSpeak = "出差前记得带上牙刷毛巾等洗漱用品。"

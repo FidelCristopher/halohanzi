@@ -148,7 +148,7 @@ val bab255Stage2Part1Exercises = listOf(
         targetHanzi = "爷爷 每天 早上 都 去 图书馆 翻阅 报刊",
         targetPinyin = "Yéye měitiān zǎoshang dōu qù túshūguǎn fānyuè bàokān",
         targetTranslation = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah.",
-        sentenceWithBlank = "Kakek setiap pagi pergi ke perpustakaan membaca koran dan majalah. (arti 报刊 = ________)",
+        sentenceWithBlank = "Kakek setiap pagi pergi ke perpustakaan membaca ________.",
         options = listOf("penyiar", "koran dan majalah", "multimedia", "media baru"),
         correctAnswer = "koran dan majalah",
         audioToSpeak = "爷爷每天早上都去图书馆翻阅报刊。"
@@ -318,7 +318,7 @@ val bab255Stage2Part2Exercises = listOf(
         targetHanzi = "我 最 喜欢的 歌手 下个月 发行 新 专辑",
         targetPinyin = "Wǒ zuì xǐhuande gēshǒu xiàgèyuè fāxíng xīn zhuānjí",
         targetTranslation = "Penyanyi favorit saya akan merilis album baru bulan depan.",
-        sentenceWithBlank = "Penyanyi favorit saya akan merilis album baru bulan depan. (arti 播 = ________)",
+        sentenceWithBlank = "Arti dari 「播」 adalah ________.",
         options = listOf("multimedia", "menyiarkan", "penyiar", "media baru"),
         correctAnswer = "menyiarkan",
         audioToSpeak = "我最喜欢的歌手下个月发行新专辑。"

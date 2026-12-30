@@ -148,7 +148,7 @@ val bab7Stage2Part1Exercises = listOf(
         targetHanzi = "请 喝 一 杯 茶",
         targetPinyin = "Qǐng hē yì bēi chá",
         targetTranslation = "Silakan minum secangkir teh.",
-        sentenceWithBlank = "Silakan minum secangkir teh. (arti 茶 = ________)",
+        sentenceWithBlank = "Silakan minum secangkir ________.",
         options = listOf("minum", "air", "teh", "makan"),
         correctAnswer = "teh",
         audioToSpeak = "请喝一杯茶。"
@@ -318,7 +318,7 @@ val bab7Stage2Part2Exercises = listOf(
         targetHanzi = "我每天 早上 都喝 一杯 热 牛奶",
         targetPinyin = "Wǒměitiān zǎoshang dōuhē yìbēi rè niúnǎi",
         targetTranslation = "Saya setiap pagi selalu minum segelas susu hangat.",
-        sentenceWithBlank = "Saya setiap pagi selalu minum segelas susu hangat. (arti 牛奶 = ________)",
+        sentenceWithBlank = "Saya setiap pagi selalu minum segelas ________ hangat.",
         options = listOf("air", "makan", "susu", "minum"),
         correctAnswer = "susu",
         audioToSpeak = "我每天早上都喝一杯热牛奶。"

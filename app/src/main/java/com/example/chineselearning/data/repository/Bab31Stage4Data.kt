@@ -148,7 +148,7 @@ val bab31Stage4Part1Exercises = listOf(
         targetHanzi = "我们 班 女生 很 多",
         targetPinyin = "Wǒmen bān nǚshēng hěn duō",
         targetTranslation = "Di kelas kami siswi perempuannya banyak.",
-        sentenceWithBlank = "Di kelas kami siswi perempuannya banyak. (arti 女人 = ________)",
+        sentenceWithBlank = "Arti dari 「女人」 adalah ________.",
         options = listOf("pasangan hidup", "suami istri", "menikah", "wanita"),
         correctAnswer = "wanita",
         audioToSpeak = "我们班女生很多。"
@@ -318,7 +318,7 @@ val bab31Stage4Part2Exercises = listOf(
         targetHanzi = "这位 独立 自信的 女人是 我们的 榜样",
         targetPinyin = "Zhèwèi dúlì zìxìnde nǚrénshì wǒmende bǎngyàng",
         targetTranslation = "Wanita mandiri dan percaya diri ini adalah teladan kami.",
-        sentenceWithBlank = "Wanita mandiri dan percaya diri ini adalah teladan kami. (arti 男生 = ________)",
+        sentenceWithBlank = "Arti dari 「男生」 adalah ________.",
         options = listOf("suami istri", "siswa", "menikah", "pasangan hidup"),
         correctAnswer = "siswa",
         audioToSpeak = "这位独立自信的女人是我们的榜样。"

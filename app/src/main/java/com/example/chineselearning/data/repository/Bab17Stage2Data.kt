@@ -148,7 +148,7 @@ val bab17Stage2Part1Exercises = listOf(
         targetHanzi = "她 丈夫 是 医生",
         targetPinyin = "Tā zhàngfu shì yīshēng",
         targetTranslation = "Suaminya adalah dokter.",
-        sentenceWithBlank = "Suaminya adalah dokter. (arti 丈夫 = ________)",
+        sentenceWithBlank = "________nya adalah dokter.",
         options = listOf("nenek", "kakek", "istri", "suami"),
         correctAnswer = "suami",
         audioToSpeak = "她丈夫是医生。"
@@ -318,7 +318,7 @@ val bab17Stage2Part2Exercises = listOf(
         targetHanzi = "王先生 和 妻子 一起 来 旅游",
         targetPinyin = "Wángxiānsheng hé qīzi yìqǐ lái lǚyóu",
         targetTranslation = "Bapak Wang dan istrinya datang berwisata bersama.",
-        sentenceWithBlank = "Bapak Wang dan istrinya datang berwisata bersama. (arti 丈夫 = ________)",
+        sentenceWithBlank = "Arti dari 「丈夫」 adalah ________.",
         options = listOf("kakek", "istri", "nenek", "suami"),
         correctAnswer = "suami",
         audioToSpeak = "王先生和妻子一起来旅游。"

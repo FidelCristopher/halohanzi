@@ -148,7 +148,7 @@ val bab28Stage2Part1Exercises = listOf(
         targetHanzi = "你 中文 说得 真 好",
         targetPinyin = "Nǐ Zhōngwén shuōde zhēn hǎo",
         targetTranslation = "Bahasa Mandarinmu fasih sekali.",
-        sentenceWithBlank = "Bahasa Mandarinmu fasih sekali. (arti 得 = ________)",
+        sentenceWithBlank = "Arti dari 「得」 adalah ________.",
         options = listOf("paling", "partikel keterangan (-ly)", "partikel derajat", "dibandingkan dengan"),
         correctAnswer = "partikel derajat",
         audioToSpeak = "你中文说得真好。"
@@ -318,7 +318,7 @@ val bab28Stage2Part2Exercises = listOf(
         targetHanzi = "妈妈炒的 鸡蛋 炒饭 香得 让人 流口水",
         targetPinyin = "Māmachǎode jīdàn chǎofàn xiāngde ràngrén liúkǒushuǐ",
         targetTranslation = "Nasi goreng telur buatan ibu harumnya bikin lapar.",
-        sentenceWithBlank = "Nasi goreng telur buatan ibu harumnya bikin lapar. (arti 得 = ________)",
+        sentenceWithBlank = "Arti dari 「得」 adalah ________.",
         options = listOf("partikel derajat", "partikel keterangan (-ly)", "paling", "dibandingkan dengan"),
         correctAnswer = "partikel derajat",
         audioToSpeak = "妈妈炒的鸡蛋炒饭香得让人流口水。"

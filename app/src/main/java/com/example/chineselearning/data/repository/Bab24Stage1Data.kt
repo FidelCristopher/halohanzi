@@ -148,7 +148,7 @@ val bab24Stage1Part1Exercises = listOf(
         targetHanzi = "妹妹 今年 上 高中",
         targetPinyin = "Mèimei jīnnián shàng gāozhōng",
         targetTranslation = "Adik perempuan tahun ini masuk SMA.",
-        sentenceWithBlank = "Adik perempuan tahun ini masuk SMA. (arti 高中 = ________)",
+        sentenceWithBlank = "Adik perempuan tahun ini masuk ________.",
         options = listOf("kelas", "masuk sekolah", "ruang kelas", "SMA"),
         correctAnswer = "SMA",
         audioToSpeak = "妹妹今年上高中。"
@@ -318,7 +318,7 @@ val bab24Stage1Part2Exercises = listOf(
         targetHanzi = "我高中 时候 认识了 很多 好 朋友",
         targetPinyin = "Wǒgāozhōng shíhou rènshile hěnduō hǎo péngyou",
         targetTranslation = "Saat SMA saya mengenal banyak sahabat baik.",
-        sentenceWithBlank = "Saat SMA saya mengenal banyak sahabat baik. (arti 高中 = ________)",
+        sentenceWithBlank = "Saat ________ saya mengenal banyak sahabat baik.",
         options = listOf("ruang kelas", "kelas", "masuk sekolah", "SMA"),
         correctAnswer = "SMA",
         audioToSpeak = "我高中时候认识了很多好朋友。"

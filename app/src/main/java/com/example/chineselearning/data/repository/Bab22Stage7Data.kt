@@ -148,7 +148,7 @@ val bab22Stage7Part1Exercises = listOf(
         targetHanzi = "高铁 跑得 非常 快",
         targetPinyin = "Gāotiě pǎode fēicháng kuài",
         targetTranslation = "Kereta cepat melaju sangat kencang.",
-        sentenceWithBlank = "Kereta cepat melaju sangat kencang. (arti 快 = ________)",
+        sentenceWithBlank = "Kereta ________ melaju sangat kencang.",
         options = listOf("cepat", "halte", "bus kota", "kereta bawah tanah"),
         correctAnswer = "cepat",
         audioToSpeak = "高铁跑得非常快。"
@@ -318,7 +318,7 @@ val bab22Stage7Part2Exercises = listOf(
         targetHanzi = "请往 前走 看到 红绿灯 再往 左拐",
         targetPinyin = "Qǐngwǎng qiánzǒu kàndào hónglǜdēng zàiwǎng zuǒguǎi",
         targetTranslation = "Jalan lurus ke depan, setelah lampu merah belok kiri.",
-        sentenceWithBlank = "Jalan lurus ke depan, setelah lampu merah belok kiri. (arti 慢 = ________)",
+        sentenceWithBlank = "Arti dari 「慢」 adalah ________.",
         options = listOf("bus kota", "lambat", "kereta bawah tanah", "halte"),
         correctAnswer = "lambat",
         audioToSpeak = "请往前走看到红绿灯再往左拐。"

@@ -148,7 +148,7 @@ val bab50Stage7Part1Exercises = listOf(
         targetHanzi = "盼望 已久的 假期 终于 到了",
         targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
         targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
-        sentenceWithBlank = "Liburan yang lama dinantikan akhirnya tiba. (arti 终于 = ________)",
+        sentenceWithBlank = "Liburan yang lama dinantikan ________ tiba.",
         options = listOf("setelah", "akhirnya", "kemudian", "dahulu"),
         correctAnswer = "akhirnya",
         audioToSpeak = "盼望已久的假期终于到了。"
@@ -318,7 +318,7 @@ val bab50Stage7Part2Exercises = listOf(
         targetHanzi = "经过三个 月的努力 练习他 终于顺利 通过了 驾驶考试",
         targetPinyin = "Jīngguòsāngè yuèdenǔlì liànxítā zhōngyúshùnlì tōngguòle jiàshǐkǎoshì",
         targetTranslation = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi.",
-        sentenceWithBlank = "Setelah tiga bulan tekun berlatih, ia akhirnya lulus ujian mengemudi. (arti 终于 = ________)",
+        sentenceWithBlank = "Setelah tiga bulan tekun berlatih, ia ________ lulus ujian mengemudi.",
         options = listOf("dahulu", "kemudian", "akhirnya", "setelah"),
         correctAnswer = "akhirnya",
         audioToSpeak = "经过三个月的努力练习他终于顺利通过了驾驶考试。"

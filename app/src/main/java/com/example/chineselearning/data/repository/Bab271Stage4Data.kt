@@ -148,7 +148,7 @@ val bab271Stage4Part1Exercises = listOf(
         targetHanzi = "公交车 上请 优先 给 老人 和 孕妇 让座",
         targetPinyin = "Gōngjiāochē shàngqǐng yōuxiān gěi lǎorén hé yùnfù ràngzuò",
         targetTranslation = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil.",
-        sentenceWithBlank = "Di dalam bus mohon utamakan memberi kursi kepada lansia dan ibu hamil. (arti 优先 = ________)",
+        sentenceWithBlank = "Arti dari 「优先」 adalah ________.",
         options = listOf("poin utama", "unsur penting", "menimbang", "prioritas"),
         correctAnswer = "prioritas",
         audioToSpeak = "公交车上请优先给老人和孕妇让座。"
@@ -318,7 +318,7 @@ val bab271Stage4Part2Exercises = listOf(
         targetHanzi = "良好 睡眠 和 第二天 的 效率 密切 关联",
         targetPinyin = "Liánghǎo shuìmián hé dì'èrtiān de xiàolǜ mìqiè guānlián",
         targetTranslation = "Tidur yang baik berkaitan erat dengan efisiensi keesokan harinya.",
-        sentenceWithBlank = "Tidur yang baik berkaitan erat dengan efisiensi keesokan harinya. (arti 关联 = ________)",
+        sentenceWithBlank = "Tidur yang baik ________ erat dengan efisiensi keesokan harinya.",
         options = listOf("berkaitan", "menimbang", "poin utama", "unsur penting"),
         correctAnswer = "berkaitan",
         audioToSpeak = "良好睡眠和第二天的效率密切关联。"

@@ -148,7 +148,7 @@ val bab242Stage5Part1Exercises = listOf(
         targetHanzi = "优美的 音乐 伴随 我们 度过 愉快 夜晚",
         targetPinyin = "Yōuměide yīnyuè bànsuí wǒmen dùguò yúkuài yèwǎn",
         targetTranslation = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan.",
-        sentenceWithBlank = "Musik yang merdu mengiringi kami melewati malam yang menyenangkan. (arti 伴随 = ________)",
+        sentenceWithBlank = "Arti dari 「伴随」 adalah ________.",
         options = listOf("menyertai", "membicarakan", "bernegosiasi", "wawancara"),
         correctAnswer = "menyertai",
         audioToSpeak = "优美的音乐伴随我们度过愉快夜晚。"
@@ -318,7 +318,7 @@ val bab242Stage5Part2Exercises = listOf(
         targetHanzi = "学好 外语 可以 消除 沟通 上 的 障碍",
         targetPinyin = "Xuéhǎo wàiyǔ kěyǐ xiāochú gōutōng shàng de zhàng'ài",
         targetTranslation = "Menguasai bahasa asing dapat menghilangkan hambatan komunikasi.",
-        sentenceWithBlank = "Menguasai bahasa asing dapat menghilangkan hambatan komunikasi. (arti 益处 = ________)",
+        sentenceWithBlank = "Arti dari 「益处」 adalah ________.",
         options = listOf("wawancara", "manfaat", "membicarakan", "bernegosiasi"),
         correctAnswer = "manfaat",
         audioToSpeak = "学好外语可以消除沟通上的障碍。"

@@ -148,7 +148,7 @@ val bab236Stage5Part1Exercises = listOf(
         targetHanzi = "请 把 快递 送到 指定 的 地点",
         targetPinyin = "Qǐng bǎ kuàidì sòngdào zhǐdìng de dìdiǎn",
         targetTranslation = "Mohon antar paket ke lokasi yang telah ditentukan.",
-        sentenceWithBlank = "Mohon antar paket ke lokasi yang telah ditentukan. (arti 指定 = ________)",
+        sentenceWithBlank = "Arti dari 「指定」 adalah ________.",
         options = listOf("menikmati pemandangan", "menentukan", "suasana", "jumlah sesi"),
         correctAnswer = "menentukan",
         audioToSpeak = "请把快递送到指定的地点。"
@@ -318,7 +318,7 @@ val bab236Stage5Part2Exercises = listOf(
         targetHanzi = "跟着 路牌 指示 走 就 不会 迷路",
         targetPinyin = "Gēnzhe lùpái zhǐshì zǒu jiù búhuì mílù",
         targetTranslation = "Ikuti petunjuk rambu jalan agar tidak tersesat.",
-        sentenceWithBlank = "Ikuti petunjuk rambu jalan agar tidak tersesat. (arti 指挥 = ________)",
+        sentenceWithBlank = "Arti dari 「指挥」 adalah ________.",
         options = listOf("jumlah sesi", "mengarahkan", "menikmati pemandangan", "suasana"),
         correctAnswer = "mengarahkan",
         audioToSpeak = "跟着路牌指示走就不会迷路。"

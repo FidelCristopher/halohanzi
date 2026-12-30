@@ -148,7 +148,7 @@ val bab250Stage3Part1Exercises = listOf(
         targetHanzi = "在 危急 时刻 挺身而出 的 消防员 是 英雄",
         targetPinyin = "Zài wēijí shíkè tǐngshēn'érchū de xiāofángyuán shì yīngxióng",
         targetTranslation = "Petugas pemadam yang maju di saat genting adalah pahlawan.",
-        sentenceWithBlank = "Petugas pemadam yang maju di saat genting adalah pahlawan. (arti 英雄 = ________)",
+        sentenceWithBlank = "Petugas pemadam yang maju di saat genting adalah ________.",
         options = listOf("harmonis", "pahlawan", "lembut", "perdamaian"),
         correctAnswer = "pahlawan",
         audioToSpeak = "在危急时刻挺身而出的消防员是英雄。"
@@ -318,7 +318,7 @@ val bab250Stage3Part2Exercises = listOf(
         targetHanzi = "许多 平凡 的 岗位 也 在 默默 奉献",
         targetPinyin = "Xǔduō píngfán de gǎngwèi yě zài mòmò fèngxiàn",
         targetTranslation = "Banyak pekerjaan sederhana juga berkontribusi dalam diam.",
-        sentenceWithBlank = "Banyak pekerjaan sederhana juga berkontribusi dalam diam. (arti 亚军 = ________)",
+        sentenceWithBlank = "Arti dari 「亚军」 adalah ________.",
         options = listOf("harmonis", "perdamaian", "juara kedua", "lembut"),
         correctAnswer = "juara kedua",
         audioToSpeak = "许多平凡的岗位也在默默奉献。"

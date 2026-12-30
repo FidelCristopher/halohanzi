@@ -148,7 +148,7 @@ val bab46Stage7Part1Exercises = listOf(
         targetHanzi = "他是 位很 有名 的 教练",
         targetPinyin = "Tāshì wèihěn yǒumíng de jiàoliàn",
         targetTranslation = "Ia adalah seorang pelatih yang sangat terkenal.",
-        sentenceWithBlank = "Ia adalah seorang pelatih yang sangat terkenal. (arti 有名 = ________)",
+        sentenceWithBlank = "Ia adalah seorang pelatih yang sangat ________.",
         options = listOf("pekan olahraga", "terkenal", "atlet", "pertandingan"),
         correctAnswer = "terkenal",
         audioToSpeak = "他是位很有名的教练。"
@@ -318,7 +318,7 @@ val bab46Stage7Part2Exercises = listOf(
         targetHanzi = "这座城市 因为每年 举办国际 马拉松 比赛而 十分有名",
         targetPinyin = "Zhèzuòchéngshì yīnwèiměinián jǔbànguójì mǎlāsōng bǐsàiér shífēnyǒumíng",
         targetTranslation = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional.",
-        sentenceWithBlank = "Kota ini sangat terkenal karena setiap tahun menyelenggarakan lomba maraton internasional. (arti 有名 = ________)",
+        sentenceWithBlank = "Kota ini sangat ________ karena setiap tahun menyelenggarakan lomba maraton internasional.",
         options = listOf("pertandingan", "pekan olahraga", "atlet", "terkenal"),
         correctAnswer = "terkenal",
         audioToSpeak = "这座城市因为每年举办国际马拉松比赛而十分有名。"

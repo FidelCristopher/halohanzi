@@ -148,7 +148,7 @@ val bab238Stage3Part1Exercises = listOf(
         targetHanzi = "投资 有 风险 做 决定 前 要 谨慎",
         targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
         targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
-        sentenceWithBlank = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan. (arti 投资 = ________)",
+        sentenceWithBlank = "________ ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
         options = listOf("investasi", "harta", "keuangan", "kekayaan"),
         correctAnswer = "investasi",
         audioToSpeak = "投资有风险做决定前要谨慎。"
@@ -318,7 +318,7 @@ val bab238Stage3Part2Exercises = listOf(
         targetHanzi = "叔叔 退休 后 偶尔 用 闲钱 炒股",
         targetPinyin = "Shūshu tuìxiū hòu ǒu'ěr yòng xiánqián chǎogǔ",
         targetTranslation = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin.",
-        sentenceWithBlank = "Setelah pensiun, Paman sesekali bermain saham memakai uang dingin. (arti 股票 = ________)",
+        sentenceWithBlank = "Setelah pensiun, Paman sesekali bermain ________ memakai uang dingin.",
         options = listOf("keuangan", "saham", "kekayaan", "harta"),
         correctAnswer = "saham",
         audioToSpeak = "叔叔退休后偶尔用闲钱炒股。"

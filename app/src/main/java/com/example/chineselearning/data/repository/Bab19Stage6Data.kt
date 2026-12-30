@@ -148,7 +148,7 @@ val bab19Stage6Part1Exercises = listOf(
         targetHanzi = "这 部 电影 没意思",
         targetPinyin = "Zhè bù diànyǐng méiyìsi",
         targetTranslation = "Film ini membosankan.",
-        sentenceWithBlank = "Film ini membosankan. (arti 没意思 = ________)",
+        sentenceWithBlank = "Film ini ________.",
         options = listOf("daging", "membosankan", "rumah makan", "memesan (makanan)"),
         correctAnswer = "membosankan",
         audioToSpeak = "这部电影没意思。"
@@ -318,7 +318,7 @@ val bab19Stage6Part2Exercises = listOf(
         targetHanzi = "一个 人在 家刷 手机 真 没意思",
         targetPinyin = "Yígè rénzài jiāshuā shǒujī zhēn méiyìsi",
         targetTranslation = "Sendirian di rumah main ponsel sungguh membosankan.",
-        sentenceWithBlank = "Sendirian di rumah main ponsel sungguh membosankan. (arti 没意思 = ________)",
+        sentenceWithBlank = "Sendirian di rumah main ponsel sungguh ________.",
         options = listOf("daging", "membosankan", "memesan (makanan)", "rumah makan"),
         correctAnswer = "membosankan",
         audioToSpeak = "一个人在家刷手机真没意思。"

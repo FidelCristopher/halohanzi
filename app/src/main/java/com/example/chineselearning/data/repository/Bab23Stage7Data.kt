@@ -148,7 +148,7 @@ val bab23Stage7Part1Exercises = listOf(
         targetHanzi = "明天 我去 机场 送 你",
         targetPinyin = "Míngtiān wǒqù jīchǎng sòng nǐ",
         targetTranslation = "Besok saya mengantarmu ke bandara.",
-        sentenceWithBlank = "Besok saya mengantarmu ke bandara. (arti 送 = ________)",
+        sentenceWithBlank = "Besok saya ________mu ke bandara.",
         options = listOf("berwisata", "luar negeri", "mengantar", "pergi ke luar negeri"),
         correctAnswer = "mengantar",
         audioToSpeak = "明天我去机场送你。"
@@ -318,7 +318,7 @@ val bab23Stage7Part2Exercises = listOf(
         targetHanzi = "朋友 生日 时我 送了 她一 本书",
         targetPinyin = "Péngyou shēngrì shíwǒ sòngle tāyì běnshū",
         targetTranslation = "Saat teman ulang tahun saya memberinya sebuah buku.",
-        sentenceWithBlank = "Saat teman ulang tahun saya memberinya sebuah buku. (arti 送 = ________)",
+        sentenceWithBlank = "Arti dari 「送」 adalah ________.",
         options = listOf("pergi ke luar negeri", "mengantar", "luar negeri", "berwisata"),
         correctAnswer = "mengantar",
         audioToSpeak = "朋友生日时我送了她一本书。"

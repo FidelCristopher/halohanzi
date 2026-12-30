@@ -148,7 +148,7 @@ val bab9Stage1Part1Exercises = listOf(
         targetHanzi = "书 在 桌子 上",
         targetPinyin = "Shū zài zhuōzi shàng",
         targetTranslation = "Buku ada di atas meja.",
-        sentenceWithBlank = "Buku ada di atas meja. (arti 上 = ________)",
+        sentenceWithBlank = "Buku ada di ________ meja.",
         options = listOf("atas", "dalam", "luar", "bawah"),
         correctAnswer = "atas",
         audioToSpeak = "书在桌子上。"
@@ -318,7 +318,7 @@ val bab9Stage1Part2Exercises = listOf(
         targetHanzi = "请把 手机 放 在 桌子 上",
         targetPinyin = "Qǐngbǎ shǒujī fàng zài zhuōzi shàng",
         targetTranslation = "Tolong letakkan ponsel di atas meja.",
-        sentenceWithBlank = "Tolong letakkan ponsel di atas meja. (arti 上 = ________)",
+        sentenceWithBlank = "Tolong letakkan ponsel di ________ meja.",
         options = listOf("dalam", "luar", "bawah", "atas"),
         correctAnswer = "atas",
         audioToSpeak = "请把手机放在桌子上。"

@@ -148,7 +148,7 @@ val bab271Stage1Part1Exercises = listOf(
         targetHanzi = "会议 结束前 经理 总结 了 三条 核心 要点",
         targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
         targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
-        sentenceWithBlank = "Sebelum rapat usai, manajer merangkum tiga poin utama. (arti 要点 = ________)",
+        sentenceWithBlank = "Sebelum rapat usai, manajer merangkum tiga ________.",
         options = listOf("poin utama", "mendengarkan masukan", "menimbang", "unsur penting"),
         correctAnswer = "poin utama",
         audioToSpeak = "会议结束前经理总结了三条核心要点。"
@@ -318,7 +318,7 @@ val bab271Stage1Part2Exercises = listOf(
         targetHanzi = "沟通与 信任 是 团队 成功 的 关键 要素",
         targetPinyin = "Gōutōngyǔ xìnrèn shì tuánduì chénggōng de guānjiàn yàosù",
         targetTranslation = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim.",
-        sentenceWithBlank = "Komunikasi dan kepercayaan adalah unsur kunci keberhasilan tim. (arti 要素 = ________)",
+        sentenceWithBlank = "Arti dari 「要素」 adalah ________.",
         options = listOf("unsur penting", "menimbang", "poin utama", "mendengarkan masukan"),
         correctAnswer = "unsur penting",
         audioToSpeak = "沟通与信任是团队成功的关键要素。"

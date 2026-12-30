@@ -148,7 +148,7 @@ val bab231Stage7Part1Exercises = listOf(
         targetHanzi = "妹妹 抱着 她 最 喜欢 的 布 娃娃",
         targetPinyin = "Mèimei bàozhe tā zuì xǐhuan de bù wáwa",
         targetTranslation = "Adik perempuan memeluk boneka kain kesukaannya.",
-        sentenceWithBlank = "Adik perempuan memeluk boneka kain kesukaannya. (arti 娃娃 = ________)",
+        sentenceWithBlank = "Adik perempuan memeluk ________ kain kesukaannya.",
         options = listOf("penerbangan", "pelabuhan", "boneka", "truk barang"),
         correctAnswer = "boneka",
         audioToSpeak = "妹妹抱着她最喜欢的布娃娃。"
@@ -318,7 +318,7 @@ val bab231Stage7Part2Exercises = listOf(
         targetHanzi = "他 从 机场 给 女儿 带回 一个 娃娃",
         targetPinyin = "Tā cóng jīchǎng gěi nǚ'ér dàihuí yígè wáwa",
         targetTranslation = "Dia membawakan sebuah boneka dari bandara untuk putrinya.",
-        sentenceWithBlank = "Dia membawakan sebuah boneka dari bandara untuk putrinya. (arti 娃娃 = ________)",
+        sentenceWithBlank = "Dia membawakan sebuah ________ dari bandara untuk putrinya.",
         options = listOf("truk barang", "boneka", "pelabuhan", "penerbangan"),
         correctAnswer = "boneka",
         audioToSpeak = "他从机场给女儿带回一个娃娃。"

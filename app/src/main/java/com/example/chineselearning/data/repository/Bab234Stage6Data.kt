@@ -148,7 +148,7 @@ val bab234Stage6Part1Exercises = listOf(
         targetHanzi = "时间 不早 了 我 先 下线 休息 了",
         targetPinyin = "Shíjiān bùzǎo le wǒ xiān xiàxiàn xiūxi le",
         targetTranslation = "Sudah larut, saya offline dulu untuk beristirahat.",
-        sentenceWithBlank = "Sudah larut, saya offline dulu untuk beristirahat. (arti 下线 = ________)",
+        sentenceWithBlank = "Arti dari 「下线」 adalah ________.",
         options = listOf("komunikasi", "luring", "menyampaikan", "mengirimkan"),
         correctAnswer = "luring",
         audioToSpeak = "时间不早了我先下线休息了。"
@@ -318,7 +318,7 @@ val bab234Stage6Part2Exercises = listOf(
         targetHanzi = "通往 山顶 的 小路 非常 弯曲",
         targetPinyin = "Tōngwǎng shāndǐng de xiǎolù fēicháng wānqū",
         targetTranslation = "Jalan setapak menuju puncak gunung sangat berkelok-kelok.",
-        sentenceWithBlank = "Jalan setapak menuju puncak gunung sangat berkelok-kelok. (arti 线 = ________)",
+        sentenceWithBlank = "Arti dari 「线」 adalah ________.",
         options = listOf("kabel", "komunikasi", "mengirimkan", "menyampaikan"),
         correctAnswer = "kabel",
         audioToSpeak = "通往山顶的小路非常弯曲。"

@@ -148,7 +148,7 @@ val bab53Stage1Part1Exercises = listOf(
         targetHanzi = "你的 中文 越说 越 好",
         targetPinyin = "Nǐde Zhōngwén yuèshuō yuè hǎo",
         targetTranslation = "Bahasa Mandarinmu makin lama makin lancar.",
-        sentenceWithBlank = "Bahasa Mandarinmu makin lama makin lancar. (arti 越 = ________)",
+        sentenceWithBlank = "Arti dari 「越」 adalah ________.",
         options = listOf("bahkan", "hanya jika", "tidak hanya", "makin bertambah"),
         correctAnswer = "makin bertambah",
         audioToSpeak = "你的中文越说越好。"
@@ -318,7 +318,7 @@ val bab53Stage1Part2Exercises = listOf(
         targetHanzi = "她不但钢琴 弹得好而且 还会画 非常 漂亮的 水彩画",
         targetPinyin = "Tābúdàngāngqín tándehǎoérqiě háihuìhuà fēicháng piàoliangde shuǐcǎihuà",
         targetTranslation = "Ia tidak hanya pandai main piano, tapi juga bisa melukis cat air yang indah.",
-        sentenceWithBlank = "Ia tidak hanya pandai main piano, tapi juga bisa melukis cat air yang indah. (arti 而且 = ________)",
+        sentenceWithBlank = "Arti dari 「而且」 adalah ________.",
         options = listOf("makin bertambah", "bahkan", "tidak hanya", "hanya jika"),
         correctAnswer = "bahkan",
         audioToSpeak = "她不但钢琴弹得好而且还会画非常漂亮的水彩画。"

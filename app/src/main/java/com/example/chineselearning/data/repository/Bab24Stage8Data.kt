@@ -148,7 +148,7 @@ val bab24Stage8Part1Exercises = listOf(
         targetHanzi = "这 道 题 不太 难",
         targetPinyin = "Zhè dào tí bútài nán",
         targetTranslation = "Soal ini tidak terlalu sulit.",
-        sentenceWithBlank = "Soal ini tidak terlalu sulit. (arti 题 = ________)",
+        sentenceWithBlank = "________ ini tidak terlalu sulit.",
         options = listOf("kelas", "soal", "SMA", "ruang kelas"),
         correctAnswer = "soal",
         audioToSpeak = "这道题不太难。"
@@ -318,7 +318,7 @@ val bab24Stage8Part2Exercises = listOf(
         targetHanzi = "今天的 练习 题我 全都 做完 了",
         targetPinyin = "Jīntiānde liànxí tíwǒ quándōu zuòwán le",
         targetTranslation = "Semua soal latihan hari ini sudah saya selesaikan.",
-        sentenceWithBlank = "Semua soal latihan hari ini sudah saya selesaikan. (arti 题 = ________)",
+        sentenceWithBlank = "Semua ________ latihan hari ini sudah saya selesaikan.",
         options = listOf("kelas", "ruang kelas", "soal", "SMA"),
         correctAnswer = "soal",
         audioToSpeak = "今天的练习题我全都做完了。"

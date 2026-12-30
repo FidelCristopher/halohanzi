@@ -148,7 +148,7 @@ val bab240Stage1Part1Exercises = listOf(
         targetHanzi = "这本 新 出版 的 小说 非常 畅销",
         targetPinyin = "Zhèběn xīn chūbǎn de xiǎoshuō fēicháng chàngxiāo",
         targetTranslation = "Novel yang baru terbit ini sangat laris manis.",
-        sentenceWithBlank = "Novel yang baru terbit ini sangat laris manis. (arti 畅销 = ________)",
+        sentenceWithBlank = "Novel yang baru terbit ini sangat ________.",
         options = listOf("pasar saham", "laris manis", "produk olahan", "mempromosikan"),
         correctAnswer = "laris manis",
         audioToSpeak = "这本新出版的小说非常畅销。"
@@ -318,7 +318,7 @@ val bab240Stage1Part2Exercises = listOf(
         targetHanzi = "我们 平时 应该 尽量 少用 塑料 制品",
         targetPinyin = "Wǒmen píngshí yīnggāi jǐnliàng shǎoyòng sùliào zhìpǐn",
         targetTranslation = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik.",
-        sentenceWithBlank = "Sehari-hari kita sebaiknya mengurangi penggunaan produk plastik. (arti 推销 = ________)",
+        sentenceWithBlank = "Arti dari 「推销」 adalah ________.",
         options = listOf("mempromosikan", "pasar saham", "produk olahan", "laris manis"),
         correctAnswer = "mempromosikan",
         audioToSpeak = "我们平时应该尽量少用塑料制品。"

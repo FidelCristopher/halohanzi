@@ -148,7 +148,7 @@ val bab50Stage4Part1Exercises = listOf(
         targetHanzi = "我在 门口 等 了 半天",
         targetPinyin = "Wǒzài ménkǒu děng le bàntiān",
         targetTranslation = "Saya sudah menunggu lama di depan pintu.",
-        sentenceWithBlank = "Saya sudah menunggu lama di depan pintu. (arti 半天 = ________)",
+        sentenceWithBlank = "Arti dari 「半天」 adalah ________.",
         options = listOf("kemudian", "setengah hari", "dahulu", "setelah"),
         correctAnswer = "setengah hari",
         audioToSpeak = "我在门口等了半天。"
@@ -318,7 +318,7 @@ val bab50Stage4Part2Exercises = listOf(
         targetHanzi = "这张 合照是 前年夏天 我们去 云南旅游 时拍的",
         targetPinyin = "Zhèzhāng hézhàoshì qiánniánxiàtiān wǒmenqù Yúnnánlǚyóu shípāide",
         targetTranslation = "Foto bersama ini diambil dua tahun lalu saat kami berwisata ke Yunnan.",
-        sentenceWithBlank = "Foto bersama ini diambil dua tahun lalu saat kami berwisata ke Yunnan. (arti 前天 = ________)",
+        sentenceWithBlank = "Arti dari 「前天」 adalah ________.",
         options = listOf("setelah", "dahulu", "kemarin lusa", "kemudian"),
         correctAnswer = "kemarin lusa",
         audioToSpeak = "这张合照是前年夏天我们去云南旅游时拍的。"

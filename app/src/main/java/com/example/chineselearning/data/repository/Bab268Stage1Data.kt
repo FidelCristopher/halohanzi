@@ -148,7 +148,7 @@ val bab268Stage1Part1Exercises = listOf(
         targetHanzi = "保持 良好 睡眠 对 身体健康 极为 重要",
         targetPinyin = "Bǎochí liánghǎo shuìmián duì shēntǐjiànkāng jíwéi zhòngyào",
         targetTranslation = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh.",
-        sentenceWithBlank = "Menjaga tidur yang baik sangat amat penting bagi kesehatan tubuh. (arti 极为 = ________)",
+        sentenceWithBlank = "Menjaga tidur yang baik ________ penting bagi kesehatan tubuh.",
         options = listOf("ekstrem", "penuh", "sangat amat", "hebat"),
         correctAnswer = "sangat amat",
         audioToSpeak = "保持良好睡眠对身体健康极为重要。"
@@ -318,7 +318,7 @@ val bab268Stage1Part2Exercises = listOf(
         targetHanzi = "刚 吃饱 饭 不要 立刻 进行 剧烈 运动",
         targetPinyin = "Gāng chībǎo fàn búyào lìkè jìnxíng jùliè yùndòng",
         targetTranslation = "Baru selesai makan jangan langsung melakukan olahraga berat.",
-        sentenceWithBlank = "Baru selesai makan jangan langsung melakukan olahraga berat. (arti 极端 = ________)",
+        sentenceWithBlank = "Arti dari 「极端」 adalah ________.",
         options = listOf("penuh", "hebat", "sangat amat", "ekstrem"),
         correctAnswer = "ekstrem",
         audioToSpeak = "刚吃饱饭不要立刻进行剧烈运动。"

@@ -148,7 +148,7 @@ val bab22Stage2Part1Exercises = listOf(
         targetHanzi = "前面 就 是 车站",
         targetPinyin = "Qiánmiàn jiù shì chēzhàn",
         targetTranslation = "Di depan persis adalah halte.",
-        sentenceWithBlank = "Di depan persis adalah halte. (arti 车站 = ________)",
+        sentenceWithBlank = "Di depan persis adalah ________.",
         options = listOf("halte", "kereta bawah tanah", "stasiun", "bus kota"),
         correctAnswer = "halte",
         audioToSpeak = "前面就是车站。"
@@ -318,7 +318,7 @@ val bab22Stage2Part2Exercises = listOf(
         targetHanzi = "我家离 公交 车站 只要 走三 分钟",
         targetPinyin = "Wǒjiālí gōngjiāo chēzhàn zhǐyào zǒusān fēnzhōng",
         targetTranslation = "Rumah saya ke halte bus hanya tiga menit jalan kaki.",
-        sentenceWithBlank = "Rumah saya ke halte bus hanya tiga menit jalan kaki. (arti 车站 = ________)",
+        sentenceWithBlank = "Rumah saya ke ________ bus hanya tiga menit jalan kaki.",
         options = listOf("kereta bawah tanah", "stasiun", "halte", "bus kota"),
         correctAnswer = "halte",
         audioToSpeak = "我家离公交车站只要走三分钟。"

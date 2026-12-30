@@ -148,7 +148,7 @@ val bab249Stage5Part1Exercises = listOf(
         targetHanzi = "无论 多 着急 过马路 都 不能 闯 红灯",
         targetPinyin = "Wúlùn duō zháojí guòmǎlù dōu bùnéng chuǎng hóngdēng",
         targetTranslation = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah.",
-        sentenceWithBlank = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah. (arti 闯 = ________)",
+        sentenceWithBlank = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh ________ lampu merah.",
         options = listOf("interaksi sosial", "dalam dan luar negeri", "menerobos", "diplomasi"),
         correctAnswer = "menerobos",
         audioToSpeak = "无论多着急过马路都不能闯红灯。"
@@ -318,7 +318,7 @@ val bab249Stage5Part2Exercises = listOf(
         targetHanzi = "他 最近 太忙 连 吃饭 都顾 不 上",
         targetPinyin = "Tā zuìjìn tàimáng lián chīfàn dōugù bú shàng",
         targetTranslation = "Dia belakangan terlalu sibuk sampai tidak sempat mengurus makan.",
-        sentenceWithBlank = "Dia belakangan terlalu sibuk sampai tidak sempat mengurus makan. (arti 夺 = ________)",
+        sentenceWithBlank = "Arti dari 「夺」 adalah ________.",
         options = listOf("diplomasi", "merebut", "interaksi sosial", "dalam dan luar negeri"),
         correctAnswer = "merebut",
         audioToSpeak = "他最近太忙连吃饭都顾不上。"

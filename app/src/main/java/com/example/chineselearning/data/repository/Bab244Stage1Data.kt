@@ -148,7 +148,7 @@ val bab244Stage1Part1Exercises = listOf(
         targetHanzi = "很多 手机 厂商 今年 推出了 折叠屏 手机",
         targetPinyin = "Hěnduō shǒujī chǎngshāng jīnnián tuīchūle zhédiépíng shǒujī",
         targetTranslation = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat.",
-        sentenceWithBlank = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat. (arti 厂商 = ________)",
+        sentenceWithBlank = "Arti dari 「厂商」 adalah ________.",
         options = listOf("mengalami kerugian", "memperluas", "mendirikan usaha", "pabrikan"),
         correctAnswer = "pabrikan",
         audioToSpeak = "很多手机厂商今年推出了折叠屏手机。"
@@ -318,7 +318,7 @@ val bab244Stage1Part2Exercises = listOf(
         targetHanzi = "公司 计划 明年 把 业务 扩展 到 东南亚",
         targetPinyin = "Gōngsī jìhuà míngnián bǎ yèwù kuòzhǎn dào Dōngnányà",
         targetTranslation = "Perusahaan berencana memperluas bisnis ke Asia Tenggara tahun depan.",
-        sentenceWithBlank = "Perusahaan berencana memperluas bisnis ke Asia Tenggara tahun depan. (arti 创办 = ________)",
+        sentenceWithBlank = "Arti dari 「创办」 adalah ________.",
         options = listOf("mendirikan usaha", "mengalami kerugian", "memperluas", "pabrikan"),
         correctAnswer = "mendirikan usaha",
         audioToSpeak = "公司计划明年把业务扩展到东南亚。"

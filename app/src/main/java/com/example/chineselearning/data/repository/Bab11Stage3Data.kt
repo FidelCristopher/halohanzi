@@ -148,7 +148,7 @@ val bab11Stage3Part1Exercises = listOf(
         targetHanzi = "我 每天 学习 中文",
         targetPinyin = "Wǒ měitiān xuéxí Zhōngwén",
         targetTranslation = "Saya setiap hari belajar bahasa Mandarin.",
-        sentenceWithBlank = "Saya setiap hari belajar bahasa Mandarin. (arti 学习 = ________)",
+        sentenceWithBlank = "Saya setiap hari ________ bahasa Mandarin.",
         options = listOf("sekolah menengah", "sekolah dasar (SD)", "belajar", "sekolah"),
         correctAnswer = "belajar",
         audioToSpeak = "我每天学习中文。"
@@ -318,7 +318,7 @@ val bab11Stage3Part2Exercises = listOf(
         targetHanzi = "大家 一起 学习 进步 会更 快",
         targetPinyin = "Dàjiā yìqǐ xuéxí jìnbù huìgèng kuài",
         targetTranslation = "Belajar bersama-sama kemajuannya akan lebih cepat.",
-        sentenceWithBlank = "Belajar bersama-sama kemajuannya akan lebih cepat. (arti 学习 = ________)",
+        sentenceWithBlank = "________ bersama-sama kemajuannya akan lebih cepat.",
         options = listOf("sekolah dasar (SD)", "sekolah", "sekolah menengah", "belajar"),
         correctAnswer = "belajar",
         audioToSpeak = "大家一起学习进步会更快。"

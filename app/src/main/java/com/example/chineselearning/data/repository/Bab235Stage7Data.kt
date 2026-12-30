@@ -148,7 +148,7 @@ val bab235Stage7Part1Exercises = listOf(
         targetHanzi = "今天 的 积累 日后 一定 会 派上用场",
         targetPinyin = "Jīntiān de jīlěi rìhòu yídìng huì pàishàngyòngchǎng",
         targetTranslation = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna.",
-        sentenceWithBlank = "Bekal yang dikumpulkan hari ini kelak pasti akan berguna. (arti 日后 = ________)",
+        sentenceWithBlank = "Arti dari 「日后」 adalah ________.",
         options = listOf("progres", "awal", "di masa depan", "langkah"),
         correctAnswer = "di masa depan",
         audioToSpeak = "今天的积累日后一定会派上用场。"
@@ -318,7 +318,7 @@ val bab235Stage7Part2Exercises = listOf(
         targetHanzi = "希望 日后 我们 还 有 机会 再 合作",
         targetPinyin = "Xīwàng rìhòu wǒmen hái yǒu jīhuì zài hézuò",
         targetTranslation = "Semoga kelak kita masih punya kesempatan bekerja sama lagi.",
-        sentenceWithBlank = "Semoga kelak kita masih punya kesempatan bekerja sama lagi. (arti 日后 = ________)",
+        sentenceWithBlank = "Arti dari 「日后」 adalah ________.",
         options = listOf("langkah", "awal", "di masa depan", "progres"),
         correctAnswer = "di masa depan",
         audioToSpeak = "希望日后我们还有机会再合作。"

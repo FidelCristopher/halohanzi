@@ -148,7 +148,7 @@ val bab247Stage3Part1Exercises = listOf(
         targetHanzi = "老师 耐心地 帮 我 纠正 了 发音 错误",
         targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
         targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
-        sentenceWithBlank = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan. (arti 纠正 = ________)",
+        sentenceWithBlank = "Guru dengan sabar membantu saya ________ kesalahan pelafalan.",
         options = listOf("mengecek", "kasus", "arsip", "memperbaiki"),
         correctAnswer = "memperbaiki",
         audioToSpeak = "老师耐心地帮我纠正了发音错误。"
@@ -318,7 +318,7 @@ val bab247Stage3Part2Exercises = listOf(
         targetHanzi = "领导 听取 大家 建议 后 做出 正确 决策",
         targetPinyin = "Lǐngdǎo tīngqǔ dàjiā jiànyì hòu zuòchū zhèngquè juécè",
         targetTranslation = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat.",
-        sentenceWithBlank = "Setelah mendengar saran semua orang, pimpinan mengambil keputusan tepat. (arti 投诉 = ________)",
+        sentenceWithBlank = "Arti dari 「投诉」 adalah ________.",
         options = listOf("kasus", "mengajukan keluhan", "arsip", "mengecek"),
         correctAnswer = "mengajukan keluhan",
         audioToSpeak = "领导听取大家建议后做出正确决策。"

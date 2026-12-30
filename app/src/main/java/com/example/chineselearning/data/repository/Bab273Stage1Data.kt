@@ -148,7 +148,7 @@ val bab273Stage1Part1Exercises = listOf(
         targetHanzi = "积累 常用 成语 能让 中文 表达 更 地道",
         targetPinyin = "Jīlěi chángyòng chéngyǔ néngràng Zhōngwén biǎodá gèng dìdào",
         targetTranslation = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami.",
-        sentenceWithBlank = "Mengumpulkan idiom umum membuat ungkapan Mandarin lebih alami. (arti 成语 = ________)",
+        sentenceWithBlank = "Mengumpulkan ________ umum membuat ungkapan Mandarin lebih alami.",
         options = listOf("serba bisa", "lancar jaya tanpa hambatan", "idiom", "beribu-ribu"),
         correctAnswer = "idiom",
         audioToSpeak = "积累常用成语能让中文表达更地道。"
@@ -318,7 +318,7 @@ val bab273Stage1Part2Exercises = listOf(
         targetHanzi = "表妹 会 画画 会 弹琴 真是 多才多艺",
         targetPinyin = "Biǎomèi huì huàhuà huì tánqín zhēnshì duōcáiduōyì",
         targetTranslation = "Sepupu bisa melukis dan main piano, sungguh multitalenta.",
-        sentenceWithBlank = "Sepupu bisa melukis dan main piano, sungguh multitalenta. (arti 一帆风顺 = ________)",
+        sentenceWithBlank = "Arti dari 「一帆风顺」 adalah ________.",
         options = listOf("idiom", "lancar jaya tanpa hambatan", "serba bisa", "beribu-ribu"),
         correctAnswer = "lancar jaya tanpa hambatan",
         audioToSpeak = "表妹会画画会弹琴真是多才多艺。"

@@ -148,7 +148,7 @@ val bab262Stage3Part1Exercises = listOf(
         targetHanzi = "山间 小溪 的 泉水 非常 清能 看见 小鱼",
         targetPinyin = "Shānjiān xiǎoxī de quánshuǐ fēicháng qīngnéng kànjiàn xiǎoyú",
         targetTranslation = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat.",
-        sentenceWithBlank = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat. (arti 清 = ________)",
+        sentenceWithBlank = "Air mata air sungai gunung sangat ________ sampai ikan kecil terlihat.",
         options = listOf("jernih", "tertulis", "bahasa ibu", "profil singkat"),
         correctAnswer = "jernih",
         audioToSpeak = "山间小溪的泉水非常清能看见小鱼。"
@@ -318,7 +318,7 @@ val bab262Stage3Part2Exercises = listOf(
         targetHanzi = "今天 天气 晴朗 非常 适合 去 郊外 放风筝",
         targetPinyin = "Jīntiān tiānqì qínglǎng fēicháng shìhé qù jiāowài fàngfēngzheng",
         targetTranslation = "Cuaca hari ini cerah, sangat cocok bermain layang-layang di luar kota.",
-        sentenceWithBlank = "Cuaca hari ini cerah, sangat cocok bermain layang-layang di luar kota. (arti 清晰 = ________)",
+        sentenceWithBlank = "Arti dari 「清晰」 adalah ________.",
         options = listOf("tertulis", "bahasa ibu", "jelas dan tajam", "profil singkat"),
         correctAnswer = "jelas dan tajam",
         audioToSpeak = "今天天气晴朗非常适合去郊外放风筝。"

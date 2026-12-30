@@ -148,7 +148,7 @@ val bab233Stage4Part1Exercises = listOf(
         targetHanzi = "我们 要 制定 一个 切实 可行 的 计划",
         targetPinyin = "Wǒmen yào zhìdìng yígè qièshí kěxíng de jìhuà",
         targetTranslation = "Kita harus menyusun rencana yang realistis dan dapat dijalankan.",
-        sentenceWithBlank = "Kita harus menyusun rencana yang realistis dan dapat dijalankan. (arti 切实 = ________)",
+        sentenceWithBlank = "Arti dari 「切实」 adalah ________.",
         options = listOf("akurat dan tepat", "realistis dan nyata", "mengukur", "menguji"),
         correctAnswer = "realistis dan nyata",
         audioToSpeak = "我们要制定一个切实可行的计划。"
@@ -318,7 +318,7 @@ val bab233Stage4Part2Exercises = listOf(
         targetHanzi = "看 高清 视频 会 消耗 很多 手机 流量",
         targetPinyin = "Kàn gāoqīng shìpín huì xiāohào hěnduō shǒujī liúliàng",
         targetTranslation = "Menonton video HD akan menghabiskan banyak kuota data ponsel.",
-        sentenceWithBlank = "Menonton video HD akan menghabiskan banyak kuota data ponsel. (arti 实惠 = ________)",
+        sentenceWithBlank = "Arti dari 「实惠」 adalah ________.",
         options = listOf("akurat dan tepat", "hemat", "menguji", "mengukur"),
         correctAnswer = "hemat",
         audioToSpeak = "看高清视频会消耗很多手机流量。"

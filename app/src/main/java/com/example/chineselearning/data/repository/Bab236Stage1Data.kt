@@ -148,7 +148,7 @@ val bab236Stage1Part1Exercises = listOf(
         targetHanzi = "周末 电影院 增加了 不少 热门 场次",
         targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
         targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
-        sentenceWithBlank = "Akhir pekan bioskop menambah banyak jadwal tayang populer. (arti 场次 = ________)",
+        sentenceWithBlank = "Arti dari 「场次」 adalah ________.",
         options = listOf("suasana", "megah", "jumlah sesi", "menikmati pemandangan"),
         correctAnswer = "jumlah sesi",
         audioToSpeak = "周末电影院增加了不少热门场次。"
@@ -318,7 +318,7 @@ val bab236Stage1Part2Exercises = listOf(
         targetHanzi = "春天 我们 去 公园 观赏 樱花 吧",
         targetPinyin = "Chūntiān wǒmen qù gōngyuán guānshǎng yīnghuā ba",
         targetTranslation = "Musim semi ayo kita pergi ke taman menikmati bunga sakura.",
-        sentenceWithBlank = "Musim semi ayo kita pergi ke taman menikmati bunga sakura. (arti 场面 = ________)",
+        sentenceWithBlank = "Arti dari 「场面」 adalah ________.",
         options = listOf("menikmati pemandangan", "jumlah sesi", "megah", "suasana"),
         correctAnswer = "suasana",
         audioToSpeak = "春天我们去公园观赏樱花吧。"

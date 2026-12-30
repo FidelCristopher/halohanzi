@@ -148,7 +148,7 @@ val bab41Stage3Part1Exercises = listOf(
         targetHanzi = "请听 下面 这 段 对话",
         targetPinyin = "Qǐngtīng xiàmiàn zhè duàn duìhuà",
         targetTranslation = "Silakan dengarkan dialog berikut ini.",
-        sentenceWithBlank = "Silakan dengarkan dialog berikut ini. (arti 对话 = ________)",
+        sentenceWithBlank = "Arti dari 「对话」 adalah ________.",
         options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "dialog percakapan"),
         correctAnswer = "dialog percakapan",
         audioToSpeak = "请听下面这段对话。"
@@ -318,7 +318,7 @@ val bab41Stage3Part2Exercises = listOf(
         targetHanzi = "老师讲得 非常 生动 同学 们听得 津津有味",
         targetPinyin = "Lǎoshījiǎngde fēicháng shēngdòng tóngxué mentīngde jīnjīnyǒuwèi",
         targetTranslation = "Guru menjelaskan dengan sangat hidup sehingga siswa menyimak antusias.",
-        sentenceWithBlank = "Guru menjelaskan dengan sangat hidup sehingga siswa menyimak antusias. (arti 讲 = ________)",
+        sentenceWithBlank = "Arti dari 「讲」 adalah ________.",
         options = listOf("bahasa", "kamus bahasa", "kalimat (satuan)", "berbicara"),
         correctAnswer = "berbicara",
         audioToSpeak = "老师讲得非常生动同学们听得津津有味。"

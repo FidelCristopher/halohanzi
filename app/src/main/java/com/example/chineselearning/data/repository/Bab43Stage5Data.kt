@@ -148,7 +148,7 @@ val bab43Stage5Part1Exercises = listOf(
         targetHanzi = "快递 今天 上午 收到 了",
         targetPinyin = "Kuàidì jīntiān shàngwǔ shōudào le",
         targetTranslation = "Paket kurir sudah diterima pagi ini.",
-        sentenceWithBlank = "Paket kurir sudah diterima pagi ini. (arti 收到 = ________)",
+        sentenceWithBlank = "Arti dari 「收到」 adalah ________.",
         options = listOf("situs web", "headphone", "buku elektronik", "menerima kiriman"),
         correctAnswer = "menerima kiriman",
         audioToSpeak = "快递今天上午收到了。"
@@ -318,7 +318,7 @@ val bab43Stage5Part2Exercises = listOf(
         targetHanzi = "她的公益 项目 受到了 社会 各界的 一致好评",
         targetPinyin = "Tādegōngyì xiàngmù shòudàole shèhuì gèjiède yízhìhǎopíng",
         targetTranslation = "Proyek sosialnya mendapat pujian serempak dari berbagai kalangan masyarakat.",
-        sentenceWithBlank = "Proyek sosialnya mendapat pujian serempak dari berbagai kalangan masyarakat. (arti 受到 = ________)",
+        sentenceWithBlank = "Arti dari 「受到」 adalah ________.",
         options = listOf("situs web", "headphone", "mendapat sambutan", "buku elektronik"),
         correctAnswer = "mendapat sambutan",
         audioToSpeak = "她的公益项目受到了社会各界的一致好评。"

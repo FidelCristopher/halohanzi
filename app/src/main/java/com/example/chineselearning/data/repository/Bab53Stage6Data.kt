@@ -148,7 +148,7 @@ val bab53Stage6Part1Exercises = listOf(
         targetHanzi = "我以为 今天 是 星期五 呢",
         targetPinyin = "Wǒyǐwéi jīntiān shì xīngqīwǔ ne",
         targetTranslation = "Saya mengira hari ini hari Jumat lho.",
-        sentenceWithBlank = "Saya mengira hari ini hari Jumat lho. (arti 直到 = ________)",
+        sentenceWithBlank = "Arti dari 「直到」 adalah ________.",
         options = listOf("bahkan", "tidak hanya", "makin bertambah", "hingga"),
         correctAnswer = "hingga",
         audioToSpeak = "我以为今天是星期五呢。"
@@ -318,7 +318,7 @@ val bab53Stage6Part2Exercises = listOf(
         targetHanzi = "昨晚她 一直忙到 深夜直到把 演讲稿 修改满意 才去睡觉",
         targetPinyin = "Zuówǎntā yìzhímángdào shēnyèzhídàobǎ yǎnjiǎnggǎo xiūgǎimǎnyì cáiqùshuìjiào",
         targetTranslation = "Semalam ia terus sibuk sampai larut hingga naskah pidatonya rampung baru tidur.",
-        sentenceWithBlank = "Semalam ia terus sibuk sampai larut hingga naskah pidatonya rampung baru tidur. (arti 除了 = ________)",
+        sentenceWithBlank = "Arti dari 「除了」 adalah ________.",
         options = listOf("makin bertambah", "selain", "bahkan", "tidak hanya"),
         correctAnswer = "selain",
         audioToSpeak = "昨晚她一直忙到深夜直到把演讲稿修改满意才去睡觉。"

@@ -148,7 +148,7 @@ val bab262Stage7Part1Exercises = listOf(
         targetHanzi = "周末 妈妈用 面粉 和 鸡蛋 做了 香甜 松饼",
         targetPinyin = "Zhōumò māmayòng miànfěn hé jīdàn zuòle xiāngtián sōngbǐng",
         targetTranslation = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur.",
-        sentenceWithBlank = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur. (arti 面粉 = ________)",
+        sentenceWithBlank = "Akhir pekan Ibu membuat panekuk manis dari ________ dan telur.",
         options = listOf("tertulis", "bahasa ibu", "tepung terigu", "profil singkat"),
         correctAnswer = "tepung terigu",
         audioToSpeak = "周末妈妈用面粉和鸡蛋做了香甜松饼。"
@@ -318,7 +318,7 @@ val bab262Stage7Part2Exercises = listOf(
         targetHanzi = "包 饺子 之前 先把 面粉 加水 揉成 面团",
         targetPinyin = "Bāo jiǎozi zhīqián xiānbǎ miànfěn jiāshuǐ róuchéng miàntuán",
         targetTranslation = "Sebelum membuat pangsit, uleni tepung terigu dengan air menjadi adonan.",
-        sentenceWithBlank = "Sebelum membuat pangsit, uleni tepung terigu dengan air menjadi adonan. (arti 面粉 = ________)",
+        sentenceWithBlank = "Sebelum membuat pangsit, uleni ________ dengan air menjadi adonan.",
         options = listOf("bahasa ibu", "profil singkat", "tertulis", "tepung terigu"),
         correctAnswer = "tepung terigu",
         audioToSpeak = "包饺子之前先把面粉加水揉成面团。"

@@ -148,7 +148,7 @@ val bab35Stage5Part1Exercises = listOf(
         targetHanzi = "我 帮 你 搬 箱子",
         targetPinyin = "Wǒ bāng nǐ bān xiāngzi",
         targetTranslation = "Saya bantu kamu mengangkat kotak.",
-        sentenceWithBlank = "Saya bantu kamu mengangkat kotak. (arti 搬 = ________)",
+        sentenceWithBlank = "Arti dari 「搬」 adalah ________.",
         options = listOf("kamar mandi", "rumah", "memindahkan", "ruangan"),
         correctAnswer = "memindahkan",
         audioToSpeak = "我帮你搬箱子。"
@@ -318,7 +318,7 @@ val bab35Stage5Part2Exercises = listOf(
         targetHanzi = "下个周末 我们要 搬家到离 公司 更近的 小区",
         targetPinyin = "Xiàgèzhōumò wǒmenyào bānjiādàolí gōngsī gèngjìnde xiǎoqū",
         targetTranslation = "Akhir pekan depan kami pindah rumah ke kompleks yang lebih dekat kantor.",
-        sentenceWithBlank = "Akhir pekan depan kami pindah rumah ke kompleks yang lebih dekat kantor. (arti 搬家 = ________)",
+        sentenceWithBlank = "Akhir pekan depan kami ________ ke kompleks yang lebih dekat kantor.",
         options = listOf("ruangan", "kamar mandi", "rumah", "pindah rumah"),
         correctAnswer = "pindah rumah",
         audioToSpeak = "下个周末我们要搬家到离公司更近的小区。"

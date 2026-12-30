@@ -148,7 +148,7 @@ val bab52Stage5Part1Exercises = listOf(
         targetHanzi = "找到 合适 方法 事半功倍",
         targetPinyin = "Zhǎodào héshì fāngfǎ shìbàngōngbèi",
         targetTranslation = "Menemukan metode yang tepat membuat hasil berlipat ganda.",
-        sentenceWithBlank = "Menemukan metode yang tepat membuat hasil berlipat ganda. (arti 发展 = ________)",
+        sentenceWithBlank = "Arti dari 「发展」 adalah ________.",
         options = listOf("oleh (penanda pasif)", "kemajuan", "berubah menjadi", "partikel disposisi bǎ"),
         correctAnswer = "kemajuan",
         audioToSpeak = "找到合适方法事半功倍。"
@@ -318,7 +318,7 @@ val bab52Stage5Part2Exercises = listOf(
         targetHanzi = "随着科技 快速发展 人们的 日常出行 变得越来越 便捷",
         targetPinyin = "Suízhekējì kuàisùfāzhǎn rénmende rìchángchūxíng biàndeyuèláiyuè biànjié",
         targetTranslation = "Seiring perkembangan pesat teknologi, mobilitas harian makin praktis.",
-        sentenceWithBlank = "Seiring perkembangan pesat teknologi, mobilitas harian makin praktis. (arti 方法 = ________)",
+        sentenceWithBlank = "Arti dari 「方法」 adalah ________.",
         options = listOf("oleh (penanda pasif)", "metode", "berubah menjadi", "partikel disposisi bǎ"),
         correctAnswer = "metode",
         audioToSpeak = "随着科技快速发展人们的日常出行变得越来越便捷。"

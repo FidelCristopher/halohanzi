@@ -148,7 +148,7 @@ val bab261Stage4Part1Exercises = listOf(
         targetHanzi = "培训班 的 学员们 都 在 认真 练习 口语",
         targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
         targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
-        sentenceWithBlank = "Para peserta kursus semuanya serius berlatih berbicara. (arti 学会 = ________)",
+        sentenceWithBlank = "Arti dari 「学会」 adalah ________.",
         options = listOf("himpunan ilmiah", "konsep", "membayangkan", "alur pemikiran"),
         correctAnswer = "himpunan ilmiah",
         audioToSpeak = "培训班的学员们都在认真练习口语。"
@@ -318,7 +318,7 @@ val bab261Stage4Part2Exercises = listOf(
         targetHanzi = "他 受邀 加入了 全国 计算机 学会",
         targetPinyin = "Tā shòuyāo jiārùle quánguó jìsuànjī xuéhuì",
         targetTranslation = "Dia diundang bergabung ke himpunan ilmu komputer nasional.",
-        sentenceWithBlank = "Dia diundang bergabung ke himpunan ilmu komputer nasional. (arti 学员 = ________)",
+        sentenceWithBlank = "Arti dari 「学员」 adalah ________.",
         options = listOf("konsep", "peserta pelatihan", "membayangkan", "alur pemikiran"),
         correctAnswer = "peserta pelatihan",
         audioToSpeak = "他受邀加入了全国计算机学会。"

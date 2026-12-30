@@ -148,7 +148,7 @@ val bab253Stage3Part1Exercises = listOf(
         targetHanzi = "导游 带领 我们 参观 了 古老的 博物馆",
         targetPinyin = "Dǎoyóu dàilǐng wǒmen cānguān le gǔlǎode bówùguǎn",
         targetTranslation = "Pemandu wisata membawa kami mengunjungi museum kuno.",
-        sentenceWithBlank = "Pemandu wisata membawa kami mengunjungi museum kuno. (arti 带领 = ________)",
+        sentenceWithBlank = "Arti dari 「带领」 adalah ________.",
         options = listOf("wilayah", "memimpin", "lokal", "wilayah perairan laut"),
         correctAnswer = "memimpin",
         audioToSpeak = "导游带领我们参观了古老的博物馆。"
@@ -318,7 +318,7 @@ val bab253Stage3Part2Exercises = listOf(
         targetHanzi = "爷爷 退休 后 加入了 社区 书法 协会",
         targetPinyin = "Yéye tuìxiū hòu jiārùle shèqū shūfǎ xiéhuì",
         targetTranslation = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas.",
-        sentenceWithBlank = "Setelah pensiun, Kakek bergabung dengan perkumpulan kaligrafi komunitas. (arti 率领 = ________)",
+        sentenceWithBlank = "Arti dari 「率领」 adalah ________.",
         options = listOf("wilayah perairan laut", "memimpin rombongan", "wilayah", "lokal"),
         correctAnswer = "memimpin rombongan",
         audioToSpeak = "爷爷退休后加入了社区书法协会。"

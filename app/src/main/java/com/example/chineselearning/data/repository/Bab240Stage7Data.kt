@@ -148,7 +148,7 @@ val bab240Stage7Part1Exercises = listOf(
         targetHanzi = "清晨 温暖的 阳光 射 进 了 卧室",
         targetPinyin = "Qīngchén wēnnuǎnde yángguāng shè jìn le wòshì",
         targetTranslation = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur.",
-        sentenceWithBlank = "Sinar matahari pagi yang hangat memancar masuk ke kamar tidur. (arti 射 = ________)",
+        sentenceWithBlank = "Arti dari 「射」 adalah ________.",
         options = listOf("menembak", "mempromosikan", "produk olahan", "laris manis"),
         correctAnswer = "menembak",
         audioToSpeak = "清晨温暖的阳光射进了卧室。"
@@ -318,7 +318,7 @@ val bab240Stage7Part2Exercises = listOf(
         targetHanzi = "前锋 抓住 机会 一脚 把 球 射进 球门",
         targetPinyin = "Qiánfēng zhuāzhù jīhuì yìjiǎo bǎ qiú shèjìn qiúmén",
         targetTranslation = "Penyerang memanfaatkan peluang dan menendang bola masuk ke gawang.",
-        sentenceWithBlank = "Penyerang memanfaatkan peluang dan menendang bola masuk ke gawang. (arti 射 = ________)",
+        sentenceWithBlank = "Arti dari 「射」 adalah ________.",
         options = listOf("produk olahan", "mempromosikan", "laris manis", "menembak"),
         correctAnswer = "menembak",
         audioToSpeak = "前锋抓住机会一脚把球射进球门。"

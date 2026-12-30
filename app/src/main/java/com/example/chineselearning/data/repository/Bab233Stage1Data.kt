@@ -148,7 +148,7 @@ val bab233Stage1Part1Exercises = listOf(
         targetHanzi = "工人 正在 用 尺子 测量 房间 宽度",
         targetPinyin = "Gōngrén zhèngzài yòng chǐzi cèliáng fángjiān kuāndù",
         targetTranslation = "Pekerja sedang mengukur lebar ruangan dengan penggaris.",
-        sentenceWithBlank = "Pekerja sedang mengukur lebar ruangan dengan penggaris. (arti 测量 = ________)",
+        sentenceWithBlank = "Pekerja sedang ________ lebar ruangan dengan penggaris.",
         options = listOf("akurat dan tepat", "mengukur", "menguji", "memeriksa"),
         correctAnswer = "mengukur",
         audioToSpeak = "工人正在用尺子测量房间宽度。"
@@ -318,7 +318,7 @@ val bab233Stage1Part2Exercises = listOf(
         targetHanzi = "实验 数据 必须 非常 精确",
         targetPinyin = "Shíyàn shùjù bìxū fēicháng jīngquè",
         targetTranslation = "Data eksperimen harus sangat akurat.",
-        sentenceWithBlank = "Data eksperimen harus sangat akurat. (arti 检测 = ________)",
+        sentenceWithBlank = "Arti dari 「检测」 adalah ________.",
         options = listOf("akurat dan tepat", "memeriksa", "mengukur", "menguji"),
         correctAnswer = "menguji",
         audioToSpeak = "实验数据必须非常精确。"

@@ -148,7 +148,7 @@ val bab26Stage1Part1Exercises = listOf(
         targetHanzi = "我 今天 有点儿 头 疼",
         targetPinyin = "Wǒ jīntiān yǒudiǎnr tóu téng",
         targetTranslation = "Hari ini kepala saya agak pusing.",
-        sentenceWithBlank = "Hari ini kepala saya agak pusing. (arti 头 = ________)",
+        sentenceWithBlank = "Hari ini ________ saya agak pusing.",
         options = listOf("nyaman", "kepala", "obat", "sakit"),
         correctAnswer = "kepala",
         audioToSpeak = "我今天有点儿头疼。"
@@ -318,7 +318,7 @@ val bab26Stage1Part2Exercises = listOf(
         targetHanzi = "昨晚没 睡好 早上 起来头 有点儿 晕",
         targetPinyin = "Zuówǎnméi shuìhǎo zǎoshang qǐláitóu yǒudiǎnr yūn",
         targetTranslation = "Semalam kurang tidur, bangun pagi kepala agak pusing.",
-        sentenceWithBlank = "Semalam kurang tidur, bangun pagi kepala agak pusing. (arti 头 = ________)",
+        sentenceWithBlank = "Semalam kurang tidur, bangun pagi ________ agak pusing.",
         options = listOf("sakit", "obat", "nyaman", "kepala"),
         correctAnswer = "kepala",
         audioToSpeak = "昨晚没睡好早上起来头有点儿晕。"

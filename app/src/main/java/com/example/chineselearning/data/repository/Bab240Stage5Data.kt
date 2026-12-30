@@ -148,7 +148,7 @@ val bab240Stage5Part1Exercises = listOf(
         targetHanzi = "遇到 分歧 要 冷静 沟通 不要 争吵",
         targetPinyin = "Yùdào fēnqí yào lěngjìng gōutōng búyào zhēngchǎo",
         targetTranslation = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar.",
-        sentenceWithBlank = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar. (arti 争吵 = ________)",
+        sentenceWithBlank = "Arti dari 「争吵」 adalah ________.",
         options = listOf("produk olahan", "mempromosikan", "berdebat", "laris manis"),
         correctAnswer = "berdebat",
         audioToSpeak = "遇到分歧要冷静沟通不要争吵。"
@@ -318,7 +318,7 @@ val bab240Stage5Part2Exercises = listOf(
         targetHanzi = "魔术师 的 表演 赢得 了 观众 当场 喝彩",
         targetPinyin = "Móshùshī de biǎoyǎn yíngdé le guānzhòng dāngchǎng hècǎi",
         targetTranslation = "Pertunjukan pesulap itu langsung mendapat sorakan penonton di tempat.",
-        sentenceWithBlank = "Pertunjukan pesulap itu langsung mendapat sorakan penonton di tempat. (arti 争夺 = ________)",
+        sentenceWithBlank = "Arti dari 「争夺」 adalah ________.",
         options = listOf("mempromosikan", "produk olahan", "laris manis", "memperebutkan"),
         correctAnswer = "memperebutkan",
         audioToSpeak = "魔术师的表演赢得了观众当场喝彩。"

@@ -148,7 +148,7 @@ val bab48Stage2Part1Exercises = listOf(
         targetHanzi = "邻居家 养了 只 可爱 小猫",
         targetPinyin = "Línjūjiā yǎngle zhī kěài xiǎomāo",
         targetTranslation = "Tetangga memelihara seekor kucing kecil yang lucu.",
-        sentenceWithBlank = "Tetangga memelihara seekor kucing kecil yang lucu. (arti 养 = ________)",
+        sentenceWithBlank = "Tetangga ________ seekor kucing kecil yang lucu.",
         options = listOf("kebun binatang", "memelihara", "panda raksasa", "hewan"),
         correctAnswer = "memelihara",
         audioToSpeak = "邻居家养了只可爱小猫。"
@@ -318,7 +318,7 @@ val bab48Stage2Part2Exercises = listOf(
         targetHanzi = "我在阳台 上养了几盆 茉莉花 夏天一 开花满屋 都香",
         targetPinyin = "Wǒzàiyángtái shàngyǎnglejǐpén mòlìhuā xiàtiānyì kāihuāmǎnwū dōuxiāng",
         targetTranslation = "Saya merawat beberapa pot melati di balkon, begitu mekar seisi rumah wangi.",
-        sentenceWithBlank = "Saya merawat beberapa pot melati di balkon, begitu mekar seisi rumah wangi. (arti 可爱 = ________)",
+        sentenceWithBlank = "Arti dari 「可爱」 adalah ________.",
         options = listOf("kebun binatang", "panda raksasa", "hewan", "lucu"),
         correctAnswer = "lucu",
         audioToSpeak = "我在阳台上养了几盆茉莉花夏天一开花满屋都香。"

@@ -148,7 +148,7 @@ val bab257Stage4Part1Exercises = listOf(
         targetHanzi = "周末 街区 里 开了 很多 文艺 风格的 书店",
         targetPinyin = "Zhōumò jiēqū lǐ kāile hěnduō wényì fēnggéde shūdiàn",
         targetTranslation = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra.",
-        sentenceWithBlank = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra. (arti 文艺 = ________)",
+        sentenceWithBlank = "Arti dari 「文艺」 adalah ________.",
         options = listOf("sastra dan seni", "puisi", "puisi klasik", "prosa"),
         correctAnswer = "sastra dan seni",
         audioToSpeak = "周末街区里开了很多文艺风格的书店。"
@@ -318,7 +318,7 @@ val bab257Stage4Part2Exercises = listOf(
         targetHanzi = "这套 历史 百科 全书 一共 有 十 卷",
         targetPinyin = "Zhètào lìshǐ bǎikē quánshū yígòng yǒu shí juàn",
         targetTranslation = "Ensiklopedia sejarah ini seluruhnya terdiri dari sepuluh jilid.",
-        sentenceWithBlank = "Ensiklopedia sejarah ini seluruhnya terdiri dari sepuluh jilid. (arti 歌唱 = ________)",
+        sentenceWithBlank = "Arti dari 「歌唱」 adalah ________.",
         options = listOf("bernyanyi", "puisi klasik", "prosa", "puisi"),
         correctAnswer = "bernyanyi",
         audioToSpeak = "这套历史百科全书一共有十卷。"

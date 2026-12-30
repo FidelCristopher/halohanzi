@@ -148,7 +148,7 @@ val bab242Stage3Part1Exercises = listOf(
         targetHanzi = "我 买了 这本 词典 的 最新 修订 版",
         targetPinyin = "Wǒ mǎile zhèběn cídiǎn de zuìxīn xiūdìng bǎn",
         targetTranslation = "Saya membeli edisi revisi terbaru dari kamus ini.",
-        sentenceWithBlank = "Saya membeli edisi revisi terbaru dari kamus ini. (arti 版 = ________)",
+        sentenceWithBlank = "Saya membeli ________ revisi terbaru dari kamus ini.",
         options = listOf("bernegosiasi", "wawancara", "membicarakan", "edisi"),
         correctAnswer = "edisi",
         audioToSpeak = "我买了这本词典的最新修订版。"
@@ -318,7 +318,7 @@ val bab242Stage3Part2Exercises = listOf(
         targetHanzi = "这款 背包 轻便 耐用 很 受 欢迎",
         targetPinyin = "Zhèkuǎn bēibāo qīngbiàn nàiyòng hěn shòu huānyíng",
         targetTranslation = "Tas ransel model ini ringan, awet, dan sangat digemari.",
-        sentenceWithBlank = "Tas ransel model ini ringan, awet, dan sangat digemari. (arti 版本 = ________)",
+        sentenceWithBlank = "Arti dari 「版本」 adalah ________.",
         options = listOf("versi", "wawancara", "bernegosiasi", "membicarakan"),
         correctAnswer = "versi",
         audioToSpeak = "这款背包轻便耐用很受欢迎。"

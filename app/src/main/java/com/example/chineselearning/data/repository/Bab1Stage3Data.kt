@@ -148,7 +148,7 @@ val bab1Stage3Part1Exercises = listOf(
         targetHanzi = "你 是 哪国 人",
         targetPinyin = "Nǐ shì nǎguó rén",
         targetTranslation = "Kamu orang negara mana?",
-        sentenceWithBlank = "Kamu orang negara mana? (arti 你 = ________)",
+        sentenceWithBlank = "________ orang negara mana?",
         options = listOf("halo", "Indonesia", "kamu", "pelajar"),
         correctAnswer = "kamu",
         audioToSpeak = "你是哪国人。"
@@ -318,7 +318,7 @@ val bab1Stage3Part2Exercises = listOf(
         targetHanzi = "你 是 中国 大学 学生 吗",
         targetPinyin = "Nǐ shì Zhōngguó dàxué xuéshēng ma",
         targetTranslation = "Apakah kamu mahasiswa di Tiongkok?",
-        sentenceWithBlank = "Apakah kamu mahasiswa di Tiongkok? (arti 你 = ________)",
+        sentenceWithBlank = "Apakah ________ mahasiswa di Tiongkok?",
         options = listOf("pelajar", "Indonesia", "halo", "kamu"),
         correctAnswer = "kamu",
         audioToSpeak = "你是中国大学学生吗。"

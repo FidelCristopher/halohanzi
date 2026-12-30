@@ -148,7 +148,7 @@ val bab275Stage6Part1Exercises = listOf(
         targetHanzi = "喝茶 也好 喝 咖啡 也好 只要 开心 就行",
         targetPinyin = "Hēchá yěhǎo hē kāfēi yěhǎo zhǐyào kāixīn jiùxíng",
         targetTranslation = "Minum teh boleh, minum kopi juga boleh, asal senang saja.",
-        sentenceWithBlank = "Minum teh boleh, minum kopi juga boleh, asal senang saja. (arti 也好 = ________)",
+        sentenceWithBlank = "Arti dari 「也好」 adalah ________.",
         options = listOf("tingkatan", "menguasai dengan mahir", "konsisten", "baik... maupun..."),
         correctAnswer = "baik... maupun...",
         audioToSpeak = "喝茶也好喝咖啡也好只要开心就行。"
@@ -318,7 +318,7 @@ val bab275Stage6Part2Exercises = listOf(
         targetHanzi = "碗里 的每 一粒 米饭 都要 珍惜 别 浪费",
         targetPinyin = "Wǎnlǐ deměi yílì mǐfàn dōuyào zhēnxī bié làngfèi",
         targetTranslation = "Setiap butir nasi di mangkuk harus dihargai, jangan dibuang.",
-        sentenceWithBlank = "Setiap butir nasi di mangkuk harus dihargai, jangan dibuang. (arti 得了 = ________)",
+        sentenceWithBlank = "Arti dari 「得了」 adalah ________.",
         options = listOf("konsisten", "sanggup", "tingkatan", "menguasai dengan mahir"),
         correctAnswer = "sanggup",
         audioToSpeak = "碗里的每一粒米饭都要珍惜别浪费。"

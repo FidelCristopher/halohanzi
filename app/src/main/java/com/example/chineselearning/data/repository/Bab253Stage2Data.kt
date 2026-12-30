@@ -148,7 +148,7 @@ val bab253Stage2Part1Exercises = listOf(
         targetHanzi = "办理 出境 手续 时 请 提前 准备好 护照",
         targetPinyin = "Bànlǐ chūjìng shǒuxù shí qǐng tíqián zhǔnbèihǎo hùzhào",
         targetTranslation = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal.",
-        sentenceWithBlank = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal. (arti 出境 = ________)",
+        sentenceWithBlank = "Arti dari 「出境」 adalah ________.",
         options = listOf("lokal", "keluar negeri", "wilayah perairan laut", "wilayah"),
         correctAnswer = "keluar negeri",
         audioToSpeak = "办理出境手续时请提前准备好护照。"
@@ -318,7 +318,7 @@ val bab253Stage2Part2Exercises = listOf(
         targetHanzi = "西湖 一带 的 春天 风景 美得 像 画一样",
         targetPinyin = "Xīhú yídài de chūntiān fēngjǐng měide xiàng huàyíyàng",
         targetTranslation = "Pemandangan musim semi di sekitar kawasan Danau Barat indah seperti lukisan.",
-        sentenceWithBlank = "Pemandangan musim semi di sekitar kawasan Danau Barat indah seperti lukisan. (arti 入境 = ________)",
+        sentenceWithBlank = "Arti dari 「入境」 adalah ________.",
         options = listOf("wilayah perairan laut", "wilayah", "lokal", "masuk negeri"),
         correctAnswer = "masuk negeri",
         audioToSpeak = "西湖一带的春天风景美得像画一样。"

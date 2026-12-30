@@ -148,7 +148,7 @@ val bab12Stage1Part1Exercises = listOf(
         targetHanzi = "我 很 喜欢 这份 工作",
         targetPinyin = "Wǒ hěn xǐhuan zhèfèn gōngzuò",
         targetTranslation = "Saya sangat menyukai pekerjaan ini.",
-        sentenceWithBlank = "Saya sangat menyukai pekerjaan ini. (arti 工作 = ________)",
+        sentenceWithBlank = "Arti dari 「工作」 adalah ________.",
         options = listOf("bekerja", "berangkat kerja", "perusahaan", "pulang kerja"),
         correctAnswer = "bekerja",
         audioToSpeak = "我很喜欢这份工作。"
@@ -318,7 +318,7 @@ val bab12Stage1Part2Exercises = listOf(
         targetHanzi = "哥哥 在一 家 科技 公司 工作",
         targetPinyin = "Gēge zàiyì jiā kējì gōngsī gōngzuò",
         targetTranslation = "Kakak bekerja di sebuah perusahaan teknologi.",
-        sentenceWithBlank = "Kakak bekerja di sebuah perusahaan teknologi. (arti 工作 = ________)",
+        sentenceWithBlank = "Kakak ________ di sebuah perusahaan teknologi.",
         options = listOf("bekerja", "perusahaan", "pulang kerja", "berangkat kerja"),
         correctAnswer = "bekerja",
         audioToSpeak = "哥哥在一家科技公司工作。"

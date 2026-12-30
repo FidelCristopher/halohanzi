@@ -148,7 +148,7 @@ val bab5Stage1Part1Exercises = listOf(
         targetHanzi = "早上 好 精神 真 好",
         targetPinyin = "Zǎoshang hǎo jīngshen zhēn hǎo",
         targetTranslation = "Selamat pagi, kelihatan segar sekali.",
-        sentenceWithBlank = "Selamat pagi, kelihatan segar sekali. (arti 早上 = ________)",
+        sentenceWithBlank = "Arti dari 「早上」 adalah ________.",
         options = listOf("tengah hari", "pagi menjelang siang", "pagi", "pagi hari"),
         correctAnswer = "pagi hari",
         audioToSpeak = "早上好精神真好。"
@@ -318,7 +318,7 @@ val bab5Stage1Part2Exercises = listOf(
         targetHanzi = "我 每天 早上 都喝 一杯 水",
         targetPinyin = "Wǒ měitiān zǎoshang dōuhē yìbēi shuǐ",
         targetTranslation = "Saya setiap pagi selalu minum segelas air.",
-        sentenceWithBlank = "Saya setiap pagi selalu minum segelas air. (arti 早上 = ________)",
+        sentenceWithBlank = "Arti dari 「早上」 adalah ________.",
         options = listOf("pagi", "pagi hari", "pagi menjelang siang", "tengah hari"),
         correctAnswer = "pagi hari",
         audioToSpeak = "我每天早上都喝一杯水。"

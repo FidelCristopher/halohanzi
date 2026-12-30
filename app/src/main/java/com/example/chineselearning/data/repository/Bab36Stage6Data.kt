@@ -148,7 +148,7 @@ val bab36Stage6Part1Exercises = listOf(
         targetHanzi = "路边 种满 了 大 树",
         targetPinyin = "Lùbiān zhòngmǎn le dà shù",
         targetTranslation = "Di pinggir jalan ditanami banyak pohon besar.",
-        sentenceWithBlank = "Di pinggir jalan ditanami banyak pohon besar. (arti 树 = ________)",
+        sentenceWithBlank = "Di pinggir jalan ditanami banyak ________ besar.",
         options = listOf("di sekitar", "tangga", "pohon", "kompleks perumahan"),
         correctAnswer = "pohon",
         audioToSpeak = "路边种满了大树。"
@@ -318,7 +318,7 @@ val bab36Stage6Part2Exercises = listOf(
         targetHanzi = "我今天 上午去 银行 办了 一张新 储蓄卡",
         targetPinyin = "Wǒjīntiān shàngwǔqù yínháng bànle yìzhāngxīn chǔxùkǎ",
         targetTranslation = "Pagi ini saya pergi ke bank mengurus satu kartu tabungan baru.",
-        sentenceWithBlank = "Pagi ini saya pergi ke bank mengurus satu kartu tabungan baru. (arti 办 = ________)",
+        sentenceWithBlank = "Pagi ini saya pergi ke bank ________ satu kartu tabungan baru.",
         options = listOf("di sekitar", "mengurus", "kompleks perumahan", "tangga"),
         correctAnswer = "mengurus",
         audioToSpeak = "我今天上午去银行办了一张新储蓄卡。"

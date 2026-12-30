@@ -148,7 +148,7 @@ val bab269Stage2Part1Exercises = listOf(
         targetHanzi = "听到 录取 消息 全家人 顿时 欢呼 起来",
         targetPinyin = "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái",
         targetTranslation = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.",
-        sentenceWithBlank = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira. (arti 顿时 = ________)",
+        sentenceWithBlank = "Mendengar kabar diterima, sekeluarga ________ bersorak gembira.",
         options = listOf("sepanjang tahun", "berlanjut", "seketika", "masa kini"),
         correctAnswer = "seketika",
         audioToSpeak = "听到录取消息全家人顿时欢呼起来。"
@@ -318,7 +318,7 @@ val bab269Stage2Part2Exercises = listOf(
         targetHanzi = "最近 一周 接连 下了 好几天 绵绵 细雨",
         targetPinyin = "Zuìjìn yìzhōu jiēlián xiàle hǎojǐtiān miánmián xìyǔ",
         targetTranslation = "Seminggu terakhir hujan rintik turun berturut-turut beberapa hari.",
-        sentenceWithBlank = "Seminggu terakhir hujan rintik turun berturut-turut beberapa hari. (arti 瞬间 = ________)",
+        sentenceWithBlank = "Arti dari 「瞬间」 adalah ________.",
         options = listOf("sepanjang tahun", "masa kini", "berlanjut", "sekejap"),
         correctAnswer = "sekejap",
         audioToSpeak = "最近一周接连下了好几天绵绵细雨。"

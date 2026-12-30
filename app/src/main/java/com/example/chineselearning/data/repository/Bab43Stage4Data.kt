@@ -148,7 +148,7 @@ val bab43Stage4Part1Exercises = listOf(
         targetHanzi = "飞机 起飞 前 请 关机",
         targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
         targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
-        sentenceWithBlank = "Sebelum pesawat lepas landas harap matikan ponsel. (arti 开机 = ________)",
+        sentenceWithBlank = "Arti dari 「开机」 adalah ________.",
         options = listOf("headphone", "buku elektronik", "situs web", "menyalakan gawai"),
         correctAnswer = "menyalakan gawai",
         audioToSpeak = "飞机起飞前请关机。"
@@ -318,7 +318,7 @@ val bab43Stage4Part2Exercises = listOf(
         targetHanzi = "电脑 开机后 稍微等 一会儿 等系统 加载完成",
         targetPinyin = "Diànnǎo kāijīhòu shāowēiděng yíhuìr děngxìtǒng jiāzàiwánchéng",
         targetTranslation = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat.",
-        sentenceWithBlank = "Setelah komputer menyala tunggu sebentar sampai sistem selesai memuat. (arti 关机 = ________)",
+        sentenceWithBlank = "Arti dari 「关机」 adalah ________.",
         options = listOf("mematikan gawai", "headphone", "situs web", "buku elektronik"),
         correctAnswer = "mematikan gawai",
         audioToSpeak = "电脑开机后稍微等一会儿等系统加载完成。"

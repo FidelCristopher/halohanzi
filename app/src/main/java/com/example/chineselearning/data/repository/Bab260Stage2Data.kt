@@ -148,7 +148,7 @@ val bab260Stage2Part1Exercises = listOf(
         targetHanzi = "唐朝是 中国 历史 上 文化 繁荣 的 朝代",
         targetPinyin = "Tángcháoshì Zhōngguó lìshǐ shàng wénhuà fánróng de cháodài",
         targetTranslation = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
-        sentenceWithBlank = "Dinasti Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok. (arti 朝代 = ________)",
+        sentenceWithBlank = "________ Tang adalah dinasti dengan budaya yang sangat makmur dalam sejarah Tiongkok.",
         options = listOf("peradaban", "benda cagar budaya", "dinasti", "situs bersejarah"),
         correctAnswer = "dinasti",
         audioToSpeak = "唐朝是中国历史上文化繁荣的朝代。"
@@ -318,7 +318,7 @@ val bab260Stage2Part2Exercises = listOf(
         targetHanzi = "考古 队员 在 山谷 里 发现了 一座 古墓",
         targetPinyin = "Kǎogǔ duìyuán zài shāngǔ lǐ fāxiànle yízuò gǔmù",
         targetTranslation = "Tim arkeologi menemukan sebuah makam kuno di lembah.",
-        sentenceWithBlank = "Tim arkeologi menemukan sebuah makam kuno di lembah. (arti 古人 = ________)",
+        sentenceWithBlank = "Arti dari 「古人」 adalah ________.",
         options = listOf("peradaban", "situs bersejarah", "benda cagar budaya", "orang zaman kuno"),
         correctAnswer = "orang zaman kuno",
         audioToSpeak = "考古队员在山谷里发现了一座古墓。"

@@ -148,7 +148,7 @@ val bab21Stage5Part1Exercises = listOf(
         targetHanzi = "我们 坐 电梯 上去 吧",
         targetPinyin = "Wǒmen zuò diàntī shàngqù ba",
         targetTranslation = "Kita naik lift ke atas yuk.",
-        sentenceWithBlank = "Kita naik lift ke atas yuk. (arti 上去 = ________)",
+        sentenceWithBlank = "Arti dari 「上去」 adalah ________.",
         options = listOf("masuk ke sana", "masuk", "masuk ke sini", "naik ke sana"),
         correctAnswer = "naik ke sana",
         audioToSpeak = "我们坐电梯上去吧。"
@@ -318,7 +318,7 @@ val bab21Stage5Part2Exercises = listOf(
         targetHanzi = "山顶 风景 很美 咱们 一起爬 上去",
         targetPinyin = "Shāndǐng fēngjǐng hěnměi zánmen yìqǐpá shàngqù",
         targetTranslation = "Pemandangan puncak sangat indah, yuk kita mendaki ke atas.",
-        sentenceWithBlank = "Pemandangan puncak sangat indah, yuk kita mendaki ke atas. (arti 上去 = ________)",
+        sentenceWithBlank = "Arti dari 「上去」 adalah ________.",
         options = listOf("naik ke sana", "masuk", "masuk ke sana", "masuk ke sini"),
         correctAnswer = "naik ke sana",
         audioToSpeak = "山顶风景很美咱们一起爬上去。"

@@ -148,7 +148,7 @@ val bab233Stage2Part1Exercises = listOf(
         targetHanzi = "产品 出厂 前 都 经过 严格 检验",
         targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
         targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
-        sentenceWithBlank = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat. (arti 检验 = ________)",
+        sentenceWithBlank = "Arti dari 「检验」 adalah ________.",
         options = listOf("menguji", "mengukur", "akurat dan tepat", "memeriksa"),
         correctAnswer = "memeriksa",
         audioToSpeak = "产品出厂前都经过严格检验。"
@@ -318,7 +318,7 @@ val bab233Stage2Part2Exercises = listOf(
         targetHanzi = "这个 消息 已经 得到 了 官方 证实",
         targetPinyin = "Zhège xiāoxi yǐjīng dédào le guānfāng zhèngshí",
         targetTranslation = "Kabar ini sudah mendapatkan konfirmasi resmi.",
-        sentenceWithBlank = "Kabar ini sudah mendapatkan konfirmasi resmi. (arti 验证 = ________)",
+        sentenceWithBlank = "Arti dari 「验证」 adalah ________.",
         options = listOf("menguji", "akurat dan tepat", "mengukur", "memverifikasi"),
         correctAnswer = "memverifikasi",
         audioToSpeak = "这个消息已经得到了官方证实。"

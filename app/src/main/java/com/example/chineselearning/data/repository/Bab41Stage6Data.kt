@@ -148,7 +148,7 @@ val bab41Stage6Part1Exercises = listOf(
         targetHanzi = "她 的 汉语 水平 很高",
         targetPinyin = "Tā de Hànyǔ shuǐpíng hěngāo",
         targetTranslation = "Tingkat kemahiran Mandarinnya sangat tinggi.",
-        sentenceWithBlank = "Tingkat kemahiran Mandarinnya sangat tinggi. (arti 水平 = ________)",
+        sentenceWithBlank = "________ Mandarinnya sangat tinggi.",
         options = listOf("kamus bahasa", "bahasa", "tingkat kemahiran", "kalimat (satuan)"),
         correctAnswer = "tingkat kemahiran",
         audioToSpeak = "她的汉语水平很高。"
@@ -318,7 +318,7 @@ val bab41Stage6Part2Exercises = listOf(
         targetHanzi = "想练好 口语最 重要的 就是敢开口 不要怕 说错",
         targetPinyin = "Xiǎngliànhǎo kǒuyǔzuì zhòngyàode jiùshìgǎnkāikǒu búyàopà shuōcuò",
         targetTranslation = "Ingin melatih berbicara paling penting berani buka mulut jangan takut salah.",
-        sentenceWithBlank = "Ingin melatih berbicara paling penting berani buka mulut jangan takut salah. (arti 练 = ________)",
+        sentenceWithBlank = "Ingin ________ berbicara paling penting berani buka mulut jangan takut salah.",
         options = listOf("melatih", "kalimat (satuan)", "kamus bahasa", "bahasa"),
         correctAnswer = "melatih",
         audioToSpeak = "想练好口语最重要的就是敢开口不要怕说错。"

@@ -148,7 +148,7 @@ val bab36Stage2Part1Exercises = listOf(
         targetHanzi = "我们 坐 电梯 上十 层",
         targetPinyin = "Wǒmen zuò diàntī shàngshí céng",
         targetTranslation = "Kita naik lift ke lantai sepuluh.",
-        sentenceWithBlank = "Kita naik lift ke lantai sepuluh. (arti 电梯 = ________)",
+        sentenceWithBlank = "Kita naik ________ ke lantai sepuluh.",
         options = listOf("tangga", "di sekitar", "lift", "kompleks perumahan"),
         correctAnswer = "lift",
         audioToSpeak = "我们坐电梯上十层。"
@@ -318,7 +318,7 @@ val bab36Stage2Part2Exercises = listOf(
         targetHanzi = "这栋大楼 一共 二十层 电梯运行 非常 平稳",
         targetPinyin = "Zhèdòngdàlóu yígòng èrshícéng diàntīyùnxíng fēicháng píngwěn",
         targetTranslation = "Gedung ini total dua puluh lantai, liftnya berjalan sangat halus.",
-        sentenceWithBlank = "Gedung ini total dua puluh lantai, liftnya berjalan sangat halus. (arti 层 = ________)",
+        sentenceWithBlank = "Gedung ini total dua puluh ________, liftnya berjalan sangat halus.",
         options = listOf("di sekitar", "kompleks perumahan", "lantai", "tangga"),
         correctAnswer = "lantai",
         audioToSpeak = "这栋大楼一共二十层电梯运行非常平稳。"

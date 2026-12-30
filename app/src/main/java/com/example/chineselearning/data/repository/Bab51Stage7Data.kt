@@ -148,7 +148,7 @@ val bab51Stage7Part1Exercises = listOf(
         targetHanzi = "今天 公园 里来了 好多 人",
         targetPinyin = "Jīntiān gōngyuán lǐláile hǎoduō rén",
         targetTranslation = "Hari ini banyak sekali orang datang ke taman.",
-        sentenceWithBlank = "Hari ini banyak sekali orang datang ke taman. (arti 好多 = ________)",
+        sentenceWithBlank = "Arti dari 「好多」 adalah ________.",
         options = listOf("gembira", "marah", "sangat banyak", "sedih"),
         correctAnswer = "sangat banyak",
         audioToSpeak = "今天公园里来了好多人。"
@@ -318,7 +318,7 @@ val bab51Stage7Part2Exercises = listOf(
         targetHanzi = "去云南 旅游那趟 我们拍了 好多 美丽的 风景照片",
         targetPinyin = "QùYúnnán lǚyóunàtàng wǒmenpāile hǎoduō měilìde fēngjǐngzhàopiàn",
         targetTranslation = "Perjalanan wisata ke Yunnan waktu itu kami memotret banyak sekali foto indah.",
-        sentenceWithBlank = "Perjalanan wisata ke Yunnan waktu itu kami memotret banyak sekali foto indah. (arti 好多 = ________)",
+        sentenceWithBlank = "Arti dari 「好多」 adalah ________.",
         options = listOf("sedih", "marah", "sangat banyak", "gembira"),
         correctAnswer = "sangat banyak",
         audioToSpeak = "去云南旅游那趟我们拍了好多美丽的风景照片。"

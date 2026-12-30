@@ -148,7 +148,7 @@ val bab267Stage6Part1Exercises = listOf(
         targetHanzi = "欢迎 大家 积极 提出 使用 体验 和 反馈",
         targetPinyin = "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì",
         targetTranslation = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.",
-        sentenceWithBlank = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua. (arti 反馈 = ________)",
+        sentenceWithBlank = "Kami menyambut masukan dan ________ pengalaman penggunaan dari semua.",
         options = listOf("umpan balik", "walaupun", "meskipun", "kalaupun"),
         correctAnswer = "umpan balik",
         audioToSpeak = "欢迎大家积极提出使用体验和反馈。"
@@ -318,7 +318,7 @@ val bab267Stage6Part2Exercises = listOf(
         targetHanzi = "对于 发现的 问题 我们 会 及时 加以 改进",
         targetPinyin = "Duìyú fāxiànde wèntí wǒmen huì jíshí jiāyǐ gǎijìn",
         targetTranslation = "Terhadap masalah yang ditemukan, kami akan segera melakukan perbaikan.",
-        sentenceWithBlank = "Terhadap masalah yang ditemukan, kami akan segera melakukan perbaikan. (arti 巩固 = ________)",
+        sentenceWithBlank = "Arti dari 「巩固」 adalah ________.",
         options = listOf("walaupun", "memperkuat", "meskipun", "kalaupun"),
         correctAnswer = "memperkuat",
         audioToSpeak = "对于发现的问题我们会及时加以改进。"

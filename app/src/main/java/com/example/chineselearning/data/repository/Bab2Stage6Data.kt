@@ -148,7 +148,7 @@ val bab2Stage6Part1Exercises = listOf(
         targetHanzi = "我们 邻居 很 热情",
         targetPinyin = "Wǒmen línjū hěn rèqíng",
         targetTranslation = "Tetangga kami sangat ramah.",
-        sentenceWithBlank = "Tetangga kami sangat ramah. (arti 邻居 = ________)",
+        sentenceWithBlank = "________ kami sangat ramah.",
         options = listOf("akhiran jamak", "teman sekelas", "teman", "tetangga"),
         correctAnswer = "tetangga",
         audioToSpeak = "我们邻居很热情。"
@@ -318,7 +318,7 @@ val bab2Stage6Part2Exercises = listOf(
         targetHanzi = "这位 网友 经常 帮我 练 中文",
         targetPinyin = "Zhèwèi wǎngyǒu jīngcháng bāngwǒ liàn Zhōngwén",
         targetTranslation = "Teman online ini sering membantu saya berlatih Mandarin.",
-        sentenceWithBlank = "Teman online ini sering membantu saya berlatih Mandarin. (arti 网友 = ________)",
+        sentenceWithBlank = "Arti dari 「网友」 adalah ________.",
         options = listOf("teman", "teman sekelas", "akhiran jamak", "teman internet"),
         correctAnswer = "teman internet",
         audioToSpeak = "这位网友经常帮我练中文。"

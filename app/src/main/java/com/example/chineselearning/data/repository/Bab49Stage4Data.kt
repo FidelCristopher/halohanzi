@@ -148,7 +148,7 @@ val bab49Stage4Part1Exercises = listOf(
         targetHanzi = "今天 天气 比较 舒服",
         targetPinyin = "Jīntiān tiānqì bǐjiào shūfu",
         targetTranslation = "Cuaca hari ini lumayan nyaman.",
-        sentenceWithBlank = "Cuaca hari ini lumayan nyaman. (arti 季 = ________)",
+        sentenceWithBlank = "Arti dari 「季」 adalah ________.",
         options = listOf("periode musim", "sejuk", "angin", "bertiup kencang"),
         correctAnswer = "periode musim",
         audioToSpeak = "今天天气比较舒服。"
@@ -318,7 +318,7 @@ val bab49Stage4Part2Exercises = listOf(
         targetHanzi = "最近几天 空气质量 比较差 建议减少 户外剧烈 运动",
         targetPinyin = "Zuìjìnjǐtiān kōngqìzhìliàng bǐjiàochà jiànyìjiǎnshǎo hùwàijùliè yùndòng",
         targetTranslation = "Beberapa hari ini kualitas udara kurang baik, disarankan kurangi olahraga luar.",
-        sentenceWithBlank = "Beberapa hari ini kualitas udara kurang baik, disarankan kurangi olahraga luar. (arti 比较 = ________)",
+        sentenceWithBlank = "Arti dari 「比较」 adalah ________.",
         options = listOf("sejuk", "dibandingkan", "angin", "bertiup kencang"),
         correctAnswer = "dibandingkan",
         audioToSpeak = "最近几天空气质量比较差建议减少户外剧烈运动。"

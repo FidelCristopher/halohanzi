@@ -148,7 +148,7 @@ val bab17Stage5Part1Exercises = listOf(
         targetHanzi = "她 从小 喜欢 唱歌",
         targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
         targetTranslation = "Sejak kecil dia suka menyanyi.",
-        sentenceWithBlank = "Sejak kecil dia suka menyanyi. (arti 从小 = ________)",
+        sentenceWithBlank = "________ dia suka menyanyi.",
         options = listOf("kakek", "sejak kecil", "nenek", "suami"),
         correctAnswer = "sejak kecil",
         audioToSpeak = "她从小喜欢唱歌。"
@@ -318,7 +318,7 @@ val bab17Stage5Part2Exercises = listOf(
         targetHanzi = "我从小 就和 哥哥 一起 学 游泳",
         targetPinyin = "Wǒcóngxiǎo jiùhé gēge yìqǐ xué yóuyǒng",
         targetTranslation = "Sejak kecil saya belajar berenang bersama kakak.",
-        sentenceWithBlank = "Sejak kecil saya belajar berenang bersama kakak. (arti 从小 = ________)",
+        sentenceWithBlank = "________ saya belajar berenang bersama kakak.",
         options = listOf("suami", "nenek", "sejak kecil", "kakek"),
         correctAnswer = "sejak kecil",
         audioToSpeak = "我从小就和哥哥一起学游泳。"

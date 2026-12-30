@@ -148,7 +148,7 @@ val bab248Stage5Part1Exercises = listOf(
         targetHanzi = "这套 新 公寓 的 面积 大约 九十 平方米",
         targetPinyin = "Zhètào xīn gōngyù de miànjī dàyuē jiǔshí píngfāngmǐ",
         targetTranslation = "Luas apartemen baru ini sekitar sembilan puluh meter persegi.",
-        sentenceWithBlank = "Luas apartemen baru ini sekitar sembilan puluh meter persegi. (arti 方位 = ________)",
+        sentenceWithBlank = "Arti dari 「方位」 adalah ________.",
         options = listOf("resmi (pemerintah", "mekanisme", "kebijakan", "arah"),
         correctAnswer = "arah",
         audioToSpeak = "这套新公寓的面积大约九十平方米。"
@@ -318,7 +318,7 @@ val bab248Stage5Part2Exercises = listOf(
         targetHanzi = "趁着 假期 我 想 去 远方 看看 风景",
         targetPinyin = "Chènzhe jiàqī wǒ xiǎng qù yuǎnfāng kànkan fēngjǐng",
         targetTranslation = "Mumpung liburan, saya ingin pergi ke tempat jauh melihat pemandangan.",
-        sentenceWithBlank = "Mumpung liburan, saya ingin pergi ke tempat jauh melihat pemandangan. (arti 平方米 = ________)",
+        sentenceWithBlank = "Arti dari 「平方米」 adalah ________.",
         options = listOf("mekanisme", "resmi (pemerintah", "kebijakan", "meter persegi"),
         correctAnswer = "meter persegi",
         audioToSpeak = "趁着假期我想去远方看看风景。"

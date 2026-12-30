@@ -148,7 +148,7 @@ val bab264Stage4Part1Exercises = listOf(
         targetHanzi = "虽然 各省 方言 不同 但 大家都 说 普通话",
         targetPinyin = "Suīrán gèshěng fāngyán bùtóng dàn dàjiādōu shuō Pǔtōnghuà",
         targetTranslation = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku.",
-        sentenceWithBlank = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku. (arti 方言 = ________)",
+        sentenceWithBlank = "Arti dari 「方言」 adalah ________.",
         options = listOf("keyakinan teguh", "jiwa", "bahasa daerah", "ajaib"),
         correctAnswer = "bahasa daerah",
         audioToSpeak = "虽然各省方言不同但大家都说普通话。"
@@ -318,7 +318,7 @@ val bab264Stage4Part2Exercises = listOf(
         targetHanzi = "主持人 拿起 话筒 宣布 晚会 正式 开始",
         targetPinyin = "Zhǔchírén náqǐ huàtǒng xuānbù wǎnhuì zhèngshì kāishǐ",
         targetTranslation = "Pembawa acara mengangkat mikrofon dan mengumumkan acara resmi dimulai.",
-        sentenceWithBlank = "Pembawa acara mengangkat mikrofon dan mengumumkan acara resmi dimulai. (arti 地方 = ________)",
+        sentenceWithBlank = "Arti dari 「地方」 adalah ________.",
         options = listOf("ajaib", "daerah", "jiwa", "keyakinan teguh"),
         correctAnswer = "daerah",
         audioToSpeak = "主持人拿起话筒宣布晚会正式开始。"

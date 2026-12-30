@@ -148,7 +148,7 @@ val bab275Stage1Part1Exercises = listOf(
         targetHanzi = "她不仅 精通 中文 还 熟练 掌握 了 日语",
         targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
         targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
-        sentenceWithBlank = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang. (arti 精通 = ________)",
+        sentenceWithBlank = "Arti dari 「精通」 adalah ________.",
         options = listOf("tingkatan", "menguasai dengan mahir", "konsisten", "puncak"),
         correctAnswer = "menguasai dengan mahir",
         audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
@@ -318,7 +318,7 @@ val bab275Stage1Part2Exercises = listOf(
         targetHanzi = "这道 甜品 口感 层次 丰富 甜而 不腻",
         targetPinyin = "Zhèdào tiánpǐn kǒugǎn céngcì fēngfù tián'ér búnì",
         targetTranslation = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek.",
-        sentenceWithBlank = "Hidangan penutup ini lapisan rasanya kaya, manis tapi tidak enek. (arti 一贯 = ________)",
+        sentenceWithBlank = "Arti dari 「一贯」 adalah ________.",
         options = listOf("konsisten", "puncak", "menguasai dengan mahir", "tingkatan"),
         correctAnswer = "konsisten",
         audioToSpeak = "这道甜品口感层次丰富甜而不腻。"

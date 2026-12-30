@@ -148,7 +148,7 @@ val bab39Stage2Part1Exercises = listOf(
         targetHanzi = "家里 今天 来 客人 了",
         targetPinyin = "Jiālǐ jīntiān lái kèrén le",
         targetTranslation = "Hari ini ada tamu datang ke rumah.",
-        sentenceWithBlank = "Hari ini ada tamu datang ke rumah. (arti 客人 = ________)",
+        sentenceWithBlank = "Hari ini ada ________ datang ke rumah.",
         options = listOf("paspor", "hotel", "tamu", "wisatawan"),
         correctAnswer = "tamu",
         audioToSpeak = "家里今天来客人了。"
@@ -318,7 +318,7 @@ val bab39Stage2Part2Exercises = listOf(
         targetHanzi = "周末欢迎 你带 家人来 我们新家 做客 吃饭",
         targetPinyin = "Zhōumòhuānyíng nǐdài jiārénlái wǒmenxīnjiā zuòkè chīfàn",
         targetTranslation = "Akhir pekan silakan ajak keluarga bertamu dan makan di rumah baru kami.",
-        sentenceWithBlank = "Akhir pekan silakan ajak keluarga bertamu dan makan di rumah baru kami. (arti 做客 = ________)",
+        sentenceWithBlank = "Akhir pekan silakan ajak keluarga ________ dan makan di rumah baru kami.",
         options = listOf("paspor", "bertamu", "hotel", "wisatawan"),
         correctAnswer = "bertamu",
         audioToSpeak = "周末欢迎你带家人来我们新家做客吃饭。"

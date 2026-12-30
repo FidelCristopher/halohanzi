@@ -148,7 +148,7 @@ val bab44Stage5Part1Exercises = listOf(
         targetHanzi = "周末你 打算 去 哪儿 玩",
         targetPinyin = "Zhōumònǐ dǎsuàn qù nǎr wán",
         targetTranslation = "Akhir pekan kamu berencana jalan-jalan ke mana?",
-        sentenceWithBlank = "Akhir pekan kamu berencana jalan-jalan ke mana? (arti 打算 = ________)",
+        sentenceWithBlank = "Akhir pekan kamu ________ jalan-jalan ke mana?",
         options = listOf("bank", "berencana", "kartu kredit", "kartu bank"),
         correctAnswer = "berencana",
         audioToSpeak = "周末你打算去哪儿玩。"
@@ -318,7 +318,7 @@ val bab44Stage5Part2Exercises = listOf(
         targetHanzi = "我打算 下班后 顺路去 市场买袋 新米和半个 西瓜",
         targetPinyin = "Wǒdǎsuàn xiàbānhòu shùnlùqù shìchǎngmǎidài xīnmǐhébàngè xīguā",
         targetTranslation = "Saya berencana sepulang kerja mampir pasar beli sekarung beras baru dan setengah semangka.",
-        sentenceWithBlank = "Saya berencana sepulang kerja mampir pasar beli sekarung beras baru dan setengah semangka. (arti 米 = ________)",
+        sentenceWithBlank = "Saya berencana sepulang kerja mampir pasar beli sekarung ________ baru dan setengah semangka.",
         options = listOf("kartu kredit", "kartu bank", "bank", "beras"),
         correctAnswer = "beras",
         audioToSpeak = "我打算下班后顺路去市场买袋新米和半个西瓜。"

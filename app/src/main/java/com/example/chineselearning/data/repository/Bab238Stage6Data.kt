@@ -148,7 +148,7 @@ val bab238Stage6Part1Exercises = listOf(
         targetHanzi = "朋友 托我 在 机场 免税店 买 香水",
         targetPinyin = "Péngyou tuōwǒ zài jīchǎng miǎnshuìdiàn mǎi xiāngshuǐ",
         targetTranslation = "Teman menitip saya membeli parfum di toko bebas bea bandara.",
-        sentenceWithBlank = "Teman menitip saya membeli parfum di toko bebas bea bandara. (arti 免税 = ________)",
+        sentenceWithBlank = "Teman menitip saya membeli parfum di toko ________ bandara.",
         options = listOf("harta", "kekayaan", "keuangan", "bebas bea"),
         correctAnswer = "bebas bea",
         audioToSpeak = "朋友托我在机场免税店买香水。"
@@ -318,7 +318,7 @@ val bab238Stage6Part2Exercises = listOf(
         targetHanzi = "大家 正在 投票 决定 团建 地点",
         targetPinyin = "Dàjiā zhèngzài tóupiào juédìng tuánjiàn dìdiǎn",
         targetTranslation = "Semua orang sedang voting menentukan lokasi acara kebersamaan tim.",
-        sentenceWithBlank = "Semua orang sedang voting menentukan lokasi acara kebersamaan tim. (arti 退税 = ________)",
+        sentenceWithBlank = "Arti dari 「退税」 adalah ________.",
         options = listOf("harta", "keuangan", "pengembalian pajak", "kekayaan"),
         correctAnswer = "pengembalian pajak",
         audioToSpeak = "大家正在投票决定团建地点。"

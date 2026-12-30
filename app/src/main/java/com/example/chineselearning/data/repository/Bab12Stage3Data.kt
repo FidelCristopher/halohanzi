@@ -148,7 +148,7 @@ val bab12Stage3Part1Exercises = listOf(
         targetHanzi = "最近 工作 很 忙",
         targetPinyin = "Zuìjìn gōngzuò hěn máng",
         targetTranslation = "Belakangan ini pekerjaan sangat sibuk.",
-        sentenceWithBlank = "Belakangan ini pekerjaan sangat sibuk. (arti 忙 = ________)",
+        sentenceWithBlank = "Belakangan ini pekerjaan sangat ________.",
         options = listOf("sibuk", "perusahaan", "bekerja", "berangkat kerja"),
         correctAnswer = "sibuk",
         audioToSpeak = "最近工作很忙。"
@@ -318,7 +318,7 @@ val bab12Stage3Part2Exercises = listOf(
         targetHanzi = "工作 再忙 也要 记得 按时 吃饭",
         targetPinyin = "Gōngzuò zàimáng yěyào jìde ànshí chīfàn",
         targetTranslation = "Sesibuk apa pun bekerja, tetap ingat makan tepat waktu.",
-        sentenceWithBlank = "Sesibuk apa pun bekerja, tetap ingat makan tepat waktu. (arti 忙 = ________)",
+        sentenceWithBlank = "Se________ apa pun bekerja, tetap ingat makan tepat waktu.",
         options = listOf("berangkat kerja", "sibuk", "perusahaan", "bekerja"),
         correctAnswer = "sibuk",
         audioToSpeak = "工作再忙也要记得按时吃饭。"

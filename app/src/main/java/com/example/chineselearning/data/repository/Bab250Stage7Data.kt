@@ -148,7 +148,7 @@ val bab250Stage7Part1Exercises = listOf(
         targetHanzi = "站在 山顶 放眼 望去 眼前 是 广阔的 草原",
         targetPinyin = "Zhànzài shāndǐng fàngyǎn wàngqù yǎnqián shì guǎngkuòde cǎoyuán",
         targetTranslation = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas.",
-        sentenceWithBlank = "Berdiri di puncak gunung memandang jauh, terbentang padang rumput luas. (arti 广阔 = ________)",
+        sentenceWithBlank = "Arti dari 「广阔」 adalah ________.",
         options = listOf("harmonis", "lembut", "luas membentang", "perdamaian"),
         correctAnswer = "luas membentang",
         audioToSpeak = "站在山顶放眼望去眼前是广阔的草原。"
@@ -318,7 +318,7 @@ val bab250Stage7Part2Exercises = listOf(
         targetHanzi = "人工智能 领域 拥有 非常 广阔 的 发展 空间",
         targetPinyin = "Réngōngzhìnéng lǐngyù yōngyǒu fēicháng guǎngkuò de fāzhǎn kōngjiān",
         targetTranslation = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas.",
-        sentenceWithBlank = "Bidang kecerdasan buatan memiliki ruang pengembangan yang sangat luas. (arti 广阔 = ________)",
+        sentenceWithBlank = "Arti dari 「广阔」 adalah ________.",
         options = listOf("lembut", "luas membentang", "harmonis", "perdamaian"),
         correctAnswer = "luas membentang",
         audioToSpeak = "人工智能领域拥有非常广阔的发展空间。"

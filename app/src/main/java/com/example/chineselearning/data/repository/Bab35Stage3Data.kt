@@ -148,7 +148,7 @@ val bab35Stage3Part1Exercises = listOf(
         targetHanzi = "夏天 开 空调 很 凉快",
         targetPinyin = "Xiàtiān kāi kōngtiáo hěn liángkuai",
         targetTranslation = "Musim panas menyalakan AC sangat sejuk.",
-        sentenceWithBlank = "Musim panas menyalakan AC sangat sejuk. (arti 电 = ________)",
+        sentenceWithBlank = "Arti dari 「电」 adalah ________.",
         options = listOf("listrik", "kamar mandi", "ruangan", "rumah"),
         correctAnswer = "listrik",
         audioToSpeak = "夏天开空调很凉快。"
@@ -318,7 +318,7 @@ val bab35Stage3Part2Exercises = listOf(
         targetHanzi = "空调温度 调到 二十六 度既 舒服 又省电",
         targetPinyin = "Kōngtiáowēndù tiáodào èrshíliù dùjì shūfu yòushěngdiàn",
         targetTranslation = "Atur suhu AC ke 26 derajat, nyaman sekaligus hemat listrik.",
-        sentenceWithBlank = "Atur suhu AC ke 26 derajat, nyaman sekaligus hemat listrik. (arti 空调 = ________)",
+        sentenceWithBlank = "Atur suhu ________ ke 26 derajat, nyaman sekaligus hemat listrik.",
         options = listOf("ruangan", "AC", "kamar mandi", "rumah"),
         correctAnswer = "AC",
         audioToSpeak = "空调温度调到二十六度既舒服又省电。"

@@ -148,7 +148,7 @@ val bab245Stage2Part1Exercises = listOf(
         targetHanzi = "春节 期间 超市 蔬菜 水果 供应 充足",
         targetPinyin = "Chūnjié qījiān chāoshì shūcài shuǐguǒ gōngyìng chōngzú",
         targetTranslation = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi.",
-        sentenceWithBlank = "Selama Imlek, pasokan sayur dan buah di supermarket sangat mencukupi. (arti 供应 = ________)",
+        sentenceWithBlank = "Arti dari 「供应」 adalah ________.",
         options = listOf("menyimpan persediaan", "memasok", "menyimpan data", "gudang"),
         correctAnswer = "memasok",
         audioToSpeak = "春节期间超市蔬菜水果供应充足。"
@@ -318,7 +318,7 @@ val bab245Stage2Part2Exercises = listOf(
         targetHanzi = "管道 把 清洁的 自来水 输送 到 每家 每户",
         targetPinyin = "Guǎndào bǎ qīngjiéde zìláishuǐ shūsòng dào měijiā měihù",
         targetTranslation = "Pipa menyalurkan air bersih ke setiap rumah tangga.",
-        sentenceWithBlank = "Pipa menyalurkan air bersih ke setiap rumah tangga. (arti 供给 = ________)",
+        sentenceWithBlank = "Arti dari 「供给」 adalah ________.",
         options = listOf("menyimpan persediaan", "menyediakan pasokan", "gudang", "menyimpan data"),
         correctAnswer = "menyediakan pasokan",
         audioToSpeak = "管道把清洁的自来水输送到每家每户。"

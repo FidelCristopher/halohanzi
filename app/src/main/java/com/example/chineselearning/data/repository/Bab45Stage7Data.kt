@@ -148,7 +148,7 @@ val bab45Stage7Part1Exercises = listOf(
         targetHanzi = "充足 睡眠对 健康 很 重要",
         targetPinyin = "Chōngzú shuìmiánduì jiànkāng hěn zhòngyào",
         targetTranslation = "Tidur cukup sangat penting bagi kesehatan.",
-        sentenceWithBlank = "Tidur cukup sangat penting bagi kesehatan. (arti 重要 = ________)",
+        sentenceWithBlank = "Tidur cukup sangat ________ bagi kesehatan.",
         options = listOf("pasien", "keluar RS (sembuh)", "rawat inap", "penting"),
         correctAnswer = "penting",
         audioToSpeak = "充足睡眠对健康很重要。"
@@ -318,7 +318,7 @@ val bab45Stage7Part2Exercises = listOf(
         targetHanzi = "保持积极 乐观的 心态对 身体康复 有着非常 重要的影响",
         targetPinyin = "Bǎochíjījí lèguānde xīntàiduì shēntǐkāngfù yǒuzhefēicháng zhòngyàodeyǐngxiǎng",
         targetTranslation = "Menjaga sikap optimis memiliki dampak sangat penting bagi pemulihan tubuh.",
-        sentenceWithBlank = "Menjaga sikap optimis memiliki dampak sangat penting bagi pemulihan tubuh. (arti 重要 = ________)",
+        sentenceWithBlank = "Menjaga sikap optimis memiliki dampak sangat ________ bagi pemulihan tubuh.",
         options = listOf("keluar RS (sembuh)", "pasien", "rawat inap", "penting"),
         correctAnswer = "penting",
         audioToSpeak = "保持积极乐观的心态对身体康复有着非常重要的影响。"

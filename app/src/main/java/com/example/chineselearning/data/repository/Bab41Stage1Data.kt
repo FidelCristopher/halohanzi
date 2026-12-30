@@ -148,7 +148,7 @@ val bab41Stage1Part1Exercises = listOf(
         targetHanzi = "语言 是 沟通 的 桥梁",
         targetPinyin = "Yǔyán shì gōutōng de qiáoliáng",
         targetTranslation = "Bahasa adalah jembatan komunikasi.",
-        sentenceWithBlank = "Bahasa adalah jembatan komunikasi. (arti 语言 = ________)",
+        sentenceWithBlank = "________ adalah jembatan komunikasi.",
         options = listOf("bahasa", "kalimat", "kamus bahasa", "kalimat (satuan)"),
         correctAnswer = "bahasa",
         audioToSpeak = "语言是沟通的桥梁。"
@@ -318,7 +318,7 @@ val bab41Stage1Part2Exercises = listOf(
         targetHanzi = "手机里装 一本电子 词典查 生词 方便 多了",
         targetPinyin = "Shǒujīlǐzhuāng yìběndiànzǐ cídiǎnchá shēngcí fāngbiàn duōle",
         targetTranslation = "Memasang kamus digital di ponsel membuat cari kosakata jauh lebih praktis.",
-        sentenceWithBlank = "Memasang kamus digital di ponsel membuat cari kosakata jauh lebih praktis. (arti 词典 = ________)",
+        sentenceWithBlank = "Arti dari 「词典」 adalah ________.",
         options = listOf("kalimat (satuan)", "bahasa", "kamus bahasa", "kalimat"),
         correctAnswer = "kamus bahasa",
         audioToSpeak = "手机里装一本电子词典查生词方便多了。"

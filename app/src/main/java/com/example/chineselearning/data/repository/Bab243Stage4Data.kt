@@ -148,7 +148,7 @@ val bab243Stage4Part1Exercises = listOf(
         targetHanzi = "道路 两 侧 种满了 高大的 梧桐树",
         targetPinyin = "Dàolù liǎng cè zhòngmǎnle gāodàde wútóngshù",
         targetTranslation = "Kedua sisi jalan ditanami penuh pohon besar yang rindang.",
-        sentenceWithBlank = "Kedua sisi jalan ditanami penuh pohon besar yang rindang. (arti 侧 = ________)",
+        sentenceWithBlank = "Kedua ________ jalan ditanami penuh pohon besar yang rindang.",
         options = listOf("bersemangat maju", "pegawai", "sisi", "memimpin"),
         correctAnswer = "sisi",
         audioToSpeak = "道路两侧种满了高大的梧桐树。"
@@ -318,7 +318,7 @@ val bab243Stage4Part2Exercises = listOf(
         targetHanzi = "晚饭 后 我 绕着 公园 跑了 三 圈",
         targetPinyin = "Wǎnfàn hòu wǒ ràozhe gōngyuán pǎole sān quān",
         targetTranslation = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran.",
-        sentenceWithBlank = "Setelah makan malam, saya berlari mengelilingi taman tiga putaran. (arti 叉 = ________)",
+        sentenceWithBlank = "Arti dari 「叉」 adalah ________.",
         options = listOf("bersemangat maju", "memimpin", "garpu", "pegawai"),
         correctAnswer = "garpu",
         audioToSpeak = "晚饭后我绕着公园跑了三圈。"

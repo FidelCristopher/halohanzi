@@ -148,7 +148,7 @@ val bab35Stage1Part1Exercises = listOf(
         targetHanzi = "这 套 房子 采光 很好",
         targetPinyin = "Zhè tào fángzi cǎiguāng hěnhǎo",
         targetTranslation = "Rumah ini pencahayaannya sangat baik.",
-        sentenceWithBlank = "Rumah ini pencahayaannya sangat baik. (arti 房子 = ________)",
+        sentenceWithBlank = "________ ini pencahayaannya sangat baik.",
         options = listOf("kamar mandi", "ruang (kantor", "rumah", "ruangan"),
         correctAnswer = "rumah",
         audioToSpeak = "这套房子采光很好。"
@@ -318,7 +318,7 @@ val bab35Stage1Part2Exercises = listOf(
         targetHanzi = "屋子里 整理得 井井有条 看着 非常 舒心",
         targetPinyin = "Wūzilǐ zhěnglǐde jǐngjǐngyǒutiáo kànzhe fēicháng shūxīn",
         targetTranslation = "Di dalam ruangan tertata sangat rapi, dilihatnya sangat nyaman.",
-        sentenceWithBlank = "Di dalam ruangan tertata sangat rapi, dilihatnya sangat nyaman. (arti 屋子 = ________)",
+        sentenceWithBlank = "Di dalam ________ tertata sangat rapi, dilihatnya sangat nyaman.",
         options = listOf("ruangan", "kamar mandi", "rumah", "ruang (kantor"),
         correctAnswer = "ruangan",
         audioToSpeak = "屋子里整理得井井有条看着非常舒心。"

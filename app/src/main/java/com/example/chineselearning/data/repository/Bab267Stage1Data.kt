@@ -148,7 +148,7 @@ val bab267Stage1Part1Exercises = listOf(
         targetHanzi = "即便 工作 再忙 他 也 每天 坚持 读书",
         targetPinyin = "Jíbiàn gōngzuò zàimáng tā yě měitiān jiānchí dúshū",
         targetTranslation = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.",
-        sentenceWithBlank = "Meskipun pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari. (arti 即便 = ________)",
+        sentenceWithBlank = "________ pekerjaan sangat sibuk, dia tetap rutin membaca setiap hari.",
         options = listOf("walaupun", "kalaupun", "meskipun", "kecuali jika"),
         correctAnswer = "meskipun",
         audioToSpeak = "即便工作再忙他也每天坚持读书。"
@@ -318,7 +318,7 @@ val bab267Stage1Part2Exercises = listOf(
         targetHanzi = "这家 小店 地方 虽小 但 菜品 非常 地道",
         targetPinyin = "Zhèjiā xiǎodiàn dìfang suīxiǎo dàn càipǐn fēicháng dìdào",
         targetTranslation = "Kedai kecil ini meski tempatnya mungil tapi masakannya sangat autentik.",
-        sentenceWithBlank = "Kedai kecil ini meski tempatnya mungil tapi masakannya sangat autentik. (arti 就算 = ________)",
+        sentenceWithBlank = "Arti dari 「就算」 adalah ________.",
         options = listOf("kecuali jika", "meskipun", "walaupun", "kalaupun"),
         correctAnswer = "kalaupun",
         audioToSpeak = "这家小店地方虽小但菜品非常地道。"

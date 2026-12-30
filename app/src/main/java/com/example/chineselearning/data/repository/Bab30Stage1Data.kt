@@ -148,7 +148,7 @@ val bab30Stage1Part1Exercises = listOf(
         targetHanzi = "这辆 车 十 万 块",
         targetPinyin = "Zhèliàng chē shí wàn kuài",
         targetTranslation = "Mobil ini seratus ribu yuan.",
-        sentenceWithBlank = "Mobil ini seratus ribu yuan. (arti 万 = ________)",
+        sentenceWithBlank = "Arti dari 「万」 adalah ________.",
         options = listOf("mal", "sepuluh ribu", "cerah", "pekan"),
         correctAnswer = "sepuluh ribu",
         audioToSpeak = "这辆车十万块。"
@@ -318,7 +318,7 @@ val bab30Stage1Part2Exercises = listOf(
         targetHanzi = "这座 体育馆 能容纳 三万 名 观众",
         targetPinyin = "Zhèzuò tǐyùguǎn néngróngnà sānwàn míng guānzhòng",
         targetTranslation = "Stadion ini mampu menampung tiga puluh ribu penonton.",
-        sentenceWithBlank = "Stadion ini mampu menampung tiga puluh ribu penonton. (arti 万 = ________)",
+        sentenceWithBlank = "Arti dari 「万」 adalah ________.",
         options = listOf("cerah", "sepuluh ribu", "mal", "pekan"),
         correctAnswer = "sepuluh ribu",
         audioToSpeak = "这座体育馆能容纳三万名观众。"

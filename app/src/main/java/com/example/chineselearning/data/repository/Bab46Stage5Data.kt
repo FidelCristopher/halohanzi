@@ -148,7 +148,7 @@ val bab46Stage5Part1Exercises = listOf(
         targetHanzi = "我报名 参加 了 公益 长跑",
         targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
         targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
-        sentenceWithBlank = "Saya mendaftar mengikuti lari jarak jauh amal. (arti 参加 = ________)",
+        sentenceWithBlank = "Saya mendaftar ________ lari jarak jauh amal.",
         options = listOf("pertandingan", "mengikuti", "pekan olahraga", "atlet"),
         correctAnswer = "mengikuti",
         audioToSpeak = "我报名参加了公益长跑。"
@@ -318,7 +318,7 @@ val bab46Stage5Part2Exercises = listOf(
         targetHanzi = "想保持 良好体能 最难的 不是开始 而是每天 坚持下去",
         targetPinyin = "Xiǎngbǎochí liánghǎotǐnéng zuìnánde búshìkāishǐ érshìměitiān jiānchíxiàqù",
         targetTranslation = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari.",
-        sentenceWithBlank = "Menjaga kebugaran paling sulit bukan memulai, melainkan konsisten setiap hari. (arti 坚持 = ________)",
+        sentenceWithBlank = "Arti dari 「坚持」 adalah ________.",
         options = listOf("pekan olahraga", "bertahan gigih", "atlet", "pertandingan"),
         correctAnswer = "bertahan gigih",
         audioToSpeak = "想保持良好体能最难的不是开始而是每天坚持下去。"

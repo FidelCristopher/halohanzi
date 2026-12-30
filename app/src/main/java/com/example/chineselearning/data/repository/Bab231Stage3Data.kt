@@ -148,7 +148,7 @@ val bab231Stage3Part1Exercises = listOf(
         targetHanzi = "出门 前 记得 先 看看 路况",
         targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
         targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
-        sentenceWithBlank = "Sebelum keluar rumah, ingat cek kondisi jalan dulu. (arti 路况 = ________)",
+        sentenceWithBlank = "Sebelum keluar rumah, ingat cek ________ dulu.",
         options = listOf("penerbangan", "pelabuhan", "truk barang", "kondisi jalan"),
         correctAnswer = "kondisi jalan",
         audioToSpeak = "出门前记得先看看路况。"
@@ -318,7 +318,7 @@ val bab231Stage3Part2Exercises = listOf(
         targetHanzi = "听说 要 堵车 他 赶忙 出门 了",
         targetPinyin = "Tīngshuō yào dǔchē tā gǎnmáng chūmén le",
         targetTranslation = "Mendengar akan macet, dia buru-buru keluar rumah.",
-        sentenceWithBlank = "Mendengar akan macet, dia buru-buru keluar rumah. (arti 路面 = ________)",
+        sentenceWithBlank = "Arti dari 「路面」 adalah ________.",
         options = listOf("permukaan jalan", "penerbangan", "truk barang", "pelabuhan"),
         correctAnswer = "permukaan jalan",
         audioToSpeak = "听说要堵车他赶忙出门了。"

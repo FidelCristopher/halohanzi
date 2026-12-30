@@ -148,7 +148,7 @@ val bab13Stage5Part1Exercises = listOf(
         targetHanzi = "北京 冬天 会 下雪",
         targetPinyin = "Běijīng dōngtiān huì xiàxuě",
         targetTranslation = "Di Beijing musim dingin turun salju.",
-        sentenceWithBlank = "Di Beijing musim dingin turun salju. (arti 下雪 = ________)",
+        sentenceWithBlank = "Di Beijing musim dingin ________.",
         options = listOf("cuaca", "hari", "turun salju", "bagaimana"),
         correctAnswer = "turun salju",
         audioToSpeak = "北京冬天会下雪。"
@@ -318,7 +318,7 @@ val bab13Stage5Part2Exercises = listOf(
         targetHanzi = "昨天 晚上 下雪了 公园里 非常 美",
         targetPinyin = "Zuótiān wǎnshang xiàxuěle gōngyuánlǐ fēicháng měi",
         targetTranslation = "Semalam turun salju, di dalam taman sangat indah.",
-        sentenceWithBlank = "Semalam turun salju, di dalam taman sangat indah. (arti 非常 = ________)",
+        sentenceWithBlank = "Semalam turun salju, di dalam taman ________ indah.",
         options = listOf("cuaca", "sangat", "bagaimana", "hari"),
         correctAnswer = "sangat",
         audioToSpeak = "昨天晚上下雪了公园里非常美。"

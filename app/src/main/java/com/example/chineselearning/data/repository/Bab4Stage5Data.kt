@@ -148,7 +148,7 @@ val bab4Stage5Part1Exercises = listOf(
         targetHanzi = "现在 几 点 了",
         targetPinyin = "Xiànzài jǐ diǎn le",
         targetTranslation = "Sekarang pukul berapa?",
-        sentenceWithBlank = "Sekarang pukul berapa? (arti 现在 = ________)",
+        sentenceWithBlank = "________ pukul berapa?",
         options = listOf("besok", "sekarang", "hari ini", "kemarin"),
         correctAnswer = "sekarang",
         audioToSpeak = "现在几点了。"
@@ -318,7 +318,7 @@ val bab4Stage5Part2Exercises = listOf(
         targetHanzi = "现在 九点 了 我们 出发 吧",
         targetPinyin = "Xiànzài jiǔdiǎn le wǒmen chūfā ba",
         targetTranslation = "Sekarang sudah pukul sembilan, yuk kita berangkat.",
-        sentenceWithBlank = "Sekarang sudah pukul sembilan, yuk kita berangkat. (arti 点 = ________)",
+        sentenceWithBlank = "Arti dari 「点」 adalah ________.",
         options = listOf("besok", "kemarin", "jam", "hari ini"),
         correctAnswer = "jam",
         audioToSpeak = "现在九点了我们出发吧。"

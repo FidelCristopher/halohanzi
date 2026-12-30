@@ -148,7 +148,7 @@ val bab32Stage2Part1Exercises = listOf(
         targetHanzi = "他 身高 一米 八",
         targetPinyin = "Tā shēngāo yìmǐ bā",
         targetTranslation = "Tinggi badannya satu meter delapan puluh.",
-        sentenceWithBlank = "Tinggi badannya satu meter delapan puluh. (arti 身高 = ________)",
+        sentenceWithBlank = "________nya satu meter delapan puluh.",
         options = listOf("kurus", "tinggi badan", "pendek (tinggi)", "gemuk"),
         correctAnswer = "tinggi badan",
         audioToSpeak = "他身高一米八。"
@@ -318,7 +318,7 @@ val bab32Stage2Part2Exercises = listOf(
         targetHanzi = "姐姐的长 头发 又黑 又亮 非常 漂亮",
         targetPinyin = "Jiějiedecháng tóufa yòuhēi yòuliàng fēicháng piàoliang",
         targetTranslation = "Rambut panjang kakak hitam berkilau dan sangat indah.",
-        sentenceWithBlank = "Rambut panjang kakak hitam berkilau dan sangat indah. (arti 头发 = ________)",
+        sentenceWithBlank = "________ panjang kakak hitam berkilau dan sangat indah.",
         options = listOf("gemuk", "pendek (tinggi)", "kurus", "rambut"),
         correctAnswer = "rambut",
         audioToSpeak = "姐姐的长头发又黑又亮非常漂亮。"

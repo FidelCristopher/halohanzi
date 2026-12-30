@@ -148,7 +148,7 @@ val bab44Stage6Part1Exercises = listOf(
         targetHanzi = "每天 吃根 香蕉 补充 能量",
         targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
         targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
-        sentenceWithBlank = "Setiap hari makan sepotong pisang menambah energi. (arti 香蕉 = ________)",
+        sentenceWithBlank = "Setiap hari makan sepotong ________ menambah energi.",
         options = listOf("bank", "kartu kredit", "pisang", "kartu bank"),
         correctAnswer = "pisang",
         audioToSpeak = "每天吃根香蕉补充能量。"
@@ -318,7 +318,7 @@ val bab44Stage6Part2Exercises = listOf(
         targetHanzi = "妈妈炖了 一锅 热腾腾 的鸡汤 屋里满是 香味",
         targetPinyin = "Māmadùnle yìguō rètēngtēng dejītāng wūlǐmǎnshì xiāngwèi",
         targetTranslation = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap.",
-        sentenceWithBlank = "Ibu merebus sepanci sup ayam hangat, seisi rumah penuh aroma sedap. (arti 羊 = ________)",
+        sentenceWithBlank = "Arti dari 「羊」 adalah ________.",
         options = listOf("kambing", "bank", "kartu kredit", "kartu bank"),
         correctAnswer = "kambing",
         audioToSpeak = "妈妈炖了一锅热腾腾的鸡汤屋里满是香味。"

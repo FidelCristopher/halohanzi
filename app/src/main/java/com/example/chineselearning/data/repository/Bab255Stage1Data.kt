@@ -148,7 +148,7 @@ val bab255Stage1Part1Exercises = listOf(
         targetHanzi = "大学 毕业 后 她 从事 新媒体 内容 运营",
         targetPinyin = "Dàxué bìyè hòu tā cóngshì xīnméitǐ nèiróng yùnyíng",
         targetTranslation = "Setelah lulus kuliah, dia bekerja di bidang konten media baru.",
-        sentenceWithBlank = "Setelah lulus kuliah, dia bekerja di bidang konten media baru. (arti 新媒体 = ________)",
+        sentenceWithBlank = "Setelah lulus kuliah, dia bekerja di bidang konten ________.",
         options = listOf("media baru", "penyiar", "multimedia", "koran dan majalah"),
         correctAnswer = "media baru",
         audioToSpeak = "大学毕业后她从事新媒体内容运营。"
@@ -318,7 +318,7 @@ val bab255Stage1Part2Exercises = listOf(
         targetHanzi = "这位 旅游 主播 每天 直播 介绍 当地 美食",
         targetPinyin = "Zhèwèi lǚyóu zhǔbō měitiān zhíbō jièshào dāngdì měishí",
         targetTranslation = "Host live wisata ini setiap hari siaran memperkenalkan kuliner lokal.",
-        sentenceWithBlank = "Host live wisata ini setiap hari siaran memperkenalkan kuliner lokal. (arti 多媒体 = ________)",
+        sentenceWithBlank = "Arti dari 「多媒体」 adalah ________.",
         options = listOf("media baru", "penyiar", "multimedia", "koran dan majalah"),
         correctAnswer = "multimedia",
         audioToSpeak = "这位旅游主播每天直播介绍当地美食。"

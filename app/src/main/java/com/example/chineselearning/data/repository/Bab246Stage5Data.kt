@@ -148,7 +148,7 @@ val bab246Stage5Part1Exercises = listOf(
         targetHanzi = "看到 感人的 电影 结局 她 不禁 流下 眼泪",
         targetPinyin = "Kàndào gǎnrénde diànyǐng jiéjú tā bùjīn liúxià yǎnlèi",
         targetTranslation = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata.",
-        sentenceWithBlank = "Melihat akhir film yang menyentuh, dia tak kuasa meneteskan air mata. (arti 不禁 = ________)",
+        sentenceWithBlank = "Arti dari 「不禁」 adalah ________.",
         options = listOf("peraturan perundang-undangan", "resmi menurut hukum", "tak kuasa menahan", "standar"),
         correctAnswer = "tak kuasa menahan",
         audioToSpeak = "看到感人的电影结局她不禁流下眼泪。"
@@ -318,7 +318,7 @@ val bab246Stage5Part2Exercises = listOf(
         targetHanzi = "听完 这个 笑话 大家 不禁 哈哈 大笑",
         targetPinyin = "Tīngwán zhège xiàohua dàjiā bùjīn hāhā dàxiào",
         targetTranslation = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak.",
-        sentenceWithBlank = "Mendengar lelucon itu, semua orang tak kuasa tertawa terbahak-bahak. (arti 严寒 = ________)",
+        sentenceWithBlank = "Arti dari 「严寒」 adalah ________.",
         options = listOf("standar", "resmi menurut hukum", "peraturan perundang-undangan", "dingin menusuk"),
         correctAnswer = "dingin menusuk",
         audioToSpeak = "听完这个笑话大家不禁哈哈大笑。"

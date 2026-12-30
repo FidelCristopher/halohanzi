@@ -148,7 +148,7 @@ val bab259Stage1Part1Exercises = listOf(
         targetHanzi = "她在 这部 话剧 中 扮演 一位 善良的 老师",
         targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
         targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
-        sentenceWithBlank = "Dia memerankan seorang guru yang baik hati dalam drama ini. (arti 扮演 = ________)",
+        sentenceWithBlank = "Arti dari 「扮演」 adalah ________.",
         options = listOf("pemeran utama", "memerankan tokoh", "naik ke atas panggung", "opera tradisional Tiongkok"),
         correctAnswer = "memerankan tokoh",
         audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
@@ -318,7 +318,7 @@ val bab259Stage1Part2Exercises = listOf(
         targetHanzi = "第一次 上台 演讲 时 我 心里 有点 紧张",
         targetPinyin = "Dìyīcì shàngtái yǎnjiǎng shí wǒ xīnlǐ yǒudiǎn jǐnzhāng",
         targetTranslation = "Pertama kali naik panggung berpidato, hati saya agak gugup.",
-        sentenceWithBlank = "Pertama kali naik panggung berpidato, hati saya agak gugup. (arti 主演 = ________)",
+        sentenceWithBlank = "Arti dari 「主演」 adalah ________.",
         options = listOf("naik ke atas panggung", "opera tradisional Tiongkok", "memerankan tokoh", "pemeran utama"),
         correctAnswer = "pemeran utama",
         audioToSpeak = "第一次上台演讲时我心里有点紧张。"

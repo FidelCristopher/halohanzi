@@ -148,7 +148,7 @@ val bab236Stage3Part1Exercises = listOf(
         targetHanzi = "这家 餐厅 人均 消费 大概 八十 元",
         targetPinyin = "Zhèjiā cāntīng rénjūn xiāofèi dàgài bāshí yuán",
         targetTranslation = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan.",
-        sentenceWithBlank = "Rata-rata pengeluaran per orang di restoran ini sekitar delapan puluh yuan. (arti 人均 = ________)",
+        sentenceWithBlank = "Arti dari 「人均」 adalah ________.",
         options = listOf("suasana", "menikmati pemandangan", "per kapita", "jumlah sesi"),
         correctAnswer = "per kapita",
         audioToSpeak = "这家餐厅人均消费大概八十元。"
@@ -318,7 +318,7 @@ val bab236Stage3Part2Exercises = listOf(
         targetHanzi = "讨论 问题 时 要 尊重 别人的 立场",
         targetPinyin = "Tǎolùn wèntí shí yào zūnzhòng biérénde lìchǎng",
         targetTranslation = "Saat berdiskusi, kita harus menghormati sudut pandang orang lain.",
-        sentenceWithBlank = "Saat berdiskusi, kita harus menghormati sudut pandang orang lain. (arti 人事 = ________)",
+        sentenceWithBlank = "Arti dari 「人事」 adalah ________.",
         options = listOf("sumber daya manusia (HR)", "jumlah sesi", "suasana", "menikmati pemandangan"),
         correctAnswer = "sumber daya manusia (HR)",
         audioToSpeak = "讨论问题时要尊重别人的立场。"

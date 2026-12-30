@@ -148,7 +148,7 @@ val bab272Stage1Part1Exercises = listOf(
         targetHanzi = "新 地铁 线路 建设 项目 下月 正式 启动",
         targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
         targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
-        sentenceWithBlank = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan. (arti 启动 = ________)",
+        sentenceWithBlank = "Arti dari 「启动」 adalah ________.",
         options = listOf("merintis", "memulai", "membuka babak baru", "mempersiapkan acara"),
         correctAnswer = "memulai",
         audioToSpeak = "新地铁线路建设项目下月正式启动。"
@@ -318,7 +318,7 @@ val bab272Stage1Part2Exercises = listOf(
         targetHanzi = "这群 年轻人 凭着 热爱 开创 了 自己的 品牌",
         targetPinyin = "Zhèqún niánqīngrén píngzhe rè'ài kāichuàng le zìjǐde pǐnpái",
         targetTranslation = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka.",
-        sentenceWithBlank = "Anak-anak muda ini merintis merek sendiri berbekal kecintaan mereka. (arti 开启 = ________)",
+        sentenceWithBlank = "Arti dari 「开启」 adalah ________.",
         options = listOf("memulai", "membuka babak baru", "merintis", "mempersiapkan acara"),
         correctAnswer = "membuka babak baru",
         audioToSpeak = "这群年轻人凭着热爱开创了自己的品牌。"

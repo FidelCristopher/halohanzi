@@ -148,7 +148,7 @@ val bab17Stage4Part1Exercises = listOf(
         targetHanzi = "小孩儿 爱 吃 冰淇淋",
         targetPinyin = "Xiǎoháiér ài chī bīngqílín",
         targetTranslation = "Anak kecil suka makan es krim.",
-        sentenceWithBlank = "Anak kecil suka makan es krim. (arti 小孩儿 = ________)",
+        sentenceWithBlank = "________ suka makan es krim.",
         options = listOf("suami", "kakek", "anak kecil", "nenek"),
         correctAnswer = "anak kecil",
         audioToSpeak = "小孩儿爱吃冰淇淋。"
@@ -318,7 +318,7 @@ val bab17Stage4Part2Exercises = listOf(
         targetHanzi = "公园里 有 很多 小孩儿 在玩 游戏",
         targetPinyin = "Gōngyuánlǐ yǒu hěnduō xiǎoháiér zàiwán yóuxì",
         targetTranslation = "Di taman ada banyak anak kecil sedang bermain.",
-        sentenceWithBlank = "Di taman ada banyak anak kecil sedang bermain. (arti 小孩儿 = ________)",
+        sentenceWithBlank = "Di taman ada banyak ________ sedang bermain.",
         options = listOf("suami", "anak kecil", "nenek", "kakek"),
         correctAnswer = "anak kecil",
         audioToSpeak = "公园里有很多小孩儿在玩游戏。"

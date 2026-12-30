@@ -148,7 +148,7 @@ val bab22Stage3Part1Exercises = listOf(
         targetHanzi = "行李 多 咱们 打车 吧",
         targetPinyin = "Xíngli duō zánmen dǎchē ba",
         targetTranslation = "Barang bawaan banyak, kita naik taksi saja ya.",
-        sentenceWithBlank = "Barang bawaan banyak, kita naik taksi saja ya. (arti 打车 = ________)",
+        sentenceWithBlank = "Barang bawaan banyak, kita ________ saja ya.",
         options = listOf("bus kota", "kereta bawah tanah", "halte", "naik taksi"),
         correctAnswer = "naik taksi",
         audioToSpeak = "行李多咱们打车吧。"
@@ -318,7 +318,7 @@ val bab22Stage3Part2Exercises = listOf(
         targetHanzi = "用手机 软件 打车去 机场 很 方便",
         targetPinyin = "Yòngshǒujī ruǎnjiàn dǎchēqù jīchǎng hěn fāngbiàn",
         targetTranslation = "Pesan taksi lewat aplikasi ponsel ke bandara sangat praktis.",
-        sentenceWithBlank = "Pesan taksi lewat aplikasi ponsel ke bandara sangat praktis. (arti 打车 = ________)",
+        sentenceWithBlank = "Arti dari 「打车」 adalah ________.",
         options = listOf("kereta bawah tanah", "halte", "naik taksi", "bus kota"),
         correctAnswer = "naik taksi",
         audioToSpeak = "用手机软件打车去机场很方便。"

@@ -148,7 +148,7 @@ val bab259Stage2Part1Exercises = listOf(
         targetHanzi = "奶奶 非常 喜欢 在 电视 上看 传统 戏曲",
         targetPinyin = "Nǎinai fēicháng xǐhuan zài diànshì shàngkàn chuántǒng xìqǔ",
         targetTranslation = "Nenek sangat suka menonton opera tradisional di televisi.",
-        sentenceWithBlank = "Nenek sangat suka menonton opera tradisional di televisi. (arti 戏曲 = ________)",
+        sentenceWithBlank = "Arti dari 「戏曲」 adalah ________.",
         options = listOf("opera tradisional Tiongkok", "naik ke atas panggung", "memerankan tokoh", "pemeran utama"),
         correctAnswer = "opera tradisional Tiongkok",
         audioToSpeak = "奶奶非常喜欢在电视上看传统戏曲。"
@@ -318,7 +318,7 @@ val bab259Stage2Part2Exercises = listOf(
         targetHanzi = "相比 感伤的 悲剧 我更 喜欢 看 轻松 喜剧",
         targetPinyin = "Xiāngbǐ gǎnshāngde bēijù wǒgèng xǐhuan kàn qīngsōng xǐjù",
         targetTranslation = "Dibanding tragedi yang sedih, saya lebih suka menonton komedi ringan.",
-        sentenceWithBlank = "Dibanding tragedi yang sedih, saya lebih suka menonton komedi ringan. (arti 乐曲 = ________)",
+        sentenceWithBlank = "Arti dari 「乐曲」 adalah ________.",
         options = listOf("naik ke atas panggung", "memerankan tokoh", "pemeran utama", "komposisi"),
         correctAnswer = "komposisi",
         audioToSpeak = "相比感伤的悲剧我更喜欢看轻松喜剧。"

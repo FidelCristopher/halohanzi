@@ -148,7 +148,7 @@ val bab264Stage3Part1Exercises = listOf(
         targetHanzi = "老 师傅 毫无保留 地把 手艺 传授 给 徒弟",
         targetPinyin = "Lǎo shīfu háowúbǎoliú debǎ shǒuyì chuánshòu gěi túdì",
         targetTranslation = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun.",
-        sentenceWithBlank = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun. (arti 传授 = ________)",
+        sentenceWithBlank = "Arti dari 「传授」 adalah ________.",
         options = listOf("ajaib", "jiwa", "mewariskan ilmu", "keyakinan teguh"),
         correctAnswer = "mewariskan ilmu",
         audioToSpeak = "老师傅毫无保留地把手艺传授给徒弟。"
@@ -318,7 +318,7 @@ val bab264Stage3Part2Exercises = listOf(
         targetHanzi = "我们要 从 这次 失误 中 认真 吸取 教训",
         targetPinyin = "Wǒmenyào cóng zhècì shīwù zhōng rènzhēn xīqǔ jiàoxùn",
         targetTranslation = "Kita harus mengambil pelajaran berharga dari kesalahan kali ini.",
-        sentenceWithBlank = "Kita harus mengambil pelajaran berharga dari kesalahan kali ini. (arti 解说 = ________)",
+        sentenceWithBlank = "Arti dari 「解说」 adalah ________.",
         options = listOf("keyakinan teguh", "jiwa", "ajaib", "komentator"),
         correctAnswer = "komentator",
         audioToSpeak = "我们要从这次失误中认真吸取教训。"

@@ -148,7 +148,7 @@ val bab17Stage1Part1Exercises = listOf(
         targetHanzi = "爷爷 喜欢 喝 热茶",
         targetPinyin = "Yéye xǐhuan hē rèchá",
         targetTranslation = "Kakek suka minum teh hangat.",
-        sentenceWithBlank = "Kakek suka minum teh hangat. (arti 爷爷 = ________)",
+        sentenceWithBlank = "________ suka minum teh hangat.",
         options = listOf("nenek", "kakek", "suami", "istri"),
         correctAnswer = "kakek",
         audioToSpeak = "爷爷喜欢喝热茶。"
@@ -318,7 +318,7 @@ val bab17Stage1Part2Exercises = listOf(
         targetHanzi = "周末 我 去看 爷爷 和 奶奶",
         targetPinyin = "Zhōumò wǒ qùkàn yéye hé nǎinai",
         targetTranslation = "Akhir pekan saya mengunjungi kakek dan nenek.",
-        sentenceWithBlank = "Akhir pekan saya mengunjungi kakek dan nenek. (arti 爷爷 = ________)",
+        sentenceWithBlank = "Akhir pekan saya mengunjungi ________ dan nenek.",
         options = listOf("nenek", "kakek", "istri", "suami"),
         correctAnswer = "kakek",
         audioToSpeak = "周末我去看爷爷和奶奶。"

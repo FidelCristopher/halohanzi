@@ -148,7 +148,7 @@ val bab26Stage4Part1Exercises = listOf(
         targetHanzi = "我来 帮 你 拿 包",
         targetPinyin = "Wǒlái bāng nǐ ná bāo",
         targetTranslation = "Sini saya bantu bawakan tasmu.",
-        sentenceWithBlank = "Sini saya bantu bawakan tasmu. (arti 帮 = ________)",
+        sentenceWithBlank = "Arti dari 「帮」 adalah ________.",
         options = listOf("sakit", "kepala", "nyaman", "membantu"),
         correctAnswer = "membantu",
         audioToSpeak = "我来帮你拿包。"
@@ -318,7 +318,7 @@ val bab26Stage4Part2Exercises = listOf(
         targetHanzi = "能帮 我倒 一 杯 温开水 吗",
         targetPinyin = "Néngbāng wǒdào yì bēi wēnkāishuǐ ma",
         targetTranslation = "Bisa bantu tuangkan saya segelas air matang hangat?",
-        sentenceWithBlank = "Bisa bantu tuangkan saya segelas air matang hangat? (arti 帮 = ________)",
+        sentenceWithBlank = "Arti dari 「帮」 adalah ________.",
         options = listOf("membantu", "sakit", "nyaman", "kepala"),
         correctAnswer = "membantu",
         audioToSpeak = "能帮我倒一杯温开水吗。"

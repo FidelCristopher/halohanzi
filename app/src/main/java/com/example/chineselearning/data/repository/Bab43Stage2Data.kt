@@ -148,7 +148,7 @@ val bab43Stage2Part1Exercises = listOf(
         targetHanzi = "爷爷 早上 爱 看 报纸",
         targetPinyin = "Yéye zǎoshang ài kàn bàozhǐ",
         targetTranslation = "Kakek pagi hari suka membaca koran.",
-        sentenceWithBlank = "Kakek pagi hari suka membaca koran. (arti 报纸 = ________)",
+        sentenceWithBlank = "Arti dari 「报纸」 adalah ________.",
         options = listOf("buku elektronik", "situs web", "headphone", "koran cetak"),
         correctAnswer = "koran cetak",
         audioToSpeak = "爷爷早上爱看报纸。"
@@ -318,7 +318,7 @@ val bab43Stage2Part2Exercises = listOf(
         targetHanzi = "虽然现在 手机看新闻 很快但 爸爸还是 喜欢订 报纸",
         targetPinyin = "Suīránxiànzài shǒujīkànxīnwén hěnkuàidàn bàbaháishì xǐhuandìng bàozhǐ",
         targetTranslation = "Meski baca berita di ponsel cepat, ayah tetap suka berlangganan koran.",
-        sentenceWithBlank = "Meski baca berita di ponsel cepat, ayah tetap suka berlangganan koran. (arti 新闻 = ________)",
+        sentenceWithBlank = "Meski baca ________ di ponsel cepat, ayah tetap suka berlangganan koran.",
         options = listOf("situs web", "buku elektronik", "berita", "headphone"),
         correctAnswer = "berita",
         audioToSpeak = "虽然现在手机看新闻很快但爸爸还是喜欢订报纸。"

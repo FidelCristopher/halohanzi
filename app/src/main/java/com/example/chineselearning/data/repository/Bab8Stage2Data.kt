@@ -148,7 +148,7 @@ val bab8Stage2Part1Exercises = listOf(
         targetHanzi = "前面 有 家 商店",
         targetPinyin = "Qiánmiàn yǒu jiā shāngdiàn",
         targetTranslation = "Di depan ada sebuah toko.",
-        sentenceWithBlank = "Di depan ada sebuah toko. (arti 商店 = ________)",
+        sentenceWithBlank = "Di depan ada sebuah ________.",
         options = listOf("menjual", "barang", "toko", "membeli"),
         correctAnswer = "toko",
         audioToSpeak = "前面有家商店。"
@@ -318,7 +318,7 @@ val bab8Stage2Part2Exercises = listOf(
         targetHanzi = "我家 楼下 有一 家 大 超市",
         targetPinyin = "Wǒjiā lóuxià yǒuyì jiā dà chāoshì",
         targetTranslation = "Di lantai bawah gedung rumah saya ada supermarket besar.",
-        sentenceWithBlank = "Di lantai bawah gedung rumah saya ada supermarket besar. (arti 商店 = ________)",
+        sentenceWithBlank = "Arti dari 「商店」 adalah ________.",
         options = listOf("toko", "barang", "menjual", "membeli"),
         correctAnswer = "toko",
         audioToSpeak = "我家楼下有一家大超市。"

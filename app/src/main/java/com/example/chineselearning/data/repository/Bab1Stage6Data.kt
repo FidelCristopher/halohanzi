@@ -148,7 +148,7 @@ val bab1Stage6Part1Exercises = listOf(
         targetHanzi = "他 是 一名 医生",
         targetPinyin = "Tā shì yìmíng yīshēng",
         targetTranslation = "Dia adalah seorang dokter.",
-        sentenceWithBlank = "Dia adalah seorang dokter. (arti 医生 = ________)",
+        sentenceWithBlank = "Dia adalah seorang ________.",
         options = listOf("pelajar", "halo", "Indonesia", "dokter"),
         correctAnswer = "dokter",
         audioToSpeak = "他是一名医生。"
@@ -318,7 +318,7 @@ val bab1Stage6Part2Exercises = listOf(
         targetHanzi = "我 妈妈 不是 老师 是 医生",
         targetPinyin = "Wǒ māma búshì lǎoshī shì yīshēng",
         targetTranslation = "Ibu saya bukan guru, melainkan dokter.",
-        sentenceWithBlank = "Ibu saya bukan guru, melainkan dokter. (arti 医生 = ________)",
+        sentenceWithBlank = "Ibu saya bukan guru, melainkan ________.",
         options = listOf("dokter", "Indonesia", "pelajar", "halo"),
         correctAnswer = "dokter",
         audioToSpeak = "我妈妈不是老师是医生。"

@@ -148,7 +148,7 @@ val bab259Stage3Part1Exercises = listOf(
         targetHanzi = "游乐园 里 到处 充满 了 孩子们的 欢乐 笑声",
         targetPinyin = "Yóulèyuán lǐ dàochù chōngmǎn le háizimende huānlè xiàoshēng",
         targetTranslation = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana.",
-        sentenceWithBlank = "Di taman hiburan terdengar tawa riang anak-anak di mana-mana. (arti 欢乐 = ________)",
+        sentenceWithBlank = "Arti dari 「欢乐」 adalah ________.",
         options = listOf("memerankan tokoh", "riang gembira", "naik ke atas panggung", "pemeran utama"),
         correctAnswer = "riang gembira",
         audioToSpeak = "游乐园里到处充满了孩子们的欢乐笑声。"
@@ -318,7 +318,7 @@ val bab259Stage3Part2Exercises = listOf(
         targetHanzi = "他 性格 开朗 平时 总是 乐于 帮助 邻居",
         targetPinyin = "Tā xìnggé kāilǎng píngshí zǒngshì lèyú bāngzhù línjū",
         targetTranslation = "Dia berkarakter ceria dan selalu senang hati membantu tetangga.",
-        sentenceWithBlank = "Dia berkarakter ceria dan selalu senang hati membantu tetangga. (arti 鼓舞 = ________)",
+        sentenceWithBlank = "Arti dari 「鼓舞」 adalah ________.",
         options = listOf("pemeran utama", "naik ke atas panggung", "menyemangati", "memerankan tokoh"),
         correctAnswer = "menyemangati",
         audioToSpeak = "他性格开朗平时总是乐于帮助邻居。"

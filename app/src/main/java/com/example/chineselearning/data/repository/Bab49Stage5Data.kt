@@ -148,7 +148,7 @@ val bab49Stage5Part1Exercises = listOf(
         targetHanzi = "两 边 气温 差不多",
         targetPinyin = "Liǎng biān qìwēn chàbuduō",
         targetTranslation = "Suhu di kedua tempat hampir sama.",
-        sentenceWithBlank = "Suhu di kedua tempat hampir sama. (arti 差不多 = ________)",
+        sentenceWithBlank = "Suhu di kedua tempat ________.",
         options = listOf("hampir sama", "angin", "sejuk", "bertiup kencang"),
         correctAnswer = "hampir sama",
         audioToSpeak = "两边气温差不多。"
@@ -318,7 +318,7 @@ val bab49Stage5Part2Exercises = listOf(
         targetHanzi = "春天气温 变化很大 早晚温差 常常 超过 十度",
         targetPinyin = "Chūntiānqìwēn biànhuàhěndà zǎowǎnwēnchā chángcháng chāoguò shídù",
         targetTranslation = "Suhu musim semi berubah drastis, selisih pagi dan malam sering melebihi sepuluh derajat.",
-        sentenceWithBlank = "Suhu musim semi berubah drastis, selisih pagi dan malam sering melebihi sepuluh derajat. (arti 变化 = ________)",
+        sentenceWithBlank = "Arti dari 「变化」 adalah ________.",
         options = listOf("angin", "bertiup kencang", "perubahan", "sejuk"),
         correctAnswer = "perubahan",
         audioToSpeak = "春天气温变化很大早晚温差常常超过十度。"

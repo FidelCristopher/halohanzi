@@ -148,7 +148,7 @@ val bab272Stage6Part1Exercises = listOf(
         targetHanzi = "看书 运动 做饭 这个 周末 过得 非常 充实",
         targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
         targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
-        sentenceWithBlank = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna. (arti 充实 = ________)",
+        sentenceWithBlank = "Arti dari 「充实」 adalah ________.",
         options = listOf("membuka babak baru", "padat bermakna", "memulai", "merintis"),
         correctAnswer = "padat bermakna",
         audioToSpeak = "看书运动做饭这个周末过得非常充实。"
@@ -318,7 +318,7 @@ val bab272Stage6Part2Exercises = listOf(
         targetHanzi = "自觉 约束 自己的 行为 是 成熟 的 表现",
         targetPinyin = "Zìjué yuēshù zìjǐde xíngwéi shì chéngshú de biǎoxiàn",
         targetTranslation = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan.",
-        sentenceWithBlank = "Mengendalikan perilaku diri sendiri dengan sadar adalah tanda kedewasaan. (arti 抑制 = ________)",
+        sentenceWithBlank = "Arti dari 「抑制」 adalah ________.",
         options = listOf("membuka babak baru", "memulai", "merintis", "menahan"),
         correctAnswer = "menahan",
         audioToSpeak = "自觉约束自己的行为是成熟的表现。"

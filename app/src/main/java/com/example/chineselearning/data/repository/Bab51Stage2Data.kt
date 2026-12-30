@@ -148,7 +148,7 @@ val bab51Stage2Part1Exercises = listOf(
         targetHanzi = "别 着急 还有 充足 时间",
         targetPinyin = "Bié zháojí háiyǒu chōngzú shíjiān",
         targetTranslation = "Jangan panik, masih ada cukup waktu.",
-        sentenceWithBlank = "Jangan panik, masih ada cukup waktu. (arti 着急 = ________)",
+        sentenceWithBlank = "Arti dari 「着急」 adalah ________.",
         options = listOf("sedih", "marah", "cemas tergesa", "gembira"),
         correctAnswer = "cemas tergesa",
         audioToSpeak = "别着急还有充足时间。"
@@ -318,7 +318,7 @@ val bab51Stage2Part2Exercises = listOf(
         targetHanzi = "第一次 上台演讲 难免有点 紧张害怕 讲完就 自信多了",
         targetPinyin = "Dìyīcì shàngtáiyǎnjiǎng nánmiǎnyǒudiǎn jǐnzhānghàipà jiǎngwánjiù zìxìnduōle",
         targetTranslation = "Pertama kali pidato di panggung wajar agak takut, setelah selesai langsung percaya diri.",
-        sentenceWithBlank = "Pertama kali pidato di panggung wajar agak takut, setelah selesai langsung percaya diri. (arti 害怕 = ________)",
+        sentenceWithBlank = "Arti dari 「害怕」 adalah ________.",
         options = listOf("gembira", "takut waswas", "sedih", "marah"),
         correctAnswer = "takut waswas",
         audioToSpeak = "第一次上台演讲难免有点紧张害怕讲完就自信多了。"

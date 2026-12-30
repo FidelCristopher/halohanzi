@@ -148,7 +148,7 @@ val bab16Stage1Part1Exercises = listOf(
         targetHanzi = "他 今天 生病 了",
         targetPinyin = "Tā jīntiān shēngbìng le",
         targetTranslation = "Hari ini dia sedang sakit.",
-        sentenceWithBlank = "Hari ini dia sedang sakit. (arti 生病 = ________)",
+        sentenceWithBlank = "Hari ini dia sedang ________.",
         options = listOf("rumah sakit", "sakit", "berobat", "penyakit"),
         correctAnswer = "sakit",
         audioToSpeak = "他今天生病了。"
@@ -318,7 +318,7 @@ val bab16Stage1Part2Exercises = listOf(
         targetHanzi = "天气 变化大 注意 保暖 别 生病",
         targetPinyin = "Tiānqì biànhuàdà zhùyì bǎonuǎn bié shēngbìng",
         targetTranslation = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit.",
-        sentenceWithBlank = "Cuaca berubah drastis, jaga kehangatan agar tidak sakit. (arti 生病 = ________)",
+        sentenceWithBlank = "Cuaca berubah drastis, jaga kehangatan agar tidak ________.",
         options = listOf("penyakit", "sakit", "rumah sakit", "berobat"),
         correctAnswer = "sakit",
         audioToSpeak = "天气变化大注意保暖别生病。"

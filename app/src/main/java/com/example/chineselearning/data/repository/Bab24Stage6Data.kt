@@ -148,7 +148,7 @@ val bab24Stage6Part1Exercises = listOf(
         targetHanzi = "今天 学了 十个 新 词",
         targetPinyin = "Jīntiān xuéle shígè xīn cí",
         targetTranslation = "Hari ini belajar sepuluh kata baru.",
-        sentenceWithBlank = "Hari ini belajar sepuluh kata baru. (arti 词 = ________)",
+        sentenceWithBlank = "Hari ini belajar sepuluh ________ baru.",
         options = listOf("ruang kelas", "SMA", "kata", "kelas"),
         correctAnswer = "kata",
         audioToSpeak = "今天学了十个新词。"
@@ -318,7 +318,7 @@ val bab24Stage6Part2Exercises = listOf(
         targetHanzi = "请用 这个 新词 造一 个 句子",
         targetPinyin = "Qǐngyòng zhège xīncí zàoyí gè jùzi",
         targetTranslation = "Silakan buat satu kalimat menggunakan kata baru ini.",
-        sentenceWithBlank = "Silakan buat satu kalimat menggunakan kata baru ini. (arti 词 = ________)",
+        sentenceWithBlank = "Silakan buat satu kalimat menggunakan ________ baru ini.",
         options = listOf("SMA", "kata", "ruang kelas", "kelas"),
         correctAnswer = "kata",
         audioToSpeak = "请用这个新词造一个句子。"

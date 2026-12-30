@@ -148,7 +148,7 @@ val bab4Stage1Part1Exercises = listOf(
         targetHanzi = "今天 天气 真 好",
         targetPinyin = "Jīntiān tiānqì zhēn hǎo",
         targetTranslation = "Cuaca hari ini benar-benar cerah.",
-        sentenceWithBlank = "Cuaca hari ini benar-benar cerah. (arti 今天 = ________)",
+        sentenceWithBlank = "Cuaca ________ benar-benar cerah.",
         options = listOf("hari ini", "kemarin", "pekan", "besok"),
         correctAnswer = "hari ini",
         audioToSpeak = "今天天气真好。"
@@ -318,7 +318,7 @@ val bab4Stage1Part2Exercises = listOf(
         targetHanzi = "昨天 我在 家 看 了 电影",
         targetPinyin = "Zuótiān wǒzài jiā kàn le diànyǐng",
         targetTranslation = "Kemarin saya menonton film di rumah.",
-        sentenceWithBlank = "Kemarin saya menonton film di rumah. (arti 明天 = ________)",
+        sentenceWithBlank = "Arti dari 「明天」 adalah ________.",
         options = listOf("kemarin", "besok", "pekan", "hari ini"),
         correctAnswer = "besok",
         audioToSpeak = "昨天我在家看了电影。"

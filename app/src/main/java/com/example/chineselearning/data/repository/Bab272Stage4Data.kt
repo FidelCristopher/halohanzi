@@ -148,7 +148,7 @@ val bab272Stage4Part1Exercises = listOf(
         targetHanzi = "他真诚 的 演讲 深深 打动 了 在场 观众",
         targetPinyin = "Tāzhēnchéng de yǎnjiǎng shēnshēn dǎdòng le zàichǎng guānzhòng",
         targetTranslation = "Pidatonya yang tulus menyentuh hati semua penonton yang hadir.",
-        sentenceWithBlank = "Pidatonya yang tulus menyentuh hati semua penonton yang hadir. (arti 打动 = ________)",
+        sentenceWithBlank = "Pidatonya yang tulus ________ semua penonton yang hadir.",
         options = listOf("menyentuh hati", "membuka babak baru", "memulai", "merintis"),
         correctAnswer = "menyentuh hati",
         audioToSpeak = "他真诚的演讲深深打动了在场观众。"
@@ -318,7 +318,7 @@ val bab272Stage4Part2Exercises = listOf(
         targetHanzi = "这本 名人 传记 给了我 很大 的 人生 启示",
         targetPinyin = "Zhèběn míngrén zhuànjì gěilewǒ hěndà de rénshēng qǐshì",
         targetTranslation = "Biografi tokoh ini memberi saya pencerahan hidup yang besar.",
-        sentenceWithBlank = "Biografi tokoh ini memberi saya pencerahan hidup yang besar. (arti 动听 = ________)",
+        sentenceWithBlank = "Arti dari 「动听」 adalah ________.",
         options = listOf("merdu didengar", "membuka babak baru", "memulai", "merintis"),
         correctAnswer = "merdu didengar",
         audioToSpeak = "这本名人传记给了我很大的人生启示。"

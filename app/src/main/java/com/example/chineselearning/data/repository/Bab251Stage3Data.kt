@@ -148,7 +148,7 @@ val bab251Stage3Part1Exercises = listOf(
         targetHanzi = "经过 认真 筛选 我们 找到 合适的 供应商",
         targetPinyin = "Jīngguò rènzhēn shāixuǎn wǒmen zhǎodào héshìde gōngyìngshāng",
         targetTranslation = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat.",
-        sentenceWithBlank = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat. (arti 筛选 = ________)",
+        sentenceWithBlank = "Arti dari 「筛选」 adalah ________.",
         options = listOf("demokrasi", "warga negara", "setara", "menyaring"),
         correctAnswer = "menyaring",
         audioToSpeak = "经过认真筛选我们找到合适的供应商。"
@@ -318,7 +318,7 @@ val bab251Stage3Part2Exercises = listOf(
         targetHanzi = "这学期 我 选修 了 一门 摄影 艺术课",
         targetPinyin = "Zhèxuéqī wǒ xuǎnxiū le yìmén shèyǐng yìshùkè",
         targetTranslation = "Semester ini saya mengambil satu mata kuliah pilihan seni fotografi.",
-        sentenceWithBlank = "Semester ini saya mengambil satu mata kuliah pilihan seni fotografi. (arti 选拔 = ________)",
+        sentenceWithBlank = "Arti dari 「选拔」 adalah ________.",
         options = listOf("menyeleksi bakat", "demokrasi", "setara", "warga negara"),
         correctAnswer = "menyeleksi bakat",
         audioToSpeak = "这学期我选修了一门摄影艺术课。"

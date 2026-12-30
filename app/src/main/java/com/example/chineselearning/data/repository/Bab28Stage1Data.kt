@@ -148,7 +148,7 @@ val bab28Stage1Part1Exercises = listOf(
         targetHanzi = "今天 比 昨天 凉快",
         targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
         targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
-        sentenceWithBlank = "Hari ini lebih sejuk daripada kemarin. (arti 比 = ________)",
+        sentenceWithBlank = "Arti dari 「比」 adalah ________.",
         options = listOf("partikel keterangan (-ly)", "paling", "partikel derajat", "dibandingkan dengan"),
         correctAnswer = "dibandingkan dengan",
         audioToSpeak = "今天比昨天凉快。"
@@ -318,7 +318,7 @@ val bab28Stage1Part2Exercises = listOf(
         targetHanzi = "坐高铁 比坐 汽车 快了 整整两 小时",
         targetPinyin = "Zuògāotiě bǐzuò qìchē kuàile zhěngzhěngliǎng xiǎoshí",
         targetTranslation = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil.",
-        sentenceWithBlank = "Naik kereta cepat lebih cepat dua jam penuh daripada naik mobil. (arti 比 = ________)",
+        sentenceWithBlank = "Arti dari 「比」 adalah ________.",
         options = listOf("partikel derajat", "paling", "partikel keterangan (-ly)", "dibandingkan dengan"),
         correctAnswer = "dibandingkan dengan",
         audioToSpeak = "坐高铁比坐汽车快了整整两小时。"

@@ -148,7 +148,7 @@ val bab262Stage4Part1Exercises = listOf(
         targetHanzi = "每天 清晨 环卫 工人 都 认真 清扫 街道",
         targetPinyin = "Měitiān qīngchén huánwèi gōngrén dōu rènzhēn qīngsǎo jiēdào",
         targetTranslation = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti.",
-        sentenceWithBlank = "Setiap subuh petugas kebersihan menyapu jalanan dengan teliti. (arti 清扫 = ________)",
+        sentenceWithBlank = "Setiap subuh petugas kebersihan ________ jalanan dengan teliti.",
         options = listOf("menyapu", "tertulis", "profil singkat", "bahasa ibu"),
         correctAnswer = "menyapu",
         audioToSpeak = "每天清晨环卫工人都认真清扫街道。"
@@ -318,7 +318,7 @@ val bab262Stage4Part2Exercises = listOf(
         targetHanzi = "开学 前 妈妈 带我 去 书店 买新 文具",
         targetPinyin = "Kāixué qián māma dàiwǒ qù shūdiàn mǎixīn wénjù",
         targetTranslation = "Sebelum masuk sekolah, Ibu mengajak saya membeli alat tulis baru.",
-        sentenceWithBlank = "Sebelum masuk sekolah, Ibu mengajak saya membeli alat tulis baru. (arti 清洗 = ________)",
+        sentenceWithBlank = "Arti dari 「清洗」 adalah ________.",
         options = listOf("bahasa ibu", "tertulis", "profil singkat", "mencuci bersih"),
         correctAnswer = "mencuci bersih",
         audioToSpeak = "开学前妈妈带我去书店买新文具。"

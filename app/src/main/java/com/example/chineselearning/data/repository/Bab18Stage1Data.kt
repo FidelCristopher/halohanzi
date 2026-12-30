@@ -148,7 +148,7 @@ val bab18Stage1Part1Exercises = listOf(
         targetHanzi = "你 喜欢 什么 颜色",
         targetPinyin = "Nǐ xǐhuan shénme yánsè",
         targetTranslation = "Kamu suka warna apa?",
-        sentenceWithBlank = "Kamu suka warna apa? (arti 颜色 = ________)",
+        sentenceWithBlank = "Kamu suka ________ apa?",
         options = listOf("warna", "warna putih", "warna hitam", "warna merah"),
         correctAnswer = "warna",
         audioToSpeak = "你喜欢什么颜色。"
@@ -318,7 +318,7 @@ val bab18Stage1Part2Exercises = listOf(
         targetHanzi = "这件 外套 有三 种 不同 颜色",
         targetPinyin = "Zhèjiàn wàitào yǒusān zhǒng bùtóng yánsè",
         targetTranslation = "Jaket ini tersedia dalam tiga warna berbeda.",
-        sentenceWithBlank = "Jaket ini tersedia dalam tiga warna berbeda. (arti 颜色 = ________)",
+        sentenceWithBlank = "Jaket ini tersedia dalam tiga ________ berbeda.",
         options = listOf("warna merah", "warna putih", "warna hitam", "warna"),
         correctAnswer = "warna",
         audioToSpeak = "这件外套有三种不同颜色。"

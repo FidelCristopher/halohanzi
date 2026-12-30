@@ -148,7 +148,7 @@ val bab245Stage7Part1Exercises = listOf(
         targetHanzi = "鸡蛋 和 牛奶 含有 丰富的 蛋白质",
         targetPinyin = "Jīdàn hé niúnǎi hányǒu fēngfùde dànbáizhì",
         targetTranslation = "Telur dan susu mengandung banyak protein.",
-        sentenceWithBlank = "Telur dan susu mengandung banyak protein. (arti 蛋白质 = ________)",
+        sentenceWithBlank = "Telur dan susu mengandung banyak ________.",
         options = listOf("gudang", "menyimpan persediaan", "menyimpan data", "protein"),
         correctAnswer = "protein",
         audioToSpeak = "鸡蛋和牛奶含有丰富的蛋白质。"
@@ -318,7 +318,7 @@ val bab245Stage7Part2Exercises = listOf(
         targetHanzi = "健身 后 适当 补充 蛋白质 帮助 肌肉 恢复",
         targetPinyin = "Jiànshēn hòu shìdàng bǔchōng dànbáizhì bāngzhù jīròu huīfù",
         targetTranslation = "Setelah berolahraga, asupan protein yang cukup membantu pemulihan otot.",
-        sentenceWithBlank = "Setelah berolahraga, asupan protein yang cukup membantu pemulihan otot. (arti 蛋白质 = ________)",
+        sentenceWithBlank = "Setelah berolahraga, asupan ________ yang cukup membantu pemulihan otot.",
         options = listOf("protein", "menyimpan data", "menyimpan persediaan", "gudang"),
         correctAnswer = "protein",
         audioToSpeak = "健身后适当补充蛋白质帮助肌肉恢复。"

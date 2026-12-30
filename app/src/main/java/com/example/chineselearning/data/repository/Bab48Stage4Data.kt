@@ -148,7 +148,7 @@ val bab48Stage4Part1Exercises = listOf(
         targetHanzi = "清澈 的小 河 流过 村庄",
         targetPinyin = "Qīngchè dexiǎo hé liúguò cūnzhuāng",
         targetTranslation = "Sungai kecil yang jernih mengalir melewati desa.",
-        sentenceWithBlank = "Sungai kecil yang jernih mengalir melewati desa. (arti 河 = ________)",
+        sentenceWithBlank = "________ kecil yang jernih mengalir melewati desa.",
         options = listOf("sungai", "panda raksasa", "kebun binatang", "hewan"),
         correctAnswer = "sungai",
         audioToSpeak = "清澈的小河流过村庄。"
@@ -318,7 +318,7 @@ val bab48Stage4Part2Exercises = listOf(
         targetHanzi = "保护河流 和海洋 清洁不 乱扔塑料 垃圾是每 个人的义务",
         targetPinyin = "Bǎohùhéliú héhǎiyáng qīngjiébú luànrēngsùliào lājīshìměi gèréndeyìwù",
         targetTranslation = "Menjaga kebersihan sungai dan laut tanpa buang sampah plastik adalah kewajiban semua orang.",
-        sentenceWithBlank = "Menjaga kebersihan sungai dan laut tanpa buang sampah plastik adalah kewajiban semua orang. (arti 海 = ________)",
+        sentenceWithBlank = "Menjaga kebersihan sungai dan ________ tanpa buang sampah plastik adalah kewajiban semua orang.",
         options = listOf("panda raksasa", "hewan", "laut", "kebun binatang"),
         correctAnswer = "laut",
         audioToSpeak = "保护河流和海洋清洁不乱扔塑料垃圾是每个人的义务。"

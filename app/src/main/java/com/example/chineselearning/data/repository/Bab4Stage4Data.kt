@@ -148,7 +148,7 @@ val bab4Stage4Part1Exercises = listOf(
         targetHanzi = "去年 我 学 汉语",
         targetPinyin = "Qùnián wǒ xué Hànyǔ",
         targetTranslation = "Tahun lalu saya belajar bahasa Mandarin.",
-        sentenceWithBlank = "Tahun lalu saya belajar bahasa Mandarin. (arti 去年 = ________)",
+        sentenceWithBlank = "________ saya belajar bahasa Mandarin.",
         options = listOf("hari ini", "kemarin", "tahun lalu", "besok"),
         correctAnswer = "tahun lalu",
         audioToSpeak = "去年我学汉语。"
@@ -318,7 +318,7 @@ val bab4Stage4Part2Exercises = listOf(
         targetHanzi = "我的 生日 是十 月 三 号",
         targetPinyin = "Wǒde shēngrì shìshí yuè sān hào",
         targetTranslation = "Ulang tahun saya tanggal tiga Oktober.",
-        sentenceWithBlank = "Ulang tahun saya tanggal tiga Oktober. (arti 月 = ________)",
+        sentenceWithBlank = "Arti dari 「月」 adalah ________.",
         options = listOf("hari ini", "kemarin", "bulan", "besok"),
         correctAnswer = "bulan",
         audioToSpeak = "我的生日是十月三号。"

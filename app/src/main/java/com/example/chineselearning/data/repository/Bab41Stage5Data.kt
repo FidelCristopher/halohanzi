@@ -148,7 +148,7 @@ val bab41Stage5Part1Exercises = listOf(
         targetHanzi = "我 完全 明白 你的 意思",
         targetPinyin = "Wǒ wánquán míngbai nǐde yìsi",
         targetTranslation = "Saya sepenuhnya paham maksud kamu.",
-        sentenceWithBlank = "Saya sepenuhnya paham maksud kamu. (arti 明白 = ________)",
+        sentenceWithBlank = "Saya sepenuhnya ________ maksud kamu.",
         options = listOf("kalimat (satuan)", "bahasa", "kamus bahasa", "paham"),
         correctAnswer = "paham",
         audioToSpeak = "我完全明白你的意思。"
@@ -318,7 +318,7 @@ val bab41Stage5Part2Exercises = listOf(
         targetHanzi = "通过读 当地新闻 我更 深入地 了解了 中国文化",
         targetPinyin = "Tōngguòdú dāngdìxīnwén wǒgèng shēnrùde liǎojiěle Zhōngguówénhuà",
         targetTranslation = "Lewat membaca berita lokal saya makin mengenal budaya Tiongkok.",
-        sentenceWithBlank = "Lewat membaca berita lokal saya makin mengenal budaya Tiongkok. (arti 了解 = ________)",
+        sentenceWithBlank = "Arti dari 「了解」 adalah ________.",
         options = listOf("mengenal baik", "kalimat (satuan)", "bahasa", "kamus bahasa"),
         correctAnswer = "mengenal baik",
         audioToSpeak = "通过读当地新闻我更深入地了解了中国文化。"

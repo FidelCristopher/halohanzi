@@ -148,7 +148,7 @@ val bab49Stage6Part1Exercises = listOf(
         targetHanzi = "今天 的 晚霞 美极 了",
         targetPinyin = "Jīntiān de wǎnxiá měijí le",
         targetTranslation = "Awan senja hari ini amat sangat indah.",
-        sentenceWithBlank = "Awan senja hari ini amat sangat indah. (arti 极 = ________)",
+        sentenceWithBlank = "Awan senja hari ini ________ indah.",
         options = listOf("angin", "sejuk", "amat sangat", "bertiup kencang"),
         correctAnswer = "amat sangat",
         audioToSpeak = "今天的晚霞美极了。"
@@ -318,7 +318,7 @@ val bab49Stage6Part2Exercises = listOf(
         targetHanzi = "雨后的空气 变得更 清新了 远处的 山峰清晰 极了",
         targetPinyin = "Yǔhòudekōngqì biàndegèng qīngxīnle yuǎnchùde shānfēngqīngxī jíle",
         targetTranslation = "Udara seusai hujan menjadi makin segar, puncak gunung di kejauhan sangat jelas.",
-        sentenceWithBlank = "Udara seusai hujan menjadi makin segar, puncak gunung di kejauhan sangat jelas. (arti 挺 = ________)",
+        sentenceWithBlank = "Arti dari 「挺」 adalah ________.",
         options = listOf("angin", "sejuk", "bertiup kencang", "cukup"),
         correctAnswer = "cukup",
         audioToSpeak = "雨后的空气变得更清新了远处的山峰清晰极了。"

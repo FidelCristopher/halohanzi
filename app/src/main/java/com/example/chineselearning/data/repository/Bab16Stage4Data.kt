@@ -148,7 +148,7 @@ val bab16Stage4Part1Exercises = listOf(
         targetHanzi = "我 会 说 汉语",
         targetPinyin = "Wǒ huì shuō Hànyǔ",
         targetTranslation = "Saya bisa berbicara bahasa Mandarin.",
-        sentenceWithBlank = "Saya bisa berbicara bahasa Mandarin. (arti 会 = ________)",
+        sentenceWithBlank = "Saya ________ berbicara bahasa Mandarin.",
         options = listOf("sakit", "rumah sakit", "berobat", "bisa (keahlian)"),
         correctAnswer = "bisa (keahlian)",
         audioToSpeak = "我会说汉语。"
@@ -318,7 +318,7 @@ val bab16Stage4Part2Exercises = listOf(
         targetHanzi = "姐姐 不仅会 做饭 还会 做 蛋糕",
         targetPinyin = "Jiějie bùjǐnhuì zuòfàn háihuì zuò dàngāo",
         targetTranslation = "Kakak tidak hanya bisa memasak, juga bisa membuat kue.",
-        sentenceWithBlank = "Kakak tidak hanya bisa memasak, juga bisa membuat kue. (arti 会 = ________)",
+        sentenceWithBlank = "Kakak tidak hanya ________ memasak, juga bisa membuat kue.",
         options = listOf("berobat", "sakit", "bisa (keahlian)", "rumah sakit"),
         correctAnswer = "bisa (keahlian)",
         audioToSpeak = "姐姐不仅会做饭还会做蛋糕。"

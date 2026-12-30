@@ -148,7 +148,7 @@ val bab5Stage7Part1Exercises = listOf(
         targetHanzi = "他 正在 看 书 呢",
         targetPinyin = "Tā zhèngzài kàn shū ne",
         targetTranslation = "Dia sedang membaca buku.",
-        sentenceWithBlank = "Dia sedang membaca buku. (arti 正在 = ________)",
+        sentenceWithBlank = "Dia ________ membaca buku.",
         options = listOf("sedang", "pagi", "pagi hari", "pagi menjelang siang"),
         correctAnswer = "sedang",
         audioToSpeak = "他正在看书呢。"
@@ -318,7 +318,7 @@ val bab5Stage7Part2Exercises = listOf(
         targetHanzi = "妈妈 正在 厨房 里做 晚饭 呢",
         targetPinyin = "Māma zhèngzài chúfáng lǐzuò wǎnfàn ne",
         targetTranslation = "Ibu sedang memasak makan malam di dapur.",
-        sentenceWithBlank = "Ibu sedang memasak makan malam di dapur. (arti 在 = ________)",
+        sentenceWithBlank = "Ibu ________ memasak makan malam di dapur.",
         options = listOf("pagi menjelang siang", "pagi", "sedang", "pagi hari"),
         correctAnswer = "sedang",
         audioToSpeak = "妈妈正在厨房里做晚饭呢。"

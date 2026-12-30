@@ -148,7 +148,7 @@ val bab239Stage2Part1Exercises = listOf(
         targetHanzi = "进站 时 请 主动 出示 您的 身份证",
         targetPinyin = "Jìnzhàn shí qǐng zhǔdòng chūshì nínde shēnfènzhèng",
         targetTranslation = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif.",
-        sentenceWithBlank = "Saat masuk stasiun, mohon tunjukkan kartu identitas Anda secara aktif. (arti 产出 = ________)",
+        sentenceWithBlank = "Arti dari 「产出」 adalah ________.",
         options = listOf("hasil produksi", "pengeluaran", "merek dagang", "perdagangan"),
         correctAnswer = "hasil produksi",
         audioToSpeak = "进站时请主动出示您的身份证。"
@@ -318,7 +318,7 @@ val bab239Stage2Part2Exercises = listOf(
         targetHanzi = "提高 效率 后 工厂 的 产出 增加了",
         targetPinyin = "Tígāo xiàolǜ hòu gōngchǎng de chǎnchū zēngjiāle",
         targetTranslation = "Setelah efisiensi meningkat, hasil produksi pabrik bertambah.",
-        sentenceWithBlank = "Setelah efisiensi meningkat, hasil produksi pabrik bertambah. (arti 出示 = ________)",
+        sentenceWithBlank = "Arti dari 「出示」 adalah ________.",
         options = listOf("menunjukkan", "pengeluaran", "merek dagang", "perdagangan"),
         correctAnswer = "menunjukkan",
         audioToSpeak = "提高效率后工厂的产出增加了。"

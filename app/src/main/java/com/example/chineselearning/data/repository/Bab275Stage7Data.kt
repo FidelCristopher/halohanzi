@@ -148,7 +148,7 @@ val bab275Stage7Part1Exercises = listOf(
         targetHanzi = "太棒啦 我们 终于 学完 全部 六级 课程 啦",
         targetPinyin = "Tàibàngla wǒmen zhōngyú xuéwán quánbù liùjí kèchéng la",
         targetTranslation = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6!",
-        sentenceWithBlank = "Hebat sekali, kita akhirnya menyelesaikan seluruh kursus HSK 6! (arti 啦 = ________)",
+        sentenceWithBlank = "Arti dari 「啦」 adalah ________.",
         options = listOf("tingkatan", "lah", "konsisten", "menguasai dengan mahir"),
         correctAnswer = "lah",
         audioToSpeak = "太棒啦我们终于学完全部六级课程啦。"
@@ -318,7 +318,7 @@ val bab275Stage7Part2Exercises = listOf(
         targetHanzi = "别客气 嘛 下次 来 我家 一定 多玩 会儿",
         targetPinyin = "Biékèqi ma xiàcì lái wǒjiā yídìng duōwán huìr",
         targetTranslation = "Jangan sungkan dong, lain kali main ke rumahku lebih lama ya.",
-        sentenceWithBlank = "Jangan sungkan dong, lain kali main ke rumahku lebih lama ya. (arti 啦 = ________)",
+        sentenceWithBlank = "Arti dari 「啦」 adalah ________.",
         options = listOf("konsisten", "lah", "tingkatan", "menguasai dengan mahir"),
         correctAnswer = "lah",
         audioToSpeak = "别客气嘛下次来我家一定多玩会儿。"

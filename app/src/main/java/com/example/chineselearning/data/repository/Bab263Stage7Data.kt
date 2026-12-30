@@ -148,7 +148,7 @@ val bab263Stage7Part1Exercises = listOf(
         targetHanzi = "每天 清晨 公园 里有 老人 练习 太极 剑",
         targetPinyin = "Měitiān qīngchén gōngyuán lǐyǒu lǎorén liànxí tàijí jiàn",
         targetTranslation = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi.",
-        sentenceWithBlank = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi. (arti 剑 = ________)",
+        sentenceWithBlank = "Setiap pagi di taman ada lansia yang berlatih ________ tai chi.",
         options = listOf("pedang", "istana", "warisan budaya", "klasik"),
         correctAnswer = "pedang",
         audioToSpeak = "每天清晨公园里有老人练习太极剑。"
@@ -318,7 +318,7 @@ val bab263Stage7Part2Exercises = listOf(
         targetHanzi = "秋天 到了 农田 里 的 庄稼 迎来 大丰收",
         targetPinyin = "Qiūtiān dàole nóngtián lǐ de zhuāngjia yínglái dàfēngshōu",
         targetTranslation = "Musim gugur tiba, tanaman di ladang menyambut panen raya.",
-        sentenceWithBlank = "Musim gugur tiba, tanaman di ladang menyambut panen raya. (arti 剑 = ________)",
+        sentenceWithBlank = "Arti dari 「剑」 adalah ________.",
         options = listOf("warisan budaya", "pedang", "klasik", "istana"),
         correctAnswer = "pedang",
         audioToSpeak = "秋天到了农田里的庄稼迎来大丰收。"

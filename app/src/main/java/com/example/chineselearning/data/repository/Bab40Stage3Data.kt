@@ -148,7 +148,7 @@ val bab40Stage3Part1Exercises = listOf(
         targetHanzi = "这 篇 课文 很 有趣",
         targetPinyin = "Zhè piān kèwén hěn yǒuqù",
         targetTranslation = "Teks bacaan ini sangat menarik.",
-        sentenceWithBlank = "Teks bacaan ini sangat menarik. (arti 课文 = ________)",
+        sentenceWithBlank = "________ ini sangat menarik.",
         options = listOf("tingkat kelas", "teks bacaan", "SMP", "rombongan belajar"),
         correctAnswer = "teks bacaan",
         audioToSpeak = "这篇课文很有趣。"
@@ -318,7 +318,7 @@ val bab40Stage3Part2Exercises = listOf(
         targetHanzi = "请先预习 明天 要讲的 课文并 划出 生词",
         targetPinyin = "Qǐngxiānyùxí míngtiān yàojiǎngde kèwénbìng huàchū shēngcí",
         targetTranslation = "Harap pelajari dulu teks bacaan besok dan tandai kosakata baru.",
-        sentenceWithBlank = "Harap pelajari dulu teks bacaan besok dan tandai kosakata baru. (arti 学期 = ________)",
+        sentenceWithBlank = "Arti dari 「学期」 adalah ________.",
         options = listOf("tingkat kelas", "rombongan belajar", "SMP", "semester"),
         correctAnswer = "semester",
         audioToSpeak = "请先预习明天要讲的课文并划出生词。"

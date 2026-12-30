@@ -148,7 +148,7 @@ val bab37Stage2Part1Exercises = listOf(
         targetHanzi = "太阳 从 西方 落下",
         targetPinyin = "Tàiyáng cóng xīfāng luòxià",
         targetTranslation = "Matahari terbenam di arah barat.",
-        sentenceWithBlank = "Matahari terbenam di arah barat. (arti 西方 = ________)",
+        sentenceWithBlank = "Matahari terbenam di ________.",
         options = listOf("timur", "arah barat", "arah timur", "barat"),
         correctAnswer = "arah barat",
         audioToSpeak = "太阳从西方落下。"
@@ -318,7 +318,7 @@ val bab37Stage2Part2Exercises = listOf(
         targetHanzi = "很多候鸟 秋天会 飞往 温暖的 南方 过冬",
         targetPinyin = "Hěnduōhòuniǎo qiūtiānhuì fēiwǎng wēnnuǎnde nánfāng guòdōng",
         targetTranslation = "Banyak burung migran terbang ke selatan yang hangat saat musim gugur.",
-        sentenceWithBlank = "Banyak burung migran terbang ke selatan yang hangat saat musim gugur. (arti 南 = ________)",
+        sentenceWithBlank = "Banyak burung migran terbang ke ________ yang hangat saat musim gugur.",
         options = listOf("arah timur", "timur", "selatan", "barat"),
         correctAnswer = "selatan",
         audioToSpeak = "很多候鸟秋天会飞往温暖的南方过冬。"

@@ -148,7 +148,7 @@ val bab263Stage3Part1Exercises = listOf(
         targetHanzi = "今年 的 国际 图书 博览会 吸引了 许多 读者",
         targetPinyin = "Jīnnián de guójì túshū bólǎnhuì xīyǐnle xǔduō dúzhě",
         targetTranslation = "Pameran buku internasional tahun ini menarik sangat banyak pembaca.",
-        sentenceWithBlank = "Pameran buku internasional tahun ini menarik sangat banyak pembaca. (arti 博览会 = ________)",
+        sentenceWithBlank = "Arti dari 「博览会」 adalah ________.",
         options = listOf("klasik", "ekspo", "warisan budaya", "istana"),
         correctAnswer = "ekspo",
         audioToSpeak = "今年的国际图书博览会吸引了许多读者。"
@@ -318,7 +318,7 @@ val bab263Stage3Part2Exercises = listOf(
         targetHanzi = "大家 围坐 在一起 热烈 探讨 环保 新 办法",
         targetPinyin = "Dàjiā wéizuò zàiyìqǐ rèliè tàntǎo huánbǎo xīn bànfǎ",
         targetTranslation = "Semua duduk melingkar membahas cara baru menjaga lingkungan.",
-        sentenceWithBlank = "Semua duduk melingkar membahas cara baru menjaga lingkungan. (arti 创建 = ________)",
+        sentenceWithBlank = "Arti dari 「创建」 adalah ________.",
         options = listOf("istana", "klasik", "membangun", "warisan budaya"),
         correctAnswer = "membangun",
         audioToSpeak = "大家围坐在一起热烈探讨环保新办法。"

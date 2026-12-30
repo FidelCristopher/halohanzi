@@ -148,7 +148,7 @@ val bab6Stage4Part1Exercises = listOf(
         targetHanzi = "她 儿子 很 聪明",
         targetPinyin = "Tā érzi hěn cōngming",
         targetTranslation = "Putranya sangat pintar.",
-        sentenceWithBlank = "Putranya sangat pintar. (arti 儿子 = ________)",
+        sentenceWithBlank = "Arti dari 「儿子」 adalah ________.",
         options = listOf("anak laki-laki", "kakak laki-laki", "ayah", "ibu"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "她儿子很聪明。"
@@ -318,7 +318,7 @@ val bab6Stage4Part2Exercises = listOf(
         targetHanzi = "他 儿子 今年 刚上 大学 一年级",
         targetPinyin = "Tā érzi jīnnián gāngshàng dàxué yīniánjí",
         targetTranslation = "Putranya tahun ini baru masuk kuliah tingkat satu.",
-        sentenceWithBlank = "Putranya tahun ini baru masuk kuliah tingkat satu. (arti 儿子 = ________)",
+        sentenceWithBlank = "Arti dari 「儿子」 adalah ________.",
         options = listOf("ayah", "kakak laki-laki", "anak laki-laki", "ibu"),
         correctAnswer = "anak laki-laki",
         audioToSpeak = "他儿子今年刚上大学一年级。"

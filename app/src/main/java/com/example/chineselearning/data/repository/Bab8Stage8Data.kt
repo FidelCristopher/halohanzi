@@ -148,7 +148,7 @@ val bab8Stage8Part1Exercises = listOf(
         targetHanzi = "我 买 了 一些 菜",
         targetPinyin = "Wǒ mǎi le yìxiē cài",
         targetTranslation = "Saya membeli beberapa sayuran.",
-        sentenceWithBlank = "Saya membeli beberapa sayuran. (arti 一些 = ________)",
+        sentenceWithBlank = "Saya membeli ________ sayuran.",
         options = listOf("menjual", "beberapa", "barang", "membeli"),
         correctAnswer = "beberapa",
         audioToSpeak = "我买了一些菜。"
@@ -318,7 +318,7 @@ val bab8Stage8Part2Exercises = listOf(
         targetHanzi = "超市打折 这些 零食 只卖 一半 价钱",
         targetPinyin = "Chāoshìdǎzhé zhèxiē língshí zhǐmài yíbàn jiàqian",
         targetTranslation = "Supermarket diskon, camilan ini dijual setengah harga saja.",
-        sentenceWithBlank = "Supermarket diskon, camilan ini dijual setengah harga saja. (arti 一些 = ________)",
+        sentenceWithBlank = "Arti dari 「一些」 adalah ________.",
         options = listOf("beberapa", "membeli", "barang", "menjual"),
         correctAnswer = "beberapa",
         audioToSpeak = "超市打折这些零食只卖一半价钱。"

@@ -148,7 +148,7 @@ val bab12Stage6Part1Exercises = listOf(
         targetHanzi = "你 在 做 什么",
         targetPinyin = "Nǐ zài zuò shénme",
         targetTranslation = "Kamu sedang mengerjakan apa?",
-        sentenceWithBlank = "Kamu sedang mengerjakan apa? (arti 做 = ________)",
+        sentenceWithBlank = "Arti dari 「做」 adalah ________.",
         options = listOf("melakukan", "bekerja", "berangkat kerja", "perusahaan"),
         correctAnswer = "melakukan",
         audioToSpeak = "你在做什么。"
@@ -318,7 +318,7 @@ val bab12Stage6Part2Exercises = listOf(
         targetHanzi = "我已经 做完 今天 的 报告 了",
         targetPinyin = "Wǒyǐjīng zuòwán jīntiān de bàogào le",
         targetTranslation = "Saya sudah selesai mengerjakan laporan hari ini.",
-        sentenceWithBlank = "Saya sudah selesai mengerjakan laporan hari ini. (arti 做 = ________)",
+        sentenceWithBlank = "Arti dari 「做」 adalah ________.",
         options = listOf("bekerja", "perusahaan", "berangkat kerja", "melakukan"),
         correctAnswer = "melakukan",
         audioToSpeak = "我已经做完今天的报告了。"

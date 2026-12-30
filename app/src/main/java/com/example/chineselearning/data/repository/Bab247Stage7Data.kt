@@ -148,7 +148,7 @@ val bab247Stage7Part1Exercises = listOf(
         targetHanzi = "路边有 一条 排水 沟 走路 小心 别 踩空",
         targetPinyin = "Lùbiānyǒu yìtiáo páishuǐ gōu zǒulù xiǎoxīn bié cǎikōng",
         targetTranslation = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok.",
-        sentenceWithBlank = "Di pinggir jalan ada selokan air, hati-hati berjalan jangan terperosok. (arti 沟 = ________)",
+        sentenceWithBlank = "Arti dari 「沟」 adalah ________.",
         options = listOf("arsip", "parit", "mengecek", "kasus"),
         correctAnswer = "parit",
         audioToSpeak = "路边有一条排水沟走路小心别踩空。"
@@ -318,7 +318,7 @@ val bab247Stage7Part2Exercises = listOf(
         targetHanzi = "雨季 来临前 村里 清理 了 所有 排水 沟",
         targetPinyin = "Yǔjì láilínqián cūnlǐ qīnglǐ le suǒyǒu páishuǐ gōu",
         targetTranslation = "Sebelum musim hujan tiba, warga desa membersihkan semua parit saluran air.",
-        sentenceWithBlank = "Sebelum musim hujan tiba, warga desa membersihkan semua parit saluran air. (arti 沟 = ________)",
+        sentenceWithBlank = "Sebelum musim hujan tiba, warga desa membersihkan semua ________ saluran air.",
         options = listOf("arsip", "parit", "mengecek", "kasus"),
         correctAnswer = "parit",
         audioToSpeak = "雨季来临前村里清理了所有排水沟。"

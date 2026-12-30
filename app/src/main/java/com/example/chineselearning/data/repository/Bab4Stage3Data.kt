@@ -148,7 +148,7 @@ val bab4Stage3Part1Exercises = listOf(
         targetHanzi = "我 来 中国 两 年",
         targetPinyin = "Wǒ lái Zhōngguó liǎng nián",
         targetTranslation = "Saya sudah di Tiongkok dua tahun.",
-        sentenceWithBlank = "Saya sudah di Tiongkok dua tahun. (arti 年 = ________)",
+        sentenceWithBlank = "Saya sudah di Tiongkok dua ________.",
         options = listOf("besok", "tahun", "hari ini", "kemarin"),
         correctAnswer = "tahun",
         audioToSpeak = "我来中国两年。"
@@ -318,7 +318,7 @@ val bab4Stage3Part2Exercises = listOf(
         targetHanzi = "今年 夏天 比 往年 热 一点",
         targetPinyin = "Jīnnián xiàtiān bǐ wǎngnián rè yìdiǎn",
         targetTranslation = "Musim panas tahun ini sedikit lebih panas dari biasanya.",
-        sentenceWithBlank = "Musim panas tahun ini sedikit lebih panas dari biasanya. (arti 今年 = ________)",
+        sentenceWithBlank = "Musim panas ________ sedikit lebih panas dari biasanya.",
         options = listOf("kemarin", "tahun ini", "hari ini", "besok"),
         correctAnswer = "tahun ini",
         audioToSpeak = "今年夏天比往年热一点。"

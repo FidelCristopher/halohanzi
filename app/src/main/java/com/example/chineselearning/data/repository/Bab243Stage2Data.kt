@@ -148,7 +148,7 @@ val bab243Stage2Part1Exercises = listOf(
         targetHanzi = "周末 我 打算 去 拜访 大学 时的 导师",
         targetPinyin = "Zhōumò wǒ dǎsuàn qù bàifǎng dàxué shíde dǎoshī",
         targetTranslation = "Akhir pekan saya berencana mengunjungi dosen pembimbing saat kuliah.",
-        sentenceWithBlank = "Akhir pekan saya berencana mengunjungi dosen pembimbing saat kuliah. (arti 拜访 = ________)",
+        sentenceWithBlank = "Akhir pekan saya berencana ________ dosen pembimbing saat kuliah.",
         options = listOf("mengunjungi (formal)", "pegawai", "memimpin", "bersemangat maju"),
         correctAnswer = "mengunjungi (formal)",
         audioToSpeak = "周末我打算去拜访大学时的导师。"
@@ -318,7 +318,7 @@ val bab243Stage2Part2Exercises = listOf(
         targetHanzi = "外面 下雨 了 出门 记得 撑 伞",
         targetPinyin = "Wàimiàn xiàyǔ le chūmén jìde chēng sǎn",
         targetTranslation = "Di luar sedang hujan, ingat buka payung saat keluar.",
-        sentenceWithBlank = "Di luar sedang hujan, ingat buka payung saat keluar. (arti 补 = ________)",
+        sentenceWithBlank = "Arti dari 「补」 adalah ________.",
         options = listOf("bersemangat maju", "menambal", "pegawai", "memimpin"),
         correctAnswer = "menambal",
         audioToSpeak = "外面下雨了出门记得撑伞。"

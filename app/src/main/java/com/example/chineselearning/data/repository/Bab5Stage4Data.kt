@@ -148,7 +148,7 @@ val bab5Stage4Part1Exercises = listOf(
         targetHanzi = "白天 我 在 公司 上班",
         targetPinyin = "Báitiān wǒ zài gōngsī shàngbān",
         targetTranslation = "Siang hari saya bekerja di kantor.",
-        sentenceWithBlank = "Siang hari saya bekerja di kantor. (arti 白天 = ________)",
+        sentenceWithBlank = "________ saya bekerja di kantor.",
         options = listOf("pagi menjelang siang", "pagi", "pagi hari", "siang hari"),
         correctAnswer = "siang hari",
         audioToSpeak = "白天我在公司上班。"
@@ -318,7 +318,7 @@ val bab5Stage4Part2Exercises = listOf(
         targetHanzi = "我 平时 早上 六点 半 起床",
         targetPinyin = "Wǒ píngshí zǎoshang liùdiǎn bàn qǐchuáng",
         targetTranslation = "Saya biasanya bangun pukul setengah tujuh pagi.",
-        sentenceWithBlank = "Saya biasanya bangun pukul setengah tujuh pagi. (arti 白天 = ________)",
+        sentenceWithBlank = "Arti dari 「白天」 adalah ________.",
         options = listOf("siang hari", "pagi hari", "pagi menjelang siang", "pagi"),
         correctAnswer = "siang hari",
         audioToSpeak = "我平时早上六点半起床。"

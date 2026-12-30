@@ -148,7 +148,7 @@ val bab50Stage5Part1Exercises = listOf(
         targetHanzi = "后天 上午 有 汉语 考试",
         targetPinyin = "Hòutiān shàngwǔ yǒu Hànyǔ kǎoshì",
         targetTranslation = "Lusa pagi ada ujian bahasa Mandarin.",
-        sentenceWithBlank = "Lusa pagi ada ujian bahasa Mandarin. (arti 后天 = ________)",
+        sentenceWithBlank = "Arti dari 「后天」 adalah ________.",
         options = listOf("kemudian", "setelah", "lusa mendatang", "dahulu"),
         correctAnswer = "lusa mendatang",
         audioToSpeak = "后天上午有汉语考试。"
@@ -318,7 +318,7 @@ val bab50Stage5Part2Exercises = listOf(
         targetHanzi = "姐姐计划 后年 研究生 毕业后回 家乡创业 发展",
         targetPinyin = "Jiějiejìhuà hòunián yánjiūshēng bìyèhòuhuí jiāxiāngchuàngyè fāzhǎn",
         targetTranslation = "Kakak berencana dua tahun lagi setelah lulus S2 pulang kampung membangun usaha.",
-        sentenceWithBlank = "Kakak berencana dua tahun lagi setelah lulus S2 pulang kampung membangun usaha. (arti 后年 = ________)",
+        sentenceWithBlank = "Kakak berencana ________ setelah lulus S2 pulang kampung membangun usaha.",
         options = listOf("kemudian", "dahulu", "dua tahun lagi", "setelah"),
         correctAnswer = "dua tahun lagi",
         audioToSpeak = "姐姐计划后年研究生毕业后回家乡创业发展。"

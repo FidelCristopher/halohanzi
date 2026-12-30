@@ -148,7 +148,7 @@ val bab250Stage6Part1Exercises = listOf(
         targetHanzi = "大家 就 这个 方案 展开 了 激烈的 争论",
         targetPinyin = "Dàjiā jiù zhège fāng'àn zhǎnkāi le jīliède zhēnglùn",
         targetTranslation = "Semua orang berdebat hangat mengenai rencana ini.",
-        sentenceWithBlank = "Semua orang berdebat hangat mengenai rencana ini. (arti 争论 = ________)",
+        sentenceWithBlank = "Semua orang ________ hangat mengenai rencana ini.",
         options = listOf("berdebat", "lembut", "perdamaian", "harmonis"),
         correctAnswer = "berdebat",
         audioToSpeak = "大家就这个方案展开了激烈的争论。"
@@ -318,7 +318,7 @@ val bab250Stage6Part2Exercises = listOf(
         targetHanzi = "工作 再忙 也 不要 忽略 自己 的 身体健康",
         targetPinyin = "Gōngzuò zàimáng yě búyào hūlüè zìjǐ de shēntǐjiànkāng",
         targetTranslation = "Sesibuk apa pun bekerja, jangan abaikan kesehatan tubuh sendiri.",
-        sentenceWithBlank = "Sesibuk apa pun bekerja, jangan abaikan kesehatan tubuh sendiri. (arti 争议 = ________)",
+        sentenceWithBlank = "Arti dari 「争议」 adalah ________.",
         options = listOf("harmonis", "lembut", "kontroversi", "perdamaian"),
         correctAnswer = "kontroversi",
         audioToSpeak = "工作再忙也不要忽略自己的身体健康。"

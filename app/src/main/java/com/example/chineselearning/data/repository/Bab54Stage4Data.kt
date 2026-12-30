@@ -148,7 +148,7 @@ val bab54Stage4Part1Exercises = listOf(
         targetHanzi = "最后 祝 大家 旅途 愉快",
         targetPinyin = "Zuìhòu zhù dàjiā lǚtú yúkuài",
         targetTranslation = "Terakhir, semoga perjalanan semuanya menyenangkan.",
-        sentenceWithBlank = "Terakhir, semoga perjalanan semuanya menyenangkan. (arti 最后 = ________)",
+        sentenceWithBlank = "________, semoga perjalanan semuanya menyenangkan.",
         options = listOf("harus", "sepatutnya", "seharusnya", "terakhir"),
         correctAnswer = "terakhir",
         audioToSpeak = "最后祝大家旅途愉快。"
@@ -318,7 +318,7 @@ val bab54Stage4Part2Exercises = listOf(
         targetHanzi = "如果住宿 期间需要 任何帮助请 随时拨打 前台服务 电话",
         targetPinyin = "Rúguǒzhùsù qījiānxūyào rènhébāngzhùqǐng suíshíbōdǎ qiántáifúwù diànhuà",
         targetTranslation = "Jika selama menginap membutuhkan bantuan apa pun, hubungi resepsionis kapan saja.",
-        sentenceWithBlank = "Jika selama menginap membutuhkan bantuan apa pun, hubungi resepsionis kapan saja. (arti 需要 = ________)",
+        sentenceWithBlank = "Jika selama menginap ________ bantuan apa pun, hubungi resepsionis kapan saja.",
         options = listOf("seharusnya", "sepatutnya", "membutuhkan", "harus"),
         correctAnswer = "membutuhkan",
         audioToSpeak = "如果住宿期间需要任何帮助请随时拨打前台服务电话。"

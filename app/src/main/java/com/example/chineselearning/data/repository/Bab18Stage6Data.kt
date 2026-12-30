@@ -148,7 +148,7 @@ val bab18Stage6Part1Exercises = listOf(
         targetHanzi = "这 座 山 非常 高",
         targetPinyin = "Zhè zuò shān fēicháng gāo",
         targetTranslation = "Gunung ini sangat tinggi.",
-        sentenceWithBlank = "Gunung ini sangat tinggi. (arti 高 = ________)",
+        sentenceWithBlank = "Gunung ini sangat ________.",
         options = listOf("warna putih", "tinggi", "warna merah", "warna"),
         correctAnswer = "tinggi",
         audioToSpeak = "这座山非常高。"
@@ -318,7 +318,7 @@ val bab18Stage6Part2Exercises = listOf(
         targetHanzi = "市中心 新建了 几座 很高 的 大楼",
         targetPinyin = "Shìzhōngxīn xīnjiànle jǐzuò hěngāo de dàlóu",
         targetTranslation = "Di pusat kota baru dibangun beberapa gedung sangat tinggi.",
-        sentenceWithBlank = "Di pusat kota baru dibangun beberapa gedung sangat tinggi. (arti 高 = ________)",
+        sentenceWithBlank = "Di pusat kota baru dibangun beberapa gedung sangat ________.",
         options = listOf("warna merah", "tinggi", "warna putih", "warna"),
         correctAnswer = "tinggi",
         audioToSpeak = "市中心新建了几座很高的大楼。"

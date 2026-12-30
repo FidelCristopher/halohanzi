@@ -148,7 +148,7 @@ val bab30Stage2Part1Exercises = listOf(
         targetHanzi = "下 周 我 有 空",
         targetPinyin = "Xià zhōu wǒ yǒu kòng",
         targetTranslation = "Pekan depan saya ada waktu luang.",
-        sentenceWithBlank = "Pekan depan saya ada waktu luang. (arti 周 = ________)",
+        sentenceWithBlank = "________ depan saya ada waktu luang.",
         options = listOf("cerah", "sepuluh ribu", "pekan", "mal"),
         correctAnswer = "pekan",
         audioToSpeak = "下周我有空。"
@@ -318,7 +318,7 @@ val bab30Stage2Part2Exercises = listOf(
         targetHanzi = "今天 天气 有点儿 阴可能 晚上会 下雨",
         targetPinyin = "Jīntiān tiānqì yǒudiǎnr yīnkěnéng wǎnshanghuì xiàyǔ",
         targetTranslation = "Cuaca hari ini agak mendung, mungkin malam turun hujan.",
-        sentenceWithBlank = "Cuaca hari ini agak mendung, mungkin malam turun hujan. (arti 晴 = ________)",
+        sentenceWithBlank = "Arti dari 「晴」 adalah ________.",
         options = listOf("cerah", "sepuluh ribu", "pekan", "mal"),
         correctAnswer = "cerah",
         audioToSpeak = "今天天气有点儿阴可能晚上会下雨。"

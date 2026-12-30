@@ -148,7 +148,7 @@ val bab18Stage7Part1Exercises = listOf(
         targetHanzi = "她 眼睛 又大 又 亮",
         targetPinyin = "Tā yǎnjing yòudà yòu liàng",
         targetTranslation = "Matanya besar dan berbinar.",
-        sentenceWithBlank = "Matanya besar dan berbinar. (arti 眼睛 = ________)",
+        sentenceWithBlank = "________nya besar dan berbinar.",
         options = listOf("warna merah", "warna putih", "warna", "mata"),
         correctAnswer = "mata",
         audioToSpeak = "她眼睛又大又亮。"
@@ -318,7 +318,7 @@ val bab18Stage7Part2Exercises = listOf(
         targetHanzi = "看电脑 一 小时 要让 眼睛 休息",
         targetPinyin = "Kàndiànnǎo yì xiǎoshí yàoràng yǎnjing xiūxi",
         targetTranslation = "Setelah melihat komputer satu jam, istirahatkan mata.",
-        sentenceWithBlank = "Setelah melihat komputer satu jam, istirahatkan mata. (arti 眼睛 = ________)",
+        sentenceWithBlank = "Setelah melihat komputer satu jam, istirahatkan ________.",
         options = listOf("mata", "warna putih", "warna", "warna merah"),
         correctAnswer = "mata",
         audioToSpeak = "看电脑一小时要让眼睛休息。"

@@ -148,7 +148,7 @@ val bab37Stage6Part1Exercises = listOf(
         targetHanzi = "周末 去 商业 街 逛逛",
         targetPinyin = "Zhōumò qù shāngyè jiē guàngguang",
         targetTranslation = "Akhir pekan jalan-jalan ke jalan pertokoan.",
-        sentenceWithBlank = "Akhir pekan jalan-jalan ke jalan pertokoan. (arti 市 = ________)",
+        sentenceWithBlank = "Arti dari 「市」 adalah ________.",
         options = listOf("kota administratif", "barat", "timur", "arah timur"),
         correctAnswer = "kota administratif",
         audioToSpeak = "周末去商业街逛逛。"
@@ -318,7 +318,7 @@ val bab37Stage6Part2Exercises = listOf(
         targetHanzi = "市中心 新开 了一家 很有 特色的 书店",
         targetPinyin = "Shìzhōngxīn xīnkāi leyìjiā hěnyǒu tèsède shūdiàn",
         targetTranslation = "Di pusat kota baru buka sebuah toko buku yang sangat unik.",
-        sentenceWithBlank = "Di pusat kota baru buka sebuah toko buku yang sangat unik. (arti 街 = ________)",
+        sentenceWithBlank = "Arti dari 「街」 adalah ________.",
         options = listOf("barat", "jalan kota", "arah timur", "timur"),
         correctAnswer = "jalan kota",
         audioToSpeak = "市中心新开了一家很有特色的书店。"

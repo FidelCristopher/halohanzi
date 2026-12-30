@@ -148,7 +148,7 @@ val bab13Stage3Part1Exercises = listOf(
         targetHanzi = "今天 早上 很 冷",
         targetPinyin = "Jīntiān zǎoshang hěn lěng",
         targetTranslation = "Pagi hari ini sangat dingin.",
-        sentenceWithBlank = "Pagi hari ini sangat dingin. (arti 冷 = ________)",
+        sentenceWithBlank = "Pagi hari ini sangat ________.",
         options = listOf("hari", "dingin", "bagaimana", "cuaca"),
         correctAnswer = "dingin",
         audioToSpeak = "今天早上很冷。"
@@ -318,7 +318,7 @@ val bab13Stage3Part2Exercises = listOf(
         targetHanzi = "晚上 有点儿 冷出门 多穿 件 外套",
         targetPinyin = "Wǎnshang yǒudiǎnr lěngchūmén duōchuān jiàn wàitào",
         targetTranslation = "Malam ini agak dingin, pakai jaket saat keluar.",
-        sentenceWithBlank = "Malam ini agak dingin, pakai jaket saat keluar. (arti 冷 = ________)",
+        sentenceWithBlank = "Malam ini agak ________, pakai jaket saat keluar.",
         options = listOf("bagaimana", "hari", "cuaca", "dingin"),
         correctAnswer = "dingin",
         audioToSpeak = "晚上有点儿冷出门多穿件外套。"

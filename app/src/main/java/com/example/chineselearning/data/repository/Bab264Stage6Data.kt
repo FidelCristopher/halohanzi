@@ -148,7 +148,7 @@ val bab264Stage6Part1Exercises = listOf(
         targetHanzi = "看到 大家 的 支持 我 顿时 信心 倍增",
         targetPinyin = "Kàndào dàjiā de zhīchí wǒ dùnshí xìnxīn bèizēng",
         targetTranslation = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda.",
-        sentenceWithBlank = "Melihat dukungan semua orang, rasa percaya diri saya langsung berlipat ganda. (arti 倍增 = ________)",
+        sentenceWithBlank = "Arti dari 「倍增」 adalah ________.",
         options = listOf("jiwa", "meningkat berlipat ganda", "keyakinan teguh", "ajaib"),
         correctAnswer = "meningkat berlipat ganda",
         audioToSpeak = "看到大家的支持我顿时信心倍增。"
@@ -318,7 +318,7 @@ val bab264Stage6Part2Exercises = listOf(
         targetHanzi = "昨晚没 睡好 今天 早上 起来 头 有点 晕",
         targetPinyin = "Zuówǎnméi shuìhǎo jīntiān zǎoshang qǐlái tóu yǒudiǎn yūn",
         targetTranslation = "Semalam kurang tidur, pagi ini bangun kepala terasa agak pusing.",
-        sentenceWithBlank = "Semalam kurang tidur, pagi ini bangun kepala terasa agak pusing. (arti 平方 = ________)",
+        sentenceWithBlank = "Arti dari 「平方」 adalah ________.",
         options = listOf("jiwa", "keyakinan teguh", "persegi", "ajaib"),
         correctAnswer = "persegi",
         audioToSpeak = "昨晚没睡好今天早上起来头有点晕。"

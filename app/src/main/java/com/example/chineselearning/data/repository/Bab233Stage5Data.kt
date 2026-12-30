@@ -148,7 +148,7 @@ val bab233Stage5Part1Exercises = listOf(
         targetHanzi = "我 在 夜市 买 了 一 串 糖葫芦",
         targetPinyin = "Wǒ zài yèshì mǎi le yí chuàn tánghúlu",
         targetTranslation = "Saya membeli setusuk manisan buah di pasar malam.",
-        sentenceWithBlank = "Saya membeli setusuk manisan buah di pasar malam. (arti 串 = ________)",
+        sentenceWithBlank = "Arti dari 「串」 adalah ________.",
         options = listOf("mengukur", "menguji", "akurat dan tepat", "untai"),
         correctAnswer = "untai",
         audioToSpeak = "我在夜市买了一串糖葫芦。"
@@ -318,7 +318,7 @@ val bab233Stage5Part2Exercises = listOf(
         targetHanzi = "太阳 很 晒 我 戴了 一顶 草帽",
         targetPinyin = "Tàiyáng hěn shài wǒ dàile yìdǐng cǎomào",
         targetTranslation = "Matahari sangat terik, saya memakai sebuah topi jerami.",
-        sentenceWithBlank = "Matahari sangat terik, saya memakai sebuah topi jerami. (arti 滴 = ________)",
+        sentenceWithBlank = "Arti dari 「滴」 adalah ________.",
         options = listOf("akurat dan tepat", "menguji", "tetes", "mengukur"),
         correctAnswer = "tetes",
         audioToSpeak = "太阳很晒我戴了一顶草帽。"

@@ -148,7 +148,7 @@ val bab274Stage5Part1Exercises = listOf(
         targetHanzi = "经过 多年 发展 这个 小村庄 变得 越来越 富裕",
         targetPinyin = "Jīngguò duōnián fāzhǎn zhège xiǎocūnzhuāng biànde yuèláiyuè fùyù",
         targetTranslation = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur.",
-        sentenceWithBlank = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin makmur. (arti 富裕 = ________)",
+        sentenceWithBlank = "Setelah berkembang bertahun-tahun, desa kecil ini menjadi makin ________.",
         options = listOf("makmur", "segala aspek", "sangat krusial", "sebagaimana diketahui umum"),
         correctAnswer = "makmur",
         audioToSpeak = "经过多年发展这个小村庄变得越来越富裕。"
@@ -318,7 +318,7 @@ val bab274Stage5Part2Exercises = listOf(
         targetHanzi = "魔术师 精彩的 表演 赢得了 众人 的 阵阵 掌声",
         targetPinyin = "Móshùshī jīngcǎide biǎoyǎn yíngdéle zhòngrén de zhènzhèn zhǎngshēng",
         targetTranslation = "Aksi pesulap yang memukau disambut tepuk tangan meriah semua orang.",
-        sentenceWithBlank = "Aksi pesulap yang memukau disambut tepuk tangan meriah semua orang. (arti 后人 = ________)",
+        sentenceWithBlank = "Arti dari 「后人」 adalah ________.",
         options = listOf("sangat krusial", "segala aspek", "generasi penerus", "sebagaimana diketahui umum"),
         correctAnswer = "generasi penerus",
         audioToSpeak = "魔术师精彩的表演赢得了众人的阵阵掌声。"

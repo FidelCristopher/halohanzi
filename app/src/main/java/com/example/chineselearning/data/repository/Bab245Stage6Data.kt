@@ -148,7 +148,7 @@ val bab245Stage6Part1Exercises = listOf(
         targetHanzi = "请 各位 游客 紧紧 跟随 导游 不要 掉队",
         targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
         targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
-        sentenceWithBlank = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal. (arti 跟随 = ________)",
+        sentenceWithBlank = "Mohon para wisatawan ________ pemandu dengan dekat agar tidak tertinggal.",
         options = listOf("gudang", "menyimpan persediaan", "mengikuti", "menyimpan data"),
         correctAnswer = "mengikuti",
         audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
@@ -318,7 +318,7 @@ val bab245Stage6Part2Exercises = listOf(
         targetHanzi = "周末 很多 市民 喜欢 去 水库 边 钓鱼",
         targetPinyin = "Zhōumò hěnduō shìmín xǐhuan qù shuǐkù biān diàoyú",
         targetTranslation = "Akhir pekan banyak warga suka memancing di tepi waduk.",
-        sentenceWithBlank = "Akhir pekan banyak warga suka memancing di tepi waduk. (arti 尴尬 = ________)",
+        sentenceWithBlank = "Arti dari 「尴尬」 adalah ________.",
         options = listOf("canggung", "menyimpan data", "gudang", "menyimpan persediaan"),
         correctAnswer = "canggung",
         audioToSpeak = "周末很多市民喜欢去水库边钓鱼。"

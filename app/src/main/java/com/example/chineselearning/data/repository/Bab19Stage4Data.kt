@@ -148,7 +148,7 @@ val bab19Stage4Part1Exercises = listOf(
         targetHanzi = "请 来 一 杯 奶茶",
         targetPinyin = "Qǐng lái yì bēi nǎichá",
         targetTranslation = "Tolong satu gelas teh susu.",
-        sentenceWithBlank = "Tolong satu gelas teh susu. (arti 奶茶 = ________)",
+        sentenceWithBlank = "Tolong satu gelas ________.",
         options = listOf("daging", "rumah makan", "teh susu", "memesan (makanan)"),
         correctAnswer = "teh susu",
         audioToSpeak = "请来一杯奶茶。"
@@ -318,7 +318,7 @@ val bab19Stage4Part2Exercises = listOf(
         targetHanzi = "这杯 奶茶 请帮 我做 少糖 的",
         targetPinyin = "Zhèbēi nǎichá qǐngbāng wǒzuò shǎotáng de",
         targetTranslation = "Teh susu ini tolong buatkan yang sedikit gula.",
-        sentenceWithBlank = "Teh susu ini tolong buatkan yang sedikit gula. (arti 奶茶 = ________)",
+        sentenceWithBlank = "________ ini tolong buatkan yang sedikit gula.",
         options = listOf("rumah makan", "teh susu", "memesan (makanan)", "daging"),
         correctAnswer = "teh susu",
         audioToSpeak = "这杯奶茶请帮我做少糖的。"

@@ -148,7 +148,7 @@ val bab37Stage4Part1Exercises = listOf(
         targetHanzi = "印尼 在 亚洲 东南 部",
         targetPinyin = "Yìnní zài Yàzhōu dōngnán bù",
         targetTranslation = "Indonesia berada di bagian tenggara Asia.",
-        sentenceWithBlank = "Indonesia berada di bagian tenggara Asia. (arti 东南 = ________)",
+        sentenceWithBlank = "Indonesia berada di bagian ________ Asia.",
         options = listOf("timur", "barat", "arah timur", "tenggara"),
         correctAnswer = "tenggara",
         audioToSpeak = "印尼在亚洲东南部。"
@@ -318,7 +318,7 @@ val bab37Stage4Part2Exercises = listOf(
         targetHanzi = "今年 暑假我 打算去 西南山区 体验民族 文化",
         targetPinyin = "Jīnnián shǔjiàwǒ dǎsuànqù xīnánshānqū tǐyànmínzú wénhuà",
         targetTranslation = "Liburan musim panas ini saya berencana ke pegunungan barat daya mengenal budaya lokal.",
-        sentenceWithBlank = "Liburan musim panas ini saya berencana ke pegunungan barat daya mengenal budaya lokal. (arti 西北 = ________)",
+        sentenceWithBlank = "Arti dari 「西北」 adalah ________.",
         options = listOf("barat", "timur", "barat laut", "arah timur"),
         correctAnswer = "barat laut",
         audioToSpeak = "今年暑假我打算去西南山区体验民族文化。"

@@ -148,7 +148,7 @@ val bab48Stage7Part1Exercises = listOf(
         targetHanzi = "这些 都是 日常 常用 词",
         targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
         targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
-        sentenceWithBlank = "Semua ini adalah kosakata yang lazim digunakan sehari-hari. (arti 常用 = ________)",
+        sentenceWithBlank = "Semua ini adalah kosakata yang ________ sehari-hari.",
         options = listOf("kebun binatang", "lazim digunakan", "panda raksasa", "hewan"),
         correctAnswer = "lazim digunakan",
         audioToSpeak = "这些都是日常常用词。"
@@ -318,7 +318,7 @@ val bab48Stage7Part2Exercises = listOf(
         targetHanzi = "野外露营 时请务必 随身携带 常用急救 药品和 手电筒",
         targetPinyin = "Yěwàilùyíng shíqǐngwùbì suíshēnxiédài chángyòngjíjiù yàopǐnhé shǒudiàntǒng",
         targetTranslation = "Saat berkemah di alam wajib membawa obat P3K umum dan senter.",
-        sentenceWithBlank = "Saat berkemah di alam wajib membawa obat P3K umum dan senter. (arti 常用 = ________)",
+        sentenceWithBlank = "Arti dari 「常用」 adalah ________.",
         options = listOf("panda raksasa", "kebun binatang", "lazim digunakan", "hewan"),
         correctAnswer = "lazim digunakan",
         audioToSpeak = "野外露营时请务必随身携带常用急救药品和手电筒。"

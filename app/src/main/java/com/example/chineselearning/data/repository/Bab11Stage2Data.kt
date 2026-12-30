@@ -148,7 +148,7 @@ val bab11Stage2Part1Exercises = listOf(
         targetHanzi = "妹妹 今年 上 中学",
         targetPinyin = "Mèimei jīnnián shàng zhōngxué",
         targetTranslation = "Adik perempuan tahun ini masuk SMP.",
-        sentenceWithBlank = "Adik perempuan tahun ini masuk SMP. (arti 中学 = ________)",
+        sentenceWithBlank = "Arti dari 「中学」 adalah ________.",
         options = listOf("sekolah dasar (SD)", "universitas", "sekolah menengah", "sekolah"),
         correctAnswer = "sekolah menengah",
         audioToSpeak = "妹妹今年上中学。"
@@ -318,7 +318,7 @@ val bab11Stage2Part2Exercises = listOf(
         targetHanzi = "他 中学 时候 就很 喜欢 汉语",
         targetPinyin = "Tā zhōngxué shíhou jiùhěn xǐhuan Hànyǔ",
         targetTranslation = "Sejak SMP dia sudah sangat suka bahasa Mandarin.",
-        sentenceWithBlank = "Sejak SMP dia sudah sangat suka bahasa Mandarin. (arti 中学 = ________)",
+        sentenceWithBlank = "Arti dari 「中学」 adalah ________.",
         options = listOf("sekolah", "universitas", "sekolah dasar (SD)", "sekolah menengah"),
         correctAnswer = "sekolah menengah",
         audioToSpeak = "他中学时候就很喜欢汉语。"

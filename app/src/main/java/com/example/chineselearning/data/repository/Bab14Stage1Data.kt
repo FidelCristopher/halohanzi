@@ -148,7 +148,7 @@ val bab14Stage1Part1Exercises = listOf(
         targetHanzi = "我 喜欢 喝 咖啡",
         targetPinyin = "Wǒ xǐhuan hē kāfēi",
         targetTranslation = "Saya suka minum kopi.",
-        sentenceWithBlank = "Saya suka minum kopi. (arti 喜欢 = ________)",
+        sentenceWithBlank = "Saya ________ minum kopi.",
         options = listOf("suka", "bermain", "seru", "cinta"),
         correctAnswer = "suka",
         audioToSpeak = "我喜欢喝咖啡。"
@@ -318,7 +318,7 @@ val bab14Stage1Part2Exercises = listOf(
         targetHanzi = "周末我 喜欢 在家 听 音乐 看书",
         targetPinyin = "Zhōumòwǒ xǐhuan zàijiā tīng yīnyuè kànshū",
         targetTranslation = "Akhir pekan saya suka dengar musik dan baca buku di rumah.",
-        sentenceWithBlank = "Akhir pekan saya suka dengar musik dan baca buku di rumah. (arti 喜欢 = ________)",
+        sentenceWithBlank = "Akhir pekan saya ________ dengar musik dan baca buku di rumah.",
         options = listOf("seru", "cinta", "suka", "bermain"),
         correctAnswer = "suka",
         audioToSpeak = "周末我喜欢在家听音乐看书。"

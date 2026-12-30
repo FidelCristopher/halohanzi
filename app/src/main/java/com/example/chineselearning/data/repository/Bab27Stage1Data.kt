@@ -148,7 +148,7 @@ val bab27Stage1Part1Exercises = listOf(
         targetHanzi = "你的 业余 爱好 是 什么",
         targetPinyin = "Nǐde yèyú àihào shì shénme",
         targetTranslation = "Apa hobimu di waktu luang?",
-        sentenceWithBlank = "Apa hobimu di waktu luang? (arti 爱好 = ________)",
+        sentenceWithBlank = "Apa ________mu di waktu luang?",
         options = listOf("melukis", "hobi", "burung", "bunga"),
         correctAnswer = "hobi",
         audioToSpeak = "你的业余爱好是什么。"
@@ -318,7 +318,7 @@ val bab27Stage1Part2Exercises = listOf(
         targetHanzi = "我的 爱好 是听 音乐和 户外 摄影",
         targetPinyin = "Wǒde àihào shìtīng yīnyuèhé hùwài shèyǐng",
         targetTranslation = "Hobi saya adalah mendengarkan musik dan fotografi alam.",
-        sentenceWithBlank = "Hobi saya adalah mendengarkan musik dan fotografi alam. (arti 爱好 = ________)",
+        sentenceWithBlank = "________ saya adalah mendengarkan musik dan fotografi alam.",
         options = listOf("melukis", "hobi", "bunga", "burung"),
         correctAnswer = "hobi",
         audioToSpeak = "我的爱好是听音乐和户外摄影。"

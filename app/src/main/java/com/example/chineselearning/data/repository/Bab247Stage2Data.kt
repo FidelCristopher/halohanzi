@@ -148,7 +148,7 @@ val bab247Stage2Part1Exercises = listOf(
         targetHanzi = "裁判 的 判罚 非常 公正 赢得 大家 认可",
         targetPinyin = "Cáipàn de pànfá fēicháng gōngzhèng yíngdé dàjiā rènkě",
         targetTranslation = "Keputusan wasit sangat adil dan diakui semua orang.",
-        sentenceWithBlank = "Keputusan wasit sangat adil dan diakui semua orang. (arti 公正 = ________)",
+        sentenceWithBlank = "Keputusan wasit sangat ________ dan diakui semua orang.",
         options = listOf("mengecek", "adil", "arsip", "kasus"),
         correctAnswer = "adil",
         audioToSpeak = "裁判的判罚非常公正赢得大家认可。"
@@ -318,7 +318,7 @@ val bab247Stage2Part2Exercises = listOf(
         targetHanzi = "请把 身份证 的 正面 和 反面 都 复印",
         targetPinyin = "Qǐngbǎ shēnfènzhèng de zhèngmiàn hé fǎnmiàn dōu fùyìn",
         targetTranslation = "Tolong fotokopi sisi depan dan belakang kartu identitas.",
-        sentenceWithBlank = "Tolong fotokopi sisi depan dan belakang kartu identitas. (arti 正义 = ________)",
+        sentenceWithBlank = "Arti dari 「正义」 adalah ________.",
         options = listOf("arsip", "keadilan", "kasus", "mengecek"),
         correctAnswer = "keadilan",
         audioToSpeak = "请把身份证的正面和反面都复印。"

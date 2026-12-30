@@ -148,7 +148,7 @@ val bab41Stage7Part1Exercises = listOf(
         targetHanzi = "我 上网 查 一下 资料",
         targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
         targetTranslation = "Saya cari informasi sebentar di internet.",
-        sentenceWithBlank = "Saya cari informasi sebentar di internet. (arti 查 = ________)",
+        sentenceWithBlank = "Arti dari 「查」 adalah ________.",
         options = listOf("bahasa", "memeriksa", "kalimat (satuan)", "kamus bahasa"),
         correctAnswer = "memeriksa",
         audioToSpeak = "我上网查一下资料。"
@@ -318,7 +318,7 @@ val bab41Stage7Part2Exercises = listOf(
         targetHanzi = "遇到不确定 的用法 随时 可以查 词典确认 一下",
         targetPinyin = "Yùdàobúquèdìng deyòngfǎ suíshí kěyǐchá cídiǎnquèrèn yíxià",
         targetTranslation = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan.",
-        sentenceWithBlank = "Menemui pemakaian kata yang ragu, kapan saja bisa cek kamus memastikan. (arti 查 = ________)",
+        sentenceWithBlank = "Arti dari 「查」 adalah ________.",
         options = listOf("bahasa", "kalimat (satuan)", "kamus bahasa", "memeriksa"),
         correctAnswer = "memeriksa",
         audioToSpeak = "遇到不确定的用法随时可以查词典确认一下。"

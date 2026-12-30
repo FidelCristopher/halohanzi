@@ -148,7 +148,7 @@ val bab272Stage3Part1Exercises = listOf(
         targetHanzi = "我给 妈妈 定制 了 一个 专属 生日 蛋糕",
         targetPinyin = "Wǒgěi māma dìngzhì le yígè zhuānshǔ shēngrì dàngāo",
         targetTranslation = "Saya memesan khusus sebuah kue ulang tahun spesial untuk Ibu.",
-        sentenceWithBlank = "Saya memesan khusus sebuah kue ulang tahun spesial untuk Ibu. (arti 定制 = ________)",
+        sentenceWithBlank = "Arti dari 「定制」 adalah ________.",
         options = listOf("pesan khusus (custom)", "memulai", "membuka babak baru", "merintis"),
         correctAnswer = "pesan khusus (custom)",
         audioToSpeak = "我给妈妈定制了一个专属生日蛋糕。"
@@ -318,7 +318,7 @@ val bab272Stage3Part2Exercises = listOf(
         targetHanzi = "时代 变化 很快 只有 不断 学习才 不会 落后",
         targetPinyin = "Shídài biànhuà hěnkuài zhǐyǒu búduàn xuéxícái búhuì luòhòu",
         targetTranslation = "Zaman berubah cepat, hanya dengan terus belajar kita tidak tertinggal.",
-        sentenceWithBlank = "Zaman berubah cepat, hanya dengan terus belajar kita tidak tertinggal. (arti 落地 = ________)",
+        sentenceWithBlank = "Arti dari 「落地」 adalah ________.",
         options = listOf("mendarat", "membuka babak baru", "merintis", "memulai"),
         correctAnswer = "mendarat",
         audioToSpeak = "时代变化很快只有不断学习才不会落后。"

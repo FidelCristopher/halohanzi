@@ -148,7 +148,7 @@ val bab51Stage6Part1Exercises = listOf(
         targetHanzi = "外面 突然 下起 了 大雨",
         targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
         targetTranslation = "Di luar tiba-tiba turun hujan deras.",
-        sentenceWithBlank = "Di luar tiba-tiba turun hujan deras. (arti 突然 = ________)",
+        sentenceWithBlank = "Di luar ________ turun hujan deras.",
         options = listOf("marah", "gembira", "sedih", "tiba-tiba"),
         correctAnswer = "tiba-tiba",
         audioToSpeak = "外面突然下起了大雨。"
@@ -318,7 +318,7 @@ val bab51Stage6Part2Exercises = listOf(
         targetHanzi = "这门课程 刚开始 学有点 难但掌握 规律后就 顺手多了",
         targetPinyin = "Zhèménkèchéng gāngkāishǐ xuéyǒudiǎn nándànzhǎngwò guīlǜhòujiù shùnshǒuduōle",
         targetTranslation = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar.",
-        sentenceWithBlank = "Mata kuliah ini awalnya agak sulit, namun setelah paham polanya jadi jauh lebih lancar. (arti 愿意 = ________)",
+        sentenceWithBlank = "Arti dari 「愿意」 adalah ________.",
         options = listOf("bersedia", "sedih", "gembira", "marah"),
         correctAnswer = "bersedia",
         audioToSpeak = "这门课程刚开始学有点难但掌握规律后就顺手多了。"

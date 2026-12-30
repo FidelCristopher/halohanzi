@@ -148,7 +148,7 @@ val bab246Stage6Part1Exercises = listOf(
         targetHanzi = "爷爷 送给 我 一支 非常 精致的 钢笔",
         targetPinyin = "Yéye sònggěi wǒ yìzhī fēicháng jīngzhìde gāngbǐ",
         targetTranslation = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah.",
-        sentenceWithBlank = "Kakek menghadiahkan saya sebatang pulpen yang sangat indah. (arti 钢笔 = ________)",
+        sentenceWithBlank = "Arti dari 「钢笔」 adalah ________.",
         options = listOf("resmi menurut hukum", "peraturan perundang-undangan", "pulpen tinta", "standar"),
         correctAnswer = "pulpen tinta",
         audioToSpeak = "爷爷送给我一支非常精致的钢笔。"
@@ -318,7 +318,7 @@ val bab246Stage6Part2Exercises = listOf(
         targetHanzi = "高中 分班 时 姐姐 选择 了 文科",
         targetPinyin = "Gāozhōng fēnbān shí jiějie xuǎnzé le wénkē",
         targetTranslation = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial.",
-        sentenceWithBlank = "Saat penjurusan SMA, kakak perempuan memilih jurusan sastra dan sosial. (arti 戒指 = ________)",
+        sentenceWithBlank = "Arti dari 「戒指」 adalah ________.",
         options = listOf("cincin", "peraturan perundang-undangan", "standar", "resmi menurut hukum"),
         correctAnswer = "cincin",
         audioToSpeak = "高中分班时姐姐选择了文科。"

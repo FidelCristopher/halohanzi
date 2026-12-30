@@ -148,7 +148,7 @@ val bab4Stage8Part1Exercises = listOf(
         targetHanzi = "下午 三 点 见",
         targetPinyin = "Xiàwǔ sān diǎn jiàn",
         targetTranslation = "Sampai jumpa pukul tiga sore.",
-        sentenceWithBlank = "Sampai jumpa pukul tiga sore. (arti 见 = ________)",
+        sentenceWithBlank = "Arti dari 「见」 adalah ________.",
         options = listOf("besok", "hari ini", "kemarin", "bertemu"),
         correctAnswer = "bertemu",
         audioToSpeak = "下午三点见。"
@@ -318,7 +318,7 @@ val bab4Stage8Part2Exercises = listOf(
         targetHanzi = "我们 明天 早上 在 校门口 见",
         targetPinyin = "Wǒmen míngtiān zǎoshang zài xiàoménkǒu jiàn",
         targetTranslation = "Besok pagi kita bertemu di depan gerbang sekolah.",
-        sentenceWithBlank = "Besok pagi kita bertemu di depan gerbang sekolah. (arti 见 = ________)",
+        sentenceWithBlank = "Besok pagi kita ________ di depan gerbang sekolah.",
         options = listOf("besok", "bertemu", "kemarin", "hari ini"),
         correctAnswer = "bertemu",
         audioToSpeak = "我们明天早上在校门口见。"

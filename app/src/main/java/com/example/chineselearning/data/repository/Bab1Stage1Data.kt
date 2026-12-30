@@ -148,7 +148,7 @@ val bab1Stage1Part1Exercises = listOf(
         targetHanzi = "你好 我 是 琳达",
         targetPinyin = "Nǐhǎo wǒ shì Líndá",
         targetTranslation = "Halo, saya Linda.",
-        sentenceWithBlank = "Halo, saya Linda. (arti 你好 = ________)",
+        sentenceWithBlank = "________, saya Linda.",
         options = listOf("Indonesia", "halo", "guru", "pelajar"),
         correctAnswer = "halo",
         audioToSpeak = "你好我是琳达。"
@@ -318,7 +318,7 @@ val bab1Stage1Part2Exercises = listOf(
         targetHanzi = "你好 我 是 印度尼西亚 人",
         targetPinyin = "Nǐhǎo wǒ shì Yìndùníxīyà rén",
         targetTranslation = "Halo, saya orang Indonesia.",
-        sentenceWithBlank = "Halo, saya orang Indonesia. (arti 你好 = ________)",
+        sentenceWithBlank = "________, saya orang Indonesia.",
         options = listOf("guru", "pelajar", "halo", "Indonesia"),
         correctAnswer = "halo",
         audioToSpeak = "你好我是印度尼西亚人。"

@@ -148,7 +148,7 @@ val bab261Stage2Part1Exercises = listOf(
         targetHanzi = "毕业 多年 我 依然 十分 怀念 大学 时光",
         targetPinyin = "Bìyè duōnián wǒ yīrán shífēn huáiniàn dàxué shíguāng",
         targetTranslation = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah.",
-        sentenceWithBlank = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah. (arti 怀念 = ________)",
+        sentenceWithBlank = "Arti dari 「怀念」 adalah ________.",
         options = listOf("konsep", "mengenang dengan rindu", "membayangkan", "alur pemikiran"),
         correctAnswer = "mengenang dengan rindu",
         audioToSpeak = "毕业多年我依然十分怀念大学时光。"
@@ -318,7 +318,7 @@ val bab261Stage2Part2Exercises = listOf(
         targetHanzi = "小时候 我 常常 幻想 自己 能在 天上 飞",
         targetPinyin = "Xiǎoshíhou wǒ chángcháng huànxiǎng zìjǐ néngzài tiānshàng fēi",
         targetTranslation = "Waktu kecil saya sering berkhayal bisa terbang di langit.",
-        sentenceWithBlank = "Waktu kecil saya sering berkhayal bisa terbang di langit. (arti 思念 = ________)",
+        sentenceWithBlank = "Arti dari 「思念」 adalah ________.",
         options = listOf("membayangkan", "merindukan", "alur pemikiran", "konsep"),
         correctAnswer = "merindukan",
         audioToSpeak = "小时候我常常幻想自己能在天上飞。"

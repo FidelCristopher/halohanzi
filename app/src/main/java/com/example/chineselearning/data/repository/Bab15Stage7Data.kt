@@ -148,7 +148,7 @@ val bab15Stage7Part1Exercises = listOf(
         targetHanzi = "很 高兴 认识 你",
         targetPinyin = "Hěn gāoxìng rènshi nǐ",
         targetTranslation = "Senang sekali berkenalan denganmu.",
-        sentenceWithBlank = "Senang sekali berkenalan denganmu. (arti 认识 = ________)",
+        sentenceWithBlank = "Arti dari 「认识」 adalah ________.",
         options = listOf("telepon", "mengenal", "ponsel", "halo (saat menelepon)"),
         correctAnswer = "mengenal",
         audioToSpeak = "很高兴认识你。"
@@ -318,7 +318,7 @@ val bab15Stage7Part2Exercises = listOf(
         targetHanzi = "我认识 这位 友善 的 中国 朋友",
         targetPinyin = "Wǒrènshi zhèwèi yǒushàn de Zhōngguó péngyou",
         targetTranslation = "Saya mengenal teman Tiongkok yang ramah ini.",
-        sentenceWithBlank = "Saya mengenal teman Tiongkok yang ramah ini. (arti 认识 = ________)",
+        sentenceWithBlank = "Saya ________ teman Tiongkok yang ramah ini.",
         options = listOf("telepon", "halo (saat menelepon)", "ponsel", "mengenal"),
         correctAnswer = "mengenal",
         audioToSpeak = "我认识这位友善的中国朋友。"

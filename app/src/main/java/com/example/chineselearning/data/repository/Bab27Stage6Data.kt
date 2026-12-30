@@ -148,7 +148,7 @@ val bab27Stage6Part1Exercises = listOf(
         targetHanzi = "这 件 事情 很 重要",
         targetPinyin = "Zhè jiàn shìqing hěn zhòngyào",
         targetTranslation = "Hal ini sangat penting.",
-        sentenceWithBlank = "Hal ini sangat penting. (arti 事情 = ________)",
+        sentenceWithBlank = "Arti dari 「事情」 adalah ________.",
         options = listOf("melukis", "hobi", "urusan", "bunga"),
         correctAnswer = "urusan",
         audioToSpeak = "这件事情很重要。"
@@ -318,7 +318,7 @@ val bab27Stage6Part2Exercises = listOf(
         targetHanzi = "今天的 事情今天 做完 明天 才更 轻松",
         targetPinyin = "Jīntiānde shìqingjīntiān zuòwán míngtiān cáigèng qīngsōng",
         targetTranslation = "Selesaikan urusan hari ini hari ini juga agar besok lebih santai.",
-        sentenceWithBlank = "Selesaikan urusan hari ini hari ini juga agar besok lebih santai. (arti 事情 = ________)",
+        sentenceWithBlank = "Selesaikan ________ hari ini hari ini juga agar besok lebih santai.",
         options = listOf("urusan", "bunga", "hobi", "melukis"),
         correctAnswer = "urusan",
         audioToSpeak = "今天的事情今天做完明天才更轻松。"

@@ -148,7 +148,7 @@ val bab54Stage7Part1Exercises = listOf(
         targetHanzi = "这本 好书 我读 了两 遍",
         targetPinyin = "Zhèběn hǎoshū wǒdú leliǎng biàn",
         targetTranslation = "Buku bagus ini sudah saya baca dua kali tuntas.",
-        sentenceWithBlank = "Buku bagus ini sudah saya baca dua kali tuntas. (arti 遍 = ________)",
+        sentenceWithBlank = "Buku bagus ini sudah saya baca dua ________ tuntas.",
         options = listOf("sepatutnya", "kali (tuntas dari awal-akhir)", "harus", "seharusnya"),
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "这本好书我读了两遍。"
@@ -318,7 +318,7 @@ val bab54Stage7Part2Exercises = listOf(
         targetHanzi = "提交报告 之前请 从头到尾 仔细检查 一遍避免 错别字",
         targetPinyin = "Tíjiāobàogào zhīqiánqǐng cóngtóudàowěi zǐxìjiǎnchá yíbiànbìmiǎn cuòbiézì",
         targetTranslation = "Sebelum menyerahkan laporan harap periksa teliti sekali lagi agar tidak ada salah ketik.",
-        sentenceWithBlank = "Sebelum menyerahkan laporan harap periksa teliti sekali lagi agar tidak ada salah ketik. (arti 遍 = ________)",
+        sentenceWithBlank = "Sebelum menyerahkan laporan harap periksa teliti se________ lagi agar tidak ada salah ketik.",
         options = listOf("sepatutnya", "harus", "seharusnya", "kali (tuntas dari awal-akhir)"),
         correctAnswer = "kali (tuntas dari awal-akhir)",
         audioToSpeak = "提交报告之前请从头到尾仔细检查一遍避免错别字。"

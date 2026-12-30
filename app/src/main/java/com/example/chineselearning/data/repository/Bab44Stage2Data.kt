@@ -148,7 +148,7 @@ val bab44Stage2Part1Exercises = listOf(
         targetHanzi = "进地铁 站要 刷 交通 卡",
         targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
         targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
-        sentenceWithBlank = "Masuk stasiun MRT harus tempel kartu transportasi. (arti 卡 = ________)",
+        sentenceWithBlank = "Masuk stasiun MRT harus tempel ________ transportasi.",
         options = listOf("bank", "kartu", "kartu kredit", "kartu bank"),
         correctAnswer = "kartu",
         audioToSpeak = "进地铁站要刷交通卡。"
@@ -318,7 +318,7 @@ val bab44Stage2Part2Exercises = listOf(
         targetHanzi = "一公斤 正好等于 两斤 买菜时 换算很 容易",
         targetPinyin = "Yìgōngjīn zhènghǎoděngyú liǎngjīn mǎicàishí huànsuànhěn róngyì",
         targetTranslation = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur.",
-        sentenceWithBlank = "Satu kilogram tepat sama dengan dua jin, mudah dihitung saat belanja sayur. (arti 斤 = ________)",
+        sentenceWithBlank = "Satu kilogram tepat sama dengan dua ________, mudah dihitung saat belanja sayur.",
         options = listOf("kartu bank", "jin (500 gram)", "bank", "kartu kredit"),
         correctAnswer = "jin (500 gram)",
         audioToSpeak = "一公斤正好等于两斤买菜时换算很容易。"

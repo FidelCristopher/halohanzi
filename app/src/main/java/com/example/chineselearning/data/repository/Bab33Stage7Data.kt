@@ -148,7 +148,7 @@ val bab33Stage7Part1Exercises = listOf(
         targetHanzi = "旅游 要 自带 牙刷",
         targetPinyin = "Lǚyóu yào zìdài yáshuā",
         targetTranslation = "Saat berwisata sebaiknya bawa sikat gigi sendiri.",
-        sentenceWithBlank = "Saat berwisata sebaiknya bawa sikat gigi sendiri. (arti 牙刷 = ________)",
+        sentenceWithBlank = "Saat berwisata sebaiknya bawa ________ sendiri.",
         options = listOf("sikat gigi", "baju atasan", "kemeja", "mantel panjang"),
         correctAnswer = "sikat gigi",
         audioToSpeak = "旅游要自带牙刷。"
@@ -318,7 +318,7 @@ val bab33Stage7Part2Exercises = listOf(
         targetHanzi = "医生建议 每三 个月 换一 把新 牙刷",
         targetPinyin = "Yīshēngjiànyì měisān gèyuè huànyì bǎxīn yáshuā",
         targetTranslation = "Dokter menyarankan mengganti sikat gigi baru setiap tiga bulan.",
-        sentenceWithBlank = "Dokter menyarankan mengganti sikat gigi baru setiap tiga bulan. (arti 牙刷 = ________)",
+        sentenceWithBlank = "Dokter menyarankan mengganti ________ baru setiap tiga bulan.",
         options = listOf("kemeja", "sikat gigi", "baju atasan", "mantel panjang"),
         correctAnswer = "sikat gigi",
         audioToSpeak = "医生建议每三个月换一把新牙刷。"

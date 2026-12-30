@@ -148,7 +148,7 @@ val bab55Stage2Part1Exercises = listOf(
         targetHanzi = "大家 一边 喝茶 一边 聊天",
         targetPinyin = "Dàjiā yìbiān hēchá yìbiān liáotiān",
         targetTranslation = "Semua orang minum teh sambil mengobrol.",
-        sentenceWithBlank = "Semua orang minum teh sambil mengobrol. (arti 一边 = ________)",
+        sentenceWithBlank = "Semua orang minum teh ________ mengobrol.",
         options = listOf("umumnya", "sambil", "terus-menerus", "utama"),
         correctAnswer = "sambil",
         audioToSpeak = "大家一边喝茶一边聊天。"
@@ -318,7 +318,7 @@ val bab55Stage2Part2Exercises = listOf(
         targetHanzi = "这两条 路线距离 差不多 花费的 时间几乎 一样",
         targetPinyin = "Zhèliǎngtiáo lùxiànjùlí chàbuduō huāfèide shíjiānjīhū yíyàng",
         targetTranslation = "Kedua rute ini jaraknya hampir sama, waktu tempuhnya nyaris sama persis.",
-        sentenceWithBlank = "Kedua rute ini jaraknya hampir sama, waktu tempuhnya nyaris sama persis. (arti 一样 = ________)",
+        sentenceWithBlank = "Kedua rute ini jaraknya hampir sama, waktu tempuhnya nyaris ________.",
         options = listOf("utama", "terus-menerus", "umumnya", "sama persis"),
         correctAnswer = "sama persis",
         audioToSpeak = "这两条路线距离差不多花费的时间几乎一样。"

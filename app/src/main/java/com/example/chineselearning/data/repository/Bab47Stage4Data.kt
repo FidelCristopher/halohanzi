@@ -148,7 +148,7 @@ val bab47Stage4Part1Exercises = listOf(
         targetHanzi = "这 首歌 深受 年轻人 喜爱",
         targetPinyin = "Zhè shǒugē shēnshòu niánqīngrén xǐài",
         targetTranslation = "Lagu ini sangat digemari anak muda.",
-        sentenceWithBlank = "Lagu ini sangat digemari anak muda. (arti 喜爱 = ________)",
+        sentenceWithBlank = "Arti dari 「喜爱」 adalah ________.",
         options = listOf("pesta gala malam", "menggemari", "musik", "acara pertunjukan"),
         correctAnswer = "menggemari",
         audioToSpeak = "这首歌深受年轻人喜爱。"
@@ -318,7 +318,7 @@ val bab47Stage4Part2Exercises = listOf(
         targetHanzi = "晚饭后全家 人坐在 客厅里聊 聊天儿分享 一天的 见闻",
         targetPinyin = "Wǎnfànhòuquánjiā rénzuòzài kètīnglǐliáo liáotiānrfēnxiǎng yìtiānde jiànwén",
         targetTranslation = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian.",
-        sentenceWithBlank = "Usai makan malam sekeluarga duduk di ruang tamu ngobrol berbagi cerita seharian. (arti 聊 = ________)",
+        sentenceWithBlank = "Arti dari 「聊」 adalah ________.",
         options = listOf("acara pertunjukan", "mengobrol", "pesta gala malam", "musik"),
         correctAnswer = "mengobrol",
         audioToSpeak = "晚饭后全家人坐在客厅里聊聊天儿分享一天的见闻。"

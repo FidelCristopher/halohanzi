@@ -148,7 +148,7 @@ val bab18Stage5Part1Exercises = listOf(
         targetHanzi = "这 块 手表 很 精致",
         targetPinyin = "Zhè kuài shǒubiǎo hěn jīngzhì",
         targetTranslation = "Jam tangan ini sangat elegan.",
-        sentenceWithBlank = "Jam tangan ini sangat elegan. (arti 手表 = ________)",
+        sentenceWithBlank = "________ ini sangat elegan.",
         options = listOf("warna merah", "warna putih", "warna", "jam tangan"),
         correctAnswer = "jam tangan",
         audioToSpeak = "这块手表很精致。"
@@ -318,7 +318,7 @@ val bab18Stage5Part2Exercises = listOf(
         targetHanzi = "爷爷 送给 我一 块 机械 手表",
         targetPinyin = "Yéye sònggěi wǒyí kuài jīxiè shǒubiǎo",
         targetTranslation = "Kakek menghadiahi saya sebuah jam tangan mekanik.",
-        sentenceWithBlank = "Kakek menghadiahi saya sebuah jam tangan mekanik. (arti 手表 = ________)",
+        sentenceWithBlank = "Kakek menghadiahi saya sebuah ________ mekanik.",
         options = listOf("warna merah", "warna", "warna putih", "jam tangan"),
         correctAnswer = "jam tangan",
         audioToSpeak = "爷爷送给我一块机械手表。"

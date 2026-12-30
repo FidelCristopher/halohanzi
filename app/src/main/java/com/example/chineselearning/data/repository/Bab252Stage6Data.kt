@@ -148,7 +148,7 @@ val bab252Stage6Part1Exercises = listOf(
         targetHanzi = "我们 队在 决赛 中 击败 了 卫冕 冠军",
         targetPinyin = "Wǒmen duìzài juésài zhōng jībài le wèimiǎn guànjūn",
         targetTranslation = "Tim kami mengalahkan juara bertahan di babak final.",
-        sentenceWithBlank = "Tim kami mengalahkan juara bertahan di babak final. (arti 败 = ________)",
+        sentenceWithBlank = "Arti dari 「败」 adalah ________.",
         options = listOf("mengawasi", "memantau", "kalah", "transparan"),
         correctAnswer = "kalah",
         audioToSpeak = "我们队在决赛中击败了卫冕冠军。"
@@ -318,7 +318,7 @@ val bab252Stage6Part2Exercises = listOf(
         targetHanzi = "胜败 乃 兵家 常事 别 气馁 继续 加油",
         targetPinyin = "Shèngbài nǎi bīngjiā chángshì bié qìněi jìxù jiāyóu",
         targetTranslation = "Menang kalah hal biasa, jangan berkecil hati terus semangat.",
-        sentenceWithBlank = "Menang kalah hal biasa, jangan berkecil hati terus semangat. (arti 击败 = ________)",
+        sentenceWithBlank = "Arti dari 「击败」 adalah ________.",
         options = listOf("mengalahkan", "transparan", "memantau", "mengawasi"),
         correctAnswer = "mengalahkan",
         audioToSpeak = "胜败乃兵家常事别气馁继续加油。"

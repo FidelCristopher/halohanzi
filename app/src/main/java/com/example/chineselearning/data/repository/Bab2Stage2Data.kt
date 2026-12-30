@@ -148,7 +148,7 @@ val bab2Stage2Part1Exercises = listOf(
         targetHanzi = "同学 们 早上 好",
         targetPinyin = "Tóngxué men zǎoshang hǎo",
         targetTranslation = "Selamat pagi teman-teman sekelas.",
-        sentenceWithBlank = "Selamat pagi teman-teman sekelas. (arti 们 = ________)",
+        sentenceWithBlank = "Arti dari 「们」 adalah ________.",
         options = listOf("teman", "akhiran jamak", "teman sekelas", "pacar laki-laki"),
         correctAnswer = "akhiran jamak",
         audioToSpeak = "同学们早上好。"
@@ -318,7 +318,7 @@ val bab2Stage2Part2Exercises = listOf(
         targetHanzi = "朋友 们 周末 一起 吃饭 吧",
         targetPinyin = "Péngyou men zhōumò yìqǐ chīfàn ba",
         targetTranslation = "Teman-teman, yuk makan bersama akhir pekan ini.",
-        sentenceWithBlank = "Teman-teman, yuk makan bersama akhir pekan ini. (arti 们 = ________)",
+        sentenceWithBlank = "Arti dari 「们」 adalah ________.",
         options = listOf("akhiran jamak", "pacar laki-laki", "teman sekelas", "teman"),
         correctAnswer = "akhiran jamak",
         audioToSpeak = "朋友们周末一起吃饭吧。"

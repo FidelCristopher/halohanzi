@@ -148,7 +148,7 @@ val bab6Stage1Part1Exercises = listOf(
         targetHanzi = "我 爸爸 是 医生",
         targetPinyin = "Wǒ bàba shì yīshēng",
         targetTranslation = "Ayah saya adalah dokter.",
-        sentenceWithBlank = "Ayah saya adalah dokter. (arti 爸爸 = ________)",
+        sentenceWithBlank = "________ saya adalah dokter.",
         options = listOf("ibu", "kakak laki-laki", "ayah", "kakak perempuan"),
         correctAnswer = "ayah",
         audioToSpeak = "我爸爸是医生。"
@@ -318,7 +318,7 @@ val bab6Stage1Part2Exercises = listOf(
         targetHanzi = "周末 我陪 爸爸 妈妈 去 公园",
         targetPinyin = "Zhōumò wǒpéi bàba māma qù gōngyuán",
         targetTranslation = "Akhir pekan saya menemani ayah dan ibu ke taman.",
-        sentenceWithBlank = "Akhir pekan saya menemani ayah dan ibu ke taman. (arti 爸爸 = ________)",
+        sentenceWithBlank = "Akhir pekan saya menemani ________ dan ibu ke taman.",
         options = listOf("ibu", "kakak laki-laki", "kakak perempuan", "ayah"),
         correctAnswer = "ayah",
         audioToSpeak = "周末我陪爸爸妈妈去公园。"

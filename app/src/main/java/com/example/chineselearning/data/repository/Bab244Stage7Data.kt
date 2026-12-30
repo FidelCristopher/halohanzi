@@ -148,7 +148,7 @@ val bab244Stage7Part1Exercises = listOf(
         targetHanzi = "坚持 锻炼 可以 促进 全身 血液 循环",
         targetPinyin = "Jiānchí duànliàn kěyǐ cùjìn quánshēn xuèyè xúnhuán",
         targetTranslation = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh.",
-        sentenceWithBlank = "Rutin berolahraga dapat melancarkan peredaran darah seluruh tubuh. (arti 血液 = ________)",
+        sentenceWithBlank = "Rutin berolahraga dapat melancarkan peredaran ________ seluruh tubuh.",
         options = listOf("pabrikan", "darah", "mendirikan usaha", "memperluas"),
         correctAnswer = "darah",
         audioToSpeak = "坚持锻炼可以促进全身血液循环。"
@@ -318,7 +318,7 @@ val bab244Stage7Part2Exercises = listOf(
         targetHanzi = "树 枝 上 停着 两只 唱歌 的 小鸟",
         targetPinyin = "Shù zhī shàng tíngzhe liǎngzhī chànggē de xiǎoniǎo",
         targetTranslation = "Di atas dahan pohon bertengger dua ekor burung kecil yang berkicau.",
-        sentenceWithBlank = "Di atas dahan pohon bertengger dua ekor burung kecil yang berkicau. (arti 血液 = ________)",
+        sentenceWithBlank = "Arti dari 「血液」 adalah ________.",
         options = listOf("pabrikan", "memperluas", "darah", "mendirikan usaha"),
         correctAnswer = "darah",
         audioToSpeak = "树枝上停着两只唱歌的小鸟。"

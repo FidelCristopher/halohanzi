@@ -148,7 +148,7 @@ val bab10Stage3Part1Exercises = listOf(
         targetHanzi = "开车 请 注意 安全",
         targetPinyin = "Kāichē qǐng zhùyì ānquán",
         targetTranslation = "Saat menyetir harap perhatikan keselamatan.",
-        sentenceWithBlank = "Saat menyetir harap perhatikan keselamatan. (arti 开车 = ________)",
+        sentenceWithBlank = "Arti dari 「开车」 adalah ________.",
         options = listOf("naik", "menyetir mobil", "taksi", "kendaraan"),
         correctAnswer = "menyetir mobil",
         audioToSpeak = "开车请注意安全。"
@@ -318,7 +318,7 @@ val bab10Stage3Part2Exercises = listOf(
         targetHanzi = "爸爸 每天 开车 送 弟弟 上学",
         targetPinyin = "Bàba měitiān kāichē sòng dìdi shàngxué",
         targetTranslation = "Ayah setiap hari menyetir mengantar adik ke sekolah.",
-        sentenceWithBlank = "Ayah setiap hari menyetir mengantar adik ke sekolah. (arti 开车 = ________)",
+        sentenceWithBlank = "Arti dari 「开车」 adalah ________.",
         options = listOf("menyetir mobil", "naik", "taksi", "kendaraan"),
         correctAnswer = "menyetir mobil",
         audioToSpeak = "爸爸每天开车送弟弟上学。"

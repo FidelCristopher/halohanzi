@@ -148,7 +148,7 @@ val bab264Stage2Part1Exercises = listOf(
         targetHanzi = "下雪 后的 小镇 美得 像 童话 世界 一样",
         targetPinyin = "Xiàxuě hòude xiǎozhèn měide xiàng tónghuà shìjiè yíyàng",
         targetTranslation = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng.",
-        sentenceWithBlank = "Setelah turun salju, kota kecil itu indah seperti dunia dongeng. (arti 童话 = ________)",
+        sentenceWithBlank = "Arti dari 「童话」 adalah ________.",
         options = listOf("cerita dongeng", "keyakinan teguh", "ajaib", "jiwa"),
         correctAnswer = "cerita dongeng",
         audioToSpeak = "下雪后的小镇美得像童话世界一样。"
@@ -318,7 +318,7 @@ val bab264Stage2Part2Exercises = listOf(
         targetHanzi = "中国 古代 神 话 故事 充满了 丰富 想象力",
         targetPinyin = "Zhōngguó gǔdài shén huà gùshi chōngmǎnle fēngfù xiǎngxiànglì",
         targetTranslation = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya.",
-        sentenceWithBlank = "Kisah mitologi kuno Tiongkok penuh dengan imajinasi yang kaya. (arti 相传 = ________)",
+        sentenceWithBlank = "Arti dari 「相传」 adalah ________.",
         options = listOf("ajaib", "jiwa", "keyakinan teguh", "menurut legenda turun-temurun"),
         correctAnswer = "menurut legenda turun-temurun",
         audioToSpeak = "中国古代神话故事充满了丰富想象力。"

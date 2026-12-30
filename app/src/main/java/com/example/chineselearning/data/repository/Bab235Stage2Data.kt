@@ -148,7 +148,7 @@ val bab235Stage2Part1Exercises = listOf(
         targetHanzi = "最近 你的 研究 有 什么 新 进展 吗",
         targetPinyin = "Zuìjìn nǐde yánjiū yǒu shénme xīn jìnzhǎn ma",
         targetTranslation = "Belakangan ini apakah penelitianmu ada perkembangan baru?",
-        sentenceWithBlank = "Belakangan ini apakah penelitianmu ada perkembangan baru? (arti 进展 = ________)",
+        sentenceWithBlank = "Belakangan ini apakah penelitianmu ada ________ baru?",
         options = listOf("awal", "langkah", "perkembangan", "progres"),
         correctAnswer = "perkembangan",
         audioToSpeak = "最近你的研究有什么新进展吗。"
@@ -318,7 +318,7 @@ val bab235Stage2Part2Exercises = listOf(
         targetHanzi = "信息 技术 带来 了 一 场 科技 革命",
         targetPinyin = "Xìnxī jìshù dàilái le yì chǎng kējì gémìng",
         targetTranslation = "Teknologi informasi membawa sebuah revolusi teknologi.",
-        sentenceWithBlank = "Teknologi informasi membawa sebuah revolusi teknologi. (arti 前景 = ________)",
+        sentenceWithBlank = "Arti dari 「前景」 adalah ________.",
         options = listOf("progres", "awal", "prospek masa depan", "langkah"),
         correctAnswer = "prospek masa depan",
         audioToSpeak = "信息技术带来了一场科技革命。"

@@ -148,7 +148,7 @@ val bab251Stage2Part1Exercises = listOf(
         targetHanzi = "大家 一致 投票 他 顺利 当选 为 班长",
         targetPinyin = "Dàjiā yízhì tóupiào tā shùnlì dāngxuǎn wéi bānzhǎng",
         targetTranslation = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas.",
-        sentenceWithBlank = "Semua sepakat memilihnya sehingga dia terpilih menjadi ketua kelas. (arti 当选 = ________)",
+        sentenceWithBlank = "Semua sepakat memilihnya sehingga dia ________ menjadi ketua kelas.",
         options = listOf("terpilih", "setara", "demokrasi", "warga negara"),
         correctAnswer = "terpilih",
         audioToSpeak = "大家一致投票他顺利当选为班长。"
@@ -318,7 +318,7 @@ val bab251Stage2Part2Exercises = listOf(
         targetHanzi = "年底 公司 评选 出了 十位 优秀 员工",
         targetPinyin = "Niándǐ gōngsī píngxuǎn chūle shíwèi yōuxiù yuángōng",
         targetTranslation = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik.",
-        sentenceWithBlank = "Akhir tahun perusahaan memilih sepuluh karyawan terbaik. (arti 入选 = ________)",
+        sentenceWithBlank = "Arti dari 「入选」 adalah ________.",
         options = listOf("setara", "demokrasi", "lolos seleksi", "warga negara"),
         correctAnswer = "lolos seleksi",
         audioToSpeak = "年底公司评选出了十位优秀员工。"

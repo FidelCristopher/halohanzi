@@ -148,7 +148,7 @@ val bab9Stage8Part1Exercises = listOf(
         targetHanzi = "你 喜欢 哪个 颜色",
         targetPinyin = "Nǐ xǐhuan nǎge yánsè",
         targetTranslation = "Kamu suka warna yang mana?",
-        sentenceWithBlank = "Kamu suka warna yang mana? (arti 哪个 = ________)",
+        sentenceWithBlank = "Kamu suka warna ________?",
         options = listOf("dalam", "atas", "bawah", "yang mana"),
         correctAnswer = "yang mana",
         audioToSpeak = "你喜欢哪个颜色。"
@@ -318,7 +318,7 @@ val bab9Stage8Part2Exercises = listOf(
         targetHanzi = "这两 个包 你 觉得 哪个 好看",
         targetPinyin = "Zhèliǎng gèbāo nǐ juéde nǎge hǎokàn",
         targetTranslation = "Dari kedua tas ini menurutmu mana yang bagus?",
-        sentenceWithBlank = "Dari kedua tas ini menurutmu mana yang bagus? (arti 哪个 = ________)",
+        sentenceWithBlank = "Arti dari 「哪个」 adalah ________.",
         options = listOf("atas", "bawah", "dalam", "yang mana"),
         correctAnswer = "yang mana",
         audioToSpeak = "这两个包你觉得哪个好看。"

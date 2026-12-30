@@ -148,7 +148,7 @@ val bab237Stage3Part1Exercises = listOf(
         targetHanzi = "她 在 教育 行业 从业 已经 十年 了",
         targetPinyin = "Tā zài jiàoyù hángyè cóngyè yǐjīng shínián le",
         targetTranslation = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun.",
-        sentenceWithBlank = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun. (arti 从业 = ________)",
+        sentenceWithBlank = "Arti dari 「从业」 adalah ________.",
         options = listOf("grup perusahaan", "bekerja di bidang profesi", "menggabungkan", "mengelola"),
         correctAnswer = "bekerja di bidang profesi",
         audioToSpeak = "她在教育行业从业已经十年了。"
@@ -318,7 +318,7 @@ val bab237Stage3Part2Exercises = listOf(
         targetHanzi = "现在 是 推出 新 产品 的 最佳 时机",
         targetPinyin = "Xiànzài shì tuīchū xīn chǎnpǐn de zuìjiā shíjī",
         targetTranslation = "Sekarang adalah momen terbaik untuk meluncurkan produk baru.",
-        sentenceWithBlank = "Sekarang adalah momen terbaik untuk meluncurkan produk baru. (arti 机遇 = ________)",
+        sentenceWithBlank = "Arti dari 「机遇」 adalah ________.",
         options = listOf("peluang emas", "mengelola", "grup perusahaan", "menggabungkan"),
         correctAnswer = "peluang emas",
         audioToSpeak = "现在是推出新产品的最佳时机。"

@@ -148,7 +148,7 @@ val bab237Stage1Part1Exercises = listOf(
         targetHanzi = "这 两家 公司 决定 明年 正式 合并",
         targetPinyin = "Zhè liǎngjiā gōngsī juédìng míngnián zhèngshì hébìng",
         targetTranslation = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan.",
-        sentenceWithBlank = "Kedua perusahaan ini memutuskan resmi bergabung tahun depan. (arti 集团 = ________)",
+        sentenceWithBlank = "Arti dari 「集团」 adalah ________.",
         options = listOf("mengelola", "kelompok", "menggabungkan", "grup perusahaan"),
         correctAnswer = "grup perusahaan",
         audioToSpeak = "这两家公司决定明年正式合并。"
@@ -318,7 +318,7 @@ val bab237Stage1Part2Exercises = listOf(
         targetHanzi = "经过 多年 治理 这条 河水 变 清澈 了",
         targetPinyin = "Jīngguò duōnián zhìlǐ zhètiáo héshuǐ biàn qīngchè le",
         targetTranslation = "Setelah ditata bertahun-tahun, air sungai ini menjadi jernih.",
-        sentenceWithBlank = "Setelah ditata bertahun-tahun, air sungai ini menjadi jernih. (arti 合并 = ________)",
+        sentenceWithBlank = "Arti dari 「合并」 adalah ________.",
         options = listOf("kelompok", "grup perusahaan", "mengelola", "menggabungkan"),
         correctAnswer = "menggabungkan",
         audioToSpeak = "经过多年治理这条河水变清澈了。"

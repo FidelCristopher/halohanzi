@@ -148,7 +148,7 @@ val bab254Stage4Part1Exercises = listOf(
         targetHanzi = "博物馆 的 讲解员 生动地 讲解 文物 历史",
         targetPinyin = "Bówùguǎn de jiǎngjiěyuán shēngdòngde jiǎngjiě wénwù lìshǐ",
         targetTranslation = "Pemandu museum menjelaskan sejarah artefak dengan hidup.",
-        sentenceWithBlank = "Pemandu museum menjelaskan sejarah artefak dengan hidup. (arti 讲解 = ________)",
+        sentenceWithBlank = "Pemandu museum ________ sejarah artefak dengan hidup.",
         options = listOf("menjelaskan", "krisis", "sukses sempurna", "salah paham"),
         correctAnswer = "menjelaskan",
         audioToSpeak = "博物馆的讲解员生动地讲解文物历史。"
@@ -318,7 +318,7 @@ val bab254Stage4Part2Exercises = listOf(
         targetHanzi = "这幅 古画 需要 请 专业 机构 鉴定 真伪",
         targetPinyin = "Zhèfú gǔhuà xūyào qǐng zhuānyè jīgòu jiàndìng zhēnwěi",
         targetTranslation = "Lukisan kuno ini perlu dinilai keasliannya oleh lembaga profesional.",
-        sentenceWithBlank = "Lukisan kuno ini perlu dinilai keasliannya oleh lembaga profesional. (arti 解读 = ________)",
+        sentenceWithBlank = "Arti dari 「解读」 adalah ________.",
         options = listOf("krisis", "sukses sempurna", "menafsirkan", "salah paham"),
         correctAnswer = "menafsirkan",
         audioToSpeak = "这幅古画需要请专业机构鉴定真伪。"

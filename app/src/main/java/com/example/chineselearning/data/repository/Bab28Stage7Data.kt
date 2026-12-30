@@ -148,7 +148,7 @@ val bab28Stage7Part1Exercises = listOf(
         targetHanzi = "春天 快要 到 来 了",
         targetPinyin = "Chūntiān kuàiyào dào lái le",
         targetTranslation = "Musim semi sebentar lagi tiba.",
-        sentenceWithBlank = "Musim semi sebentar lagi tiba. (arti 快要 = ________)",
+        sentenceWithBlank = "Musim semi ________ tiba.",
         options = listOf("partikel derajat", "paling", "sebentar lagi", "dibandingkan dengan"),
         correctAnswer = "sebentar lagi",
         audioToSpeak = "春天快要到来了。"
@@ -318,7 +318,7 @@ val bab28Stage7Part2Exercises = listOf(
         targetHanzi = "火车快要 进站 了请 大家 准备 下车",
         targetPinyin = "Huǒchēkuàiyào jìnzhàn leqǐng dàjiā zhǔnbèi xiàchē",
         targetTranslation = "Kereta hampir masuk stasiun, harap bersiap turun.",
-        sentenceWithBlank = "Kereta hampir masuk stasiun, harap bersiap turun. (arti 快要 = ________)",
+        sentenceWithBlank = "Arti dari 「快要」 adalah ________.",
         options = listOf("sebentar lagi", "paling", "dibandingkan dengan", "partikel derajat"),
         correctAnswer = "sebentar lagi",
         audioToSpeak = "火车快要进站了请大家准备下车。"

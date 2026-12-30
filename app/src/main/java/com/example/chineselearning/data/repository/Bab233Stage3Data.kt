@@ -148,7 +148,7 @@ val bab233Stage3Part1Exercises = listOf(
         targetHanzi = "这次 任务 是 对 团队 的 重大 考验",
         targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
         targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
-        sentenceWithBlank = "Tugas kali ini adalah ujian besar bagi tim. (arti 考验 = ________)",
+        sentenceWithBlank = "Arti dari 「考验」 adalah ________.",
         options = listOf("memeriksa", "akurat dan tepat", "mengukur", "menguji"),
         correctAnswer = "menguji",
         audioToSpeak = "这次任务是对团队的重大考验。"
@@ -318,7 +318,7 @@ val bab233Stage3Part2Exercises = listOf(
         targetHanzi = "把 工作 做 完 心里 才 觉得 踏实",
         targetPinyin = "Bǎ gōngzuò zuò wán xīnlǐ cái juéde tāshi",
         targetTranslation = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap.",
-        sentenceWithBlank = "Setelah pekerjaan selesai, hati baru terasa tenang dan mantap. (arti 老实 = ________)",
+        sentenceWithBlank = "Arti dari 「老实」 adalah ________.",
         options = listOf("menguji", "jujur", "mengukur", "akurat dan tepat"),
         correctAnswer = "jujur",
         audioToSpeak = "把工作做完心里才觉得踏实。"

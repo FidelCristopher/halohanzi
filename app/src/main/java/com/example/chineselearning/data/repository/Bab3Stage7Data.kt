@@ -148,7 +148,7 @@ val bab3Stage7Part1Exercises = listOf(
         targetHanzi = "这 杯 茶 十 块",
         targetPinyin = "Zhè bēi chá shí kuài",
         targetTranslation = "Secangkir teh ini sepuluh yuan.",
-        sentenceWithBlank = "Secangkir teh ini sepuluh yuan. (arti 块 = ________)",
+        sentenceWithBlank = "Secangkir teh ini sepuluh ________.",
         options = listOf("satu", "tiga", "dua", "yuan (lisan)"),
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "这杯茶十块。"
@@ -318,7 +318,7 @@ val bab3Stage7Part2Exercises = listOf(
         targetHanzi = "这碗 牛肉面 一共 二十 块 钱",
         targetPinyin = "Zhèwǎn niúròumiàn yígòng èrshí kuài qián",
         targetTranslation = "Semangkuk mi daging sapi ini total dua puluh yuan.",
-        sentenceWithBlank = "Semangkuk mi daging sapi ini total dua puluh yuan. (arti 块 = ________)",
+        sentenceWithBlank = "Semangkuk mi daging sapi ini total dua puluh ________.",
         options = listOf("yuan (lisan)", "satu", "tiga", "dua"),
         correctAnswer = "yuan (lisan)",
         audioToSpeak = "这碗牛肉面一共二十块钱。"

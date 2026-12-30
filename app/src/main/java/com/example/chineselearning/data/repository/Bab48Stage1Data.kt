@@ -148,7 +148,7 @@ val bab48Stage1Part1Exercises = listOf(
         targetHanzi = "周末 带 孩子 去 动物园",
         targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
         targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
-        sentenceWithBlank = "Akhir pekan ajak anak pergi ke kebun binatang. (arti 动物 = ________)",
+        sentenceWithBlank = "Arti dari 「动物」 adalah ________.",
         options = listOf("memelihara", "panda raksasa", "hewan", "kebun binatang"),
         correctAnswer = "hewan",
         audioToSpeak = "周末带孩子去动物园。"
@@ -318,7 +318,7 @@ val bab48Stage1Part2Exercises = listOf(
         targetHanzi = "我们应该 爱护野生 动物共同 保护地球 生态 平衡",
         targetPinyin = "Wǒmenyīnggāi àihùyěshēng dòngwùgòngtóng bǎohùdìqiú shēngtài pínghéng",
         targetTranslation = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam.",
-        sentenceWithBlank = "Kita seharusnya menyayangi satwa liar dan bersama menjaga keseimbangan alam. (arti 动物园 = ________)",
+        sentenceWithBlank = "Arti dari 「动物园」 adalah ________.",
         options = listOf("panda raksasa", "memelihara", "kebun binatang", "hewan"),
         correctAnswer = "kebun binatang",
         audioToSpeak = "我们应该爱护野生动物共同保护地球生态平衡。"

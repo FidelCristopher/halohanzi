@@ -148,7 +148,7 @@ val bab42Stage1Part1Exercises = listOf(
         targetHanzi = "同事 们 相处 很 融洽",
         targetPinyin = "Tóngshì men xiāngchǔ hěn róngqià",
         targetTranslation = "Para rekan kerja bergaul sangat akrab.",
-        sentenceWithBlank = "Para rekan kerja bergaul sangat akrab. (arti 办公室 = ________)",
+        sentenceWithBlank = "Arti dari 「办公室」 adalah ________.",
         options = listOf("manajer", "ruang kantor", "rekan kerja", "hari kerja"),
         correctAnswer = "ruang kantor",
         audioToSpeak = "同事们相处很融洽。"
@@ -318,7 +318,7 @@ val bab42Stage1Part2Exercises = listOf(
         targetHanzi = "午休时我 常和同事 一起去 楼下 喝杯 咖啡",
         targetPinyin = "Wǔxiūshíwǒ chánghétóngshì yìqǐqù lóuxià hēbēi kāfēi",
         targetTranslation = "Saat istirahat siang saya sering turun minum kopi bersama rekan kerja.",
-        sentenceWithBlank = "Saat istirahat siang saya sering turun minum kopi bersama rekan kerja. (arti 同事 = ________)",
+        sentenceWithBlank = "Saat istirahat siang saya sering turun minum kopi bersama ________.",
         options = listOf("ruang kantor", "manajer", "hari kerja", "rekan kerja"),
         correctAnswer = "rekan kerja",
         audioToSpeak = "午休时我常和同事一起去楼下喝杯咖啡。"

@@ -148,7 +148,7 @@ val bab270Stage1Part1Exercises = listOf(
         targetHanzi = "技术 团队 不断 优化 软件 的 运行 速度",
         targetPinyin = "Jìshù tuánduì búduàn yōuhuà ruǎnjiàn de yùnxíng sùdù",
         targetTranslation = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi.",
-        sentenceWithBlank = "Tim teknis terus mengoptimalkan kecepatan jalan aplikasi. (arti 优化 = ________)",
+        sentenceWithBlank = "Tim teknis terus ________ kecepatan jalan aplikasi.",
         options = listOf("kegagalan", "mengoptimalkan", "evolusi", "sangat besar"),
         correctAnswer = "mengoptimalkan",
         audioToSpeak = "技术团队不断优化软件的运行速度。"
@@ -318,7 +318,7 @@ val bab270Stage1Part2Exercises = listOf(
         targetHanzi = "这座 城市 拥有 非常 庞大 的 地铁 网络",
         targetPinyin = "Zhèzuò chéngshì yōngyǒu fēicháng pángdà de dìtiě wǎngluò",
         targetTranslation = "Kota ini memiliki jaringan kereta bawah tanah yang sangat besar.",
-        sentenceWithBlank = "Kota ini memiliki jaringan kereta bawah tanah yang sangat besar. (arti 进化 = ________)",
+        sentenceWithBlank = "Arti dari 「进化」 adalah ________.",
         options = listOf("evolusi", "sangat besar", "kegagalan", "mengoptimalkan"),
         correctAnswer = "evolusi",
         audioToSpeak = "这座城市拥有非常庞大的地铁网络。"

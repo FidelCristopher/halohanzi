@@ -148,7 +148,7 @@ val bab250Stage1Part1Exercises = listOf(
         targetHanzi = "我们 珍惜 来之不易 的 和平 幸福 生活",
         targetPinyin = "Wǒmen zhēnxī láizhībúyì de hépíng xìngfú shēnghuó",
         targetTranslation = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat.",
-        sentenceWithBlank = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat. (arti 和平 = ________)",
+        sentenceWithBlank = "Arti dari 「和平」 adalah ________.",
         options = listOf("lembut", "harmonis", "bendera nasional", "perdamaian"),
         correctAnswer = "perdamaian",
         audioToSpeak = "我们珍惜来之不易的和平幸福生活。"
@@ -318,7 +318,7 @@ val bab250Stage1Part2Exercises = listOf(
         targetHanzi = "这里 四季 气候 温和 非常 适合 居住",
         targetPinyin = "Zhèlǐ sìjì qìhòu wēnhé fēicháng shìhé jūzhù",
         targetTranslation = "Iklim empat musim di sini sejuk dan sangat cocok untuk ditinggali.",
-        sentenceWithBlank = "Iklim empat musim di sini sejuk dan sangat cocok untuk ditinggali. (arti 和谐 = ________)",
+        sentenceWithBlank = "Arti dari 「和谐」 adalah ________.",
         options = listOf("bendera nasional", "harmonis", "lembut", "perdamaian"),
         correctAnswer = "harmonis",
         audioToSpeak = "这里四季气候温和非常适合居住。"

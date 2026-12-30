@@ -148,7 +148,7 @@ val bab257Stage2Part1Exercises = listOf(
         targetHanzi = "编辑 正在 仔细 审阅 作者 寄来的 稿件",
         targetPinyin = "Biānjí zhèngzài zǐxì shěnyuè zuòzhě jìláide gǎojiàn",
         targetTranslation = "Editor sedang memeriksa naskah kiriman penulis dengan teliti.",
-        sentenceWithBlank = "Editor sedang memeriksa naskah kiriman penulis dengan teliti. (arti 稿件 = ________)",
+        sentenceWithBlank = "Arti dari 「稿件」 adalah ________.",
         options = listOf("puisi klasik", "prosa", "naskah artikel", "puisi"),
         correctAnswer = "naskah artikel",
         audioToSpeak = "编辑正在仔细审阅作者寄来的稿件。"
@@ -318,7 +318,7 @@ val bab257Stage2Part2Exercises = listOf(
         targetHanzi = "这部 悬疑 电影 的 剧本 写得 非常 精彩",
         targetPinyin = "Zhèbù xuányí diànyǐng de jùběn xiěde fēicháng jīngcǎi",
         targetTranslation = "Skenario film misteri ini ditulis dengan sangat memukau.",
-        sentenceWithBlank = "Skenario film misteri ini ditulis dengan sangat memukau. (arti 稿子 = ________)",
+        sentenceWithBlank = "Arti dari 「稿子」 adalah ________.",
         options = listOf("puisi", "draf tulisan", "puisi klasik", "prosa"),
         correctAnswer = "draf tulisan",
         audioToSpeak = "这部悬疑电影的剧本写得非常精彩。"

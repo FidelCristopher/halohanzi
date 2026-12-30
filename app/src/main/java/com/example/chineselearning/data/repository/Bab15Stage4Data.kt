@@ -148,7 +148,7 @@ val bab15Stage4Part1Exercises = listOf(
         targetHanzi = "有 不懂 的 就 问",
         targetPinyin = "Yǒu bùdǒng de jiù wèn",
         targetTranslation = "Kalau ada yang tidak paham langsung tanya.",
-        sentenceWithBlank = "Kalau ada yang tidak paham langsung tanya. (arti 问 = ________)",
+        sentenceWithBlank = "Arti dari 「问」 adalah ________.",
         options = listOf("ponsel", "telepon", "halo (saat menelepon)", "bertanya"),
         correctAnswer = "bertanya",
         audioToSpeak = "有不懂的就问。"
@@ -318,7 +318,7 @@ val bab15Stage4Part2Exercises = listOf(
         targetHanzi = "老师 我有 一个 语法 问题 想问您",
         targetPinyin = "Lǎoshī wǒyǒu yígè yǔfǎ wèntí xiǎngwènnín",
         targetTranslation = "Guru, saya punya satu pertanyaan tata bahasa untuk Anda.",
-        sentenceWithBlank = "Guru, saya punya satu pertanyaan tata bahasa untuk Anda. (arti 问题 = ________)",
+        sentenceWithBlank = "Guru, saya punya satu ________ tata bahasa untuk Anda.",
         options = listOf("telepon", "halo (saat menelepon)", "pertanyaan", "ponsel"),
         correctAnswer = "pertanyaan",
         audioToSpeak = "老师我有一个语法问题想问您。"

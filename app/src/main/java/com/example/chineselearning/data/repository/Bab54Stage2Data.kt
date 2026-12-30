@@ -148,7 +148,7 @@ val bab54Stage2Part1Exercises = listOf(
         targetHanzi = "明早 要赶 飞机 我得 早起",
         targetPinyin = "Míngzǎo yàogǎn fēijī wǒděi zǎoqǐ",
         targetTranslation = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi.",
-        sentenceWithBlank = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi. (arti 得 = ________)",
+        sentenceWithBlank = "Besok pagi ________ mengejar pesawat, saya mesti bangun pagi.",
         options = listOf("tentu saja", "harus", "sepatutnya", "seharusnya"),
         correctAnswer = "harus",
         audioToSpeak = "明早要赶飞机我得早起。"
@@ -318,7 +318,7 @@ val bab54Stage2Part2Exercises = listOf(
         targetHanzi = "这么好的 免费培训 机会我 当然不会 错过马上就 报名",
         targetPinyin = "Zhèmehǎode miǎnfèipéixùn jīhuìwǒ dāngránbúhuì cuòguòmǎshàngjiù bàomíng",
         targetTranslation = "Kesempatan pelatihan gratis sebagus ini tentu saja tidak akan saya lewatkan, langsung daftar.",
-        sentenceWithBlank = "Kesempatan pelatihan gratis sebagus ini tentu saja tidak akan saya lewatkan, langsung daftar. (arti 当然 = ________)",
+        sentenceWithBlank = "Kesempatan pelatihan gratis sebagus ini ________ tidak akan saya lewatkan, langsung daftar.",
         options = listOf("seharusnya", "harus", "tentu saja", "sepatutnya"),
         correctAnswer = "tentu saja",
         audioToSpeak = "这么好的免费培训机会我当然不会错过马上就报名。"

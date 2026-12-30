@@ -148,7 +148,7 @@ val bab40Stage4Part1Exercises = listOf(
         targetHanzi = "上课 要 认真 记 笔记",
         targetPinyin = "Shàngkè yào rènzhēn jì bǐjì",
         targetTranslation = "Saat pelajaran harus tekun mencatat.",
-        sentenceWithBlank = "Saat pelajaran harus tekun mencatat. (arti 笔记 = ________)",
+        sentenceWithBlank = "Arti dari 「笔记」 adalah ________.",
         options = listOf("rombongan belajar", "tingkat kelas", "SMP", "catatan ringkas"),
         correctAnswer = "catatan ringkas",
         audioToSpeak = "上课要认真记笔记。"
@@ -318,7 +318,7 @@ val bab40Stage4Part2Exercises = listOf(
         targetHanzi = "画几何 图形时用 铅笔 写错了 方便 擦掉",
         targetPinyin = "Huàjǐhé túxíngshíyòng qiānbǐ xiěcuòle fāngbiàn cādiào",
         targetTranslation = "Saat menggambar bangun geometri pakai pensil, kalau salah mudah dihapus.",
-        sentenceWithBlank = "Saat menggambar bangun geometri pakai pensil, kalau salah mudah dihapus. (arti 笔记本 = ________)",
+        sentenceWithBlank = "Arti dari 「笔记本」 adalah ________.",
         options = listOf("rombongan belajar", "tingkat kelas", "buku catatan", "SMP"),
         correctAnswer = "buku catatan",
         audioToSpeak = "画几何图形时用铅笔写错了方便擦掉。"

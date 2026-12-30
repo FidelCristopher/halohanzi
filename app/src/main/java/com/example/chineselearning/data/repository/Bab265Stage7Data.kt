@@ -148,7 +148,7 @@ val bab265Stage7Part1Exercises = listOf(
         targetHanzi = "长时间 低头 看 手机 很 容易 伤害 颈椎",
         targetPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
         targetTranslation = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
-        sentenceWithBlank = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher. (arti 颈椎 = ________)",
+        sentenceWithBlank = "Menunduk menatap ponsel terlalu lama mudah mencederai ________.",
         options = listOf("tulang leher (serviks)", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
         correctAnswer = "tulang leher (serviks)",
         audioToSpeak = "长时间低头看手机很容易伤害颈椎。"
@@ -318,7 +318,7 @@ val bab265Stage7Part2Exercises = listOf(
         targetHanzi = "工作 一小时 记得 抬头 放松 一下 颈椎",
         targetPinyin = "Gōngzuò yìxiǎoshí jìde táitóu fàngsōng yíxià jǐngzhuī",
         targetTranslation = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher.",
-        sentenceWithBlank = "Setelah bekerja satu jam, ingat angkat kepala untuk merilekskan leher. (arti 颈椎 = ________)",
+        sentenceWithBlank = "Arti dari 「颈椎」 adalah ________.",
         options = listOf("tulang leher (serviks)", "melestarikan & meneruskan", "mewarisi", "belajar dari pengalaman lain"),
         correctAnswer = "tulang leher (serviks)",
         audioToSpeak = "工作一小时记得抬头放松一下颈椎。"

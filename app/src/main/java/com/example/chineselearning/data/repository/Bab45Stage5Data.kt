@@ -148,7 +148,7 @@ val bab45Stage5Part1Exercises = listOf(
         targetHanzi = "刚才 外面 发生 什么 事了",
         targetPinyin = "Gāngcái wàimiàn fāshēng shénme shìle",
         targetTranslation = "Barusan di luar terjadi hal apa?",
-        sentenceWithBlank = "Barusan di luar terjadi hal apa? (arti 发生 = ________)",
+        sentenceWithBlank = "Barusan di luar ________ hal apa?",
         options = listOf("pasien", "keluar RS (sembuh)", "terjadi", "rawat inap"),
         correctAnswer = "terjadi",
         audioToSpeak = "刚才外面发生什么事了。"
@@ -318,7 +318,7 @@ val bab45Stage5Part2Exercises = listOf(
         targetHanzi = "定期体检 能帮我们 及早发现 身体潜在 的小 问题",
         targetPinyin = "Dìngqītǐjiǎn néngbāngwǒmen jízǎofāxiàn shēntǐqiánzài dexiǎo wèntí",
         targetTranslation = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini.",
-        sentenceWithBlank = "Pemeriksaan rutin membantu kita menemukan masalah kecil kesehatan sejak dini. (arti 发现 = ________)",
+        sentenceWithBlank = "Arti dari 「发现」 adalah ________.",
         options = listOf("keluar RS (sembuh)", "rawat inap", "menyadari", "pasien"),
         correctAnswer = "menyadari",
         audioToSpeak = "定期体检能帮我们及早发现身体潜在的小问题。"

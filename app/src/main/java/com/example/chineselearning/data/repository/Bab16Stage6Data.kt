@@ -148,7 +148,7 @@ val bab16Stage6Part1Exercises = listOf(
         targetHanzi = "这些 水果 很 新鲜",
         targetPinyin = "Zhèxiē shuǐguǒ hěn xīnxiān",
         targetTranslation = "Buah-buahan ini semua sangat segar.",
-        sentenceWithBlank = "Buah-buahan ini semua sangat segar. (arti 这些 = ________)",
+        sentenceWithBlank = "Buah-buahan ________ sangat segar.",
         options = listOf("ini semua", "berobat", "rumah sakit", "sakit"),
         correctAnswer = "ini semua",
         audioToSpeak = "这些水果很新鲜。"
@@ -318,7 +318,7 @@ val bab16Stage6Part2Exercises = listOf(
         targetHanzi = "这些 照片 是我去 旅游 时拍 的",
         targetPinyin = "Zhèxiē zhàopiàn shìwǒqù lǚyóu shípāi de",
         targetTranslation = "Foto-foto ini saya ambil saat pergi berwisata.",
-        sentenceWithBlank = "Foto-foto ini saya ambil saat pergi berwisata. (arti 这些 = ________)",
+        sentenceWithBlank = "Arti dari 「这些」 adalah ________.",
         options = listOf("rumah sakit", "berobat", "sakit", "ini semua"),
         correctAnswer = "ini semua",
         audioToSpeak = "这些照片是我去旅游时拍的。"

@@ -148,7 +148,7 @@ val bab47Stage1Part1Exercises = listOf(
         targetHanzi = "听轻 音乐 能 放松 心情",
         targetPinyin = "Tīngqīng yīnyuè néng fàngsōng xīnqíng",
         targetTranslation = "Mendengarkan musik lembut bisa merilekskan pikiran.",
-        sentenceWithBlank = "Mendengarkan musik lembut bisa merilekskan pikiran. (arti 音乐 = ________)",
+        sentenceWithBlank = "Mendengarkan ________ lembut bisa merilekskan pikiran.",
         options = listOf("menampilkan", "musik", "pesta gala malam", "acara pertunjukan"),
         correctAnswer = "musik",
         audioToSpeak = "听轻音乐能放松心情。"
@@ -318,7 +318,7 @@ val bab47Stage1Part2Exercises = listOf(
         targetHanzi = "为了准备 元旦晚会 同学们排练了 舞蹈和 合唱等 精彩节目",
         targetPinyin = "Wèilezhǔnbèi Yuándànwǎnhuì tóngxuémenpáiliànle wǔdǎohé héchàngděng jīngcǎijiémù",
         targetTranslation = "Untuk pesta malam Tahun Baru, siswa berlatih tari dan paduan suara yang memukau.",
-        sentenceWithBlank = "Untuk pesta malam Tahun Baru, siswa berlatih tari dan paduan suara yang memukau. (arti 晚会 = ________)",
+        sentenceWithBlank = "Arti dari 「晚会」 adalah ________.",
         options = listOf("pesta gala malam", "menampilkan", "musik", "acara pertunjukan"),
         correctAnswer = "pesta gala malam",
         audioToSpeak = "为了准备元旦晚会同学们排练了舞蹈和合唱等精彩节目。"

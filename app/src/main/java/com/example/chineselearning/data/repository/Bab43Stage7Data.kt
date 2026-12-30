@@ -148,7 +148,7 @@ val bab43Stage7Part1Exercises = listOf(
         targetHanzi = "周末 偶尔 玩 一会儿 游戏",
         targetPinyin = "Zhōumò ǒuěr wán yíhuìr yóuxì",
         targetTranslation = "Akhir pekan sesekali main game sebentar.",
-        sentenceWithBlank = "Akhir pekan sesekali main game sebentar. (arti 游戏 = ________)",
+        sentenceWithBlank = "Arti dari 「游戏」 adalah ________.",
         options = listOf("buku elektronik", "permainan", "situs web", "headphone"),
         correctAnswer = "permainan",
         audioToSpeak = "周末偶尔玩一会儿游戏。"
@@ -318,7 +318,7 @@ val bab43Stage7Part2Exercises = listOf(
         targetHanzi = "玩电子 游戏要 控制时间 千万别 影响正常 休息",
         targetPinyin = "Wándiànzǐ yóuxìyào kòngzhìshíjiān qiānwànbié yǐngxiǎngzhèngcháng xiūxi",
         targetTranslation = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat.",
-        sentenceWithBlank = "Bermain game elektronik harus atur waktu jangan sampai mengganggu istirahat. (arti 游戏 = ________)",
+        sentenceWithBlank = "Arti dari 「游戏」 adalah ________.",
         options = listOf("situs web", "headphone", "permainan", "buku elektronik"),
         correctAnswer = "permainan",
         audioToSpeak = "玩电子游戏要控制时间千万别影响正常休息。"

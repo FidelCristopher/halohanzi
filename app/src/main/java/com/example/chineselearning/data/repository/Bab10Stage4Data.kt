@@ -148,7 +148,7 @@ val bab10Stage4Part1Exercises = listOf(
         targetHanzi = "我 坐 飞机 回国",
         targetPinyin = "Wǒ zuò fēijī huíguó",
         targetTranslation = "Saya pulang ke tanah air naik pesawat.",
-        sentenceWithBlank = "Saya pulang ke tanah air naik pesawat. (arti 飞机 = ________)",
+        sentenceWithBlank = "Arti dari 「飞机」 adalah ________.",
         options = listOf("taksi", "pesawat terbang", "kendaraan", "naik"),
         correctAnswer = "pesawat terbang",
         audioToSpeak = "我坐飞机回国。"
@@ -318,7 +318,7 @@ val bab10Stage4Part2Exercises = listOf(
         targetHanzi = "这趟 飞机 上午 九 点 起飞",
         targetPinyin = "Zhètàng fēijī shàngwǔ jiǔ diǎn qǐfēi",
         targetTranslation = "Pesawat ini lepas landas pukul sembilan pagi.",
-        sentenceWithBlank = "Pesawat ini lepas landas pukul sembilan pagi. (arti 飞机 = ________)",
+        sentenceWithBlank = "Arti dari 「飞机」 adalah ________.",
         options = listOf("kendaraan", "pesawat terbang", "taksi", "naik"),
         correctAnswer = "pesawat terbang",
         audioToSpeak = "这趟飞机上午九点起飞。"

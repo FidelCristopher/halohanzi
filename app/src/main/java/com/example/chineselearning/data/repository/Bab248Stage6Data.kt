@@ -148,7 +148,7 @@ val bab248Stage6Part1Exercises = listOf(
         targetHanzi = "水 在 零度 以下 会 结冰 变成 固体",
         targetPinyin = "Shuǐ zài língdù yǐxià huì jiébīng biànchéng gùtǐ",
         targetTranslation = "Air di bawah nol derajat akan membeku menjadi zat padat.",
-        sentenceWithBlank = "Air di bawah nol derajat akan membeku menjadi zat padat. (arti 固体 = ________)",
+        sentenceWithBlank = "Air di bawah nol derajat akan membeku menjadi ________.",
         options = listOf("resmi (pemerintah", "mekanisme", "zat padat", "kebijakan"),
         correctAnswer = "zat padat",
         audioToSpeak = "水在零度以下会结冰变成固体。"
@@ -318,7 +318,7 @@ val bab248Stage6Part2Exercises = listOf(
         targetHanzi = "茶几 上 放着 一 罐 刚 买的 绿茶",
         targetPinyin = "Chájī shàng fàngzhe yí guàn gāng mǎide lǜchá",
         targetTranslation = "Di atas meja teh ada sekaleng teh hijau yang baru dibeli.",
-        sentenceWithBlank = "Di atas meja teh ada sekaleng teh hijau yang baru dibeli. (arti 液体 = ________)",
+        sentenceWithBlank = "Arti dari 「液体」 adalah ________.",
         options = listOf("mekanisme", "kebijakan", "zat cair", "resmi (pemerintah"),
         correctAnswer = "zat cair",
         audioToSpeak = "茶几上放着一罐刚买的绿茶。"

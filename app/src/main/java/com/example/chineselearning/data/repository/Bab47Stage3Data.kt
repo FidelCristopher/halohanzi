@@ -148,7 +148,7 @@ val bab47Stage3Part1Exercises = listOf(
         targetHanzi = "周末 我爱 去 图书馆 看书",
         targetPinyin = "Zhōumò wǒài qù túshūguǎn kànshū",
         targetTranslation = "Akhir pekan saya suka ke perpustakaan membaca buku.",
-        sentenceWithBlank = "Akhir pekan saya suka ke perpustakaan membaca buku. (arti 图书馆 = ________)",
+        sentenceWithBlank = "Akhir pekan saya suka ke ________ membaca buku.",
         options = listOf("pesta gala malam", "musik", "perpustakaan", "acara pertunjukan"),
         correctAnswer = "perpustakaan",
         audioToSpeak = "周末我爱去图书馆看书。"
@@ -318,7 +318,7 @@ val bab47Stage3Part2Exercises = listOf(
         targetHanzi = "市图书馆 周末经常 举办免费 讲座我对 摄影课特别 感兴趣",
         targetPinyin = "Shìtúshūguǎn zhōumòjīngcháng jǔbànmiǎnfèi jiǎngzuòwǒduì shèyǐngkètèbié gǎnxìngqù",
         targetTranslation = "Perpustakaan kota sering adakan seminar gratis, saya sangat tertarik kelas fotografi.",
-        sentenceWithBlank = "Perpustakaan kota sering adakan seminar gratis, saya sangat tertarik kelas fotografi. (arti 兴趣 = ________)",
+        sentenceWithBlank = "Arti dari 「兴趣」 adalah ________.",
         options = listOf("acara pertunjukan", "musik", "pesta gala malam", "minat"),
         correctAnswer = "minat",
         audioToSpeak = "市图书馆周末经常举办免费讲座我对摄影课特别感兴趣。"

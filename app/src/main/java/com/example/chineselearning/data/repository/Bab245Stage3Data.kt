@@ -148,7 +148,7 @@ val bab245Stage3Part1Exercises = listOf(
         targetHanzi = "请 通过 正规 渠道 购买 演唱会 门票",
         targetPinyin = "Qǐng tōngguò zhèngguī qúdào gòumǎi yǎnchànghuì ménpiào",
         targetTranslation = "Mohon beli tiket konser melalui saluran resmi.",
-        sentenceWithBlank = "Mohon beli tiket konser melalui saluran resmi. (arti 渠道 = ________)",
+        sentenceWithBlank = "Mohon beli tiket konser melalui ________ resmi.",
         options = listOf("menyimpan persediaan", "gudang", "saluran", "menyimpan data"),
         correctAnswer = "saluran",
         audioToSpeak = "请通过正规渠道购买演唱会门票。"
@@ -318,7 +318,7 @@ val bab245Stage3Part2Exercises = listOf(
         targetHanzi = "您好 麻烦 帮我 开 一张 电子 发票",
         targetPinyin = "Nínhǎo máfan bāngwǒ kāi yìzhāng diànzǐ fāpiào",
         targetTranslation = "Permisi, tolong bantu buatkan selembar faktur elektronik.",
-        sentenceWithBlank = "Permisi, tolong bantu buatkan selembar faktur elektronik. (arti 发放 = ________)",
+        sentenceWithBlank = "Arti dari 「发放」 adalah ________.",
         options = listOf("gudang", "menyimpan persediaan", "menyimpan data", "membagikan"),
         correctAnswer = "membagikan",
         audioToSpeak = "您好麻烦帮我开一张电子发票。"

@@ -148,7 +148,7 @@ val bab40Stage2Part1Exercises = listOf(
         targetHanzi = "清晨 的 校园 很 安静",
         targetPinyin = "Qīngchén de xiàoyuán hěn ānjìng",
         targetTranslation = "Lingkungan sekolah di pagi hari sangat tenang.",
-        sentenceWithBlank = "Lingkungan sekolah di pagi hari sangat tenang. (arti 校园 = ________)",
+        sentenceWithBlank = "________ di pagi hari sangat tenang.",
         options = listOf("tingkat kelas", "SMP", "rombongan belajar", "lingkungan sekolah"),
         correctAnswer = "lingkungan sekolah",
         audioToSpeak = "清晨的校园很安静。"
@@ -318,7 +318,7 @@ val bab40Stage2Part2Exercises = listOf(
         targetHanzi = "开学 典礼上 校长鼓励 同学们 勇敢追求 梦想",
         targetPinyin = "Kāixué diǎnlǐshàng xiàozhǎnggǔlì tóngxuémen yǒnggǎnzhuīqiú mèngxiǎng",
         targetTranslation = "Pada upacara pembukaan sekolah, kepala sekolah menyemangati siswa mengejar mimpi.",
-        sentenceWithBlank = "Pada upacara pembukaan sekolah, kepala sekolah menyemangati siswa mengejar mimpi. (arti 校长 = ________)",
+        sentenceWithBlank = "Pada upacara pembukaan sekolah, ________ menyemangati siswa mengejar mimpi.",
         options = listOf("rombongan belajar", "kepala sekolah", "tingkat kelas", "SMP"),
         correctAnswer = "kepala sekolah",
         audioToSpeak = "开学典礼上校长鼓励同学们勇敢追求梦想。"

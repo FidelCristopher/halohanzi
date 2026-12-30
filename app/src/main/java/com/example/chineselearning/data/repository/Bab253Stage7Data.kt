@@ -148,7 +148,7 @@ val bab253Stage7Part1Exercises = listOf(
         targetHanzi = "天气 转凉 了 记得 及时 添 衣服",
         targetPinyin = "Tiānqì zhuǎnliáng le jìde jíshí tiān yīfu",
         targetTranslation = "Cuaca mulai dingin, ingat segera menambah pakaian hangat.",
-        sentenceWithBlank = "Cuaca mulai dingin, ingat segera menambah pakaian hangat. (arti 添 = ________)",
+        sentenceWithBlank = "Arti dari 「添」 adalah ________.",
         options = listOf("wilayah perairan laut", "menambahkan", "wilayah", "lokal"),
         correctAnswer = "menambahkan",
         audioToSpeak = "天气转凉了记得及时添衣服。"
@@ -318,7 +318,7 @@ val bab253Stage7Part2Exercises = listOf(
         targetHanzi = "请帮 我给 茶杯 里 再 添 点 热水",
         targetPinyin = "Qǐngbāng wǒgěi chábēi lǐ zài tiān diǎn rèshuǐ",
         targetTranslation = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya.",
-        sentenceWithBlank = "Tolong bantu tambahkan sedikit air panas ke cangkir teh saya. (arti 添 = ________)",
+        sentenceWithBlank = "Arti dari 「添」 adalah ________.",
         options = listOf("menambahkan", "wilayah perairan laut", "lokal", "wilayah"),
         correctAnswer = "menambahkan",
         audioToSpeak = "请帮我给茶杯里再添点热水。"

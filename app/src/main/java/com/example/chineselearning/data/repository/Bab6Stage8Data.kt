@@ -148,7 +148,7 @@ val bab6Stage8Part1Exercises = listOf(
         targetHanzi = "请 坐 这 把 椅子",
         targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
         targetTranslation = "Silakan duduk di kursi ini.",
-        sentenceWithBlank = "Silakan duduk di kursi ini. (arti 椅子 = ________)",
+        sentenceWithBlank = "Silakan duduk di ________ ini.",
         options = listOf("ayah", "ibu", "kursi", "kakak laki-laki"),
         correctAnswer = "kursi",
         audioToSpeak = "请坐这把椅子。"
@@ -318,7 +318,7 @@ val bab6Stage8Part2Exercises = listOf(
         targetHanzi = "桌子 旁边 放着 两把 木 椅子",
         targetPinyin = "Zhuōzi pángbiān fàngzhe liǎngbǎ mù yǐzi",
         targetTranslation = "Di samping meja ada dua kursi kayu.",
-        sentenceWithBlank = "Di samping meja ada dua kursi kayu. (arti 椅子 = ________)",
+        sentenceWithBlank = "Di samping meja ada dua ________ kayu.",
         options = listOf("kursi", "kakak laki-laki", "ayah", "ibu"),
         correctAnswer = "kursi",
         audioToSpeak = "桌子旁边放着两把木椅子。"

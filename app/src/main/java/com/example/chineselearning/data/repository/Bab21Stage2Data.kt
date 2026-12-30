@@ -148,7 +148,7 @@ val bab21Stage2Part1Exercises = listOf(
         targetHanzi = "我们 一起 进去 看看",
         targetPinyin = "Wǒmen yìqǐ jìnqù kànkan",
         targetTranslation = "Yuk kita masuk ke sana melihat-lihat.",
-        sentenceWithBlank = "Yuk kita masuk ke sana melihat-lihat. (arti 进去 = ________)",
+        sentenceWithBlank = "Yuk kita ________ melihat-lihat.",
         options = listOf("masuk ke sana", "masuk ke sini", "masuk", "keluar"),
         correctAnswer = "masuk ke sana",
         audioToSpeak = "我们一起进去看看。"
@@ -318,7 +318,7 @@ val bab21Stage2Part2Exercises = listOf(
         targetHanzi = "里面 正在 开会 现在 不方便 进去",
         targetPinyin = "Lǐmiàn zhèngzài kāihuì xiànzài bùfāngbiàn jìnqù",
         targetTranslation = "Di dalam sedang rapat, sekarang kurang tepat masuk ke sana.",
-        sentenceWithBlank = "Di dalam sedang rapat, sekarang kurang tepat masuk ke sana. (arti 进去 = ________)",
+        sentenceWithBlank = "Di dalam sedang rapat, sekarang kurang tepat ________.",
         options = listOf("masuk ke sana", "masuk ke sini", "keluar", "masuk"),
         correctAnswer = "masuk ke sana",
         audioToSpeak = "里面正在开会现在不方便进去。"

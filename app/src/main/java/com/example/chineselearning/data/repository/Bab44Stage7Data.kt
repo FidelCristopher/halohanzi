@@ -148,7 +148,7 @@ val bab44Stage7Part1Exercises = listOf(
         targetHanzi = "这家 店的 牛 肉面 很香",
         targetPinyin = "Zhèjiā diànde niú ròumiàn hěnxiāng",
         targetTranslation = "Mi daging sapi di kedai ini sangat harum.",
-        sentenceWithBlank = "Mi daging sapi di kedai ini sangat harum. (arti 牛 = ________)",
+        sentenceWithBlank = "Mi daging ________ di kedai ini sangat harum.",
         options = listOf("kartu kredit", "bank", "kartu bank", "sapi"),
         correctAnswer = "sapi",
         audioToSpeak = "这家店的牛肉面很香。"
@@ -318,7 +318,7 @@ val bab44Stage7Part2Exercises = listOf(
         targetHanzi = "菜单上 菜品太丰富 了我真 不知道 该选 哪道好",
         targetPinyin = "Càidānshàng càipǐntàifēngfù lewǒzhēn bùzhīdào gāixuǎn nǎdàohǎo",
         targetTranslation = "Pilihan menu sangat beragam, saya sampai bingung harus memilih hidangan mana.",
-        sentenceWithBlank = "Pilihan menu sangat beragam, saya sampai bingung harus memilih hidangan mana. (arti 牛 = ________)",
+        sentenceWithBlank = "Arti dari 「牛」 adalah ________.",
         options = listOf("sapi", "kartu bank", "bank", "kartu kredit"),
         correctAnswer = "sapi",
         audioToSpeak = "菜单上菜品太丰富了我真不知道该选哪道好。"

@@ -148,7 +148,7 @@ val bab246Stage3Part1Exercises = listOf(
         targetHanzi = "加油站 附近 严禁 吸烟 和 使用 明火",
         targetPinyin = "Jiāyóuzhàn fùjìn yánjìn xīyān hé shǐyòng mínghuǒ",
         targetTranslation = "Di sekitar SPBU dilarang keras merokok dan menyalakan api.",
-        sentenceWithBlank = "Di sekitar SPBU dilarang keras merokok dan menyalakan api. (arti 严 = ________)",
+        sentenceWithBlank = "Arti dari 「严」 adalah ________.",
         options = listOf("ketat", "standar", "peraturan perundang-undangan", "resmi menurut hukum"),
         correctAnswer = "ketat",
         audioToSpeak = "加油站附近严禁吸烟和使用明火。"
@@ -318,7 +318,7 @@ val bab246Stage3Part2Exercises = listOf(
         targetHanzi = "图书馆 内 严禁 大声 喧哗 请 保持 安静",
         targetPinyin = "Túshūguǎn nèi yánjìn dàshēng xuānhuá qǐng bǎochí ānjìng",
         targetTranslation = "Di dalam perpustakaan dilarang keras berisik, harap tenang.",
-        sentenceWithBlank = "Di dalam perpustakaan dilarang keras berisik, harap tenang. (arti 严禁 = ________)",
+        sentenceWithBlank = "Arti dari 「严禁」 adalah ________.",
         options = listOf("melarang keras", "resmi menurut hukum", "standar", "peraturan perundang-undangan"),
         correctAnswer = "melarang keras",
         audioToSpeak = "图书馆内严禁大声喧哗请保持安静。"

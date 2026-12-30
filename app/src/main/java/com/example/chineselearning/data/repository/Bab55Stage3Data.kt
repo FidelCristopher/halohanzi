@@ -148,7 +148,7 @@ val bab55Stage3Part1Exercises = listOf(
         targetHanzi = "下班后 咱们 一块儿 吃 晚饭",
         targetPinyin = "Xiàbānhòu zánmen yíkuàir chī wǎnfàn",
         targetTranslation = "Sepulang kerja kita makan malam bersama-sama yuk.",
-        sentenceWithBlank = "Sepulang kerja kita makan malam bersama-sama yuk. (arti 一块儿 = ________)",
+        sentenceWithBlank = "Sepulang kerja kita makan malam ________ yuk.",
         options = listOf("terus-menerus", "bersama-sama", "utama", "umumnya"),
         correctAnswer = "bersama-sama",
         audioToSpeak = "下班后咱们一块儿吃晚饭。"
@@ -318,7 +318,7 @@ val bab55Stage3Part2Exercises = listOf(
         targetHanzi = "只要方向 对了肯下 功夫努力 总会看到 满意的 成果",
         targetPinyin = "Zhǐyàofāngxiàng duìlekěnxià gōngfunǔlì zǒnghuìkàndào mǎnyìde chéngguǒ",
         targetTranslation = "Asalkan arahnya tepat dan mau berusaha keras, pasti akan terlihat hasil memuaskan.",
-        sentenceWithBlank = "Asalkan arahnya tepat dan mau berusaha keras, pasti akan terlihat hasil memuaskan. (arti 总 = ________)",
+        sentenceWithBlank = "Arti dari 「总」 adalah ________.",
         options = listOf("terus-menerus", "umumnya", "selalu", "utama"),
         correctAnswer = "selalu",
         audioToSpeak = "只要方向对了肯下功夫努力总会看到满意的成果。"

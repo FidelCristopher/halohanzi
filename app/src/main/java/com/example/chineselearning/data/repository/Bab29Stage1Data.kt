@@ -148,7 +148,7 @@ val bab29Stage1Part1Exercises = listOf(
         targetHanzi = "因为 下雨 所以 没 去",
         targetPinyin = "Yīnwèi xiàyǔ suǒyǐ méi qù",
         targetTranslation = "Karena hujan jadi tidak jadi pergi.",
-        sentenceWithBlank = "Karena hujan jadi tidak jadi pergi. (arti 因为 = ________)",
+        sentenceWithBlank = "________ hujan jadi tidak jadi pergi.",
         options = listOf("karena", "mengapa", "maka", "meskipun"),
         correctAnswer = "karena",
         audioToSpeak = "因为下雨所以没去。"
@@ -318,7 +318,7 @@ val bab29Stage1Part2Exercises = listOf(
         targetHanzi = "因为坚持 每天练习 所以 中文 进步 很快",
         targetPinyin = "Yīnwèijiānchí měitiānliànxí suǒyǐ Zhōngwén jìnbù hěnkuài",
         targetTranslation = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
-        sentenceWithBlank = "Karena rutin latihan tiap hari, bahasa Mandarinnya maju pesat. (arti 因为 = ________)",
+        sentenceWithBlank = "________ rutin latihan tiap hari, bahasa Mandarinnya maju pesat.",
         options = listOf("meskipun", "maka", "mengapa", "karena"),
         correctAnswer = "karena",
         audioToSpeak = "因为坚持每天练习所以中文进步很快。"

@@ -148,7 +148,7 @@ val bab52Stage7Part1Exercises = listOf(
         targetHanzi = "行就 这么 愉快 决定 了",
         targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
         targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
-        sentenceWithBlank = "Oke, diputuskan dengan gembira begitu ya. (arti 不行 = ________)",
+        sentenceWithBlank = "Arti dari 「不行」 adalah ________.",
         options = listOf("berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)", "tidak boleh"),
         correctAnswer = "tidak boleh",
         audioToSpeak = "行就这么愉快决定了。"
@@ -318,7 +318,7 @@ val bab52Stage7Part2Exercises = listOf(
         targetHanzi = "光有好 想法还 不行必须 付诸实际 行动才能 见效",
         targetPinyin = "Guāngyǒuhǎo xiǎngfǎhái bùxíngbìxū fùzhūshíjì xíngdòngcáinéng jiànxiào",
         targetTranslation = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya.",
-        sentenceWithBlank = "Hanya punya ide bagus saja tidak cukup, harus dijalankan nyata baru terlihat hasilnya. (arti 不行 = ________)",
+        sentenceWithBlank = "Arti dari 「不行」 adalah ________.",
         options = listOf("berubah menjadi", "partikel disposisi bǎ", "oleh (penanda pasif)", "tidak boleh"),
         correctAnswer = "tidak boleh",
         audioToSpeak = "光有好想法还不行必须付诸实际行动才能见效。"

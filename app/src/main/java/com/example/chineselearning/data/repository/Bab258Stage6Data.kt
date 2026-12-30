@@ -148,7 +148,7 @@ val bab258Stage6Part1Exercises = listOf(
         targetHanzi = "请 稍等 片刻 经理 马上 就 过来 见您",
         targetPinyin = "Qǐng shāoděng piànkè jīnglǐ mǎshàng jiù guòlái jiànnín",
         targetTranslation = "Mohon tunggu sejenak, manajer segera datang menemui Anda.",
-        sentenceWithBlank = "Mohon tunggu sejenak, manajer segera datang menemui Anda. (arti 片刻 = ________)",
+        sentenceWithBlank = "Mohon tunggu ________, manajer segera datang menemui Anda.",
         options = listOf("komik", "sejenak", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "sejenak",
         audioToSpeak = "请稍等片刻经理马上就过来见您。"
@@ -318,7 +318,7 @@ val bab258Stage6Part2Exercises = listOf(
         targetHanzi = "别把 过去的 不愉快 一直 放在 心上 恨 别人",
         targetPinyin = "Biébǎ guòqùde bùyúkuài yìzhí fàngzài xīnshàng hèn biérén",
         targetTranslation = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain.",
-        sentenceWithBlank = "Jangan terus menyimpan kekesalan masa lalu dan membenci orang lain. (arti 皇帝 = ________)",
+        sentenceWithBlank = "Arti dari 「皇帝」 adalah ________.",
         options = listOf("komik", "kaisar", "seni lukis", "kaligrafi dan lukisan"),
         correctAnswer = "kaisar",
         audioToSpeak = "别把过去的不愉快一直放在心上恨别人。"

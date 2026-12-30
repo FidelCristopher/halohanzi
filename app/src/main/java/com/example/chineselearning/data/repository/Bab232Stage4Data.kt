@@ -148,7 +148,7 @@ val bab232Stage4Part1Exercises = listOf(
         targetHanzi = "这部 新 手机 的 电池 容量 很 大",
         targetPinyin = "Zhèbù xīn shǒujī de diànchí róngliàng hěn dà",
         targetTranslation = "Kapasitas baterai ponsel baru ini sangat besar.",
-        sentenceWithBlank = "Kapasitas baterai ponsel baru ini sangat besar. (arti 容量 = ________)",
+        sentenceWithBlank = "________ baterai ponsel baru ini sangat besar.",
         options = listOf("bahan dan tekstur", "kapasitas", "bahan mentah", "bahan baku"),
         correctAnswer = "kapasitas",
         audioToSpeak = "这部新手机的电池容量很大。"
@@ -318,7 +318,7 @@ val bab232Stage4Part2Exercises = listOf(
         targetHanzi = "这把 椅子 是 用 竹子 制成 的",
         targetPinyin = "Zhèbǎ yǐzi shì yòng zhúzi zhìchéng de",
         targetTranslation = "Kursi ini diproduksi menggunakan bahan bambu.",
-        sentenceWithBlank = "Kursi ini diproduksi menggunakan bahan bambu. (arti 系列 = ________)",
+        sentenceWithBlank = "Arti dari 「系列」 adalah ________.",
         options = listOf("bahan dan tekstur", "bahan mentah", "seri", "bahan baku"),
         correctAnswer = "seri",
         audioToSpeak = "这把椅子是用竹子制成的。"

@@ -148,7 +148,7 @@ val bab35Stage4Part1Exercises = listOf(
         targetHanzi = "用 洗衣机 洗衣服 很 省力",
         targetPinyin = "Yòng xǐyījī xǐyīfu hěn shěnglì",
         targetTranslation = "Mencuci baju pakai mesin cuci sangat hemat tenaga.",
-        sentenceWithBlank = "Mencuci baju pakai mesin cuci sangat hemat tenaga. (arti 洗衣机 = ________)",
+        sentenceWithBlank = "Mencuci baju pakai ________ sangat hemat tenaga.",
         options = listOf("mesin cuci", "kamar mandi", "rumah", "ruangan"),
         correctAnswer = "mesin cuci",
         audioToSpeak = "用洗衣机洗衣服很省力。"
@@ -318,7 +318,7 @@ val bab35Stage4Part2Exercises = listOf(
         targetHanzi = "爸爸正在 院子里扫 落叶 我帮 他倒 垃圾",
         targetPinyin = "Bàbazhèngzài yuànzilǐsǎo luòyè wǒbāng tādào lājī",
         targetTranslation = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah.",
-        sentenceWithBlank = "Ayah sedang menyapu daun gugur di halaman, saya bantu buang sampah. (arti 打扫 = ________)",
+        sentenceWithBlank = "Arti dari 「打扫」 adalah ________.",
         options = listOf("rumah", "kamar mandi", "ruangan", "membersihkan"),
         correctAnswer = "membersihkan",
         audioToSpeak = "爸爸正在院子里扫落叶我帮他倒垃圾。"

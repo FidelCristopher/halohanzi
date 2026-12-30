@@ -148,7 +148,7 @@ val bab4Stage2Part1Exercises = listOf(
         targetHanzi = "今天 星期 几 呀",
         targetPinyin = "Jīntiān xīngqī jǐ ya",
         targetTranslation = "Hari ini hari apa ya?",
-        sentenceWithBlank = "Hari ini hari apa ya? (arti 星期 = ________)",
+        sentenceWithBlank = "Arti dari 「星期」 adalah ________.",
         options = listOf("besok", "pekan", "kemarin", "hari ini"),
         correctAnswer = "pekan",
         audioToSpeak = "今天星期几呀。"
@@ -318,7 +318,7 @@ val bab4Stage2Part2Exercises = listOf(
         targetHanzi = "下个 星期 三 我们 有 考试",
         targetPinyin = "Xiàgè xīngqī sān wǒmen yǒu kǎoshì",
         targetTranslation = "Hari Rabu pekan depan kami ada ujian.",
-        sentenceWithBlank = "Hari Rabu pekan depan kami ada ujian. (arti 星期 = ________)",
+        sentenceWithBlank = "Hari Rabu ________ depan kami ada ujian.",
         options = listOf("kemarin", "besok", "hari ini", "pekan"),
         correctAnswer = "pekan",
         audioToSpeak = "下个星期三我们有考试。"

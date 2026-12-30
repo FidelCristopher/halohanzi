@@ -148,7 +148,7 @@ val bab36Stage3Part1Exercises = listOf(
         targetHanzi = "图书馆 里 非常 安静",
         targetPinyin = "Túshūguǎn lǐ fēicháng ānjìng",
         targetTranslation = "Di dalam perpustakaan sangat tenang.",
-        sentenceWithBlank = "Di dalam perpustakaan sangat tenang. (arti 安静 = ________)",
+        sentenceWithBlank = "Di dalam perpustakaan sangat ________.",
         options = listOf("kompleks perumahan", "tangga", "tenang", "di sekitar"),
         correctAnswer = "tenang",
         audioToSpeak = "图书馆里非常安静。"
@@ -318,7 +318,7 @@ val bab36Stage3Part2Exercises = listOf(
         targetHanzi = "我很 喜欢在 安静的 环境里 看书 写字",
         targetPinyin = "Wǒhěn xǐhuanzài ānjìngde huánjìnglǐ kànshū xiězì",
         targetTranslation = "Saya sangat suka membaca dan menulis di lingkungan yang tenang.",
-        sentenceWithBlank = "Saya sangat suka membaca dan menulis di lingkungan yang tenang. (arti 环境 = ________)",
+        sentenceWithBlank = "Saya sangat suka membaca dan menulis di ________ yang tenang.",
         options = listOf("di sekitar", "tangga", "lingkungan", "kompleks perumahan"),
         correctAnswer = "lingkungan",
         audioToSpeak = "我很喜欢在安静的环境里看书写字。"

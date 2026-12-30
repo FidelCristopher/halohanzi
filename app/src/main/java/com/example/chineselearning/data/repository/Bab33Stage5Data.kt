@@ -148,7 +148,7 @@ val bab33Stage5Part1Exercises = listOf(
         targetHanzi = "骑车 下雨穿 雨衣 更 安全",
         targetPinyin = "Qíchē xiàyǔchuān yǔyī gèng ānquán",
         targetTranslation = "Naik sepeda saat hujan memakai jas hujan lebih aman.",
-        sentenceWithBlank = "Naik sepeda saat hujan memakai jas hujan lebih aman. (arti 雨衣 = ________)",
+        sentenceWithBlank = "Naik sepeda saat hujan memakai ________ lebih aman.",
         options = listOf("baju atasan", "mantel panjang", "kemeja", "jas hujan"),
         correctAnswer = "jas hujan",
         audioToSpeak = "骑车下雨穿雨衣更安全。"
@@ -318,7 +318,7 @@ val bab33Stage5Part2Exercises = listOf(
         targetHanzi = "秋天 公园里 满地 黄色的 银杏叶 真美",
         targetPinyin = "Qiūtiān gōngyuánlǐ mǎndì huángsède yínxìngyè zhēnměi",
         targetTranslation = "Musim gugur di taman penuh daun ginkgo kuning, indah sekali.",
-        sentenceWithBlank = "Musim gugur di taman penuh daun ginkgo kuning, indah sekali. (arti 伞 = ________)",
+        sentenceWithBlank = "Arti dari 「伞」 adalah ________.",
         options = listOf("mantel panjang", "payung", "kemeja", "baju atasan"),
         correctAnswer = "payung",
         audioToSpeak = "秋天公园里满地黄色的银杏叶真美。"

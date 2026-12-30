@@ -148,7 +148,7 @@ val bab4Stage6Part1Exercises = listOf(
         targetHanzi = "七 点 半 起床",
         targetPinyin = "Qī diǎn bàn qǐchuáng",
         targetTranslation = "Bangun tidur pukul setengah delapan.",
-        sentenceWithBlank = "Bangun tidur pukul setengah delapan. (arti 半 = ________)",
+        sentenceWithBlank = "Bangun tidur pukul ________ delapan.",
         options = listOf("besok", "kemarin", "hari ini", "setengah"),
         correctAnswer = "setengah",
         audioToSpeak = "七点半起床。"
@@ -318,7 +318,7 @@ val bab4Stage6Part2Exercises = listOf(
         targetHanzi = "我每天 晚上 学习 一 小时 中文",
         targetPinyin = "Wǒměitiān wǎnshang xuéxí yì xiǎoshí Zhōngwén",
         targetTranslation = "Saya setiap malam belajar bahasa Mandarin satu jam.",
-        sentenceWithBlank = "Saya setiap malam belajar bahasa Mandarin satu jam. (arti 半 = ________)",
+        sentenceWithBlank = "Arti dari 「半」 adalah ________.",
         options = listOf("kemarin", "besok", "hari ini", "setengah"),
         correctAnswer = "setengah",
         audioToSpeak = "我每天晚上学习一小时中文。"

@@ -148,7 +148,7 @@ val bab6Stage6Part1Exercises = listOf(
         targetHanzi = "下班 后 我 马上 回家",
         targetPinyin = "Xiàbān hòu wǒ mǎshàng huíjiā",
         targetTranslation = "Sepulang kerja saya langsung pulang ke rumah.",
-        sentenceWithBlank = "Sepulang kerja saya langsung pulang ke rumah. (arti 家 = ________)",
+        sentenceWithBlank = "Sepulang kerja saya langsung pulang ke ________.",
         options = listOf("kakak laki-laki", "ibu", "rumah", "ayah"),
         correctAnswer = "rumah",
         audioToSpeak = "下班后我马上回家。"
@@ -318,7 +318,7 @@ val bab6Stage6Part2Exercises = listOf(
         targetHanzi = "周末我 喜欢 和 家人 一起 吃饭",
         targetPinyin = "Zhōumòwǒ xǐhuan hé jiārén yìqǐ chīfàn",
         targetTranslation = "Akhir pekan saya suka makan bersama keluarga.",
-        sentenceWithBlank = "Akhir pekan saya suka makan bersama keluarga. (arti 家人 = ________)",
+        sentenceWithBlank = "Arti dari 「家人」 adalah ________.",
         options = listOf("ayah", "anggota keluarga", "kakak laki-laki", "ibu"),
         correctAnswer = "anggota keluarga",
         audioToSpeak = "周末我喜欢和家人一起吃饭。"

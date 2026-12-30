@@ -148,7 +148,7 @@ val bab7Stage6Part1Exercises = listOf(
         targetHanzi = "多 吃 新鲜 水果",
         targetPinyin = "Duō chī xīnxiān shuǐguǒ",
         targetTranslation = "Banyak makan buah segar.",
-        sentenceWithBlank = "Banyak makan buah segar. (arti 水果 = ________)",
+        sentenceWithBlank = "Arti dari 「水果」 adalah ________.",
         options = listOf("air", "minum", "buah-buahan", "makan"),
         correctAnswer = "buah-buahan",
         audioToSpeak = "多吃新鲜水果。"
@@ -318,7 +318,7 @@ val bab7Stage6Part2Exercises = listOf(
         targetHanzi = "我去 超市 买了 一些 新鲜 水果",
         targetPinyin = "Wǒqù chāoshì mǎile yìxiē xīnxiān shuǐguǒ",
         targetTranslation = "Saya pergi ke supermarket membeli beberapa buah segar.",
-        sentenceWithBlank = "Saya pergi ke supermarket membeli beberapa buah segar. (arti 水果 = ________)",
+        sentenceWithBlank = "Arti dari 「水果」 adalah ________.",
         options = listOf("makan", "air", "minum", "buah-buahan"),
         correctAnswer = "buah-buahan",
         audioToSpeak = "我去超市买了一些新鲜水果。"

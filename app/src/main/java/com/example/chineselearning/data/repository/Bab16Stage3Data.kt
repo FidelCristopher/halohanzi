@@ -148,7 +148,7 @@ val bab16Stage3Part1Exercises = listOf(
         targetHanzi = "我 能 帮 你 忙",
         targetPinyin = "Wǒ néng bāng nǐ máng",
         targetTranslation = "Saya bisa membantumu.",
-        sentenceWithBlank = "Saya bisa membantumu. (arti 能 = ________)",
+        sentenceWithBlank = "Saya ________ membantumu.",
         options = listOf("sakit", "berobat", "rumah sakit", "bisa"),
         correctAnswer = "bisa",
         audioToSpeak = "我能帮你忙。"
@@ -318,7 +318,7 @@ val bab16Stage3Part2Exercises = listOf(
         targetHanzi = "明天 早上 我能 准时 到 公司",
         targetPinyin = "Míngtiān zǎoshang wǒnéng zhǔnshí dào gōngsī",
         targetTranslation = "Besok pagi saya bisa tiba di kantor tepat waktu.",
-        sentenceWithBlank = "Besok pagi saya bisa tiba di kantor tepat waktu. (arti 能 = ________)",
+        sentenceWithBlank = "Besok pagi saya ________ tiba di kantor tepat waktu.",
         options = listOf("rumah sakit", "berobat", "bisa", "sakit"),
         correctAnswer = "bisa",
         audioToSpeak = "明天早上我能准时到公司。"

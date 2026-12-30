@@ -148,7 +148,7 @@ val bab13Stage1Part1Exercises = listOf(
         targetHanzi = "今天 天气 很 舒服",
         targetPinyin = "Jīntiān tiānqì hěn shūfu",
         targetTranslation = "Cuaca hari ini sangat nyaman.",
-        sentenceWithBlank = "Cuaca hari ini sangat nyaman. (arti 天气 = ________)",
+        sentenceWithBlank = "________ hari ini sangat nyaman.",
         options = listOf("bagaimana", "hari", "cuaca", "panas"),
         correctAnswer = "cuaca",
         audioToSpeak = "今天天气很舒服。"
@@ -318,7 +318,7 @@ val bab13Stage1Part2Exercises = listOf(
         targetHanzi = "秋天 的 天气 不冷 也不 热",
         targetPinyin = "Qiūtiān de tiānqì bùlěng yěbú rè",
         targetTranslation = "Cuaca musim gugur tidak dingin dan tidak panas.",
-        sentenceWithBlank = "Cuaca musim gugur tidak dingin dan tidak panas. (arti 天气 = ________)",
+        sentenceWithBlank = "________ musim gugur tidak dingin dan tidak panas.",
         options = listOf("bagaimana", "panas", "cuaca", "hari"),
         correctAnswer = "cuaca",
         audioToSpeak = "秋天的天气不冷也不热。"

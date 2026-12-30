@@ -148,7 +148,7 @@ val bab254Stage7Part1Exercises = listOf(
         targetHanzi = "停电 时 房间 一片 黑暗 我们 点了 蜡烛",
         targetPinyin = "Tíngdiàn shí fángjiān yípiàn hēi'àn wǒmen diǎnle làzhú",
         targetTranslation = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin.",
-        sentenceWithBlank = "Saat mati lampu kamar gelap gulita, kami menyalakan lilin. (arti 黑暗 = ________)",
+        sentenceWithBlank = "Saat mati lampu kamar ________, kami menyalakan lilin.",
         options = listOf("krisis", "sukses sempurna", "gelap gulita", "salah paham"),
         correctAnswer = "gelap gulita",
         audioToSpeak = "停电时房间一片黑暗我们点了蜡烛。"
@@ -318,7 +318,7 @@ val bab254Stage7Part2Exercises = listOf(
         targetHanzi = "吃 药片 时配 温水 会更 容易 吞 下",
         targetPinyin = "Chī yàopiàn shípèi wēnshuǐ huìgèng róngyì tūn xià",
         targetTranslation = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan.",
-        sentenceWithBlank = "Minum tablet obat dengan air hangat membuatnya lebih mudah ditelan. (arti 黑暗 = ________)",
+        sentenceWithBlank = "Arti dari 「黑暗」 adalah ________.",
         options = listOf("sukses sempurna", "salah paham", "krisis", "gelap gulita"),
         correctAnswer = "gelap gulita",
         audioToSpeak = "吃药片时配温水会更容易吞下。"

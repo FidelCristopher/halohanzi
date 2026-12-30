@@ -148,7 +148,7 @@ val bab261Stage5Part1Exercises = listOf(
         targetHanzi = "因为 下大雨 户外 音乐节 决定 延期 举行",
         targetPinyin = "Yīnwèi xiàdàyǔ hùwài yīnyuèjié juédìng yánqī jǔxíng",
         targetTranslation = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda.",
-        sentenceWithBlank = "Karena hujan deras, festival musik luar ruangan diputuskan ditunda. (arti 延期 = ________)",
+        sentenceWithBlank = "Karena hujan deras, festival musik luar ruangan diputuskan ________.",
         options = listOf("membayangkan", "ditunda", "alur pemikiran", "konsep"),
         correctAnswer = "ditunda",
         audioToSpeak = "因为下大雨户外音乐节决定延期举行。"
@@ -318,7 +318,7 @@ val bab261Stage5Part2Exercises = listOf(
         targetHanzi = "这家 酒店 的 服务 非常 周到 让人 宾至如归",
         targetPinyin = "Zhèjiā jiǔdiàn de fúwù fēicháng zhōudào ràngrén bīnzhìrúguī",
         targetTranslation = "Layanan hotel ini sangat penuh perhatian membuat tamu merasa nyaman.",
-        sentenceWithBlank = "Layanan hotel ini sangat penuh perhatian membuat tamu merasa nyaman. (arti 值班 = ________)",
+        sentenceWithBlank = "Arti dari 「值班」 adalah ________.",
         options = listOf("bertugas piket", "alur pemikiran", "konsep", "membayangkan"),
         correctAnswer = "bertugas piket",
         audioToSpeak = "这家酒店的服务非常周到让人宾至如归。"

@@ -148,7 +148,7 @@ val bab38Stage1Part1Exercises = listOf(
         targetHanzi = "坐 高铁 既快 又 稳",
         targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
         targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
-        sentenceWithBlank = "Naik kereta cepat selain cepat juga stabil. (arti 汽车 = ________)",
+        sentenceWithBlank = "Arti dari 「汽车」 adalah ________.",
         options = listOf("mobil", "kapal", "kereta cepat", "sepeda"),
         correctAnswer = "mobil",
         audioToSpeak = "坐高铁既快又稳。"
@@ -318,7 +318,7 @@ val bab38Stage1Part2Exercises = listOf(
         targetHanzi = "现在 越来越 多家庭 选择购买 环保电动 汽车",
         targetPinyin = "Xiànzài yuèláiyuè duōjiātíng xuǎnzégòumǎi huánbǎodiàndòng qìchē",
         targetTranslation = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan.",
-        sentenceWithBlank = "Sekarang makin banyak keluarga memilih membeli mobil listrik ramah lingkungan. (arti 自行车 = ________)",
+        sentenceWithBlank = "Arti dari 「自行车」 adalah ________.",
         options = listOf("kapal", "kereta cepat", "mobil", "sepeda"),
         correctAnswer = "sepeda",
         audioToSpeak = "现在越来越多家庭选择购买环保电动汽车。"

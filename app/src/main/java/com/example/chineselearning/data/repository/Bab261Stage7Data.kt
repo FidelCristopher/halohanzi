@@ -148,7 +148,7 @@ val bab261Stage7Part1Exercises = listOf(
         targetHanzi = "在 电脑 前 坐久了 站起来 活动 一下 肩膀",
         targetPinyin = "Zài diànnǎo qián zuòjiǔle zhànqǐlái huódòng yíxià jiānbǎng",
         targetTranslation = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar.",
-        sentenceWithBlank = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar. (arti 肩膀 = ________)",
+        sentenceWithBlank = "Duduk lama di depan komputer, berdirilah gerakkan ________ sebentar.",
         options = listOf("membayangkan", "alur pemikiran", "bahu", "konsep"),
         correctAnswer = "bahu",
         audioToSpeak = "在电脑前坐久了站起来活动一下肩膀。"
@@ -318,7 +318,7 @@ val bab261Stage7Part2Exercises = listOf(
         targetHanzi = "妈妈 熬的 红豆 粥 香甜 软糯 特别 好喝",
         targetPinyin = "Māma áode hóngdòu zhōu xiāngtián ruǎnnuò tèbié hǎohē",
         targetTranslation = "Bubur kacang merah buatan Ibu harum, lembut, dan sangat lezat.",
-        sentenceWithBlank = "Bubur kacang merah buatan Ibu harum, lembut, dan sangat lezat. (arti 肩膀 = ________)",
+        sentenceWithBlank = "Arti dari 「肩膀」 adalah ________.",
         options = listOf("bahu", "alur pemikiran", "konsep", "membayangkan"),
         correctAnswer = "bahu",
         audioToSpeak = "妈妈熬的红豆粥香甜软糯特别好喝。"

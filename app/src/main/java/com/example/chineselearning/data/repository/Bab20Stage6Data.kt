@@ -148,7 +148,7 @@ val bab20Stage6Part1Exercises = listOf(
         targetHanzi = "书架 上面 放着 词典",
         targetPinyin = "Shūjià shàngmiàn fàngzhe cídiǎn",
         targetTranslation = "Di atas rak buku ada kamus.",
-        sentenceWithBlank = "Di atas rak buku ada kamus. (arti 上面 = ________)",
+        sentenceWithBlank = "________ rak buku ada kamus.",
         options = listOf("kanan", "kiri", "di atas", "sebelah kiri"),
         correctAnswer = "di atas",
         audioToSpeak = "书架上面放着词典。"
@@ -318,7 +318,7 @@ val bab20Stage6Part2Exercises = listOf(
         targetHanzi = "快递单 上面 写着 收件人 的 地址",
         targetPinyin = "Kuàidìdān shàngmiàn xiězhe shōujiànrén de dìzhǐ",
         targetTranslation = "Di atas resi paket tertulis alamat penerima.",
-        sentenceWithBlank = "Di atas resi paket tertulis alamat penerima. (arti 上面 = ________)",
+        sentenceWithBlank = "________ resi paket tertulis alamat penerima.",
         options = listOf("kanan", "di atas", "sebelah kiri", "kiri"),
         correctAnswer = "di atas",
         audioToSpeak = "快递单上面写着收件人的地址。"

@@ -148,7 +148,7 @@ val bab254Stage1Part1Exercises = listOf(
         targetHanzi = "团队 冷静 应对 顺利 化解 了 这次 危机",
         targetPinyin = "Tuánduì lěngjìng yìngduì shùnlì huàjiě le zhècì wēijī",
         targetTranslation = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini.",
-        sentenceWithBlank = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini. (arti 危机 = ________)",
+        sentenceWithBlank = "Tim merespons dengan tenang dan berhasil mengatasi ________ ini.",
         options = listOf("penetapan harga", "krisis", "salah paham", "sukses sempurna"),
         correctAnswer = "krisis",
         audioToSpeak = "团队冷静应对顺利化解了这次危机。"
@@ -318,7 +318,7 @@ val bab254Stage1Part2Exercises = listOf(
         targetHanzi = "经过 充分 准备 这次 活动 取得 圆满 成功",
         targetPinyin = "Jīngguò chōngfèn zhǔnbèi zhècì huódòng qǔdé yuánmǎn chénggōng",
         targetTranslation = "Berkat persiapan matang, acara kali ini meraih sukses sempurna.",
-        sentenceWithBlank = "Berkat persiapan matang, acara kali ini meraih sukses sempurna. (arti 误解 = ________)",
+        sentenceWithBlank = "Arti dari 「误解」 adalah ________.",
         options = listOf("krisis", "salah paham", "sukses sempurna", "penetapan harga"),
         correctAnswer = "salah paham",
         audioToSpeak = "经过充分准备这次活动取得圆满成功。"

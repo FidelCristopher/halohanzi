@@ -148,7 +148,7 @@ val bab53Stage7Part1Exercises = listOf(
         targetHanzi = "这道 题 其实 并不 难",
         targetPinyin = "Zhèdào tí qíshí bìngbù nán",
         targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
-        sentenceWithBlank = "Soal ini sebenarnya tidak sulit sama sekali. (arti 其实 = ________)",
+        sentenceWithBlank = "Soal ini ________ tidak sulit sama sekali.",
         options = listOf("bahkan", "sebenarnya", "makin bertambah", "tidak hanya"),
         correctAnswer = "sebenarnya",
         audioToSpeak = "这道题其实并不难。"
@@ -318,7 +318,7 @@ val bab53Stage7Part2Exercises = listOf(
         targetHanzi = "他表面上看 起来很 严肃其实 私下里 特别幽默 友善",
         targetPinyin = "Tābiǎomiànshàngkàn qǐláihěn yánsùqíshí sīxiàlǐ tèbiéyōumò yǒushàn",
         targetTranslation = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah.",
-        sentenceWithBlank = "Dari luar ia tampak sangat serius, sebenarnya di keseharian sangat humoris dan ramah. (arti 其实 = ________)",
+        sentenceWithBlank = "Dari luar ia tampak sangat serius, ________ di keseharian sangat humoris dan ramah.",
         options = listOf("makin bertambah", "bahkan", "tidak hanya", "sebenarnya"),
         correctAnswer = "sebenarnya",
         audioToSpeak = "他表面上看起来很严肃其实私下里特别幽默友善。"

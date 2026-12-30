@@ -148,7 +148,7 @@ val bab17Stage6Part1Exercises = listOf(
         targetHanzi = "请问 您 贵 姓",
         targetPinyin = "Qǐngwèn nín guì xìng",
         targetTranslation = "Permisi, marga Anda apa?",
-        sentenceWithBlank = "Permisi, marga Anda apa? (arti 姓 = ________)",
+        sentenceWithBlank = "Arti dari 「姓」 adalah ________.",
         options = listOf("nenek", "suami", "bermarga", "kakek"),
         correctAnswer = "bermarga",
         audioToSpeak = "请问您贵姓。"
@@ -318,7 +318,7 @@ val bab17Stage6Part2Exercises = listOf(
         targetHanzi = "我姓 林 朋友 们都 叫我 小林",
         targetPinyin = "Wǒxìng Lín péngyou mendōu jiàowǒ Xiǎolín",
         targetTranslation = "Marga saya Lin, teman-teman memanggil saya Xiaolin.",
-        sentenceWithBlank = "Marga saya Lin, teman-teman memanggil saya Xiaolin. (arti 姓 = ________)",
+        sentenceWithBlank = "Arti dari 「姓」 adalah ________.",
         options = listOf("suami", "nenek", "bermarga", "kakek"),
         correctAnswer = "bermarga",
         audioToSpeak = "我姓林朋友们都叫我小林。"

@@ -148,7 +148,7 @@ val bab42Stage4Part1Exercises = listOf(
         targetHanzi = "任务 已经 提前 完成 了",
         targetPinyin = "Rènwu yǐjīng tíqián wánchéng le",
         targetTranslation = "Tugas sudah diselesaikan lebih awal.",
-        sentenceWithBlank = "Tugas sudah diselesaikan lebih awal. (arti 完成 = ________)",
+        sentenceWithBlank = "Arti dari 「完成」 adalah ________.",
         options = listOf("rekan kerja", "menyelesaikan", "ruang kantor", "manajer"),
         correctAnswer = "menyelesaikan",
         audioToSpeak = "任务已经提前完成了。"
@@ -318,7 +318,7 @@ val bab42Stage4Part2Exercises = listOf(
         targetHanzi = "客户 对这次 设计的 细节要求 非常 严格",
         targetPinyin = "Kèhù duìzhècì shèjìde xìjiéyāoqiú fēicháng yángé",
         targetTranslation = "Klien memiliki tuntutan yang sangat ketat terhadap detail desain kali ini.",
-        sentenceWithBlank = "Klien memiliki tuntutan yang sangat ketat terhadap detail desain kali ini. (arti 要求 = ________)",
+        sentenceWithBlank = "Arti dari 「要求」 adalah ________.",
         options = listOf("ruang kantor", "syarat", "rekan kerja", "manajer"),
         correctAnswer = "syarat",
         audioToSpeak = "客户对这次设计的细节要求非常严格。"

@@ -148,7 +148,7 @@ val bab249Stage4Part1Exercises = listOf(
         targetHanzi = "我把 老师 写的 重点 句子 抄在 笔记本 上",
         targetPinyin = "Wǒbǎ lǎoshī xiěde zhòngdiǎn jùzi chāozài bǐjìběn shàng",
         targetTranslation = "Saya menyalin kalimat penting dari guru ke buku catatan.",
-        sentenceWithBlank = "Saya menyalin kalimat penting dari guru ke buku catatan. (arti 抄 = ________)",
+        sentenceWithBlank = "Arti dari 「抄」 adalah ________.",
         options = listOf("menyalin catatan", "interaksi sosial", "diplomasi", "dalam dan luar negeri"),
         correctAnswer = "menyalin catatan",
         audioToSpeak = "我把老师写的重点句子抄在笔记本上。"
@@ -318,7 +318,7 @@ val bab249Stage4Part2Exercises = listOf(
         targetHanzi = "他 勇敢地 迈 出了 创业 的 第一步",
         targetPinyin = "Tā yǒnggǎnde mài chūle chuàngyè de dìyībù",
         targetTranslation = "Dia dengan berani melangkahkan langkah pertama berwirausaha.",
-        sentenceWithBlank = "Dia dengan berani melangkahkan langkah pertama berwirausaha. (arti 乘 = ________)",
+        sentenceWithBlank = "Arti dari 「乘」 adalah ________.",
         options = listOf("diplomasi", "dalam dan luar negeri", "naik kendaraan", "interaksi sosial"),
         correctAnswer = "naik kendaraan",
         audioToSpeak = "他勇敢地迈出了创业的第一步。"

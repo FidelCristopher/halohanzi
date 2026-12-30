@@ -148,7 +148,7 @@ val bab268Stage2Part1Exercises = listOf(
         targetHanzi = "充分 准备 之后 他 上台 时 信心 十足",
         targetPinyin = "Chōngfèn zhǔnbèi zhīhòu tā shàngtái shí xìnxīn shízú",
         targetTranslation = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh.",
-        sentenceWithBlank = "Setelah persiapan matang, dia naik panggung dengan percaya diri penuh. (arti 十足 = ________)",
+        sentenceWithBlank = "Setelah persiapan matang, dia naik panggung dengan percaya diri ________.",
         options = listOf("penuh", "sangat amat", "hebat", "ekstrem"),
         correctAnswer = "penuh",
         audioToSpeak = "充分准备之后他上台时信心十足。"
@@ -318,7 +318,7 @@ val bab268Stage2Part2Exercises = listOf(
         targetHanzi = "这些 证据 已经 足以 说明 事情 的 经过",
         targetPinyin = "Zhèxiē zhèngjù yǐjīng zúyǐ shuōmíng shìqing de jīngguò",
         targetTranslation = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa.",
-        sentenceWithBlank = "Bukti-bukti ini sudah cukup untuk menjelaskan jalannya peristiwa. (arti 足 = ________)",
+        sentenceWithBlank = "Bukti-bukti ini sudah ________ untuk menjelaskan jalannya peristiwa.",
         options = listOf("ekstrem", "hebat", "cukup", "sangat amat"),
         correctAnswer = "cukup",
         audioToSpeak = "这些证据已经足以说明事情的经过。"

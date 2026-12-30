@@ -148,7 +148,7 @@ val bab34Stage5Part1Exercises = listOf(
         targetHanzi = "空 瓶子 请 放 回收箱",
         targetPinyin = "Kōng píngzi qǐng fàng huíshōuxiāng",
         targetTranslation = "Botol kosong harap masukkan ke kotak daur ulang.",
-        sentenceWithBlank = "Botol kosong harap masukkan ke kotak daur ulang. (arti 瓶子 = ________)",
+        sentenceWithBlank = "________ kosong harap masukkan ke kotak daur ulang.",
         options = listOf("kenyang", "kue tart", "botol", "haus"),
         correctAnswer = "botol",
         audioToSpeak = "空瓶子请放回收箱。"
@@ -318,7 +318,7 @@ val bab34Stage5Part2Exercises = listOf(
         targetHanzi = "聚餐时 爸爸 喜欢 喝一 小杯冰 啤酒",
         targetPinyin = "Jùcānshí bàba xǐhuan hēyì xiǎobēibīng píjiǔ",
         targetTranslation = "Saat makan bersama ayah suka minum segelas kecil bir dingin.",
-        sentenceWithBlank = "Saat makan bersama ayah suka minum segelas kecil bir dingin. (arti 饮料 = ________)",
+        sentenceWithBlank = "Arti dari 「饮料」 adalah ________.",
         options = listOf("kue tart", "haus", "kenyang", "minuman ringan"),
         correctAnswer = "minuman ringan",
         audioToSpeak = "聚餐时爸爸喜欢喝一小杯冰啤酒。"

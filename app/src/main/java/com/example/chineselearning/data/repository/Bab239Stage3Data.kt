@@ -148,7 +148,7 @@ val bab239Stage3Part1Exercises = listOf(
         targetHanzi = "这家 老字号 面馆 在 当地 很 出名",
         targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
         targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
-        sentenceWithBlank = "Kedai mi legendaris ini sangat terkenal di daerah setempat. (arti 出名 = ________)",
+        sentenceWithBlank = "Kedai mi legendaris ini sangat ________ di daerah setempat.",
         options = listOf("perdagangan", "pengeluaran", "terkenal", "merek dagang"),
         correctAnswer = "terkenal",
         audioToSpeak = "这家老字号面馆在当地很出名。"
@@ -318,7 +318,7 @@ val bab239Stage3Part2Exercises = listOf(
         targetHanzi = "近几年 旅游 业 发展 得 非常 迅速",
         targetPinyin = "Jìnjǐnián lǚyóu yè fāzhǎn de fēicháng xùnsù",
         targetTranslation = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat.",
-        sentenceWithBlank = "Beberapa tahun terakhir industri pariwisata berkembang sangat pesat. (arti 杰出 = ________)",
+        sentenceWithBlank = "Arti dari 「杰出」 adalah ________.",
         options = listOf("luar biasa", "merek dagang", "perdagangan", "pengeluaran"),
         correctAnswer = "luar biasa",
         audioToSpeak = "近几年旅游业发展得非常迅速。"

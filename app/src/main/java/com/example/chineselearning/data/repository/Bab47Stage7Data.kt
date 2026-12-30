@@ -148,7 +148,7 @@ val bab47Stage7Part1Exercises = listOf(
         targetHanzi = "好久 不见 你 最近 怎么样",
         targetPinyin = "Hǎojiǔ bújiàn nǐ zuìjìn zěnmeyàng",
         targetTranslation = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan?",
-        sentenceWithBlank = "Sudah lama tidak berjumpa, bagaimana kabarmu belakangan? (arti 好久 = ________)",
+        sentenceWithBlank = "________ tidak berjumpa, bagaimana kabarmu belakangan?",
         options = listOf("acara pertunjukan", "musik", "sudah lama", "pesta gala malam"),
         correctAnswer = "sudah lama",
         audioToSpeak = "好久不见你最近怎么样。"
@@ -318,7 +318,7 @@ val bab47Stage7Part2Exercises = listOf(
         targetHanzi = "咱们好久没 一起看 演出了这 周末去 剧场 怎么样",
         targetPinyin = "Zánmenhǎojiǔméi yìqǐkàn yǎnchūlezhè zhōumòqù jùchǎng zěnmeyàng",
         targetTranslation = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
-        sentenceWithBlank = "Kita sudah lama tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk? (arti 好久 = ________)",
+        sentenceWithBlank = "Kita ________ tidak nonton pertunjukan bareng, akhir pekan ini ke teater yuk?",
         options = listOf("musik", "sudah lama", "pesta gala malam", "acara pertunjukan"),
         correctAnswer = "sudah lama",
         audioToSpeak = "咱们好久没一起看演出了这周末去剧场怎么样。"

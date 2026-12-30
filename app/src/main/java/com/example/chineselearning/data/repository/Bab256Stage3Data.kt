@@ -148,7 +148,7 @@ val bab256Stage3Part1Exercises = listOf(
         targetHanzi = "晚上 爸爸 经常 耐心地 辅导 弟弟 做 作业",
         targetPinyin = "Wǎnshang bàba jīngcháng nàixīnde fǔdǎo dìdi zuò zuòyè",
         targetTranslation = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR.",
-        sentenceWithBlank = "Malam hari Ayah sering sabar membimbing adik mengerjakan PR. (arti 辅导 = ________)",
+        sentenceWithBlank = "Malam hari Ayah sering sabar ________ adik mengerjakan PR.",
         options = listOf("gelar akademik", "membimbing", "dosen pembimbing", "melanjutkan studi"),
         correctAnswer = "membimbing",
         audioToSpeak = "晚上爸爸经常耐心地辅导弟弟做作业。"
@@ -318,7 +318,7 @@ val bab256Stage3Part2Exercises = listOf(
         targetHanzi = "美术馆 正在 展出 国画 大师 的 经典 作品",
         targetPinyin = "Měishùguǎn zhèngzài zhǎnchū guóhuà dàshī de jīngdiǎn zuòpǐn",
         targetTranslation = "Galeri seni sedang memamerkan karya klasik maestro lukisan Tiongkok.",
-        sentenceWithBlank = "Galeri seni sedang memamerkan karya klasik maestro lukisan Tiongkok. (arti 研讨 = ________)",
+        sentenceWithBlank = "Arti dari 「研讨」 adalah ________.",
         options = listOf("melanjutkan studi", "berdiskusi ilmiah", "dosen pembimbing", "gelar akademik"),
         correctAnswer = "berdiskusi ilmiah",
         audioToSpeak = "美术馆正在展出国画大师的经典作品。"

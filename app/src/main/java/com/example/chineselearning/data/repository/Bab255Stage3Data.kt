@@ -148,7 +148,7 @@ val bab255Stage3Part1Exercises = listOf(
         targetHanzi = "小区 电梯 里 贴了 一张 停水 维修 公告",
         targetPinyin = "Xiǎoqū diàntī lǐ tiēle yìzhāng tíngshuǐ wéixiū gōnggào",
         targetTranslation = "Di lift apartemen ditempel pengumuman perbaikan air mati.",
-        sentenceWithBlank = "Di lift apartemen ditempel pengumuman perbaikan air mati. (arti 公告 = ________)",
+        sentenceWithBlank = "Arti dari 「公告」 adalah ________.",
         options = listOf("multimedia", "pengumuman resmi", "media baru", "penyiar"),
         correctAnswer = "pengumuman resmi",
         audioToSpeak = "小区电梯里贴了一张停水维修公告。"
@@ -318,7 +318,7 @@ val bab255Stage3Part2Exercises = listOf(
         targetHanzi = "我常 在 摄影 论坛 里 学习 修图 技巧",
         targetPinyin = "Wǒcháng zài shèyǐng lùntán lǐ xuéxí xiūtú jìqiǎo",
         targetTranslation = "Saya sering belajar teknik edit foto di forum fotografi.",
-        sentenceWithBlank = "Saya sering belajar teknik edit foto di forum fotografi. (arti 公众 = ________)",
+        sentenceWithBlank = "Arti dari 「公众」 adalah ________.",
         options = listOf("masyarakat umum", "multimedia", "penyiar", "media baru"),
         correctAnswer = "masyarakat umum",
         audioToSpeak = "我常在摄影论坛里学习修图技巧。"

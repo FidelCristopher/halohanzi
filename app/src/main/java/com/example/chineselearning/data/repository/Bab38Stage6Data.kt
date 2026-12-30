@@ -148,7 +148,7 @@ val bab38Stage6Part1Exercises = listOf(
         targetHanzi = "火车 已经 开始 检票 了",
         targetPinyin = "Huǒchē yǐjīng kāishǐ jiǎnpiào le",
         targetTranslation = "Kereta sudah mulai pemeriksaan tiket.",
-        sentenceWithBlank = "Kereta sudah mulai pemeriksaan tiket. (arti 红绿灯 = ________)",
+        sentenceWithBlank = "Arti dari 「红绿灯」 adalah ________.",
         options = listOf("mobil", "lampu lalu lintas", "sepeda", "kereta cepat"),
         correctAnswer = "lampu lalu lintas",
         audioToSpeak = "火车已经开始检票了。"
@@ -318,7 +318,7 @@ val bab38Stage6Part2Exercises = listOf(
         targetHanzi = "开车经过 红绿灯 路口时 一定要 减速 慢行",
         targetPinyin = "Kāichējīngguò hónglǜdēng lùkǒushí yídìngyào jiǎnsù mànxíng",
         targetTranslation = "Saat menyetir melewati persimpangan lampu lalu lintas wajib kurangi kecepatan.",
-        sentenceWithBlank = "Saat menyetir melewati persimpangan lampu lalu lintas wajib kurangi kecepatan. (arti 检票 = ________)",
+        sentenceWithBlank = "Arti dari 「检票」 adalah ________.",
         options = listOf("periksa tiket", "sepeda", "kereta cepat", "mobil"),
         correctAnswer = "periksa tiket",
         audioToSpeak = "开车经过红绿灯路口时一定要减速慢行。"

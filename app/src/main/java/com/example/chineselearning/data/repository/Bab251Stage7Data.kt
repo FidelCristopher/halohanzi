@@ -148,7 +148,7 @@ val bab251Stage7Part1Exercises = listOf(
         targetHanzi = "小女孩 穿着 粉色 裙子 像 童话 公主",
         targetPinyin = "Xiǎonǚhái chuānzhe fěnsè qúnzi xiàng tónghuà gōngzhǔ",
         targetTranslation = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng.",
-        sentenceWithBlank = "Gadis kecil itu memakai gaun merah muda seperti putri dongeng. (arti 公主 = ________)",
+        sentenceWithBlank = "Arti dari 「公主」 adalah ________.",
         options = listOf("putri raja", "demokrasi", "setara", "warga negara"),
         correctAnswer = "putri raja",
         audioToSpeak = "小女孩穿着粉色裙子像童话公主。"
@@ -318,7 +318,7 @@ val bab251Stage7Part2Exercises = listOf(
         targetHanzi = "别 从 背后 突然 拍我 真是 吓 一跳",
         targetPinyin = "Bié cóng bèihòu tūrán pāiwǒ zhēnshì xià yítiào",
         targetTranslation = "Jangan tiba-tiba menepukku dari belakang, sungguh mengagetkan.",
-        sentenceWithBlank = "Jangan tiba-tiba menepukku dari belakang, sungguh mengagetkan. (arti 公主 = ________)",
+        sentenceWithBlank = "Arti dari 「公主」 adalah ________.",
         options = listOf("putri raja", "setara", "demokrasi", "warga negara"),
         correctAnswer = "putri raja",
         audioToSpeak = "别从背后突然拍我真是吓一跳。"

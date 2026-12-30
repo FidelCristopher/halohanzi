@@ -148,7 +148,7 @@ val bab46Stage2Part1Exercises = listOf(
         targetHanzi = "周末 一起 去打 羽毛球 吧",
         targetPinyin = "Zhōumò yìqǐ qùdǎ yǔmáoqiú ba",
         targetTranslation = "Akhir pekan yuk main bulu tangkis bareng.",
-        sentenceWithBlank = "Akhir pekan yuk main bulu tangkis bareng. (arti 球场 = ________)",
+        sentenceWithBlank = "Arti dari 「球场」 adalah ________.",
         options = listOf("pekan olahraga", "lapangan bola", "atlet", "pertandingan"),
         correctAnswer = "lapangan bola",
         audioToSpeak = "周末一起去打羽毛球吧。"
@@ -318,7 +318,7 @@ val bab46Stage2Part2Exercises = listOf(
         targetHanzi = "她每周 三晚上 都去室外 球场和朋友 练习打 网球",
         targetPinyin = "Tāměizhōu sānwǎnshang dōuqùshìwài qiúchǎnghépéngyou liànxídǎ wǎngqiú",
         targetTranslation = "Setiap Rabu malam ia ke lapangan luar berlatih tenis bersama teman.",
-        sentenceWithBlank = "Setiap Rabu malam ia ke lapangan luar berlatih tenis bersama teman. (arti 网球 = ________)",
+        sentenceWithBlank = "Arti dari 「网球」 adalah ________.",
         options = listOf("pekan olahraga", "atlet", "pertandingan", "tenis lapangan"),
         correctAnswer = "tenis lapangan",
         audioToSpeak = "她每周三晚上都去室外球场和朋友练习打网球。"

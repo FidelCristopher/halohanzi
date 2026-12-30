@@ -148,7 +148,7 @@ val bab22Stage4Part1Exercises = listOf(
         targetHanzi = "我 喜欢 走路 去 上班",
         targetPinyin = "Wǒ xǐhuan zǒulù qù shàngbān",
         targetTranslation = "Saya suka jalan kaki pergi kerja.",
-        sentenceWithBlank = "Saya suka jalan kaki pergi kerja. (arti 走路 = ________)",
+        sentenceWithBlank = "Arti dari 「走路」 adalah ________.",
         options = listOf("berjalan kaki", "kereta bawah tanah", "bus kota", "halte"),
         correctAnswer = "berjalan kaki",
         audioToSpeak = "我喜欢走路去上班。"
@@ -318,7 +318,7 @@ val bab22Stage4Part2Exercises = listOf(
         targetHanzi = "离这里 不远 咱们 走路 过去 就行",
         targetPinyin = "Lízhèlǐ bùyuǎn zánmen zǒulù guòqù jiùxíng",
         targetTranslation = "Tidak jauh dari sini, kita jalan kaki saja ke sana.",
-        sentenceWithBlank = "Tidak jauh dari sini, kita jalan kaki saja ke sana. (arti 走路 = ________)",
+        sentenceWithBlank = "Arti dari 「走路」 adalah ________.",
         options = listOf("kereta bawah tanah", "bus kota", "berjalan kaki", "halte"),
         correctAnswer = "berjalan kaki",
         audioToSpeak = "离这里不远咱们走路过去就行。"

@@ -148,7 +148,7 @@ val bab19Stage3Part1Exercises = listOf(
         targetHanzi = "冬天 适合 喝 红茶",
         targetPinyin = "Dōngtiān shìhé hē hóngchá",
         targetTranslation = "Musim dingin cocok minum teh hitam.",
-        sentenceWithBlank = "Musim dingin cocok minum teh hitam. (arti 红茶 = ________)",
+        sentenceWithBlank = "Musim dingin cocok minum ________.",
         options = listOf("rumah makan", "daging", "memesan (makanan)", "teh hitam"),
         correctAnswer = "teh hitam",
         audioToSpeak = "冬天适合喝红茶。"
@@ -318,7 +318,7 @@ val bab19Stage3Part2Exercises = listOf(
         targetHanzi = "下午茶 时间我 喜欢 泡一 杯 红茶",
         targetPinyin = "Xiàwǔchá shíjiānwǒ xǐhuan pàoyì bēi hóngchá",
         targetTranslation = "Saat teh sore saya suka menyeduh secangkir teh hitam.",
-        sentenceWithBlank = "Saat teh sore saya suka menyeduh secangkir teh hitam. (arti 红茶 = ________)",
+        sentenceWithBlank = "Saat teh sore saya suka menyeduh secangkir ________.",
         options = listOf("rumah makan", "daging", "teh hitam", "memesan (makanan)"),
         correctAnswer = "teh hitam",
         audioToSpeak = "下午茶时间我喜欢泡一杯红茶。"

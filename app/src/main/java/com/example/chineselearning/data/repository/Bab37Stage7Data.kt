@@ -148,7 +148,7 @@ val bab37Stage7Part1Exercises = listOf(
         targetHanzi = "路边 停着 几 辆 车",
         targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
         targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
-        sentenceWithBlank = "Di tepi jalan terparkir beberapa mobil. (arti 路边 = ________)",
+        sentenceWithBlank = "Di ________ terparkir beberapa mobil.",
         options = listOf("barat", "arah timur", "timur", "tepi jalan"),
         correctAnswer = "tepi jalan",
         audioToSpeak = "路边停着几辆车。"
@@ -318,7 +318,7 @@ val bab37Stage7Part2Exercises = listOf(
         targetHanzi = "秋天路边 落满了 金黄色的 银杏叶 非常 好看",
         targetPinyin = "Qiūtiānlùbiān luòmǎnle jīnhuángsède yínxìngyè fēicháng hǎokàn",
         targetTranslation = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah.",
-        sentenceWithBlank = "Musim gugur tepi jalan dipenuhi daun ginkgo kuning keemasan yang indah. (arti 路边 = ________)",
+        sentenceWithBlank = "Musim gugur ________ dipenuhi daun ginkgo kuning keemasan yang indah.",
         options = listOf("timur", "arah timur", "tepi jalan", "barat"),
         correctAnswer = "tepi jalan",
         audioToSpeak = "秋天路边落满了金黄色的银杏叶非常好看。"

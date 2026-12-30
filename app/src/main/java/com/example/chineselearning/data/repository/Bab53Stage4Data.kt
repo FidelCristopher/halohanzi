@@ -148,7 +148,7 @@ val bab53Stage4Part1Exercises = listOf(
         targetHanzi = "周末 有空 的话 一起 吃饭吧",
         targetPinyin = "Zhōumò yǒukòng dehuà yìqǐ chīfànba",
         targetTranslation = "Jika akhir pekan senggang, makan bareng yuk.",
-        sentenceWithBlank = "Jika akhir pekan senggang, makan bareng yuk. (arti 的话 = ________)",
+        sentenceWithBlank = "________ akhir pekan senggang, makan bareng yuk.",
         options = listOf("tidak hanya", "makin bertambah", "bahkan", "jika"),
         correctAnswer = "jika",
         audioToSpeak = "周末有空的话一起吃饭吧。"
@@ -318,7 +318,7 @@ val bab53Stage4Part2Exercises = listOf(
         targetHanzi = "你要是 不方便 过来的话 我们可以 改成线上 视频会议",
         targetPinyin = "Nǐyàoshi bùfāngbiàn guòláidehuà wǒmenkěyǐ gǎichéngxiànshàng shìpínhuìyì",
         targetTranslation = "Jika kamu kurang sempat datang, kita bisa ubah jadi rapat video daring.",
-        sentenceWithBlank = "Jika kamu kurang sempat datang, kita bisa ubah jadi rapat video daring. (arti 可是 = ________)",
+        sentenceWithBlank = "Arti dari 「可是」 adalah ________.",
         options = listOf("tetapi", "makin bertambah", "tidak hanya", "bahkan"),
         correctAnswer = "tetapi",
         audioToSpeak = "你要是不方便过来的话我们可以改成线上视频会议。"

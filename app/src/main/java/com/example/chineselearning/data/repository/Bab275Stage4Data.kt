@@ -148,7 +148,7 @@ val bab275Stage4Part1Exercises = listOf(
         targetHanzi = "发了 年终 奖金 后我 给 父母 买了 新衣服",
         targetPinyin = "Fāle niánzhōng jiǎngjīn hòuwǒ gěi fùmǔ mǎile xīnyīfu",
         targetTranslation = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua.",
-        sentenceWithBlank = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua. (arti 年终 = ________)",
+        sentenceWithBlank = "Setelah bonus ________ cair, saya membelikan baju baru untuk orang tua.",
         options = listOf("akhir tahun", "menguasai dengan mahir", "tingkatan", "konsisten"),
         correctAnswer = "akhir tahun",
         audioToSpeak = "发了年终奖金后我给父母买了新衣服。"
@@ -318,7 +318,7 @@ val bab275Stage4Part2Exercises = listOf(
         targetHanzi = "十月 下旬 香山 的 红叶 迎来 最佳 观赏期",
         targetPinyin = "Shíyuè xiàxún Xiāngshān de hóngyè yínglái zuìjiā guānshǎngqī",
         targetTranslation = "Akhir Oktober daun merah di Gunung Xiangshan memasuki masa terbaik dilihat.",
-        sentenceWithBlank = "Akhir Oktober daun merah di Gunung Xiangshan memasuki masa terbaik dilihat. (arti 往年 = ________)",
+        sentenceWithBlank = "Arti dari 「往年」 adalah ________.",
         options = listOf("tingkatan", "menguasai dengan mahir", "konsisten", "tahun-tahun sebelumnya"),
         correctAnswer = "tahun-tahun sebelumnya",
         audioToSpeak = "十月下旬香山的红叶迎来最佳观赏期。"

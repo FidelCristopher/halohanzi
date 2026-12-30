@@ -148,7 +148,7 @@ val bab20Stage1Part1Exercises = listOf(
         targetHanzi = "前面 路口 往 左 拐",
         targetPinyin = "Qiánmiàn lùkǒu wǎng zuǒ guǎi",
         targetTranslation = "Di persimpangan depan belok kiri.",
-        sentenceWithBlank = "Di persimpangan depan belok kiri. (arti 左 = ________)",
+        sentenceWithBlank = "Di persimpangan depan belok ________.",
         options = listOf("kanan", "kiri", "sebelah kanan", "sebelah kiri"),
         correctAnswer = "kiri",
         audioToSpeak = "前面路口往左拐。"
@@ -318,7 +318,7 @@ val bab20Stage1Part2Exercises = listOf(
         targetHanzi = "走路 时请 靠右 别走 左 边",
         targetPinyin = "Zǒulù shíqǐng kàoyòu biézǒu zuǒ biān",
         targetTranslation = "Saat berjalan harap ambil kanan, jangan sisi kiri.",
-        sentenceWithBlank = "Saat berjalan harap ambil kanan, jangan sisi kiri. (arti 左 = ________)",
+        sentenceWithBlank = "Saat berjalan harap ambil kanan, jangan sisi ________.",
         options = listOf("kiri", "kanan", "sebelah kanan", "sebelah kiri"),
         correctAnswer = "kiri",
         audioToSpeak = "走路时请靠右别走左边。"

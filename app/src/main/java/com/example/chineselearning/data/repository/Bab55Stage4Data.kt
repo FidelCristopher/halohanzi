@@ -148,7 +148,7 @@ val bab55Stage4Part1Exercises = listOf(
         targetHanzi = "平时我 喜欢 自己 做 晚饭",
         targetPinyin = "Píngshíwǒ xǐhuan zìjǐ zuò wǎnfàn",
         targetTranslation = "Hari-hari biasa saya suka memasak makan malam sendiri.",
-        sentenceWithBlank = "Hari-hari biasa saya suka memasak makan malam sendiri. (arti 平时 = ________)",
+        sentenceWithBlank = "________ saya suka memasak makan malam sendiri.",
         options = listOf("hari-hari biasa", "umumnya", "terus-menerus", "utama"),
         correctAnswer = "hari-hari biasa",
         audioToSpeak = "平时我喜欢自己做晚饭。"
@@ -318,7 +318,7 @@ val bab55Stage4Part2Exercises = listOf(
         targetHanzi = "平时多 积累日常 表达真正 与人交流 时就会 自然流利",
         targetPinyin = "Píngshíduō jīlěirìcháng biǎodázhēnzhèng yǔrénjiāoliú shíjiùhuì zìránliúlì",
         targetTranslation = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar.",
-        sentenceWithBlank = "Sehari-hari banyak kumpulkan ungkapan alami, saat benar-benar berbincang langsung lancar. (arti 常常 = ________)",
+        sentenceWithBlank = "Arti dari 「常常」 adalah ________.",
         options = listOf("sering kali", "utama", "terus-menerus", "umumnya"),
         correctAnswer = "sering kali",
         audioToSpeak = "平时多积累日常表达真正与人交流时就会自然流利。"

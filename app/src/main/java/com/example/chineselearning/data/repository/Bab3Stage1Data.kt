@@ -148,7 +148,7 @@ val bab3Stage1Part1Exercises = listOf(
         targetHanzi = "我 有 一 本书",
         targetPinyin = "Wǒ yǒu yì běnshū",
         targetTranslation = "Saya punya satu buku.",
-        sentenceWithBlank = "Saya punya satu buku. (arti 一 = ________)",
+        sentenceWithBlank = "Saya punya ________ buku.",
         options = listOf("dua", "satu", "empat", "tiga"),
         correctAnswer = "satu",
         audioToSpeak = "我有一本书。"
@@ -318,7 +318,7 @@ val bab3Stage1Part2Exercises = listOf(
         targetHanzi = "请给 我 来 一 杯 热茶",
         targetPinyin = "Qǐnggěi wǒ lái yì bēi rèchá",
         targetTranslation = "Tolong beri saya secangkir teh hangat.",
-        sentenceWithBlank = "Tolong beri saya secangkir teh hangat. (arti 一 = ________)",
+        sentenceWithBlank = "Arti dari 「一」 adalah ________.",
         options = listOf("empat", "dua", "tiga", "satu"),
         correctAnswer = "satu",
         audioToSpeak = "请给我来一杯热茶。"

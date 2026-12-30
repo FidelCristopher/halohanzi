@@ -148,7 +148,7 @@ val bab42Stage5Part1Exercises = listOf(
         targetHanzi = "身体 不舒服 可以 请假",
         targetPinyin = "Shēntǐ bùshūfu kěyǐ qǐngjià",
         targetTranslation = "Kalau kurang enak badan boleh izin cuti.",
-        sentenceWithBlank = "Kalau kurang enak badan boleh izin cuti. (arti 请假 = ________)",
+        sentenceWithBlank = "Kalau kurang enak badan boleh ________.",
         options = listOf("izin cuti", "manajer", "rekan kerja", "ruang kantor"),
         correctAnswer = "izin cuti",
         audioToSpeak = "身体不舒服可以请假。"
@@ -318,7 +318,7 @@ val bab42Stage5Part2Exercises = listOf(
         targetHanzi = "年底我 打算申请 三天年假 好好 休假陪 家人",
         targetPinyin = "Niándǐwǒ dǎsuànshēnqǐng sāntiānniánjià hǎohāo xiūjiàpéi jiārén",
         targetTranslation = "Akhir tahun saya berencana mengajukan tiga hari cuti tahunan menemani keluarga.",
-        sentenceWithBlank = "Akhir tahun saya berencana mengajukan tiga hari cuti tahunan menemani keluarga. (arti 休假 = ________)",
+        sentenceWithBlank = "Arti dari 「休假」 adalah ________.",
         options = listOf("ruang kantor", "rekan kerja", "berlibur cuti", "manajer"),
         correctAnswer = "berlibur cuti",
         audioToSpeak = "年底我打算申请三天年假好好休假陪家人。"

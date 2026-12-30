@@ -148,7 +148,7 @@ val bab24Stage5Part1Exercises = listOf(
         targetHanzi = "王 老师 教 我们 汉语",
         targetPinyin = "Wáng lǎoshī jiāo wǒmen Hànyǔ",
         targetTranslation = "Guru Wang mengajar kami bahasa Mandarin.",
-        sentenceWithBlank = "Guru Wang mengajar kami bahasa Mandarin. (arti 教 = ________)",
+        sentenceWithBlank = "Guru Wang ________ kami bahasa Mandarin.",
         options = listOf("ruang kelas", "SMA", "mengajar", "kelas"),
         correctAnswer = "mengajar",
         audioToSpeak = "王老师教我们汉语。"
@@ -318,7 +318,7 @@ val bab24Stage5Part2Exercises = listOf(
         targetHanzi = "李老师 教得很 清楚 大家 一听 就懂",
         targetPinyin = "Lǐlǎoshī jiāodehěn qīngchu dàjiā yìtīng jiùdǒng",
         targetTranslation = "Guru Li mengajar sangat jelas, semua langsung paham.",
-        sentenceWithBlank = "Guru Li mengajar sangat jelas, semua langsung paham. (arti 教 = ________)",
+        sentenceWithBlank = "Guru Li ________ sangat jelas, semua langsung paham.",
         options = listOf("kelas", "SMA", "ruang kelas", "mengajar"),
         correctAnswer = "mengajar",
         audioToSpeak = "李老师教得很清楚大家一听就懂。"

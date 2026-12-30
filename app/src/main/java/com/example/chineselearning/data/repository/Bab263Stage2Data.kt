@@ -148,7 +148,7 @@ val bab263Stage2Part1Exercises = listOf(
         targetHanzi = "春天 暖和了 全家人 打算 周末 开车 出游",
         targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
         targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
-        sentenceWithBlank = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan. (arti 出游 = ________)",
+        sentenceWithBlank = "Arti dari 「出游」 adalah ________.",
         options = listOf("warisan budaya", "bepergian wisata", "klasik", "istana"),
         correctAnswer = "bepergian wisata",
         audioToSpeak = "春天暖和了全家人打算周末开车出游。"
@@ -318,7 +318,7 @@ val bab263Stage2Part2Exercises = listOf(
         targetHanzi = "这趟 为期 一周 的 丝绸之路 旅程 令人 难忘",
         targetPinyin = "Zhètàng wéiqī yìzhōu de Sīchóuzhīlù lǚchéng lìngrén nánwàng",
         targetTranslation = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan.",
-        sentenceWithBlank = "Perjalanan seminggu menyusuri Jalur Sutra ini sangat tak terlupakan. (arti 旅程 = ________)",
+        sentenceWithBlank = "Arti dari 「旅程」 adalah ________.",
         options = listOf("istana", "perjalanan wisata", "klasik", "warisan budaya"),
         correctAnswer = "perjalanan wisata",
         audioToSpeak = "这趟为期一周的丝绸之路旅程令人难忘。"

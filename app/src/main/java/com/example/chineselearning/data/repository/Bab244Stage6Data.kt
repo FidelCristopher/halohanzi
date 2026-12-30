@@ -148,7 +148,7 @@ val bab244Stage6Part1Exercises = listOf(
         targetHanzi = "我 主张 周末 出门 运动 别 总 宅在家",
         targetPinyin = "Wǒ zhǔzhāng zhōumò chūmén yùndòng bié zǒng zháizàijiā",
         targetTranslation = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah.",
-        sentenceWithBlank = "Saya menganjurkan akhir pekan keluar berolahraga, jangan terus di rumah. (arti 主张 = ________)",
+        sentenceWithBlank = "Arti dari 「主张」 adalah ________.",
         options = listOf("pabrikan", "memperluas", "berpendapat", "mendirikan usaha"),
         correctAnswer = "berpendapat",
         audioToSpeak = "我主张周末出门运动别总宅在家。"
@@ -318,7 +318,7 @@ val bab244Stage6Part2Exercises = listOf(
         targetHanzi = "他 在 路上 拾到 一个 钱包 交给了 警察",
         targetPinyin = "Tā zài lùshàng shídào yígè qiánbāo jiāogěile jǐngchá",
         targetTranslation = "Dia memungut sebuah dompet di jalan dan menyerahkannya ke polisi.",
-        sentenceWithBlank = "Dia memungut sebuah dompet di jalan dan menyerahkannya ke polisi. (arti 该 = ________)",
+        sentenceWithBlank = "Arti dari 「该」 adalah ________.",
         options = listOf("tersebut", "memperluas", "pabrikan", "mendirikan usaha"),
         correctAnswer = "tersebut",
         audioToSpeak = "他在路上拾到一个钱包交给了警察。"

@@ -148,7 +148,7 @@ val bab55Stage5Part1Exercises = listOf(
         targetHanzi = "请先 坐下 喝口 热茶 吧",
         targetPinyin = "Qǐngxiān zuòxià hēkǒu rèchá ba",
         targetTranslation = "Silakan duduk dulu minum seteguk teh hangat.",
-        sentenceWithBlank = "Silakan duduk dulu minum seteguk teh hangat. (arti 才 = ________)",
+        sentenceWithBlank = "Arti dari 「才」 adalah ________.",
         options = listOf("utama", "baru", "umumnya", "terus-menerus"),
         correctAnswer = "baru",
         audioToSpeak = "请先坐下喝口热茶吧。"
@@ -318,7 +318,7 @@ val bab55Stage5Part2Exercises = listOf(
         targetHanzi = "这个难题我 琢磨了 半天才 终于想到 解决的好 办法",
         targetPinyin = "Zhègènántíwǒ zuómole bàntiāncái zhōngyúxiǎngdào jiějuédehǎo bànfǎ",
         targetTranslation = "Masalah sulit ini saya pikirkan cukup lama barulah menemukan solusi yang tepat.",
-        sentenceWithBlank = "Masalah sulit ini saya pikirkan cukup lama barulah menemukan solusi yang tepat. (arti 又 = ________)",
+        sentenceWithBlank = "Arti dari 「又」 adalah ________.",
         options = listOf("utama", "terus-menerus", "lagi (sudah terjadi)", "umumnya"),
         correctAnswer = "lagi (sudah terjadi)",
         audioToSpeak = "这个难题我琢磨了半天才终于想到解决的好办法。"

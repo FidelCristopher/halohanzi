@@ -148,7 +148,7 @@ val bab52Stage4Part1Exercises = listOf(
         targetHanzi = "这 本 词典 非常 有用",
         targetPinyin = "Zhè běn cídiǎn fēicháng yǒuyòng",
         targetTranslation = "Kamus ini sangat berguna.",
-        sentenceWithBlank = "Kamus ini sangat berguna. (arti 用 = ________)",
+        sentenceWithBlank = "Arti dari 「用」 adalah ________.",
         options = listOf("oleh (penanda pasif)", "menggunakan", "berubah menjadi", "partikel disposisi bǎ"),
         correctAnswer = "menggunakan",
         audioToSpeak = "这本词典非常有用。"
@@ -318,7 +318,7 @@ val bab52Stage4Part2Exercises = listOf(
         targetHanzi = "你分享 的那几个 学习技巧 对我准备 考试特别 有用",
         targetPinyin = "Nǐfēnxiǎng denàjǐgè xuéxíjìqiǎo duìwǒzhǔnbèi kǎoshìtèbié yǒuyòng",
         targetTranslation = "Beberapa tips belajar yang kamu bagikan sangat berguna untuk persiapan ujian saya.",
-        sentenceWithBlank = "Beberapa tips belajar yang kamu bagikan sangat berguna untuk persiapan ujian saya. (arti 有用 = ________)",
+        sentenceWithBlank = "Beberapa tips belajar yang kamu bagikan sangat ________ untuk persiapan ujian saya.",
         options = listOf("berubah menjadi", "berguna", "partikel disposisi bǎ", "oleh (penanda pasif)"),
         correctAnswer = "berguna",
         audioToSpeak = "你分享的那几个学习技巧对我准备考试特别有用。"

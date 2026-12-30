@@ -148,7 +148,7 @@ val bab30Stage4Part1Exercises = listOf(
         targetHanzi = "我 马上 就 过去",
         targetPinyin = "Wǒ mǎshàng jiù guòqù",
         targetTranslation = "Saya segera langsung ke sana.",
-        sentenceWithBlank = "Saya segera langsung ke sana. (arti 就 = ________)",
+        sentenceWithBlank = "Saya segera ________ ke sana.",
         options = listOf("sepuluh ribu", "mal", "langsung", "pekan"),
         correctAnswer = "langsung",
         audioToSpeak = "我马上就过去。"
@@ -318,7 +318,7 @@ val bab30Stage4Part2Exercises = listOf(
         targetHanzi = "从我家 到学校 坐地铁 十五 分钟 就到",
         targetPinyin = "Cóngwǒjiā dàoxuéxiào zuòdìtiě shíwǔ fēnzhōng jiùdào",
         targetTranslation = "Dari rumah ke sekolah naik MRT lima belas menit langsung sampai.",
-        sentenceWithBlank = "Dari rumah ke sekolah naik MRT lima belas menit langsung sampai. (arti 就 = ________)",
+        sentenceWithBlank = "Dari rumah ke sekolah naik MRT lima belas menit ________ sampai.",
         options = listOf("sepuluh ribu", "mal", "langsung", "pekan"),
         correctAnswer = "langsung",
         audioToSpeak = "从我家到学校坐地铁十五分钟就到。"

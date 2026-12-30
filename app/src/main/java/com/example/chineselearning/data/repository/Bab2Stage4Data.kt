@@ -148,7 +148,7 @@ val bab2Stage4Part1Exercises = listOf(
         targetHanzi = "老板 买单 谢谢 您",
         targetPinyin = "Lǎobǎn mǎidān xièxie nín",
         targetTranslation = "Bos, minta bonnya, terima kasih.",
-        sentenceWithBlank = "Bos, minta bonnya, terima kasih. (arti 老板 = ________)",
+        sentenceWithBlank = "________, minta bonnya, terima kasih.",
         options = listOf("teman sekelas", "teman", "bos", "akhiran jamak"),
         correctAnswer = "bos",
         audioToSpeak = "老板买单谢谢您。"
@@ -318,7 +318,7 @@ val bab2Stage4Part2Exercises = listOf(
         targetHanzi = "这位 是 我们 公司 的 老板",
         targetPinyin = "Zhèwèi shì wǒmen gōngsī de lǎobǎn",
         targetTranslation = "Beliau ini adalah bos perusahaan kami.",
-        sentenceWithBlank = "Beliau ini adalah bos perusahaan kami. (arti 老板 = ________)",
+        sentenceWithBlank = "Beliau ini adalah ________ perusahaan kami.",
         options = listOf("teman sekelas", "akhiran jamak", "bos", "teman"),
         correctAnswer = "bos",
         audioToSpeak = "这位是我们公司的老板。"

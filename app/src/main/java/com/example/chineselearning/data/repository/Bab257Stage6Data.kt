@@ -148,7 +148,7 @@ val bab257Stage6Part1Exercises = listOf(
         targetHanzi = "这次 免费 讲座 名额 有限 请 尽快 报名",
         targetPinyin = "Zhècì miǎnfèi jiǎngzuò míng'é yǒuxiàn qǐng jǐnkuài bàomíng",
         targetTranslation = "Kuota seminar gratis ini terbatas, silakan segera mendaftar.",
-        sentenceWithBlank = "Kuota seminar gratis ini terbatas, silakan segera mendaftar. (arti 名额 = ________)",
+        sentenceWithBlank = "________ seminar gratis ini terbatas, silakan segera mendaftar.",
         options = listOf("puisi klasik", "kuota", "prosa", "puisi"),
         correctAnswer = "kuota",
         audioToSpeak = "这次免费讲座名额有限请尽快报名。"
@@ -318,7 +318,7 @@ val bab257Stage6Part2Exercises = listOf(
         targetHanzi = "这家 新开的 甜品店 周末 生意 火 爆",
         targetPinyin = "Zhèjiā xīnkāide tiánpǐndiàn zhōumò shēngyi huǒ bào",
         targetTranslation = "Toko kue yang baru buka ini sangat ramai membludak di akhir pekan.",
-        sentenceWithBlank = "Toko kue yang baru buka ini sangat ramai membludak di akhir pekan. (arti 误 = ________)",
+        sentenceWithBlank = "Arti dari 「误」 adalah ________.",
         options = listOf("keliru", "puisi", "puisi klasik", "prosa"),
         correctAnswer = "keliru",
         audioToSpeak = "这家新开的甜品店周末生意火爆。"

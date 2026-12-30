@@ -148,7 +148,7 @@ val bab25Stage1Part1Exercises = listOf(
         targetHanzi = "你 喜欢 什么 运动",
         targetPinyin = "Nǐ xǐhuan shénme yùndòng",
         targetTranslation = "Kamu suka olahraga apa?",
-        sentenceWithBlank = "Kamu suka olahraga apa? (arti 运动 = ________)",
+        sentenceWithBlank = "Kamu suka ________ apa?",
         options = listOf("menendang", "lari pagi", "berlari", "olahraga"),
         correctAnswer = "olahraga",
         audioToSpeak = "你喜欢什么运动。"
@@ -318,7 +318,7 @@ val bab25Stage1Part2Exercises = listOf(
         targetHanzi = "每天 坚持 运动半 小时 身体更 健康",
         targetPinyin = "Měitiān jiānchí yùndòngbàn xiǎoshí shēntǐgèng jiànkāng",
         targetTranslation = "Rutin olahraga setengah jam setiap hari membuat tubuh lebih sehat.",
-        sentenceWithBlank = "Rutin olahraga setengah jam setiap hari membuat tubuh lebih sehat. (arti 运动 = ________)",
+        sentenceWithBlank = "Rutin ________ setengah jam setiap hari membuat tubuh lebih sehat.",
         options = listOf("menendang", "olahraga", "lari pagi", "berlari"),
         correctAnswer = "olahraga",
         audioToSpeak = "每天坚持运动半小时身体更健康。"
