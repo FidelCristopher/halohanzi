@@ -283,7 +283,7 @@ fun StoryListScreen(
                             contentScale = ContentScale.Fit,
                             modifier = Modifier
                                 .align(Alignment.BottomEnd)
-                                .offset(x = 26.dp, y = 16.dp)
+                                .offset(x = 44.dp, y = 16.dp)
                                 .zIndex(0f)
                                 .width(265.dp)
                                 .height(195.dp)
