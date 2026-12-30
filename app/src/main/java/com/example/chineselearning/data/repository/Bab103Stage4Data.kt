@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u103_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快走，否则会迟到。",
+        targetPinyin = "Kuài zǒu, fǒuzé huì chídào.",
+        targetTranslation = "Cepat jalan, jika tidak akan terlambat.",
+        dialogueSpeakerText = "要是下雨，我不去。",
+        dialogueSpeakerPinyin = "Yàoshi xiàyǔ, wǒ bú qù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("会:huì", "走，:zǒu,", "迟到。:chídào.", "否则:fǒuzé", "快:Kuài"),
+        correctAnswer = "快,走，,否则,会,迟到。",
+        audioToSpeak = "快走，否则会迟到。"
+    ),
+    Exercise(
+        id = "u103_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "要是下雨，我不去。",
+        targetPinyin = "Yàoshi xiàyǔ, wǒ bú qù.",
+        targetTranslation = "Jika hujan, aku tidak pergi.",
+        dialogueSpeakerText = "快走，否则会迟到。",
+        dialogueSpeakerPinyin = "Kuài zǒu, fǒuzé huì chídào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不:bú", "去。:qù.", "下雨，:xiàyǔ,", "要是:Yàoshi", "我:wǒ"),
+        correctAnswer = "要是,下雨，,我,不,去。",
+        audioToSpeak = "要是下雨，我不去。"
+    ),
+    Exercise(
+        id = "u103_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快走，否则会迟到。",
+        targetPinyin = "Kuài zǒu, fǒuzé huì chídào.",
+        targetTranslation = "Cepat jalan, jika tidak akan terlambat.",
+        sentenceWithBlank = "____ 走， 否则 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "迟到。:chídào.", "会:huì", "走，:zǒu,"),
+        correctAnswer = "快,迟到。",
+        audioToSpeak = "快走，否则会迟到。"
+    ),
+    Exercise(
+        id = "u103_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "要是下雨，我不去。",
+        targetPinyin = "Yàoshi xiàyǔ, wǒ bú qù.",
+        targetTranslation = "Jika hujan, aku tidak pergi.",
+        sentenceWithBlank = "____ 下雨， 我 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("要是:Yàoshi", "去。:qù.", "不:bú", "下雨，:xiàyǔ,"),
+        correctAnswer = "要是,去。",
+        audioToSpeak = "要是下雨，我不去。"
+    ),
+    Exercise(
         id = "u103_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

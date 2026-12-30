@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u244_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天色已经晚了别冒险走山路了",
+        targetPinyin = "Tiānsè yǐjīng wǎnle bié màoxiǎn zǒu shānlù le",
+        targetTranslation = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung.",
+        dialogueSpeakerText = "快递员冒着大雨把包裹准时送到",
+        dialogueSpeakerPinyin = "Kuàidìyuán mào zhe dàyǔ bǎ bāoguǒ zhǔnshí sòngdào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("山路:shānlù", "晚了:wǎnle", "别:bié", "走:zǒu", "天色:Tiānsè", "冒险:màoxiǎn", "了:le", "已经:yǐjīng"),
+        correctAnswer = "天色,已经,晚了,别,冒险,走,山路,了",
+        audioToSpeak = "天色已经晚了别冒险走山路了。"
+    ),
+    Exercise(
+        id = "u244_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快递员冒着大雨把包裹准时送到",
+        targetPinyin = "Kuàidìyuán mào zhe dàyǔ bǎ bāoguǒ zhǔnshí sòngdào",
+        targetTranslation = "Kurir menerjang hujan deras untuk mengantar paket tepat waktu.",
+        dialogueSpeakerText = "天色已经晚了别冒险走山路了",
+        dialogueSpeakerPinyin = "Tiānsè yǐjīng wǎnle bié màoxiǎn zǒu shānlù le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("冒:mào", "送到:sòngdào", "快递员:Kuàidìyuán", "把:bǎ", "包裹:bāoguǒ", "准时:zhǔnshí", "着:zhe", "大雨:dàyǔ"),
+        correctAnswer = "快递员,冒,着,大雨,把,包裹,准时,送到",
+        audioToSpeak = "快递员冒着大雨把包裹准时送到。"
+    ),
+    Exercise(
+        id = "u244_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天色已经晚了别冒险走山路了",
+        targetPinyin = "Tiānsè yǐjīng wǎnle bié màoxiǎn zǒu shānlù le",
+        targetTranslation = "Hari sudah gelap, jangan mengambil risiko melewati jalan gunung.",
+        sentenceWithBlank = "____ 已经 晚了 别 冒险 走 山路 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天色:Tiānsè", "了:le", "山路:shānlù", "晚了:wǎnle"),
+        correctAnswer = "天色,了",
+        audioToSpeak = "天色已经晚了别冒险走山路了。"
+    ),
+    Exercise(
+        id = "u244_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快递员冒着大雨把包裹准时送到",
+        targetPinyin = "Kuàidìyuán mào zhe dàyǔ bǎ bāoguǒ zhǔnshí sòngdào",
+        targetTranslation = "Kurir menerjang hujan deras untuk mengantar paket tepat waktu.",
+        sentenceWithBlank = "____ 冒 着 大雨 把 包裹 准时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快递员:Kuàidìyuán", "送到:sòngdào", "冒:mào", "把:bǎ"),
+        correctAnswer = "快递员,送到",
+        audioToSpeak = "快递员冒着大雨把包裹准时送到。"
+    ),
+    Exercise(
         id = "u244_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

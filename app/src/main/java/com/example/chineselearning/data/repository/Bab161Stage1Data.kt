@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u161_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去银行存款。",
+        targetPinyin = "Wǒ qù yínháng cúnkuǎn.",
+        targetTranslation = "Saya pergi ke bank menabung.",
+        dialogueSpeakerText = "请写你的账号。",
+        dialogueSpeakerPinyin = "Qǐng xiě nǐ de zhànghào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "去:qù", "存款。:cúnkuǎn.", "银行:yínháng"),
+        correctAnswer = "我,去,银行,存款。",
+        audioToSpeak = "我去银行存款。"
+    ),
+    Exercise(
+        id = "u161_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请写你的账号。",
+        targetPinyin = "Qǐng xiě nǐ de zhànghào.",
+        targetTranslation = "Tolong tulis nomor rekeningmu.",
+        dialogueSpeakerText = "我去银行存款。",
+        dialogueSpeakerPinyin = "Wǒ qù yínháng cúnkuǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "的:de", "账号。:zhànghào.", "请:Qǐng", "写:xiě"),
+        correctAnswer = "请,写,你,的,账号。",
+        audioToSpeak = "请写你的账号。"
+    ),
+    Exercise(
+        id = "u161_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去银行存款。",
+        targetPinyin = "Wǒ qù yínháng cúnkuǎn.",
+        targetTranslation = "Saya pergi ke bank menabung.",
+        sentenceWithBlank = "____ 去 银行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "存款。:cúnkuǎn.", "去:qù", "银行:yínháng"),
+        correctAnswer = "我,存款。",
+        audioToSpeak = "我去银行存款。"
+    ),
+    Exercise(
+        id = "u161_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请写你的账号。",
+        targetPinyin = "Qǐng xiě nǐ de zhànghào.",
+        targetTranslation = "Tolong tulis nomor rekeningmu.",
+        sentenceWithBlank = "____ 写 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "账号。:zhànghào.", "你:nǐ", "的:de"),
+        correctAnswer = "请,账号。",
+        audioToSpeak = "请写你的账号。"
+    ),
+    Exercise(
         id = "u161_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

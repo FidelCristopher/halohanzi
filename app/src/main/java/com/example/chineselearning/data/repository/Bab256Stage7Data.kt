@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u256_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天来了公园里盛开着五颜六色的花朵",
+        targetPinyin = "Chūntiān láile gōngyuán lǐ shèngkāi zhe wǔyánliùsède huāduǒ",
+        targetTranslation = "Musim semi tiba, di taman bermekaran bunga warna-warni.",
+        dialogueSpeakerText = "孩子们在沙滩上开心地挖沙堡",
+        dialogueSpeakerPinyin = "Háizimen zài shātān shàng kāixīnde wā shābǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("盛开:shèngkāi", "来了:láile", "着:zhe", "里:lǐ", "花朵:huāduǒ", "五颜六色的:wǔyánliùsède", "春天:Chūntiān", "公园:gōngyuán"),
+        correctAnswer = "春天,来了,公园,里,盛开,着,五颜六色的,花朵",
+        audioToSpeak = "春天来了公园里盛开着五颜六色的花朵。"
+    ),
+    Exercise(
+        id = "u256_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们在沙滩上开心地挖沙堡",
+        targetPinyin = "Háizimen zài shātān shàng kāixīnde wā shābǎo",
+        targetTranslation = "Anak-anak dengan gembira menggali pasir membuat istana di pantai.",
+        dialogueSpeakerText = "春天来了公园里盛开着五颜六色的花朵",
+        dialogueSpeakerPinyin = "Chūntiān láile gōngyuán lǐ shèngkāi zhe wǔyánliùsède huāduǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("沙滩:shātān", "在:zài", "孩子们:Háizimen", "上:shàng", "沙堡:shābǎo", "挖:wā", "开心地:kāixīnde"),
+        correctAnswer = "孩子们,在,沙滩,上,开心地,挖,沙堡",
+        audioToSpeak = "孩子们在沙滩上开心地挖沙堡。"
+    ),
+    Exercise(
+        id = "u256_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天来了公园里盛开着五颜六色的花朵",
+        targetPinyin = "Chūntiān láile gōngyuán lǐ shèngkāi zhe wǔyánliùsède huāduǒ",
+        targetTranslation = "Musim semi tiba, di taman bermekaran bunga warna-warni.",
+        sentenceWithBlank = "____ 来了 公园 里 盛开 着 五颜六色的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "花朵:huāduǒ", "盛开:shèngkāi", "来了:láile"),
+        correctAnswer = "春天,花朵",
+        audioToSpeak = "春天来了公园里盛开着五颜六色的花朵。"
+    ),
+    Exercise(
+        id = "u256_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们在沙滩上开心地挖沙堡",
+        targetPinyin = "Háizimen zài shātān shàng kāixīnde wā shābǎo",
+        targetTranslation = "Anak-anak dengan gembira menggali pasir membuat istana di pantai.",
+        sentenceWithBlank = "____ 在 沙滩 上 开心地 挖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子们:Háizimen", "沙堡:shābǎo", "沙滩:shātān", "在:zài"),
+        correctAnswer = "孩子们,沙堡",
+        audioToSpeak = "孩子们在沙滩上开心地挖沙堡。"
+    ),
+    Exercise(
         id = "u256_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

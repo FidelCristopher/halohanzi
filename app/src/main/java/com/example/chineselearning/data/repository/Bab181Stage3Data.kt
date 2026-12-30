@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab181Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u181_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天或许会下雨。",
+        targetPinyin = "Míngtiān huòxǔ huì xiàyǔ.",
+        targetTranslation = "Besok mungkin akan turun hujan.",
+        dialogueSpeakerText = "你有什么疑问？",
+        dialogueSpeakerPinyin = "Nǐ yǒu shénme yíwèn?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("或许:huòxǔ", "会:huì", "明天:Míngtiān", "下雨。:xiàyǔ."),
+        correctAnswer = "明天,或许,会,下雨。",
+        audioToSpeak = "明天或许会下雨。"
+    ),
+    Exercise(
+        id = "u181_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你有什么疑问？",
+        targetPinyin = "Nǐ yǒu shénme yíwèn?",
+        targetTranslation = "Kamu punya pertanyaan apa?",
+        dialogueSpeakerText = "明天或许会下雨。",
+        dialogueSpeakerPinyin = "Míngtiān huòxǔ huì xiàyǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("疑问？:yíwèn?", "有:yǒu", "你:Nǐ", "什么:shénme"),
+        correctAnswer = "你,有,什么,疑问？",
+        audioToSpeak = "你有什么疑问？"
+    ),
+    Exercise(
+        id = "u181_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天或许会下雨。",
+        targetPinyin = "Míngtiān huòxǔ huì xiàyǔ.",
+        targetTranslation = "Besok mungkin akan turun hujan.",
+        sentenceWithBlank = "____ 或许 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "下雨。:xiàyǔ.", "或许:huòxǔ", "会:huì"),
+        correctAnswer = "明天,下雨。",
+        audioToSpeak = "明天或许会下雨。"
+    ),
+    Exercise(
+        id = "u181_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你有什么疑问？",
+        targetPinyin = "Nǐ yǒu shénme yíwèn?",
+        targetTranslation = "Kamu punya pertanyaan apa?",
+        sentenceWithBlank = "____ 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "疑问？:yíwèn?", "有:yǒu", "什么:shénme"),
+        correctAnswer = "你,疑问？",
+        audioToSpeak = "你有什么疑问？"
+    ),
+    Exercise(
         id = "u181_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

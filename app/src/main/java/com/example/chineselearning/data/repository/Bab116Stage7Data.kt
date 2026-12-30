@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u116_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "邮局在学校前面。",
+        targetPinyin = "Yóujú zài xuéxiào qiánmiàn.",
+        targetTranslation = "Kantor pos ada di depan sekolah.",
+        dialogueSpeakerText = "我也在内吗？",
+        dialogueSpeakerPinyin = "Wǒ yě zàinèi ma?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学校:xuéxiào", "在:zài", "前面。:qiánmiàn.", "邮局:Yóujú"),
+        correctAnswer = "邮局,在,学校,前面。",
+        audioToSpeak = "邮局在学校前面。"
+    ),
+    Exercise(
+        id = "u116_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我也在内吗？",
+        targetPinyin = "Wǒ yě zàinèi ma?",
+        targetTranslation = "Apakah saya juga termasuk?",
+        dialogueSpeakerText = "邮局在学校前面。",
+        dialogueSpeakerPinyin = "Yóujú zài xuéxiào qiánmiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("也:yě", "吗？:ma?", "在内:zàinèi", "我:Wǒ"),
+        correctAnswer = "我,也,在内,吗？",
+        audioToSpeak = "我也在内吗？"
+    ),
+    Exercise(
+        id = "u116_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "邮局在学校前面。",
+        targetPinyin = "Yóujú zài xuéxiào qiánmiàn.",
+        targetTranslation = "Kantor pos ada di depan sekolah.",
+        sentenceWithBlank = "____ 在 学校 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("邮局:Yóujú", "前面。:qiánmiàn.", "学校:xuéxiào", "在:zài"),
+        correctAnswer = "邮局,前面。",
+        audioToSpeak = "邮局在学校前面。"
+    ),
+    Exercise(
+        id = "u116_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我也在内吗？",
+        targetPinyin = "Wǒ yě zàinèi ma?",
+        targetTranslation = "Apakah saya juga termasuk?",
+        sentenceWithBlank = "____ 也 在内 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "吗？:ma?", "也:yě", "在内:zàinèi"),
+        correctAnswer = "我,吗？",
+        audioToSpeak = "我也在内吗？"
+    ),
+    Exercise(
         id = "u116_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

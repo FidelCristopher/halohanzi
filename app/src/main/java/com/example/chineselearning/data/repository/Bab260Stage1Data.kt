@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u260_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外出旅游时我们要做到文明游览",
+        targetPinyin = "Wàichū lǚyóu shí wǒmen yào zuòdào wénmíng yóulǎn",
+        targetTranslation = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab.",
+        dialogueSpeakerText = "博物馆里珍藏着许多精美的古代文物",
+        dialogueSpeakerPinyin = "Bówùguǎn lǐ zhēncáng zhe xǔduō jīngměide gǔdài wénwù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("游览:yóulǎn", "时:shí", "文明:wénmíng", "旅游:lǚyóu", "做到:zuòdào", "要:yào", "我们:wǒmen", "外出:Wàichū"),
+        correctAnswer = "外出,旅游,时,我们,要,做到,文明,游览",
+        audioToSpeak = "外出旅游时我们要做到文明游览。"
+    ),
+    Exercise(
+        id = "u260_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "博物馆里珍藏着许多精美的古代文物",
+        targetPinyin = "Bówùguǎn lǐ zhēncáng zhe xǔduō jīngměide gǔdài wénwù",
+        targetTranslation = "Di museum tersimpan banyak artefak kuno yang sangat indah.",
+        dialogueSpeakerText = "外出旅游时我们要做到文明游览",
+        dialogueSpeakerPinyin = "Wàichū lǚyóu shí wǒmen yào zuòdào wénmíng yóulǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("珍藏:zhēncáng", "里:lǐ", "古代:gǔdài", "着:zhe", "许多:xǔduō", "博物馆:Bówùguǎn", "文物:wénwù", "精美的:jīngměide"),
+        correctAnswer = "博物馆,里,珍藏,着,许多,精美的,古代,文物",
+        audioToSpeak = "博物馆里珍藏着许多精美的古代文物。"
+    ),
+    Exercise(
+        id = "u260_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外出旅游时我们要做到文明游览",
+        targetPinyin = "Wàichū lǚyóu shí wǒmen yào zuòdào wénmíng yóulǎn",
+        targetTranslation = "Saat berwisata, kita harus menjaga sikap berwisata yang beradab.",
+        sentenceWithBlank = "____ 旅游 时 我们 要 做到 文明 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外出:Wàichū", "游览:yóulǎn", "时:shí", "文明:wénmíng"),
+        correctAnswer = "外出,游览",
+        audioToSpeak = "外出旅游时我们要做到文明游览。"
+    ),
+    Exercise(
+        id = "u260_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "博物馆里珍藏着许多精美的古代文物",
+        targetPinyin = "Bówùguǎn lǐ zhēncáng zhe xǔduō jīngměide gǔdài wénwù",
+        targetTranslation = "Di museum tersimpan banyak artefak kuno yang sangat indah.",
+        sentenceWithBlank = "____ 里 珍藏 着 许多 精美的 古代 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("博物馆:Bówùguǎn", "文物:wénwù", "珍藏:zhēncáng", "里:lǐ"),
+        correctAnswer = "博物馆,文物",
+        audioToSpeak = "博物馆里珍藏着许多精美的古代文物。"
+    ),
+    Exercise(
         id = "u260_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

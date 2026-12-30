@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u236_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末电影院增加了不少热门场次",
+        targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
+        targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+        dialogueSpeakerText = "音乐会结束时现场场面非常热烈",
+        dialogueSpeakerPinyin = "Yīnyuèhuì jiéshù shí xiànchǎng chǎngmiàn fēicháng rèliè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电影院:diànyǐngyuàn", "热门:rèmén", "场次:chǎngcì", "增加了:zēngjiāle", "周末:Zhōumò", "不少:bùshǎo"),
+        correctAnswer = "周末,电影院,增加了,不少,热门,场次",
+        audioToSpeak = "周末电影院增加了不少热门场次。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "音乐会结束时现场场面非常热烈",
+        targetPinyin = "Yīnyuèhuì jiéshù shí xiànchǎng chǎngmiàn fēicháng rèliè",
+        targetTranslation = "Saat konser berakhir, suasana di lokasi sangat meriah.",
+        dialogueSpeakerText = "周末电影院增加了不少热门场次",
+        dialogueSpeakerPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("结束:jiéshù", "音乐会:Yīnyuèhuì", "时:shí", "场面:chǎngmiàn", "现场:xiànchǎng", "热烈:rèliè", "非常:fēicháng"),
+        correctAnswer = "音乐会,结束,时,现场,场面,非常,热烈",
+        audioToSpeak = "音乐会结束时现场场面非常热烈。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末电影院增加了不少热门场次",
+        targetPinyin = "Zhōumò diànyǐngyuàn zēngjiāle bùshǎo rèmén chǎngcì",
+        targetTranslation = "Akhir pekan bioskop menambah banyak jadwal tayang populer.",
+        sentenceWithBlank = "____ 电影院 增加了 不少 热门 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "场次:chǎngcì", "电影院:diànyǐngyuàn", "热门:rèmén"),
+        correctAnswer = "周末,场次",
+        audioToSpeak = "周末电影院增加了不少热门场次。"
+    ),
+    Exercise(
+        id = "u236_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "音乐会结束时现场场面非常热烈",
+        targetPinyin = "Yīnyuèhuì jiéshù shí xiànchǎng chǎngmiàn fēicháng rèliè",
+        targetTranslation = "Saat konser berakhir, suasana di lokasi sangat meriah.",
+        sentenceWithBlank = "____ 结束 时 现场 场面 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("音乐会:Yīnyuèhuì", "热烈:rèliè", "结束:jiéshù", "时:shí"),
+        correctAnswer = "音乐会,热烈",
+        audioToSpeak = "音乐会结束时现场场面非常热烈。"
+    ),
+    Exercise(
         id = "u236_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

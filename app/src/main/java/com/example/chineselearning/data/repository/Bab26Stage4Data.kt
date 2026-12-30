@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab26Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u26_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我来帮你拿包",
+        targetPinyin = "Wǒlái bāng nǐ ná bāo",
+        targetTranslation = "Sini saya bantu bawakan tasmu.",
+        dialogueSpeakerText = "谢谢你过来帮忙",
+        dialogueSpeakerPinyin = "Xièxie nǐ guòlái bāngmáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("拿:ná", "我来:Wǒlái", "包:bāo", "你:nǐ", "帮:bāng"),
+        correctAnswer = "我来,帮,你,拿,包",
+        audioToSpeak = "我来帮你拿包。"
+    ),
+    Exercise(
+        id = "u26_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你过来帮忙",
+        targetPinyin = "Xièxie nǐ guòlái bāngmáng",
+        targetTranslation = "Terima kasih sudah datang membantu.",
+        dialogueSpeakerText = "我来帮你拿包",
+        dialogueSpeakerPinyin = "Wǒlái bāng nǐ ná bāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("过来:guòlái", "帮忙:bāngmáng", "你:nǐ", "谢谢:Xièxie"),
+        correctAnswer = "谢谢,你,过来,帮忙",
+        audioToSpeak = "谢谢你过来帮忙。"
+    ),
+    Exercise(
+        id = "u26_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我来帮你拿包",
+        targetPinyin = "Wǒlái bāng nǐ ná bāo",
+        targetTranslation = "Sini saya bantu bawakan tasmu.",
+        sentenceWithBlank = "____ 帮 你 拿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我来:Wǒlái", "包:bāo", "拿:ná", "你:nǐ"),
+        correctAnswer = "我来,包",
+        audioToSpeak = "我来帮你拿包。"
+    ),
+    Exercise(
+        id = "u26_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你过来帮忙",
+        targetPinyin = "Xièxie nǐ guòlái bāngmáng",
+        targetTranslation = "Terima kasih sudah datang membantu.",
+        sentenceWithBlank = "____ 你 过来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "帮忙:bāngmáng", "过来:guòlái", "你:nǐ"),
+        correctAnswer = "谢谢,帮忙",
+        audioToSpeak = "谢谢你过来帮忙。"
+    ),
+    Exercise(
         id = "u26_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u105_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夜晚的公园很安静。",
+        targetPinyin = "Yèwǎn de gōngyuán hěn ānjìng.",
+        targetTranslation = "Taman di malam hari sangat tenang.",
+        dialogueSpeakerText = "今天天气真好啊！",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì zhēn hǎo ā!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "公园:gōngyuán", "安静。:ānjìng.", "夜晚:Yèwǎn", "很:hěn"),
+        correctAnswer = "夜晚,的,公园,很,安静。",
+        audioToSpeak = "夜晚的公园很安静。"
+    ),
+    Exercise(
+        id = "u105_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气真好啊！",
+        targetPinyin = "Jīntiān tiānqì zhēn hǎo ā!",
+        targetTranslation = "Cuaca hari ini sungguh cerah ya!",
+        dialogueSpeakerText = "夜晚的公园很安静。",
+        dialogueSpeakerPinyin = "Yèwǎn de gōngyuán hěn ānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "天气:tiānqì", "啊！:ā!", "好:hǎo", "真:zhēn"),
+        correctAnswer = "今天,天气,真,好,啊！",
+        audioToSpeak = "今天天气真好啊！"
+    ),
+    Exercise(
+        id = "u105_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夜晚的公园很安静。",
+        targetPinyin = "Yèwǎn de gōngyuán hěn ānjìng.",
+        targetTranslation = "Taman di malam hari sangat tenang.",
+        sentenceWithBlank = "____ 的 公园 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夜晚:Yèwǎn", "安静。:ānjìng.", "的:de", "公园:gōngyuán"),
+        correctAnswer = "夜晚,安静。",
+        audioToSpeak = "夜晚的公园很安静。"
+    ),
+    Exercise(
+        id = "u105_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气真好啊！",
+        targetPinyin = "Jīntiān tiānqì zhēn hǎo ā!",
+        targetTranslation = "Cuaca hari ini sungguh cerah ya!",
+        sentenceWithBlank = "____ 天气 真 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "啊！:ā!", "天气:tiānqì", "好:hǎo"),
+        correctAnswer = "今天,啊！",
+        audioToSpeak = "今天天气真好啊！"
+    ),
+    Exercise(
         id = "u105_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

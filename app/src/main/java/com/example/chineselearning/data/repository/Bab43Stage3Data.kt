@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u43_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我给你发了封邮件",
+        targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
+        targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
+        dialogueSpeakerText = "请查收你的工作邮箱",
+        dialogueSpeakerPinyin = "Qǐng cháshōu nǐde gōngzuò yóuxiāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你发:nǐfā", "邮件:yóujiàn", "了:le", "我给:Wǒgěi", "封:fēng"),
+        correctAnswer = "我给,你发,了,封,邮件",
+        audioToSpeak = "我给你发了封邮件。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请查收你的工作邮箱",
+        targetPinyin = "Qǐng cháshōu nǐde gōngzuò yóuxiāng",
+        targetTranslation = "Silakan periksa kotak masuk email kerjamu.",
+        dialogueSpeakerText = "我给你发了封邮件",
+        dialogueSpeakerPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "邮箱:yóuxiāng", "工作:gōngzuò", "你的:nǐde", "查收:cháshōu"),
+        correctAnswer = "请,查收,你的,工作,邮箱",
+        audioToSpeak = "请查收你的工作邮箱。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我给你发了封邮件",
+        targetPinyin = "Wǒgěi nǐfā le fēng yóujiàn",
+        targetTranslation = "Saya sudah mengirimkan sepucuk email kepadamu.",
+        sentenceWithBlank = "____ 你发 了 封 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我给:Wǒgěi", "邮件:yóujiàn", "你发:nǐfā", "了:le"),
+        correctAnswer = "我给,邮件",
+        audioToSpeak = "我给你发了封邮件。"
+    ),
+    Exercise(
+        id = "u43_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请查收你的工作邮箱",
+        targetPinyin = "Qǐng cháshōu nǐde gōngzuò yóuxiāng",
+        targetTranslation = "Silakan periksa kotak masuk email kerjamu.",
+        sentenceWithBlank = "____ 查收 你的 工作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "邮箱:yóuxiāng", "工作:gōngzuò", "你的:nǐde"),
+        correctAnswer = "请,邮箱",
+        audioToSpeak = "请查收你的工作邮箱。"
+    ),
+    Exercise(
         id = "u43_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

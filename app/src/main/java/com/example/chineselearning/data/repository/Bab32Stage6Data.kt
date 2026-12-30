@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u32_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间打扫得真干净",
+        targetPinyin = "Fángjiān dǎsǎo de zhēn gānjìng",
+        targetTranslation = "Kamarnya dibersihkan hingga sangat bersih.",
+        dialogueSpeakerText = "衣服弄脏了快洗",
+        dialogueSpeakerPinyin = "Yīfu nòngzāng le kuài xǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("真:zhēn", "干净:gānjìng", "得:de", "打扫:dǎsǎo", "房间:Fángjiān"),
+        correctAnswer = "房间,打扫,得,真,干净",
+        audioToSpeak = "房间打扫得真干净。"
+    ),
+    Exercise(
+        id = "u32_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "衣服弄脏了快洗",
+        targetPinyin = "Yīfu nòngzāng le kuài xǐ",
+        targetTranslation = "Bajunya kena kotor, cepat dicuci.",
+        dialogueSpeakerText = "房间打扫得真干净",
+        dialogueSpeakerPinyin = "Fángjiān dǎsǎo de zhēn gānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("弄脏:nòngzāng", "洗:xǐ", "了:le", "衣服:Yīfu", "快:kuài"),
+        correctAnswer = "衣服,弄脏,了,快,洗",
+        audioToSpeak = "衣服弄脏了快洗。"
+    ),
+    Exercise(
+        id = "u32_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间打扫得真干净",
+        targetPinyin = "Fángjiān dǎsǎo de zhēn gānjìng",
+        targetTranslation = "Kamarnya dibersihkan hingga sangat bersih.",
+        sentenceWithBlank = "____ 打扫 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间:Fángjiān", "干净:gānjìng", "真:zhēn", "得:de"),
+        correctAnswer = "房间,干净",
+        audioToSpeak = "房间打扫得真干净。"
+    ),
+    Exercise(
+        id = "u32_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "衣服弄脏了快洗",
+        targetPinyin = "Yīfu nòngzāng le kuài xǐ",
+        targetTranslation = "Bajunya kena kotor, cepat dicuci.",
+        sentenceWithBlank = "____ 弄脏 了 快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("衣服:Yīfu", "洗:xǐ", "弄脏:nòngzāng", "了:le"),
+        correctAnswer = "衣服,洗",
+        audioToSpeak = "衣服弄脏了快洗。"
+    ),
+    Exercise(
         id = "u32_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

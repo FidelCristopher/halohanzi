@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u49_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的晚霞美极了",
+        targetPinyin = "Jīntiān de wǎnxiá měijí le",
+        targetTranslation = "Awan senja hari ini amat sangat indah.",
+        dialogueSpeakerText = "这件外套穿起来挺暖和",
+        dialogueSpeakerPinyin = "Zhèjiàn wàitàochuān qǐlái tǐng nuǎnhuo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("美极:měijí", "今天:Jīntiān", "的:de", "了:le", "晚霞:wǎnxiá"),
+        correctAnswer = "今天,的,晚霞,美极,了",
+        audioToSpeak = "今天的晚霞美极了。"
+    ),
+    Exercise(
+        id = "u49_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件外套穿起来挺暖和",
+        targetPinyin = "Zhèjiàn wàitàochuān qǐlái tǐng nuǎnhuo",
+        targetTranslation = "Jaket ini dipakai terasa cukup hangat.",
+        dialogueSpeakerText = "今天的晚霞美极了",
+        dialogueSpeakerPinyin = "Jīntiān de wǎnxiá měijí le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("暖和:nuǎnhuo", "挺:tǐng", "这件:Zhèjiàn", "起来:qǐlái", "外套穿:wàitàochuān"),
+        correctAnswer = "这件,外套穿,起来,挺,暖和",
+        audioToSpeak = "这件外套穿起来挺暖和。"
+    ),
+    Exercise(
+        id = "u49_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的晚霞美极了",
+        targetPinyin = "Jīntiān de wǎnxiá měijí le",
+        targetTranslation = "Awan senja hari ini amat sangat indah.",
+        sentenceWithBlank = "____ 的 晚霞 美极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了:le", "美极:měijí", "的:de"),
+        correctAnswer = "今天,了",
+        audioToSpeak = "今天的晚霞美极了。"
+    ),
+    Exercise(
+        id = "u49_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件外套穿起来挺暖和",
+        targetPinyin = "Zhèjiàn wàitàochuān qǐlái tǐng nuǎnhuo",
+        targetTranslation = "Jaket ini dipakai terasa cukup hangat.",
+        sentenceWithBlank = "____ 外套穿 起来 挺 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件:Zhèjiàn", "暖和:nuǎnhuo", "挺:tǐng", "起来:qǐlái"),
+        correctAnswer = "这件,暖和",
+        audioToSpeak = "这件外套穿起来挺暖和。"
+    ),
+    Exercise(
         id = "u49_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

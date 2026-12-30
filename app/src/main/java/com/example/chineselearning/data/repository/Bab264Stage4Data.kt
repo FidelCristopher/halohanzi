@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u264_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然各省方言不同但大家都说普通话",
+        targetPinyin = "Suīrán gèshěng fāngyán bùtóng dàn dàjiādōu shuō Pǔtōnghuà",
+        targetTranslation = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku.",
+        dialogueSpeakerText = "我很喜欢品尝不同地方的特色小吃",
+        dialogueSpeakerPinyin = "Wǒhěn xǐhuan pǐncháng bùtóng dìfāng de tèsè xiǎochī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("方言:fāngyán", "不同:bùtóng", "大家都:dàjiādōu", "各省:gèshěng", "普通话:Pǔtōnghuà", "虽然:Suīrán", "说:shuō", "但:dàn"),
+        correctAnswer = "虽然,各省,方言,不同,但,大家都,说,普通话",
+        audioToSpeak = "虽然各省方言不同但大家都说普通话。"
+    ),
+    Exercise(
+        id = "u264_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢品尝不同地方的特色小吃",
+        targetPinyin = "Wǒhěn xǐhuan pǐncháng bùtóng dìfāng de tèsè xiǎochī",
+        targetTranslation = "Saya sangat suka mencicipi jajanan khas dari berbagai daerah.",
+        dialogueSpeakerText = "虽然各省方言不同但大家都说普通话",
+        dialogueSpeakerPinyin = "Suīrán gèshěng fāngyán bùtóng dàn dàjiādōu shuō Pǔtōnghuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("特色:tèsè", "小吃:xiǎochī", "品尝:pǐncháng", "我很:Wǒhěn", "喜欢:xǐhuan", "的:de", "不同:bùtóng", "地方:dìfāng"),
+        correctAnswer = "我很,喜欢,品尝,不同,地方,的,特色,小吃",
+        audioToSpeak = "我很喜欢品尝不同地方的特色小吃。"
+    ),
+    Exercise(
+        id = "u264_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然各省方言不同但大家都说普通话",
+        targetPinyin = "Suīrán gèshěng fāngyán bùtóng dàn dàjiādōu shuō Pǔtōnghuà",
+        targetTranslation = "Meski dialek tiap provinsi berbeda, semua berbicara bahasa Mandarin baku.",
+        sentenceWithBlank = "____ 各省 方言 不同 但 大家都 说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "普通话:Pǔtōnghuà", "方言:fāngyán", "不同:bùtóng"),
+        correctAnswer = "虽然,普通话",
+        audioToSpeak = "虽然各省方言不同但大家都说普通话。"
+    ),
+    Exercise(
+        id = "u264_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢品尝不同地方的特色小吃",
+        targetPinyin = "Wǒhěn xǐhuan pǐncháng bùtóng dìfāng de tèsè xiǎochī",
+        targetTranslation = "Saya sangat suka mencicipi jajanan khas dari berbagai daerah.",
+        sentenceWithBlank = "____ 喜欢 品尝 不同 地方 的 特色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我很:Wǒhěn", "小吃:xiǎochī", "特色:tèsè", "品尝:pǐncháng"),
+        correctAnswer = "我很,小吃",
+        audioToSpeak = "我很喜欢品尝不同地方的特色小吃。"
+    ),
+    Exercise(
         id = "u264_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

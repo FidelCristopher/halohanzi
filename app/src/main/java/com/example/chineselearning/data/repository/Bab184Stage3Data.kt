@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u184_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我给你点赞。",
+        targetPinyin = "Wǒ gěi nǐ diǎnzàn.",
+        targetTranslation = "Saya memberi jempol untukmu.",
+        dialogueSpeakerText = "经理批准了计划。",
+        dialogueSpeakerPinyin = "Jīnglǐ pīzhǔn le jìhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("给:gěi", "你:nǐ", "点赞。:diǎnzàn.", "我:Wǒ"),
+        correctAnswer = "我,给,你,点赞。",
+        audioToSpeak = "我给你点赞。"
+    ),
+    Exercise(
+        id = "u184_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经理批准了计划。",
+        targetPinyin = "Jīnglǐ pīzhǔn le jìhuà.",
+        targetTranslation = "Manajer menyetujui rencana tersebut.",
+        dialogueSpeakerText = "我给你点赞。",
+        dialogueSpeakerPinyin = "Wǒ gěi nǐ diǎnzàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("批准:pīzhǔn", "经理:Jīnglǐ", "了:le", "计划。:jìhuà."),
+        correctAnswer = "经理,批准,了,计划。",
+        audioToSpeak = "经理批准了计划。"
+    ),
+    Exercise(
+        id = "u184_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我给你点赞。",
+        targetPinyin = "Wǒ gěi nǐ diǎnzàn.",
+        targetTranslation = "Saya memberi jempol untukmu.",
+        sentenceWithBlank = "____ 给 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "点赞。:diǎnzàn.", "给:gěi", "你:nǐ"),
+        correctAnswer = "我,点赞。",
+        audioToSpeak = "我给你点赞。"
+    ),
+    Exercise(
+        id = "u184_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经理批准了计划。",
+        targetPinyin = "Jīnglǐ pīzhǔn le jìhuà.",
+        targetTranslation = "Manajer menyetujui rencana tersebut.",
+        sentenceWithBlank = "____ 批准 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经理:Jīnglǐ", "计划。:jìhuà.", "批准:pīzhǔn", "了:le"),
+        correctAnswer = "经理,计划。",
+        audioToSpeak = "经理批准了计划。"
+    ),
+    Exercise(
         id = "u184_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

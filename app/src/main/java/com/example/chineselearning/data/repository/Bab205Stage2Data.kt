@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u205_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "评委们对她的创意表示高度赞赏",
+        targetPinyin = "Píngwěi men duì tā de chuàngyì biǎoshì gāodù zànshǎng",
+        targetTranslation = "Para juri menyampaikan apresiasi tinggi pada kreativitasnya.",
+        dialogueSpeakerText = "大家一致赞同这个切实可行的提议",
+        dialogueSpeakerPinyin = "Dàjiā yízhì zàntóng zhège qièshí kěxíng de tíyì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("创意:chuàngyì", "高度:gāodù", "表示:biǎoshì", "她:tā", "评委:Píngwěi", "的:de", "们:men", "对:duì", "赞赏:zànshǎng"),
+        correctAnswer = "评委,们,对,她,的,创意,表示,高度,赞赏",
+        audioToSpeak = "评委们对她的创意表示高度赞赏"
+    ),
+    Exercise(
+        id = "u205_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一致赞同这个切实可行的提议",
+        targetPinyin = "Dàjiā yízhì zàntóng zhège qièshí kěxíng de tíyì",
+        targetTranslation = "Semua serempak menyetujui usulan yang layak ini.",
+        dialogueSpeakerText = "评委们对她的创意表示高度赞赏",
+        dialogueSpeakerPinyin = "Píngwěi men duì tā de chuàngyì biǎoshì gāodù zànshǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一致:yízhì", "切实:qièshí", "这个:zhège", "可行:kěxíng", "大家:Dàjiā", "提议:tíyì", "赞同:zàntóng", "的:de"),
+        correctAnswer = "大家,一致,赞同,这个,切实,可行,的,提议",
+        audioToSpeak = "大家一致赞同这个切实可行的提议"
+    ),
+    Exercise(
+        id = "u205_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "评委们对她的创意表示高度赞赏",
+        targetPinyin = "Píngwěi men duì tā de chuàngyì biǎoshì gāodù zànshǎng",
+        targetTranslation = "Para juri menyampaikan apresiasi tinggi pada kreativitasnya.",
+        sentenceWithBlank = "____ 们 对 她 的 创意 表示 高度 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("评委:Píngwěi", "赞赏:zànshǎng", "创意:chuàngyì", "高度:gāodù"),
+        correctAnswer = "评委,赞赏",
+        audioToSpeak = "评委们对她的创意表示高度赞赏"
+    ),
+    Exercise(
+        id = "u205_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一致赞同这个切实可行的提议",
+        targetPinyin = "Dàjiā yízhì zàntóng zhège qièshí kěxíng de tíyì",
+        targetTranslation = "Semua serempak menyetujui usulan yang layak ini.",
+        sentenceWithBlank = "____ 一致 赞同 这个 切实 可行 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "提议:tíyì", "一致:yízhì", "切实:qièshí"),
+        correctAnswer = "大家,提议",
+        audioToSpeak = "大家一致赞同这个切实可行的提议"
+    ),
+    Exercise(
         id = "u205_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

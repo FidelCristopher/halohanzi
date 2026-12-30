@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u60_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是重点。",
+        targetPinyin = "Zhè shì zhòngdiǎn.",
+        targetTranslation = "Ini adalah poin utamanya.",
+        dialogueSpeakerText = "我帮你提包。",
+        dialogueSpeakerPinyin = "Wǒ bāng nǐ tí bāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "重点。:zhòngdiǎn.", "这:Zhè"),
+        correctAnswer = "这,是,重点。",
+        audioToSpeak = "这是重点。"
+    ),
+    Exercise(
+        id = "u60_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我帮你提包。",
+        targetPinyin = "Wǒ bāng nǐ tí bāo.",
+        targetTranslation = "Saya bantu kamu menjinjing tas.",
+        dialogueSpeakerText = "这是重点。",
+        dialogueSpeakerPinyin = "Zhè shì zhòngdiǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "包。:bāo.", "帮:bāng", "提:tí", "你:nǐ"),
+        correctAnswer = "我,帮,你,提,包。",
+        audioToSpeak = "我帮你提包。"
+    ),
+    Exercise(
+        id = "u60_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是重点。",
+        targetPinyin = "Zhè shì zhòngdiǎn.",
+        targetTranslation = "Ini adalah poin utamanya.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "重点。:zhòngdiǎn.", "是:shì", "我:Wǒ"),
+        correctAnswer = "这,重点。",
+        audioToSpeak = "这是重点。"
+    ),
+    Exercise(
+        id = "u60_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我帮你提包。",
+        targetPinyin = "Wǒ bāng nǐ tí bāo.",
+        targetTranslation = "Saya bantu kamu menjinjing tas.",
+        sentenceWithBlank = "____ 帮 你 提 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "包。:bāo.", "帮:bāng", "提:tí"),
+        correctAnswer = "我,包。",
+        audioToSpeak = "我帮你提包。"
+    ),
+    Exercise(
         id = "u60_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

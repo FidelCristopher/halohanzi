@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u24_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她这次考得很好",
+        targetPinyin = "Tā zhècì kǎode hěn hǎo",
+        targetTranslation = "Kali ini nilai ujiannya sangat bagus.",
+        dialogueSpeakerText = "下周有汉语考试",
+        dialogueSpeakerPinyin = "Xiàzhōu yǒu Hànyǔ kǎoshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好:hǎo", "考得:kǎode", "这次:zhècì", "她:Tā", "很:hěn"),
+        correctAnswer = "她,这次,考得,很,好",
+        audioToSpeak = "她这次考得很好。"
+    ),
+    Exercise(
+        id = "u24_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下周有汉语考试",
+        targetPinyin = "Xiàzhōu yǒu Hànyǔ kǎoshì",
+        targetTranslation = "Minggu depan ada ujian bahasa Mandarin.",
+        dialogueSpeakerText = "她这次考得很好",
+        dialogueSpeakerPinyin = "Tā zhècì kǎode hěn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "下周:Xiàzhōu", "汉语:Hànyǔ", "考试:kǎoshì"),
+        correctAnswer = "下周,有,汉语,考试",
+        audioToSpeak = "下周有汉语考试。"
+    ),
+    Exercise(
+        id = "u24_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她这次考得很好",
+        targetPinyin = "Tā zhècì kǎode hěn hǎo",
+        targetTranslation = "Kali ini nilai ujiannya sangat bagus.",
+        sentenceWithBlank = "____ 这次 考得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好:hǎo", "考得:kǎode", "这次:zhècì"),
+        correctAnswer = "她,好",
+        audioToSpeak = "她这次考得很好。"
+    ),
+    Exercise(
+        id = "u24_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下周有汉语考试",
+        targetPinyin = "Xiàzhōu yǒu Hànyǔ kǎoshì",
+        targetTranslation = "Minggu depan ada ujian bahasa Mandarin.",
+        sentenceWithBlank = "____ 有 汉语 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下周:Xiàzhōu", "考试:kǎoshì", "有:yǒu", "汉语:Hànyǔ"),
+        correctAnswer = "下周,考试",
+        audioToSpeak = "下周有汉语考试。"
+    ),
+    Exercise(
         id = "u24_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

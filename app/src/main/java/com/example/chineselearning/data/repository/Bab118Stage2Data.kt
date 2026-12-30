@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u118_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "家里没有大米了。",
+        targetPinyin = "Jiālǐ méiyǒu dàmǐ le.",
+        targetTranslation = "Di rumah sudah tidak ada beras.",
+        dialogueSpeakerText = "树上结满了果实。",
+        dialogueSpeakerPinyin = "Shùshàng jiémǎn le guǒshí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("家里:Jiālǐ", "没有:méiyǒu", "了。:le.", "大米:dàmǐ"),
+        correctAnswer = "家里,没有,大米,了。",
+        audioToSpeak = "家里没有大米了。"
+    ),
+    Exercise(
+        id = "u118_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "树上结满了果实。",
+        targetPinyin = "Shùshàng jiémǎn le guǒshí.",
+        targetTranslation = "Di atas pohon penuh dengan buah.",
+        dialogueSpeakerText = "家里没有大米了。",
+        dialogueSpeakerPinyin = "Jiālǐ méiyǒu dàmǐ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("果实。:guǒshí.", "树上:Shùshàng", "结满:jiémǎn", "了:le"),
+        correctAnswer = "树上,结满,了,果实。",
+        audioToSpeak = "树上结满了果实。"
+    ),
+    Exercise(
+        id = "u118_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "家里没有大米了。",
+        targetPinyin = "Jiālǐ méiyǒu dàmǐ le.",
+        targetTranslation = "Di rumah sudah tidak ada beras.",
+        sentenceWithBlank = "____ 没有 大米 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("家里:Jiālǐ", "了。:le.", "没有:méiyǒu", "大米:dàmǐ"),
+        correctAnswer = "家里,了。",
+        audioToSpeak = "家里没有大米了。"
+    ),
+    Exercise(
+        id = "u118_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "树上结满了果实。",
+        targetPinyin = "Shùshàng jiémǎn le guǒshí.",
+        targetTranslation = "Di atas pohon penuh dengan buah.",
+        sentenceWithBlank = "____ 结满 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("树上:Shùshàng", "果实。:guǒshí.", "结满:jiémǎn", "了:le"),
+        correctAnswer = "树上,果实。",
+        audioToSpeak = "树上结满了果实。"
+    ),
+    Exercise(
         id = "u118_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u135_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我昨晚失眠了。",
+        targetPinyin = "Wǒ zuówǎn shīmián le.",
+        targetTranslation = "Saya semalam mengalami insomnia.",
+        dialogueSpeakerText = "充足睡眠很重要。",
+        dialogueSpeakerPinyin = "Chōngzú shuìmián hěn zhòngyào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("昨晚:zuówǎn", "了。:le.", "失眠:shīmián", "我:Wǒ"),
+        correctAnswer = "我,昨晚,失眠,了。",
+        audioToSpeak = "我昨晚失眠了。"
+    ),
+    Exercise(
+        id = "u135_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "充足睡眠很重要。",
+        targetPinyin = "Chōngzú shuìmián hěn zhòngyào.",
+        targetTranslation = "Tidur yang cukup sangat penting.",
+        dialogueSpeakerText = "我昨晚失眠了。",
+        dialogueSpeakerPinyin = "Wǒ zuówǎn shīmián le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("充足:Chōngzú", "很:hěn", "重要。:zhòngyào.", "睡眠:shuìmián"),
+        correctAnswer = "充足,睡眠,很,重要。",
+        audioToSpeak = "充足睡眠很重要。"
+    ),
+    Exercise(
+        id = "u135_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我昨晚失眠了。",
+        targetPinyin = "Wǒ zuówǎn shīmián le.",
+        targetTranslation = "Saya semalam mengalami insomnia.",
+        sentenceWithBlank = "____ 昨晚 失眠 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "昨晚:zuówǎn", "失眠:shīmián"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我昨晚失眠了。"
+    ),
+    Exercise(
+        id = "u135_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "充足睡眠很重要。",
+        targetPinyin = "Chōngzú shuìmián hěn zhòngyào.",
+        targetTranslation = "Tidur yang cukup sangat penting.",
+        sentenceWithBlank = "____ 睡眠 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("充足:Chōngzú", "重要。:zhòngyào.", "很:hěn", "睡眠:shuìmián"),
+        correctAnswer = "充足,重要。",
+        audioToSpeak = "充足睡眠很重要。"
+    ),
+    Exercise(
         id = "u135_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

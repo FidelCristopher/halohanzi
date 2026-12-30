@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u143_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校距这里很近。",
+        targetPinyin = "Xuéxiào jù zhèlǐ hěn jìn.",
+        targetTranslation = "Sekolah berjarak sangat dekat dari sini.",
+        dialogueSpeakerText = "他坐长途汽车。",
+        dialogueSpeakerPinyin = "Tā zuò chángtú qìchē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:zhèlǐ", "学校:Xuéxiào", "很:hěn", "近。:jìn.", "距:jù"),
+        correctAnswer = "学校,距,这里,很,近。",
+        audioToSpeak = "学校距这里很近。"
+    ),
+    Exercise(
+        id = "u143_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他坐长途汽车。",
+        targetPinyin = "Tā zuò chángtú qìchē.",
+        targetTranslation = "Dia naik bus jarak jauh.",
+        dialogueSpeakerText = "学校距这里很近。",
+        dialogueSpeakerPinyin = "Xuéxiào jù zhèlǐ hěn jìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "汽车。:qìchē.", "坐:zuò", "长途:chángtú"),
+        correctAnswer = "他,坐,长途,汽车。",
+        audioToSpeak = "他坐长途汽车。"
+    ),
+    Exercise(
+        id = "u143_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校距这里很近。",
+        targetPinyin = "Xuéxiào jù zhèlǐ hěn jìn.",
+        targetTranslation = "Sekolah berjarak sangat dekat dari sini.",
+        sentenceWithBlank = "____ 距 这里 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "近。:jìn.", "这里:zhèlǐ", "很:hěn"),
+        correctAnswer = "学校,近。",
+        audioToSpeak = "学校距这里很近。"
+    ),
+    Exercise(
+        id = "u143_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他坐长途汽车。",
+        targetPinyin = "Tā zuò chángtú qìchē.",
+        targetTranslation = "Dia naik bus jarak jauh.",
+        sentenceWithBlank = "____ 坐 长途 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "汽车。:qìchē.", "坐:zuò", "长途:chángtú"),
+        correctAnswer = "他,汽车。",
+        audioToSpeak = "他坐长途汽车。"
+    ),
+    Exercise(
         id = "u143_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

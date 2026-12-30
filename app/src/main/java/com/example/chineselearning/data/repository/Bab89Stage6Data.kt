@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u89_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥很会打乒乓球。",
+        targetPinyin = "Gēge hěn huì dǎ pīngpāngqiú.",
+        targetTranslation = "Kakak sangat pandai bermain pingpong.",
+        dialogueSpeakerText = "请转发这条消息。",
+        dialogueSpeakerPinyin = "Qǐng zhuǎnfā zhè tiáo xiāoxi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("乒乓球。:pīngpāngqiú.", "打:dǎ", "会:huì", "哥哥:Gēge", "很:hěn"),
+        correctAnswer = "哥哥,很,会,打,乒乓球。",
+        audioToSpeak = "哥哥很会打乒乓球。"
+    ),
+    Exercise(
+        id = "u89_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请转发这条消息。",
+        targetPinyin = "Qǐng zhuǎnfā zhè tiáo xiāoxi.",
+        targetTranslation = "Tolong teruskan pesan ini.",
+        dialogueSpeakerText = "哥哥很会打乒乓球。",
+        dialogueSpeakerPinyin = "Gēge hěn huì dǎ pīngpāngqiú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("消息。:xiāoxi.", "条:tiáo", "转发:zhuǎnfā", "请:Qǐng", "这:zhè"),
+        correctAnswer = "请,转发,这,条,消息。",
+        audioToSpeak = "请转发这条消息。"
+    ),
+    Exercise(
+        id = "u89_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥很会打乒乓球。",
+        targetPinyin = "Gēge hěn huì dǎ pīngpāngqiú.",
+        targetTranslation = "Kakak sangat pandai bermain pingpong.",
+        sentenceWithBlank = "____ 很 会 打 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "乒乓球。:pīngpāngqiú.", "打:dǎ", "会:huì"),
+        correctAnswer = "哥哥,乒乓球。",
+        audioToSpeak = "哥哥很会打乒乓球。"
+    ),
+    Exercise(
+        id = "u89_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请转发这条消息。",
+        targetPinyin = "Qǐng zhuǎnfā zhè tiáo xiāoxi.",
+        targetTranslation = "Tolong teruskan pesan ini.",
+        sentenceWithBlank = "____ 转发 这 条 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "消息。:xiāoxi.", "条:tiáo", "转发:zhuǎnfā"),
+        correctAnswer = "请,消息。",
+        audioToSpeak = "请转发这条消息。"
+    ),
+    Exercise(
         id = "u89_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

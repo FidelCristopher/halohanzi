@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u210_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨后走路小心别把泥溅到裤子上",
+        targetPinyin = "Yǔ hòu zǒulù xiǎoxīn bié bǎ ní jiàn dào kùzi shàng",
+        targetTranslation = "Berjalan setelah hujan hati-hati jangan sampai lumpur memercik ke celana.",
+        dialogueSpeakerText = "泼水节上人们互相泼水送出祝福",
+        dialogueSpeakerPinyin = "Pōshuǐjié shàng rénmen hùxiāng pō shuǐ sòngchū zhùfú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("溅:jiàn", "裤子:kùzi", "上:shàng", "小心:xiǎoxīn", "雨:Yǔ", "走路:zǒulù", "后:hòu", "把:bǎ", "泥:ní", "到:dào", "别:bié"),
+        correctAnswer = "雨,后,走路,小心,别,把,泥,溅,到,裤子,上",
+        audioToSpeak = "雨后走路小心别把泥溅到裤子上"
+    ),
+    Exercise(
+        id = "u210_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "泼水节上人们互相泼水送出祝福",
+        targetPinyin = "Pōshuǐjié shàng rénmen hùxiāng pō shuǐ sòngchū zhùfú",
+        targetTranslation = "Di Festival Siram Air orang saling menyiram air mengirim doa.",
+        dialogueSpeakerText = "雨后走路小心别把泥溅到裤子上",
+        dialogueSpeakerPinyin = "Yǔ hòu zǒulù xiǎoxīn bié bǎ ní jiàn dào kùzi shàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("泼:pō", "水:shuǐ", "泼水节:Pōshuǐjié", "送出:sòngchū", "祝福:zhùfú", "互相:hùxiāng", "人们:rénmen", "上:shàng"),
+        correctAnswer = "泼水节,上,人们,互相,泼,水,送出,祝福",
+        audioToSpeak = "泼水节上人们互相泼水送出祝福"
+    ),
+    Exercise(
+        id = "u210_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨后走路小心别把泥溅到裤子上",
+        targetPinyin = "Yǔ hòu zǒulù xiǎoxīn bié bǎ ní jiàn dào kùzi shàng",
+        targetTranslation = "Berjalan setelah hujan hati-hati jangan sampai lumpur memercik ke celana.",
+        sentenceWithBlank = "____ 后 走路 小心 别 把 泥 溅 到 裤子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨:Yǔ", "上:shàng", "溅:jiàn", "裤子:kùzi"),
+        correctAnswer = "雨,上",
+        audioToSpeak = "雨后走路小心别把泥溅到裤子上"
+    ),
+    Exercise(
+        id = "u210_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "泼水节上人们互相泼水送出祝福",
+        targetPinyin = "Pōshuǐjié shàng rénmen hùxiāng pō shuǐ sòngchū zhùfú",
+        targetTranslation = "Di Festival Siram Air orang saling menyiram air mengirim doa.",
+        sentenceWithBlank = "____ 上 人们 互相 泼 水 送出 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("泼水节:Pōshuǐjié", "祝福:zhùfú", "泼:pō", "水:shuǐ"),
+        correctAnswer = "泼水节,祝福",
+        audioToSpeak = "泼水节上人们互相泼水送出祝福"
+    ),
+    Exercise(
         id = "u210_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

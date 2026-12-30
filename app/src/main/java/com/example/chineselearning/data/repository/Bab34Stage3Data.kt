@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u34_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请尝一口这道菜",
+        targetPinyin = "Qǐngcháng yìkǒu zhè dào cài",
+        targetTranslation = "Silakan cicipi sesendok hidangan ini.",
+        dialogueSpeakerText = "服务员请给我菜单",
+        dialogueSpeakerPinyin = "Fúwùyuán qǐng gěi wǒ càidān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("菜:cài", "请尝:Qǐngcháng", "这:zhè", "一口:yìkǒu", "道:dào"),
+        correctAnswer = "请尝,一口,这,道,菜",
+        audioToSpeak = "请尝一口这道菜。"
+    ),
+    Exercise(
+        id = "u34_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "服务员请给我菜单",
+        targetPinyin = "Fúwùyuán qǐng gěi wǒ càidān",
+        targetTranslation = "Pelayan, tolong berikan saya buku menu.",
+        dialogueSpeakerText = "请尝一口这道菜",
+        dialogueSpeakerPinyin = "Qǐngcháng yìkǒu zhè dào cài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("服务员:Fúwùyuán", "给:gěi", "我:wǒ", "菜单:càidān", "请:qǐng"),
+        correctAnswer = "服务员,请,给,我,菜单",
+        audioToSpeak = "服务员请给我菜单。"
+    ),
+    Exercise(
+        id = "u34_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请尝一口这道菜",
+        targetPinyin = "Qǐngcháng yìkǒu zhè dào cài",
+        targetTranslation = "Silakan cicipi sesendok hidangan ini.",
+        sentenceWithBlank = "____ 一口 这 道 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请尝:Qǐngcháng", "菜:cài", "这:zhè", "一口:yìkǒu"),
+        correctAnswer = "请尝,菜",
+        audioToSpeak = "请尝一口这道菜。"
+    ),
+    Exercise(
+        id = "u34_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "服务员请给我菜单",
+        targetPinyin = "Fúwùyuán qǐng gěi wǒ càidān",
+        targetTranslation = "Pelayan, tolong berikan saya buku menu.",
+        sentenceWithBlank = "____ 请 给 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("服务员:Fúwùyuán", "菜单:càidān", "给:gěi", "我:wǒ"),
+        correctAnswer = "服务员,菜单",
+        audioToSpeak = "服务员请给我菜单。"
+    ),
+    Exercise(
         id = "u34_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

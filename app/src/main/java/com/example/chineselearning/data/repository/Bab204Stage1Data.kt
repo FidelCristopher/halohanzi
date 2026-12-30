@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u204_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座博物馆展示了丰富的地方民俗",
+        targetPinyin = "Zhè zuò bówùguǎn zhǎnshì le fēngfù de dìfāng mínsú",
+        targetTranslation = "Museum ini memamerkan adat rakyat daerah yang kaya.",
+        dialogueSpeakerText = "剪纸是中国历史悠久的民间艺术",
+        dialogueSpeakerPinyin = "Jiǎnzhǐ shì Zhōngguó lìshǐ yōujiǔ de mínjiān yìshù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "座:zuò", "展示:zhǎnshì", "地方:dìfāng", "丰富:fēngfù", "民俗:mínsú", "的:de", "了:le", "博物馆:bówùguǎn"),
+        correctAnswer = "这,座,博物馆,展示,了,丰富,的,地方,民俗",
+        audioToSpeak = "这座博物馆展示了丰富的地方民俗"
+    ),
+    Exercise(
+        id = "u204_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "剪纸是中国历史悠久的民间艺术",
+        targetPinyin = "Jiǎnzhǐ shì Zhōngguó lìshǐ yōujiǔ de mínjiān yìshù",
+        targetTranslation = "Seni gunting kertas adalah seni rakyat Tiongkok yang bersejarah panjang.",
+        dialogueSpeakerText = "这座博物馆展示了丰富的地方民俗",
+        dialogueSpeakerPinyin = "Zhè zuò bówùguǎn zhǎnshì le fēngfù de dìfāng mínsú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中国:Zhōngguó", "民间:mínjiān", "艺术:yìshù", "历史:lìshǐ", "是:shì", "悠久:yōujiǔ", "剪纸:Jiǎnzhǐ", "的:de"),
+        correctAnswer = "剪纸,是,中国,历史,悠久,的,民间,艺术",
+        audioToSpeak = "剪纸是中国历史悠久的民间艺术"
+    ),
+    Exercise(
+        id = "u204_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座博物馆展示了丰富的地方民俗",
+        targetPinyin = "Zhè zuò bówùguǎn zhǎnshì le fēngfù de dìfāng mínsú",
+        targetTranslation = "Museum ini memamerkan adat rakyat daerah yang kaya.",
+        sentenceWithBlank = "____ 座 博物馆 展示 了 丰富 的 地方 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "民俗:mínsú", "座:zuò", "展示:zhǎnshì"),
+        correctAnswer = "这,民俗",
+        audioToSpeak = "这座博物馆展示了丰富的地方民俗"
+    ),
+    Exercise(
+        id = "u204_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "剪纸是中国历史悠久的民间艺术",
+        targetPinyin = "Jiǎnzhǐ shì Zhōngguó lìshǐ yōujiǔ de mínjiān yìshù",
+        targetTranslation = "Seni gunting kertas adalah seni rakyat Tiongkok yang bersejarah panjang.",
+        sentenceWithBlank = "____ 是 中国 历史 悠久 的 民间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("剪纸:Jiǎnzhǐ", "艺术:yìshù", "中国:Zhōngguó", "民间:mínjiān"),
+        correctAnswer = "剪纸,艺术",
+        audioToSpeak = "剪纸是中国历史悠久的民间艺术"
+    ),
+    Exercise(
         id = "u204_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

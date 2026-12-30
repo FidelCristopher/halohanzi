@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u242_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过三天谈判双方终于达成协议",
+        targetPinyin = "Jīngguò sāntiān tánpàn shuāngfāng zhōngyú dáchéng xiéyì",
+        targetTranslation = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan.",
+        dialogueSpeakerText = "午休时同事们正在谈论新上映的电影",
+        dialogueSpeakerPinyin = "Wǔxiū shí tóngshìmen zhèngzài tánlùn xīn shàngyìngde diànyǐng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("双方:shuāngfāng", "终于:zhōngyú", "谈判:tánpàn", "协议:xiéyì", "达成:dáchéng", "三天:sāntiān", "经过:Jīngguò"),
+        correctAnswer = "经过,三天,谈判,双方,终于,达成,协议",
+        audioToSpeak = "经过三天谈判双方终于达成协议。"
+    ),
+    Exercise(
+        id = "u242_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "午休时同事们正在谈论新上映的电影",
+        targetPinyin = "Wǔxiū shí tóngshìmen zhèngzài tánlùn xīn shàngyìngde diànyǐng",
+        targetTranslation = "Saat istirahat siang, rekan kerja sedang membicarakan film yang baru tayang.",
+        dialogueSpeakerText = "经过三天谈判双方终于达成协议",
+        dialogueSpeakerPinyin = "Jīngguò sāntiān tánpàn shuāngfāng zhōngyú dáchéng xiéyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时:shí", "电影:diànyǐng", "谈论:tánlùn", "上映的:shàngyìngde", "同事们:tóngshìmen", "正在:zhèngzài", "新:xīn", "午休:Wǔxiū"),
+        correctAnswer = "午休,时,同事们,正在,谈论,新,上映的,电影",
+        audioToSpeak = "午休时同事们正在谈论新上映的电影。"
+    ),
+    Exercise(
+        id = "u242_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过三天谈判双方终于达成协议",
+        targetPinyin = "Jīngguò sāntiān tánpàn shuāngfāng zhōngyú dáchéng xiéyì",
+        targetTranslation = "Setelah tiga hari bernegosiasi, kedua pihak akhirnya mencapai kesepakatan.",
+        sentenceWithBlank = "____ 三天 谈判 双方 终于 达成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "协议:xiéyì", "双方:shuāngfāng", "终于:zhōngyú"),
+        correctAnswer = "经过,协议",
+        audioToSpeak = "经过三天谈判双方终于达成协议。"
+    ),
+    Exercise(
+        id = "u242_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "午休时同事们正在谈论新上映的电影",
+        targetPinyin = "Wǔxiū shí tóngshìmen zhèngzài tánlùn xīn shàngyìngde diànyǐng",
+        targetTranslation = "Saat istirahat siang, rekan kerja sedang membicarakan film yang baru tayang.",
+        sentenceWithBlank = "____ 时 同事们 正在 谈论 新 上映的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("午休:Wǔxiū", "电影:diànyǐng", "时:shí", "谈论:tánlùn"),
+        correctAnswer = "午休,电影",
+        audioToSpeak = "午休时同事们正在谈论新上映的电影。"
+    ),
+    Exercise(
         id = "u242_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

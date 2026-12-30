@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u221_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "图片上的字太小了请放大一点看",
+        targetPinyin = "Túpiàn shàng de zì tài xiǎo le qǐng fàngdà yìdiǎn kàn",
+        targetTranslation = "Tulisan di gambar terlalu kecil, tolong perbesar sedikit.",
+        dialogueSpeakerText = "周末孩子们在草坪上开心地放飞风筝",
+        dialogueSpeakerPinyin = "Zhōumò háizi men zài cǎopíng shàng kāixīn de fàngfēi fēngzheng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看:kàn", "放大:fàngdà", "一点:yìdiǎn", "上:shàng", "字:zì", "请:qǐng", "的:de", "小:xiǎo", "图片:Túpiàn", "太:tài", "了:le"),
+        correctAnswer = "图片,上,的,字,太,小,了,请,放大,一点,看",
+        audioToSpeak = "图片上的字太小了请放大一点看"
+    ),
+    Exercise(
+        id = "u221_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末孩子们在草坪上开心地放飞风筝",
+        targetPinyin = "Zhōumò háizi men zài cǎopíng shàng kāixīn de fàngfēi fēngzheng",
+        targetTranslation = "Akhir pekan anak-anak gembira menerbangkan layangan di lapangan rumput.",
+        dialogueSpeakerText = "图片上的字太小了请放大一点看",
+        dialogueSpeakerPinyin = "Túpiàn shàng de zì tài xiǎo le qǐng fàngdà yìdiǎn kàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开心:kāixīn", "上:shàng", "周末:Zhōumò", "在:zài", "放飞:fàngfēi", "们:men", "风筝:fēngzheng", "孩子:háizi", "草坪:cǎopíng", "地:de"),
+        correctAnswer = "周末,孩子,们,在,草坪,上,开心,地,放飞,风筝",
+        audioToSpeak = "周末孩子们在草坪上开心地放飞风筝"
+    ),
+    Exercise(
+        id = "u221_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "图片上的字太小了请放大一点看",
+        targetPinyin = "Túpiàn shàng de zì tài xiǎo le qǐng fàngdà yìdiǎn kàn",
+        targetTranslation = "Tulisan di gambar terlalu kecil, tolong perbesar sedikit.",
+        sentenceWithBlank = "____ 上 的 字 太 小 了 请 放大 一点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("图片:Túpiàn", "看:kàn", "放大:fàngdà", "一点:yìdiǎn"),
+        correctAnswer = "图片,看",
+        audioToSpeak = "图片上的字太小了请放大一点看"
+    ),
+    Exercise(
+        id = "u221_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末孩子们在草坪上开心地放飞风筝",
+        targetPinyin = "Zhōumò háizi men zài cǎopíng shàng kāixīn de fàngfēi fēngzheng",
+        targetTranslation = "Akhir pekan anak-anak gembira menerbangkan layangan di lapangan rumput.",
+        sentenceWithBlank = "____ 孩子 们 在 草坪 上 开心 地 放飞 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "风筝:fēngzheng", "开心:kāixīn", "上:shàng"),
+        correctAnswer = "周末,风筝",
+        audioToSpeak = "周末孩子们在草坪上开心地放飞风筝"
+    ),
+    Exercise(
         id = "u221_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

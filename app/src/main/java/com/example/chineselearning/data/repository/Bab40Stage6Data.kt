@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u40_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "考前要认真复习",
+        targetPinyin = "Kǎoqián yào rènzhēn fùxí",
+        targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
+        dialogueSpeakerText = "他特别擅长学数学",
+        dialogueSpeakerPinyin = "Tā tèbié shàncháng xué shùxué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("考前:Kǎoqián", "复习:fùxí", "要:yào", "认真:rènzhēn"),
+        correctAnswer = "考前,要,认真,复习",
+        audioToSpeak = "考前要认真复习。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他特别擅长学数学",
+        targetPinyin = "Tā tèbié shàncháng xué shùxué",
+        targetTranslation = "Ia sangat mahir belajar matematika.",
+        dialogueSpeakerText = "考前要认真复习",
+        dialogueSpeakerPinyin = "Kǎoqián yào rènzhēn fùxí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("擅长:shàncháng", "他:Tā", "数学:shùxué", "特别:tèbié", "学:xué"),
+        correctAnswer = "他,特别,擅长,学,数学",
+        audioToSpeak = "他特别擅长学数学。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "考前要认真复习",
+        targetPinyin = "Kǎoqián yào rènzhēn fùxí",
+        targetTranslation = "Sebelum ujian harus tekun mengulang pelajaran.",
+        sentenceWithBlank = "____ 要 认真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("考前:Kǎoqián", "复习:fùxí", "要:yào", "认真:rènzhēn"),
+        correctAnswer = "考前,复习",
+        audioToSpeak = "考前要认真复习。"
+    ),
+    Exercise(
+        id = "u40_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他特别擅长学数学",
+        targetPinyin = "Tā tèbié shàncháng xué shùxué",
+        targetTranslation = "Ia sangat mahir belajar matematika.",
+        sentenceWithBlank = "____ 特别 擅长 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "数学:shùxué", "擅长:shàncháng", "特别:tèbié"),
+        correctAnswer = "他,数学",
+        audioToSpeak = "他特别擅长学数学。"
+    ),
+    Exercise(
         id = "u40_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

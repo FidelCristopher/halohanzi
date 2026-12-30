@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u90_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你今天真帅！",
+        targetPinyin = "Nǐ jīntiān zhēn shuài!",
+        targetTranslation = "Kamu hari ini sungguh tampan!",
+        dialogueSpeakerText = "我周末去理发。",
+        dialogueSpeakerPinyin = "Wǒ zhōumò qù lǐfà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("真:zhēn", "帅！:shuài!", "今天:jīntiān", "你:Nǐ"),
+        correctAnswer = "你,今天,真,帅！",
+        audioToSpeak = "你今天真帅！"
+    ),
+    Exercise(
+        id = "u90_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我周末去理发。",
+        targetPinyin = "Wǒ zhōumò qù lǐfà.",
+        targetTranslation = "Saya akhir pekan pergi potong rambut.",
+        dialogueSpeakerText = "你今天真帅！",
+        dialogueSpeakerPinyin = "Nǐ jīntiān zhēn shuài!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "理发。:lǐfà.", "周末:zhōumò", "我:Wǒ"),
+        correctAnswer = "我,周末,去,理发。",
+        audioToSpeak = "我周末去理发。"
+    ),
+    Exercise(
+        id = "u90_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你今天真帅！",
+        targetPinyin = "Nǐ jīntiān zhēn shuài!",
+        targetTranslation = "Kamu hari ini sungguh tampan!",
+        sentenceWithBlank = "____ 今天 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "帅！:shuài!", "真:zhēn", "今天:jīntiān"),
+        correctAnswer = "你,帅！",
+        audioToSpeak = "你今天真帅！"
+    ),
+    Exercise(
+        id = "u90_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我周末去理发。",
+        targetPinyin = "Wǒ zhōumò qù lǐfà.",
+        targetTranslation = "Saya akhir pekan pergi potong rambut.",
+        sentenceWithBlank = "____ 周末 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "理发。:lǐfà.", "去:qù", "周末:zhōumò"),
+        correctAnswer = "我,理发。",
+        audioToSpeak = "我周末去理发。"
+    ),
+    Exercise(
         id = "u90_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u88_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "杯子里水满了。",
+        targetPinyin = "Bēizi lǐ shuǐ mǎn le.",
+        targetTranslation = "Air di dalam gelas sudah penuh.",
+        dialogueSpeakerText = "这个菜油太多。",
+        dialogueSpeakerPinyin = "Zhège cài yóu tài duō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "里:lǐ", "杯子:Bēizi", "水:shuǐ", "满:mǎn"),
+        correctAnswer = "杯子,里,水,满,了。",
+        audioToSpeak = "杯子里水满了。"
+    ),
+    Exercise(
+        id = "u88_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个菜油太多。",
+        targetPinyin = "Zhège cài yóu tài duō.",
+        targetTranslation = "Masakan ini minyaknya terlalu banyak.",
+        dialogueSpeakerText = "杯子里水满了。",
+        dialogueSpeakerPinyin = "Bēizi lǐ shuǐ mǎn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("菜:cài", "太:tài", "油:yóu", "多。:duō.", "这个:Zhège"),
+        correctAnswer = "这个,菜,油,太,多。",
+        audioToSpeak = "这个菜油太多。"
+    ),
+    Exercise(
+        id = "u88_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "杯子里水满了。",
+        targetPinyin = "Bēizi lǐ shuǐ mǎn le.",
+        targetTranslation = "Air di dalam gelas sudah penuh.",
+        sentenceWithBlank = "____ 里 水 满 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("杯子:Bēizi", "了。:le.", "里:lǐ", "水:shuǐ"),
+        correctAnswer = "杯子,了。",
+        audioToSpeak = "杯子里水满了。"
+    ),
+    Exercise(
+        id = "u88_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个菜油太多。",
+        targetPinyin = "Zhège cài yóu tài duō.",
+        targetTranslation = "Masakan ini minyaknya terlalu banyak.",
+        sentenceWithBlank = "____ 菜 油 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "多。:duō.", "菜:cài", "太:tài"),
+        correctAnswer = "这个,多。",
+        audioToSpeak = "这个菜油太多。"
+    ),
+    Exercise(
         id = "u88_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

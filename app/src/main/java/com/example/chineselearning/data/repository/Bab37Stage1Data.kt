@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u37_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太阳从东边升起",
+        targetPinyin = "Tàiyáng cóng dōng biān shēngqǐ",
+        targetTranslation = "Matahari terbit dari arah timur.",
+        dialogueSpeakerText = "超市在学校西边",
+        dialogueSpeakerPinyin = "Chāoshì zài xuéxiào xī biān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("边:biān", "从:cóng", "升起:shēngqǐ", "东:dōng", "太阳:Tàiyáng"),
+        correctAnswer = "太阳,从,东,边,升起",
+        audioToSpeak = "太阳从东边升起。"
+    ),
+    Exercise(
+        id = "u37_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "超市在学校西边",
+        targetPinyin = "Chāoshì zài xuéxiào xī biān",
+        targetTranslation = "Supermarket ada di sebelah barat sekolah.",
+        dialogueSpeakerText = "太阳从东边升起",
+        dialogueSpeakerPinyin = "Tàiyáng cóng dōng biān shēngqǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学校:xuéxiào", "超市:Chāoshì", "西:xī", "边:biān", "在:zài"),
+        correctAnswer = "超市,在,学校,西,边",
+        audioToSpeak = "超市在学校西边。"
+    ),
+    Exercise(
+        id = "u37_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太阳从东边升起",
+        targetPinyin = "Tàiyáng cóng dōng biān shēngqǐ",
+        targetTranslation = "Matahari terbit dari arah timur.",
+        sentenceWithBlank = "____ 从 东 边 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太阳:Tàiyáng", "升起:shēngqǐ", "边:biān", "从:cóng"),
+        correctAnswer = "太阳,升起",
+        audioToSpeak = "太阳从东边升起。"
+    ),
+    Exercise(
+        id = "u37_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "超市在学校西边",
+        targetPinyin = "Chāoshì zài xuéxiào xī biān",
+        targetTranslation = "Supermarket ada di sebelah barat sekolah.",
+        sentenceWithBlank = "____ 在 学校 西 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("超市:Chāoshì", "边:biān", "学校:xuéxiào", "西:xī"),
+        correctAnswer = "超市,边",
+        audioToSpeak = "超市在学校西边。"
+    ),
+    Exercise(
         id = "u37_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

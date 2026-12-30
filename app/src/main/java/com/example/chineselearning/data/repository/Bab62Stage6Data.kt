@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab62Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u62_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他背着书包。",
+        targetPinyin = "Tā bēi zhe shūbāo.",
+        targetTranslation = "Dia menggendong tas sekolah.",
+        dialogueSpeakerText = "无论多忙都吃饭。",
+        dialogueSpeakerPinyin = "Wúlùn duō máng dōu chīfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("着:zhe", "书包。:shūbāo.", "他:Tā", "背:bēi"),
+        correctAnswer = "他,背,着,书包。",
+        audioToSpeak = "他背着书包。"
+    ),
+    Exercise(
+        id = "u62_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "无论多忙都吃饭。",
+        targetPinyin = "Wúlùn duō máng dōu chīfàn.",
+        targetTranslation = "Sesibuk apapun tetap makan.",
+        dialogueSpeakerText = "他背着书包。",
+        dialogueSpeakerPinyin = "Tā bēi zhe shūbāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃饭。:chīfàn.", "多:duō", "忙:máng", "无论:Wúlùn", "都:dōu"),
+        correctAnswer = "无论,多,忙,都,吃饭。",
+        audioToSpeak = "无论多忙都吃饭。"
+    ),
+    Exercise(
+        id = "u62_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他背着书包。",
+        targetPinyin = "Tā bēi zhe shūbāo.",
+        targetTranslation = "Dia menggendong tas sekolah.",
+        sentenceWithBlank = "____ 背 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "书包。:shūbāo.", "着:zhe", "背:bēi"),
+        correctAnswer = "他,书包。",
+        audioToSpeak = "他背着书包。"
+    ),
+    Exercise(
+        id = "u62_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "无论多忙都吃饭。",
+        targetPinyin = "Wúlùn duō máng dōu chīfàn.",
+        targetTranslation = "Sesibuk apapun tetap makan.",
+        sentenceWithBlank = "____ 多 忙 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("无论:Wúlùn", "吃饭。:chīfàn.", "多:duō", "忙:máng"),
+        correctAnswer = "无论,吃饭。",
+        audioToSpeak = "无论多忙都吃饭。"
+    ),
+    Exercise(
         id = "u62_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

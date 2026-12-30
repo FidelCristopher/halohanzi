@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u189_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "少看手机可以保护视力",
+        targetPinyin = "Shǎo kàn shǒujī kěyǐ bǎohù shìlì",
+        targetTranslation = "Kurangi melihat ponsel bisa melindungi penglihatan.",
+        dialogueSpeakerText = "他从中学开始就近视了",
+        dialogueSpeakerPinyin = "Tā cóng zhōngxué kāishǐ jiù jìnshì le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("手机:shǒujī", "少:Shǎo", "可以:kěyǐ", "视力:shìlì", "保护:bǎohù", "看:kàn"),
+        correctAnswer = "少,看,手机,可以,保护,视力",
+        audioToSpeak = "少看手机可以保护视力"
+    ),
+    Exercise(
+        id = "u189_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他从中学开始就近视了",
+        targetPinyin = "Tā cóng zhōngxué kāishǐ jiù jìnshì le",
+        targetTranslation = "Dia sudah rabun jauh sejak SMP.",
+        dialogueSpeakerText = "少看手机可以保护视力",
+        dialogueSpeakerPinyin = "Shǎo kàn shǒujī kěyǐ bǎohù shìlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "近视:jìnshì", "中学:zhōngxué", "从:cóng", "就:jiù", "他:Tā", "开始:kāishǐ"),
+        correctAnswer = "他,从,中学,开始,就,近视,了",
+        audioToSpeak = "他从中学开始就近视了"
+    ),
+    Exercise(
+        id = "u189_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "少看手机可以保护视力",
+        targetPinyin = "Shǎo kàn shǒujī kěyǐ bǎohù shìlì",
+        targetTranslation = "Kurangi melihat ponsel bisa melindungi penglihatan.",
+        sentenceWithBlank = "____ 看 手机 可以 保护 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("少:Shǎo", "视力:shìlì", "手机:shǒujī", "可以:kěyǐ"),
+        correctAnswer = "少,视力",
+        audioToSpeak = "少看手机可以保护视力"
+    ),
+    Exercise(
+        id = "u189_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他从中学开始就近视了",
+        targetPinyin = "Tā cóng zhōngxué kāishǐ jiù jìnshì le",
+        targetTranslation = "Dia sudah rabun jauh sejak SMP.",
+        sentenceWithBlank = "____ 从 中学 开始 就 近视 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了:le", "近视:jìnshì", "中学:zhōngxué"),
+        correctAnswer = "他,了",
+        audioToSpeak = "他从中学开始就近视了"
+    ),
+    Exercise(
         id = "u189_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

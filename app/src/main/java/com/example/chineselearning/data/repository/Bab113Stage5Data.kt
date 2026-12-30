@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u113_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我此前没来过。",
+        targetPinyin = "Wǒ cǐqián méi lái guo.",
+        targetTranslation = "Aku belum pernah datang sebelum ini.",
+        dialogueSpeakerText = "我通常七点起床。",
+        dialogueSpeakerPinyin = "Wǒ tōngcháng qī diǎn qǐchuáng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "没:méi", "来:lái", "此前:cǐqián", "过。:guo."),
+        correctAnswer = "我,此前,没,来,过。",
+        audioToSpeak = "我此前没来过。"
+    ),
+    Exercise(
+        id = "u113_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我通常七点起床。",
+        targetPinyin = "Wǒ tōngcháng qī diǎn qǐchuáng.",
+        targetTranslation = "Aku biasanya bangun pukul tujuh.",
+        dialogueSpeakerText = "我此前没来过。",
+        dialogueSpeakerPinyin = "Wǒ cǐqián méi lái guo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("点:diǎn", "起床。:qǐchuáng.", "我:Wǒ", "通常:tōngcháng", "七:qī"),
+        correctAnswer = "我,通常,七,点,起床。",
+        audioToSpeak = "我通常七点起床。"
+    ),
+    Exercise(
+        id = "u113_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我此前没来过。",
+        targetPinyin = "Wǒ cǐqián méi lái guo.",
+        targetTranslation = "Aku belum pernah datang sebelum ini.",
+        sentenceWithBlank = "____ 此前 没 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "过。:guo.", "没:méi", "来:lái"),
+        correctAnswer = "我,过。",
+        audioToSpeak = "我此前没来过。"
+    ),
+    Exercise(
+        id = "u113_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我通常七点起床。",
+        targetPinyin = "Wǒ tōngcháng qī diǎn qǐchuáng.",
+        targetTranslation = "Aku biasanya bangun pukul tujuh.",
+        sentenceWithBlank = "____ 通常 七 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "起床。:qǐchuáng.", "点:diǎn", "通常:tōngcháng"),
+        correctAnswer = "我,起床。",
+        audioToSpeak = "我通常七点起床。"
+    ),
+    Exercise(
         id = "u113_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

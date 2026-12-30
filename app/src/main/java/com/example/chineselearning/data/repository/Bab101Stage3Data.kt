@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u101_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请等我三十秒。",
+        targetPinyin = "Qǐng děng wǒ sānshí miǎo.",
+        targetTranslation = "Tolong tunggu aku tiga puluh detik.",
+        dialogueSpeakerText = "夜深了，快睡吧。",
+        dialogueSpeakerPinyin = "Yè shēn le, kuài shuìba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("秒。:miǎo.", "等:děng", "三十:sānshí", "我:wǒ", "请:Qǐng"),
+        correctAnswer = "请,等,我,三十,秒。",
+        audioToSpeak = "请等我三十秒。"
+    ),
+    Exercise(
+        id = "u101_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夜深了，快睡吧。",
+        targetPinyin = "Yè shēn le, kuài shuìba.",
+        targetTranslation = "Malam sudah larut, cepat tidur.",
+        dialogueSpeakerText = "请等我三十秒。",
+        dialogueSpeakerPinyin = "Qǐng děng wǒ sānshí miǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("快:kuài", "睡吧。:shuìba.", "深:shēn", "夜:Yè", "了，:le,"),
+        correctAnswer = "夜,深,了，,快,睡吧。",
+        audioToSpeak = "夜深了，快睡吧。"
+    ),
+    Exercise(
+        id = "u101_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请等我三十秒。",
+        targetPinyin = "Qǐng děng wǒ sānshí miǎo.",
+        targetTranslation = "Tolong tunggu aku tiga puluh detik.",
+        sentenceWithBlank = "____ 等 我 三十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "秒。:miǎo.", "等:děng", "三十:sānshí"),
+        correctAnswer = "请,秒。",
+        audioToSpeak = "请等我三十秒。"
+    ),
+    Exercise(
+        id = "u101_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夜深了，快睡吧。",
+        targetPinyin = "Yè shēn le, kuài shuìba.",
+        targetTranslation = "Malam sudah larut, cepat tidur.",
+        sentenceWithBlank = "____ 深 了， 快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夜:Yè", "睡吧。:shuìba.", "快:kuài", "深:shēn"),
+        correctAnswer = "夜,睡吧。",
+        audioToSpeak = "夜深了，快睡吧。"
+    ),
+    Exercise(
         id = "u101_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

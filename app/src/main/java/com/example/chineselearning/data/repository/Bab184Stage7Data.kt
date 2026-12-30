@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u184_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气逐渐变冷。",
+        targetPinyin = "Tiānqì zhújiàn biàn lěng.",
+        targetTranslation = "Cuaca perlahan-lahan menjadi dingin.",
+        dialogueSpeakerText = "今天学第三单元。",
+        dialogueSpeakerPinyin = "Jīntiān xué dì sān dānyuán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冷。:lěng.", "天气:Tiānqì", "变:biàn", "逐渐:zhújiàn"),
+        correctAnswer = "天气,逐渐,变,冷。",
+        audioToSpeak = "天气逐渐变冷。"
+    ),
+    Exercise(
+        id = "u184_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天学第三单元。",
+        targetPinyin = "Jīntiān xué dì sān dānyuán.",
+        targetTranslation = "Hari ini belajar unit ketiga.",
+        dialogueSpeakerText = "天气逐渐变冷。",
+        dialogueSpeakerPinyin = "Tiānqì zhújiàn biàn lěng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学:xué", "单元。:dānyuán.", "第:dì", "三:sān", "今天:Jīntiān"),
+        correctAnswer = "今天,学,第,三,单元。",
+        audioToSpeak = "今天学第三单元。"
+    ),
+    Exercise(
+        id = "u184_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气逐渐变冷。",
+        targetPinyin = "Tiānqì zhújiàn biàn lěng.",
+        targetTranslation = "Cuaca perlahan-lahan menjadi dingin.",
+        sentenceWithBlank = "____ 逐渐 变 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "冷。:lěng.", "变:biàn", "逐渐:zhújiàn"),
+        correctAnswer = "天气,冷。",
+        audioToSpeak = "天气逐渐变冷。"
+    ),
+    Exercise(
+        id = "u184_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天学第三单元。",
+        targetPinyin = "Jīntiān xué dì sān dānyuán.",
+        targetTranslation = "Hari ini belajar unit ketiga.",
+        sentenceWithBlank = "____ 学 第 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "单元。:dānyuán.", "学:xué", "第:dì"),
+        correctAnswer = "今天,单元。",
+        audioToSpeak = "今天学第三单元。"
+    ),
+    Exercise(
         id = "u184_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

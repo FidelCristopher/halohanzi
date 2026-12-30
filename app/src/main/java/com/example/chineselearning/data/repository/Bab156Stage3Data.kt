@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab156Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u156_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他最近失业了。",
+        targetPinyin = "Tā zuìjìn shīyè le.",
+        targetTranslation = "Dia baru-baru ini kehilangan pekerjaan.",
+        dialogueSpeakerText = "时间已经足够了。",
+        dialogueSpeakerPinyin = "Shíjiān yǐjīng zúgòu le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "了。:le.", "最近:zuìjìn", "失业:shīyè"),
+        correctAnswer = "他,最近,失业,了。",
+        audioToSpeak = "他最近失业了。"
+    ),
+    Exercise(
+        id = "u156_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间已经足够了。",
+        targetPinyin = "Shíjiān yǐjīng zúgòu le.",
+        targetTranslation = "Waktunya sudah cukup.",
+        dialogueSpeakerText = "他最近失业了。",
+        dialogueSpeakerPinyin = "Tā zuìjìn shīyè le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("已经:yǐjīng", "时间:Shíjiān", "了。:le.", "足够:zúgòu"),
+        correctAnswer = "时间,已经,足够,了。",
+        audioToSpeak = "时间已经足够了。"
+    ),
+    Exercise(
+        id = "u156_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他最近失业了。",
+        targetPinyin = "Tā zuìjìn shīyè le.",
+        targetTranslation = "Dia baru-baru ini kehilangan pekerjaan.",
+        sentenceWithBlank = "____ 最近 失业 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "最近:zuìjìn", "失业:shīyè"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他最近失业了。"
+    ),
+    Exercise(
+        id = "u156_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间已经足够了。",
+        targetPinyin = "Shíjiān yǐjīng zúgòu le.",
+        targetTranslation = "Waktunya sudah cukup.",
+        sentenceWithBlank = "____ 已经 足够 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了。:le.", "已经:yǐjīng", "足够:zúgòu"),
+        correctAnswer = "时间,了。",
+        audioToSpeak = "时间已经足够了。"
+    ),
+    Exercise(
         id = "u156_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

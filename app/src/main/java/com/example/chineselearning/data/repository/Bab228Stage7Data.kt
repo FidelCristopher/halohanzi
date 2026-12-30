@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab228Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u228_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天我们一家人去了一座美丽的海岛度假",
+        targetPinyin = "Xiàtiān wǒmen yìjiārén qù le yí zuò měilì de hǎi dǎo dùjià",
+        targetTranslation = "Musim panas sekeluarga kami berlibur ke sebuah pulau indah.",
+        dialogueSpeakerText = "煮饺子时看到饺子浮起来就快熟了",
+        dialogueSpeakerPinyin = "Zhǔ jiǎozi shí kàndào jiǎozi fú qǐlái jiù kuài shú le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("夏天:Xiàtiān", "一家人:yìjiārén", "的:de", "座:zuò", "我们:wǒmen", "一:yí", "度假:dùjià", "海:hǎi", "去:qù", "了:le", "岛:dǎo", "美丽:měilì"),
+        correctAnswer = "夏天,我们,一家人,去,了,一,座,美丽,的,海,岛,度假",
+        audioToSpeak = "夏天我们一家人去了一座美丽的海岛度假"
+    ),
+    Exercise(
+        id = "u228_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "煮饺子时看到饺子浮起来就快熟了",
+        targetPinyin = "Zhǔ jiǎozi shí kàndào jiǎozi fú qǐlái jiù kuài shú le",
+        targetTranslation = "Saat merebus pangsit, begitu mengapung berarti hampir matang.",
+        dialogueSpeakerText = "夏天我们一家人去了一座美丽的海岛度假",
+        dialogueSpeakerPinyin = "Xiàtiān wǒmen yìjiārén qù le yí zuò měilì de hǎi dǎo dùjià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("快:kuài", "熟:shú", "了:le", "饺子:jiǎozi", "就:jiù", "看到:kàndào", "煮:Zhǔ", "时:shí", "起来:qǐlái", "饺子:jiǎozi", "浮:fú"),
+        correctAnswer = "煮,饺子,时,看到,饺子,浮,起来,就,快,熟,了",
+        audioToSpeak = "煮饺子时看到饺子浮起来就快熟了"
+    ),
+    Exercise(
+        id = "u228_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天我们一家人去了一座美丽的海岛度假",
+        targetPinyin = "Xiàtiān wǒmen yìjiārén qù le yí zuò měilì de hǎi dǎo dùjià",
+        targetTranslation = "Musim panas sekeluarga kami berlibur ke sebuah pulau indah.",
+        sentenceWithBlank = "____ 我们 一家人 去 了 一 座 美丽 的 海 岛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "度假:dùjià", "一家人:yìjiārén", "的:de"),
+        correctAnswer = "夏天,度假",
+        audioToSpeak = "夏天我们一家人去了一座美丽的海岛度假"
+    ),
+    Exercise(
+        id = "u228_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "煮饺子时看到饺子浮起来就快熟了",
+        targetPinyin = "Zhǔ jiǎozi shí kàndào jiǎozi fú qǐlái jiù kuài shú le",
+        targetTranslation = "Saat merebus pangsit, begitu mengapung berarti hampir matang.",
+        sentenceWithBlank = "____ 饺子 时 看到 饺子 浮 起来 就 快 熟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("煮:Zhǔ", "了:le", "快:kuài", "熟:shú"),
+        correctAnswer = "煮,了",
+        audioToSpeak = "煮饺子时看到饺子浮起来就快熟了"
+    ),
+    Exercise(
         id = "u228_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

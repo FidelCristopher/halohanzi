@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u16_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些水果很新鲜",
+        targetPinyin = "Zhèxiē shuǐguǒ hěn xīnxiān",
+        targetTranslation = "Buah-buahan ini semua sangat segar.",
+        dialogueSpeakerText = "那些书都是我的",
+        dialogueSpeakerPinyin = "Nàxiē shūdōu shì wǒ de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "水果:shuǐguǒ", "这些:Zhèxiē", "新鲜:xīnxiān"),
+        correctAnswer = "这些,水果,很,新鲜",
+        audioToSpeak = "这些水果很新鲜。"
+    ),
+    Exercise(
+        id = "u16_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那些书都是我的",
+        targetPinyin = "Nàxiē shūdōu shì wǒ de",
+        targetTranslation = "Buku-buku itu semua milik saya.",
+        dialogueSpeakerText = "这些水果很新鲜",
+        dialogueSpeakerPinyin = "Zhèxiē shuǐguǒ hěn xīnxiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("那些:Nàxiē", "的:de", "我:wǒ", "书都:shūdōu", "是:shì"),
+        correctAnswer = "那些,书都,是,我,的",
+        audioToSpeak = "那些书都是我的。"
+    ),
+    Exercise(
+        id = "u16_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些水果很新鲜",
+        targetPinyin = "Zhèxiē shuǐguǒ hěn xīnxiān",
+        targetTranslation = "Buah-buahan ini semua sangat segar.",
+        sentenceWithBlank = "____ 水果 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "新鲜:xīnxiān", "很:hěn", "水果:shuǐguǒ"),
+        correctAnswer = "这些,新鲜",
+        audioToSpeak = "这些水果很新鲜。"
+    ),
+    Exercise(
+        id = "u16_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那些书都是我的",
+        targetPinyin = "Nàxiē shūdōu shì wǒ de",
+        targetTranslation = "Buku-buku itu semua milik saya.",
+        sentenceWithBlank = "____ 书都 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那些:Nàxiē", "的:de", "我:wǒ", "书都:shūdōu"),
+        correctAnswer = "那些,的",
+        audioToSpeak = "那些书都是我的。"
+    ),
+    Exercise(
         id = "u16_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

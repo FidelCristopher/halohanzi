@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u79_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢学科学。",
+        targetPinyin = "Wǒ xǐhuan xué kēxué.",
+        targetTranslation = "Saya suka belajar sains.",
+        dialogueSpeakerText = "现代科技发展很快。",
+        dialogueSpeakerPinyin = "Xiàndài kējì fāzhǎn hěn kuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("科学。:kēxué.", "我:Wǒ", "学:xué", "喜欢:xǐhuan"),
+        correctAnswer = "我,喜欢,学,科学。",
+        audioToSpeak = "我喜欢学科学。"
+    ),
+    Exercise(
+        id = "u79_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现代科技发展很快。",
+        targetPinyin = "Xiàndài kējì fāzhǎn hěn kuài.",
+        targetTranslation = "Sains dan teknologi modern berkembang sangat cepat.",
+        dialogueSpeakerText = "我喜欢学科学。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xué kēxué.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "科技:kējì", "现代:Xiàndài", "发展:fāzhǎn", "快。:kuài."),
+        correctAnswer = "现代,科技,发展,很,快。",
+        audioToSpeak = "现代科技发展很快。"
+    ),
+    Exercise(
+        id = "u79_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢学科学。",
+        targetPinyin = "Wǒ xǐhuan xué kēxué.",
+        targetTranslation = "Saya suka belajar sains.",
+        sentenceWithBlank = "____ 喜欢 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "科学。:kēxué.", "学:xué", "喜欢:xǐhuan"),
+        correctAnswer = "我,科学。",
+        audioToSpeak = "我喜欢学科学。"
+    ),
+    Exercise(
+        id = "u79_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现代科技发展很快。",
+        targetPinyin = "Xiàndài kējì fāzhǎn hěn kuài.",
+        targetTranslation = "Sains dan teknologi modern berkembang sangat cepat.",
+        sentenceWithBlank = "____ 科技 发展 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现代:Xiàndài", "快。:kuài.", "很:hěn", "科技:kējì"),
+        correctAnswer = "现代,快。",
+        audioToSpeak = "现代科技发展很快。"
+    ),
+    Exercise(
         id = "u79_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

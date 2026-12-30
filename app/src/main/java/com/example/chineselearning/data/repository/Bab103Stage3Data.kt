@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u103_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了另外一件。",
+        targetPinyin = "Wǒ mǎi le lìngwài yíjiàn.",
+        targetTranslation = "Aku membeli satu helai yang lain.",
+        dialogueSpeakerText = "她聪明并且很努力。",
+        dialogueSpeakerPinyin = "Tā cōngming bìngqiě hěn nǔlì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "一件。:yíjiàn.", "另外:lìngwài", "我:Wǒ", "买:mǎi"),
+        correctAnswer = "我,买,了,另外,一件。",
+        audioToSpeak = "我买了另外一件。"
+    ),
+    Exercise(
+        id = "u103_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她聪明并且很努力。",
+        targetPinyin = "Tā cōngming bìngqiě hěn nǔlì.",
+        targetTranslation = "Dia pintar dan juga sangat giat.",
+        dialogueSpeakerText = "我买了另外一件。",
+        dialogueSpeakerPinyin = "Wǒ mǎi le lìngwài yíjiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "并且:bìngqiě", "她:Tā", "聪明:cōngming", "努力。:nǔlì."),
+        correctAnswer = "她,聪明,并且,很,努力。",
+        audioToSpeak = "她聪明并且很努力。"
+    ),
+    Exercise(
+        id = "u103_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了另外一件。",
+        targetPinyin = "Wǒ mǎi le lìngwài yíjiàn.",
+        targetTranslation = "Aku membeli satu helai yang lain.",
+        sentenceWithBlank = "____ 买 了 另外 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "一件。:yíjiàn.", "了:le", "另外:lìngwài"),
+        correctAnswer = "我,一件。",
+        audioToSpeak = "我买了另外一件。"
+    ),
+    Exercise(
+        id = "u103_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她聪明并且很努力。",
+        targetPinyin = "Tā cōngming bìngqiě hěn nǔlì.",
+        targetTranslation = "Dia pintar dan juga sangat giat.",
+        sentenceWithBlank = "____ 聪明 并且 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "努力。:nǔlì.", "很:hěn", "并且:bìngqiě"),
+        correctAnswer = "她,努力。",
+        audioToSpeak = "她聪明并且很努力。"
+    ),
+    Exercise(
         id = "u103_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

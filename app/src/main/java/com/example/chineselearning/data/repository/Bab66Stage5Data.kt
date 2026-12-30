@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u66_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去寄信。",
+        targetPinyin = "Wǒ qù jì xìn.",
+        targetTranslation = "Saya pergi mengirim surat.",
+        dialogueSpeakerText = "快赶火车吧！",
+        dialogueSpeakerPinyin = "Kuài gǎn huǒchē ba!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("寄:jì", "信。:xìn.", "我:Wǒ", "去:qù"),
+        correctAnswer = "我,去,寄,信。",
+        audioToSpeak = "我去寄信。"
+    ),
+    Exercise(
+        id = "u66_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快赶火车吧！",
+        targetPinyin = "Kuài gǎn huǒchē ba!",
+        targetTranslation = "Cepat kejar keretanya!",
+        dialogueSpeakerText = "我去寄信。",
+        dialogueSpeakerPinyin = "Wǒ qù jì xìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吧！:ba!", "快:Kuài", "赶:gǎn", "火车:huǒchē"),
+        correctAnswer = "快,赶,火车,吧！",
+        audioToSpeak = "快赶火车吧！"
+    ),
+    Exercise(
+        id = "u66_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去寄信。",
+        targetPinyin = "Wǒ qù jì xìn.",
+        targetTranslation = "Saya pergi mengirim surat.",
+        sentenceWithBlank = "____ 去 寄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "信。:xìn.", "寄:jì", "去:qù"),
+        correctAnswer = "我,信。",
+        audioToSpeak = "我去寄信。"
+    ),
+    Exercise(
+        id = "u66_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快赶火车吧！",
+        targetPinyin = "Kuài gǎn huǒchē ba!",
+        targetTranslation = "Cepat kejar keretanya!",
+        sentenceWithBlank = "____ 赶 火车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "吧！:ba!", "赶:gǎn", "火车:huǒchē"),
+        correctAnswer = "快,吧！",
+        audioToSpeak = "快赶火车吧！"
+    ),
+    Exercise(
         id = "u66_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

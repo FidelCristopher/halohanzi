@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u160_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢这个品牌。",
+        targetPinyin = "Wǒ xǐhuan zhège pǐnpái.",
+        targetTranslation = "Saya suka merek ini.",
+        dialogueSpeakerText = "电商发展很快。",
+        dialogueSpeakerPinyin = "Diànshāng fāzhǎn hěn kuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "喜欢:xǐhuan", "我:Wǒ", "品牌。:pǐnpái."),
+        correctAnswer = "我,喜欢,这个,品牌。",
+        audioToSpeak = "我喜欢这个品牌。"
+    ),
+    Exercise(
+        id = "u160_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电商发展很快。",
+        targetPinyin = "Diànshāng fāzhǎn hěn kuài.",
+        targetTranslation = "E-dagang berkembang sangat cepat.",
+        dialogueSpeakerText = "我喜欢这个品牌。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan zhège pǐnpái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("发展:fāzhǎn", "很:hěn", "电商:Diànshāng", "快。:kuài."),
+        correctAnswer = "电商,发展,很,快。",
+        audioToSpeak = "电商发展很快。"
+    ),
+    Exercise(
+        id = "u160_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢这个品牌。",
+        targetPinyin = "Wǒ xǐhuan zhège pǐnpái.",
+        targetTranslation = "Saya suka merek ini.",
+        sentenceWithBlank = "____ 喜欢 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "品牌。:pǐnpái.", "这个:zhège", "喜欢:xǐhuan"),
+        correctAnswer = "我,品牌。",
+        audioToSpeak = "我喜欢这个品牌。"
+    ),
+    Exercise(
+        id = "u160_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电商发展很快。",
+        targetPinyin = "Diànshāng fāzhǎn hěn kuài.",
+        targetTranslation = "E-dagang berkembang sangat cepat.",
+        sentenceWithBlank = "____ 发展 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电商:Diànshāng", "快。:kuài.", "发展:fāzhǎn", "很:hěn"),
+        correctAnswer = "电商,快。",
+        audioToSpeak = "电商发展很快。"
+    ),
+    Exercise(
         id = "u160_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

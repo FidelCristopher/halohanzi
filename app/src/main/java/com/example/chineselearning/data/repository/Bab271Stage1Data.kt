@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u271_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议结束前经理总结了三条核心要点",
+        targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
+        targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+        dialogueSpeakerText = "健康与快乐是衡量幸福的重要标准",
+        dialogueSpeakerPinyin = "Jiànkāngyǔ kuàilè shì héngliáng xìngfú de zhòngyào biāozhǔn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("经理:jīnglǐ", "会议:Huìyì", "要点:yàodiǎn", "了:le", "总结:zǒngjié", "结束前:jiéshùqián", "三条:sāntiáo", "核心:héxīn"),
+        correctAnswer = "会议,结束前,经理,总结,了,三条,核心,要点",
+        audioToSpeak = "会议结束前经理总结了三条核心要点。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "健康与快乐是衡量幸福的重要标准",
+        targetPinyin = "Jiànkāngyǔ kuàilè shì héngliáng xìngfú de zhòngyào biāozhǔn",
+        targetTranslation = "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
+        dialogueSpeakerText = "会议结束前经理总结了三条核心要点",
+        dialogueSpeakerPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("健康与:Jiànkāngyǔ", "幸福:xìngfú", "快乐:kuàilè", "的:de", "重要:zhòngyào", "是:shì", "衡量:héngliáng", "标准:biāozhǔn"),
+        correctAnswer = "健康与,快乐,是,衡量,幸福,的,重要,标准",
+        audioToSpeak = "健康与快乐是衡量幸福的重要标准。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议结束前经理总结了三条核心要点",
+        targetPinyin = "Huìyì jiéshùqián jīnglǐ zǒngjié le sāntiáo héxīn yàodiǎn",
+        targetTranslation = "Sebelum rapat usai, manajer merangkum tiga poin utama.",
+        sentenceWithBlank = "____ 结束前 经理 总结 了 三条 核心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "要点:yàodiǎn", "经理:jīnglǐ", "了:le"),
+        correctAnswer = "会议,要点",
+        audioToSpeak = "会议结束前经理总结了三条核心要点。"
+    ),
+    Exercise(
+        id = "u271_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "健康与快乐是衡量幸福的重要标准",
+        targetPinyin = "Jiànkāngyǔ kuàilè shì héngliáng xìngfú de zhòngyào biāozhǔn",
+        targetTranslation = "Kesehatan dan kebahagiaan adalah tolok ukur penting kebahagiaan.",
+        sentenceWithBlank = "____ 快乐 是 衡量 幸福 的 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("健康与:Jiànkāngyǔ", "标准:biāozhǔn", "幸福:xìngfú", "快乐:kuàilè"),
+        correctAnswer = "健康与,标准",
+        audioToSpeak = "健康与快乐是衡量幸福的重要标准。"
+    ),
+    Exercise(
         id = "u271_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

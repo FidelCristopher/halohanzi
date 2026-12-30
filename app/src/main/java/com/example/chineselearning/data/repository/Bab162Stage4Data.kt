@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u162_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸去参加商务会议。",
+        targetPinyin = "Bàba qù cānjiā shāngwù huìyì.",
+        targetTranslation = "Ayah pergi menghadiri rapat bisnis.",
+        dialogueSpeakerText = "这个产品成本很低。",
+        dialogueSpeakerPinyin = "Zhège chǎnpǐn chéngběn hěn dī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("参加:cānjiā", "去:qù", "爸爸:Bàba", "商务:shāngwù", "会议。:huìyì."),
+        correctAnswer = "爸爸,去,参加,商务,会议。",
+        audioToSpeak = "爸爸去参加商务会议。"
+    ),
+    Exercise(
+        id = "u162_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个产品成本很低。",
+        targetPinyin = "Zhège chǎnpǐn chéngběn hěn dī.",
+        targetTranslation = "Biaya produk ini sangat rendah.",
+        dialogueSpeakerText = "爸爸去参加商务会议。",
+        dialogueSpeakerPinyin = "Bàba qù cānjiā shāngwù huìyì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("成本:chéngběn", "这个:Zhège", "低。:dī.", "产品:chǎnpǐn", "很:hěn"),
+        correctAnswer = "这个,产品,成本,很,低。",
+        audioToSpeak = "这个产品成本很低。"
+    ),
+    Exercise(
+        id = "u162_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸去参加商务会议。",
+        targetPinyin = "Bàba qù cānjiā shāngwù huìyì.",
+        targetTranslation = "Ayah pergi menghadiri rapat bisnis.",
+        sentenceWithBlank = "____ 去 参加 商务 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "会议。:huìyì.", "参加:cānjiā", "去:qù"),
+        correctAnswer = "爸爸,会议。",
+        audioToSpeak = "爸爸去参加商务会议。"
+    ),
+    Exercise(
+        id = "u162_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个产品成本很低。",
+        targetPinyin = "Zhège chǎnpǐn chéngběn hěn dī.",
+        targetTranslation = "Biaya produk ini sangat rendah.",
+        sentenceWithBlank = "____ 产品 成本 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "低。:dī.", "成本:chéngběn", "产品:chǎnpǐn"),
+        correctAnswer = "这个,低。",
+        audioToSpeak = "这个产品成本很低。"
+    ),
+    Exercise(
         id = "u162_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

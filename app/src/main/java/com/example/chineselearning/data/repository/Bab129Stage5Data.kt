@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u129_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两人微笑着握手。",
+        targetPinyin = "Liǎngrén wēixiào zhe wòshǒu.",
+        targetTranslation = "Keduanya berjabat tangan sambil tersenyum.",
+        dialogueSpeakerText = "我买了二手自行车。",
+        dialogueSpeakerPinyin = "Wǒ mǎile èrshǒu zìxíngchē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("两人:Liǎngrén", "着:zhe", "微笑:wēixiào", "握手。:wòshǒu."),
+        correctAnswer = "两人,微笑,着,握手。",
+        audioToSpeak = "两人微笑着握手。"
+    ),
+    Exercise(
+        id = "u129_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了二手自行车。",
+        targetPinyin = "Wǒ mǎile èrshǒu zìxíngchē.",
+        targetTranslation = "Saya membeli sepeda bekas.",
+        dialogueSpeakerText = "两人微笑着握手。",
+        dialogueSpeakerPinyin = "Liǎngrén wēixiào zhe wòshǒu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("买了:mǎile", "二手:èrshǒu", "我:Wǒ", "自行车。:zìxíngchē."),
+        correctAnswer = "我,买了,二手,自行车。",
+        audioToSpeak = "我买了二手自行车。"
+    ),
+    Exercise(
+        id = "u129_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两人微笑着握手。",
+        targetPinyin = "Liǎngrén wēixiào zhe wòshǒu.",
+        targetTranslation = "Keduanya berjabat tangan sambil tersenyum.",
+        sentenceWithBlank = "____ 微笑 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两人:Liǎngrén", "握手。:wòshǒu.", "着:zhe", "微笑:wēixiào"),
+        correctAnswer = "两人,握手。",
+        audioToSpeak = "两人微笑着握手。"
+    ),
+    Exercise(
+        id = "u129_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了二手自行车。",
+        targetPinyin = "Wǒ mǎile èrshǒu zìxíngchē.",
+        targetTranslation = "Saya membeli sepeda bekas.",
+        sentenceWithBlank = "____ 买了 二手 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "自行车。:zìxíngchē.", "买了:mǎile", "二手:èrshǒu"),
+        correctAnswer = "我,自行车。",
+        audioToSpeak = "我买了二手自行车。"
+    ),
+    Exercise(
         id = "u129_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u111_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我热爱音乐。",
+        targetPinyin = "Wǒ rè’ài yīnyuè.",
+        targetTranslation = "Aku sangat mencintai musik.",
+        dialogueSpeakerText = "他们正在谈恋爱。",
+        dialogueSpeakerPinyin = "Tāmen zhèngzài tán liàn’ài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "音乐。:yīnyuè.", "热爱:rè’ài"),
+        correctAnswer = "我,热爱,音乐。",
+        audioToSpeak = "我热爱音乐。"
+    ),
+    Exercise(
+        id = "u111_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们正在谈恋爱。",
+        targetPinyin = "Tāmen zhèngzài tán liàn’ài.",
+        targetTranslation = "Mereka sedang berpacaran.",
+        dialogueSpeakerText = "我热爱音乐。",
+        dialogueSpeakerPinyin = "Wǒ rè’ài yīnyuè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("恋爱。:liàn’ài.", "谈:tán", "正在:zhèngzài", "他们:Tāmen"),
+        correctAnswer = "他们,正在,谈,恋爱。",
+        audioToSpeak = "他们正在谈恋爱。"
+    ),
+    Exercise(
+        id = "u111_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我热爱音乐。",
+        targetPinyin = "Wǒ rè’ài yīnyuè.",
+        targetTranslation = "Aku sangat mencintai musik.",
+        sentenceWithBlank = "____ 热爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "音乐。:yīnyuè.", "热爱:rè’ài", "恋爱。:liàn’ài."),
+        correctAnswer = "我,音乐。",
+        audioToSpeak = "我热爱音乐。"
+    ),
+    Exercise(
+        id = "u111_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们正在谈恋爱。",
+        targetPinyin = "Tāmen zhèngzài tán liàn’ài.",
+        targetTranslation = "Mereka sedang berpacaran.",
+        sentenceWithBlank = "____ 正在 谈 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "恋爱。:liàn’ài.", "谈:tán", "正在:zhèngzài"),
+        correctAnswer = "他们,恋爱。",
+        audioToSpeak = "他们正在谈恋爱。"
+    ),
+    Exercise(
         id = "u111_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

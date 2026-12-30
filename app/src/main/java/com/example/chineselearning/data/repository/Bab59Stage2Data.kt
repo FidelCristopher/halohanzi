@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u59_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是诚实的人。",
+        targetPinyin = "Tā shì chéngshí de rén.",
+        targetTranslation = "Dia adalah orang yang jujur.",
+        dialogueSpeakerText = "今天实在太热了！",
+        dialogueSpeakerPinyin = "Jīntiān shízài tài rè le!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "是:shì", "诚实:chéngshí", "的:de", "人。:rén."),
+        correctAnswer = "他,是,诚实,的,人。",
+        audioToSpeak = "他是诚实的人。"
+    ),
+    Exercise(
+        id = "u59_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天实在太热了！",
+        targetPinyin = "Jīntiān shízài tài rè le!",
+        targetTranslation = "Hari ini sungguh terlalu panas!",
+        dialogueSpeakerText = "他是诚实的人。",
+        dialogueSpeakerPinyin = "Tā shì chéngshí de rén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("热:rè", "今天:Jīntiān", "实在:shízài", "了！:le!", "太:tài"),
+        correctAnswer = "今天,实在,太,热,了！",
+        audioToSpeak = "今天实在太热了！"
+    ),
+    Exercise(
+        id = "u59_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是诚实的人。",
+        targetPinyin = "Tā shì chéngshí de rén.",
+        targetTranslation = "Dia adalah orang yang jujur.",
+        sentenceWithBlank = "____ 是 诚实 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "人。:rén.", "是:shì", "诚实:chéngshí"),
+        correctAnswer = "他,人。",
+        audioToSpeak = "他是诚实的人。"
+    ),
+    Exercise(
+        id = "u59_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天实在太热了！",
+        targetPinyin = "Jīntiān shízài tài rè le!",
+        targetTranslation = "Hari ini sungguh terlalu panas!",
+        sentenceWithBlank = "____ 实在 太 热 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了！:le!", "热:rè", "实在:shízài"),
+        correctAnswer = "今天,了！",
+        audioToSpeak = "今天实在太热了！"
+    ),
+    Exercise(
         id = "u59_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

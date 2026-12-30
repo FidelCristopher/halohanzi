@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u202_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春运期间人口流动非常频繁",
+        targetPinyin = "Chūnyùn qījiān rénkǒu liúdòng fēicháng pínfán",
+        targetTranslation = "Selama arus mudik Imlek mobilitas penduduk sangat padat.",
+        dialogueSpeakerText = "他叔叔二十年前移民到了加拿大",
+        dialogueSpeakerPinyin = "Tā shūshu èrshí nián qián yímín dào le Jiānádà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("流动:liúdòng", "非常:fēicháng", "春运:Chūnyùn", "人口:rénkǒu", "频繁:pínfán", "期间:qījiān"),
+        correctAnswer = "春运,期间,人口,流动,非常,频繁",
+        audioToSpeak = "春运期间人口流动非常频繁"
+    ),
+    Exercise(
+        id = "u202_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他叔叔二十年前移民到了加拿大",
+        targetPinyin = "Tā shūshu èrshí nián qián yímín dào le Jiānádà",
+        targetTranslation = "Pamannya bermigrasi ke Kanada dua puluh tahun lalu.",
+        dialogueSpeakerText = "春运期间人口流动非常频繁",
+        dialogueSpeakerPinyin = "Chūnyùn qījiān rénkǒu liúdòng fēicháng pínfán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("到:dào", "二十:èrshí", "了:le", "叔叔:shūshu", "前:qián", "加拿大:Jiānádà", "年:nián", "移民:yímín", "他:Tā"),
+        correctAnswer = "他,叔叔,二十,年,前,移民,到,了,加拿大",
+        audioToSpeak = "他叔叔二十年前移民到了加拿大"
+    ),
+    Exercise(
+        id = "u202_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春运期间人口流动非常频繁",
+        targetPinyin = "Chūnyùn qījiān rénkǒu liúdòng fēicháng pínfán",
+        targetTranslation = "Selama arus mudik Imlek mobilitas penduduk sangat padat.",
+        sentenceWithBlank = "____ 期间 人口 流动 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春运:Chūnyùn", "频繁:pínfán", "流动:liúdòng", "非常:fēicháng"),
+        correctAnswer = "春运,频繁",
+        audioToSpeak = "春运期间人口流动非常频繁"
+    ),
+    Exercise(
+        id = "u202_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他叔叔二十年前移民到了加拿大",
+        targetPinyin = "Tā shūshu èrshí nián qián yímín dào le Jiānádà",
+        targetTranslation = "Pamannya bermigrasi ke Kanada dua puluh tahun lalu.",
+        sentenceWithBlank = "____ 叔叔 二十 年 前 移民 到 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "加拿大:Jiānádà", "到:dào", "二十:èrshí"),
+        correctAnswer = "他,加拿大",
+        audioToSpeak = "他叔叔二十年前移民到了加拿大"
+    ),
+    Exercise(
         id = "u202_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

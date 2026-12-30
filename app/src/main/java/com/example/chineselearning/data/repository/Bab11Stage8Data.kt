@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u11_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我正在学汉语",
+        targetPinyin = "Wǒ zhèngzài xué Hànyǔ",
+        targetTranslation = "Saya sedang belajar bahasa Mandarin.",
+        dialogueSpeakerText = "你的中文真好",
+        dialogueSpeakerPinyin = "Nǐ de Zhōngwén zhēn hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "学:xué", "汉语:Hànyǔ", "正在:zhèngzài"),
+        correctAnswer = "我,正在,学,汉语",
+        audioToSpeak = "我正在学汉语。"
+    ),
+    Exercise(
+        id = "u11_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的中文真好",
+        targetPinyin = "Nǐ de Zhōngwén zhēn hǎo",
+        targetTranslation = "Bahasa Mandarinmu bagus sekali.",
+        dialogueSpeakerText = "我正在学汉语",
+        dialogueSpeakerPinyin = "Wǒ zhèngzài xué Hànyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "好:hǎo", "中文:Zhōngwén", "的:de", "你:Nǐ"),
+        correctAnswer = "你,的,中文,真,好",
+        audioToSpeak = "你的中文真好。"
+    ),
+    Exercise(
+        id = "u11_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我正在学汉语",
+        targetPinyin = "Wǒ zhèngzài xué Hànyǔ",
+        targetTranslation = "Saya sedang belajar bahasa Mandarin.",
+        sentenceWithBlank = "____ 正在 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "汉语:Hànyǔ", "学:xué", "正在:zhèngzài"),
+        correctAnswer = "我,汉语",
+        audioToSpeak = "我正在学汉语。"
+    ),
+    Exercise(
+        id = "u11_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的中文真好",
+        targetPinyin = "Nǐ de Zhōngwén zhēn hǎo",
+        targetTranslation = "Bahasa Mandarinmu bagus sekali.",
+        sentenceWithBlank = "____ 的 中文 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "好:hǎo", "真:zhēn", "中文:Zhōngwén"),
+        correctAnswer = "你,好",
+        audioToSpeak = "你的中文真好。"
+    ),
+    Exercise(
         id = "u11_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

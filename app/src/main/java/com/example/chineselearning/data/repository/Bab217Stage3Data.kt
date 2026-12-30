@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u217_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "修建水库可以有效缓解旱灾影响",
+        targetPinyin = "Xiūjiàn shuǐkù kěyǐ yǒuxiào huǎnjiě hànzāi yǐngxiǎng",
+        targetTranslation = "Membangun waduk efektif meredakan dampak bencana kekeringan.",
+        dialogueSpeakerText = "绿色植物光合作用会释放大量氧气",
+        dialogueSpeakerPinyin = "Lǜsè zhíwù guānghézuòyòng huì shìfàng dàliàng yǎngqì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("可以:kěyǐ", "修建:Xiūjiàn", "水库:shuǐkù", "有效:yǒuxiào", "缓解:huǎnjiě", "旱灾:hànzāi", "影响:yǐngxiǎng"),
+        correctAnswer = "修建,水库,可以,有效,缓解,旱灾,影响",
+        audioToSpeak = "修建水库可以有效缓解旱灾影响"
+    ),
+    Exercise(
+        id = "u217_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "绿色植物光合作用会释放大量氧气",
+        targetPinyin = "Lǜsè zhíwù guānghézuòyòng huì shìfàng dàliàng yǎngqì",
+        targetTranslation = "Fotosintesis tumbuhan hijau melepaskan banyak oksigen.",
+        dialogueSpeakerText = "修建水库可以有效缓解旱灾影响",
+        dialogueSpeakerPinyin = "Xiūjiàn shuǐkù kěyǐ yǒuxiào huǎnjiě hànzāi yǐngxiǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("光合作用:guānghézuòyòng", "大量:dàliàng", "植物:zhíwù", "绿色:Lǜsè", "释放:shìfàng", "会:huì", "氧气:yǎngqì"),
+        correctAnswer = "绿色,植物,光合作用,会,释放,大量,氧气",
+        audioToSpeak = "绿色植物光合作用会释放大量氧气"
+    ),
+    Exercise(
+        id = "u217_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "修建水库可以有效缓解旱灾影响",
+        targetPinyin = "Xiūjiàn shuǐkù kěyǐ yǒuxiào huǎnjiě hànzāi yǐngxiǎng",
+        targetTranslation = "Membangun waduk efektif meredakan dampak bencana kekeringan.",
+        sentenceWithBlank = "____ 水库 可以 有效 缓解 旱灾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("修建:Xiūjiàn", "影响:yǐngxiǎng", "可以:kěyǐ", "水库:shuǐkù"),
+        correctAnswer = "修建,影响",
+        audioToSpeak = "修建水库可以有效缓解旱灾影响"
+    ),
+    Exercise(
+        id = "u217_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "绿色植物光合作用会释放大量氧气",
+        targetPinyin = "Lǜsè zhíwù guānghézuòyòng huì shìfàng dàliàng yǎngqì",
+        targetTranslation = "Fotosintesis tumbuhan hijau melepaskan banyak oksigen.",
+        sentenceWithBlank = "____ 植物 光合作用 会 释放 大量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("绿色:Lǜsè", "氧气:yǎngqì", "光合作用:guānghézuòyòng", "大量:dàliàng"),
+        correctAnswer = "绿色,氧气",
+        audioToSpeak = "绿色植物光合作用会释放大量氧气"
+    ),
+    Exercise(
         id = "u217_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

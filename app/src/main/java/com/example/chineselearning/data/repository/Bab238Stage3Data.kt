@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u238_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "投资有风险做决定前要谨慎",
+        targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
+        targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+        dialogueSpeakerText = "这家科技公司的股票最近涨了",
+        dialogueSpeakerPinyin = "Zhèjiā kējì gōngsī de gǔpiào zuìjìn zhǎngle",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("风险:fēngxiǎn", "做:zuò", "投资:Tóuzī", "前:qián", "有:yǒu", "谨慎:jǐnshèn", "决定:juédìng", "要:yào"),
+        correctAnswer = "投资,有,风险,做,决定,前,要,谨慎",
+        audioToSpeak = "投资有风险做决定前要谨慎。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家科技公司的股票最近涨了",
+        targetPinyin = "Zhèjiā kējì gōngsī de gǔpiào zuìjìn zhǎngle",
+        targetTranslation = "Saham perusahaan teknologi ini belakangan ini naik.",
+        dialogueSpeakerText = "投资有风险做决定前要谨慎",
+        dialogueSpeakerPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("股票:gǔpiào", "最近:zuìjìn", "的:de", "科技:kējì", "这家:Zhèjiā", "公司:gōngsī", "涨了:zhǎngle"),
+        correctAnswer = "这家,科技,公司,的,股票,最近,涨了",
+        audioToSpeak = "这家科技公司的股票最近涨了。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "投资有风险做决定前要谨慎",
+        targetPinyin = "Tóuzī yǒu fēngxiǎn zuò juédìng qián yào jǐnshèn",
+        targetTranslation = "Investasi ada risikonya, harus berhati-hati sebelum mengambil keputusan.",
+        sentenceWithBlank = "____ 有 风险 做 决定 前 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("投资:Tóuzī", "谨慎:jǐnshèn", "风险:fēngxiǎn", "做:zuò"),
+        correctAnswer = "投资,谨慎",
+        audioToSpeak = "投资有风险做决定前要谨慎。"
+    ),
+    Exercise(
+        id = "u238_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家科技公司的股票最近涨了",
+        targetPinyin = "Zhèjiā kējì gōngsī de gǔpiào zuìjìn zhǎngle",
+        targetTranslation = "Saham perusahaan teknologi ini belakangan ini naik.",
+        sentenceWithBlank = "____ 科技 公司 的 股票 最近 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "涨了:zhǎngle", "股票:gǔpiào", "最近:zuìjìn"),
+        correctAnswer = "这家,涨了",
+        audioToSpeak = "这家科技公司的股票最近涨了。"
+    ),
+    Exercise(
         id = "u238_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

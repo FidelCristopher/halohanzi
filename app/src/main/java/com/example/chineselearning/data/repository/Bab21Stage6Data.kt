@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u21_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我下去拿个快递",
+        targetPinyin = "Wǒ xiàqù ná gè kuàidì",
+        targetTranslation = "Saya turun sebentar mengambil paket.",
+        dialogueSpeakerText = "请过来坐这儿聊",
+        dialogueSpeakerPinyin = "Qǐng guòlái zuò zhèr liáo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快递:kuàidì", "拿:ná", "我:Wǒ", "个:gè", "下去:xiàqù"),
+        correctAnswer = "我,下去,拿,个,快递",
+        audioToSpeak = "我下去拿个快递。"
+    ),
+    Exercise(
+        id = "u21_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请过来坐这儿聊",
+        targetPinyin = "Qǐng guòlái zuò zhèr liáo",
+        targetTranslation = "Silakan kemari duduk ngobrol di sini.",
+        dialogueSpeakerText = "我下去拿个快递",
+        dialogueSpeakerPinyin = "Wǒ xiàqù ná gè kuàidì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("过来:guòlái", "聊:liáo", "坐:zuò", "请:Qǐng", "这儿:zhèr"),
+        correctAnswer = "请,过来,坐,这儿,聊",
+        audioToSpeak = "请过来坐这儿聊。"
+    ),
+    Exercise(
+        id = "u21_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我下去拿个快递",
+        targetPinyin = "Wǒ xiàqù ná gè kuàidì",
+        targetTranslation = "Saya turun sebentar mengambil paket.",
+        sentenceWithBlank = "____ 下去 拿 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "快递:kuàidì", "拿:ná", "个:gè"),
+        correctAnswer = "我,快递",
+        audioToSpeak = "我下去拿个快递。"
+    ),
+    Exercise(
+        id = "u21_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请过来坐这儿聊",
+        targetPinyin = "Qǐng guòlái zuò zhèr liáo",
+        targetTranslation = "Silakan kemari duduk ngobrol di sini.",
+        sentenceWithBlank = "____ 过来 坐 这儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "聊:liáo", "过来:guòlái", "坐:zuò"),
+        correctAnswer = "请,聊",
+        audioToSpeak = "请过来坐这儿聊。"
+    ),
+    Exercise(
         id = "u21_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

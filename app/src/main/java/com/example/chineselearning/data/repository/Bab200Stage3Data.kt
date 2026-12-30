@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab200Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u200_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "南北方的饮食习惯存在很大差异",
+        targetPinyin = "Nánběi fāng de yǐnshí xíguàn cúnzài hěn dà chāyì",
+        targetTranslation = "Kebiasaan makan utara dan selatan memiliki perbedaan besar.",
+        dialogueSpeakerText = "春天的公园呈现出一片生机勃勃",
+        dialogueSpeakerPinyin = "Chūntiān de gōngyuán chéngxiàn chū yí piàn shēngjībóbó",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("饮食:yǐnshí", "大:dà", "差异:chāyì", "存在:cúnzài", "的:de", "方:fāng", "南北:Nánběi", "很:hěn", "习惯:xíguàn"),
+        correctAnswer = "南北,方,的,饮食,习惯,存在,很,大,差异",
+        audioToSpeak = "南北方的饮食习惯存在很大差异"
+    ),
+    Exercise(
+        id = "u200_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天的公园呈现出一片生机勃勃",
+        targetPinyin = "Chūntiān de gōngyuán chéngxiàn chū yí piàn shēngjībóbó",
+        targetTranslation = "Taman di musim semi menampilkan suasana penuh kehidupan.",
+        dialogueSpeakerText = "南北方的饮食习惯存在很大差异",
+        dialogueSpeakerPinyin = "Nánběi fāng de yǐnshí xíguàn cúnzài hěn dà chāyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生机勃勃:shēngjībóbó", "出:chū", "公园:gōngyuán", "的:de", "呈现:chéngxiàn", "春天:Chūntiān", "一:yí", "片:piàn"),
+        correctAnswer = "春天,的,公园,呈现,出,一,片,生机勃勃",
+        audioToSpeak = "春天的公园呈现出一片生机勃勃"
+    ),
+    Exercise(
+        id = "u200_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "南北方的饮食习惯存在很大差异",
+        targetPinyin = "Nánběi fāng de yǐnshí xíguàn cúnzài hěn dà chāyì",
+        targetTranslation = "Kebiasaan makan utara dan selatan memiliki perbedaan besar.",
+        sentenceWithBlank = "____ 方 的 饮食 习惯 存在 很 大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("南北:Nánběi", "差异:chāyì", "饮食:yǐnshí", "大:dà"),
+        correctAnswer = "南北,差异",
+        audioToSpeak = "南北方的饮食习惯存在很大差异"
+    ),
+    Exercise(
+        id = "u200_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天的公园呈现出一片生机勃勃",
+        targetPinyin = "Chūntiān de gōngyuán chéngxiàn chū yí piàn shēngjībóbó",
+        targetTranslation = "Taman di musim semi menampilkan suasana penuh kehidupan.",
+        sentenceWithBlank = "____ 的 公园 呈现 出 一 片 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "生机勃勃:shēngjībóbó", "出:chū", "公园:gōngyuán"),
+        correctAnswer = "春天,生机勃勃",
+        audioToSpeak = "春天的公园呈现出一片生机勃勃"
+    ),
+    Exercise(
         id = "u200_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

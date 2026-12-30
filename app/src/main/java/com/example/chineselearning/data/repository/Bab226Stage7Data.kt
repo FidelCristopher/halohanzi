@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u226_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "南方梅雨季节空气非常潮湿",
+        targetPinyin = "Nánfāng méiyǔ jìjié kōngqì fēicháng cháoshī",
+        targetTranslation = "Musim hujan di selatan udaranya sangat lembap.",
+        dialogueSpeakerText = "元宵节全家人一起吃热乎乎的黑芝麻汤圆",
+        dialogueSpeakerPinyin = "Yuánxiāojié quánjiā rén yìqǐ chī rèhūhū de hēizhīma tāngyuán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("潮湿:cháoshī", "空气:kōngqì", "梅雨:méiyǔ", "非常:fēicháng", "季节:jìjié", "南方:Nánfāng"),
+        correctAnswer = "南方,梅雨,季节,空气,非常,潮湿",
+        audioToSpeak = "南方梅雨季节空气非常潮湿"
+    ),
+    Exercise(
+        id = "u226_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "元宵节全家人一起吃热乎乎的黑芝麻汤圆",
+        targetPinyin = "Yuánxiāojié quánjiā rén yìqǐ chī rèhūhū de hēizhīma tāngyuán",
+        targetTranslation = "Festival Lentera sekeluarga makan ronde wijen hitam hangat bersama.",
+        dialogueSpeakerText = "南方梅雨季节空气非常潮湿",
+        dialogueSpeakerPinyin = "Nánfāng méiyǔ jìjié kōngqì fēicháng cháoshī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "元宵节:Yuánxiāojié", "吃:chī", "热乎乎:rèhūhū", "汤圆:tāngyuán", "黑芝麻:hēizhīma", "人:rén", "一起:yìqǐ", "全家:quánjiā"),
+        correctAnswer = "元宵节,全家,人,一起,吃,热乎乎,的,黑芝麻,汤圆",
+        audioToSpeak = "元宵节全家人一起吃热乎乎的黑芝麻汤圆"
+    ),
+    Exercise(
+        id = "u226_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "南方梅雨季节空气非常潮湿",
+        targetPinyin = "Nánfāng méiyǔ jìjié kōngqì fēicháng cháoshī",
+        targetTranslation = "Musim hujan di selatan udaranya sangat lembap.",
+        sentenceWithBlank = "____ 梅雨 季节 空气 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("南方:Nánfāng", "潮湿:cháoshī", "空气:kōngqì", "梅雨:méiyǔ"),
+        correctAnswer = "南方,潮湿",
+        audioToSpeak = "南方梅雨季节空气非常潮湿"
+    ),
+    Exercise(
+        id = "u226_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "元宵节全家人一起吃热乎乎的黑芝麻汤圆",
+        targetPinyin = "Yuánxiāojié quánjiā rén yìqǐ chī rèhūhū de hēizhīma tāngyuán",
+        targetTranslation = "Festival Lentera sekeluarga makan ronde wijen hitam hangat bersama.",
+        sentenceWithBlank = "____ 全家 人 一起 吃 热乎乎 的 黑芝麻 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("元宵节:Yuánxiāojié", "汤圆:tāngyuán", "的:de", "吃:chī"),
+        correctAnswer = "元宵节,汤圆",
+        audioToSpeak = "元宵节全家人一起吃热乎乎的黑芝麻汤圆"
+    ),
+    Exercise(
         id = "u226_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

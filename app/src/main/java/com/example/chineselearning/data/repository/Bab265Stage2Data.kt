@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u265_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座国际化都市拥有非常多元的饮食文化",
+        targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
+        targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+        dialogueSpeakerText = "这首音乐巧妙融合了传统民乐和流行元素",
+        dialogueSpeakerPinyin = "Zhèshǒu yīnyuè qiǎomiào rónghéle chuántǒng mínyuèhé liúxíng yuánsù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "拥有:yōngyǒu", "多元的:duōyuánde", "文化:wénhuà", "都市:dūshì", "这座:Zhèzuò", "饮食:yǐnshí", "国际化:guójìhuà"),
+        correctAnswer = "这座,国际化,都市,拥有,非常,多元的,饮食,文化",
+        audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首音乐巧妙融合了传统民乐和流行元素",
+        targetPinyin = "Zhèshǒu yīnyuè qiǎomiào rónghéle chuántǒng mínyuèhé liúxíng yuánsù",
+        targetTranslation = "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
+        dialogueSpeakerText = "这座国际化都市拥有非常多元的饮食文化",
+        dialogueSpeakerPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("流行:liúxíng", "民乐和:mínyuèhé", "融合了:rónghéle", "元素:yuánsù", "巧妙:qiǎomiào", "传统:chuántǒng", "这首:Zhèshǒu", "音乐:yīnyuè"),
+        correctAnswer = "这首,音乐,巧妙,融合了,传统,民乐和,流行,元素",
+        audioToSpeak = "这首音乐巧妙融合了传统民乐和流行元素。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座国际化都市拥有非常多元的饮食文化",
+        targetPinyin = "Zhèzuò guójìhuà dūshì yōngyǒu fēicháng duōyuánde yǐnshí wénhuà",
+        targetTranslation = "Kota internasional ini memiliki budaya kuliner yang sangat beragam.",
+        sentenceWithBlank = "____ 国际化 都市 拥有 非常 多元的 饮食 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "文化:wénhuà", "非常:fēicháng", "拥有:yōngyǒu"),
+        correctAnswer = "这座,文化",
+        audioToSpeak = "这座国际化都市拥有非常多元的饮食文化。"
+    ),
+    Exercise(
+        id = "u265_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首音乐巧妙融合了传统民乐和流行元素",
+        targetPinyin = "Zhèshǒu yīnyuè qiǎomiào rónghéle chuántǒng mínyuèhé liúxíng yuánsù",
+        targetTranslation = "Musik ini memadukan musik rakyat tradisional dan unsur pop dengan apik.",
+        sentenceWithBlank = "____ 音乐 巧妙 融合了 传统 民乐和 流行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这首:Zhèshǒu", "元素:yuánsù", "流行:liúxíng", "民乐和:mínyuèhé"),
+        correctAnswer = "这首,元素",
+        audioToSpeak = "这首音乐巧妙融合了传统民乐和流行元素。"
+    ),
+    Exercise(
         id = "u265_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

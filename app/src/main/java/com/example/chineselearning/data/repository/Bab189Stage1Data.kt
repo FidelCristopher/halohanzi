@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u189_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到问题要先反思自己",
+        targetPinyin = "Yùdào wèntí yào xiān fǎnsī zìjǐ",
+        targetTranslation = "Menghadapi masalah harus refleksi diri dulu.",
+        dialogueSpeakerText = "他虽然很优秀但非常谦虚",
+        dialogueSpeakerPinyin = "Tā suīrán hěn yōuxiù dàn fēicháng qiānxū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("问题:wèntí", "先:xiān", "反思:fǎnsī", "自己:zìjǐ", "遇到:Yùdào", "要:yào"),
+        correctAnswer = "遇到,问题,要,先,反思,自己",
+        audioToSpeak = "遇到问题要先反思自己"
+    ),
+    Exercise(
+        id = "u189_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他虽然很优秀但非常谦虚",
+        targetPinyin = "Tā suīrán hěn yōuxiù dàn fēicháng qiānxū",
+        targetTranslation = "Meski sangat unggul dia tetap sangat rendah hati.",
+        dialogueSpeakerText = "遇到问题要先反思自己",
+        dialogueSpeakerPinyin = "Yùdào wèntí yào xiān fǎnsī zìjǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "非常:fēicháng", "谦虚:qiānxū", "但:dàn", "很:hěn", "优秀:yōuxiù", "虽然:suīrán"),
+        correctAnswer = "他,虽然,很,优秀,但,非常,谦虚",
+        audioToSpeak = "他虽然很优秀但非常谦虚"
+    ),
+    Exercise(
+        id = "u189_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到问题要先反思自己",
+        targetPinyin = "Yùdào wèntí yào xiān fǎnsī zìjǐ",
+        targetTranslation = "Menghadapi masalah harus refleksi diri dulu.",
+        sentenceWithBlank = "____ 问题 要 先 反思 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "自己:zìjǐ", "问题:wèntí", "先:xiān"),
+        correctAnswer = "遇到,自己",
+        audioToSpeak = "遇到问题要先反思自己"
+    ),
+    Exercise(
+        id = "u189_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他虽然很优秀但非常谦虚",
+        targetPinyin = "Tā suīrán hěn yōuxiù dàn fēicháng qiānxū",
+        targetTranslation = "Meski sangat unggul dia tetap sangat rendah hati.",
+        sentenceWithBlank = "____ 虽然 很 优秀 但 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "谦虚:qiānxū", "非常:fēicháng", "但:dàn"),
+        correctAnswer = "他,谦虚",
+        audioToSpeak = "他虽然很优秀但非常谦虚"
+    ),
+    Exercise(
         id = "u189_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

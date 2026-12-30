@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u93_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你生日快乐！",
+        targetPinyin = "Zhù nǐ shēngrì kuàilè!",
+        targetTranslation = "Selamat ulang tahun untukmu!",
+        dialogueSpeakerText = "大家一起庆祝新年。",
+        dialogueSpeakerPinyin = "Dàjiā yìqǐ qìngzhù xīnnián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("生日:shēngrì", "祝:Zhù", "你:nǐ", "快乐！:kuàilè!"),
+        correctAnswer = "祝,你,生日,快乐！",
+        audioToSpeak = "祝你生日快乐！"
+    ),
+    Exercise(
+        id = "u93_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一起庆祝新年。",
+        targetPinyin = "Dàjiā yìqǐ qìngzhù xīnnián.",
+        targetTranslation = "Semua orang bersama-sama merayakan tahun baru.",
+        dialogueSpeakerText = "祝你生日快乐！",
+        dialogueSpeakerPinyin = "Zhù nǐ shēngrì kuàilè!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新年。:xīnnián.", "大家:Dàjiā", "一起:yìqǐ", "庆祝:qìngzhù"),
+        correctAnswer = "大家,一起,庆祝,新年。",
+        audioToSpeak = "大家一起庆祝新年。"
+    ),
+    Exercise(
+        id = "u93_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你生日快乐！",
+        targetPinyin = "Zhù nǐ shēngrì kuàilè!",
+        targetTranslation = "Selamat ulang tahun untukmu!",
+        sentenceWithBlank = "____ 你 生日 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "快乐！:kuàilè!", "生日:shēngrì", "你:nǐ"),
+        correctAnswer = "祝,快乐！",
+        audioToSpeak = "祝你生日快乐！"
+    ),
+    Exercise(
+        id = "u93_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一起庆祝新年。",
+        targetPinyin = "Dàjiā yìqǐ qìngzhù xīnnián.",
+        targetTranslation = "Semua orang bersama-sama merayakan tahun baru.",
+        sentenceWithBlank = "____ 一起 庆祝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "新年。:xīnnián.", "一起:yìqǐ", "庆祝:qìngzhù"),
+        correctAnswer = "大家,新年。",
+        audioToSpeak = "大家一起庆祝新年。"
+    ),
+    Exercise(
         id = "u93_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

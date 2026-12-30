@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab129Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u129_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每位选手都很优秀。",
+        targetPinyin = "Měiwèi xuǎnshǒu dōuhěn yōuxiù.",
+        targetTranslation = "Setiap peserta sangat hebat.",
+        dialogueSpeakerText = "请展示你的作品。",
+        dialogueSpeakerPinyin = "Qǐng zhǎnshì nǐde zuòpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("选手:xuǎnshǒu", "都很:dōuhěn", "每位:Měiwèi", "优秀。:yōuxiù."),
+        correctAnswer = "每位,选手,都很,优秀。",
+        audioToSpeak = "每位选手都很优秀。"
+    ),
+    Exercise(
+        id = "u129_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请展示你的作品。",
+        targetPinyin = "Qǐng zhǎnshì nǐde zuòpǐn.",
+        targetTranslation = "Silakan tampilkan karyamu.",
+        dialogueSpeakerText = "每位选手都很优秀。",
+        dialogueSpeakerPinyin = "Měiwèi xuǎnshǒu dōuhěn yōuxiù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你的:nǐde", "请:Qǐng", "展示:zhǎnshì", "作品。:zuòpǐn."),
+        correctAnswer = "请,展示,你的,作品。",
+        audioToSpeak = "请展示你的作品。"
+    ),
+    Exercise(
+        id = "u129_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每位选手都很优秀。",
+        targetPinyin = "Měiwèi xuǎnshǒu dōuhěn yōuxiù.",
+        targetTranslation = "Setiap peserta sangat hebat.",
+        sentenceWithBlank = "____ 选手 都很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每位:Měiwèi", "优秀。:yōuxiù.", "选手:xuǎnshǒu", "都很:dōuhěn"),
+        correctAnswer = "每位,优秀。",
+        audioToSpeak = "每位选手都很优秀。"
+    ),
+    Exercise(
+        id = "u129_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请展示你的作品。",
+        targetPinyin = "Qǐng zhǎnshì nǐde zuòpǐn.",
+        targetTranslation = "Silakan tampilkan karyamu.",
+        sentenceWithBlank = "____ 展示 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "作品。:zuòpǐn.", "你的:nǐde", "展示:zhǎnshì"),
+        correctAnswer = "请,作品。",
+        audioToSpeak = "请展示你的作品。"
+    ),
+    Exercise(
         id = "u129_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

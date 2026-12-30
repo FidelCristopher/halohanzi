@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u139_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条路很宽。",
+        targetPinyin = "Zhètiáo lù hěn kuān.",
+        targetTranslation = "Jalan ini sangat lebar.",
+        dialogueSpeakerText = "他穿着牛仔裤。",
+        dialogueSpeakerPinyin = "Tā chuān zhe niúzǎikù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这条:Zhètiáo", "宽。:kuān.", "路:lù", "很:hěn"),
+        correctAnswer = "这条,路,很,宽。",
+        audioToSpeak = "这条路很宽。"
+    ),
+    Exercise(
+        id = "u139_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他穿着牛仔裤。",
+        targetPinyin = "Tā chuān zhe niúzǎikù.",
+        targetTranslation = "Dia memakai celana jins.",
+        dialogueSpeakerText = "这条路很宽。",
+        dialogueSpeakerPinyin = "Zhètiáo lù hěn kuān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "牛仔裤。:niúzǎikù.", "穿:chuān", "着:zhe"),
+        correctAnswer = "他,穿,着,牛仔裤。",
+        audioToSpeak = "他穿着牛仔裤。"
+    ),
+    Exercise(
+        id = "u139_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条路很宽。",
+        targetPinyin = "Zhètiáo lù hěn kuān.",
+        targetTranslation = "Jalan ini sangat lebar.",
+        sentenceWithBlank = "____ 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "宽。:kuān.", "路:lù", "很:hěn"),
+        correctAnswer = "这条,宽。",
+        audioToSpeak = "这条路很宽。"
+    ),
+    Exercise(
+        id = "u139_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他穿着牛仔裤。",
+        targetPinyin = "Tā chuān zhe niúzǎikù.",
+        targetTranslation = "Dia memakai celana jins.",
+        sentenceWithBlank = "____ 穿 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "牛仔裤。:niúzǎikù.", "穿:chuān", "着:zhe"),
+        correctAnswer = "他,牛仔裤。",
+        audioToSpeak = "他穿着牛仔裤。"
+    ),
+    Exercise(
         id = "u139_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

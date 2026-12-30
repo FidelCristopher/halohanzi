@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab254Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u254_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在手机刷脸识别支付非常快捷",
+        targetPinyin = "Xiànzài shǒujī shuāliǎn shíbié zhīfù fēicháng kuàijié",
+        targetTranslation = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat.",
+        dialogueSpeakerText = "选好菜品后可以直接扫码下单",
+        dialogueSpeakerPinyin = "Xuǎnhǎo càipǐn hòu kěyǐ zhíjiē sǎomǎ xiàdān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("支付:zhīfù", "快捷:kuàijié", "手机:shǒujī", "非常:fēicháng", "识别:shíbié", "刷脸:shuāliǎn", "现在:Xiànzài"),
+        correctAnswer = "现在,手机,刷脸,识别,支付,非常,快捷",
+        audioToSpeak = "现在手机刷脸识别支付非常快捷。"
+    ),
+    Exercise(
+        id = "u254_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "选好菜品后可以直接扫码下单",
+        targetPinyin = "Xuǎnhǎo càipǐn hòu kěyǐ zhíjiē sǎomǎ xiàdān",
+        targetTranslation = "Setelah memilih menu, bisa langsung pindai kode untuk memesan.",
+        dialogueSpeakerText = "现在手机刷脸识别支付非常快捷",
+        dialogueSpeakerPinyin = "Xiànzài shǒujī shuāliǎn shíbié zhīfù fēicháng kuàijié",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("扫码:sǎomǎ", "选好:Xuǎnhǎo", "直接:zhíjiē", "下单:xiàdān", "可以:kěyǐ", "菜品:càipǐn", "后:hòu"),
+        correctAnswer = "选好,菜品,后,可以,直接,扫码,下单",
+        audioToSpeak = "选好菜品后可以直接扫码下单。"
+    ),
+    Exercise(
+        id = "u254_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在手机刷脸识别支付非常快捷",
+        targetPinyin = "Xiànzài shǒujī shuāliǎn shíbié zhīfù fēicháng kuàijié",
+        targetTranslation = "Sekarang pembayaran pengenalan wajah di ponsel sangat cepat.",
+        sentenceWithBlank = "____ 手机 刷脸 识别 支付 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "快捷:kuàijié", "支付:zhīfù", "手机:shǒujī"),
+        correctAnswer = "现在,快捷",
+        audioToSpeak = "现在手机刷脸识别支付非常快捷。"
+    ),
+    Exercise(
+        id = "u254_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "选好菜品后可以直接扫码下单",
+        targetPinyin = "Xuǎnhǎo càipǐn hòu kěyǐ zhíjiē sǎomǎ xiàdān",
+        targetTranslation = "Setelah memilih menu, bisa langsung pindai kode untuk memesan.",
+        sentenceWithBlank = "____ 菜品 后 可以 直接 扫码 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("选好:Xuǎnhǎo", "下单:xiàdān", "扫码:sǎomǎ", "直接:zhíjiē"),
+        correctAnswer = "选好,下单",
+        audioToSpeak = "选好菜品后可以直接扫码下单。"
+    ),
+    Exercise(
         id = "u254_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

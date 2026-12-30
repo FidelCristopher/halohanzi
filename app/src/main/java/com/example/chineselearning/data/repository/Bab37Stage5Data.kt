@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u37_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子中间放着花瓶",
+        targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
+        targetTranslation = "Di tengah meja diletakkan vas bunga.",
+        dialogueSpeakerText = "这座城市很现代",
+        dialogueSpeakerPinyin = "Zhèzuò chéngshì hěn xiàndài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("桌子:Zhuōzi", "中间:zhōngjiān", "花瓶:huāpíng", "放着:fàngzhe"),
+        correctAnswer = "桌子,中间,放着,花瓶",
+        audioToSpeak = "桌子中间放着花瓶。"
+    ),
+    Exercise(
+        id = "u37_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市很现代",
+        targetPinyin = "Zhèzuò chéngshì hěn xiàndài",
+        targetTranslation = "Kota ini sangat modern.",
+        dialogueSpeakerText = "桌子中间放着花瓶",
+        dialogueSpeakerPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "这座:Zhèzuò", "城市:chéngshì", "现代:xiàndài"),
+        correctAnswer = "这座,城市,很,现代",
+        audioToSpeak = "这座城市很现代。"
+    ),
+    Exercise(
+        id = "u37_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子中间放着花瓶",
+        targetPinyin = "Zhuōzi zhōngjiān fàngzhe huāpíng",
+        targetTranslation = "Di tengah meja diletakkan vas bunga.",
+        sentenceWithBlank = "____ 中间 放着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "花瓶:huāpíng", "中间:zhōngjiān", "放着:fàngzhe"),
+        correctAnswer = "桌子,花瓶",
+        audioToSpeak = "桌子中间放着花瓶。"
+    ),
+    Exercise(
+        id = "u37_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市很现代",
+        targetPinyin = "Zhèzuò chéngshì hěn xiàndài",
+        targetTranslation = "Kota ini sangat modern.",
+        sentenceWithBlank = "____ 城市 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "现代:xiàndài", "很:hěn", "城市:chéngshì"),
+        correctAnswer = "这座,现代",
+        audioToSpeak = "这座城市很现代。"
+    ),
+    Exercise(
         id = "u37_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

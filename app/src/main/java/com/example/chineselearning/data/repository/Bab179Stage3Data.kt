@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u179_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天气温二十度。",
+        targetPinyin = "Jīntiān qìwēn èrshí dù.",
+        targetTranslation = "Suhu udara hari ini dua puluh derajat.",
+        dialogueSpeakerText = "这次考试难度大。",
+        dialogueSpeakerPinyin = "Zhè cì kǎoshì nándù dà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("气温:qìwēn", "二十:èrshí", "今天:Jīntiān", "度。:dù."),
+        correctAnswer = "今天,气温,二十,度。",
+        audioToSpeak = "今天气温二十度。"
+    ),
+    Exercise(
+        id = "u179_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次考试难度大。",
+        targetPinyin = "Zhè cì kǎoshì nándù dà.",
+        targetTranslation = "Tingkat kesulitan ujian kali ini tinggi.",
+        dialogueSpeakerText = "今天气温二十度。",
+        dialogueSpeakerPinyin = "Jīntiān qìwēn èrshí dù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大。:dà.", "考试:kǎoshì", "次:cì", "难度:nándù", "这:Zhè"),
+        correctAnswer = "这,次,考试,难度,大。",
+        audioToSpeak = "这次考试难度大。"
+    ),
+    Exercise(
+        id = "u179_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天气温二十度。",
+        targetPinyin = "Jīntiān qìwēn èrshí dù.",
+        targetTranslation = "Suhu udara hari ini dua puluh derajat.",
+        sentenceWithBlank = "____ 气温 二十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "度。:dù.", "气温:qìwēn", "二十:èrshí"),
+        correctAnswer = "今天,度。",
+        audioToSpeak = "今天气温二十度。"
+    ),
+    Exercise(
+        id = "u179_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次考试难度大。",
+        targetPinyin = "Zhè cì kǎoshì nándù dà.",
+        targetTranslation = "Tingkat kesulitan ujian kali ini tinggi.",
+        sentenceWithBlank = "____ 次 考试 难度 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "大。:dà.", "考试:kǎoshì", "次:cì"),
+        correctAnswer = "这,大。",
+        audioToSpeak = "这次考试难度大。"
+    ),
+    Exercise(
         id = "u179_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

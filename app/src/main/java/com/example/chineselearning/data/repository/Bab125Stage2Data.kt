@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u125_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门别忘锁门。",
+        targetPinyin = "Chūmén bié wàng suǒ mén.",
+        targetTranslation = "Keluar rumah jangan lupa mengunci pintu.",
+        dialogueSpeakerText = "这个杯子漏水了。",
+        dialogueSpeakerPinyin = "Zhège bēizi lòu shuǐ le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:bié", "出门:Chūmén", "忘:wàng", "门。:mén.", "锁:suǒ"),
+        correctAnswer = "出门,别,忘,锁,门。",
+        audioToSpeak = "出门别忘锁门。"
+    ),
+    Exercise(
+        id = "u125_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个杯子漏水了。",
+        targetPinyin = "Zhège bēizi lòu shuǐ le.",
+        targetTranslation = "Gelas ini bocor air.",
+        dialogueSpeakerText = "出门别忘锁门。",
+        dialogueSpeakerPinyin = "Chūmén bié wàng suǒ mén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水:shuǐ", "杯子:bēizi", "了。:le.", "这个:Zhège", "漏:lòu"),
+        correctAnswer = "这个,杯子,漏,水,了。",
+        audioToSpeak = "这个杯子漏水了。"
+    ),
+    Exercise(
+        id = "u125_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门别忘锁门。",
+        targetPinyin = "Chūmén bié wàng suǒ mén.",
+        targetTranslation = "Keluar rumah jangan lupa mengunci pintu.",
+        sentenceWithBlank = "____ 别 忘 锁 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "门。:mén.", "别:bié", "忘:wàng"),
+        correctAnswer = "出门,门。",
+        audioToSpeak = "出门别忘锁门。"
+    ),
+    Exercise(
+        id = "u125_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个杯子漏水了。",
+        targetPinyin = "Zhège bēizi lòu shuǐ le.",
+        targetTranslation = "Gelas ini bocor air.",
+        sentenceWithBlank = "____ 杯子 漏 水 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "了。:le.", "水:shuǐ", "杯子:bēizi"),
+        correctAnswer = "这个,了。",
+        audioToSpeak = "这个杯子漏水了。"
+    ),
+    Exercise(
         id = "u125_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u160_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "运动促进身体健康。",
+        targetPinyin = "Yùndòng cùjìn shēntǐ jiànkāng.",
+        targetTranslation = "Olahraga mendorong kesehatan tubuh.",
+        dialogueSpeakerText = "旅游增进我们友谊。",
+        dialogueSpeakerPinyin = "Lǚyóu zēngjìn wǒmen yǒuyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("促进:cùjìn", "身体:shēntǐ", "运动:Yùndòng", "健康。:jiànkāng."),
+        correctAnswer = "运动,促进,身体,健康。",
+        audioToSpeak = "运动促进身体健康。"
+    ),
+    Exercise(
+        id = "u160_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "旅游增进我们友谊。",
+        targetPinyin = "Lǚyóu zēngjìn wǒmen yǒuyì.",
+        targetTranslation = "Berwisata mempererat persahabatan kita.",
+        dialogueSpeakerText = "运动促进身体健康。",
+        dialogueSpeakerPinyin = "Yùndòng cùjìn shēntǐ jiànkāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("增进:zēngjìn", "我们:wǒmen", "旅游:Lǚyóu", "友谊。:yǒuyì."),
+        correctAnswer = "旅游,增进,我们,友谊。",
+        audioToSpeak = "旅游增进我们友谊。"
+    ),
+    Exercise(
+        id = "u160_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "运动促进身体健康。",
+        targetPinyin = "Yùndòng cùjìn shēntǐ jiànkāng.",
+        targetTranslation = "Olahraga mendorong kesehatan tubuh.",
+        sentenceWithBlank = "____ 促进 身体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("运动:Yùndòng", "健康。:jiànkāng.", "促进:cùjìn", "身体:shēntǐ"),
+        correctAnswer = "运动,健康。",
+        audioToSpeak = "运动促进身体健康。"
+    ),
+    Exercise(
+        id = "u160_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "旅游增进我们友谊。",
+        targetPinyin = "Lǚyóu zēngjìn wǒmen yǒuyì.",
+        targetTranslation = "Berwisata mempererat persahabatan kita.",
+        sentenceWithBlank = "____ 增进 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("旅游:Lǚyóu", "友谊。:yǒuyì.", "增进:zēngjìn", "我们:wǒmen"),
+        correctAnswer = "旅游,友谊。",
+        audioToSpeak = "旅游增进我们友谊。"
+    ),
+    Exercise(
         id = "u160_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

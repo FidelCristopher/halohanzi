@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u93_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大夫说我没问题。",
+        targetPinyin = "Dàifu shuō wǒ méi wèntí.",
+        targetTranslation = "Dokter bilang saya tidak ada masalah.",
+        dialogueSpeakerText = "雨天出门很不便。",
+        dialogueSpeakerPinyin = "Yǔtiān chūmén hěn búbiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("没:méi", "我:wǒ", "说:shuō", "问题。:wèntí.", "大夫:Dàifu"),
+        correctAnswer = "大夫,说,我,没,问题。",
+        audioToSpeak = "大夫说我没问题。"
+    ),
+    Exercise(
+        id = "u93_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨天出门很不便。",
+        targetPinyin = "Yǔtiān chūmén hěn búbiàn.",
+        targetTranslation = "Saat hujan keluar rumah sangat merepotkan.",
+        dialogueSpeakerText = "大夫说我没问题。",
+        dialogueSpeakerPinyin = "Dàifu shuō wǒ méi wèntí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不便。:búbiàn.", "很:hěn", "雨天:Yǔtiān", "出门:chūmén"),
+        correctAnswer = "雨天,出门,很,不便。",
+        audioToSpeak = "雨天出门很不便。"
+    ),
+    Exercise(
+        id = "u93_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大夫说我没问题。",
+        targetPinyin = "Dàifu shuō wǒ méi wèntí.",
+        targetTranslation = "Dokter bilang saya tidak ada masalah.",
+        sentenceWithBlank = "____ 说 我 没 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大夫:Dàifu", "问题。:wèntí.", "没:méi", "我:wǒ"),
+        correctAnswer = "大夫,问题。",
+        audioToSpeak = "大夫说我没问题。"
+    ),
+    Exercise(
+        id = "u93_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨天出门很不便。",
+        targetPinyin = "Yǔtiān chūmén hěn búbiàn.",
+        targetTranslation = "Saat hujan keluar rumah sangat merepotkan.",
+        sentenceWithBlank = "____ 出门 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨天:Yǔtiān", "不便。:búbiàn.", "很:hěn", "出门:chūmén"),
+        correctAnswer = "雨天,不便。",
+        audioToSpeak = "雨天出门很不便。"
+    ),
+    Exercise(
         id = "u93_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

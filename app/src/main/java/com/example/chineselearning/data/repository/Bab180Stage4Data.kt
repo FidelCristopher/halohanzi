@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u180_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了一套衣服。",
+        targetPinyin = "Wǒ mǎi le yītào yīfu.",
+        targetTranslation = "Saya membeli satu stel pakaian.",
+        dialogueSpeakerText = "这集电视很好看。",
+        dialogueSpeakerPinyin = "Zhè jí diànshì hěn hǎokàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "了:le", "一套:yītào", "衣服。:yīfu.", "买:mǎi"),
+        correctAnswer = "我,买,了,一套,衣服。",
+        audioToSpeak = "我买了一套衣服。"
+    ),
+    Exercise(
+        id = "u180_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这集电视很好看。",
+        targetPinyin = "Zhè jí diànshì hěn hǎokàn.",
+        targetTranslation = "Episode acara TV ini sangat seru.",
+        dialogueSpeakerText = "我买了一套衣服。",
+        dialogueSpeakerPinyin = "Wǒ mǎi le yītào yīfu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好看。:hǎokàn.", "这:Zhè", "电视:diànshì", "很:hěn", "集:jí"),
+        correctAnswer = "这,集,电视,很,好看。",
+        audioToSpeak = "这集电视很好看。"
+    ),
+    Exercise(
+        id = "u180_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了一套衣服。",
+        targetPinyin = "Wǒ mǎi le yītào yīfu.",
+        targetTranslation = "Saya membeli satu stel pakaian.",
+        sentenceWithBlank = "____ 买 了 一套 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "衣服。:yīfu.", "了:le", "一套:yītào"),
+        correctAnswer = "我,衣服。",
+        audioToSpeak = "我买了一套衣服。"
+    ),
+    Exercise(
+        id = "u180_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这集电视很好看。",
+        targetPinyin = "Zhè jí diànshì hěn hǎokàn.",
+        targetTranslation = "Episode acara TV ini sangat seru.",
+        sentenceWithBlank = "____ 集 电视 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好看。:hǎokàn.", "电视:diànshì", "很:hěn"),
+        correctAnswer = "这,好看。",
+        audioToSpeak = "这集电视很好看。"
+    ),
+    Exercise(
         id = "u180_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

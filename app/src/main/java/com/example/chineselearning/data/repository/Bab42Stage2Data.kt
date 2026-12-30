@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u42_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "上午十点准时开会",
+        targetPinyin = "Shàngwǔ shídiǎn zhǔnshí kāihuì",
+        targetTranslation = "Pagi pukul sepuluh tepat rapat dimulai.",
+        dialogueSpeakerText = "银行工作日正常营业",
+        dialogueSpeakerPinyin = "Yínháng gōngzuòrì zhèngcháng yíngyè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("准时:zhǔnshí", "上午:Shàngwǔ", "十点:shídiǎn", "开会:kāihuì"),
+        correctAnswer = "上午,十点,准时,开会",
+        audioToSpeak = "上午十点准时开会。"
+    ),
+    Exercise(
+        id = "u42_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "银行工作日正常营业",
+        targetPinyin = "Yínháng gōngzuòrì zhèngcháng yíngyè",
+        targetTranslation = "Bank beroperasi normal pada hari kerja.",
+        dialogueSpeakerText = "上午十点准时开会",
+        dialogueSpeakerPinyin = "Shàngwǔ shídiǎn zhǔnshí kāihuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("营业:yíngyè", "银行:Yínháng", "工作日:gōngzuòrì", "正常:zhèngcháng"),
+        correctAnswer = "银行,工作日,正常,营业",
+        audioToSpeak = "银行工作日正常营业。"
+    ),
+    Exercise(
+        id = "u42_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "上午十点准时开会",
+        targetPinyin = "Shàngwǔ shídiǎn zhǔnshí kāihuì",
+        targetTranslation = "Pagi pukul sepuluh tepat rapat dimulai.",
+        sentenceWithBlank = "____ 十点 准时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("上午:Shàngwǔ", "开会:kāihuì", "准时:zhǔnshí", "十点:shídiǎn"),
+        correctAnswer = "上午,开会",
+        audioToSpeak = "上午十点准时开会。"
+    ),
+    Exercise(
+        id = "u42_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "银行工作日正常营业",
+        targetPinyin = "Yínháng gōngzuòrì zhèngcháng yíngyè",
+        targetTranslation = "Bank beroperasi normal pada hari kerja.",
+        sentenceWithBlank = "____ 工作日 正常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("银行:Yínháng", "营业:yíngyè", "工作日:gōngzuòrì", "正常:zhèngcháng"),
+        correctAnswer = "银行,营业",
+        audioToSpeak = "银行工作日正常营业。"
+    ),
+    Exercise(
         id = "u42_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

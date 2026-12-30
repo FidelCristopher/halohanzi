@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u151_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他擦了擦汗水。",
+        targetPinyin = "Tā cā le cā hànshuǐ.",
+        targetTranslation = "Dia menyeka keringatnya.",
+        dialogueSpeakerText = "请张开嘴巴。",
+        dialogueSpeakerPinyin = "Qǐng zhāngkāi zuǐba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "擦:cā", "汗水。:hànshuǐ.", "了:le", "擦:cā"),
+        correctAnswer = "他,擦,了,擦,汗水。",
+        audioToSpeak = "他擦了擦汗水。"
+    ),
+    Exercise(
+        id = "u151_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请张开嘴巴。",
+        targetPinyin = "Qǐng zhāngkāi zuǐba.",
+        targetTranslation = "Tolong buka mulutnya.",
+        dialogueSpeakerText = "他擦了擦汗水。",
+        dialogueSpeakerPinyin = "Tā cā le cā hànshuǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("张开:zhāngkāi", "请:Qǐng", "嘴巴。:zuǐba."),
+        correctAnswer = "请,张开,嘴巴。",
+        audioToSpeak = "请张开嘴巴。"
+    ),
+    Exercise(
+        id = "u151_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他擦了擦汗水。",
+        targetPinyin = "Tā cā le cā hànshuǐ.",
+        targetTranslation = "Dia menyeka keringatnya.",
+        sentenceWithBlank = "____ 擦 了 擦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "汗水。:hànshuǐ.", "擦:cā", "了:le"),
+        correctAnswer = "他,汗水。",
+        audioToSpeak = "他擦了擦汗水。"
+    ),
+    Exercise(
+        id = "u151_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请张开嘴巴。",
+        targetPinyin = "Qǐng zhāngkāi zuǐba.",
+        targetTranslation = "Tolong buka mulutnya.",
+        sentenceWithBlank = "____ 张开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "嘴巴。:zuǐba.", "张开:zhāngkāi", "他:Tā"),
+        correctAnswer = "请,嘴巴。",
+        audioToSpeak = "请张开嘴巴。"
+    ),
+    Exercise(
         id = "u151_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u107_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很敏感。",
+        targetPinyin = "Tā hěn mǐngǎn.",
+        targetTranslation = "Dia sangat peka.",
+        dialogueSpeakerText = "别骗我！",
+        dialogueSpeakerPinyin = "Bié piàn wǒ!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她:Tā", "很:hěn", "敏感。:mǐngǎn."),
+        correctAnswer = "她,很,敏感。",
+        audioToSpeak = "她很敏感。"
+    ),
+    Exercise(
+        id = "u107_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别骗我！",
+        targetPinyin = "Bié piàn wǒ!",
+        targetTranslation = "Jangan menipuku!",
+        dialogueSpeakerText = "她很敏感。",
+        dialogueSpeakerPinyin = "Tā hěn mǐngǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我！:wǒ!", "别:Bié", "骗:piàn"),
+        correctAnswer = "别,骗,我！",
+        audioToSpeak = "别骗我！"
+    ),
+    Exercise(
+        id = "u107_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很敏感。",
+        targetPinyin = "Tā hěn mǐngǎn.",
+        targetTranslation = "Dia sangat peka.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "敏感。:mǐngǎn.", "很:hěn", "我！:wǒ!"),
+        correctAnswer = "她,敏感。",
+        audioToSpeak = "她很敏感。"
+    ),
+    Exercise(
+        id = "u107_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别骗我！",
+        targetPinyin = "Bié piàn wǒ!",
+        targetTranslation = "Jangan menipuku!",
+        sentenceWithBlank = "____ 骗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "我！:wǒ!", "骗:piàn", "她:Tā"),
+        correctAnswer = "别,我！",
+        audioToSpeak = "别骗我！"
+    ),
+    Exercise(
         id = "u107_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

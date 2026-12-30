@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u190_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她小心擦拭着心爱的吉他",
+        targetPinyin = "Tā xiǎoxīn cāshì zhe xīn’ài de jítā",
+        targetTranslation = "Dia dengan hati-hati mengelap gitar kesayangannya.",
+        dialogueSpeakerText = "我一眼就看中了这件外套",
+        dialogueSpeakerPinyin = "Wǒ yì yǎn jiù kànzhòng le zhè jiàn wàitào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("心爱:xīn’ài", "她:Tā", "的:de", "着:zhe", "擦拭:cāshì", "吉他:jítā", "小心:xiǎoxīn"),
+        correctAnswer = "她,小心,擦拭,着,心爱,的,吉他",
+        audioToSpeak = "她小心擦拭着心爱的吉他"
+    ),
+    Exercise(
+        id = "u190_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我一眼就看中了这件外套",
+        targetPinyin = "Wǒ yì yǎn jiù kànzhòng le zhè jiàn wàitào",
+        targetTranslation = "Saya langsung terpikat pada jaket ini dalam sekali lihat.",
+        dialogueSpeakerText = "她小心擦拭着心爱的吉他",
+        dialogueSpeakerPinyin = "Tā xiǎoxīn cāshì zhe xīn’ài de jítā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:zhè", "外套:wàitào", "就:jiù", "看中:kànzhòng", "眼:yǎn", "一:yì", "我:Wǒ", "件:jiàn", "了:le"),
+        correctAnswer = "我,一,眼,就,看中,了,这,件,外套",
+        audioToSpeak = "我一眼就看中了这件外套"
+    ),
+    Exercise(
+        id = "u190_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她小心擦拭着心爱的吉他",
+        targetPinyin = "Tā xiǎoxīn cāshì zhe xīn’ài de jítā",
+        targetTranslation = "Dia dengan hati-hati mengelap gitar kesayangannya.",
+        sentenceWithBlank = "____ 小心 擦拭 着 心爱 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "吉他:jítā", "心爱:xīn’ài", "的:de"),
+        correctAnswer = "她,吉他",
+        audioToSpeak = "她小心擦拭着心爱的吉他"
+    ),
+    Exercise(
+        id = "u190_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我一眼就看中了这件外套",
+        targetPinyin = "Wǒ yì yǎn jiù kànzhòng le zhè jiàn wàitào",
+        targetTranslation = "Saya langsung terpikat pada jaket ini dalam sekali lihat.",
+        sentenceWithBlank = "____ 一 眼 就 看中 了 这 件 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "外套:wàitào", "这:zhè", "就:jiù"),
+        correctAnswer = "我,外套",
+        audioToSpeak = "我一眼就看中了这件外套"
+    ),
+    Exercise(
         id = "u190_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u274_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司招聘时非常看重候选人的团队精神",
+        targetPinyin = "Gōngsī zhāopìnshí fēicháng kànzhòng hòuxuǎnrén de tuánduì jīngshén",
+        targetTranslation = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat.",
+        dialogueSpeakerText = "他用加倍努力弥补了之前的失误",
+        dialogueSpeakerPinyin = "Tāyòng jiābèi nǔlì míbǔ le zhīqián de shīwù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("团队:tuánduì", "的:de", "招聘时:zhāopìnshí", "看重:kànzhòng", "非常:fēicháng", "公司:Gōngsī", "精神:jīngshén", "候选人:hòuxuǎnrén"),
+        correctAnswer = "公司,招聘时,非常,看重,候选人,的,团队,精神",
+        audioToSpeak = "公司招聘时非常看重候选人的团队精神。"
+    ),
+    Exercise(
+        id = "u274_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他用加倍努力弥补了之前的失误",
+        targetPinyin = "Tāyòng jiābèi nǔlì míbǔ le zhīqián de shīwù",
+        targetTranslation = "Dia menebus kesalahan sebelumnya dengan usaha berlipat ganda.",
+        dialogueSpeakerText = "公司招聘时非常看重候选人的团队精神",
+        dialogueSpeakerPinyin = "Gōngsī zhāopìnshí fēicháng kànzhòng hòuxuǎnrén de tuánduì jīngshén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "努力:nǔlì", "的:de", "加倍:jiābèi", "弥补:míbǔ", "失误:shīwù", "之前:zhīqián", "他用:Tāyòng"),
+        correctAnswer = "他用,加倍,努力,弥补,了,之前,的,失误",
+        audioToSpeak = "他用加倍努力弥补了之前的失误。"
+    ),
+    Exercise(
+        id = "u274_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司招聘时非常看重候选人的团队精神",
+        targetPinyin = "Gōngsī zhāopìnshí fēicháng kànzhòng hòuxuǎnrén de tuánduì jīngshén",
+        targetTranslation = "Saat merekrut, perusahaan sangat menghargai semangat kerja sama kandidat.",
+        sentenceWithBlank = "____ 招聘时 非常 看重 候选人 的 团队 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "精神:jīngshén", "团队:tuánduì", "的:de"),
+        correctAnswer = "公司,精神",
+        audioToSpeak = "公司招聘时非常看重候选人的团队精神。"
+    ),
+    Exercise(
+        id = "u274_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他用加倍努力弥补了之前的失误",
+        targetPinyin = "Tāyòng jiābèi nǔlì míbǔ le zhīqián de shīwù",
+        targetTranslation = "Dia menebus kesalahan sebelumnya dengan usaha berlipat ganda.",
+        sentenceWithBlank = "____ 加倍 努力 弥补 了 之前 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他用:Tāyòng", "失误:shīwù", "了:le", "努力:nǔlì"),
+        correctAnswer = "他用,失误",
+        audioToSpeak = "他用加倍努力弥补了之前的失误。"
+    ),
+    Exercise(
         id = "u274_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

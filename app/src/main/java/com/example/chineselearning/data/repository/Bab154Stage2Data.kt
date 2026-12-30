@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u154_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在上初级班。",
+        targetPinyin = "Wǒ zài shàng chūjí bān.",
+        targetTranslation = "Saya sedang ikut kelas tingkat dasar.",
+        dialogueSpeakerText = "他已经到高级了。",
+        dialogueSpeakerPinyin = "Tā yǐjīng dào gāojí le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("初级:chūjí", "班。:bān.", "在:zài", "上:shàng", "我:Wǒ"),
+        correctAnswer = "我,在,上,初级,班。",
+        audioToSpeak = "我在上初级班。"
+    ),
+    Exercise(
+        id = "u154_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他已经到高级了。",
+        targetPinyin = "Tā yǐjīng dào gāojí le.",
+        targetTranslation = "Dia sudah sampai tingkat lanjut.",
+        dialogueSpeakerText = "我在上初级班。",
+        dialogueSpeakerPinyin = "Wǒ zài shàng chūjí bān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "已经:yǐjīng", "高级:gāojí", "了。:le.", "到:dào"),
+        correctAnswer = "他,已经,到,高级,了。",
+        audioToSpeak = "他已经到高级了。"
+    ),
+    Exercise(
+        id = "u154_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在上初级班。",
+        targetPinyin = "Wǒ zài shàng chūjí bān.",
+        targetTranslation = "Saya sedang ikut kelas tingkat dasar.",
+        sentenceWithBlank = "____ 在 上 初级 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "班。:bān.", "初级:chūjí", "在:zài"),
+        correctAnswer = "我,班。",
+        audioToSpeak = "我在上初级班。"
+    ),
+    Exercise(
+        id = "u154_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他已经到高级了。",
+        targetPinyin = "Tā yǐjīng dào gāojí le.",
+        targetTranslation = "Dia sudah sampai tingkat lanjut.",
+        sentenceWithBlank = "____ 已经 到 高级 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "已经:yǐjīng", "高级:gāojí"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他已经到高级了。"
+    ),
+    Exercise(
         id = "u154_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

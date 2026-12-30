@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u18_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "白色衬衫很干净",
+        targetPinyin = "Báisè chènshān hěn gānjìng",
+        targetTranslation = "Kemeja putih sangat rapi.",
+        dialogueSpeakerText = "黑色背包很百搭",
+        dialogueSpeakerPinyin = "Hēisè bēibāo hěn bǎidā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("干净:gānjìng", "衬衫:chènshān", "很:hěn", "白色:Báisè"),
+        correctAnswer = "白色,衬衫,很,干净",
+        audioToSpeak = "白色衬衫很干净。"
+    ),
+    Exercise(
+        id = "u18_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "黑色背包很百搭",
+        targetPinyin = "Hēisè bēibāo hěn bǎidā",
+        targetTranslation = "Tas ransel hitam mudah dipadukan.",
+        dialogueSpeakerText = "白色衬衫很干净",
+        dialogueSpeakerPinyin = "Báisè chènshān hěn gānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("黑色:Hēisè", "背包:bēibāo", "很:hěn", "百搭:bǎidā"),
+        correctAnswer = "黑色,背包,很,百搭",
+        audioToSpeak = "黑色背包很百搭。"
+    ),
+    Exercise(
+        id = "u18_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "白色衬衫很干净",
+        targetPinyin = "Báisè chènshān hěn gānjìng",
+        targetTranslation = "Kemeja putih sangat rapi.",
+        sentenceWithBlank = "____ 衬衫 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("白色:Báisè", "干净:gānjìng", "衬衫:chènshān", "很:hěn"),
+        correctAnswer = "白色,干净",
+        audioToSpeak = "白色衬衫很干净。"
+    ),
+    Exercise(
+        id = "u18_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "黑色背包很百搭",
+        targetPinyin = "Hēisè bēibāo hěn bǎidā",
+        targetTranslation = "Tas ransel hitam mudah dipadukan.",
+        sentenceWithBlank = "____ 背包 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("黑色:Hēisè", "百搭:bǎidā", "背包:bēibāo", "很:hěn"),
+        correctAnswer = "黑色,百搭",
+        audioToSpeak = "黑色背包很百搭。"
+    ),
+    Exercise(
         id = "u18_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

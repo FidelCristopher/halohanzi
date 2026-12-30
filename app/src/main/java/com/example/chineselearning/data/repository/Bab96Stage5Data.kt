@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u96_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸在家办公。",
+        targetPinyin = "Bàba zài jiā bàngōng.",
+        targetTranslation = "Ayah bekerja dari rumah.",
+        dialogueSpeakerText = "我吃早餐了。",
+        dialogueSpeakerPinyin = "Wǒ chī zǎocān le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "办公。:bàngōng.", "爸爸:Bàba", "家:jiā"),
+        correctAnswer = "爸爸,在,家,办公。",
+        audioToSpeak = "爸爸在家办公。"
+    ),
+    Exercise(
+        id = "u96_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我吃早餐了。",
+        targetPinyin = "Wǒ chī zǎocān le.",
+        targetTranslation = "Aku sudah makan sarapan.",
+        dialogueSpeakerText = "爸爸在家办公。",
+        dialogueSpeakerPinyin = "Bàba zài jiā bàngōng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "吃:chī", "我:Wǒ", "早餐:zǎocān"),
+        correctAnswer = "我,吃,早餐,了。",
+        audioToSpeak = "我吃早餐了。"
+    ),
+    Exercise(
+        id = "u96_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸在家办公。",
+        targetPinyin = "Bàba zài jiā bàngōng.",
+        targetTranslation = "Ayah bekerja dari rumah.",
+        sentenceWithBlank = "____ 在 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "办公。:bàngōng.", "在:zài", "家:jiā"),
+        correctAnswer = "爸爸,办公。",
+        audioToSpeak = "爸爸在家办公。"
+    ),
+    Exercise(
+        id = "u96_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我吃早餐了。",
+        targetPinyin = "Wǒ chī zǎocān le.",
+        targetTranslation = "Aku sudah makan sarapan.",
+        sentenceWithBlank = "____ 吃 早餐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "吃:chī", "早餐:zǎocān"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我吃早餐了。"
+    ),
+    Exercise(
         id = "u96_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

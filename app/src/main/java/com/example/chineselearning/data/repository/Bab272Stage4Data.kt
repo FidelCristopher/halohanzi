@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u272_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他真诚的演讲深深打动了在场观众",
+        targetPinyin = "Tāzhēnchéng de yǎnjiǎng shēnshēn dǎdòng le zàichǎng guānzhòng",
+        targetTranslation = "Pidatonya yang tulus menyentuh hati semua penonton yang hadir.",
+        dialogueSpeakerText = "清晨树林里传出小鸟清脆动听的歌声",
+        dialogueSpeakerPinyin = "Qīngchén shùlínlǐ chuánchū xiǎoniǎo qīngcuì dòngtīng de gēshēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他真诚:Tāzhēnchéng", "的:de", "了:le", "深深:shēnshēn", "打动:dǎdòng", "观众:guānzhòng", "演讲:yǎnjiǎng", "在场:zàichǎng"),
+        correctAnswer = "他真诚,的,演讲,深深,打动,了,在场,观众",
+        audioToSpeak = "他真诚的演讲深深打动了在场观众。"
+    ),
+    Exercise(
+        id = "u272_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清晨树林里传出小鸟清脆动听的歌声",
+        targetPinyin = "Qīngchén shùlínlǐ chuánchū xiǎoniǎo qīngcuì dòngtīng de gēshēng",
+        targetTranslation = "Pagi hari dari hutan terdengar kicauan burung yang jernih dan merdu.",
+        dialogueSpeakerText = "他真诚的演讲深深打动了在场观众",
+        dialogueSpeakerPinyin = "Tāzhēnchéng de yǎnjiǎng shēnshēn dǎdòng le zàichǎng guānzhòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("清晨:Qīngchén", "动听:dòngtīng", "的:de", "树林里:shùlínlǐ", "小鸟:xiǎoniǎo", "清脆:qīngcuì", "歌声:gēshēng", "传出:chuánchū"),
+        correctAnswer = "清晨,树林里,传出,小鸟,清脆,动听,的,歌声",
+        audioToSpeak = "清晨树林里传出小鸟清脆动听的歌声。"
+    ),
+    Exercise(
+        id = "u272_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他真诚的演讲深深打动了在场观众",
+        targetPinyin = "Tāzhēnchéng de yǎnjiǎng shēnshēn dǎdòng le zàichǎng guānzhòng",
+        targetTranslation = "Pidatonya yang tulus menyentuh hati semua penonton yang hadir.",
+        sentenceWithBlank = "____ 的 演讲 深深 打动 了 在场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他真诚:Tāzhēnchéng", "观众:guānzhòng", "的:de", "了:le"),
+        correctAnswer = "他真诚,观众",
+        audioToSpeak = "他真诚的演讲深深打动了在场观众。"
+    ),
+    Exercise(
+        id = "u272_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清晨树林里传出小鸟清脆动听的歌声",
+        targetPinyin = "Qīngchén shùlínlǐ chuánchū xiǎoniǎo qīngcuì dòngtīng de gēshēng",
+        targetTranslation = "Pagi hari dari hutan terdengar kicauan burung yang jernih dan merdu.",
+        sentenceWithBlank = "____ 树林里 传出 小鸟 清脆 动听 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清晨:Qīngchén", "歌声:gēshēng", "动听:dòngtīng", "的:de"),
+        correctAnswer = "清晨,歌声",
+        audioToSpeak = "清晨树林里传出小鸟清脆动听的歌声。"
+    ),
+    Exercise(
         id = "u272_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

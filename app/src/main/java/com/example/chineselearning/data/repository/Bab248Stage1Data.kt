@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u248_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新出台的环保政策受到市民欢迎",
+        targetPinyin = "Xīn chūtái de huánbǎo zhèngcè shòudào shìmín huānyíng",
+        targetTranslation = "Kebijakan lingkungan yang baru terbit disambut baik warga.",
+        dialogueSpeakerText = "具体活动时间请以官方通知为准",
+        dialogueSpeakerPinyin = "Jùtǐ huódòng shíjiān qǐng yǐ guānfāng tōngzhī wéizhǔn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("环保:huánbǎo", "新:Xīn", "政策:zhèngcè", "受到:shòudào", "的:de", "欢迎:huānyíng", "市民:shìmín", "出台:chūtái"),
+        correctAnswer = "新,出台,的,环保,政策,受到,市民,欢迎",
+        audioToSpeak = "新出台的环保政策受到市民欢迎。"
+    ),
+    Exercise(
+        id = "u248_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "具体活动时间请以官方通知为准",
+        targetPinyin = "Jùtǐ huódòng shíjiān qǐng yǐ guānfāng tōngzhī wéizhǔn",
+        targetTranslation = "Untuk jadwal pasti acara, harap mengacu pada pengumuman resmi.",
+        dialogueSpeakerText = "新出台的环保政策受到市民欢迎",
+        dialogueSpeakerPinyin = "Xīn chūtái de huánbǎo zhèngcè shòudào shìmín huānyíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时间:shíjiān", "为准:wéizhǔn", "活动:huódòng", "官方:guānfāng", "通知:tōngzhī", "请:qǐng", "以:yǐ", "具体:Jùtǐ"),
+        correctAnswer = "具体,活动,时间,请,以,官方,通知,为准",
+        audioToSpeak = "具体活动时间请以官方通知为准。"
+    ),
+    Exercise(
+        id = "u248_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新出台的环保政策受到市民欢迎",
+        targetPinyin = "Xīn chūtái de huánbǎo zhèngcè shòudào shìmín huānyíng",
+        targetTranslation = "Kebijakan lingkungan yang baru terbit disambut baik warga.",
+        sentenceWithBlank = "____ 出台 的 环保 政策 受到 市民 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "欢迎:huānyíng", "环保:huánbǎo", "政策:zhèngcè"),
+        correctAnswer = "新,欢迎",
+        audioToSpeak = "新出台的环保政策受到市民欢迎。"
+    ),
+    Exercise(
+        id = "u248_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "具体活动时间请以官方通知为准",
+        targetPinyin = "Jùtǐ huódòng shíjiān qǐng yǐ guānfāng tōngzhī wéizhǔn",
+        targetTranslation = "Untuk jadwal pasti acara, harap mengacu pada pengumuman resmi.",
+        sentenceWithBlank = "____ 活动 时间 请 以 官方 通知 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("具体:Jùtǐ", "为准:wéizhǔn", "时间:shíjiān", "活动:huódòng"),
+        correctAnswer = "具体,为准",
+        audioToSpeak = "具体活动时间请以官方通知为准。"
+    ),
+    Exercise(
         id = "u248_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

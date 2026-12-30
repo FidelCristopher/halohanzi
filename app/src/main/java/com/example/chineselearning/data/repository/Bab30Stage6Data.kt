@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab30Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u30_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "作业已经写完了",
+        targetPinyin = "Zuòyè yǐjīng xiě wán le",
+        targetTranslation = "PR-nya sudah selesai ditulis.",
+        dialogueSpeakerText = "我们一起学中文吧",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ xué Zhōngwén ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("作业:Zuòyè", "完:wán", "了:le", "已经:yǐjīng", "写:xiě"),
+        correctAnswer = "作业,已经,写,完,了",
+        audioToSpeak = "作业已经写完了。"
+    ),
+    Exercise(
+        id = "u30_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起学中文吧",
+        targetPinyin = "Wǒmen yìqǐ xué Zhōngwén ba",
+        targetTranslation = "Yuk kita belajar Mandarin bersama.",
+        dialogueSpeakerText = "作业已经写完了",
+        dialogueSpeakerPinyin = "Zuòyè yǐjīng xiě wán le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "学:xué", "中文:Zhōngwén", "一起:yìqǐ", "吧:ba"),
+        correctAnswer = "我们,一起,学,中文,吧",
+        audioToSpeak = "我们一起学中文吧。"
+    ),
+    Exercise(
+        id = "u30_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "作业已经写完了",
+        targetPinyin = "Zuòyè yǐjīng xiě wán le",
+        targetTranslation = "PR-nya sudah selesai ditulis.",
+        sentenceWithBlank = "____ 已经 写 完 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("作业:Zuòyè", "了:le", "完:wán", "已经:yǐjīng"),
+        correctAnswer = "作业,了",
+        audioToSpeak = "作业已经写完了。"
+    ),
+    Exercise(
+        id = "u30_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起学中文吧",
+        targetPinyin = "Wǒmen yìqǐ xué Zhōngwén ba",
+        targetTranslation = "Yuk kita belajar Mandarin bersama.",
+        sentenceWithBlank = "____ 一起 学 中文 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧:ba", "学:xué", "中文:Zhōngwén"),
+        correctAnswer = "我们,吧",
+        audioToSpeak = "我们一起学中文吧。"
+    ),
+    Exercise(
         id = "u30_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

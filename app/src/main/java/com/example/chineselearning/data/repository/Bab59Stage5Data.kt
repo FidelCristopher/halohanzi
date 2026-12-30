@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u59_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我太粗心了。",
+        targetPinyin = "Wǒ tài cūxīn le.",
+        targetTranslation = "Saya terlalu ceroboh.",
+        dialogueSpeakerText = "这棵树很粗。",
+        dialogueSpeakerPinyin = "Zhè kē shù hěn cū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "了。:le.", "太:tài", "粗心:cūxīn"),
+        correctAnswer = "我,太,粗心,了。",
+        audioToSpeak = "我太粗心了。"
+    ),
+    Exercise(
+        id = "u59_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这棵树很粗。",
+        targetPinyin = "Zhè kē shù hěn cū.",
+        targetTranslation = "Pohon ini sangat besar batangnya.",
+        dialogueSpeakerText = "我太粗心了。",
+        dialogueSpeakerPinyin = "Wǒ tài cūxīn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "树:shù", "棵:kē", "粗。:cū.", "很:hěn"),
+        correctAnswer = "这,棵,树,很,粗。",
+        audioToSpeak = "这棵树很粗。"
+    ),
+    Exercise(
+        id = "u59_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我太粗心了。",
+        targetPinyin = "Wǒ tài cūxīn le.",
+        targetTranslation = "Saya terlalu ceroboh.",
+        sentenceWithBlank = "____ 太 粗心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "太:tài", "粗心:cūxīn"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我太粗心了。"
+    ),
+    Exercise(
+        id = "u59_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这棵树很粗。",
+        targetPinyin = "Zhè kē shù hěn cū.",
+        targetTranslation = "Pohon ini sangat besar batangnya.",
+        sentenceWithBlank = "____ 棵 树 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "粗。:cū.", "树:shù", "棵:kē"),
+        correctAnswer = "这,粗。",
+        audioToSpeak = "这棵树很粗。"
+    ),
+    Exercise(
         id = "u59_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

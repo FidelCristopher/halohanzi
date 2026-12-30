@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab223Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u223_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出国旅行记得带上万能电源转换插头",
+        targetPinyin = "Chūguó lǚxíng jìde dài shàng wànnéng diànyuán zhuǎnhuàn chātóu",
+        targetTranslation = "Bepergian ke luar negeri ingat bawa adaptor colokan universal.",
+        dialogueSpeakerText = "新款笔记本电脑的散热性能非常出色",
+        dialogueSpeakerPinyin = "Xīnkuǎn bǐjìběn diànnǎo de sànrè xìngnéng fēicháng chūsè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("插头:chātóu", "上:shàng", "万能:wànnéng", "电源:diànyuán", "出国:Chūguó", "带:dài", "转换:zhuǎnhuàn", "旅行:lǚxíng", "记得:jìde"),
+        correctAnswer = "出国,旅行,记得,带,上,万能,电源,转换,插头",
+        audioToSpeak = "出国旅行记得带上万能电源转换插头"
+    ),
+    Exercise(
+        id = "u223_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新款笔记本电脑的散热性能非常出色",
+        targetPinyin = "Xīnkuǎn bǐjìběn diànnǎo de sànrè xìngnéng fēicháng chūsè",
+        targetTranslation = "Performa pendinginan laptop keluaran baru ini sangat unggul.",
+        dialogueSpeakerText = "出国旅行记得带上万能电源转换插头",
+        dialogueSpeakerPinyin = "Chūguó lǚxíng jìde dài shàng wànnéng diànyuán zhuǎnhuàn chātóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("电脑:diànnǎo", "的:de", "性能:xìngnéng", "出色:chūsè", "散热:sànrè", "新款:Xīnkuǎn", "非常:fēicháng", "笔记本:bǐjìběn"),
+        correctAnswer = "新款,笔记本,电脑,的,散热,性能,非常,出色",
+        audioToSpeak = "新款笔记本电脑的散热性能非常出色"
+    ),
+    Exercise(
+        id = "u223_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出国旅行记得带上万能电源转换插头",
+        targetPinyin = "Chūguó lǚxíng jìde dài shàng wànnéng diànyuán zhuǎnhuàn chātóu",
+        targetTranslation = "Bepergian ke luar negeri ingat bawa adaptor colokan universal.",
+        sentenceWithBlank = "____ 旅行 记得 带 上 万能 电源 转换 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出国:Chūguó", "插头:chātóu", "上:shàng", "万能:wànnéng"),
+        correctAnswer = "出国,插头",
+        audioToSpeak = "出国旅行记得带上万能电源转换插头"
+    ),
+    Exercise(
+        id = "u223_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新款笔记本电脑的散热性能非常出色",
+        targetPinyin = "Xīnkuǎn bǐjìběn diànnǎo de sànrè xìngnéng fēicháng chūsè",
+        targetTranslation = "Performa pendinginan laptop keluaran baru ini sangat unggul.",
+        sentenceWithBlank = "____ 笔记本 电脑 的 散热 性能 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新款:Xīnkuǎn", "出色:chūsè", "电脑:diànnǎo", "的:de"),
+        correctAnswer = "新款,出色",
+        audioToSpeak = "新款笔记本电脑的散热性能非常出色"
+    ),
+    Exercise(
         id = "u223_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

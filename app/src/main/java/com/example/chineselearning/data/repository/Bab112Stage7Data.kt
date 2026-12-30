@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u112_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是私人事情。",
+        targetPinyin = "Zhè shì sīrén shìqing.",
+        targetTranslation = "Ini adalah urusan pribadi.",
+        dialogueSpeakerText = "他是有名的诗人。",
+        dialogueSpeakerPinyin = "Tā shì yǒumíng de shīrén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "私人:sīrén", "是:shì", "事情。:shìqing."),
+        correctAnswer = "这,是,私人,事情。",
+        audioToSpeak = "这是私人事情。"
+    ),
+    Exercise(
+        id = "u112_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是有名的诗人。",
+        targetPinyin = "Tā shì yǒumíng de shīrén.",
+        targetTranslation = "Dia adalah penyair terkenal.",
+        dialogueSpeakerText = "这是私人事情。",
+        dialogueSpeakerPinyin = "Zhè shì sīrén shìqing.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有名:yǒumíng", "他:Tā", "的:de", "是:shì", "诗人。:shīrén."),
+        correctAnswer = "他,是,有名,的,诗人。",
+        audioToSpeak = "他是有名的诗人。"
+    ),
+    Exercise(
+        id = "u112_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是私人事情。",
+        targetPinyin = "Zhè shì sīrén shìqing.",
+        targetTranslation = "Ini adalah urusan pribadi.",
+        sentenceWithBlank = "____ 是 私人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "事情。:shìqing.", "私人:sīrén", "是:shì"),
+        correctAnswer = "这,事情。",
+        audioToSpeak = "这是私人事情。"
+    ),
+    Exercise(
+        id = "u112_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是有名的诗人。",
+        targetPinyin = "Tā shì yǒumíng de shīrén.",
+        targetTranslation = "Dia adalah penyair terkenal.",
+        sentenceWithBlank = "____ 是 有名 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "诗人。:shīrén.", "有名:yǒumíng", "的:de"),
+        correctAnswer = "他,诗人。",
+        audioToSpeak = "他是有名的诗人。"
+    ),
+    Exercise(
         id = "u112_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

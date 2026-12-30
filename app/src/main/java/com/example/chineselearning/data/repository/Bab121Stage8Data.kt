@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u121_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只有个别人迟到。",
+        targetPinyin = "Zhǐyǒu gèbié rén chídào.",
+        targetTranslation = "Hanya beberapa orang saja yang terlambat.",
+        dialogueSpeakerText = "我某天去看你。",
+        dialogueSpeakerPinyin = "Wǒmǒu tiān qù kàn nǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("人:rén", "迟到。:chídào.", "只有:Zhǐyǒu", "个别:gèbié"),
+        correctAnswer = "只有,个别,人,迟到。",
+        audioToSpeak = "只有个别人迟到。"
+    ),
+    Exercise(
+        id = "u121_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我某天去看你。",
+        targetPinyin = "Wǒmǒu tiān qù kàn nǐ.",
+        targetTranslation = "Suatu hari nanti saya akan menemuimu.",
+        dialogueSpeakerText = "只有个别人迟到。",
+        dialogueSpeakerPinyin = "Zhǐyǒu gèbié rén chídào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "看:kàn", "我某:Wǒmǒu", "你。:nǐ.", "天:tiān"),
+        correctAnswer = "我某,天,去,看,你。",
+        audioToSpeak = "我某天去看你。"
+    ),
+    Exercise(
+        id = "u121_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只有个别人迟到。",
+        targetPinyin = "Zhǐyǒu gèbié rén chídào.",
+        targetTranslation = "Hanya beberapa orang saja yang terlambat.",
+        sentenceWithBlank = "____ 个别 人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只有:Zhǐyǒu", "迟到。:chídào.", "人:rén", "个别:gèbié"),
+        correctAnswer = "只有,迟到。",
+        audioToSpeak = "只有个别人迟到。"
+    ),
+    Exercise(
+        id = "u121_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我某天去看你。",
+        targetPinyin = "Wǒmǒu tiān qù kàn nǐ.",
+        targetTranslation = "Suatu hari nanti saya akan menemuimu.",
+        sentenceWithBlank = "____ 天 去 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我某:Wǒmǒu", "你。:nǐ.", "去:qù", "看:kàn"),
+        correctAnswer = "我某,你。",
+        audioToSpeak = "我某天去看你。"
+    ),
+    Exercise(
         id = "u121_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u64_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他想成为老师。",
+        targetPinyin = "Tā xiǎng chéngwéi lǎoshī.",
+        targetTranslation = "Dia ingin menjadi guru.",
+        dialogueSpeakerText = "我的目标很清楚。",
+        dialogueSpeakerPinyin = "Wǒ de mùbiāo hěn qīngchu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("成为:chéngwéi", "想:xiǎng", "老师。:lǎoshī.", "他:Tā"),
+        correctAnswer = "他,想,成为,老师。",
+        audioToSpeak = "他想成为老师。"
+    ),
+    Exercise(
+        id = "u64_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的目标很清楚。",
+        targetPinyin = "Wǒ de mùbiāo hěn qīngchu.",
+        targetTranslation = "Target saya sangat jelas.",
+        dialogueSpeakerText = "他想成为老师。",
+        dialogueSpeakerPinyin = "Tā xiǎng chéngwéi lǎoshī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "目标:mùbiāo", "清楚。:qīngchu.", "的:de", "我:Wǒ"),
+        correctAnswer = "我,的,目标,很,清楚。",
+        audioToSpeak = "我的目标很清楚。"
+    ),
+    Exercise(
+        id = "u64_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他想成为老师。",
+        targetPinyin = "Tā xiǎng chéngwéi lǎoshī.",
+        targetTranslation = "Dia ingin menjadi guru.",
+        sentenceWithBlank = "____ 想 成为 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "老师。:lǎoshī.", "成为:chéngwéi", "想:xiǎng"),
+        correctAnswer = "他,老师。",
+        audioToSpeak = "他想成为老师。"
+    ),
+    Exercise(
+        id = "u64_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的目标很清楚。",
+        targetPinyin = "Wǒ de mùbiāo hěn qīngchu.",
+        targetTranslation = "Target saya sangat jelas.",
+        sentenceWithBlank = "____ 的 目标 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "清楚。:qīngchu.", "很:hěn", "目标:mùbiāo"),
+        correctAnswer = "我,清楚。",
+        audioToSpeak = "我的目标很清楚。"
+    ),
+    Exercise(
         id = "u64_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

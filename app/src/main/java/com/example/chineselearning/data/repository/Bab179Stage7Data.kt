@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u179_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥有驾照了。",
+        targetPinyin = "Gēge yǒu jiàzhào le.",
+        targetTranslation = "Kakak laki-laki sudah punya SIM.",
+        dialogueSpeakerText = "他们分别买了茶。",
+        dialogueSpeakerPinyin = "Tāmen fēnbié mǎi le chá.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "哥哥:Gēge", "驾照:jiàzhào", "了。:le."),
+        correctAnswer = "哥哥,有,驾照,了。",
+        audioToSpeak = "哥哥有驾照了。"
+    ),
+    Exercise(
+        id = "u179_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们分别买了茶。",
+        targetPinyin = "Tāmen fēnbié mǎi le chá.",
+        targetTranslation = "Mereka masing-masing membeli teh.",
+        dialogueSpeakerText = "哥哥有驾照了。",
+        dialogueSpeakerPinyin = "Gēge yǒu jiàzhào le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("分别:fēnbié", "了:le", "茶。:chá.", "他们:Tāmen", "买:mǎi"),
+        correctAnswer = "他们,分别,买,了,茶。",
+        audioToSpeak = "他们分别买了茶。"
+    ),
+    Exercise(
+        id = "u179_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥有驾照了。",
+        targetPinyin = "Gēge yǒu jiàzhào le.",
+        targetTranslation = "Kakak laki-laki sudah punya SIM.",
+        sentenceWithBlank = "____ 有 驾照 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "了。:le.", "有:yǒu", "驾照:jiàzhào"),
+        correctAnswer = "哥哥,了。",
+        audioToSpeak = "哥哥有驾照了。"
+    ),
+    Exercise(
+        id = "u179_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们分别买了茶。",
+        targetPinyin = "Tāmen fēnbié mǎi le chá.",
+        targetTranslation = "Mereka masing-masing membeli teh.",
+        sentenceWithBlank = "____ 分别 买 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "茶。:chá.", "分别:fēnbié", "了:le"),
+        correctAnswer = "他们,茶。",
+        audioToSpeak = "他们分别买了茶。"
+    ),
+    Exercise(
         id = "u179_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

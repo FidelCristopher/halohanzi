@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u265_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "去古镇旅游我更喜欢住温馨的民宿",
+        targetPinyin = "Qù gǔzhèn lǚyóu wǒgèng xǐhuan zhù wēnxīnde mínsù",
+        targetTranslation = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat.",
+        dialogueSpeakerText = "请帮我把这份文件转交给财务部王姐",
+        dialogueSpeakerPinyin = "Qǐngbāng wǒbǎ zhèfèn wénjiàn zhuǎnjiāo gěi cáiwùbù Wángjiě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("旅游:lǚyóu", "住:zhù", "民宿:mínsù", "我更:wǒgèng", "喜欢:xǐhuan", "温馨的:wēnxīnde", "去:Qù", "古镇:gǔzhèn"),
+        correctAnswer = "去,古镇,旅游,我更,喜欢,住,温馨的,民宿",
+        audioToSpeak = "去古镇旅游我更喜欢住温馨的民宿。"
+    ),
+    Exercise(
+        id = "u265_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我把这份文件转交给财务部王姐",
+        targetPinyin = "Qǐngbāng wǒbǎ zhèfèn wénjiàn zhuǎnjiāo gěi cáiwùbù Wángjiě",
+        targetTranslation = "Tolong bantu teruskan dokumen ini kepada Kak Wang di bagian keuangan.",
+        dialogueSpeakerText = "去古镇旅游我更喜欢住温馨的民宿",
+        dialogueSpeakerPinyin = "Qù gǔzhèn lǚyóu wǒgèng xǐhuan zhù wēnxīnde mínsù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("给:gěi", "这份:zhèfèn", "转交:zhuǎnjiāo", "王姐:Wángjiě", "我把:wǒbǎ", "文件:wénjiàn", "请帮:Qǐngbāng", "财务部:cáiwùbù"),
+        correctAnswer = "请帮,我把,这份,文件,转交,给,财务部,王姐",
+        audioToSpeak = "请帮我把这份文件转交给财务部王姐。"
+    ),
+    Exercise(
+        id = "u265_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "去古镇旅游我更喜欢住温馨的民宿",
+        targetPinyin = "Qù gǔzhèn lǚyóu wǒgèng xǐhuan zhù wēnxīnde mínsù",
+        targetTranslation = "Berwisata ke kota tua, saya lebih suka menginap di homestay yang hangat.",
+        sentenceWithBlank = "____ 古镇 旅游 我更 喜欢 住 温馨的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("去:Qù", "民宿:mínsù", "旅游:lǚyóu", "住:zhù"),
+        correctAnswer = "去,民宿",
+        audioToSpeak = "去古镇旅游我更喜欢住温馨的民宿。"
+    ),
+    Exercise(
+        id = "u265_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我把这份文件转交给财务部王姐",
+        targetPinyin = "Qǐngbāng wǒbǎ zhèfèn wénjiàn zhuǎnjiāo gěi cáiwùbù Wángjiě",
+        targetTranslation = "Tolong bantu teruskan dokumen ini kepada Kak Wang di bagian keuangan.",
+        sentenceWithBlank = "____ 我把 这份 文件 转交 给 财务部 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请帮:Qǐngbāng", "王姐:Wángjiě", "给:gěi", "这份:zhèfèn"),
+        correctAnswer = "请帮,王姐",
+        audioToSpeak = "请帮我把这份文件转交给财务部王姐。"
+    ),
+    Exercise(
         id = "u265_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

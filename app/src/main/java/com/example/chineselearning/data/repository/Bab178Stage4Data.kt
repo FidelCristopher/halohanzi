@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u178_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校设立了奖学金。",
+        targetPinyin = "Xuéxiào shèlì le jiǎngxuéjīn.",
+        targetTranslation = "Sekolah mendirikan program beasiswa.",
+        dialogueSpeakerText = "这个手机用途很多。",
+        dialogueSpeakerPinyin = "Zhègè shǒujī yòngtú hěn duō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "设立:shèlì", "奖学金。:jiǎngxuéjīn.", "学校:Xuéxiào"),
+        correctAnswer = "学校,设立,了,奖学金。",
+        audioToSpeak = "学校设立了奖学金。"
+    ),
+    Exercise(
+        id = "u178_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个手机用途很多。",
+        targetPinyin = "Zhègè shǒujī yòngtú hěn duō.",
+        targetTranslation = "Kegunaan ponsel ini sangat banyak.",
+        dialogueSpeakerText = "学校设立了奖学金。",
+        dialogueSpeakerPinyin = "Xuéxiào shèlì le jiǎngxuéjīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("手机:shǒujī", "这个:Zhègè", "多。:duō.", "用途:yòngtú", "很:hěn"),
+        correctAnswer = "这个,手机,用途,很,多。",
+        audioToSpeak = "这个手机用途很多。"
+    ),
+    Exercise(
+        id = "u178_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校设立了奖学金。",
+        targetPinyin = "Xuéxiào shèlì le jiǎngxuéjīn.",
+        targetTranslation = "Sekolah mendirikan program beasiswa.",
+        sentenceWithBlank = "____ 设立 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "奖学金。:jiǎngxuéjīn.", "了:le", "设立:shèlì"),
+        correctAnswer = "学校,奖学金。",
+        audioToSpeak = "学校设立了奖学金。"
+    ),
+    Exercise(
+        id = "u178_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个手机用途很多。",
+        targetPinyin = "Zhègè shǒujī yòngtú hěn duō.",
+        targetTranslation = "Kegunaan ponsel ini sangat banyak.",
+        sentenceWithBlank = "____ 手机 用途 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "多。:duō.", "手机:shǒujī", "用途:yòngtú"),
+        correctAnswer = "这个,多。",
+        audioToSpeak = "这个手机用途很多。"
+    ),
+    Exercise(
         id = "u178_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

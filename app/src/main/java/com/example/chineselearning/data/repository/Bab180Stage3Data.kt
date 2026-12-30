@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u180_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "一群孩子在玩。",
+        targetPinyin = "Yī qún háizi zài wán.",
+        targetTranslation = "Sekelompok anak sedang bermain.",
+        dialogueSpeakerText = "这批水果很新鲜。",
+        dialogueSpeakerPinyin = "Zhè pī shuǐguǒ hěn xīnxiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("玩。:wán.", "一:Yī", "群:qún", "孩子:háizi", "在:zài"),
+        correctAnswer = "一,群,孩子,在,玩。",
+        audioToSpeak = "一群孩子在玩。"
+    ),
+    Exercise(
+        id = "u180_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这批水果很新鲜。",
+        targetPinyin = "Zhè pī shuǐguǒ hěn xīnxiān.",
+        targetTranslation = "Kelompok buah ini sangat segar.",
+        dialogueSpeakerText = "一群孩子在玩。",
+        dialogueSpeakerPinyin = "Yī qún háizi zài wán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "批:pī", "水果:shuǐguǒ", "新鲜。:xīnxiān.", "很:hěn"),
+        correctAnswer = "这,批,水果,很,新鲜。",
+        audioToSpeak = "这批水果很新鲜。"
+    ),
+    Exercise(
+        id = "u180_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "一群孩子在玩。",
+        targetPinyin = "Yī qún háizi zài wán.",
+        targetTranslation = "Sekelompok anak sedang bermain.",
+        sentenceWithBlank = "____ 群 孩子 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("一:Yī", "玩。:wán.", "群:qún", "孩子:háizi"),
+        correctAnswer = "一,玩。",
+        audioToSpeak = "一群孩子在玩。"
+    ),
+    Exercise(
+        id = "u180_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这批水果很新鲜。",
+        targetPinyin = "Zhè pī shuǐguǒ hěn xīnxiān.",
+        targetTranslation = "Kelompok buah ini sangat segar.",
+        sentenceWithBlank = "____ 批 水果 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "新鲜。:xīnxiān.", "批:pī", "水果:shuǐguǒ"),
+        correctAnswer = "这,新鲜。",
+        audioToSpeak = "这批水果很新鲜。"
+    ),
+    Exercise(
         id = "u180_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

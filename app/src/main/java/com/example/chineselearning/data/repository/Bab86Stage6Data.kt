@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u86_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我明天去体检。",
+        targetPinyin = "Wǒ míngtiān qù tǐjiǎn.",
+        targetTranslation = "Besok saya pergi pemeriksaan medis.",
+        dialogueSpeakerText = "你的体温正常。",
+        dialogueSpeakerPinyin = "Nǐ de tǐwēn zhèngcháng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "明天:míngtiān", "体检。:tǐjiǎn.", "我:Wǒ"),
+        correctAnswer = "我,明天,去,体检。",
+        audioToSpeak = "我明天去体检。"
+    ),
+    Exercise(
+        id = "u86_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的体温正常。",
+        targetPinyin = "Nǐ de tǐwēn zhèngcháng.",
+        targetTranslation = "Suhu tubuhmu normal.",
+        dialogueSpeakerText = "我明天去体检。",
+        dialogueSpeakerPinyin = "Wǒ míngtiān qù tǐjiǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:Nǐ", "体温:tǐwēn", "的:de", "正常。:zhèngcháng."),
+        correctAnswer = "你,的,体温,正常。",
+        audioToSpeak = "你的体温正常。"
+    ),
+    Exercise(
+        id = "u86_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我明天去体检。",
+        targetPinyin = "Wǒ míngtiān qù tǐjiǎn.",
+        targetTranslation = "Besok saya pergi pemeriksaan medis.",
+        sentenceWithBlank = "____ 明天 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "体检。:tǐjiǎn.", "去:qù", "明天:míngtiān"),
+        correctAnswer = "我,体检。",
+        audioToSpeak = "我明天去体检。"
+    ),
+    Exercise(
+        id = "u86_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的体温正常。",
+        targetPinyin = "Nǐ de tǐwēn zhèngcháng.",
+        targetTranslation = "Suhu tubuhmu normal.",
+        sentenceWithBlank = "____ 的 体温 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "正常。:zhèngcháng.", "体温:tǐwēn", "的:de"),
+        correctAnswer = "你,正常。",
+        audioToSpeak = "你的体温正常。"
+    ),
+    Exercise(
         id = "u86_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

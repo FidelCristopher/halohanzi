@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u210_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影的结局让许多观众感到悲伤",
+        targetPinyin = "Zhè bù diànyǐng de jiéjú ràng xǔduō guānzhòng gǎndào bēishāng",
+        targetTranslation = "Akhir film ini membuat banyak penonton merasa sedih.",
+        dialogueSpeakerText = "听到他辞职去创业我感到非常惊讶",
+        dialogueSpeakerPinyin = "Tīngdào tā cízhí qù chuàngyè wǒ gǎndào fēicháng jīngyà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("许多:xǔduō", "结局:jiéjú", "感到:gǎndào", "这:Zhè", "悲伤:bēishāng", "观众:guānzhòng", "让:ràng", "的:de", "部:bù", "电影:diànyǐng"),
+        correctAnswer = "这,部,电影,的,结局,让,许多,观众,感到,悲伤",
+        audioToSpeak = "这部电影的结局让许多观众感到悲伤"
+    ),
+    Exercise(
+        id = "u210_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听到他辞职去创业我感到非常惊讶",
+        targetPinyin = "Tīngdào tā cízhí qù chuàngyè wǒ gǎndào fēicháng jīngyà",
+        targetTranslation = "Mendengar dia resign untuk merintis usaha saya sangat terkejut.",
+        dialogueSpeakerText = "这部电影的结局让许多观众感到悲伤",
+        dialogueSpeakerPinyin = "Zhè bù diànyǐng de jiéjú ràng xǔduō guānzhòng gǎndào bēishāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "非常:fēicháng", "辞职:cízhí", "感到:gǎndào", "他:tā", "惊讶:jīngyà", "我:wǒ", "创业:chuàngyè", "听到:Tīngdào"),
+        correctAnswer = "听到,他,辞职,去,创业,我,感到,非常,惊讶",
+        audioToSpeak = "听到他辞职去创业我感到非常惊讶"
+    ),
+    Exercise(
+        id = "u210_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影的结局让许多观众感到悲伤",
+        targetPinyin = "Zhè bù diànyǐng de jiéjú ràng xǔduō guānzhòng gǎndào bēishāng",
+        targetTranslation = "Akhir film ini membuat banyak penonton merasa sedih.",
+        sentenceWithBlank = "____ 部 电影 的 结局 让 许多 观众 感到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "悲伤:bēishāng", "许多:xǔduō", "结局:jiéjú"),
+        correctAnswer = "这,悲伤",
+        audioToSpeak = "这部电影的结局让许多观众感到悲伤"
+    ),
+    Exercise(
+        id = "u210_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听到他辞职去创业我感到非常惊讶",
+        targetPinyin = "Tīngdào tā cízhí qù chuàngyè wǒ gǎndào fēicháng jīngyà",
+        targetTranslation = "Mendengar dia resign untuk merintis usaha saya sangat terkejut.",
+        sentenceWithBlank = "____ 他 辞职 去 创业 我 感到 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听到:Tīngdào", "惊讶:jīngyà", "去:qù", "非常:fēicháng"),
+        correctAnswer = "听到,惊讶",
+        audioToSpeak = "听到他辞职去创业我感到非常惊讶"
+    ),
+    Exercise(
         id = "u210_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

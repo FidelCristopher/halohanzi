@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u125_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我需要一套工具。",
+        targetPinyin = "Wǒ xūyào yí tào gōngjù.",
+        targetTranslation = "Saya memerlukan satu set perkakas.",
+        dialogueSpeakerText = "周末我帮妈妈做家务。",
+        dialogueSpeakerPinyin = "Zhōumò wǒbāng māma zuò jiāwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "套:tào", "需要:xūyào", "一:yí", "工具。:gōngjù."),
+        correctAnswer = "我,需要,一,套,工具。",
+        audioToSpeak = "我需要一套工具。"
+    ),
+    Exercise(
+        id = "u125_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我帮妈妈做家务。",
+        targetPinyin = "Zhōumò wǒbāng māma zuò jiāwù.",
+        targetTranslation = "Akhir pekan saya membantu ibu mengerjakan pekerjaan rumah.",
+        dialogueSpeakerText = "我需要一套工具。",
+        dialogueSpeakerPinyin = "Wǒ xūyào yí tào gōngjù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("妈妈:māma", "我帮:wǒbāng", "家务。:jiāwù.", "周末:Zhōumò", "做:zuò"),
+        correctAnswer = "周末,我帮,妈妈,做,家务。",
+        audioToSpeak = "周末我帮妈妈做家务。"
+    ),
+    Exercise(
+        id = "u125_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我需要一套工具。",
+        targetPinyin = "Wǒ xūyào yí tào gōngjù.",
+        targetTranslation = "Saya memerlukan satu set perkakas.",
+        sentenceWithBlank = "____ 需要 一 套 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "工具。:gōngjù.", "套:tào", "需要:xūyào"),
+        correctAnswer = "我,工具。",
+        audioToSpeak = "我需要一套工具。"
+    ),
+    Exercise(
+        id = "u125_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我帮妈妈做家务。",
+        targetPinyin = "Zhōumò wǒbāng māma zuò jiāwù.",
+        targetTranslation = "Akhir pekan saya membantu ibu mengerjakan pekerjaan rumah.",
+        sentenceWithBlank = "____ 我帮 妈妈 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "家务。:jiāwù.", "妈妈:māma", "我帮:wǒbāng"),
+        correctAnswer = "周末,家务。",
+        audioToSpeak = "周末我帮妈妈做家务。"
+    ),
+    Exercise(
         id = "u125_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

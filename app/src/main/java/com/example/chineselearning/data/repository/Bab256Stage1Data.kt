@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u256_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐明年夏天就拿到硕士学位了",
+        targetPinyin = "Jiějie míngnián xiàtiān jiù nádào shuòshì xuéwèi le",
+        targetTranslation = "Musim panas tahun depan kakak sudah meraih gelar magister.",
+        dialogueSpeakerText = "我的论文导师对学术研究非常严谨",
+        dialogueSpeakerPinyin = "Wǒde lùnwén dǎoshī duì xuéshù yánjiū fēicháng yánjǐn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("夏天:xiàtiān", "姐姐:Jiějie", "拿到:nádào", "明年:míngnián", "就:jiù", "了:le", "学位:xuéwèi", "硕士:shuòshì"),
+        correctAnswer = "姐姐,明年,夏天,就,拿到,硕士,学位,了",
+        audioToSpeak = "姐姐明年夏天就拿到硕士学位了。"
+    ),
+    Exercise(
+        id = "u256_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的论文导师对学术研究非常严谨",
+        targetPinyin = "Wǒde lùnwén dǎoshī duì xuéshù yánjiū fēicháng yánjǐn",
+        targetTranslation = "Dosen pembimbing skripsi saya sangat teliti dalam penelitian.",
+        dialogueSpeakerText = "姐姐明年夏天就拿到硕士学位了",
+        dialogueSpeakerPinyin = "Jiějie míngnián xiàtiān jiù nádào shuòshì xuéwèi le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("研究:yánjiū", "学术:xuéshù", "严谨:yánjǐn", "论文:lùnwén", "对:duì", "导师:dǎoshī", "非常:fēicháng", "我的:Wǒde"),
+        correctAnswer = "我的,论文,导师,对,学术,研究,非常,严谨",
+        audioToSpeak = "我的论文导师对学术研究非常严谨。"
+    ),
+    Exercise(
+        id = "u256_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐明年夏天就拿到硕士学位了",
+        targetPinyin = "Jiějie míngnián xiàtiān jiù nádào shuòshì xuéwèi le",
+        targetTranslation = "Musim panas tahun depan kakak sudah meraih gelar magister.",
+        sentenceWithBlank = "____ 明年 夏天 就 拿到 硕士 学位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "了:le", "夏天:xiàtiān", "拿到:nádào"),
+        correctAnswer = "姐姐,了",
+        audioToSpeak = "姐姐明年夏天就拿到硕士学位了。"
+    ),
+    Exercise(
+        id = "u256_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的论文导师对学术研究非常严谨",
+        targetPinyin = "Wǒde lùnwén dǎoshī duì xuéshù yánjiū fēicháng yánjǐn",
+        targetTranslation = "Dosen pembimbing skripsi saya sangat teliti dalam penelitian.",
+        sentenceWithBlank = "____ 论文 导师 对 学术 研究 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "严谨:yánjǐn", "研究:yánjiū", "学术:xuéshù"),
+        correctAnswer = "我的,严谨",
+        audioToSpeak = "我的论文导师对学术研究非常严谨。"
+    ),
+    Exercise(
         id = "u256_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

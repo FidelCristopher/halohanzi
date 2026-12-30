@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u45_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请放心这件事交给我",
+        targetPinyin = "Qǐngfàngxīn zhè jiànshì jiāogěi wǒ",
+        targetTranslation = "Tenang saja, urusan ini serahkan pada saya.",
+        dialogueSpeakerText = "换季时要注意及时添衣",
+        dialogueSpeakerPinyin = "Huànjì shíyào zhùyì jíshí tiānyī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请放心:Qǐngfàngxīn", "我:wǒ", "件事:jiànshì", "这:zhè", "交给:jiāogěi"),
+        correctAnswer = "请放心,这,件事,交给,我",
+        audioToSpeak = "请放心这件事交给我。"
+    ),
+    Exercise(
+        id = "u45_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "换季时要注意及时添衣",
+        targetPinyin = "Huànjì shíyào zhùyì jíshí tiānyī",
+        targetTranslation = "Saat pergantian musim perhatikan untuk segera tambah pakaian hangat.",
+        dialogueSpeakerText = "请放心这件事交给我",
+        dialogueSpeakerPinyin = "Qǐngfàngxīn zhè jiànshì jiāogěi wǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("换季:Huànjì", "及时:jíshí", "时要:shíyào", "注意:zhùyì", "添衣:tiānyī"),
+        correctAnswer = "换季,时要,注意,及时,添衣",
+        audioToSpeak = "换季时要注意及时添衣。"
+    ),
+    Exercise(
+        id = "u45_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请放心这件事交给我",
+        targetPinyin = "Qǐngfàngxīn zhè jiànshì jiāogěi wǒ",
+        targetTranslation = "Tenang saja, urusan ini serahkan pada saya.",
+        sentenceWithBlank = "____ 这 件事 交给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请放心:Qǐngfàngxīn", "我:wǒ", "件事:jiànshì", "这:zhè"),
+        correctAnswer = "请放心,我",
+        audioToSpeak = "请放心这件事交给我。"
+    ),
+    Exercise(
+        id = "u45_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "换季时要注意及时添衣",
+        targetPinyin = "Huànjì shíyào zhùyì jíshí tiānyī",
+        targetTranslation = "Saat pergantian musim perhatikan untuk segera tambah pakaian hangat.",
+        sentenceWithBlank = "____ 时要 注意 及时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("换季:Huànjì", "添衣:tiānyī", "及时:jíshí", "时要:shíyào"),
+        correctAnswer = "换季,添衣",
+        audioToSpeak = "换季时要注意及时添衣。"
+    ),
+    Exercise(
         id = "u45_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

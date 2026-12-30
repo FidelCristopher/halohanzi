@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab252Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u252_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次购物共计花费了两百元",
+        targetPinyin = "Zhècì gòuwù gòngjì huāfèi le liǎngbǎi yuán",
+        targetTranslation = "Belanja kali ini berjumlah total dua ratus yuan.",
+        dialogueSpeakerText = "请检查一下公交卡的剩余余额",
+        dialogueSpeakerPinyin = "Qǐng jiǎnchá yíxià gōngjiāokǎ de shèngyú yú'é",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("两百:liǎngbǎi", "花费:huāfèi", "购物:gòuwù", "了:le", "元:yuán", "这次:Zhècì", "共计:gòngjì"),
+        correctAnswer = "这次,购物,共计,花费,了,两百,元",
+        audioToSpeak = "这次购物共计花费了两百元。"
+    ),
+    Exercise(
+        id = "u252_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请检查一下公交卡的剩余余额",
+        targetPinyin = "Qǐng jiǎnchá yíxià gōngjiāokǎ de shèngyú yú'é",
+        targetTranslation = "Silakan periksa sisa saldo kartu bus Anda.",
+        dialogueSpeakerText = "这次购物共计花费了两百元",
+        dialogueSpeakerPinyin = "Zhècì gòuwù gòngjì huāfèi le liǎngbǎi yuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("余额:yú'é", "一下:yíxià", "请:Qǐng", "公交卡:gōngjiāokǎ", "的:de", "剩余:shèngyú", "检查:jiǎnchá"),
+        correctAnswer = "请,检查,一下,公交卡,的,剩余,余额",
+        audioToSpeak = "请检查一下公交卡的剩余余额。"
+    ),
+    Exercise(
+        id = "u252_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次购物共计花费了两百元",
+        targetPinyin = "Zhècì gòuwù gòngjì huāfèi le liǎngbǎi yuán",
+        targetTranslation = "Belanja kali ini berjumlah total dua ratus yuan.",
+        sentenceWithBlank = "____ 购物 共计 花费 了 两百 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "元:yuán", "两百:liǎngbǎi", "花费:huāfèi"),
+        correctAnswer = "这次,元",
+        audioToSpeak = "这次购物共计花费了两百元。"
+    ),
+    Exercise(
+        id = "u252_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请检查一下公交卡的剩余余额",
+        targetPinyin = "Qǐng jiǎnchá yíxià gōngjiāokǎ de shèngyú yú'é",
+        targetTranslation = "Silakan periksa sisa saldo kartu bus Anda.",
+        sentenceWithBlank = "____ 检查 一下 公交卡 的 剩余 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "余额:yú'é", "一下:yíxià", "公交卡:gōngjiāokǎ"),
+        correctAnswer = "请,余额",
+        audioToSpeak = "请检查一下公交卡的剩余余额。"
+    ),
+    Exercise(
         id = "u252_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

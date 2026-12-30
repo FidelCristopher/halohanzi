@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u206_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多喝牛奶晒太阳可以让骨头更结实",
+        targetPinyin = "Duō hē niúnǎi shàitàiyáng kěyǐ ràng gǔtou gèng jiēshi",
+        targetTranslation = "Banyak minum susu dan berjemur membuat tulang lebih kuat.",
+        dialogueSpeakerText = "保护孩子是父母天生的本能",
+        dialogueSpeakerPinyin = "Bǎohù háizi shì fùmǔ tiānshēng de běnnéng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喝:hē", "让:ràng", "多:Duō", "可以:kěyǐ", "骨头:gǔtou", "晒太阳:shàitàiyáng", "牛奶:niúnǎi", "更:gèng", "结实:jiēshi"),
+        correctAnswer = "多,喝,牛奶,晒太阳,可以,让,骨头,更,结实",
+        audioToSpeak = "多喝牛奶晒太阳可以让骨头更结实"
+    ),
+    Exercise(
+        id = "u206_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保护孩子是父母天生的本能",
+        targetPinyin = "Bǎohù háizi shì fùmǔ tiānshēng de běnnéng",
+        targetTranslation = "Melindungi anak adalah naluri alami orang tua.",
+        dialogueSpeakerText = "多喝牛奶晒太阳可以让骨头更结实",
+        dialogueSpeakerPinyin = "Duō hē niúnǎi shàitàiyáng kěyǐ ràng gǔtou gèng jiēshi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("父母:fùmǔ", "天生:tiānshēng", "是:shì", "本能:běnnéng", "的:de", "孩子:háizi", "保护:Bǎohù"),
+        correctAnswer = "保护,孩子,是,父母,天生,的,本能",
+        audioToSpeak = "保护孩子是父母天生的本能"
+    ),
+    Exercise(
+        id = "u206_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多喝牛奶晒太阳可以让骨头更结实",
+        targetPinyin = "Duō hē niúnǎi shàitàiyáng kěyǐ ràng gǔtou gèng jiēshi",
+        targetTranslation = "Banyak minum susu dan berjemur membuat tulang lebih kuat.",
+        sentenceWithBlank = "____ 喝 牛奶 晒太阳 可以 让 骨头 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "结实:jiēshi", "喝:hē", "让:ràng"),
+        correctAnswer = "多,结实",
+        audioToSpeak = "多喝牛奶晒太阳可以让骨头更结实"
+    ),
+    Exercise(
+        id = "u206_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保护孩子是父母天生的本能",
+        targetPinyin = "Bǎohù háizi shì fùmǔ tiānshēng de běnnéng",
+        targetTranslation = "Melindungi anak adalah naluri alami orang tua.",
+        sentenceWithBlank = "____ 孩子 是 父母 天生 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保护:Bǎohù", "本能:běnnéng", "父母:fùmǔ", "天生:tiānshēng"),
+        correctAnswer = "保护,本能",
+        audioToSpeak = "保护孩子是父母天生的本能"
+    ),
+    Exercise(
         id = "u206_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

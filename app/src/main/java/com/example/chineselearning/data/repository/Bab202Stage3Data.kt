@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u202_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "科研人员在山里采集了植物样本",
+        targetPinyin = "Kēyán rényuán zài shānlǐ cǎijí le zhíwù yàngběn",
+        targetTranslation = "Peneliti mengumpulkan sampel tumbuhan di gunung.",
+        dialogueSpeakerText = "写论文前需要搜集大量资料",
+        dialogueSpeakerPinyin = "Xiě lùnwén qián xūyào sōují dàliàng zīliào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("科研:Kēyán", "在:zài", "人员:rényuán", "了:le", "植物:zhíwù", "山里:shānlǐ", "样本:yàngběn", "采集:cǎijí"),
+        correctAnswer = "科研,人员,在,山里,采集,了,植物,样本",
+        audioToSpeak = "科研人员在山里采集了植物样本"
+    ),
+    Exercise(
+        id = "u202_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "写论文前需要搜集大量资料",
+        targetPinyin = "Xiě lùnwén qián xūyào sōují dàliàng zīliào",
+        targetTranslation = "Sebelum menulis tesis perlu mengumpulkan banyak referensi.",
+        dialogueSpeakerText = "科研人员在山里采集了植物样本",
+        dialogueSpeakerPinyin = "Kēyán rényuán zài shānlǐ cǎijí le zhíwù yàngběn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大量:dàliàng", "需要:xūyào", "搜集:sōují", "资料:zīliào", "论文:lùnwén", "写:Xiě", "前:qián"),
+        correctAnswer = "写,论文,前,需要,搜集,大量,资料",
+        audioToSpeak = "写论文前需要搜集大量资料"
+    ),
+    Exercise(
+        id = "u202_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "科研人员在山里采集了植物样本",
+        targetPinyin = "Kēyán rényuán zài shānlǐ cǎijí le zhíwù yàngběn",
+        targetTranslation = "Peneliti mengumpulkan sampel tumbuhan di gunung.",
+        sentenceWithBlank = "____ 人员 在 山里 采集 了 植物 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("科研:Kēyán", "样本:yàngběn", "在:zài", "人员:rényuán"),
+        correctAnswer = "科研,样本",
+        audioToSpeak = "科研人员在山里采集了植物样本"
+    ),
+    Exercise(
+        id = "u202_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "写论文前需要搜集大量资料",
+        targetPinyin = "Xiě lùnwén qián xūyào sōují dàliàng zīliào",
+        targetTranslation = "Sebelum menulis tesis perlu mengumpulkan banyak referensi.",
+        sentenceWithBlank = "____ 论文 前 需要 搜集 大量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("写:Xiě", "资料:zīliào", "大量:dàliàng", "需要:xūyào"),
+        correctAnswer = "写,资料",
+        audioToSpeak = "写论文前需要搜集大量资料"
+    ),
+    Exercise(
         id = "u202_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

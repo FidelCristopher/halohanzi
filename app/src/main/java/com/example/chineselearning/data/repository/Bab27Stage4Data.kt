@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab27Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u27_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请打开窗户透透气",
+        targetPinyin = "Qǐng dǎkāi chuānghu tòutòuqì",
+        targetTranslation = "Tolong buka jendela agar udara segar masuk.",
+        dialogueSpeakerText = "她笑起来很甜",
+        dialogueSpeakerPinyin = "Tā xiào qǐlái hěn tián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("透透气:tòutòuqì", "打开:dǎkāi", "窗户:chuānghu", "请:Qǐng"),
+        correctAnswer = "请,打开,窗户,透透气",
+        audioToSpeak = "请打开窗户透透气。"
+    ),
+    Exercise(
+        id = "u27_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她笑起来很甜",
+        targetPinyin = "Tā xiào qǐlái hěn tián",
+        targetTranslation = "Senyumnya sangat manis.",
+        dialogueSpeakerText = "请打开窗户透透气",
+        dialogueSpeakerPinyin = "Qǐng dǎkāi chuānghu tòutòuqì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("起来:qǐlái", "甜:tián", "她:Tā", "笑:xiào", "很:hěn"),
+        correctAnswer = "她,笑,起来,很,甜",
+        audioToSpeak = "她笑起来很甜。"
+    ),
+    Exercise(
+        id = "u27_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请打开窗户透透气",
+        targetPinyin = "Qǐng dǎkāi chuānghu tòutòuqì",
+        targetTranslation = "Tolong buka jendela agar udara segar masuk.",
+        sentenceWithBlank = "____ 打开 窗户 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "透透气:tòutòuqì", "打开:dǎkāi", "窗户:chuānghu"),
+        correctAnswer = "请,透透气",
+        audioToSpeak = "请打开窗户透透气。"
+    ),
+    Exercise(
+        id = "u27_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她笑起来很甜",
+        targetPinyin = "Tā xiào qǐlái hěn tián",
+        targetTranslation = "Senyumnya sangat manis.",
+        sentenceWithBlank = "____ 笑 起来 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "甜:tián", "起来:qǐlái", "笑:xiào"),
+        correctAnswer = "她,甜",
+        audioToSpeak = "她笑起来很甜。"
+    ),
+    Exercise(
         id = "u27_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

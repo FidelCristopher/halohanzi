@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u89_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的家庭很幸福。",
+        targetPinyin = "Wǒ de jiātíng hěn xìngfú.",
+        targetTranslation = "Keluarga saya sangat bahagia.",
+        dialogueSpeakerText = "春节我回老家。",
+        dialogueSpeakerPinyin = "Chūnjié wǒ huí lǎojiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "幸福。:xìngfú.", "家庭:jiātíng", "很:hěn", "我:Wǒ"),
+        correctAnswer = "我,的,家庭,很,幸福。",
+        audioToSpeak = "我的家庭很幸福。"
+    ),
+    Exercise(
+        id = "u89_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节我回老家。",
+        targetPinyin = "Chūnjié wǒ huí lǎojiā.",
+        targetTranslation = "Saat Imlek saya pulang ke kampung halaman.",
+        dialogueSpeakerText = "我的家庭很幸福。",
+        dialogueSpeakerPinyin = "Wǒ de jiātíng hěn xìngfú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("回:huí", "春节:Chūnjié", "我:wǒ", "老家。:lǎojiā."),
+        correctAnswer = "春节,我,回,老家。",
+        audioToSpeak = "春节我回老家。"
+    ),
+    Exercise(
+        id = "u89_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的家庭很幸福。",
+        targetPinyin = "Wǒ de jiātíng hěn xìngfú.",
+        targetTranslation = "Keluarga saya sangat bahagia.",
+        sentenceWithBlank = "____ 的 家庭 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "幸福。:xìngfú.", "的:de", "家庭:jiātíng"),
+        correctAnswer = "我,幸福。",
+        audioToSpeak = "我的家庭很幸福。"
+    ),
+    Exercise(
+        id = "u89_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节我回老家。",
+        targetPinyin = "Chūnjié wǒ huí lǎojiā.",
+        targetTranslation = "Saat Imlek saya pulang ke kampung halaman.",
+        sentenceWithBlank = "____ 我 回 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节:Chūnjié", "老家。:lǎojiā.", "回:huí", "我:wǒ"),
+        correctAnswer = "春节,老家。",
+        audioToSpeak = "春节我回老家。"
+    ),
+    Exercise(
         id = "u89_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

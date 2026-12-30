@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u118_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我早上喝热豆浆。",
+        targetPinyin = "Wǒ zǎoshang hē rè dòujiāng.",
+        targetTranslation = "Pagi hari saya minum susu kedelai hangat.",
+        dialogueSpeakerText = "这盘豆腐很好吃。",
+        dialogueSpeakerPinyin = "Zhè pán dòufu hěn hǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("豆浆。:dòujiāng.", "喝:hē", "早上:zǎoshang", "热:rè", "我:Wǒ"),
+        correctAnswer = "我,早上,喝,热,豆浆。",
+        audioToSpeak = "我早上喝热豆浆。"
+    ),
+    Exercise(
+        id = "u118_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这盘豆腐很好吃。",
+        targetPinyin = "Zhè pán dòufu hěn hǎochī.",
+        targetTranslation = "Sepiring tahu ini sangat enak.",
+        dialogueSpeakerText = "我早上喝热豆浆。",
+        dialogueSpeakerPinyin = "Wǒ zǎoshang hē rè dòujiāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("豆腐:dòufu", "盘:pán", "好吃。:hǎochī.", "这:Zhè", "很:hěn"),
+        correctAnswer = "这,盘,豆腐,很,好吃。",
+        audioToSpeak = "这盘豆腐很好吃。"
+    ),
+    Exercise(
+        id = "u118_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我早上喝热豆浆。",
+        targetPinyin = "Wǒ zǎoshang hē rè dòujiāng.",
+        targetTranslation = "Pagi hari saya minum susu kedelai hangat.",
+        sentenceWithBlank = "____ 早上 喝 热 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "豆浆。:dòujiāng.", "喝:hē", "早上:zǎoshang"),
+        correctAnswer = "我,豆浆。",
+        audioToSpeak = "我早上喝热豆浆。"
+    ),
+    Exercise(
+        id = "u118_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这盘豆腐很好吃。",
+        targetPinyin = "Zhè pán dòufu hěn hǎochī.",
+        targetTranslation = "Sepiring tahu ini sangat enak.",
+        sentenceWithBlank = "____ 盘 豆腐 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好吃。:hǎochī.", "豆腐:dòufu", "盘:pán"),
+        correctAnswer = "这,好吃。",
+        audioToSpeak = "这盘豆腐很好吃。"
+    ),
+    Exercise(
         id = "u118_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

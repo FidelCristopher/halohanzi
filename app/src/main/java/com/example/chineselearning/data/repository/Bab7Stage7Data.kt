@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u7_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道菜真好吃",
+        targetPinyin = "Zhè dào cài zhēn hǎochī",
+        targetTranslation = "Hidangan ini benar-benar enak.",
+        dialogueSpeakerText = "我们去饭店吃饭",
+        dialogueSpeakerPinyin = "Wǒmen qù fàndiàn chīfàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好吃:hǎochī", "这:Zhè", "真:zhēn", "菜:cài", "道:dào"),
+        correctAnswer = "这,道,菜,真,好吃",
+        audioToSpeak = "这道菜真好吃。"
+    ),
+    Exercise(
+        id = "u7_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去饭店吃饭",
+        targetPinyin = "Wǒmen qù fàndiàn chīfàn",
+        targetTranslation = "Kita pergi makan di restoran.",
+        dialogueSpeakerText = "这道菜真好吃",
+        dialogueSpeakerPinyin = "Zhè dào cài zhēn hǎochī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃饭:chīfàn", "我们:Wǒmen", "饭店:fàndiàn", "去:qù"),
+        correctAnswer = "我们,去,饭店,吃饭",
+        audioToSpeak = "我们去饭店吃饭。"
+    ),
+    Exercise(
+        id = "u7_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道菜真好吃",
+        targetPinyin = "Zhè dào cài zhēn hǎochī",
+        targetTranslation = "Hidangan ini benar-benar enak.",
+        sentenceWithBlank = "____ 道 菜 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好吃:hǎochī", "真:zhēn", "菜:cài"),
+        correctAnswer = "这,好吃",
+        audioToSpeak = "这道菜真好吃。"
+    ),
+    Exercise(
+        id = "u7_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去饭店吃饭",
+        targetPinyin = "Wǒmen qù fàndiàn chīfàn",
+        targetTranslation = "Kita pergi makan di restoran.",
+        sentenceWithBlank = "____ 去 饭店 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吃饭:chīfàn", "饭店:fàndiàn", "去:qù"),
+        correctAnswer = "我们,吃饭",
+        audioToSpeak = "我们去饭店吃饭。"
+    ),
+    Exercise(
         id = "u7_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

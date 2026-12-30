@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab229Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u229_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条羊毛围巾摸起来非常柔软舒服",
+        targetPinyin = "Zhètiáo yángmáo wéijīn mō qǐlái fēicháng róuruǎn shūfu",
+        targetTranslation = "Syal wol ini sangat lembut dan nyaman disentuh.",
+        dialogueSpeakerText = "过年时大街小巷都挂满了红彤彤的灯笼",
+        dialogueSpeakerPinyin = "Guònián shí dàjiēxiǎoxiàng dōu guàmǎn le hóngtōngtōng de dēnglong",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("起来:qǐlái", "这条:Zhètiáo", "舒服:shūfu", "非常:fēicháng", "羊毛:yángmáo", "围巾:wéijīn", "摸:mō", "柔软:róuruǎn"),
+        correctAnswer = "这条,羊毛,围巾,摸,起来,非常,柔软,舒服",
+        audioToSpeak = "这条羊毛围巾摸起来非常柔软舒服"
+    ),
+    Exercise(
+        id = "u229_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "过年时大街小巷都挂满了红彤彤的灯笼",
+        targetPinyin = "Guònián shí dàjiēxiǎoxiàng dōu guàmǎn le hóngtōngtōng de dēnglong",
+        targetTranslation = "Saat Imlek jalanan dan gang dipenuhi lampion merah menyala.",
+        dialogueSpeakerText = "这条羊毛围巾摸起来非常柔软舒服",
+        dialogueSpeakerPinyin = "Zhètiáo yángmáo wéijīn mō qǐlái fēicháng róuruǎn shūfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("挂满:guàmǎn", "时:shí", "的:de", "红彤彤:hóngtōngtōng", "大街小巷:dàjiēxiǎoxiàng", "过年:Guònián", "灯笼:dēnglong", "都:dōu", "了:le"),
+        correctAnswer = "过年,时,大街小巷,都,挂满,了,红彤彤,的,灯笼",
+        audioToSpeak = "过年时大街小巷都挂满了红彤彤的灯笼"
+    ),
+    Exercise(
+        id = "u229_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条羊毛围巾摸起来非常柔软舒服",
+        targetPinyin = "Zhètiáo yángmáo wéijīn mō qǐlái fēicháng róuruǎn shūfu",
+        targetTranslation = "Syal wol ini sangat lembut dan nyaman disentuh.",
+        sentenceWithBlank = "____ 羊毛 围巾 摸 起来 非常 柔软 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "舒服:shūfu", "起来:qǐlái", "非常:fēicháng"),
+        correctAnswer = "这条,舒服",
+        audioToSpeak = "这条羊毛围巾摸起来非常柔软舒服"
+    ),
+    Exercise(
+        id = "u229_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "过年时大街小巷都挂满了红彤彤的灯笼",
+        targetPinyin = "Guònián shí dàjiēxiǎoxiàng dōu guàmǎn le hóngtōngtōng de dēnglong",
+        targetTranslation = "Saat Imlek jalanan dan gang dipenuhi lampion merah menyala.",
+        sentenceWithBlank = "____ 时 大街小巷 都 挂满 了 红彤彤 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("过年:Guònián", "灯笼:dēnglong", "挂满:guàmǎn", "时:shí"),
+        correctAnswer = "过年,灯笼",
+        audioToSpeak = "过年时大街小巷都挂满了红彤彤的灯笼"
+    ),
+    Exercise(
         id = "u229_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

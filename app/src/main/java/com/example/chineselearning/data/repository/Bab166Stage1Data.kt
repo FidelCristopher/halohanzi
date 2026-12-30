@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u166_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个城区很大。",
+        targetPinyin = "Zhège chéngqū hěn dà.",
+        targetTranslation = "Wilayah perkotaan ini sangat besar.",
+        dialogueSpeakerText = "我喜欢乡村生活。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xiāngcūn shēnghuó.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大。:dà.", "城区:chéngqū", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,城区,很,大。",
+        audioToSpeak = "这个城区很大。"
+    ),
+    Exercise(
+        id = "u166_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢乡村生活。",
+        targetPinyin = "Wǒ xǐhuan xiāngcūn shēnghuó.",
+        targetTranslation = "Saya suka kehidupan pedesaan.",
+        dialogueSpeakerText = "这个城区很大。",
+        dialogueSpeakerPinyin = "Zhège chéngqū hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "我:Wǒ", "乡村:xiāngcūn", "生活。:shēnghuó."),
+        correctAnswer = "我,喜欢,乡村,生活。",
+        audioToSpeak = "我喜欢乡村生活。"
+    ),
+    Exercise(
+        id = "u166_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个城区很大。",
+        targetPinyin = "Zhège chéngqū hěn dà.",
+        targetTranslation = "Wilayah perkotaan ini sangat besar.",
+        sentenceWithBlank = "____ 城区 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "大。:dà.", "城区:chéngqū", "很:hěn"),
+        correctAnswer = "这个,大。",
+        audioToSpeak = "这个城区很大。"
+    ),
+    Exercise(
+        id = "u166_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢乡村生活。",
+        targetPinyin = "Wǒ xǐhuan xiāngcūn shēnghuó.",
+        targetTranslation = "Saya suka kehidupan pedesaan.",
+        sentenceWithBlank = "____ 喜欢 乡村 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "生活。:shēnghuó.", "喜欢:xǐhuan", "乡村:xiāngcūn"),
+        correctAnswer = "我,生活。",
+        audioToSpeak = "我喜欢乡村生活。"
+    ),
+    Exercise(
         id = "u166_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

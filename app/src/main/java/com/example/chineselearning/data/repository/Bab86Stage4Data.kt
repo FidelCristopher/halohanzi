@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u86_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的脚受伤了。",
+        targetPinyin = "Tā de jiǎo shòushāng le.",
+        targetTranslation = "Kakinya terluka.",
+        dialogueSpeakerText = "我的头很痛。",
+        dialogueSpeakerPinyin = "Wǒ de tóu hěn tòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("脚:jiǎo", "了。:le.", "受伤:shòushāng", "的:de", "他:Tā"),
+        correctAnswer = "他,的,脚,受伤,了。",
+        audioToSpeak = "他的脚受伤了。"
+    ),
+    Exercise(
+        id = "u86_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的头很痛。",
+        targetPinyin = "Wǒ de tóu hěn tòng.",
+        targetTranslation = "Kepala saya sangat sakit.",
+        dialogueSpeakerText = "他的脚受伤了。",
+        dialogueSpeakerPinyin = "Tā de jiǎo shòushāng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("头:tóu", "痛。:tòng.", "的:de", "我:Wǒ", "很:hěn"),
+        correctAnswer = "我,的,头,很,痛。",
+        audioToSpeak = "我的头很痛。"
+    ),
+    Exercise(
+        id = "u86_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的脚受伤了。",
+        targetPinyin = "Tā de jiǎo shòushāng le.",
+        targetTranslation = "Kakinya terluka.",
+        sentenceWithBlank = "____ 的 脚 受伤 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "脚:jiǎo", "受伤:shòushāng"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他的脚受伤了。"
+    ),
+    Exercise(
+        id = "u86_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的头很痛。",
+        targetPinyin = "Wǒ de tóu hěn tòng.",
+        targetTranslation = "Kepala saya sangat sakit.",
+        sentenceWithBlank = "____ 的 头 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "痛。:tòng.", "头:tóu", "的:de"),
+        correctAnswer = "我,痛。",
+        audioToSpeak = "我的头很痛。"
+    ),
+    Exercise(
         id = "u86_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

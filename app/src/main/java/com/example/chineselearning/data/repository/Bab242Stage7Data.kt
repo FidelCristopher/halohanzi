@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u242_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "换季时注意保暖防止患感冒",
+        targetPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
+        targetTranslation = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+        dialogueSpeakerText = "体检报告上写着我的血型",
+        dialogueSpeakerPinyin = "Tǐjiǎn bàogào shàng xiězhe wǒ de xuèxíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("患:huàn", "注意:zhùyì", "时:shí", "保暖:bǎonuǎn", "换季:Huànjì", "感冒:gǎnmào", "防止:fángzhǐ"),
+        correctAnswer = "换季,时,注意,保暖,防止,患,感冒",
+        audioToSpeak = "换季时注意保暖防止患感冒。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "体检报告上写着我的血型",
+        targetPinyin = "Tǐjiǎn bàogào shàng xiězhe wǒ de xuèxíng",
+        targetTranslation = "Di laporan pemeriksaan kesehatan tertulis golongan darah saya.",
+        dialogueSpeakerText = "换季时注意保暖防止患感冒",
+        dialogueSpeakerPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("血型:xuèxíng", "我:wǒ", "上:shàng", "体检:Tǐjiǎn", "报告:bàogào", "写着:xiězhe", "的:de"),
+        correctAnswer = "体检,报告,上,写着,我,的,血型",
+        audioToSpeak = "体检报告上写着我的血型。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "换季时注意保暖防止患感冒",
+        targetPinyin = "Huànjì shí zhùyì bǎonuǎn fángzhǐ huàn gǎnmào",
+        targetTranslation = "Saat pergantian musim, jaga kehangatan agar tidak terkena flu.",
+        sentenceWithBlank = "____ 时 注意 保暖 防止 患 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("换季:Huànjì", "感冒:gǎnmào", "患:huàn", "注意:zhùyì"),
+        correctAnswer = "换季,感冒",
+        audioToSpeak = "换季时注意保暖防止患感冒。"
+    ),
+    Exercise(
+        id = "u242_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "体检报告上写着我的血型",
+        targetPinyin = "Tǐjiǎn bàogào shàng xiězhe wǒ de xuèxíng",
+        targetTranslation = "Di laporan pemeriksaan kesehatan tertulis golongan darah saya.",
+        sentenceWithBlank = "____ 报告 上 写着 我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("体检:Tǐjiǎn", "血型:xuèxíng", "我:wǒ", "上:shàng"),
+        correctAnswer = "体检,血型",
+        audioToSpeak = "体检报告上写着我的血型。"
+    ),
+    Exercise(
         id = "u242_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

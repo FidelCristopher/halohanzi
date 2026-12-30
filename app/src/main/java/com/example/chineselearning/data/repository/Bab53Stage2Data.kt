@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u53_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要坚持努力就会成功",
+        targetPinyin = "Zhǐyào jiānchí nǔlì jiùhuì chénggōng",
+        targetTranslation = "Asalkan tekun berusaha pasti akan berhasil.",
+        dialogueSpeakerText = "外面下大雨我们只能改天去",
+        dialogueSpeakerPinyin = "Wàimiàn xiàdàyǔ wǒmen zhǐnéng gǎitiānqù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坚持:jiānchí", "就会:jiùhuì", "成功:chénggōng", "努力:nǔlì", "只要:Zhǐyào"),
+        correctAnswer = "只要,坚持,努力,就会,成功",
+        audioToSpeak = "只要坚持努力就会成功。"
+    ),
+    Exercise(
+        id = "u53_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面下大雨我们只能改天去",
+        targetPinyin = "Wàimiàn xiàdàyǔ wǒmen zhǐnéng gǎitiānqù",
+        targetTranslation = "Di luar hujan deras, kami hanya bisa pergi lain hari.",
+        dialogueSpeakerText = "只要坚持努力就会成功",
+        dialogueSpeakerPinyin = "Zhǐyào jiānchí nǔlì jiùhuì chénggōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下大雨:xiàdàyǔ", "改天去:gǎitiānqù", "只能:zhǐnéng", "外面:Wàimiàn", "我们:wǒmen"),
+        correctAnswer = "外面,下大雨,我们,只能,改天去",
+        audioToSpeak = "外面下大雨我们只能改天去。"
+    ),
+    Exercise(
+        id = "u53_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要坚持努力就会成功",
+        targetPinyin = "Zhǐyào jiānchí nǔlì jiùhuì chénggōng",
+        targetTranslation = "Asalkan tekun berusaha pasti akan berhasil.",
+        sentenceWithBlank = "____ 坚持 努力 就会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "成功:chénggōng", "坚持:jiānchí", "就会:jiùhuì"),
+        correctAnswer = "只要,成功",
+        audioToSpeak = "只要坚持努力就会成功。"
+    ),
+    Exercise(
+        id = "u53_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面下大雨我们只能改天去",
+        targetPinyin = "Wàimiàn xiàdàyǔ wǒmen zhǐnéng gǎitiānqù",
+        targetTranslation = "Di luar hujan deras, kami hanya bisa pergi lain hari.",
+        sentenceWithBlank = "____ 下大雨 我们 只能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "改天去:gǎitiānqù", "下大雨:xiàdàyǔ", "只能:zhǐnéng"),
+        correctAnswer = "外面,改天去",
+        audioToSpeak = "外面下大雨我们只能改天去。"
+    ),
+    Exercise(
         id = "u53_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

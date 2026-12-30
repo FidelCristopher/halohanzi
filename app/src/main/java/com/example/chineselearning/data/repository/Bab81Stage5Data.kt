@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u81_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议推迟了一小时。",
+        targetPinyin = "Huìyì tuīchí le yìxiǎoshí.",
+        targetTranslation = "Rapat ditunda satu jam.",
+        dialogueSpeakerText = "今天的航班取消了。",
+        dialogueSpeakerPinyin = "Jīntiānde hángbān qǔxiāo le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "一小时。:yìxiǎoshí.", "推迟:tuīchí", "会议:Huìyì"),
+        correctAnswer = "会议,推迟,了,一小时。",
+        audioToSpeak = "会议推迟了一小时。"
+    ),
+    Exercise(
+        id = "u81_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的航班取消了。",
+        targetPinyin = "Jīntiānde hángbān qǔxiāo le.",
+        targetTranslation = "Penerbangan hari ini dibatalkan.",
+        dialogueSpeakerText = "会议推迟了一小时。",
+        dialogueSpeakerPinyin = "Huìyì tuīchí le yìxiǎoshí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天的:Jīntiānde", "取消:qǔxiāo", "航班:hángbān", "了。:le."),
+        correctAnswer = "今天的,航班,取消,了。",
+        audioToSpeak = "今天的航班取消了。"
+    ),
+    Exercise(
+        id = "u81_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议推迟了一小时。",
+        targetPinyin = "Huìyì tuīchí le yìxiǎoshí.",
+        targetTranslation = "Rapat ditunda satu jam.",
+        sentenceWithBlank = "____ 推迟 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "一小时。:yìxiǎoshí.", "了:le", "推迟:tuīchí"),
+        correctAnswer = "会议,一小时。",
+        audioToSpeak = "会议推迟了一小时。"
+    ),
+    Exercise(
+        id = "u81_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的航班取消了。",
+        targetPinyin = "Jīntiānde hángbān qǔxiāo le.",
+        targetTranslation = "Penerbangan hari ini dibatalkan.",
+        sentenceWithBlank = "____ 航班 取消 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天的:Jīntiānde", "了。:le.", "取消:qǔxiāo", "航班:hángbān"),
+        correctAnswer = "今天的,了。",
+        audioToSpeak = "今天的航班取消了。"
+    ),
+    Exercise(
         id = "u81_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

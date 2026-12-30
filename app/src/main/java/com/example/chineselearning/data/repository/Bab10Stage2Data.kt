@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab10Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u10_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们打出租车去",
+        targetPinyin = "Wǒmen dǎ chūzūchē qù",
+        targetTranslation = "Kita naik taksi ke sana.",
+        dialogueSpeakerText = "爸爸会开汽车",
+        dialogueSpeakerPinyin = "Bàba huì kāi qìchē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出租车:chūzūchē", "打:dǎ", "我们:Wǒmen", "去:qù"),
+        correctAnswer = "我们,打,出租车,去",
+        audioToSpeak = "我们打出租车去。"
+    ),
+    Exercise(
+        id = "u10_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸会开汽车",
+        targetPinyin = "Bàba huì kāi qìchē",
+        targetTranslation = "Ayah bisa menyetir mobil.",
+        dialogueSpeakerText = "我们打出租车去",
+        dialogueSpeakerPinyin = "Wǒmen dǎ chūzūchē qù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爸爸:Bàba", "汽车:qìchē", "开:kāi", "会:huì"),
+        correctAnswer = "爸爸,会,开,汽车",
+        audioToSpeak = "爸爸会开汽车。"
+    ),
+    Exercise(
+        id = "u10_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们打出租车去",
+        targetPinyin = "Wǒmen dǎ chūzūchē qù",
+        targetTranslation = "Kita naik taksi ke sana.",
+        sentenceWithBlank = "____ 打 出租车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "去:qù", "出租车:chūzūchē", "打:dǎ"),
+        correctAnswer = "我们,去",
+        audioToSpeak = "我们打出租车去。"
+    ),
+    Exercise(
+        id = "u10_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸会开汽车",
+        targetPinyin = "Bàba huì kāi qìchē",
+        targetTranslation = "Ayah bisa menyetir mobil.",
+        sentenceWithBlank = "____ 会 开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "汽车:qìchē", "开:kāi", "会:huì"),
+        correctAnswer = "爸爸,汽车",
+        audioToSpeak = "爸爸会开汽车。"
+    ),
+    Exercise(
         id = "u10_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

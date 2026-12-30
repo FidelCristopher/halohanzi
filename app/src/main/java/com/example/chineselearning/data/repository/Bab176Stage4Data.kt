@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab176Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u176_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "旅行期间我很开心。",
+        targetPinyin = "Lǚxíng qījiān wǒ hěn kāixīn.",
+        targetTranslation = "Selama perjalanan saya sangat senang.",
+        dialogueSpeakerText = "早晚天气比较凉。",
+        dialogueSpeakerPinyin = "Zǎowǎn tiānqì bǐjiào liáng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "开心。:kāixīn.", "旅行:Lǚxíng", "很:hěn", "期间:qījiān"),
+        correctAnswer = "旅行,期间,我,很,开心。",
+        audioToSpeak = "旅行期间我很开心。"
+    ),
+    Exercise(
+        id = "u176_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早晚天气比较凉。",
+        targetPinyin = "Zǎowǎn tiānqì bǐjiào liáng.",
+        targetTranslation = "Pagi dan malam cuacanya cukup sejuk.",
+        dialogueSpeakerText = "旅行期间我很开心。",
+        dialogueSpeakerPinyin = "Lǚxíng qījiān wǒ hěn kāixīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("比较:bǐjiào", "凉。:liáng.", "天气:tiānqì", "早晚:Zǎowǎn"),
+        correctAnswer = "早晚,天气,比较,凉。",
+        audioToSpeak = "早晚天气比较凉。"
+    ),
+    Exercise(
+        id = "u176_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "旅行期间我很开心。",
+        targetPinyin = "Lǚxíng qījiān wǒ hěn kāixīn.",
+        targetTranslation = "Selama perjalanan saya sangat senang.",
+        sentenceWithBlank = "____ 期间 我 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("旅行:Lǚxíng", "开心。:kāixīn.", "我:wǒ", "很:hěn"),
+        correctAnswer = "旅行,开心。",
+        audioToSpeak = "旅行期间我很开心。"
+    ),
+    Exercise(
+        id = "u176_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早晚天气比较凉。",
+        targetPinyin = "Zǎowǎn tiānqì bǐjiào liáng.",
+        targetTranslation = "Pagi dan malam cuacanya cukup sejuk.",
+        sentenceWithBlank = "____ 天气 比较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早晚:Zǎowǎn", "凉。:liáng.", "比较:bǐjiào", "天气:tiānqì"),
+        correctAnswer = "早晚,凉。",
+        audioToSpeak = "早晚天气比较凉。"
+    ),
+    Exercise(
         id = "u176_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

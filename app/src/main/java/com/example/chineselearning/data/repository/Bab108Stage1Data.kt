@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u108_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她流泪了。",
+        targetPinyin = "Tā liú lèi le.",
+        targetTranslation = "Dia meneteskan air mata.",
+        dialogueSpeakerText = "快擦干眼泪吧。",
+        dialogueSpeakerPinyin = "Kuài cāgān yǎnlèi ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "流:liú", "泪:lèi", "她:Tā"),
+        correctAnswer = "她,流,泪,了。",
+        audioToSpeak = "她流泪了。"
+    ),
+    Exercise(
+        id = "u108_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快擦干眼泪吧。",
+        targetPinyin = "Kuài cāgān yǎnlèi ba.",
+        targetTranslation = "Cepat usap air matamu.",
+        dialogueSpeakerText = "她流泪了。",
+        dialogueSpeakerPinyin = "Tā liú lèi le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吧。:ba.", "快:Kuài", "眼泪:yǎnlèi", "擦干:cāgān"),
+        correctAnswer = "快,擦干,眼泪,吧。",
+        audioToSpeak = "快擦干眼泪吧。"
+    ),
+    Exercise(
+        id = "u108_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她流泪了。",
+        targetPinyin = "Tā liú lèi le.",
+        targetTranslation = "Dia meneteskan air mata.",
+        sentenceWithBlank = "____ 流 泪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "了。:le.", "流:liú", "泪:lèi"),
+        correctAnswer = "她,了。",
+        audioToSpeak = "她流泪了。"
+    ),
+    Exercise(
+        id = "u108_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快擦干眼泪吧。",
+        targetPinyin = "Kuài cāgān yǎnlèi ba.",
+        targetTranslation = "Cepat usap air matamu.",
+        sentenceWithBlank = "____ 擦干 眼泪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "吧。:ba.", "眼泪:yǎnlèi", "擦干:cāgān"),
+        correctAnswer = "快,吧。",
+        audioToSpeak = "快擦干眼泪吧。"
+    ),
+    Exercise(
         id = "u108_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

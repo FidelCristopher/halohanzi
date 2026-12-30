@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u275_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个创新提案很快获得了上级的批准",
+        targetPinyin = "Zhège chuàngxīn tí'àn hěnkuài huòdéle shàngjí de pīzhǔn",
+        targetTranslation = "Proposal inovasi ini segera mendapat persetujuan dari atasan.",
+        dialogueSpeakerText = "谢谢你为我所做的一切贴心安排",
+        dialogueSpeakerPinyin = "Xièxie nǐwèi wǒsuǒ zuò de yíqiè tiēxīn ānpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上级:shàngjí", "很快:hěnkuài", "获得了:huòdéle", "批准:pīzhǔn", "这个:Zhège", "创新:chuàngxīn", "的:de", "提案:tí'àn"),
+        correctAnswer = "这个,创新,提案,很快,获得了,上级,的,批准",
+        audioToSpeak = "这个创新提案很快获得了上级的批准。"
+    ),
+    Exercise(
+        id = "u275_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你为我所做的一切贴心安排",
+        targetPinyin = "Xièxie nǐwèi wǒsuǒ zuò de yíqiè tiēxīn ānpái",
+        targetTranslation = "Terima kasih atas segala pengaturan penuh perhatian yang kamu lakukan.",
+        dialogueSpeakerText = "这个创新提案很快获得了上级的批准",
+        dialogueSpeakerPinyin = "Zhège chuàngxīn tí'àn hěnkuài huòdéle shàngjí de pīzhǔn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我所:wǒsuǒ", "一切:yíqiè", "的:de", "谢谢:Xièxie", "做:zuò", "贴心:tiēxīn", "安排:ānpái", "你为:nǐwèi"),
+        correctAnswer = "谢谢,你为,我所,做,的,一切,贴心,安排",
+        audioToSpeak = "谢谢你为我所做的一切贴心安排。"
+    ),
+    Exercise(
+        id = "u275_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个创新提案很快获得了上级的批准",
+        targetPinyin = "Zhège chuàngxīn tí'àn hěnkuài huòdéle shàngjí de pīzhǔn",
+        targetTranslation = "Proposal inovasi ini segera mendapat persetujuan dari atasan.",
+        sentenceWithBlank = "____ 创新 提案 很快 获得了 上级 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "批准:pīzhǔn", "上级:shàngjí", "很快:hěnkuài"),
+        correctAnswer = "这个,批准",
+        audioToSpeak = "这个创新提案很快获得了上级的批准。"
+    ),
+    Exercise(
+        id = "u275_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你为我所做的一切贴心安排",
+        targetPinyin = "Xièxie nǐwèi wǒsuǒ zuò de yíqiè tiēxīn ānpái",
+        targetTranslation = "Terima kasih atas segala pengaturan penuh perhatian yang kamu lakukan.",
+        sentenceWithBlank = "____ 你为 我所 做 的 一切 贴心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "安排:ānpái", "我所:wǒsuǒ", "一切:yíqiè"),
+        correctAnswer = "谢谢,安排",
+        audioToSpeak = "谢谢你为我所做的一切贴心安排。"
+    ),
+    Exercise(
         id = "u275_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

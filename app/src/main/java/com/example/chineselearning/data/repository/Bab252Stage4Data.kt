@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab252Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u252_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "温暖的阳光透过窗户照在书桌上",
+        targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
+        targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+        dialogueSpeakerText = "导演提前透露了新电影的部分剧情",
+        dialogueSpeakerPinyin = "Dǎoyǎn tíqián tòulù lexīn diànyǐng de bùfen jùqíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上:shàng", "在:zài", "温暖的:Wēnnuǎnde", "书桌:shūzhuō", "照:zhào", "阳光:yángguāng", "透过:tòuguò", "窗户:chuānghu"),
+        correctAnswer = "温暖的,阳光,透过,窗户,照,在,书桌,上",
+        audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "导演提前透露了新电影的部分剧情",
+        targetPinyin = "Dǎoyǎn tíqián tòulù lexīn diànyǐng de bùfen jùqíng",
+        targetTranslation = "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
+        dialogueSpeakerText = "温暖的阳光透过窗户照在书桌上",
+        dialogueSpeakerPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提前:tíqián", "电影:diànyǐng", "部分:bùfen", "剧情:jùqíng", "导演:Dǎoyǎn", "透露:tòulù", "的:de", "了新:lexīn"),
+        correctAnswer = "导演,提前,透露,了新,电影,的,部分,剧情",
+        audioToSpeak = "导演提前透露了新电影的部分剧情。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "温暖的阳光透过窗户照在书桌上",
+        targetPinyin = "Wēnnuǎnde yángguāng tòuguò chuānghu zhào zài shūzhuō shàng",
+        targetTranslation = "Sinar matahari hangat menembus jendela menyinari meja belajar.",
+        sentenceWithBlank = "____ 阳光 透过 窗户 照 在 书桌 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("温暖的:Wēnnuǎnde", "上:shàng", "在:zài", "书桌:shūzhuō"),
+        correctAnswer = "温暖的,上",
+        audioToSpeak = "温暖的阳光透过窗户照在书桌上。"
+    ),
+    Exercise(
+        id = "u252_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "导演提前透露了新电影的部分剧情",
+        targetPinyin = "Dǎoyǎn tíqián tòulù lexīn diànyǐng de bùfen jùqíng",
+        targetTranslation = "Sutradara lebih dulu mengungkapkan sebagian alur film barunya.",
+        sentenceWithBlank = "____ 提前 透露 了新 电影 的 部分 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("导演:Dǎoyǎn", "剧情:jùqíng", "提前:tíqián", "电影:diànyǐng"),
+        correctAnswer = "导演,剧情",
+        audioToSpeak = "导演提前透露了新电影的部分剧情。"
+    ),
+    Exercise(
         id = "u252_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

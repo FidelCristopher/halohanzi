@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u3_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹今年八岁",
+        targetPinyin = "Mèimei jīnnián bā suì",
+        targetTranslation = "Adik perempuan tahun ini delapan tahun.",
+        dialogueSpeakerText = "今年我二十岁",
+        dialogueSpeakerPinyin = "Jīnnián wǒ èrshí suì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今年:jīnnián", "妹妹:Mèimei", "岁:suì", "八:bā"),
+        correctAnswer = "妹妹,今年,八,岁",
+        audioToSpeak = "妹妹今年八岁。"
+    ),
+    Exercise(
+        id = "u3_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年我二十岁",
+        targetPinyin = "Jīnnián wǒ èrshí suì",
+        targetTranslation = "Tahun ini saya berumur dua puluh tahun.",
+        dialogueSpeakerText = "妹妹今年八岁",
+        dialogueSpeakerPinyin = "Mèimei jīnnián bā suì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("岁:suì", "二十:èrshí", "今年:Jīnnián", "我:wǒ"),
+        correctAnswer = "今年,我,二十,岁",
+        audioToSpeak = "今年我二十岁。"
+    ),
+    Exercise(
+        id = "u3_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹今年八岁",
+        targetPinyin = "Mèimei jīnnián bā suì",
+        targetTranslation = "Adik perempuan tahun ini delapan tahun.",
+        sentenceWithBlank = "____ 今年 八 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "岁:suì", "今年:jīnnián", "八:bā"),
+        correctAnswer = "妹妹,岁",
+        audioToSpeak = "妹妹今年八岁。"
+    ),
+    Exercise(
+        id = "u3_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年我二十岁",
+        targetPinyin = "Jīnnián wǒ èrshí suì",
+        targetTranslation = "Tahun ini saya berumur dua puluh tahun.",
+        sentenceWithBlank = "____ 我 二十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "岁:suì", "二十:èrshí", "我:wǒ"),
+        correctAnswer = "今年,岁",
+        audioToSpeak = "今年我二十岁。"
+    ),
+    Exercise(
         id = "u3_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

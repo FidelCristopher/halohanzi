@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u93_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈喜欢逛商店。",
+        targetPinyin = "Māma xǐhuan guàng shāngdiàn.",
+        targetTranslation = "Ibu suka jalan-jalan di toko.",
+        dialogueSpeakerText = "学校明天举行比赛。",
+        dialogueSpeakerPinyin = "Xuéxiào míngtiān jǔxíng bǐsài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:Māma", "逛:guàng", "喜欢:xǐhuan", "商店。:shāngdiàn."),
+        correctAnswer = "妈妈,喜欢,逛,商店。",
+        audioToSpeak = "妈妈喜欢逛商店。"
+    ),
+    Exercise(
+        id = "u93_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校明天举行比赛。",
+        targetPinyin = "Xuéxiào míngtiān jǔxíng bǐsài.",
+        targetTranslation = "Sekolah besok menyelenggarakan lomba.",
+        dialogueSpeakerText = "妈妈喜欢逛商店。",
+        dialogueSpeakerPinyin = "Māma xǐhuan guàng shāngdiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学校:Xuéxiào", "比赛。:bǐsài.", "明天:míngtiān", "举行:jǔxíng"),
+        correctAnswer = "学校,明天,举行,比赛。",
+        audioToSpeak = "学校明天举行比赛。"
+    ),
+    Exercise(
+        id = "u93_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈喜欢逛商店。",
+        targetPinyin = "Māma xǐhuan guàng shāngdiàn.",
+        targetTranslation = "Ibu suka jalan-jalan di toko.",
+        sentenceWithBlank = "____ 喜欢 逛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "商店。:shāngdiàn.", "逛:guàng", "喜欢:xǐhuan"),
+        correctAnswer = "妈妈,商店。",
+        audioToSpeak = "妈妈喜欢逛商店。"
+    ),
+    Exercise(
+        id = "u93_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校明天举行比赛。",
+        targetPinyin = "Xuéxiào míngtiān jǔxíng bǐsài.",
+        targetTranslation = "Sekolah besok menyelenggarakan lomba.",
+        sentenceWithBlank = "____ 明天 举行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "比赛。:bǐsài.", "明天:míngtiān", "举行:jǔxíng"),
+        correctAnswer = "学校,比赛。",
+        audioToSpeak = "学校明天举行比赛。"
+    ),
+    Exercise(
         id = "u93_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

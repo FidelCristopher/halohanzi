@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u258_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个环保包装的设计创意真巧妙",
+        targetPinyin = "Zhège huánbǎo bāozhuāng de shèjì chuàngyì zhēn qiǎomiào",
+        targetTranslation = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas.",
+        dialogueSpeakerText = "今年有两百多家企业来到上海参展",
+        dialogueSpeakerPinyin = "Jīnnián yǒu liǎngbǎi duōjiā qǐyè láidào Shànghǎi cānzhǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("包装:bāozhuāng", "巧妙:qiǎomiào", "真:zhēn", "设计:shèjì", "创意:chuàngyì", "这个:Zhège", "环保:huánbǎo", "的:de"),
+        correctAnswer = "这个,环保,包装,的,设计,创意,真,巧妙",
+        audioToSpeak = "这个环保包装的设计创意真巧妙。"
+    ),
+    Exercise(
+        id = "u258_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年有两百多家企业来到上海参展",
+        targetPinyin = "Jīnnián yǒu liǎngbǎi duōjiā qǐyè láidào Shànghǎi cānzhǎn",
+        targetTranslation = "Tahun ini lebih dari dua ratus perusahaan datang ikut pameran di Shanghai.",
+        dialogueSpeakerText = "这个环保包装的设计创意真巧妙",
+        dialogueSpeakerPinyin = "Zhège huánbǎo bāozhuāng de shèjì chuàngyì zhēn qiǎomiào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("企业:qǐyè", "参展:cānzhǎn", "来到:láidào", "上海:Shànghǎi", "两百:liǎngbǎi", "多家:duōjiā", "有:yǒu", "今年:Jīnnián"),
+        correctAnswer = "今年,有,两百,多家,企业,来到,上海,参展",
+        audioToSpeak = "今年有两百多家企业来到上海参展。"
+    ),
+    Exercise(
+        id = "u258_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个环保包装的设计创意真巧妙",
+        targetPinyin = "Zhège huánbǎo bāozhuāng de shèjì chuàngyì zhēn qiǎomiào",
+        targetTranslation = "Ide kreatif desain kemasan ramah lingkungan ini sungguh cerdas.",
+        sentenceWithBlank = "____ 环保 包装 的 设计 创意 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "巧妙:qiǎomiào", "包装:bāozhuāng", "真:zhēn"),
+        correctAnswer = "这个,巧妙",
+        audioToSpeak = "这个环保包装的设计创意真巧妙。"
+    ),
+    Exercise(
+        id = "u258_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年有两百多家企业来到上海参展",
+        targetPinyin = "Jīnnián yǒu liǎngbǎi duōjiā qǐyè láidào Shànghǎi cānzhǎn",
+        targetTranslation = "Tahun ini lebih dari dua ratus perusahaan datang ikut pameran di Shanghai.",
+        sentenceWithBlank = "____ 有 两百 多家 企业 来到 上海 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "参展:cānzhǎn", "企业:qǐyè", "来到:láidào"),
+        correctAnswer = "今年,参展",
+        audioToSpeak = "今年有两百多家企业来到上海参展。"
+    ),
+    Exercise(
         id = "u258_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

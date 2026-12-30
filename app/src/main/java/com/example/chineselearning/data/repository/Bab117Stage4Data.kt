@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u117_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "衣服都在柜子里。",
+        targetPinyin = "Yīfu dōu zài guìzi lǐ.",
+        targetTranslation = "Baju semuanya ada di dalam lemari.",
+        dialogueSpeakerText = "手机在我的口袋里。",
+        dialogueSpeakerPinyin = "Shǒujī zài wǒde kǒudai lǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都:dōu", "里。:lǐ.", "衣服:Yīfu", "柜子:guìzi", "在:zài"),
+        correctAnswer = "衣服,都,在,柜子,里。",
+        audioToSpeak = "衣服都在柜子里。"
+    ),
+    Exercise(
+        id = "u117_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机在我的口袋里。",
+        targetPinyin = "Shǒujī zài wǒde kǒudai lǐ.",
+        targetTranslation = "Ponsel ada di dalam saku saya.",
+        dialogueSpeakerText = "衣服都在柜子里。",
+        dialogueSpeakerPinyin = "Yīfu dōu zài guìzi lǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里。:lǐ.", "在:zài", "口袋:kǒudai", "我的:wǒde", "手机:Shǒujī"),
+        correctAnswer = "手机,在,我的,口袋,里。",
+        audioToSpeak = "手机在我的口袋里。"
+    ),
+    Exercise(
+        id = "u117_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "衣服都在柜子里。",
+        targetPinyin = "Yīfu dōu zài guìzi lǐ.",
+        targetTranslation = "Baju semuanya ada di dalam lemari.",
+        sentenceWithBlank = "____ 都 在 柜子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("衣服:Yīfu", "里。:lǐ.", "都:dōu", "柜子:guìzi"),
+        correctAnswer = "衣服,里。",
+        audioToSpeak = "衣服都在柜子里。"
+    ),
+    Exercise(
+        id = "u117_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机在我的口袋里。",
+        targetPinyin = "Shǒujī zài wǒde kǒudai lǐ.",
+        targetTranslation = "Ponsel ada di dalam saku saya.",
+        sentenceWithBlank = "____ 在 我的 口袋 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "里。:lǐ.", "在:zài", "口袋:kǒudai"),
+        correctAnswer = "手机,里。",
+        audioToSpeak = "手机在我的口袋里。"
+    ),
+    Exercise(
         id = "u117_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

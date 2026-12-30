@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u39_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们住在海边宾馆",
+        targetPinyin = "Wǒmen zhù zài hǎibiān bīnguǎn",
+        targetTranslation = "Kami menginap di hotel tepi pantai.",
+        dialogueSpeakerText = "出国别忘带护照",
+        dialogueSpeakerPinyin = "Chūguó bié wàng dài hùzhào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("宾馆:bīnguǎn", "我们:Wǒmen", "住:zhù", "海边:hǎibiān", "在:zài"),
+        correctAnswer = "我们,住,在,海边,宾馆",
+        audioToSpeak = "我们住在海边宾馆。"
+    ),
+    Exercise(
+        id = "u39_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出国别忘带护照",
+        targetPinyin = "Chūguó bié wàng dài hùzhào",
+        targetTranslation = "Ke luar negeri jangan lupa bawa paspor.",
+        dialogueSpeakerText = "我们住在海边宾馆",
+        dialogueSpeakerPinyin = "Wǒmen zhù zài hǎibiān bīnguǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("出国:Chūguó", "忘:wàng", "带:dài", "护照:hùzhào", "别:bié"),
+        correctAnswer = "出国,别,忘,带,护照",
+        audioToSpeak = "出国别忘带护照。"
+    ),
+    Exercise(
+        id = "u39_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们住在海边宾馆",
+        targetPinyin = "Wǒmen zhù zài hǎibiān bīnguǎn",
+        targetTranslation = "Kami menginap di hotel tepi pantai.",
+        sentenceWithBlank = "____ 住 在 海边 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "宾馆:bīnguǎn", "住:zhù", "海边:hǎibiān"),
+        correctAnswer = "我们,宾馆",
+        audioToSpeak = "我们住在海边宾馆。"
+    ),
+    Exercise(
+        id = "u39_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出国别忘带护照",
+        targetPinyin = "Chūguó bié wàng dài hùzhào",
+        targetTranslation = "Ke luar negeri jangan lupa bawa paspor.",
+        sentenceWithBlank = "____ 别 忘 带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出国:Chūguó", "护照:hùzhào", "忘:wàng", "带:dài"),
+        correctAnswer = "出国,护照",
+        audioToSpeak = "出国别忘带护照。"
+    ),
+    Exercise(
         id = "u39_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

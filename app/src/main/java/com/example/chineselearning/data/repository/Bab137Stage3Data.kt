@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u137_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气升温了。",
+        targetPinyin = "Jīntiān tiānqì shēngwēn le.",
+        targetTranslation = "Cuaca hari ini menghangat.",
+        dialogueSpeakerText = "我喜欢吃雪糕。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan chī xuěgāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("天气:tiānqì", "今天:Jīntiān", "了。:le.", "升温:shēngwēn"),
+        correctAnswer = "今天,天气,升温,了。",
+        audioToSpeak = "今天天气升温了。"
+    ),
+    Exercise(
+        id = "u137_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢吃雪糕。",
+        targetPinyin = "Wǒ xǐhuan chī xuěgāo.",
+        targetTranslation = "Saya suka makan es krim.",
+        dialogueSpeakerText = "今天天气升温了。",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì shēngwēn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "吃:chī", "喜欢:xǐhuan", "雪糕。:xuěgāo."),
+        correctAnswer = "我,喜欢,吃,雪糕。",
+        audioToSpeak = "我喜欢吃雪糕。"
+    ),
+    Exercise(
+        id = "u137_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气升温了。",
+        targetPinyin = "Jīntiān tiānqì shēngwēn le.",
+        targetTranslation = "Cuaca hari ini menghangat.",
+        sentenceWithBlank = "____ 天气 升温 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了。:le.", "天气:tiānqì", "升温:shēngwēn"),
+        correctAnswer = "今天,了。",
+        audioToSpeak = "今天天气升温了。"
+    ),
+    Exercise(
+        id = "u137_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢吃雪糕。",
+        targetPinyin = "Wǒ xǐhuan chī xuěgāo.",
+        targetTranslation = "Saya suka makan es krim.",
+        sentenceWithBlank = "____ 喜欢 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "雪糕。:xuěgāo.", "吃:chī", "喜欢:xǐhuan"),
+        correctAnswer = "我,雪糕。",
+        audioToSpeak = "我喜欢吃雪糕。"
+    ),
+    Exercise(
         id = "u137_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

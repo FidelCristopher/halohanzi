@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u166_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里建了学校。",
+        targetPinyin = "Zhèlǐ jiàn le xuéxiào.",
+        targetTranslation = "Di sini telah dibangun sekolah.",
+        dialogueSpeakerText = "他们建立了公司。",
+        dialogueSpeakerPinyin = "Tāmen jiànlì le gōngsī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "学校。:xuéxiào.", "建:jiàn", "这里:Zhèlǐ"),
+        correctAnswer = "这里,建,了,学校。",
+        audioToSpeak = "这里建了学校。"
+    ),
+    Exercise(
+        id = "u166_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们建立了公司。",
+        targetPinyin = "Tāmen jiànlì le gōngsī.",
+        targetTranslation = "Mereka telah mendirikan perusahaan.",
+        dialogueSpeakerText = "这里建了学校。",
+        dialogueSpeakerPinyin = "Zhèlǐ jiàn le xuéxiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "建立:jiànlì", "他们:Tāmen", "公司。:gōngsī."),
+        correctAnswer = "他们,建立,了,公司。",
+        audioToSpeak = "他们建立了公司。"
+    ),
+    Exercise(
+        id = "u166_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里建了学校。",
+        targetPinyin = "Zhèlǐ jiàn le xuéxiào.",
+        targetTranslation = "Di sini telah dibangun sekolah.",
+        sentenceWithBlank = "____ 建 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "学校。:xuéxiào.", "了:le", "建:jiàn"),
+        correctAnswer = "这里,学校。",
+        audioToSpeak = "这里建了学校。"
+    ),
+    Exercise(
+        id = "u166_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们建立了公司。",
+        targetPinyin = "Tāmen jiànlì le gōngsī.",
+        targetTranslation = "Mereka telah mendirikan perusahaan.",
+        sentenceWithBlank = "____ 建立 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "公司。:gōngsī.", "了:le", "建立:jiànlì"),
+        correctAnswer = "他们,公司。",
+        audioToSpeak = "他们建立了公司。"
+    ),
+    Exercise(
         id = "u166_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

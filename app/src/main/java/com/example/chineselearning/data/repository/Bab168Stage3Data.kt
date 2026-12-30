@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u168_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这非常公平。",
+        targetPinyin = "Zhè fēicháng gōngpíng.",
+        targetTranslation = "Ini sangat adil.",
+        dialogueSpeakerText = "每个人都有权利。",
+        dialogueSpeakerPinyin = "Měigèrén dōu yǒu quánlì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公平。:gōngpíng.", "非常:fēicháng", "这:Zhè"),
+        correctAnswer = "这,非常,公平。",
+        audioToSpeak = "这非常公平。"
+    ),
+    Exercise(
+        id = "u168_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个人都有权利。",
+        targetPinyin = "Měigèrén dōu yǒu quánlì.",
+        targetTranslation = "Setiap orang memiliki hak.",
+        dialogueSpeakerText = "这非常公平。",
+        dialogueSpeakerPinyin = "Zhè fēicháng gōngpíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("每个人:Měigèrén", "都:dōu", "权利。:quánlì.", "有:yǒu"),
+        correctAnswer = "每个人,都,有,权利。",
+        audioToSpeak = "每个人都有权利。"
+    ),
+    Exercise(
+        id = "u168_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这非常公平。",
+        targetPinyin = "Zhè fēicháng gōngpíng.",
+        targetTranslation = "Ini sangat adil.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "公平。:gōngpíng.", "非常:fēicháng", "每个人:Měigèrén"),
+        correctAnswer = "这,公平。",
+        audioToSpeak = "这非常公平。"
+    ),
+    Exercise(
+        id = "u168_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个人都有权利。",
+        targetPinyin = "Měigèrén dōu yǒu quánlì.",
+        targetTranslation = "Setiap orang memiliki hak.",
+        sentenceWithBlank = "____ 都 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个人:Měigèrén", "权利。:quánlì.", "都:dōu", "有:yǒu"),
+        correctAnswer = "每个人,权利。",
+        audioToSpeak = "每个人都有权利。"
+    ),
+    Exercise(
         id = "u168_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

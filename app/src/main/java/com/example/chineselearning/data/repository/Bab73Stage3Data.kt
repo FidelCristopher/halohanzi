@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u73_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "酒店提供免费早餐。",
+        targetPinyin = "Jiǔdiàn tígōng miǎnfèi zǎocān.",
+        targetTranslation = "Hotel menyediakan sarapan gratis.",
+        dialogueSpeakerText = "这里的菜很多样。",
+        dialogueSpeakerPinyin = "Zhèlǐ de cài hěn duōyàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("免费:miǎnfèi", "酒店:Jiǔdiàn", "早餐。:zǎocān.", "提供:tígōng"),
+        correctAnswer = "酒店,提供,免费,早餐。",
+        audioToSpeak = "酒店提供免费早餐。"
+    ),
+    Exercise(
+        id = "u73_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的菜很多样。",
+        targetPinyin = "Zhèlǐ de cài hěn duōyàng.",
+        targetTranslation = "Makanan di sini sangat beragam.",
+        dialogueSpeakerText = "酒店提供免费早餐。",
+        dialogueSpeakerPinyin = "Jiǔdiàn tígōng miǎnfèi zǎocān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "很:hěn", "菜:cài", "多样。:duōyàng.", "这里:Zhèlǐ"),
+        correctAnswer = "这里,的,菜,很,多样。",
+        audioToSpeak = "这里的菜很多样。"
+    ),
+    Exercise(
+        id = "u73_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "酒店提供免费早餐。",
+        targetPinyin = "Jiǔdiàn tígōng miǎnfèi zǎocān.",
+        targetTranslation = "Hotel menyediakan sarapan gratis.",
+        sentenceWithBlank = "____ 提供 免费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("酒店:Jiǔdiàn", "早餐。:zǎocān.", "免费:miǎnfèi", "提供:tígōng"),
+        correctAnswer = "酒店,早餐。",
+        audioToSpeak = "酒店提供免费早餐。"
+    ),
+    Exercise(
+        id = "u73_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的菜很多样。",
+        targetPinyin = "Zhèlǐ de cài hěn duōyàng.",
+        targetTranslation = "Makanan di sini sangat beragam.",
+        sentenceWithBlank = "____ 的 菜 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "多样。:duōyàng.", "的:de", "很:hěn"),
+        correctAnswer = "这里,多样。",
+        audioToSpeak = "这里的菜很多样。"
+    ),
+    Exercise(
         id = "u73_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

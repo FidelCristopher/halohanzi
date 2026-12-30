@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u105_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你不必这么客气。",
+        targetPinyin = "Nǐ búbì zhème kèqi.",
+        targetTranslation = "Kamu tidak perlu sesungkan ini.",
+        dialogueSpeakerText = "我不得不先走了。",
+        dialogueSpeakerPinyin = "Wǒ bùdébù xiān zǒu le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("客气。:kèqi.", "这么:zhème", "你:Nǐ", "不必:búbì"),
+        correctAnswer = "你,不必,这么,客气。",
+        audioToSpeak = "你不必这么客气。"
+    ),
+    Exercise(
+        id = "u105_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我不得不先走了。",
+        targetPinyin = "Wǒ bùdébù xiān zǒu le.",
+        targetTranslation = "Aku terpaksa harus pergi duluan.",
+        dialogueSpeakerText = "你不必这么客气。",
+        dialogueSpeakerPinyin = "Nǐ búbì zhème kèqi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走:zǒu", "不得不:bùdébù", "先:xiān", "我:Wǒ", "了。:le."),
+        correctAnswer = "我,不得不,先,走,了。",
+        audioToSpeak = "我不得不先走了。"
+    ),
+    Exercise(
+        id = "u105_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你不必这么客气。",
+        targetPinyin = "Nǐ búbì zhème kèqi.",
+        targetTranslation = "Kamu tidak perlu sesungkan ini.",
+        sentenceWithBlank = "____ 不必 这么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "客气。:kèqi.", "这么:zhème", "不必:búbì"),
+        correctAnswer = "你,客气。",
+        audioToSpeak = "你不必这么客气。"
+    ),
+    Exercise(
+        id = "u105_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我不得不先走了。",
+        targetPinyin = "Wǒ bùdébù xiān zǒu le.",
+        targetTranslation = "Aku terpaksa harus pergi duluan.",
+        sentenceWithBlank = "____ 不得不 先 走 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "走:zǒu", "不得不:bùdébù"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我不得不先走了。"
+    ),
+    Exercise(
         id = "u105_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

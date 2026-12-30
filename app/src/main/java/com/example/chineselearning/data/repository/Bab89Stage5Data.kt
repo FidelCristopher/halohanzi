@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab89Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u89_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把桌子擦干净。",
+        targetPinyin = "Qǐng bǎ zhuōzi cā gānjìng.",
+        targetTranslation = "Tolong lap mejanya sampai bersih.",
+        dialogueSpeakerText = "别乱扔垃圾。",
+        dialogueSpeakerPinyin = "Bié luàn rēng lājī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("干净。:gānjìng.", "桌子:zhuōzi", "擦:cā", "请:Qǐng", "把:bǎ"),
+        correctAnswer = "请,把,桌子,擦,干净。",
+        audioToSpeak = "请把桌子擦干净。"
+    ),
+    Exercise(
+        id = "u89_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别乱扔垃圾。",
+        targetPinyin = "Bié luàn rēng lājī.",
+        targetTranslation = "Jangan buang sampah sembarangan.",
+        dialogueSpeakerText = "请把桌子擦干净。",
+        dialogueSpeakerPinyin = "Qǐng bǎ zhuōzi cā gānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("扔:rēng", "乱:luàn", "别:Bié", "垃圾。:lājī."),
+        correctAnswer = "别,乱,扔,垃圾。",
+        audioToSpeak = "别乱扔垃圾。"
+    ),
+    Exercise(
+        id = "u89_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把桌子擦干净。",
+        targetPinyin = "Qǐng bǎ zhuōzi cā gānjìng.",
+        targetTranslation = "Tolong lap mejanya sampai bersih.",
+        sentenceWithBlank = "____ 把 桌子 擦 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "干净。:gānjìng.", "桌子:zhuōzi", "擦:cā"),
+        correctAnswer = "请,干净。",
+        audioToSpeak = "请把桌子擦干净。"
+    ),
+    Exercise(
+        id = "u89_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别乱扔垃圾。",
+        targetPinyin = "Bié luàn rēng lājī.",
+        targetTranslation = "Jangan buang sampah sembarangan.",
+        sentenceWithBlank = "____ 乱 扔 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "垃圾。:lājī.", "扔:rēng", "乱:luàn"),
+        correctAnswer = "别,垃圾。",
+        audioToSpeak = "别乱扔垃圾。"
+    ),
+    Exercise(
         id = "u89_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u38_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐高铁既快又稳",
+        targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
+        targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
+        dialogueSpeakerText = "我每天骑自行车上班",
+        dialogueSpeakerPinyin = "Wǒ měitiān qí zìxíngchē shàngbān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("既快:jìkuài", "稳:wěn", "高铁:gāotiě", "坐:Zuò", "又:yòu"),
+        correctAnswer = "坐,高铁,既快,又,稳",
+        audioToSpeak = "坐高铁既快又稳。"
+    ),
+    Exercise(
+        id = "u38_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天骑自行车上班",
+        targetPinyin = "Wǒ měitiān qí zìxíngchē shàngbān",
+        targetTranslation = "Saya setiap hari naik sepeda ke kantor.",
+        dialogueSpeakerText = "坐高铁既快又稳",
+        dialogueSpeakerPinyin = "Zuò gāotiě jìkuài yòu wěn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("每天:měitiān", "自行车:zìxíngchē", "骑:qí", "我:Wǒ", "上班:shàngbān"),
+        correctAnswer = "我,每天,骑,自行车,上班",
+        audioToSpeak = "我每天骑自行车上班。"
+    ),
+    Exercise(
+        id = "u38_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐高铁既快又稳",
+        targetPinyin = "Zuò gāotiě jìkuài yòu wěn",
+        targetTranslation = "Naik kereta cepat selain cepat juga stabil.",
+        sentenceWithBlank = "____ 高铁 既快 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐:Zuò", "稳:wěn", "既快:jìkuài", "高铁:gāotiě"),
+        correctAnswer = "坐,稳",
+        audioToSpeak = "坐高铁既快又稳。"
+    ),
+    Exercise(
+        id = "u38_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天骑自行车上班",
+        targetPinyin = "Wǒ měitiān qí zìxíngchē shàngbān",
+        targetTranslation = "Saya setiap hari naik sepeda ke kantor.",
+        sentenceWithBlank = "____ 每天 骑 自行车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上班:shàngbān", "每天:měitiān", "自行车:zìxíngchē"),
+        correctAnswer = "我,上班",
+        audioToSpeak = "我每天骑自行车上班。"
+    ),
+    Exercise(
         id = "u38_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

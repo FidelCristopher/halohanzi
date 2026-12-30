@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u194_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥退伍前是一名优秀军人",
+        targetPinyin = "Gēge tuìwǔ qián shì yì míng yōuxiù jūnrén",
+        targetTranslation = "Kakak sebelum pensiun adalah seorang prajurit unggul.",
+        dialogueSpeakerText = "地铁站里专门铺设了盲人通道",
+        dialogueSpeakerPinyin = "Dìtiězhàn lǐ zhuānmén pūshè le mángrén tōngdào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前:qián", "退伍:tuìwǔ", "名:míng", "是:shì", "优秀:yōuxiù", "一:yì", "哥哥:Gēge", "军人:jūnrén"),
+        correctAnswer = "哥哥,退伍,前,是,一,名,优秀,军人",
+        audioToSpeak = "哥哥退伍前是一名优秀军人"
+    ),
+    Exercise(
+        id = "u194_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地铁站里专门铺设了盲人通道",
+        targetPinyin = "Dìtiězhàn lǐ zhuānmén pūshè le mángrén tōngdào",
+        targetTranslation = "Di stasiun MRT khusus dipasang jalur tunanetra.",
+        dialogueSpeakerText = "哥哥退伍前是一名优秀军人",
+        dialogueSpeakerPinyin = "Gēge tuìwǔ qián shì yì míng yōuxiù jūnrén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("专门:zhuānmén", "盲人:mángrén", "了:le", "里:lǐ", "地铁站:Dìtiězhàn", "铺设:pūshè", "通道:tōngdào"),
+        correctAnswer = "地铁站,里,专门,铺设,了,盲人,通道",
+        audioToSpeak = "地铁站里专门铺设了盲人通道"
+    ),
+    Exercise(
+        id = "u194_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥退伍前是一名优秀军人",
+        targetPinyin = "Gēge tuìwǔ qián shì yì míng yōuxiù jūnrén",
+        targetTranslation = "Kakak sebelum pensiun adalah seorang prajurit unggul.",
+        sentenceWithBlank = "____ 退伍 前 是 一 名 优秀 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "军人:jūnrén", "前:qián", "退伍:tuìwǔ"),
+        correctAnswer = "哥哥,军人",
+        audioToSpeak = "哥哥退伍前是一名优秀军人"
+    ),
+    Exercise(
+        id = "u194_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地铁站里专门铺设了盲人通道",
+        targetPinyin = "Dìtiězhàn lǐ zhuānmén pūshè le mángrén tōngdào",
+        targetTranslation = "Di stasiun MRT khusus dipasang jalur tunanetra.",
+        sentenceWithBlank = "____ 里 专门 铺设 了 盲人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地铁站:Dìtiězhàn", "通道:tōngdào", "专门:zhuānmén", "盲人:mángrén"),
+        correctAnswer = "地铁站,通道",
+        audioToSpeak = "地铁站里专门铺设了盲人通道"
+    ),
+    Exercise(
         id = "u194_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u262_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山间小溪的泉水非常清能看见小鱼",
+        targetPinyin = "Shānjiān xiǎoxī de quánshuǐ fēicháng qīngnéng kànjiàn xiǎoyú",
+        targetTranslation = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat.",
+        dialogueSpeakerText = "这部新相机拍出来的照片非常清晰",
+        dialogueSpeakerPinyin = "Zhèbù xīn xiàngjī pāi chūláide zhàopiàn fēicháng qīngxī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "清能:qīngnéng", "的:de", "泉水:quánshuǐ", "看见:kànjiàn", "小溪:xiǎoxī", "山间:Shānjiān", "小鱼:xiǎoyú"),
+        correctAnswer = "山间,小溪,的,泉水,非常,清能,看见,小鱼",
+        audioToSpeak = "山间小溪的泉水非常清能看见小鱼。"
+    ),
+    Exercise(
+        id = "u262_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部新相机拍出来的照片非常清晰",
+        targetPinyin = "Zhèbù xīn xiàngjī pāi chūláide zhàopiàn fēicháng qīngxī",
+        targetTranslation = "Foto yang diambil kamera baru ini sangat jelas dan tajam.",
+        dialogueSpeakerText = "山间小溪的泉水非常清能看见小鱼",
+        dialogueSpeakerPinyin = "Shānjiān xiǎoxī de quánshuǐ fēicháng qīngnéng kànjiàn xiǎoyú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "清晰:qīngxī", "相机:xiàngjī", "照片:zhàopiàn", "新:xīn", "出来的:chūláide", "这部:Zhèbù", "拍:pāi"),
+        correctAnswer = "这部,新,相机,拍,出来的,照片,非常,清晰",
+        audioToSpeak = "这部新相机拍出来的照片非常清晰。"
+    ),
+    Exercise(
+        id = "u262_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山间小溪的泉水非常清能看见小鱼",
+        targetPinyin = "Shānjiān xiǎoxī de quánshuǐ fēicháng qīngnéng kànjiàn xiǎoyú",
+        targetTranslation = "Air mata air sungai gunung sangat jernih sampai ikan kecil terlihat.",
+        sentenceWithBlank = "____ 小溪 的 泉水 非常 清能 看见 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山间:Shānjiān", "小鱼:xiǎoyú", "非常:fēicháng", "清能:qīngnéng"),
+        correctAnswer = "山间,小鱼",
+        audioToSpeak = "山间小溪的泉水非常清能看见小鱼。"
+    ),
+    Exercise(
+        id = "u262_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部新相机拍出来的照片非常清晰",
+        targetPinyin = "Zhèbù xīn xiàngjī pāi chūláide zhàopiàn fēicháng qīngxī",
+        targetTranslation = "Foto yang diambil kamera baru ini sangat jelas dan tajam.",
+        sentenceWithBlank = "____ 新 相机 拍 出来的 照片 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "清晰:qīngxī", "非常:fēicháng", "相机:xiàngjī"),
+        correctAnswer = "这部,清晰",
+        audioToSpeak = "这部新相机拍出来的照片非常清晰。"
+    ),
+    Exercise(
         id = "u262_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

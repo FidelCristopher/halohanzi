@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab2Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u2_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们邻居很热情",
+        targetPinyin = "Wǒmen línjū hěn rèqíng",
+        targetTranslation = "Tetangga kami sangat ramah.",
+        dialogueSpeakerText = "我室友是中国人",
+        dialogueSpeakerPinyin = "Wǒ shìyǒu shì Zhōngguórén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("邻居:línjū", "很:hěn", "热情:rèqíng", "我们:Wǒmen"),
+        correctAnswer = "我们,邻居,很,热情",
+        audioToSpeak = "我们邻居很热情。"
+    ),
+    Exercise(
+        id = "u2_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我室友是中国人",
+        targetPinyin = "Wǒ shìyǒu shì Zhōngguórén",
+        targetTranslation = "Teman sekamar saya orang Tiongkok.",
+        dialogueSpeakerText = "我们邻居很热情",
+        dialogueSpeakerPinyin = "Wǒmen línjū hěn rèqíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "室友:shìyǒu", "中国人:Zhōngguórén", "我:Wǒ"),
+        correctAnswer = "我,室友,是,中国人",
+        audioToSpeak = "我室友是中国人。"
+    ),
+    Exercise(
+        id = "u2_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们邻居很热情",
+        targetPinyin = "Wǒmen línjū hěn rèqíng",
+        targetTranslation = "Tetangga kami sangat ramah.",
+        sentenceWithBlank = "____ 邻居 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "热情:rèqíng", "邻居:línjū", "很:hěn"),
+        correctAnswer = "我们,热情",
+        audioToSpeak = "我们邻居很热情。"
+    ),
+    Exercise(
+        id = "u2_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我室友是中国人",
+        targetPinyin = "Wǒ shìyǒu shì Zhōngguórén",
+        targetTranslation = "Teman sekamar saya orang Tiongkok.",
+        sentenceWithBlank = "____ 室友 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "中国人:Zhōngguórén", "是:shì", "室友:shìyǒu"),
+        correctAnswer = "我,中国人",
+        audioToSpeak = "我室友是中国人。"
+    ),
+    Exercise(
         id = "u2_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

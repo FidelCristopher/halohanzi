@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u29_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个词是什么意思",
+        targetPinyin = "Zhège cí shì shénme yìsi",
+        targetTranslation = "Kata ini artinya apa?",
+        dialogueSpeakerText = "不好意思让您久等了",
+        dialogueSpeakerPinyin = "Bùhǎoyìsi ràng nín jiǔděng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "什么:shénme", "是:shì", "意思:yìsi", "词:cí"),
+        correctAnswer = "这个,词,是,什么,意思",
+        audioToSpeak = "这个词是什么意思。"
+    ),
+    Exercise(
+        id = "u29_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不好意思让您久等了",
+        targetPinyin = "Bùhǎoyìsi ràng nín jiǔděng le",
+        targetTranslation = "Maaf membuat Anda menunggu lama.",
+        dialogueSpeakerText = "这个词是什么意思",
+        dialogueSpeakerPinyin = "Zhège cí shì shénme yìsi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("久等:jiǔděng", "了:le", "让:ràng", "不好意思:Bùhǎoyìsi", "您:nín"),
+        correctAnswer = "不好意思,让,您,久等,了",
+        audioToSpeak = "不好意思让您久等了。"
+    ),
+    Exercise(
+        id = "u29_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个词是什么意思",
+        targetPinyin = "Zhège cí shì shénme yìsi",
+        targetTranslation = "Kata ini artinya apa?",
+        sentenceWithBlank = "____ 词 是 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "意思:yìsi", "什么:shénme", "是:shì"),
+        correctAnswer = "这个,意思",
+        audioToSpeak = "这个词是什么意思。"
+    ),
+    Exercise(
+        id = "u29_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不好意思让您久等了",
+        targetPinyin = "Bùhǎoyìsi ràng nín jiǔděng le",
+        targetTranslation = "Maaf membuat Anda menunggu lama.",
+        sentenceWithBlank = "____ 让 您 久等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不好意思:Bùhǎoyìsi", "了:le", "久等:jiǔděng", "让:ràng"),
+        correctAnswer = "不好意思,了",
+        audioToSpeak = "不好意思让您久等了。"
+    ),
+    Exercise(
         id = "u29_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

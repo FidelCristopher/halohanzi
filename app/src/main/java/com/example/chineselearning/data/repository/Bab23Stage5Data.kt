@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u23_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家酒店很干净",
+        targetPinyin = "Zhè jiā jiǔdiàn hěn gānjìng",
+        targetTranslation = "Hotel ini sangat bersih.",
+        dialogueSpeakerText = "你去过中国吗",
+        dialogueSpeakerPinyin = "Nǐ qù guò Zhōngguó ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "酒店:jiǔdiàn", "家:jiā", "干净:gānjìng", "这:Zhè"),
+        correctAnswer = "这,家,酒店,很,干净",
+        audioToSpeak = "这家酒店很干净。"
+    ),
+    Exercise(
+        id = "u23_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你去过中国吗",
+        targetPinyin = "Nǐ qù guò Zhōngguó ma",
+        targetTranslation = "Apakah kamu pernah pergi ke Tiongkok?",
+        dialogueSpeakerText = "这家酒店很干净",
+        dialogueSpeakerPinyin = "Zhè jiā jiǔdiàn hěn gānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中国:Zhōngguó", "你:Nǐ", "过:guò", "吗:ma", "去:qù"),
+        correctAnswer = "你,去,过,中国,吗",
+        audioToSpeak = "你去过中国吗。"
+    ),
+    Exercise(
+        id = "u23_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家酒店很干净",
+        targetPinyin = "Zhè jiā jiǔdiàn hěn gānjìng",
+        targetTranslation = "Hotel ini sangat bersih.",
+        sentenceWithBlank = "____ 家 酒店 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "干净:gānjìng", "很:hěn", "酒店:jiǔdiàn"),
+        correctAnswer = "这,干净",
+        audioToSpeak = "这家酒店很干净。"
+    ),
+    Exercise(
+        id = "u23_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你去过中国吗",
+        targetPinyin = "Nǐ qù guò Zhōngguó ma",
+        targetTranslation = "Apakah kamu pernah pergi ke Tiongkok?",
+        sentenceWithBlank = "____ 去 过 中国 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗:ma", "中国:Zhōngguó", "过:guò"),
+        correctAnswer = "你,吗",
+        audioToSpeak = "你去过中国吗。"
+    ),
+    Exercise(
         id = "u23_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u187_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不用太在意别人的看法",
+        targetPinyin = "Búyòng tài zàiyì biérén de kànfǎ",
+        targetTranslation = "Tidak perlu terlalu memikirkan pandangan orang lain.",
+        dialogueSpeakerText = "困难无法阻碍我们前进",
+        dialogueSpeakerPinyin = "Kùnnan wúfǎ zǔ’ài wǒmen qiánjìn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在意:zàiyì", "看法:kànfǎ", "太:tài", "别人:biérén", "的:de", "不用:Búyòng"),
+        correctAnswer = "不用,太,在意,别人,的,看法",
+        audioToSpeak = "不用太在意别人的看法"
+    ),
+    Exercise(
+        id = "u187_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "困难无法阻碍我们前进",
+        targetPinyin = "Kùnnan wúfǎ zǔ’ài wǒmen qiánjìn",
+        targetTranslation = "Kesulitan tidak bisa menghambat kita maju.",
+        dialogueSpeakerText = "不用太在意别人的看法",
+        dialogueSpeakerPinyin = "Búyòng tài zàiyì biérén de kànfǎ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("无法:wúfǎ", "阻碍:zǔ’ài", "我们:wǒmen", "困难:Kùnnan", "前进:qiánjìn"),
+        correctAnswer = "困难,无法,阻碍,我们,前进",
+        audioToSpeak = "困难无法阻碍我们前进"
+    ),
+    Exercise(
+        id = "u187_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不用太在意别人的看法",
+        targetPinyin = "Búyòng tài zàiyì biérén de kànfǎ",
+        targetTranslation = "Tidak perlu terlalu memikirkan pandangan orang lain.",
+        sentenceWithBlank = "____ 太 在意 别人 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不用:Búyòng", "看法:kànfǎ", "在意:zàiyì", "太:tài"),
+        correctAnswer = "不用,看法",
+        audioToSpeak = "不用太在意别人的看法"
+    ),
+    Exercise(
+        id = "u187_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "困难无法阻碍我们前进",
+        targetPinyin = "Kùnnan wúfǎ zǔ’ài wǒmen qiánjìn",
+        targetTranslation = "Kesulitan tidak bisa menghambat kita maju.",
+        sentenceWithBlank = "____ 无法 阻碍 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("困难:Kùnnan", "前进:qiánjìn", "无法:wúfǎ", "阻碍:zǔ’ài"),
+        correctAnswer = "困难,前进",
+        audioToSpeak = "困难无法阻碍我们前进"
+    ),
+    Exercise(
         id = "u187_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

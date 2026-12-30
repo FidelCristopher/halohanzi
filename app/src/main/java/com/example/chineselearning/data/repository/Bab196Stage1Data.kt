@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab196Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u196_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "幸福的婚姻需要双方共同经营",
+        targetPinyin = "Xìngfú de hūnyīn xūyào shuāngfāng gòngtóng jīngyíng",
+        targetTranslation = "Pernikahan yang bahagia butuh dijalani bersama oleh kedua pihak.",
+        dialogueSpeakerText = "哥哥和女朋友打算下个月订婚",
+        dialogueSpeakerPinyin = "Gēge hé nǚpéngyou dǎsuàn xià ge yuè dìnghūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("经营:jīngyíng", "共同:gòngtóng", "双方:shuāngfāng", "婚姻:hūnyīn", "幸福:Xìngfú", "的:de", "需要:xūyào"),
+        correctAnswer = "幸福,的,婚姻,需要,双方,共同,经营",
+        audioToSpeak = "幸福的婚姻需要双方共同经营"
+    ),
+    Exercise(
+        id = "u196_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥和女朋友打算下个月订婚",
+        targetPinyin = "Gēge hé nǚpéngyou dǎsuàn xià ge yuè dìnghūn",
+        targetTranslation = "Kakak dan pacarnya berencana bertunangan bulan depan.",
+        dialogueSpeakerText = "幸福的婚姻需要双方共同经营",
+        dialogueSpeakerPinyin = "Xìngfú de hūnyīn xūyào shuāngfāng gòngtóng jīngyíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("个:ge", "女朋友:nǚpéngyou", "打算:dǎsuàn", "订婚:dìnghūn", "和:hé", "月:yuè", "下:xià", "哥哥:Gēge"),
+        correctAnswer = "哥哥,和,女朋友,打算,下,个,月,订婚",
+        audioToSpeak = "哥哥和女朋友打算下个月订婚"
+    ),
+    Exercise(
+        id = "u196_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "幸福的婚姻需要双方共同经营",
+        targetPinyin = "Xìngfú de hūnyīn xūyào shuāngfāng gòngtóng jīngyíng",
+        targetTranslation = "Pernikahan yang bahagia butuh dijalani bersama oleh kedua pihak.",
+        sentenceWithBlank = "____ 的 婚姻 需要 双方 共同 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("幸福:Xìngfú", "经营:jīngyíng", "共同:gòngtóng", "双方:shuāngfāng"),
+        correctAnswer = "幸福,经营",
+        audioToSpeak = "幸福的婚姻需要双方共同经营"
+    ),
+    Exercise(
+        id = "u196_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥和女朋友打算下个月订婚",
+        targetPinyin = "Gēge hé nǚpéngyou dǎsuàn xià ge yuè dìnghūn",
+        targetTranslation = "Kakak dan pacarnya berencana bertunangan bulan depan.",
+        sentenceWithBlank = "____ 和 女朋友 打算 下 个 月 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "订婚:dìnghūn", "个:ge", "女朋友:nǚpéngyou"),
+        correctAnswer = "哥哥,订婚",
+        audioToSpeak = "哥哥和女朋友打算下个月订婚"
+    ),
+    Exercise(
         id = "u196_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u60_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你答对了！",
+        targetPinyin = "Nǐ dá duì le!",
+        targetTranslation = "Jawabanmu benar!",
+        dialogueSpeakerText = "请快回复我。",
+        dialogueSpeakerPinyin = "Qǐng kuài huífù wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对:duì", "了！:le!", "答:dá", "你:Nǐ"),
+        correctAnswer = "你,答,对,了！",
+        audioToSpeak = "你答对了！"
+    ),
+    Exercise(
+        id = "u60_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请快回复我。",
+        targetPinyin = "Qǐng kuài huífù wǒ.",
+        targetTranslation = "Tolong segera balas saya.",
+        dialogueSpeakerText = "你答对了！",
+        dialogueSpeakerPinyin = "Nǐ dá duì le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我。:wǒ.", "快:kuài", "回复:huífù", "请:Qǐng"),
+        correctAnswer = "请,快,回复,我。",
+        audioToSpeak = "请快回复我。"
+    ),
+    Exercise(
+        id = "u60_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你答对了！",
+        targetPinyin = "Nǐ dá duì le!",
+        targetTranslation = "Jawabanmu benar!",
+        sentenceWithBlank = "____ 答 对 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了！:le!", "对:duì", "答:dá"),
+        correctAnswer = "你,了！",
+        audioToSpeak = "你答对了！"
+    ),
+    Exercise(
+        id = "u60_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请快回复我。",
+        targetPinyin = "Qǐng kuài huífù wǒ.",
+        targetTranslation = "Tolong segera balas saya.",
+        sentenceWithBlank = "____ 快 回复 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "我。:wǒ.", "快:kuài", "回复:huífù"),
+        correctAnswer = "请,我。",
+        audioToSpeak = "请快回复我。"
+    ),
+    Exercise(
         id = "u60_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

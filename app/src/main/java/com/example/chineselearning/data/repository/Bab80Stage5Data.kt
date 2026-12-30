@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u80_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "猫在桌子底下。",
+        targetPinyin = "Māo zài zhuōzi dǐxia.",
+        targetTranslation = "Kucing ada di bawah meja.",
+        dialogueSpeakerText = "朋友之间要互相帮助。",
+        dialogueSpeakerPinyin = "Péngyou zhījiān yào hùxiāng bāngzhù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("猫:Māo", "底下。:dǐxia.", "在:zài", "桌子:zhuōzi"),
+        correctAnswer = "猫,在,桌子,底下。",
+        audioToSpeak = "猫在桌子底下。"
+    ),
+    Exercise(
+        id = "u80_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "朋友之间要互相帮助。",
+        targetPinyin = "Péngyou zhījiān yào hùxiāng bāngzhù.",
+        targetTranslation = "Antara teman harus saling membantu.",
+        dialogueSpeakerText = "猫在桌子底下。",
+        dialogueSpeakerPinyin = "Māo zài zhuōzi dǐxia.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("互相:hùxiāng", "朋友:Péngyou", "要:yào", "帮助。:bāngzhù.", "之间:zhījiān"),
+        correctAnswer = "朋友,之间,要,互相,帮助。",
+        audioToSpeak = "朋友之间要互相帮助。"
+    ),
+    Exercise(
+        id = "u80_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "猫在桌子底下。",
+        targetPinyin = "Māo zài zhuōzi dǐxia.",
+        targetTranslation = "Kucing ada di bawah meja.",
+        sentenceWithBlank = "____ 在 桌子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("猫:Māo", "底下。:dǐxia.", "在:zài", "桌子:zhuōzi"),
+        correctAnswer = "猫,底下。",
+        audioToSpeak = "猫在桌子底下。"
+    ),
+    Exercise(
+        id = "u80_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "朋友之间要互相帮助。",
+        targetPinyin = "Péngyou zhījiān yào hùxiāng bāngzhù.",
+        targetTranslation = "Antara teman harus saling membantu.",
+        sentenceWithBlank = "____ 之间 要 互相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("朋友:Péngyou", "帮助。:bāngzhù.", "互相:hùxiāng", "要:yào"),
+        correctAnswer = "朋友,帮助。",
+        audioToSpeak = "朋友之间要互相帮助。"
+    ),
+    Exercise(
         id = "u80_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

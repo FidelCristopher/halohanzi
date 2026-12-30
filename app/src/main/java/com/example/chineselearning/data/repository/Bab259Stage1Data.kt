@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab259Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u259_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她在这部话剧中扮演一位善良的老师",
+        targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
+        targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+        dialogueSpeakerText = "这部新电影由两位实力派演员主演",
+        dialogueSpeakerPinyin = "Zhèbù xīn diànyǐng yóu liǎngwèi shílìpài yǎnyuán zhǔyǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中:zhōng", "她在:Tāzài", "这部:zhèbù", "老师:lǎoshī", "一位:yíwèi", "话剧:huàjù", "扮演:bànyǎn", "善良的:shànliángde"),
+        correctAnswer = "她在,这部,话剧,中,扮演,一位,善良的,老师",
+        audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部新电影由两位实力派演员主演",
+        targetPinyin = "Zhèbù xīn diànyǐng yóu liǎngwèi shílìpài yǎnyuán zhǔyǎn",
+        targetTranslation = "Film baru ini dibintangi oleh dua aktor berbakat.",
+        dialogueSpeakerText = "她在这部话剧中扮演一位善良的老师",
+        dialogueSpeakerPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这部:Zhèbù", "实力派:shílìpài", "演员:yǎnyuán", "由:yóu", "两位:liǎngwèi", "主演:zhǔyǎn", "电影:diànyǐng", "新:xīn"),
+        correctAnswer = "这部,新,电影,由,两位,实力派,演员,主演",
+        audioToSpeak = "这部新电影由两位实力派演员主演。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她在这部话剧中扮演一位善良的老师",
+        targetPinyin = "Tāzài zhèbù huàjù zhōng bànyǎn yíwèi shànliángde lǎoshī",
+        targetTranslation = "Dia memerankan seorang guru yang baik hati dalam drama ini.",
+        sentenceWithBlank = "____ 这部 话剧 中 扮演 一位 善良的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她在:Tāzài", "老师:lǎoshī", "中:zhōng", "这部:zhèbù"),
+        correctAnswer = "她在,老师",
+        audioToSpeak = "她在这部话剧中扮演一位善良的老师。"
+    ),
+    Exercise(
+        id = "u259_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部新电影由两位实力派演员主演",
+        targetPinyin = "Zhèbù xīn diànyǐng yóu liǎngwèi shílìpài yǎnyuán zhǔyǎn",
+        targetTranslation = "Film baru ini dibintangi oleh dua aktor berbakat.",
+        sentenceWithBlank = "____ 新 电影 由 两位 实力派 演员 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "主演:zhǔyǎn", "实力派:shílìpài", "演员:yǎnyuán"),
+        correctAnswer = "这部,主演",
+        audioToSpeak = "这部新电影由两位实力派演员主演。"
+    ),
+    Exercise(
         id = "u259_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

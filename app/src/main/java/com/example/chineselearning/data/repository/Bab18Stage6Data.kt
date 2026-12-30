@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab18Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u18_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座山非常高",
+        targetPinyin = "Zhè zuò shān fēicháng gāo",
+        targetTranslation = "Gunung ini sangat tinggi.",
+        dialogueSpeakerText = "姐姐的头发很长",
+        dialogueSpeakerPinyin = "Jiějie de tóufa hěn cháng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "山:shān", "这:Zhè", "座:zuò", "高:gāo"),
+        correctAnswer = "这,座,山,非常,高",
+        audioToSpeak = "这座山非常高。"
+    ),
+    Exercise(
+        id = "u18_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐的头发很长",
+        targetPinyin = "Jiějie de tóufa hěn cháng",
+        targetTranslation = "Rambut kakak perempuan sangat panjang.",
+        dialogueSpeakerText = "这座山非常高",
+        dialogueSpeakerPinyin = "Zhè zuò shān fēicháng gāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("姐姐:Jiějie", "很:hěn", "长:cháng", "的:de", "头发:tóufa"),
+        correctAnswer = "姐姐,的,头发,很,长",
+        audioToSpeak = "姐姐的头发很长。"
+    ),
+    Exercise(
+        id = "u18_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座山非常高",
+        targetPinyin = "Zhè zuò shān fēicháng gāo",
+        targetTranslation = "Gunung ini sangat tinggi.",
+        sentenceWithBlank = "____ 座 山 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "高:gāo", "非常:fēicháng", "山:shān"),
+        correctAnswer = "这,高",
+        audioToSpeak = "这座山非常高。"
+    ),
+    Exercise(
+        id = "u18_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐的头发很长",
+        targetPinyin = "Jiějie de tóufa hěn cháng",
+        targetTranslation = "Rambut kakak perempuan sangat panjang.",
+        sentenceWithBlank = "____ 的 头发 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "长:cháng", "很:hěn", "的:de"),
+        correctAnswer = "姐姐,长",
+        audioToSpeak = "姐姐的头发很长。"
+    ),
+    Exercise(
         id = "u18_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

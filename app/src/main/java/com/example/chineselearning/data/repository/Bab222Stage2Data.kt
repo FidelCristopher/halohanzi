@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab222Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u222_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天用电高峰期要保障城市电力供应",
+        targetPinyin = "Xiàtiān yòngdiàn gāofēngqī yào bǎozhàng chéngshì diànlì gōngyìng",
+        targetTranslation = "Puncak pemakaian listrik musim panas harus jamin pasokan listrik kota.",
+        dialogueSpeakerText = "电脑死机时可以长按电源键重启",
+        dialogueSpeakerPinyin = "Diànnǎo sǐjī shí kěyǐ cháng’àn diànyuán jiàn chóngqǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("供应:gōngyìng", "用电:yòngdiàn", "高峰期:gāofēngqī", "要:yào", "夏天:Xiàtiān", "保障:bǎozhàng", "电力:diànlì", "城市:chéngshì"),
+        correctAnswer = "夏天,用电,高峰期,要,保障,城市,电力,供应",
+        audioToSpeak = "夏天用电高峰期要保障城市电力供应"
+    ),
+    Exercise(
+        id = "u222_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电脑死机时可以长按电源键重启",
+        targetPinyin = "Diànnǎo sǐjī shí kěyǐ cháng’àn diànyuán jiàn chóngqǐ",
+        targetTranslation = "Saat komputer hang bisa tekan lama tombol power untuk restart.",
+        dialogueSpeakerText = "夏天用电高峰期要保障城市电力供应",
+        dialogueSpeakerPinyin = "Xiàtiān yòngdiàn gāofēngqī yào bǎozhàng chéngshì diànlì gōngyìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("电脑:Diànnǎo", "电源:diànyuán", "长按:cháng’àn", "重启:chóngqǐ", "死机:sǐjī", "时:shí", "可以:kěyǐ", "键:jiàn"),
+        correctAnswer = "电脑,死机,时,可以,长按,电源,键,重启",
+        audioToSpeak = "电脑死机时可以长按电源键重启"
+    ),
+    Exercise(
+        id = "u222_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天用电高峰期要保障城市电力供应",
+        targetPinyin = "Xiàtiān yòngdiàn gāofēngqī yào bǎozhàng chéngshì diànlì gōngyìng",
+        targetTranslation = "Puncak pemakaian listrik musim panas harus jamin pasokan listrik kota.",
+        sentenceWithBlank = "____ 用电 高峰期 要 保障 城市 电力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "供应:gōngyìng", "用电:yòngdiàn", "高峰期:gāofēngqī"),
+        correctAnswer = "夏天,供应",
+        audioToSpeak = "夏天用电高峰期要保障城市电力供应"
+    ),
+    Exercise(
+        id = "u222_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电脑死机时可以长按电源键重启",
+        targetPinyin = "Diànnǎo sǐjī shí kěyǐ cháng’àn diànyuán jiàn chóngqǐ",
+        targetTranslation = "Saat komputer hang bisa tekan lama tombol power untuk restart.",
+        sentenceWithBlank = "____ 死机 时 可以 长按 电源 键 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电脑:Diànnǎo", "重启:chóngqǐ", "电源:diànyuán", "长按:cháng’àn"),
+        correctAnswer = "电脑,重启",
+        audioToSpeak = "电脑死机时可以长按电源键重启"
+    ),
+    Exercise(
         id = "u222_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

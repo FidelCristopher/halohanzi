@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u146_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天有讲座。",
+        targetPinyin = "Míngtiān yǒu jiǎngzuò.",
+        targetTranslation = "Besok ada kuliah umum.",
+        dialogueSpeakerText = "我在写论文。",
+        dialogueSpeakerPinyin = "Wǒ zài xiě lùnwén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "明天:Míngtiān", "讲座。:jiǎngzuò."),
+        correctAnswer = "明天,有,讲座。",
+        audioToSpeak = "明天有讲座。"
+    ),
+    Exercise(
+        id = "u146_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在写论文。",
+        targetPinyin = "Wǒ zài xiě lùnwén.",
+        targetTranslation = "Saya sedang menulis tesis.",
+        dialogueSpeakerText = "明天有讲座。",
+        dialogueSpeakerPinyin = "Míngtiān yǒu jiǎngzuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("论文。:lùnwén.", "写:xiě", "在:zài", "我:Wǒ"),
+        correctAnswer = "我,在,写,论文。",
+        audioToSpeak = "我在写论文。"
+    ),
+    Exercise(
+        id = "u146_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天有讲座。",
+        targetPinyin = "Míngtiān yǒu jiǎngzuò.",
+        targetTranslation = "Besok ada kuliah umum.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "讲座。:jiǎngzuò.", "有:yǒu", "论文。:lùnwén."),
+        correctAnswer = "明天,讲座。",
+        audioToSpeak = "明天有讲座。"
+    ),
+    Exercise(
+        id = "u146_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在写论文。",
+        targetPinyin = "Wǒ zài xiě lùnwén.",
+        targetTranslation = "Saya sedang menulis tesis.",
+        sentenceWithBlank = "____ 在 写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "论文。:lùnwén.", "写:xiě", "在:zài"),
+        correctAnswer = "我,论文。",
+        audioToSpeak = "我在写论文。"
+    ),
+    Exercise(
         id = "u146_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

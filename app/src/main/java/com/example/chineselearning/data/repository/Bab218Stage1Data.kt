@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u218_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天到了金黄色的农田一望无际",
+        targetPinyin = "Qiūtiān dàole jīnhuángsè de nóngtián yíwàngwújì",
+        targetTranslation = "Musim gugur tiba, sawah keemasan terbentang tak berujung.",
+        dialogueSpeakerText = "健康的土壤才能种出优质的庄稼",
+        dialogueSpeakerPinyin = "Jiànkāng de tǔrǎng cáinéng zhòng chū yōuzhì de zhuāngjia",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一望无际:yíwàngwújì", "到了:dàole", "金黄色:jīnhuángsè", "的:de", "秋天:Qiūtiān", "农田:nóngtián"),
+        correctAnswer = "秋天,到了,金黄色,的,农田,一望无际",
+        audioToSpeak = "秋天到了金黄色的农田一望无际"
+    ),
+    Exercise(
+        id = "u218_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "健康的土壤才能种出优质的庄稼",
+        targetPinyin = "Jiànkāng de tǔrǎng cáinéng zhòng chū yōuzhì de zhuāngjia",
+        targetTranslation = "Tanah yang sehat baru bisa menumbuhkan tanaman berkualitas.",
+        dialogueSpeakerText = "秋天到了金黄色的农田一望无际",
+        dialogueSpeakerPinyin = "Qiūtiān dàole jīnhuángsè de nóngtián yíwàngwújì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("庄稼:zhuāngjia", "土壤:tǔrǎng", "出:chū", "的:de", "种:zhòng", "才能:cáinéng", "优质:yōuzhì", "健康:Jiànkāng", "的:de"),
+        correctAnswer = "健康,的,土壤,才能,种,出,优质,的,庄稼",
+        audioToSpeak = "健康的土壤才能种出优质的庄稼"
+    ),
+    Exercise(
+        id = "u218_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天到了金黄色的农田一望无际",
+        targetPinyin = "Qiūtiān dàole jīnhuángsè de nóngtián yíwàngwújì",
+        targetTranslation = "Musim gugur tiba, sawah keemasan terbentang tak berujung.",
+        sentenceWithBlank = "____ 到了 金黄色 的 农田 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "一望无际:yíwàngwújì", "到了:dàole", "金黄色:jīnhuángsè"),
+        correctAnswer = "秋天,一望无际",
+        audioToSpeak = "秋天到了金黄色的农田一望无际"
+    ),
+    Exercise(
+        id = "u218_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "健康的土壤才能种出优质的庄稼",
+        targetPinyin = "Jiànkāng de tǔrǎng cáinéng zhòng chū yōuzhì de zhuāngjia",
+        targetTranslation = "Tanah yang sehat baru bisa menumbuhkan tanaman berkualitas.",
+        sentenceWithBlank = "____ 的 土壤 才能 种 出 优质 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("健康:Jiànkāng", "庄稼:zhuāngjia", "土壤:tǔrǎng", "出:chū"),
+        correctAnswer = "健康,庄稼",
+        audioToSpeak = "健康的土壤才能种出优质的庄稼"
+    ),
+    Exercise(
         id = "u218_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

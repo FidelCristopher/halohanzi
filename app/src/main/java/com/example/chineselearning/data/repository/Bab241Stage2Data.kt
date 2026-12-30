@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u241_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "团队下周去外地考察新工厂",
+        targetPinyin = "Tuánduì xiàzhōu qù wàidì kǎochá xīn gōngchǎng",
+        targetTranslation = "Tim minggu depan pergi ke luar kota meninjau pabrik baru.",
+        dialogueSpeakerText = "年底公司会对员工进行绩效考核",
+        dialogueSpeakerPinyin = "Niándǐ gōngsī huì duì yuángōng jìnxíng jìxiào kǎohé",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工厂:gōngchǎng", "团队:Tuánduì", "去:qù", "考察:kǎochá", "下周:xiàzhōu", "外地:wàidì", "新:xīn"),
+        correctAnswer = "团队,下周,去,外地,考察,新,工厂",
+        audioToSpeak = "团队下周去外地考察新工厂。"
+    ),
+    Exercise(
+        id = "u241_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年底公司会对员工进行绩效考核",
+        targetPinyin = "Niándǐ gōngsī huì duì yuángōng jìnxíng jìxiào kǎohé",
+        targetTranslation = "Akhir tahun perusahaan akan melakukan penilaian kinerja karyawan.",
+        dialogueSpeakerText = "团队下周去外地考察新工厂",
+        dialogueSpeakerPinyin = "Tuánduì xiàzhōu qù wàidì kǎochá xīn gōngchǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "考核:kǎohé", "公司:gōngsī", "对:duì", "进行:jìnxíng", "年底:Niándǐ", "绩效:jìxiào", "员工:yuángōng"),
+        correctAnswer = "年底,公司,会,对,员工,进行,绩效,考核",
+        audioToSpeak = "年底公司会对员工进行绩效考核。"
+    ),
+    Exercise(
+        id = "u241_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "团队下周去外地考察新工厂",
+        targetPinyin = "Tuánduì xiàzhōu qù wàidì kǎochá xīn gōngchǎng",
+        targetTranslation = "Tim minggu depan pergi ke luar kota meninjau pabrik baru.",
+        sentenceWithBlank = "____ 下周 去 外地 考察 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("团队:Tuánduì", "工厂:gōngchǎng", "去:qù", "考察:kǎochá"),
+        correctAnswer = "团队,工厂",
+        audioToSpeak = "团队下周去外地考察新工厂。"
+    ),
+    Exercise(
+        id = "u241_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年底公司会对员工进行绩效考核",
+        targetPinyin = "Niándǐ gōngsī huì duì yuángōng jìnxíng jìxiào kǎohé",
+        targetTranslation = "Akhir tahun perusahaan akan melakukan penilaian kinerja karyawan.",
+        sentenceWithBlank = "____ 公司 会 对 员工 进行 绩效 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年底:Niándǐ", "考核:kǎohé", "会:huì", "公司:gōngsī"),
+        correctAnswer = "年底,考核",
+        audioToSpeak = "年底公司会对员工进行绩效考核。"
+    ),
+    Exercise(
         id = "u241_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

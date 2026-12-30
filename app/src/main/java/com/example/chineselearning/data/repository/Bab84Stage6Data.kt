@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u84_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的房租不贵。",
+        targetPinyin = "Zhèlǐ de fángzū bù guì.",
+        targetTranslation = "Uang sewa rumah di sini tidak mahal.",
+        dialogueSpeakerText = "请进，随便坐！",
+        dialogueSpeakerPinyin = "Qǐng jìn, suíbiàn zuò!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不:bù", "房租:fángzū", "的:de", "这里:Zhèlǐ", "贵。:guì."),
+        correctAnswer = "这里,的,房租,不,贵。",
+        audioToSpeak = "这里的房租不贵。"
+    ),
+    Exercise(
+        id = "u84_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请进，随便坐！",
+        targetPinyin = "Qǐng jìn, suíbiàn zuò!",
+        targetTranslation = "Silakan masuk, duduklah dengan santai!",
+        dialogueSpeakerText = "这里的房租不贵。",
+        dialogueSpeakerPinyin = "Zhèlǐ de fángzū bù guì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坐！:zuò!", "随便:suíbiàn", "请:Qǐng", "进，:jìn,"),
+        correctAnswer = "请,进，,随便,坐！",
+        audioToSpeak = "请进，随便坐！"
+    ),
+    Exercise(
+        id = "u84_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的房租不贵。",
+        targetPinyin = "Zhèlǐ de fángzū bù guì.",
+        targetTranslation = "Uang sewa rumah di sini tidak mahal.",
+        sentenceWithBlank = "____ 的 房租 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "贵。:guì.", "不:bù", "房租:fángzū"),
+        correctAnswer = "这里,贵。",
+        audioToSpeak = "这里的房租不贵。"
+    ),
+    Exercise(
+        id = "u84_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请进，随便坐！",
+        targetPinyin = "Qǐng jìn, suíbiàn zuò!",
+        targetTranslation = "Silakan masuk, duduklah dengan santai!",
+        sentenceWithBlank = "____ 进， 随便 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "坐！:zuò!", "随便:suíbiàn", "进，:jìn,"),
+        correctAnswer = "请,坐！",
+        audioToSpeak = "请进，随便坐！"
+    ),
+    Exercise(
         id = "u84_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

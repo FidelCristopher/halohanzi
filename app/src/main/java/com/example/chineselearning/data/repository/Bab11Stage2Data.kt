@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u11_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹今年上中学",
+        targetPinyin = "Mèimei jīnnián shàng zhōngxué",
+        targetTranslation = "Adik perempuan tahun ini masuk SMP.",
+        dialogueSpeakerText = "我在北京上大学",
+        dialogueSpeakerPinyin = "Wǒ zài Běijīng shàng dàxué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中学:zhōngxué", "上:shàng", "今年:jīnnián", "妹妹:Mèimei"),
+        correctAnswer = "妹妹,今年,上,中学",
+        audioToSpeak = "妹妹今年上中学。"
+    ),
+    Exercise(
+        id = "u11_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在北京上大学",
+        targetPinyin = "Wǒ zài Běijīng shàng dàxué",
+        targetTranslation = "Saya kuliah di Beijing.",
+        dialogueSpeakerText = "妹妹今年上中学",
+        dialogueSpeakerPinyin = "Mèimei jīnnián shàng zhōngxué",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "大学:dàxué", "在:zài", "上:shàng", "北京:Běijīng"),
+        correctAnswer = "我,在,北京,上,大学",
+        audioToSpeak = "我在北京上大学。"
+    ),
+    Exercise(
+        id = "u11_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹今年上中学",
+        targetPinyin = "Mèimei jīnnián shàng zhōngxué",
+        targetTranslation = "Adik perempuan tahun ini masuk SMP.",
+        sentenceWithBlank = "____ 今年 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "中学:zhōngxué", "上:shàng", "今年:jīnnián"),
+        correctAnswer = "妹妹,中学",
+        audioToSpeak = "妹妹今年上中学。"
+    ),
+    Exercise(
+        id = "u11_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在北京上大学",
+        targetPinyin = "Wǒ zài Běijīng shàng dàxué",
+        targetTranslation = "Saya kuliah di Beijing.",
+        sentenceWithBlank = "____ 在 北京 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "大学:dàxué", "在:zài", "上:shàng"),
+        correctAnswer = "我,大学",
+        audioToSpeak = "我在北京上大学。"
+    ),
+    Exercise(
         id = "u11_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

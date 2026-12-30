@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u128_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道菜太淡。",
+        targetPinyin = "Zhèdào cài tài dàn.",
+        targetTranslation = "Masakan ini terlalu hambar.",
+        dialogueSpeakerText = "请适当休息一下。",
+        dialogueSpeakerPinyin = "Qǐng shìdàng xiūxi yíxià.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这道:Zhèdào", "淡。:dàn.", "菜:cài", "太:tài"),
+        correctAnswer = "这道,菜,太,淡。",
+        audioToSpeak = "这道菜太淡。"
+    ),
+    Exercise(
+        id = "u128_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请适当休息一下。",
+        targetPinyin = "Qǐng shìdàng xiūxi yíxià.",
+        targetTranslation = "Silakan istirahat secukupnya sebentar.",
+        dialogueSpeakerText = "这道菜太淡。",
+        dialogueSpeakerPinyin = "Zhèdào cài tài dàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "适当:shìdàng", "休息:xiūxi", "一下。:yíxià."),
+        correctAnswer = "请,适当,休息,一下。",
+        audioToSpeak = "请适当休息一下。"
+    ),
+    Exercise(
+        id = "u128_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道菜太淡。",
+        targetPinyin = "Zhèdào cài tài dàn.",
+        targetTranslation = "Masakan ini terlalu hambar.",
+        sentenceWithBlank = "____ 菜 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这道:Zhèdào", "淡。:dàn.", "菜:cài", "太:tài"),
+        correctAnswer = "这道,淡。",
+        audioToSpeak = "这道菜太淡。"
+    ),
+    Exercise(
+        id = "u128_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请适当休息一下。",
+        targetPinyin = "Qǐng shìdàng xiūxi yíxià.",
+        targetTranslation = "Silakan istirahat secukupnya sebentar.",
+        sentenceWithBlank = "____ 适当 休息 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下。:yíxià.", "适当:shìdàng", "休息:xiūxi"),
+        correctAnswer = "请,一下。",
+        audioToSpeak = "请适当休息一下。"
+    ),
+    Exercise(
         id = "u128_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

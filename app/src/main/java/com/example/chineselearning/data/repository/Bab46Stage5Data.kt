@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u46_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我报名参加了公益长跑",
+        targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
+        targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
+        dialogueSpeakerText = "只要坚持就一定会进步",
+        dialogueSpeakerPinyin = "Zhǐyào jiānchíjiù yídìng huì jìnbù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我报名:Wǒbàomíng", "了:le", "公益:gōngyì", "参加:cānjiā", "长跑:chángpǎo"),
+        correctAnswer = "我报名,参加,了,公益,长跑",
+        audioToSpeak = "我报名参加了公益长跑。"
+    ),
+    Exercise(
+        id = "u46_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要坚持就一定会进步",
+        targetPinyin = "Zhǐyào jiānchíjiù yídìng huì jìnbù",
+        targetTranslation = "Asalkan konsisten pasti akan mengalami kemajuan.",
+        dialogueSpeakerText = "我报名参加了公益长跑",
+        dialogueSpeakerPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "一定:yídìng", "进步:jìnbù", "坚持就:jiānchíjiù", "只要:Zhǐyào"),
+        correctAnswer = "只要,坚持就,一定,会,进步",
+        audioToSpeak = "只要坚持就一定会进步。"
+    ),
+    Exercise(
+        id = "u46_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我报名参加了公益长跑",
+        targetPinyin = "Wǒbàomíng cānjiā le gōngyì chángpǎo",
+        targetTranslation = "Saya mendaftar mengikuti lari jarak jauh amal.",
+        sentenceWithBlank = "____ 参加 了 公益 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我报名:Wǒbàomíng", "长跑:chángpǎo", "了:le", "公益:gōngyì"),
+        correctAnswer = "我报名,长跑",
+        audioToSpeak = "我报名参加了公益长跑。"
+    ),
+    Exercise(
+        id = "u46_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要坚持就一定会进步",
+        targetPinyin = "Zhǐyào jiānchíjiù yídìng huì jìnbù",
+        targetTranslation = "Asalkan konsisten pasti akan mengalami kemajuan.",
+        sentenceWithBlank = "____ 坚持就 一定 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "进步:jìnbù", "会:huì", "一定:yídìng"),
+        correctAnswer = "只要,进步",
+        audioToSpeak = "只要坚持就一定会进步。"
+    ),
+    Exercise(
         id = "u46_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

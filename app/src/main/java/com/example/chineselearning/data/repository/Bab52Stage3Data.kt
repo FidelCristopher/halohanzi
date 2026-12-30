@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u52_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在书店巧合遇见老同学",
+        targetPinyin = "Zàishūdiàn qiǎohé yùjiàn lǎo tóngxué",
+        targetTranslation = "Di toko buku kebetulan bertemu teman lama.",
+        dialogueSpeakerText = "周末你在家干什么呢",
+        dialogueSpeakerPinyin = "Zhōumò nǐzài jiāgàn shénme ne",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("遇见:yùjiàn", "同学:tóngxué", "老:lǎo", "巧合:qiǎohé", "在书店:Zàishūdiàn"),
+        correctAnswer = "在书店,巧合,遇见,老,同学",
+        audioToSpeak = "在书店巧合遇见老同学。"
+    ),
+    Exercise(
+        id = "u52_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末你在家干什么呢",
+        targetPinyin = "Zhōumò nǐzài jiāgàn shénme ne",
+        targetTranslation = "Akhir pekan kamu sedang mengerjakan apa di rumah?",
+        dialogueSpeakerText = "在书店巧合遇见老同学",
+        dialogueSpeakerPinyin = "Zàishūdiàn qiǎohé yùjiàn lǎo tóngxué",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("什么:shénme", "周末:Zhōumò", "家干:jiāgàn", "呢:ne", "你在:nǐzài"),
+        correctAnswer = "周末,你在,家干,什么,呢",
+        audioToSpeak = "周末你在家干什么呢。"
+    ),
+    Exercise(
+        id = "u52_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在书店巧合遇见老同学",
+        targetPinyin = "Zàishūdiàn qiǎohé yùjiàn lǎo tóngxué",
+        targetTranslation = "Di toko buku kebetulan bertemu teman lama.",
+        sentenceWithBlank = "____ 巧合 遇见 老 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在书店:Zàishūdiàn", "同学:tóngxué", "遇见:yùjiàn", "老:lǎo"),
+        correctAnswer = "在书店,同学",
+        audioToSpeak = "在书店巧合遇见老同学。"
+    ),
+    Exercise(
+        id = "u52_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末你在家干什么呢",
+        targetPinyin = "Zhōumò nǐzài jiāgàn shénme ne",
+        targetTranslation = "Akhir pekan kamu sedang mengerjakan apa di rumah?",
+        sentenceWithBlank = "____ 你在 家干 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "呢:ne", "什么:shénme", "家干:jiāgàn"),
+        correctAnswer = "周末,呢",
+        audioToSpeak = "周末你在家干什么呢。"
+    ),
+    Exercise(
         id = "u52_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

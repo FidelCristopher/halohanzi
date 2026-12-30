@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u227_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个园区聚集了众多高新技术企业",
+        targetPinyin = "Zhège yuánqū jùjí le zhòngduō gāoxīnjìshù qǐyè",
+        targetTranslation = "Kawasan ini menghimpun banyak perusahaan teknologi tinggi.",
+        dialogueSpeakerText = "科研团队在电池领域取得了重大突破",
+        dialogueSpeakerPinyin = "Kēyán tuánduì zài diànchí lǐngyù qǔdé le zhòngdà tūpò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("园区:yuánqū", "众多:zhòngduō", "聚集:jùjí", "企业:qǐyè", "了:le", "这个:Zhège", "高新技术:gāoxīnjìshù"),
+        correctAnswer = "这个,园区,聚集,了,众多,高新技术,企业",
+        audioToSpeak = "这个园区聚集了众多高新技术企业"
+    ),
+    Exercise(
+        id = "u227_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "科研团队在电池领域取得了重大突破",
+        targetPinyin = "Kēyán tuánduì zài diànchí lǐngyù qǔdé le zhòngdà tūpò",
+        targetTranslation = "Tim riset meraih terobosan besar di bidang baterai.",
+        dialogueSpeakerText = "这个园区聚集了众多高新技术企业",
+        dialogueSpeakerPinyin = "Zhège yuánqū jùjí le zhòngduō gāoxīnjìshù qǐyè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("团队:tuánduì", "取得:qǔdé", "在:zài", "突破:tūpò", "科研:Kēyán", "电池:diànchí", "了:le", "领域:lǐngyù", "重大:zhòngdà"),
+        correctAnswer = "科研,团队,在,电池,领域,取得,了,重大,突破",
+        audioToSpeak = "科研团队在电池领域取得了重大突破"
+    ),
+    Exercise(
+        id = "u227_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个园区聚集了众多高新技术企业",
+        targetPinyin = "Zhège yuánqū jùjí le zhòngduō gāoxīnjìshù qǐyè",
+        targetTranslation = "Kawasan ini menghimpun banyak perusahaan teknologi tinggi.",
+        sentenceWithBlank = "____ 园区 聚集 了 众多 高新技术 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "企业:qǐyè", "园区:yuánqū", "众多:zhòngduō"),
+        correctAnswer = "这个,企业",
+        audioToSpeak = "这个园区聚集了众多高新技术企业"
+    ),
+    Exercise(
+        id = "u227_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "科研团队在电池领域取得了重大突破",
+        targetPinyin = "Kēyán tuánduì zài diànchí lǐngyù qǔdé le zhòngdà tūpò",
+        targetTranslation = "Tim riset meraih terobosan besar di bidang baterai.",
+        sentenceWithBlank = "____ 团队 在 电池 领域 取得 了 重大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("科研:Kēyán", "突破:tūpò", "团队:tuánduì", "取得:qǔdé"),
+        correctAnswer = "科研,突破",
+        audioToSpeak = "科研团队在电池领域取得了重大突破"
+    ),
+    Exercise(
         id = "u227_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

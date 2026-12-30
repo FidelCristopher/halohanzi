@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u33_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "旅游要自带牙刷",
+        targetPinyin = "Lǚyóu yào zìdài yáshuā",
+        targetTranslation = "Saat berwisata sebaiknya bawa sikat gigi sendiri.",
+        dialogueSpeakerText = "运动后洗澡很舒服",
+        dialogueSpeakerPinyin = "Yùndòng hòu xǐzǎo hěn shūfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("自带:zìdài", "要:yào", "牙刷:yáshuā", "旅游:Lǚyóu"),
+        correctAnswer = "旅游,要,自带,牙刷",
+        audioToSpeak = "旅游要自带牙刷。"
+    ),
+    Exercise(
+        id = "u33_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "运动后洗澡很舒服",
+        targetPinyin = "Yùndòng hòu xǐzǎo hěn shūfu",
+        targetTranslation = "Mandi setelah olahraga terasa sangat segar.",
+        dialogueSpeakerText = "旅游要自带牙刷",
+        dialogueSpeakerPinyin = "Lǚyóu yào zìdài yáshuā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "运动:Yùndòng", "后:hòu", "舒服:shūfu", "洗澡:xǐzǎo"),
+        correctAnswer = "运动,后,洗澡,很,舒服",
+        audioToSpeak = "运动后洗澡很舒服。"
+    ),
+    Exercise(
+        id = "u33_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "旅游要自带牙刷",
+        targetPinyin = "Lǚyóu yào zìdài yáshuā",
+        targetTranslation = "Saat berwisata sebaiknya bawa sikat gigi sendiri.",
+        sentenceWithBlank = "____ 要 自带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("旅游:Lǚyóu", "牙刷:yáshuā", "自带:zìdài", "要:yào"),
+        correctAnswer = "旅游,牙刷",
+        audioToSpeak = "旅游要自带牙刷。"
+    ),
+    Exercise(
+        id = "u33_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "运动后洗澡很舒服",
+        targetPinyin = "Yùndòng hòu xǐzǎo hěn shūfu",
+        targetTranslation = "Mandi setelah olahraga terasa sangat segar.",
+        sentenceWithBlank = "____ 后 洗澡 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("运动:Yùndòng", "舒服:shūfu", "很:hěn", "后:hòu"),
+        correctAnswer = "运动,舒服",
+        audioToSpeak = "运动后洗澡很舒服。"
+    ),
+    Exercise(
         id = "u33_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

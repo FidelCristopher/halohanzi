@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u128_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的病情好转了。",
+        targetPinyin = "Tāde bìngqíng hǎozhuǎn le.",
+        targetTranslation = "Kondisi penyakitnya sudah membaik.",
+        dialogueSpeakerText = "我觉得膝盖疼痛。",
+        dialogueSpeakerPinyin = "Wǒ juéde xīgài téngtòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("病情:bìngqíng", "他的:Tāde", "了。:le.", "好转:hǎozhuǎn"),
+        correctAnswer = "他的,病情,好转,了。",
+        audioToSpeak = "他的病情好转了。"
+    ),
+    Exercise(
+        id = "u128_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我觉得膝盖疼痛。",
+        targetPinyin = "Wǒ juéde xīgài téngtòng.",
+        targetTranslation = "Saya merasa lutut saya nyeri.",
+        dialogueSpeakerText = "他的病情好转了。",
+        dialogueSpeakerPinyin = "Tāde bìngqíng hǎozhuǎn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("膝盖:xīgài", "我:Wǒ", "疼痛。:téngtòng.", "觉得:juéde"),
+        correctAnswer = "我,觉得,膝盖,疼痛。",
+        audioToSpeak = "我觉得膝盖疼痛。"
+    ),
+    Exercise(
+        id = "u128_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的病情好转了。",
+        targetPinyin = "Tāde bìngqíng hǎozhuǎn le.",
+        targetTranslation = "Kondisi penyakitnya sudah membaik.",
+        sentenceWithBlank = "____ 病情 好转 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "了。:le.", "病情:bìngqíng", "好转:hǎozhuǎn"),
+        correctAnswer = "他的,了。",
+        audioToSpeak = "他的病情好转了。"
+    ),
+    Exercise(
+        id = "u128_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我觉得膝盖疼痛。",
+        targetPinyin = "Wǒ juéde xīgài téngtòng.",
+        targetTranslation = "Saya merasa lutut saya nyeri.",
+        sentenceWithBlank = "____ 觉得 膝盖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "疼痛。:téngtòng.", "膝盖:xīgài", "觉得:juéde"),
+        correctAnswer = "我,疼痛。",
+        audioToSpeak = "我觉得膝盖疼痛。"
+    ),
+    Exercise(
         id = "u128_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

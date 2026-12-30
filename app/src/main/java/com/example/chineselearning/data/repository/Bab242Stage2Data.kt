@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u242_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "完善的制度能保障消费者权益",
+        targetPinyin = "Wánshàn de zhìdù néng bǎozhàng xiāofèizhě quányì",
+        targetTranslation = "Sistem yang baik dapat menjamin hak-hak konsumen.",
+        dialogueSpeakerText = "感谢老师在学习上给予我很多帮助",
+        dialogueSpeakerPinyin = "Gǎnxiè lǎoshī zài xuéxíshàng jǐyǔ wǒ hěnduō bāngzhù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("保障:bǎozhàng", "完善:Wánshàn", "权益:quányì", "的:de", "制度:zhìdù", "消费者:xiāofèizhě", "能:néng"),
+        correctAnswer = "完善,的,制度,能,保障,消费者,权益",
+        audioToSpeak = "完善的制度能保障消费者权益。"
+    ),
+    Exercise(
+        id = "u242_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "感谢老师在学习上给予我很多帮助",
+        targetPinyin = "Gǎnxiè lǎoshī zài xuéxíshàng jǐyǔ wǒ hěnduō bāngzhù",
+        targetTranslation = "Terima kasih kepada guru yang memberi saya banyak bantuan dalam belajar.",
+        dialogueSpeakerText = "完善的制度能保障消费者权益",
+        dialogueSpeakerPinyin = "Wánshàn de zhìdù néng bǎozhàng xiāofèizhě quányì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:lǎoshī", "给予:jǐyǔ", "帮助:bāngzhù", "很多:hěnduō", "感谢:Gǎnxiè", "学习上:xuéxíshàng", "我:wǒ", "在:zài"),
+        correctAnswer = "感谢,老师,在,学习上,给予,我,很多,帮助",
+        audioToSpeak = "感谢老师在学习上给予我很多帮助。"
+    ),
+    Exercise(
+        id = "u242_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "完善的制度能保障消费者权益",
+        targetPinyin = "Wánshàn de zhìdù néng bǎozhàng xiāofèizhě quányì",
+        targetTranslation = "Sistem yang baik dapat menjamin hak-hak konsumen.",
+        sentenceWithBlank = "____ 的 制度 能 保障 消费者 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("完善:Wánshàn", "权益:quányì", "保障:bǎozhàng", "的:de"),
+        correctAnswer = "完善,权益",
+        audioToSpeak = "完善的制度能保障消费者权益。"
+    ),
+    Exercise(
+        id = "u242_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "感谢老师在学习上给予我很多帮助",
+        targetPinyin = "Gǎnxiè lǎoshī zài xuéxíshàng jǐyǔ wǒ hěnduō bāngzhù",
+        targetTranslation = "Terima kasih kepada guru yang memberi saya banyak bantuan dalam belajar.",
+        sentenceWithBlank = "____ 老师 在 学习上 给予 我 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("感谢:Gǎnxiè", "帮助:bāngzhù", "老师:lǎoshī", "给予:jǐyǔ"),
+        correctAnswer = "感谢,帮助",
+        audioToSpeak = "感谢老师在学习上给予我很多帮助。"
+    ),
+    Exercise(
         id = "u242_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

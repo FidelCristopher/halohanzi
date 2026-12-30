@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u122_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的手机没话费了。",
+        targetPinyin = "Wǒde shǒujī méi huàfèi le.",
+        targetTranslation = "Ponsel saya sudah kehabisan pulsa.",
+        dialogueSpeakerText = "这次旅游花费不多。",
+        dialogueSpeakerPinyin = "Zhècì lǚyóu huāfèi bù duō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我的:Wǒde", "话费:huàfèi", "了。:le.", "没:méi", "手机:shǒujī"),
+        correctAnswer = "我的,手机,没,话费,了。",
+        audioToSpeak = "我的手机没话费了。"
+    ),
+    Exercise(
+        id = "u122_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次旅游花费不多。",
+        targetPinyin = "Zhècì lǚyóu huāfèi bù duō.",
+        targetTranslation = "Biaya wisata kali ini tidak banyak.",
+        dialogueSpeakerText = "我的手机没话费了。",
+        dialogueSpeakerPinyin = "Wǒde shǒujī méi huàfèi le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("旅游:lǚyóu", "多。:duō.", "花费:huāfèi", "不:bù", "这次:Zhècì"),
+        correctAnswer = "这次,旅游,花费,不,多。",
+        audioToSpeak = "这次旅游花费不多。"
+    ),
+    Exercise(
+        id = "u122_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的手机没话费了。",
+        targetPinyin = "Wǒde shǒujī méi huàfèi le.",
+        targetTranslation = "Ponsel saya sudah kehabisan pulsa.",
+        sentenceWithBlank = "____ 手机 没 话费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我的:Wǒde", "了。:le.", "话费:huàfèi", "没:méi"),
+        correctAnswer = "我的,了。",
+        audioToSpeak = "我的手机没话费了。"
+    ),
+    Exercise(
+        id = "u122_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次旅游花费不多。",
+        targetPinyin = "Zhècì lǚyóu huāfèi bù duō.",
+        targetTranslation = "Biaya wisata kali ini tidak banyak.",
+        sentenceWithBlank = "____ 旅游 花费 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "多。:duō.", "旅游:lǚyóu", "花费:huāfèi"),
+        correctAnswer = "这次,多。",
+        audioToSpeak = "这次旅游花费不多。"
+    ),
+    Exercise(
         id = "u122_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

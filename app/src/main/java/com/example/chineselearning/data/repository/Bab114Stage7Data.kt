@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u114_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "商店已经关闭了。",
+        targetPinyin = "Shāngdiàn yǐjīng guānbì le.",
+        targetTranslation = "Toko sudah tutup.",
+        dialogueSpeakerText = "弄坏东西要赔。",
+        dialogueSpeakerPinyin = "Nònghuài dōngxi yào péi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("商店:Shāngdiàn", "了。:le.", "关闭:guānbì", "已经:yǐjīng"),
+        correctAnswer = "商店,已经,关闭,了。",
+        audioToSpeak = "商店已经关闭了。"
+    ),
+    Exercise(
+        id = "u114_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弄坏东西要赔。",
+        targetPinyin = "Nònghuài dōngxi yào péi.",
+        targetTranslation = "Merusak barang harus mengganti rugi.",
+        dialogueSpeakerText = "商店已经关闭了。",
+        dialogueSpeakerPinyin = "Shāngdiàn yǐjīng guānbì le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("东西:dōngxi", "要:yào", "弄坏:Nònghuài", "赔。:péi."),
+        correctAnswer = "弄坏,东西,要,赔。",
+        audioToSpeak = "弄坏东西要赔。"
+    ),
+    Exercise(
+        id = "u114_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "商店已经关闭了。",
+        targetPinyin = "Shāngdiàn yǐjīng guānbì le.",
+        targetTranslation = "Toko sudah tutup.",
+        sentenceWithBlank = "____ 已经 关闭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("商店:Shāngdiàn", "了。:le.", "关闭:guānbì", "已经:yǐjīng"),
+        correctAnswer = "商店,了。",
+        audioToSpeak = "商店已经关闭了。"
+    ),
+    Exercise(
+        id = "u114_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弄坏东西要赔。",
+        targetPinyin = "Nònghuài dōngxi yào péi.",
+        targetTranslation = "Merusak barang harus mengganti rugi.",
+        sentenceWithBlank = "____ 东西 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弄坏:Nònghuài", "赔。:péi.", "东西:dōngxi", "要:yào"),
+        correctAnswer = "弄坏,赔。",
+        audioToSpeak = "弄坏东西要赔。"
+    ),
+    Exercise(
         id = "u114_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

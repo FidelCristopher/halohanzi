@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u28_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面风那么大",
+        targetPinyin = "Wàimiàn fēng nàme dà",
+        targetTranslation = "Angin di luar sebegitu kencang.",
+        dialogueSpeakerText = "像那样做就对了",
+        dialogueSpeakerPinyin = "Xiàng nàyàng zuò jiù duìle",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("外面:Wàimiàn", "大:dà", "风:fēng", "那么:nàme"),
+        correctAnswer = "外面,风,那么,大",
+        audioToSpeak = "外面风那么大。"
+    ),
+    Exercise(
+        id = "u28_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "像那样做就对了",
+        targetPinyin = "Xiàng nàyàng zuò jiù duìle",
+        targetTranslation = "Lakukan seperti itu sudah benar.",
+        dialogueSpeakerText = "外面风那么大",
+        dialogueSpeakerPinyin = "Wàimiàn fēng nàme dà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("对了:duìle", "像:Xiàng", "那样:nàyàng", "做:zuò", "就:jiù"),
+        correctAnswer = "像,那样,做,就,对了",
+        audioToSpeak = "像那样做就对了。"
+    ),
+    Exercise(
+        id = "u28_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面风那么大",
+        targetPinyin = "Wàimiàn fēng nàme dà",
+        targetTranslation = "Angin di luar sebegitu kencang.",
+        sentenceWithBlank = "____ 风 那么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "大:dà", "风:fēng", "那么:nàme"),
+        correctAnswer = "外面,大",
+        audioToSpeak = "外面风那么大。"
+    ),
+    Exercise(
+        id = "u28_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "像那样做就对了",
+        targetPinyin = "Xiàng nàyàng zuò jiù duìle",
+        targetTranslation = "Lakukan seperti itu sudah benar.",
+        sentenceWithBlank = "____ 那样 做 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("像:Xiàng", "对了:duìle", "那样:nàyàng", "做:zuò"),
+        correctAnswer = "像,对了",
+        audioToSpeak = "像那样做就对了。"
+    ),
+    Exercise(
         id = "u28_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

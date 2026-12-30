@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u107_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她对我微笑。",
+        targetPinyin = "Tā duì wǒ wēixiào.",
+        targetTranslation = "Dia tersenyum kepadaku.",
+        dialogueSpeakerText = "你的表情很开心。",
+        dialogueSpeakerPinyin = "Nǐde biǎoqíng hěn kāixīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对:duì", "我:wǒ", "她:Tā", "微笑。:wēixiào."),
+        correctAnswer = "她,对,我,微笑。",
+        audioToSpeak = "她对我微笑。"
+    ),
+    Exercise(
+        id = "u107_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的表情很开心。",
+        targetPinyin = "Nǐde biǎoqíng hěn kāixīn.",
+        targetTranslation = "Ekspresi wajahmu sangat gembira.",
+        dialogueSpeakerText = "她对我微笑。",
+        dialogueSpeakerPinyin = "Tā duì wǒ wēixiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "你的:Nǐde", "表情:biǎoqíng", "开心。:kāixīn."),
+        correctAnswer = "你的,表情,很,开心。",
+        audioToSpeak = "你的表情很开心。"
+    ),
+    Exercise(
+        id = "u107_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她对我微笑。",
+        targetPinyin = "Tā duì wǒ wēixiào.",
+        targetTranslation = "Dia tersenyum kepadaku.",
+        sentenceWithBlank = "____ 对 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "微笑。:wēixiào.", "对:duì", "我:wǒ"),
+        correctAnswer = "她,微笑。",
+        audioToSpeak = "她对我微笑。"
+    ),
+    Exercise(
+        id = "u107_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的表情很开心。",
+        targetPinyin = "Nǐde biǎoqíng hěn kāixīn.",
+        targetTranslation = "Ekspresi wajahmu sangat gembira.",
+        sentenceWithBlank = "____ 表情 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "开心。:kāixīn.", "很:hěn", "表情:biǎoqíng"),
+        correctAnswer = "你的,开心。",
+        audioToSpeak = "你的表情很开心。"
+    ),
+    Exercise(
         id = "u107_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

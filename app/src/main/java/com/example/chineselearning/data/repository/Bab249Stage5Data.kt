@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u249_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "无论多着急过马路都不能闯红灯",
+        targetPinyin = "Wúlùn duō zháojí guòmǎlù dōu bùnéng chuǎng hóngdēng",
+        targetTranslation = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah.",
+        dialogueSpeakerText = "中国跳水队再次成功夺得冠军",
+        dialogueSpeakerPinyin = "Zhōngguó tiàoshuǐduì zàicì chénggōng duó dé guànjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不能:bùnéng", "过马路:guòmǎlù", "红灯:hóngdēng", "着急:zháojí", "都:dōu", "闯:chuǎng", "多:duō", "无论:Wúlùn"),
+        correctAnswer = "无论,多,着急,过马路,都,不能,闯,红灯",
+        audioToSpeak = "无论多着急过马路都不能闯红灯。"
+    ),
+    Exercise(
+        id = "u249_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国跳水队再次成功夺得冠军",
+        targetPinyin = "Zhōngguó tiàoshuǐduì zàicì chénggōng duó dé guànjūn",
+        targetTranslation = "Tim loncat indah Tiongkok kembali berhasil meraih juara.",
+        dialogueSpeakerText = "无论多着急过马路都不能闯红灯",
+        dialogueSpeakerPinyin = "Wúlùn duō zháojí guòmǎlù dōu bùnéng chuǎng hóngdēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("冠军:guànjūn", "跳水队:tiàoshuǐduì", "再次:zàicì", "中国:Zhōngguó", "成功:chénggōng", "得:dé", "夺:duó"),
+        correctAnswer = "中国,跳水队,再次,成功,夺,得,冠军",
+        audioToSpeak = "中国跳水队再次成功夺得冠军。"
+    ),
+    Exercise(
+        id = "u249_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "无论多着急过马路都不能闯红灯",
+        targetPinyin = "Wúlùn duō zháojí guòmǎlù dōu bùnéng chuǎng hóngdēng",
+        targetTranslation = "Seberapa pun terburu-buru, menyeberang jalan tidak boleh menerobos lampu merah.",
+        sentenceWithBlank = "____ 多 着急 过马路 都 不能 闯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("无论:Wúlùn", "红灯:hóngdēng", "不能:bùnéng", "过马路:guòmǎlù"),
+        correctAnswer = "无论,红灯",
+        audioToSpeak = "无论多着急过马路都不能闯红灯。"
+    ),
+    Exercise(
+        id = "u249_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国跳水队再次成功夺得冠军",
+        targetPinyin = "Zhōngguó tiàoshuǐduì zàicì chénggōng duó dé guànjūn",
+        targetTranslation = "Tim loncat indah Tiongkok kembali berhasil meraih juara.",
+        sentenceWithBlank = "____ 跳水队 再次 成功 夺 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "冠军:guànjūn", "跳水队:tiàoshuǐduì", "再次:zàicì"),
+        correctAnswer = "中国,冠军",
+        audioToSpeak = "中国跳水队再次成功夺得冠军。"
+    ),
+    Exercise(
         id = "u249_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u21_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我马上过去找你",
+        targetPinyin = "Wǒ mǎshàng guòqù zhǎo nǐ",
+        targetTranslation = "Saya segera ke sana menemuimu.",
+        dialogueSpeakerText = "爸爸六点回来",
+        dialogueSpeakerPinyin = "Bàba liù diǎn huílái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "马上:mǎshàng", "找:zhǎo", "过去:guòqù", "我:Wǒ"),
+        correctAnswer = "我,马上,过去,找,你",
+        audioToSpeak = "我马上过去找你。"
+    ),
+    Exercise(
+        id = "u21_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸六点回来",
+        targetPinyin = "Bàba liù diǎn huílái",
+        targetTranslation = "Ayah pulang ke sini pukul enam.",
+        dialogueSpeakerText = "我马上过去找你",
+        dialogueSpeakerPinyin = "Wǒ mǎshàng guòqù zhǎo nǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("回来:huílái", "点:diǎn", "六:liù", "爸爸:Bàba"),
+        correctAnswer = "爸爸,六,点,回来",
+        audioToSpeak = "爸爸六点回来。"
+    ),
+    Exercise(
+        id = "u21_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我马上过去找你",
+        targetPinyin = "Wǒ mǎshàng guòqù zhǎo nǐ",
+        targetTranslation = "Saya segera ke sana menemuimu.",
+        sentenceWithBlank = "____ 马上 过去 找 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你:nǐ", "马上:mǎshàng", "找:zhǎo"),
+        correctAnswer = "我,你",
+        audioToSpeak = "我马上过去找你。"
+    ),
+    Exercise(
+        id = "u21_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸六点回来",
+        targetPinyin = "Bàba liù diǎn huílái",
+        targetTranslation = "Ayah pulang ke sini pukul enam.",
+        sentenceWithBlank = "____ 六 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "回来:huílái", "点:diǎn", "六:liù"),
+        correctAnswer = "爸爸,回来",
+        audioToSpeak = "爸爸六点回来。"
+    ),
+    Exercise(
         id = "u21_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

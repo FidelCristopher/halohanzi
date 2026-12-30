@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u126_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她牙齿很白。",
+        targetPinyin = "Tā yáchǐ hěn bái.",
+        targetTranslation = "Giginya sangat putih.",
+        dialogueSpeakerText = "别一直低头看手机。",
+        dialogueSpeakerPinyin = "Bié yìzhí dītóu kàn shǒujī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("白。:bái.", "她:Tā", "很:hěn", "牙齿:yáchǐ"),
+        correctAnswer = "她,牙齿,很,白。",
+        audioToSpeak = "她牙齿很白。"
+    ),
+    Exercise(
+        id = "u126_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别一直低头看手机。",
+        targetPinyin = "Bié yìzhí dītóu kàn shǒujī.",
+        targetTranslation = "Jangan terus menunduk melihat ponsel.",
+        dialogueSpeakerText = "她牙齿很白。",
+        dialogueSpeakerPinyin = "Tā yáchǐ hěn bái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("低头:dītóu", "别:Bié", "一直:yìzhí", "手机。:shǒujī.", "看:kàn"),
+        correctAnswer = "别,一直,低头,看,手机。",
+        audioToSpeak = "别一直低头看手机。"
+    ),
+    Exercise(
+        id = "u126_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她牙齿很白。",
+        targetPinyin = "Tā yáchǐ hěn bái.",
+        targetTranslation = "Giginya sangat putih.",
+        sentenceWithBlank = "____ 牙齿 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "白。:bái.", "很:hěn", "牙齿:yáchǐ"),
+        correctAnswer = "她,白。",
+        audioToSpeak = "她牙齿很白。"
+    ),
+    Exercise(
+        id = "u126_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别一直低头看手机。",
+        targetPinyin = "Bié yìzhí dītóu kàn shǒujī.",
+        targetTranslation = "Jangan terus menunduk melihat ponsel.",
+        sentenceWithBlank = "____ 一直 低头 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "手机。:shǒujī.", "低头:dītóu", "一直:yìzhí"),
+        correctAnswer = "别,手机。",
+        audioToSpeak = "别一直低头看手机。"
+    ),
+    Exercise(
         id = "u126_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u143_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢学地理。",
+        targetPinyin = "Wǒ xǐhuan xué dìlǐ.",
+        targetTranslation = "Saya suka belajar geografi.",
+        dialogueSpeakerText = "这个位置很好。",
+        dialogueSpeakerPinyin = "Zhège wèizhì hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "地理。:dìlǐ.", "学:xué"),
+        correctAnswer = "我,喜欢,学,地理。",
+        audioToSpeak = "我喜欢学地理。"
+    ),
+    Exercise(
+        id = "u143_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个位置很好。",
+        targetPinyin = "Zhège wèizhì hěn hǎo.",
+        targetTranslation = "Lokasi ini sangat bagus.",
+        dialogueSpeakerText = "我喜欢学地理。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan xué dìlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "很:hěn", "好。:hǎo.", "位置:wèizhì"),
+        correctAnswer = "这个,位置,很,好。",
+        audioToSpeak = "这个位置很好。"
+    ),
+    Exercise(
+        id = "u143_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢学地理。",
+        targetPinyin = "Wǒ xǐhuan xué dìlǐ.",
+        targetTranslation = "Saya suka belajar geografi.",
+        sentenceWithBlank = "____ 喜欢 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "地理。:dìlǐ.", "喜欢:xǐhuan", "学:xué"),
+        correctAnswer = "我,地理。",
+        audioToSpeak = "我喜欢学地理。"
+    ),
+    Exercise(
+        id = "u143_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个位置很好。",
+        targetPinyin = "Zhège wèizhì hěn hǎo.",
+        targetTranslation = "Lokasi ini sangat bagus.",
+        sentenceWithBlank = "____ 位置 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好。:hǎo.", "很:hěn", "位置:wèizhì"),
+        correctAnswer = "这个,好。",
+        audioToSpeak = "这个位置很好。"
+    ),
+    Exercise(
         id = "u143_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

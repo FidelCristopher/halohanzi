@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u83_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢旅行。",
+        targetPinyin = "Wǒ hěn xǐhuan lǚxíng.",
+        targetTranslation = "Saya sangat suka berwisata.",
+        dialogueSpeakerText = "她是一位导游。",
+        dialogueSpeakerPinyin = "Tā shì yíwèi dǎoyóu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("旅行。:lǚxíng.", "喜欢:xǐhuan", "很:hěn", "我:Wǒ"),
+        correctAnswer = "我,很,喜欢,旅行。",
+        audioToSpeak = "我很喜欢旅行。"
+    ),
+    Exercise(
+        id = "u83_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是一位导游。",
+        targetPinyin = "Tā shì yíwèi dǎoyóu.",
+        targetTranslation = "Dia adalah seorang pemandu wisata.",
+        dialogueSpeakerText = "我很喜欢旅行。",
+        dialogueSpeakerPinyin = "Wǒ hěn xǐhuan lǚxíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("她:Tā", "导游。:dǎoyóu.", "是:shì", "一位:yíwèi"),
+        correctAnswer = "她,是,一位,导游。",
+        audioToSpeak = "她是一位导游。"
+    ),
+    Exercise(
+        id = "u83_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢旅行。",
+        targetPinyin = "Wǒ hěn xǐhuan lǚxíng.",
+        targetTranslation = "Saya sangat suka berwisata.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "旅行。:lǚxíng.", "喜欢:xǐhuan", "很:hěn"),
+        correctAnswer = "我,旅行。",
+        audioToSpeak = "我很喜欢旅行。"
+    ),
+    Exercise(
+        id = "u83_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是一位导游。",
+        targetPinyin = "Tā shì yíwèi dǎoyóu.",
+        targetTranslation = "Dia adalah seorang pemandu wisata.",
+        sentenceWithBlank = "____ 是 一位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "导游。:dǎoyóu.", "是:shì", "一位:yíwèi"),
+        correctAnswer = "她,导游。",
+        audioToSpeak = "她是一位导游。"
+    ),
+    Exercise(
         id = "u83_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

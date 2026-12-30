@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u180_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这份菜量很大。",
+        targetPinyin = "Zhèfèn cài liàng hěn dà.",
+        targetTranslation = "Porsi masakan ini sangat banyak.",
+        dialogueSpeakerText = "请看看这张单。",
+        dialogueSpeakerPinyin = "Qǐng kànkan zhè zhāng dān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这份:Zhèfèn", "量:liàng", "菜:cài", "很:hěn", "大。:dà."),
+        correctAnswer = "这份,菜,量,很,大。",
+        audioToSpeak = "这份菜量很大。"
+    ),
+    Exercise(
+        id = "u180_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请看看这张单。",
+        targetPinyin = "Qǐng kànkan zhè zhāng dān.",
+        targetTranslation = "Silakan lihat daftar ini.",
+        dialogueSpeakerText = "这份菜量很大。",
+        dialogueSpeakerPinyin = "Zhèfèn cài liàng hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "单。:dān.", "这:zhè", "张:zhāng", "看看:kànkan"),
+        correctAnswer = "请,看看,这,张,单。",
+        audioToSpeak = "请看看这张单。"
+    ),
+    Exercise(
+        id = "u180_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这份菜量很大。",
+        targetPinyin = "Zhèfèn cài liàng hěn dà.",
+        targetTranslation = "Porsi masakan ini sangat banyak.",
+        sentenceWithBlank = "____ 菜 量 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这份:Zhèfèn", "大。:dà.", "量:liàng", "菜:cài"),
+        correctAnswer = "这份,大。",
+        audioToSpeak = "这份菜量很大。"
+    ),
+    Exercise(
+        id = "u180_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请看看这张单。",
+        targetPinyin = "Qǐng kànkan zhè zhāng dān.",
+        targetTranslation = "Silakan lihat daftar ini.",
+        sentenceWithBlank = "____ 看看 这 张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "单。:dān.", "这:zhè", "张:zhāng"),
+        correctAnswer = "请,单。",
+        audioToSpeak = "请看看这张单。"
+    ),
+    Exercise(
         id = "u180_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u34_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "空瓶子请放回收箱",
+        targetPinyin = "Kōng píngzi qǐng fàng huíshōuxiāng",
+        targetTranslation = "Botol kosong harap masukkan ke kotak daur ulang.",
+        dialogueSpeakerText = "少喝甜饮料多喝水",
+        dialogueSpeakerPinyin = "Shǎohē tián yǐnliào duō hēshuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("放:fàng", "回收箱:huíshōuxiāng", "瓶子:píngzi", "空:Kōng", "请:qǐng"),
+        correctAnswer = "空,瓶子,请,放,回收箱",
+        audioToSpeak = "空瓶子请放回收箱。"
+    ),
+    Exercise(
+        id = "u34_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "少喝甜饮料多喝水",
+        targetPinyin = "Shǎohē tián yǐnliào duō hēshuǐ",
+        targetTranslation = "Kurangi minuman manis, perbanyak air putih.",
+        dialogueSpeakerText = "空瓶子请放回收箱",
+        dialogueSpeakerPinyin = "Kōng píngzi qǐng fàng huíshōuxiāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喝水:hēshuǐ", "饮料:yǐnliào", "甜:tián", "少喝:Shǎohē", "多:duō"),
+        correctAnswer = "少喝,甜,饮料,多,喝水",
+        audioToSpeak = "少喝甜饮料多喝水。"
+    ),
+    Exercise(
+        id = "u34_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "空瓶子请放回收箱",
+        targetPinyin = "Kōng píngzi qǐng fàng huíshōuxiāng",
+        targetTranslation = "Botol kosong harap masukkan ke kotak daur ulang.",
+        sentenceWithBlank = "____ 瓶子 请 放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("空:Kōng", "回收箱:huíshōuxiāng", "放:fàng", "瓶子:píngzi"),
+        correctAnswer = "空,回收箱",
+        audioToSpeak = "空瓶子请放回收箱。"
+    ),
+    Exercise(
+        id = "u34_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "少喝甜饮料多喝水",
+        targetPinyin = "Shǎohē tián yǐnliào duō hēshuǐ",
+        targetTranslation = "Kurangi minuman manis, perbanyak air putih.",
+        sentenceWithBlank = "____ 甜 饮料 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("少喝:Shǎohē", "喝水:hēshuǐ", "饮料:yǐnliào", "甜:tián"),
+        correctAnswer = "少喝,喝水",
+        audioToSpeak = "少喝甜饮料多喝水。"
+    ),
+    Exercise(
         id = "u34_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

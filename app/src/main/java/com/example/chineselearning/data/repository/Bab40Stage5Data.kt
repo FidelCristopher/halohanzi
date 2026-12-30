@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u40_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不认识的字查字典",
+        targetPinyin = "Búrènshi de zì chá zìdiǎn",
+        targetTranslation = "Karakter yang belum dikenal cari di kamus.",
+        dialogueSpeakerText = "今晚的作业写完了",
+        dialogueSpeakerPinyin = "Jīnwǎn de zuòyè xiěwán le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "字典:zìdiǎn", "查:chá", "不认识:Búrènshi", "字:zì"),
+        correctAnswer = "不认识,的,字,查,字典",
+        audioToSpeak = "不认识的字查字典。"
+    ),
+    Exercise(
+        id = "u40_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚的作业写完了",
+        targetPinyin = "Jīnwǎn de zuòyè xiěwán le",
+        targetTranslation = "Tugas PR malam ini sudah selesai ditulis.",
+        dialogueSpeakerText = "不认识的字查字典",
+        dialogueSpeakerPinyin = "Búrènshi de zì chá zìdiǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今晚:Jīnwǎn", "写完:xiěwán", "的:de", "了:le", "作业:zuòyè"),
+        correctAnswer = "今晚,的,作业,写完,了",
+        audioToSpeak = "今晚的作业写完了。"
+    ),
+    Exercise(
+        id = "u40_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不认识的字查字典",
+        targetPinyin = "Búrènshi de zì chá zìdiǎn",
+        targetTranslation = "Karakter yang belum dikenal cari di kamus.",
+        sentenceWithBlank = "____ 的 字 查 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不认识:Búrènshi", "字典:zìdiǎn", "的:de", "查:chá"),
+        correctAnswer = "不认识,字典",
+        audioToSpeak = "不认识的字查字典。"
+    ),
+    Exercise(
+        id = "u40_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚的作业写完了",
+        targetPinyin = "Jīnwǎn de zuòyè xiěwán le",
+        targetTranslation = "Tugas PR malam ini sudah selesai ditulis.",
+        sentenceWithBlank = "____ 的 作业 写完 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "了:le", "写完:xiěwán", "的:de"),
+        correctAnswer = "今晚,了",
+        audioToSpeak = "今晚的作业写完了。"
+    ),
+    Exercise(
         id = "u40_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

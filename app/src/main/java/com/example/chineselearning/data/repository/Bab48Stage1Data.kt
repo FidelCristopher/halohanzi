@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u48_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末带孩子去动物园",
+        targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
+        targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
+        dialogueSpeakerText = "大熊猫爱吃新鲜竹子",
+        dialogueSpeakerPinyin = "Dàxióngmāo ài chī xīnxiān zhúzi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("周末:Zhōumò", "去:qù", "动物园:dòngwùyuán", "带:dài", "孩子:háizi"),
+        correctAnswer = "周末,带,孩子,去,动物园",
+        audioToSpeak = "周末带孩子去动物园。"
+    ),
+    Exercise(
+        id = "u48_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大熊猫爱吃新鲜竹子",
+        targetPinyin = "Dàxióngmāo ài chī xīnxiān zhúzi",
+        targetTranslation = "Panda raksasa suka makan bambu segar.",
+        dialogueSpeakerText = "周末带孩子去动物园",
+        dialogueSpeakerPinyin = "Zhōumò dài háizi qù dòngwùyuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新鲜:xīnxiān", "爱:ài", "吃:chī", "大熊猫:Dàxióngmāo", "竹子:zhúzi"),
+        correctAnswer = "大熊猫,爱,吃,新鲜,竹子",
+        audioToSpeak = "大熊猫爱吃新鲜竹子。"
+    ),
+    Exercise(
+        id = "u48_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末带孩子去动物园",
+        targetPinyin = "Zhōumò dài háizi qù dòngwùyuán",
+        targetTranslation = "Akhir pekan ajak anak pergi ke kebun binatang.",
+        sentenceWithBlank = "____ 带 孩子 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "动物园:dòngwùyuán", "去:qù", "带:dài"),
+        correctAnswer = "周末,动物园",
+        audioToSpeak = "周末带孩子去动物园。"
+    ),
+    Exercise(
+        id = "u48_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大熊猫爱吃新鲜竹子",
+        targetPinyin = "Dàxióngmāo ài chī xīnxiān zhúzi",
+        targetTranslation = "Panda raksasa suka makan bambu segar.",
+        sentenceWithBlank = "____ 爱 吃 新鲜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大熊猫:Dàxióngmāo", "竹子:zhúzi", "新鲜:xīnxiān", "爱:ài"),
+        correctAnswer = "大熊猫,竹子",
+        audioToSpeak = "大熊猫爱吃新鲜竹子。"
+    ),
+    Exercise(
         id = "u48_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u128_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我最近睡眠不足。",
+        targetPinyin = "Wǒ zuìjìn shuìmián bùzú.",
+        targetTranslation = "Saya belakangan kurang tidur.",
+        dialogueSpeakerText = "这是不良习惯。",
+        dialogueSpeakerPinyin = "Zhèshì bùliáng xíguàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("睡眠:shuìmián", "我:Wǒ", "不足。:bùzú.", "最近:zuìjìn"),
+        correctAnswer = "我,最近,睡眠,不足。",
+        audioToSpeak = "我最近睡眠不足。"
+    ),
+    Exercise(
+        id = "u128_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是不良习惯。",
+        targetPinyin = "Zhèshì bùliáng xíguàn.",
+        targetTranslation = "Ini adalah kebiasaan buruk.",
+        dialogueSpeakerText = "我最近睡眠不足。",
+        dialogueSpeakerPinyin = "Wǒ zuìjìn shuìmián bùzú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这是:Zhèshì", "习惯。:xíguàn.", "不良:bùliáng"),
+        correctAnswer = "这是,不良,习惯。",
+        audioToSpeak = "这是不良习惯。"
+    ),
+    Exercise(
+        id = "u128_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我最近睡眠不足。",
+        targetPinyin = "Wǒ zuìjìn shuìmián bùzú.",
+        targetTranslation = "Saya belakangan kurang tidur.",
+        sentenceWithBlank = "____ 最近 睡眠 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "不足。:bùzú.", "睡眠:shuìmián", "最近:zuìjìn"),
+        correctAnswer = "我,不足。",
+        audioToSpeak = "我最近睡眠不足。"
+    ),
+    Exercise(
+        id = "u128_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是不良习惯。",
+        targetPinyin = "Zhèshì bùliáng xíguàn.",
+        targetTranslation = "Ini adalah kebiasaan buruk.",
+        sentenceWithBlank = "____ 不良 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "习惯。:xíguàn.", "不良:bùliáng", "睡眠:shuìmián"),
+        correctAnswer = "这是,习惯。",
+        audioToSpeak = "这是不良习惯。"
+    ),
+    Exercise(
         id = "u128_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

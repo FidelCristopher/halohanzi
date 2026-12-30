@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u136_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "沙漠里全是沙子。",
+        targetPinyin = "Shāmò lǐ quánshì shāzi.",
+        targetTranslation = "Di dalam gurun semuanya pasir.",
+        dialogueSpeakerText = "山上有洞。",
+        dialogueSpeakerPinyin = "Shān shàng yǒu dòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("沙子。:shāzi.", "里:lǐ", "沙漠:Shāmò", "全是:quánshì"),
+        correctAnswer = "沙漠,里,全是,沙子。",
+        audioToSpeak = "沙漠里全是沙子。"
+    ),
+    Exercise(
+        id = "u136_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山上有洞。",
+        targetPinyin = "Shān shàng yǒu dòng.",
+        targetTranslation = "Di gunung ada gua.",
+        dialogueSpeakerText = "沙漠里全是沙子。",
+        dialogueSpeakerPinyin = "Shāmò lǐ quánshì shāzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "山:Shān", "上:shàng", "洞。:dòng."),
+        correctAnswer = "山,上,有,洞。",
+        audioToSpeak = "山上有洞。"
+    ),
+    Exercise(
+        id = "u136_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "沙漠里全是沙子。",
+        targetPinyin = "Shāmò lǐ quánshì shāzi.",
+        targetTranslation = "Di dalam gurun semuanya pasir.",
+        sentenceWithBlank = "____ 里 全是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("沙漠:Shāmò", "沙子。:shāzi.", "里:lǐ", "全是:quánshì"),
+        correctAnswer = "沙漠,沙子。",
+        audioToSpeak = "沙漠里全是沙子。"
+    ),
+    Exercise(
+        id = "u136_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山上有洞。",
+        targetPinyin = "Shān shàng yǒu dòng.",
+        targetTranslation = "Di gunung ada gua.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山:Shān", "洞。:dòng.", "有:yǒu", "上:shàng"),
+        correctAnswer = "山,洞。",
+        audioToSpeak = "山上有洞。"
+    ),
+    Exercise(
         id = "u136_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

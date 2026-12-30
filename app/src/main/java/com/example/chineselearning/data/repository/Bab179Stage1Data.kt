@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u179_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两个颜色差别大。",
+        targetPinyin = "Liǎng gè yánsè chābié dà.",
+        targetTranslation = "Perbedaan kedua warna itu besar.",
+        dialogueSpeakerText = "这里相对安静。",
+        dialogueSpeakerPinyin = "Zhè lǐ xiāngduì ānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("个:gè", "两:Liǎng", "大。:dà.", "差别:chābié", "颜色:yánsè"),
+        correctAnswer = "两,个,颜色,差别,大。",
+        audioToSpeak = "两个颜色差别大。"
+    ),
+    Exercise(
+        id = "u179_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里相对安静。",
+        targetPinyin = "Zhè lǐ xiāngduì ānjìng.",
+        targetTranslation = "Di sini relatif tenang.",
+        dialogueSpeakerText = "两个颜色差别大。",
+        dialogueSpeakerPinyin = "Liǎng gè yánsè chābié dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "这:Zhè", "相对:xiāngduì", "安静。:ānjìng."),
+        correctAnswer = "这,里,相对,安静。",
+        audioToSpeak = "这里相对安静。"
+    ),
+    Exercise(
+        id = "u179_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两个颜色差别大。",
+        targetPinyin = "Liǎng gè yánsè chābié dà.",
+        targetTranslation = "Perbedaan kedua warna itu besar.",
+        sentenceWithBlank = "____ 个 颜色 差别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两:Liǎng", "大。:dà.", "个:gè", "差别:chābié"),
+        correctAnswer = "两,大。",
+        audioToSpeak = "两个颜色差别大。"
+    ),
+    Exercise(
+        id = "u179_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里相对安静。",
+        targetPinyin = "Zhè lǐ xiāngduì ānjìng.",
+        targetTranslation = "Di sini relatif tenang.",
+        sentenceWithBlank = "____ 里 相对 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "安静。:ānjìng.", "里:lǐ", "相对:xiāngduì"),
+        correctAnswer = "这,安静。",
+        audioToSpeak = "这里相对安静。"
+    ),
+    Exercise(
         id = "u179_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

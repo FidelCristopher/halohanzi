@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u51_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天见到老朋友真开心",
+        targetPinyin = "Jīntiān jiàndàolǎo péngyou zhēn kāixīn",
+        targetTranslation = "Hari ini bertemu teman lama sungguh gembira.",
+        dialogueSpeakerText = "别生气有话好好说",
+        dialogueSpeakerPinyin = "Bié shēngqì yǒuhuà hǎohāo shuō",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "见到老:jiàndàolǎo", "真:zhēn", "朋友:péngyou", "开心:kāixīn"),
+        correctAnswer = "今天,见到老,朋友,真,开心",
+        audioToSpeak = "今天见到老朋友真开心。"
+    ),
+    Exercise(
+        id = "u51_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别生气有话好好说",
+        targetPinyin = "Bié shēngqì yǒuhuà hǎohāo shuō",
+        targetTranslation = "Jangan marah, ada masalah bicarakan baik-baik.",
+        dialogueSpeakerText = "今天见到老朋友真开心",
+        dialogueSpeakerPinyin = "Jīntiān jiàndàolǎo péngyou zhēn kāixīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("说:shuō", "好好:hǎohāo", "别:Bié", "生气:shēngqì", "有话:yǒuhuà"),
+        correctAnswer = "别,生气,有话,好好,说",
+        audioToSpeak = "别生气有话好好说。"
+    ),
+    Exercise(
+        id = "u51_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天见到老朋友真开心",
+        targetPinyin = "Jīntiān jiàndàolǎo péngyou zhēn kāixīn",
+        targetTranslation = "Hari ini bertemu teman lama sungguh gembira.",
+        sentenceWithBlank = "____ 见到老 朋友 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "开心:kāixīn", "见到老:jiàndàolǎo", "真:zhēn"),
+        correctAnswer = "今天,开心",
+        audioToSpeak = "今天见到老朋友真开心。"
+    ),
+    Exercise(
+        id = "u51_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别生气有话好好说",
+        targetPinyin = "Bié shēngqì yǒuhuà hǎohāo shuō",
+        targetTranslation = "Jangan marah, ada masalah bicarakan baik-baik.",
+        sentenceWithBlank = "____ 生气 有话 好好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "说:shuō", "好好:hǎohāo", "生气:shēngqì"),
+        correctAnswer = "别,说",
+        audioToSpeak = "别生气有话好好说。"
+    ),
+    Exercise(
         id = "u51_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab164Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u164_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他形成了好习惯。",
+        targetPinyin = "Tā xíngchéng le hǎo xíguàn.",
+        targetTranslation = "Dia membentuk kebiasaan baik.",
+        dialogueSpeakerText = "大雨造成了堵车。",
+        dialogueSpeakerPinyin = "Dàyǔ zàochéng le dǔchē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "他:Tā", "形成:xíngchéng", "习惯。:xíguàn.", "好:hǎo"),
+        correctAnswer = "他,形成,了,好,习惯。",
+        audioToSpeak = "他形成了好习惯。"
+    ),
+    Exercise(
+        id = "u164_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大雨造成了堵车。",
+        targetPinyin = "Dàyǔ zàochéng le dǔchē.",
+        targetTranslation = "Hujan deras menyebabkan kemacetan.",
+        dialogueSpeakerText = "他形成了好习惯。",
+        dialogueSpeakerPinyin = "Tā xíngchéng le hǎo xíguàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("造成:zàochéng", "了:le", "大雨:Dàyǔ", "堵车。:dǔchē."),
+        correctAnswer = "大雨,造成,了,堵车。",
+        audioToSpeak = "大雨造成了堵车。"
+    ),
+    Exercise(
+        id = "u164_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他形成了好习惯。",
+        targetPinyin = "Tā xíngchéng le hǎo xíguàn.",
+        targetTranslation = "Dia membentuk kebiasaan baik.",
+        sentenceWithBlank = "____ 形成 了 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "习惯。:xíguàn.", "了:le", "形成:xíngchéng"),
+        correctAnswer = "他,习惯。",
+        audioToSpeak = "他形成了好习惯。"
+    ),
+    Exercise(
+        id = "u164_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大雨造成了堵车。",
+        targetPinyin = "Dàyǔ zàochéng le dǔchē.",
+        targetTranslation = "Hujan deras menyebabkan kemacetan.",
+        sentenceWithBlank = "____ 造成 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大雨:Dàyǔ", "堵车。:dǔchē.", "造成:zàochéng", "了:le"),
+        correctAnswer = "大雨,堵车。",
+        audioToSpeak = "大雨造成了堵车。"
+    ),
+    Exercise(
         id = "u164_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

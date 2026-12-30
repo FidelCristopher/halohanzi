@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u203_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到紧急情况可以联系公安机关",
+        targetPinyin = "Yùdào jǐnjí qíngkuàng kěyǐ liánxì gōng’ān jīguān",
+        targetTranslation = "Menghadapi keadaan darurat bisa menghubungi pihak kepolisian.",
+        dialogueSpeakerText = "气象台发布了台风蓝色警告",
+        dialogueSpeakerPinyin = "Qìxiàngtái fābù le táifēng lánsè jǐnggào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("机关:jīguān", "情况:qíngkuàng", "联系:liánxì", "遇到:Yùdào", "紧急:jǐnjí", "公安:gōng’ān", "可以:kěyǐ"),
+        correctAnswer = "遇到,紧急,情况,可以,联系,公安,机关",
+        audioToSpeak = "遇到紧急情况可以联系公安机关"
+    ),
+    Exercise(
+        id = "u203_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "气象台发布了台风蓝色警告",
+        targetPinyin = "Qìxiàngtái fābù le táifēng lánsè jǐnggào",
+        targetTranslation = "Badan meteorologi mengeluarkan peringatan biru topan.",
+        dialogueSpeakerText = "遇到紧急情况可以联系公安机关",
+        dialogueSpeakerPinyin = "Yùdào jǐnjí qíngkuàng kěyǐ liánxì gōng’ān jīguān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("警告:jǐnggào", "台风:táifēng", "了:le", "气象台:Qìxiàngtái", "发布:fābù", "蓝色:lánsè"),
+        correctAnswer = "气象台,发布,了,台风,蓝色,警告",
+        audioToSpeak = "气象台发布了台风蓝色警告"
+    ),
+    Exercise(
+        id = "u203_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到紧急情况可以联系公安机关",
+        targetPinyin = "Yùdào jǐnjí qíngkuàng kěyǐ liánxì gōng’ān jīguān",
+        targetTranslation = "Menghadapi keadaan darurat bisa menghubungi pihak kepolisian.",
+        sentenceWithBlank = "____ 紧急 情况 可以 联系 公安 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "机关:jīguān", "情况:qíngkuàng", "联系:liánxì"),
+        correctAnswer = "遇到,机关",
+        audioToSpeak = "遇到紧急情况可以联系公安机关"
+    ),
+    Exercise(
+        id = "u203_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "气象台发布了台风蓝色警告",
+        targetPinyin = "Qìxiàngtái fābù le táifēng lánsè jǐnggào",
+        targetTranslation = "Badan meteorologi mengeluarkan peringatan biru topan.",
+        sentenceWithBlank = "____ 发布 了 台风 蓝色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("气象台:Qìxiàngtái", "警告:jǐnggào", "台风:táifēng", "了:le"),
+        correctAnswer = "气象台,警告",
+        audioToSpeak = "气象台发布了台风蓝色警告"
+    ),
+    Exercise(
         id = "u203_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

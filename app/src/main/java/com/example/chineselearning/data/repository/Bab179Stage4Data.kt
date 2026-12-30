@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u179_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面阳光很强烈。",
+        targetPinyin = "Wàimiàn yángguāng hěn qiángliè.",
+        targetTranslation = "Sinar matahari di luar sangat terik.",
+        dialogueSpeakerText = "运动能增强体质。",
+        dialogueSpeakerPinyin = "Yùndòng néng zēngqiáng tǐzhì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("阳光:yángguāng", "外面:Wàimiàn", "强烈。:qiángliè.", "很:hěn"),
+        correctAnswer = "外面,阳光,很,强烈。",
+        audioToSpeak = "外面阳光很强烈。"
+    ),
+    Exercise(
+        id = "u179_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "运动能增强体质。",
+        targetPinyin = "Yùndòng néng zēngqiáng tǐzhì.",
+        targetTranslation = "Olahraga dapat memperkuat daya tahan tubuh.",
+        dialogueSpeakerText = "外面阳光很强烈。",
+        dialogueSpeakerPinyin = "Wàimiàn yángguāng hěn qiángliè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("运动:Yùndòng", "增强:zēngqiáng", "能:néng", "体质。:tǐzhì."),
+        correctAnswer = "运动,能,增强,体质。",
+        audioToSpeak = "运动能增强体质。"
+    ),
+    Exercise(
+        id = "u179_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面阳光很强烈。",
+        targetPinyin = "Wàimiàn yángguāng hěn qiángliè.",
+        targetTranslation = "Sinar matahari di luar sangat terik.",
+        sentenceWithBlank = "____ 阳光 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "强烈。:qiángliè.", "阳光:yángguāng", "很:hěn"),
+        correctAnswer = "外面,强烈。",
+        audioToSpeak = "外面阳光很强烈。"
+    ),
+    Exercise(
+        id = "u179_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "运动能增强体质。",
+        targetPinyin = "Yùndòng néng zēngqiáng tǐzhì.",
+        targetTranslation = "Olahraga dapat memperkuat daya tahan tubuh.",
+        sentenceWithBlank = "____ 能 增强 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("运动:Yùndòng", "体质。:tǐzhì.", "增强:zēngqiáng", "能:néng"),
+        correctAnswer = "运动,体质。",
+        audioToSpeak = "运动能增强体质。"
+    ),
+    Exercise(
         id = "u179_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

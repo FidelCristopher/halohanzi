@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u265_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "既然对朋友做出了承诺就一定要做到",
+        targetPinyin = "Jìrán duì péngyou zuòchūle chéngnuò jiù yídìngyào zuòdào",
+        targetTranslation = "Jika sudah berjanji kepada teman, harus benar-benar ditepati.",
+        dialogueSpeakerText = "双方谈妥价格后痛快地握手成交了",
+        dialogueSpeakerPinyin = "Shuāngfāng tántuǒ jiàgé hòu tòngkuàide wòshǒu chéngjiāo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一定要:yídìngyào", "承诺:chéngnuò", "对:duì", "既然:Jìrán", "就:jiù", "做到:zuòdào", "朋友:péngyou", "做出了:zuòchūle"),
+        correctAnswer = "既然,对,朋友,做出了,承诺,就,一定要,做到",
+        audioToSpeak = "既然对朋友做出了承诺就一定要做到。"
+    ),
+    Exercise(
+        id = "u265_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "双方谈妥价格后痛快地握手成交了",
+        targetPinyin = "Shuāngfāng tántuǒ jiàgé hòu tòngkuàide wòshǒu chéngjiāo le",
+        targetTranslation = "Setelah sepakat harga, kedua pihak berjabat tangan menyepakati transaksi.",
+        dialogueSpeakerText = "既然对朋友做出了承诺就一定要做到",
+        dialogueSpeakerPinyin = "Jìrán duì péngyou zuòchūle chéngnuò jiù yídìngyào zuòdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("双方:Shuāngfāng", "价格:jiàgé", "后:hòu", "痛快地:tòngkuàide", "成交:chéngjiāo", "谈妥:tántuǒ", "了:le", "握手:wòshǒu"),
+        correctAnswer = "双方,谈妥,价格,后,痛快地,握手,成交,了",
+        audioToSpeak = "双方谈妥价格后痛快地握手成交了。"
+    ),
+    Exercise(
+        id = "u265_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "既然对朋友做出了承诺就一定要做到",
+        targetPinyin = "Jìrán duì péngyou zuòchūle chéngnuò jiù yídìngyào zuòdào",
+        targetTranslation = "Jika sudah berjanji kepada teman, harus benar-benar ditepati.",
+        sentenceWithBlank = "____ 对 朋友 做出了 承诺 就 一定要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("既然:Jìrán", "做到:zuòdào", "一定要:yídìngyào", "承诺:chéngnuò"),
+        correctAnswer = "既然,做到",
+        audioToSpeak = "既然对朋友做出了承诺就一定要做到。"
+    ),
+    Exercise(
+        id = "u265_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "双方谈妥价格后痛快地握手成交了",
+        targetPinyin = "Shuāngfāng tántuǒ jiàgé hòu tòngkuàide wòshǒu chéngjiāo le",
+        targetTranslation = "Setelah sepakat harga, kedua pihak berjabat tangan menyepakati transaksi.",
+        sentenceWithBlank = "____ 谈妥 价格 后 痛快地 握手 成交 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("双方:Shuāngfāng", "了:le", "价格:jiàgé", "后:hòu"),
+        correctAnswer = "双方,了",
+        audioToSpeak = "双方谈妥价格后痛快地握手成交了。"
+    ),
+    Exercise(
         id = "u265_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

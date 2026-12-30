@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u90_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面冷，穿外套吧。",
+        targetPinyin = "Wàimiàn lěng, chuān wàitào ba.",
+        targetTranslation = "Di luar dingin, pakailah jaket.",
+        dialogueSpeakerText = "这件毛衣很暖和。",
+        dialogueSpeakerPinyin = "Zhè jiàn máoyī hěn nuǎnhuo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("冷，:lěng,", "穿:chuān", "吧。:ba.", "外面:Wàimiàn", "外套:wàitào"),
+        correctAnswer = "外面,冷，,穿,外套,吧。",
+        audioToSpeak = "外面冷，穿外套吧。"
+    ),
+    Exercise(
+        id = "u90_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件毛衣很暖和。",
+        targetPinyin = "Zhè jiàn máoyī hěn nuǎnhuo.",
+        targetTranslation = "Sweter wol ini sangat hangat.",
+        dialogueSpeakerText = "外面冷，穿外套吧。",
+        dialogueSpeakerPinyin = "Wàimiàn lěng, chuān wàitào ba.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("件:jiàn", "这:Zhè", "很:hěn", "毛衣:máoyī", "暖和。:nuǎnhuo."),
+        correctAnswer = "这,件,毛衣,很,暖和。",
+        audioToSpeak = "这件毛衣很暖和。"
+    ),
+    Exercise(
+        id = "u90_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面冷，穿外套吧。",
+        targetPinyin = "Wàimiàn lěng, chuān wàitào ba.",
+        targetTranslation = "Di luar dingin, pakailah jaket.",
+        sentenceWithBlank = "____ 冷， 穿 外套 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "吧。:ba.", "冷，:lěng,", "穿:chuān"),
+        correctAnswer = "外面,吧。",
+        audioToSpeak = "外面冷，穿外套吧。"
+    ),
+    Exercise(
+        id = "u90_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件毛衣很暖和。",
+        targetPinyin = "Zhè jiàn máoyī hěn nuǎnhuo.",
+        targetTranslation = "Sweter wol ini sangat hangat.",
+        sentenceWithBlank = "____ 件 毛衣 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "暖和。:nuǎnhuo.", "件:jiàn", "很:hěn"),
+        correctAnswer = "这,暖和。",
+        audioToSpeak = "这件毛衣很暖和。"
+    ),
+    Exercise(
         id = "u90_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

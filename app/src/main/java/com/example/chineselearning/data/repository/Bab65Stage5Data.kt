@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u65_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天真难忘！",
+        targetPinyin = "Jīntiān zhēn nánwàng!",
+        targetTranslation = "Hari ini sungguh tak terlupakan!",
+        dialogueSpeakerText = "这是美好的回忆。",
+        dialogueSpeakerPinyin = "Zhè shì měihǎo de huíyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("难忘！:nánwàng!", "真:zhēn", "今天:Jīntiān"),
+        correctAnswer = "今天,真,难忘！",
+        audioToSpeak = "今天真难忘！"
+    ),
+    Exercise(
+        id = "u65_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是美好的回忆。",
+        targetPinyin = "Zhè shì měihǎo de huíyì.",
+        targetTranslation = "Ini adalah kenangan yang indah.",
+        dialogueSpeakerText = "今天真难忘！",
+        dialogueSpeakerPinyin = "Jīntiān zhēn nánwàng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("美好:měihǎo", "的:de", "这:Zhè", "是:shì", "回忆。:huíyì."),
+        correctAnswer = "这,是,美好,的,回忆。",
+        audioToSpeak = "这是美好的回忆。"
+    ),
+    Exercise(
+        id = "u65_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天真难忘！",
+        targetPinyin = "Jīntiān zhēn nánwàng!",
+        targetTranslation = "Hari ini sungguh tak terlupakan!",
+        sentenceWithBlank = "____ 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "难忘！:nánwàng!", "真:zhēn", "美好:měihǎo"),
+        correctAnswer = "今天,难忘！",
+        audioToSpeak = "今天真难忘！"
+    ),
+    Exercise(
+        id = "u65_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是美好的回忆。",
+        targetPinyin = "Zhè shì měihǎo de huíyì.",
+        targetTranslation = "Ini adalah kenangan yang indah.",
+        sentenceWithBlank = "____ 是 美好 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "回忆。:huíyì.", "美好:měihǎo", "的:de"),
+        correctAnswer = "这,回忆。",
+        audioToSpeak = "这是美好的回忆。"
+    ),
+    Exercise(
         id = "u65_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

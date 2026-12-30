@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab173Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u173_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹喜欢美术课。",
+        targetPinyin = "Mèimei xǐhuan měishù kè.",
+        targetTranslation = "Adik perempuan suka pelajaran seni rupa.",
+        dialogueSpeakerText = "爷爷会画国画。",
+        dialogueSpeakerPinyin = "Yéye huì huà guóhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妹妹:Mèimei", "课。:kè.", "美术:měishù", "喜欢:xǐhuan"),
+        correctAnswer = "妹妹,喜欢,美术,课。",
+        audioToSpeak = "妹妹喜欢美术课。"
+    ),
+    Exercise(
+        id = "u173_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷会画国画。",
+        targetPinyin = "Yéye huì huà guóhuà.",
+        targetTranslation = "Kakek bisa melukis lukisan tradisional Tiongkok.",
+        dialogueSpeakerText = "妹妹喜欢美术课。",
+        dialogueSpeakerPinyin = "Mèimei xǐhuan měishù kè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爷爷:Yéye", "画:huà", "国画。:guóhuà.", "会:huì"),
+        correctAnswer = "爷爷,会,画,国画。",
+        audioToSpeak = "爷爷会画国画。"
+    ),
+    Exercise(
+        id = "u173_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹喜欢美术课。",
+        targetPinyin = "Mèimei xǐhuan měishù kè.",
+        targetTranslation = "Adik perempuan suka pelajaran seni rupa.",
+        sentenceWithBlank = "____ 喜欢 美术 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "课。:kè.", "美术:měishù", "喜欢:xǐhuan"),
+        correctAnswer = "妹妹,课。",
+        audioToSpeak = "妹妹喜欢美术课。"
+    ),
+    Exercise(
+        id = "u173_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷会画国画。",
+        targetPinyin = "Yéye huì huà guóhuà.",
+        targetTranslation = "Kakek bisa melukis lukisan tradisional Tiongkok.",
+        sentenceWithBlank = "____ 会 画 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "国画。:guóhuà.", "画:huà", "会:huì"),
+        correctAnswer = "爷爷,国画。",
+        audioToSpeak = "爷爷会画国画。"
+    ),
+    Exercise(
         id = "u173_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

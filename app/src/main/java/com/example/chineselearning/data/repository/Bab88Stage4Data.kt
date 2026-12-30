@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u88_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道菜味道很好。",
+        targetPinyin = "Zhèdào cài wèidào hěn hǎo.",
+        targetTranslation = "Masakan ini rasanya sangat enak.",
+        dialogueSpeakerText = "米饭真香啊！",
+        dialogueSpeakerPinyin = "Mǐfàn zhēn xiāng a!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "很:hěn", "这道:Zhèdào", "菜:cài", "味道:wèidào"),
+        correctAnswer = "这道,菜,味道,很,好。",
+        audioToSpeak = "这道菜味道很好。"
+    ),
+    Exercise(
+        id = "u88_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "米饭真香啊！",
+        targetPinyin = "Mǐfàn zhēn xiāng a!",
+        targetTranslation = "Nasinya sungguh harum!",
+        dialogueSpeakerText = "这道菜味道很好。",
+        dialogueSpeakerPinyin = "Zhèdào cài wèidào hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("啊！:a!", "香:xiāng", "米饭:Mǐfàn", "真:zhēn"),
+        correctAnswer = "米饭,真,香,啊！",
+        audioToSpeak = "米饭真香啊！"
+    ),
+    Exercise(
+        id = "u88_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道菜味道很好。",
+        targetPinyin = "Zhèdào cài wèidào hěn hǎo.",
+        targetTranslation = "Masakan ini rasanya sangat enak.",
+        sentenceWithBlank = "____ 菜 味道 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这道:Zhèdào", "好。:hǎo.", "很:hěn", "菜:cài"),
+        correctAnswer = "这道,好。",
+        audioToSpeak = "这道菜味道很好。"
+    ),
+    Exercise(
+        id = "u88_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "米饭真香啊！",
+        targetPinyin = "Mǐfàn zhēn xiāng a!",
+        targetTranslation = "Nasinya sungguh harum!",
+        sentenceWithBlank = "____ 真 香 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("米饭:Mǐfàn", "啊！:a!", "香:xiāng", "真:zhēn"),
+        correctAnswer = "米饭,啊！",
+        audioToSpeak = "米饭真香啊！"
+    ),
+    Exercise(
         id = "u88_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

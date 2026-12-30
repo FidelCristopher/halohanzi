@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u204_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌的节奏非常轻快",
+        targetPinyin = "Zhè shǒu gē de jiézòu fēicháng qīngkuài",
+        targetTranslation = "Irama lagu ini sangat ceria dan ringan.",
+        dialogueSpeakerText = "这部悬疑电影的情节扣人心弦",
+        dialogueSpeakerPinyin = "Zhè bù xuányí diànyǐng de qíngjié kòurénxīnxián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "的:de", "歌:gē", "轻快:qīngkuài", "首:shǒu", "这:Zhè", "节奏:jiézòu"),
+        correctAnswer = "这,首,歌,的,节奏,非常,轻快",
+        audioToSpeak = "这首歌的节奏非常轻快"
+    ),
+    Exercise(
+        id = "u204_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部悬疑电影的情节扣人心弦",
+        targetPinyin = "Zhè bù xuányí diànyǐng de qíngjié kòurénxīnxián",
+        targetTranslation = "Alur cerita film misteri ini sangat menegangkan.",
+        dialogueSpeakerText = "这首歌的节奏非常轻快",
+        dialogueSpeakerPinyin = "Zhè shǒu gē de jiézòu fēicháng qīngkuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("悬疑:xuányí", "这:Zhè", "情节:qíngjié", "的:de", "扣人心弦:kòurénxīnxián", "电影:diànyǐng", "部:bù"),
+        correctAnswer = "这,部,悬疑,电影,的,情节,扣人心弦",
+        audioToSpeak = "这部悬疑电影的情节扣人心弦"
+    ),
+    Exercise(
+        id = "u204_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌的节奏非常轻快",
+        targetPinyin = "Zhè shǒu gē de jiézòu fēicháng qīngkuài",
+        targetTranslation = "Irama lagu ini sangat ceria dan ringan.",
+        sentenceWithBlank = "____ 首 歌 的 节奏 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "轻快:qīngkuài", "非常:fēicháng", "的:de"),
+        correctAnswer = "这,轻快",
+        audioToSpeak = "这首歌的节奏非常轻快"
+    ),
+    Exercise(
+        id = "u204_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部悬疑电影的情节扣人心弦",
+        targetPinyin = "Zhè bù xuányí diànyǐng de qíngjié kòurénxīnxián",
+        targetTranslation = "Alur cerita film misteri ini sangat menegangkan.",
+        sentenceWithBlank = "____ 部 悬疑 电影 的 情节 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "扣人心弦:kòurénxīnxián", "悬疑:xuányí", "情节:qíngjié"),
+        correctAnswer = "这,扣人心弦",
+        audioToSpeak = "这部悬疑电影的情节扣人心弦"
+    ),
+    Exercise(
         id = "u204_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

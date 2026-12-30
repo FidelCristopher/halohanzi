@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u59_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "菜已经熟了。",
+        targetPinyin = "Cài yǐjīng shú le.",
+        targetTranslation = "Masakannya sudah matang.",
+        dialogueSpeakerText = "他一点儿也不笨。",
+        dialogueSpeakerPinyin = "Tā yìdiǎnr yě bú bèn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("熟:shú", "了。:le.", "菜:Cài", "已经:yǐjīng"),
+        correctAnswer = "菜,已经,熟,了。",
+        audioToSpeak = "菜已经熟了。"
+    ),
+    Exercise(
+        id = "u59_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他一点儿也不笨。",
+        targetPinyin = "Tā yìdiǎnr yě bú bèn.",
+        targetTranslation = "Dia sama sekali tidak lamban.",
+        dialogueSpeakerText = "菜已经熟了。",
+        dialogueSpeakerPinyin = "Cài yǐjīng shú le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("笨。:bèn.", "不:bú", "也:yě", "他:Tā", "一点儿:yìdiǎnr"),
+        correctAnswer = "他,一点儿,也,不,笨。",
+        audioToSpeak = "他一点儿也不笨。"
+    ),
+    Exercise(
+        id = "u59_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "菜已经熟了。",
+        targetPinyin = "Cài yǐjīng shú le.",
+        targetTranslation = "Masakannya sudah matang.",
+        sentenceWithBlank = "____ 已经 熟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("菜:Cài", "了。:le.", "熟:shú", "已经:yǐjīng"),
+        correctAnswer = "菜,了。",
+        audioToSpeak = "菜已经熟了。"
+    ),
+    Exercise(
+        id = "u59_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他一点儿也不笨。",
+        targetPinyin = "Tā yìdiǎnr yě bú bèn.",
+        targetTranslation = "Dia sama sekali tidak lamban.",
+        sentenceWithBlank = "____ 一点儿 也 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "笨。:bèn.", "不:bú", "也:yě"),
+        correctAnswer = "他,笨。",
+        audioToSpeak = "他一点儿也不笨。"
+    ),
+    Exercise(
         id = "u59_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

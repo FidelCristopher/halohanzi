@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u246_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "婆婆逢人就夸自己的媳妇勤快",
+        targetPinyin = "Pópo féngrén jiù kuā zìjǐ de xífu qínkuài",
+        targetTranslation = "Ibu mertua selalu memuji menantu perempuannya yang rajin.",
+        dialogueSpeakerText = "周末我去姨家吃了丰盛的午饭",
+        dialogueSpeakerPinyin = "Zhōumò wǒqù yí jiā chī le fēngshèngde wǔfàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "夸:kuā", "婆婆:Pópo", "的:de", "勤快:qínkuài", "媳妇:xífu", "自己:zìjǐ", "逢人:féngrén"),
+        correctAnswer = "婆婆,逢人,就,夸,自己,的,媳妇,勤快",
+        audioToSpeak = "婆婆逢人就夸自己的媳妇勤快。"
+    ),
+    Exercise(
+        id = "u246_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我去姨家吃了丰盛的午饭",
+        targetPinyin = "Zhōumò wǒqù yí jiā chī le fēngshèngde wǔfàn",
+        targetTranslation = "Akhir pekan saya pergi ke rumah tante untuk makan siang yang lezat.",
+        dialogueSpeakerText = "婆婆逢人就夸自己的媳妇勤快",
+        dialogueSpeakerPinyin = "Pópo féngrén jiù kuā zìjǐ de xífu qínkuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "姨:yí", "周末:Zhōumò", "吃:chī", "丰盛的:fēngshèngde", "家:jiā", "我去:wǒqù", "午饭:wǔfàn"),
+        correctAnswer = "周末,我去,姨,家,吃,了,丰盛的,午饭",
+        audioToSpeak = "周末我去姨家吃了丰盛的午饭。"
+    ),
+    Exercise(
+        id = "u246_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "婆婆逢人就夸自己的媳妇勤快",
+        targetPinyin = "Pópo féngrén jiù kuā zìjǐ de xífu qínkuài",
+        targetTranslation = "Ibu mertua selalu memuji menantu perempuannya yang rajin.",
+        sentenceWithBlank = "____ 逢人 就 夸 自己 的 媳妇 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("婆婆:Pópo", "勤快:qínkuài", "就:jiù", "夸:kuā"),
+        correctAnswer = "婆婆,勤快",
+        audioToSpeak = "婆婆逢人就夸自己的媳妇勤快。"
+    ),
+    Exercise(
+        id = "u246_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我去姨家吃了丰盛的午饭",
+        targetPinyin = "Zhōumò wǒqù yí jiā chī le fēngshèngde wǔfàn",
+        targetTranslation = "Akhir pekan saya pergi ke rumah tante untuk makan siang yang lezat.",
+        sentenceWithBlank = "____ 我去 姨 家 吃 了 丰盛的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "午饭:wǔfàn", "了:le", "姨:yí"),
+        correctAnswer = "周末,午饭",
+        audioToSpeak = "周末我去姨家吃了丰盛的午饭。"
+    ),
+    Exercise(
         id = "u246_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

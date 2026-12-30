@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u130_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早餐要有营养。",
+        targetPinyin = "Zǎocān yào yǒu yíngyǎng.",
+        targetTranslation = "Sarapan harus bergizi.",
+        dialogueSpeakerText = "散步有助于消化。",
+        dialogueSpeakerPinyin = "Sànbù yǒuzhùyú xiāohuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "早餐:Zǎocān", "要:yào", "营养。:yíngyǎng."),
+        correctAnswer = "早餐,要,有,营养。",
+        audioToSpeak = "早餐要有营养。"
+    ),
+    Exercise(
+        id = "u130_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "散步有助于消化。",
+        targetPinyin = "Sànbù yǒuzhùyú xiāohuà.",
+        targetTranslation = "Jalan santai membantu pencernaan.",
+        dialogueSpeakerText = "早餐要有营养。",
+        dialogueSpeakerPinyin = "Zǎocān yào yǒu yíngyǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("散步:Sànbù", "消化。:xiāohuà.", "有助于:yǒuzhùyú"),
+        correctAnswer = "散步,有助于,消化。",
+        audioToSpeak = "散步有助于消化。"
+    ),
+    Exercise(
+        id = "u130_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早餐要有营养。",
+        targetPinyin = "Zǎocān yào yǒu yíngyǎng.",
+        targetTranslation = "Sarapan harus bergizi.",
+        sentenceWithBlank = "____ 要 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早餐:Zǎocān", "营养。:yíngyǎng.", "有:yǒu", "要:yào"),
+        correctAnswer = "早餐,营养。",
+        audioToSpeak = "早餐要有营养。"
+    ),
+    Exercise(
+        id = "u130_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "散步有助于消化。",
+        targetPinyin = "Sànbù yǒuzhùyú xiāohuà.",
+        targetTranslation = "Jalan santai membantu pencernaan.",
+        sentenceWithBlank = "____ 有助于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("散步:Sànbù", "消化。:xiāohuà.", "有助于:yǒuzhùyú", "有:yǒu"),
+        correctAnswer = "散步,消化。",
+        audioToSpeak = "散步有助于消化。"
+    ),
+    Exercise(
         id = "u130_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

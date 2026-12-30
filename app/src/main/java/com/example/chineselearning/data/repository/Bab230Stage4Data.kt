@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u230_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "杂交水稻技术为全球粮食安全做出了贡献",
+        targetPinyin = "Zájiāo shuǐdào jìshù wèi quánqiú liángshi ānquán zuòchū le gòngxiàn",
+        targetTranslation = "Teknologi padi hibrida berkontribusi bagi ketahanan pangan dunia.",
+        dialogueSpeakerText = "微风吹过平静的水面泛起了层层波纹",
+        dialogueSpeakerPinyin = "Wēifēng chuī guò píngjìng de shuǐmiàn fànqǐ le céngcéng bōwén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("安全:ānquán", "为:wèi", "全球:quánqiú", "贡献:gòngxiàn", "技术:jìshù", "做出:zuòchū", "杂交:Zájiāo", "粮食:liángshi", "了:le", "水稻:shuǐdào"),
+        correctAnswer = "杂交,水稻,技术,为,全球,粮食,安全,做出,了,贡献",
+        audioToSpeak = "杂交水稻技术为全球粮食安全做出了贡献"
+    ),
+    Exercise(
+        id = "u230_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "微风吹过平静的水面泛起了层层波纹",
+        targetPinyin = "Wēifēng chuī guò píngjìng de shuǐmiàn fànqǐ le céngcéng bōwén",
+        targetTranslation = "Angin sepoi bertiup, permukaan air tenang beriak-riak.",
+        dialogueSpeakerText = "杂交水稻技术为全球粮食安全做出了贡献",
+        dialogueSpeakerPinyin = "Zájiāo shuǐdào jìshù wèi quánqiú liángshi ānquán zuòchū le gòngxiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水面:shuǐmiàn", "过:guò", "吹:chuī", "微风:Wēifēng", "的:de", "层层:céngcéng", "泛起:fànqǐ", "了:le", "平静:píngjìng", "波纹:bōwén"),
+        correctAnswer = "微风,吹,过,平静,的,水面,泛起,了,层层,波纹",
+        audioToSpeak = "微风吹过平静的水面泛起了层层波纹"
+    ),
+    Exercise(
+        id = "u230_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "杂交水稻技术为全球粮食安全做出了贡献",
+        targetPinyin = "Zájiāo shuǐdào jìshù wèi quánqiú liángshi ānquán zuòchū le gòngxiàn",
+        targetTranslation = "Teknologi padi hibrida berkontribusi bagi ketahanan pangan dunia.",
+        sentenceWithBlank = "____ 水稻 技术 为 全球 粮食 安全 做出 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("杂交:Zájiāo", "贡献:gòngxiàn", "安全:ānquán", "为:wèi"),
+        correctAnswer = "杂交,贡献",
+        audioToSpeak = "杂交水稻技术为全球粮食安全做出了贡献"
+    ),
+    Exercise(
+        id = "u230_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "微风吹过平静的水面泛起了层层波纹",
+        targetPinyin = "Wēifēng chuī guò píngjìng de shuǐmiàn fànqǐ le céngcéng bōwén",
+        targetTranslation = "Angin sepoi bertiup, permukaan air tenang beriak-riak.",
+        sentenceWithBlank = "____ 吹 过 平静 的 水面 泛起 了 层层 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("微风:Wēifēng", "波纹:bōwén", "水面:shuǐmiàn", "过:guò"),
+        correctAnswer = "微风,波纹",
+        audioToSpeak = "微风吹过平静的水面泛起了层层波纹"
+    ),
+    Exercise(
         id = "u230_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

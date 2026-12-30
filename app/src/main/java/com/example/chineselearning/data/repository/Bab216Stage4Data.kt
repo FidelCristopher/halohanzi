@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u216_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "自然博物馆里展出了珍贵的恐龙化石",
+        targetPinyin = "Zìrán bówùguǎn lǐ zhǎnchū le zhēnguì de kǒnglóng huàshí",
+        targetTranslation = "Museum alam memamerkan fosil dinosaurus yang berharga.",
+        dialogueSpeakerText = "天空中的云朵形态各异非常好看",
+        dialogueSpeakerPinyin = "Tiānkōng zhōng de yúnduǒ xíngtài gèyì fēicháng hǎokàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "里:lǐ", "博物馆:bówùguǎn", "珍贵:zhēnguì", "恐龙:kǒnglóng", "化石:huàshí", "展出:zhǎnchū", "的:de", "自然:Zìrán"),
+        correctAnswer = "自然,博物馆,里,展出,了,珍贵,的,恐龙,化石",
+        audioToSpeak = "自然博物馆里展出了珍贵的恐龙化石"
+    ),
+    Exercise(
+        id = "u216_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天空中的云朵形态各异非常好看",
+        targetPinyin = "Tiānkōng zhōng de yúnduǒ xíngtài gèyì fēicháng hǎokàn",
+        targetTranslation = "Awan di langit bentuknya bermacam-macam sangat indah.",
+        dialogueSpeakerText = "自然博物馆里展出了珍贵的恐龙化石",
+        dialogueSpeakerPinyin = "Zìrán bówùguǎn lǐ zhǎnchū le zhēnguì de kǒnglóng huàshí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("各异:gèyì", "中:zhōng", "非常:fēicháng", "天空:Tiānkōng", "形态:xíngtài", "云朵:yúnduǒ", "好看:hǎokàn", "的:de"),
+        correctAnswer = "天空,中,的,云朵,形态,各异,非常,好看",
+        audioToSpeak = "天空中的云朵形态各异非常好看"
+    ),
+    Exercise(
+        id = "u216_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "自然博物馆里展出了珍贵的恐龙化石",
+        targetPinyin = "Zìrán bówùguǎn lǐ zhǎnchū le zhēnguì de kǒnglóng huàshí",
+        targetTranslation = "Museum alam memamerkan fosil dinosaurus yang berharga.",
+        sentenceWithBlank = "____ 博物馆 里 展出 了 珍贵 的 恐龙 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("自然:Zìrán", "化石:huàshí", "了:le", "里:lǐ"),
+        correctAnswer = "自然,化石",
+        audioToSpeak = "自然博物馆里展出了珍贵的恐龙化石"
+    ),
+    Exercise(
+        id = "u216_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天空中的云朵形态各异非常好看",
+        targetPinyin = "Tiānkōng zhōng de yúnduǒ xíngtài gèyì fēicháng hǎokàn",
+        targetTranslation = "Awan di langit bentuknya bermacam-macam sangat indah.",
+        sentenceWithBlank = "____ 中 的 云朵 形态 各异 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天空:Tiānkōng", "好看:hǎokàn", "各异:gèyì", "中:zhōng"),
+        correctAnswer = "天空,好看",
+        audioToSpeak = "天空中的云朵形态各异非常好看"
+    ),
+    Exercise(
         id = "u216_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

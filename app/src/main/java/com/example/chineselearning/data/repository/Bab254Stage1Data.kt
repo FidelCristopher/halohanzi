@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab254Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u254_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "团队冷静应对顺利化解了这次危机",
+        targetPinyin = "Tuánduì lěngjìng yìngduì shùnlì huàjiě le zhècì wēijī",
+        targetTranslation = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini.",
+        dialogueSpeakerText = "有什么想法直接说出来免得产生误解",
+        dialogueSpeakerPinyin = "Yǒu shénme xiǎngfǎ zhíjiē shuōchūlái miǎnde chǎnshēng wùjiě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("团队:Tuánduì", "危机:wēijī", "化解:huàjiě", "顺利:shùnlì", "这次:zhècì", "了:le", "冷静:lěngjìng", "应对:yìngduì"),
+        correctAnswer = "团队,冷静,应对,顺利,化解,了,这次,危机",
+        audioToSpeak = "团队冷静应对顺利化解了这次危机。"
+    ),
+    Exercise(
+        id = "u254_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有什么想法直接说出来免得产生误解",
+        targetPinyin = "Yǒu shénme xiǎngfǎ zhíjiē shuōchūlái miǎnde chǎnshēng wùjiě",
+        targetTranslation = "Kalau ada pikiran langsung sampaikan agar tidak timbul salah paham.",
+        dialogueSpeakerText = "团队冷静应对顺利化解了这次危机",
+        dialogueSpeakerPinyin = "Tuánduì lěngjìng yìngduì shùnlì huàjiě le zhècì wēijī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("说出来:shuōchūlái", "想法:xiǎngfǎ", "误解:wùjiě", "什么:shénme", "有:Yǒu", "产生:chǎnshēng", "直接:zhíjiē", "免得:miǎnde"),
+        correctAnswer = "有,什么,想法,直接,说出来,免得,产生,误解",
+        audioToSpeak = "有什么想法直接说出来免得产生误解。"
+    ),
+    Exercise(
+        id = "u254_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "团队冷静应对顺利化解了这次危机",
+        targetPinyin = "Tuánduì lěngjìng yìngduì shùnlì huàjiě le zhècì wēijī",
+        targetTranslation = "Tim merespons dengan tenang dan berhasil mengatasi krisis ini.",
+        sentenceWithBlank = "____ 冷静 应对 顺利 化解 了 这次 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("团队:Tuánduì", "危机:wēijī", "化解:huàjiě", "顺利:shùnlì"),
+        correctAnswer = "团队,危机",
+        audioToSpeak = "团队冷静应对顺利化解了这次危机。"
+    ),
+    Exercise(
+        id = "u254_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有什么想法直接说出来免得产生误解",
+        targetPinyin = "Yǒu shénme xiǎngfǎ zhíjiē shuōchūlái miǎnde chǎnshēng wùjiě",
+        targetTranslation = "Kalau ada pikiran langsung sampaikan agar tidak timbul salah paham.",
+        sentenceWithBlank = "____ 什么 想法 直接 说出来 免得 产生 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "误解:wùjiě", "说出来:shuōchūlái", "想法:xiǎngfǎ"),
+        correctAnswer = "有,误解",
+        audioToSpeak = "有什么想法直接说出来免得产生误解。"
+    ),
+    Exercise(
         id = "u254_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

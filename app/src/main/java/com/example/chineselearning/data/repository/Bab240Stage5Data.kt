@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u240_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到分歧要冷静沟通不要争吵",
+        targetPinyin = "Yùdào fēnqí yào lěngjìng gōutōng búyào zhēngchǎo",
+        targetTranslation = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar.",
+        dialogueSpeakerText = "两支强队正在决赛中争夺冠军",
+        dialogueSpeakerPinyin = "Liǎngzhī qiángduì zhèngzài juésài zhōng zhēngduó guànjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "分歧:fēnqí", "沟通:gōutōng", "遇到:Yùdào", "冷静:lěngjìng", "争吵:zhēngchǎo", "不要:búyào"),
+        correctAnswer = "遇到,分歧,要,冷静,沟通,不要,争吵",
+        audioToSpeak = "遇到分歧要冷静沟通不要争吵。"
+    ),
+    Exercise(
+        id = "u240_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两支强队正在决赛中争夺冠军",
+        targetPinyin = "Liǎngzhī qiángduì zhèngzài juésài zhōng zhēngduó guànjūn",
+        targetTranslation = "Dua tim kuat sedang memperebutkan gelar juara di babak final.",
+        dialogueSpeakerText = "遇到分歧要冷静沟通不要争吵",
+        dialogueSpeakerPinyin = "Yùdào fēnqí yào lěngjìng gōutōng búyào zhēngchǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "强队:qiángduì", "两支:Liǎngzhī", "争夺:zhēngduó", "决赛:juésài", "中:zhōng", "冠军:guànjūn"),
+        correctAnswer = "两支,强队,正在,决赛,中,争夺,冠军",
+        audioToSpeak = "两支强队正在决赛中争夺冠军。"
+    ),
+    Exercise(
+        id = "u240_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到分歧要冷静沟通不要争吵",
+        targetPinyin = "Yùdào fēnqí yào lěngjìng gōutōng búyào zhēngchǎo",
+        targetTranslation = "Saat ada perbedaan pendapat, komunikasikan dengan tenang jangan bertengkar.",
+        sentenceWithBlank = "____ 分歧 要 冷静 沟通 不要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "争吵:zhēngchǎo", "要:yào", "分歧:fēnqí"),
+        correctAnswer = "遇到,争吵",
+        audioToSpeak = "遇到分歧要冷静沟通不要争吵。"
+    ),
+    Exercise(
+        id = "u240_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两支强队正在决赛中争夺冠军",
+        targetPinyin = "Liǎngzhī qiángduì zhèngzài juésài zhōng zhēngduó guànjūn",
+        targetTranslation = "Dua tim kuat sedang memperebutkan gelar juara di babak final.",
+        sentenceWithBlank = "____ 强队 正在 决赛 中 争夺 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两支:Liǎngzhī", "冠军:guànjūn", "正在:zhèngzài", "强队:qiángduì"),
+        correctAnswer = "两支,冠军",
+        audioToSpeak = "两支强队正在决赛中争夺冠军。"
+    ),
+    Exercise(
         id = "u240_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

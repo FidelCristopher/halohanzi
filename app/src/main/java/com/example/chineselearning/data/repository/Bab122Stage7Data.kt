@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u122_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间非常宝贵。",
+        targetPinyin = "Shíjiān fēicháng bǎoguì.",
+        targetTranslation = "Waktu sangatlah berharga.",
+        dialogueSpeakerText = "这是珍贵的礼物。",
+        dialogueSpeakerPinyin = "Zhè shì zhēnguì de lǐwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时间:Shíjiān", "宝贵。:bǎoguì.", "非常:fēicháng"),
+        correctAnswer = "时间,非常,宝贵。",
+        audioToSpeak = "时间非常宝贵。"
+    ),
+    Exercise(
+        id = "u122_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是珍贵的礼物。",
+        targetPinyin = "Zhè shì zhēnguì de lǐwù.",
+        targetTranslation = "Ini adalah hadiah yang berharga.",
+        dialogueSpeakerText = "时间非常宝贵。",
+        dialogueSpeakerPinyin = "Shíjiān fēicháng bǎoguì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "这:Zhè", "是:shì", "珍贵:zhēnguì", "礼物。:lǐwù."),
+        correctAnswer = "这,是,珍贵,的,礼物。",
+        audioToSpeak = "这是珍贵的礼物。"
+    ),
+    Exercise(
+        id = "u122_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间非常宝贵。",
+        targetPinyin = "Shíjiān fēicháng bǎoguì.",
+        targetTranslation = "Waktu sangatlah berharga.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "宝贵。:bǎoguì.", "非常:fēicháng", "的:de"),
+        correctAnswer = "时间,宝贵。",
+        audioToSpeak = "时间非常宝贵。"
+    ),
+    Exercise(
+        id = "u122_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是珍贵的礼物。",
+        targetPinyin = "Zhè shì zhēnguì de lǐwù.",
+        targetTranslation = "Ini adalah hadiah yang berharga.",
+        sentenceWithBlank = "____ 是 珍贵 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "礼物。:lǐwù.", "的:de", "是:shì"),
+        correctAnswer = "这,礼物。",
+        audioToSpeak = "这是珍贵的礼物。"
+    ),
+    Exercise(
         id = "u122_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

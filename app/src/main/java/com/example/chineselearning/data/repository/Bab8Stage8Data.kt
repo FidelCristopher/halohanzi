@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u8_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了一些菜",
+        targetPinyin = "Wǒ mǎi le yìxiē cài",
+        targetTranslation = "Saya membeli beberapa sayuran.",
+        dialogueSpeakerText = "这个蛋糕吃了一半",
+        dialogueSpeakerPinyin = "Zhègè dàngāo chī le yíbàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一些:yìxiē", "了:le", "我:Wǒ", "菜:cài", "买:mǎi"),
+        correctAnswer = "我,买,了,一些,菜",
+        audioToSpeak = "我买了一些菜。"
+    ),
+    Exercise(
+        id = "u8_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个蛋糕吃了一半",
+        targetPinyin = "Zhègè dàngāo chī le yíbàn",
+        targetTranslation = "Kue ini sudah dimakan separuh.",
+        dialogueSpeakerText = "我买了一些菜",
+        dialogueSpeakerPinyin = "Wǒ mǎi le yìxiē cài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "蛋糕:dàngāo", "了:le", "这个:Zhègè", "一半:yíbàn"),
+        correctAnswer = "这个,蛋糕,吃,了,一半",
+        audioToSpeak = "这个蛋糕吃了一半。"
+    ),
+    Exercise(
+        id = "u8_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了一些菜",
+        targetPinyin = "Wǒ mǎi le yìxiē cài",
+        targetTranslation = "Saya membeli beberapa sayuran.",
+        sentenceWithBlank = "____ 买 了 一些 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "菜:cài", "一些:yìxiē", "了:le"),
+        correctAnswer = "我,菜",
+        audioToSpeak = "我买了一些菜。"
+    ),
+    Exercise(
+        id = "u8_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个蛋糕吃了一半",
+        targetPinyin = "Zhègè dàngāo chī le yíbàn",
+        targetTranslation = "Kue ini sudah dimakan separuh.",
+        sentenceWithBlank = "____ 蛋糕 吃 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "一半:yíbàn", "吃:chī", "蛋糕:dàngāo"),
+        correctAnswer = "这个,一半",
+        audioToSpeak = "这个蛋糕吃了一半。"
+    ),
+    Exercise(
         id = "u8_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

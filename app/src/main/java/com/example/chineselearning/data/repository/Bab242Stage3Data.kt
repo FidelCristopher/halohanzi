@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab242Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u242_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了这本词典的最新修订版",
+        targetPinyin = "Wǒ mǎile zhèběn cídiǎn de zuìxīn xiūdìng bǎn",
+        targetTranslation = "Saya membeli edisi revisi terbaru dari kamus ini.",
+        dialogueSpeakerText = "请把手机软件更新到最新版本",
+        dialogueSpeakerPinyin = "Qǐng bǎ shǒujī ruǎnjiàn gēngxīn dào zuìxīn bǎnběn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这本:zhèběn", "版:bǎn", "修订:xiūdìng", "最新:zuìxīn", "词典:cídiǎn", "我:Wǒ", "的:de", "买了:mǎile"),
+        correctAnswer = "我,买了,这本,词典,的,最新,修订,版",
+        audioToSpeak = "我买了这本词典的最新修订版。"
+    ),
+    Exercise(
+        id = "u242_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把手机软件更新到最新版本",
+        targetPinyin = "Qǐng bǎ shǒujī ruǎnjiàn gēngxīn dào zuìxīn bǎnběn",
+        targetTranslation = "Silakan perbarui aplikasi ponsel ke versi terbaru.",
+        dialogueSpeakerText = "我买了这本词典的最新修订版",
+        dialogueSpeakerPinyin = "Wǒ mǎile zhèběn cídiǎn de zuìxīn xiūdìng bǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("更新:gēngxīn", "把:bǎ", "到:dào", "最新:zuìxīn", "版本:bǎnběn", "请:Qǐng", "软件:ruǎnjiàn", "手机:shǒujī"),
+        correctAnswer = "请,把,手机,软件,更新,到,最新,版本",
+        audioToSpeak = "请把手机软件更新到最新版本。"
+    ),
+    Exercise(
+        id = "u242_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了这本词典的最新修订版",
+        targetPinyin = "Wǒ mǎile zhèběn cídiǎn de zuìxīn xiūdìng bǎn",
+        targetTranslation = "Saya membeli edisi revisi terbaru dari kamus ini.",
+        sentenceWithBlank = "____ 买了 这本 词典 的 最新 修订 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "版:bǎn", "这本:zhèběn", "修订:xiūdìng"),
+        correctAnswer = "我,版",
+        audioToSpeak = "我买了这本词典的最新修订版。"
+    ),
+    Exercise(
+        id = "u242_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把手机软件更新到最新版本",
+        targetPinyin = "Qǐng bǎ shǒujī ruǎnjiàn gēngxīn dào zuìxīn bǎnběn",
+        targetTranslation = "Silakan perbarui aplikasi ponsel ke versi terbaru.",
+        sentenceWithBlank = "____ 把 手机 软件 更新 到 最新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "版本:bǎnběn", "更新:gēngxīn", "把:bǎ"),
+        correctAnswer = "请,版本",
+        audioToSpeak = "请把手机软件更新到最新版本。"
+    ),
+    Exercise(
         id = "u242_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

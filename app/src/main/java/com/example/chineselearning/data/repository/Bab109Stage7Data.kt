@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u109_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件衣服很薄。",
+        targetPinyin = "Zhè jiàn yīfu hěn báo.",
+        targetTranslation = "Baju ini sangat tipis.",
+        dialogueSpeakerText = "这个箱子太沉了。",
+        dialogueSpeakerPinyin = "Zhège xiāngzi tài chén le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("件:jiàn", "衣服:yīfu", "薄。:báo.", "很:hěn", "这:Zhè"),
+        correctAnswer = "这,件,衣服,很,薄。",
+        audioToSpeak = "这件衣服很薄。"
+    ),
+    Exercise(
+        id = "u109_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个箱子太沉了。",
+        targetPinyin = "Zhège xiāngzi tài chén le.",
+        targetTranslation = "Koper ini terlalu berat.",
+        dialogueSpeakerText = "这件衣服很薄。",
+        dialogueSpeakerPinyin = "Zhè jiàn yīfu hěn báo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("箱子:xiāngzi", "了。:le.", "这个:Zhège", "太:tài", "沉:chén"),
+        correctAnswer = "这个,箱子,太,沉,了。",
+        audioToSpeak = "这个箱子太沉了。"
+    ),
+    Exercise(
+        id = "u109_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件衣服很薄。",
+        targetPinyin = "Zhè jiàn yīfu hěn báo.",
+        targetTranslation = "Baju ini sangat tipis.",
+        sentenceWithBlank = "____ 件 衣服 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "薄。:báo.", "件:jiàn", "衣服:yīfu"),
+        correctAnswer = "这,薄。",
+        audioToSpeak = "这件衣服很薄。"
+    ),
+    Exercise(
+        id = "u109_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个箱子太沉了。",
+        targetPinyin = "Zhège xiāngzi tài chén le.",
+        targetTranslation = "Koper ini terlalu berat.",
+        sentenceWithBlank = "____ 箱子 太 沉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "了。:le.", "箱子:xiāngzi", "太:tài"),
+        correctAnswer = "这个,了。",
+        audioToSpeak = "这个箱子太沉了。"
+    ),
+    Exercise(
         id = "u109_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

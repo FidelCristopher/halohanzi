@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u51_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别着急还有充足时间",
+        targetPinyin = "Bié zháojí háiyǒu chōngzú shíjiān",
+        targetTranslation = "Jangan panik, masih ada cukup waktu.",
+        dialogueSpeakerText = "小狗胆子小怕打雷声",
+        dialogueSpeakerPinyin = "Xiǎogǒu dǎnzi xiǎopà dǎléi shēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:Bié", "还有:háiyǒu", "着急:zháojí", "时间:shíjiān", "充足:chōngzú"),
+        correctAnswer = "别,着急,还有,充足,时间",
+        audioToSpeak = "别着急还有充足时间。"
+    ),
+    Exercise(
+        id = "u51_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗胆子小怕打雷声",
+        targetPinyin = "Xiǎogǒu dǎnzi xiǎopà dǎléi shēng",
+        targetTranslation = "Anjing kecil itu penakut, takut suara petir.",
+        dialogueSpeakerText = "别着急还有充足时间",
+        dialogueSpeakerPinyin = "Bié zháojí háiyǒu chōngzú shíjiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打雷:dǎléi", "声:shēng", "小怕:xiǎopà", "胆子:dǎnzi", "小狗:Xiǎogǒu"),
+        correctAnswer = "小狗,胆子,小怕,打雷,声",
+        audioToSpeak = "小狗胆子小怕打雷声。"
+    ),
+    Exercise(
+        id = "u51_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别着急还有充足时间",
+        targetPinyin = "Bié zháojí háiyǒu chōngzú shíjiān",
+        targetTranslation = "Jangan panik, masih ada cukup waktu.",
+        sentenceWithBlank = "____ 着急 还有 充足 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "时间:shíjiān", "还有:háiyǒu", "着急:zháojí"),
+        correctAnswer = "别,时间",
+        audioToSpeak = "别着急还有充足时间。"
+    ),
+    Exercise(
+        id = "u51_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗胆子小怕打雷声",
+        targetPinyin = "Xiǎogǒu dǎnzi xiǎopà dǎléi shēng",
+        targetTranslation = "Anjing kecil itu penakut, takut suara petir.",
+        sentenceWithBlank = "____ 胆子 小怕 打雷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "声:shēng", "打雷:dǎléi", "小怕:xiǎopà"),
+        correctAnswer = "小狗,声",
+        audioToSpeak = "小狗胆子小怕打雷声。"
+    ),
+    Exercise(
         id = "u51_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

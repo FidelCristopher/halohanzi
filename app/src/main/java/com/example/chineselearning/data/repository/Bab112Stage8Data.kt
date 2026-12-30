@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u112_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请重复一遍。",
+        targetPinyin = "Qǐng chóngfù yī biàn.",
+        targetTranslation = "Tolong ulangi satu kali.",
+        dialogueSpeakerText = "我想退这张票。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng tuì zhèzhāng piào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "一:yī", "重复:chóngfù", "遍。:biàn."),
+        correctAnswer = "请,重复,一,遍。",
+        audioToSpeak = "请重复一遍。"
+    ),
+    Exercise(
+        id = "u112_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想退这张票。",
+        targetPinyin = "Wǒ xiǎng tuì zhèzhāng piào.",
+        targetTranslation = "Aku ingin mengembalikan tiket ini.",
+        dialogueSpeakerText = "请重复一遍。",
+        dialogueSpeakerPinyin = "Qǐng chóngfù yī biàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "想:xiǎng", "这张:zhèzhāng", "退:tuì", "票。:piào."),
+        correctAnswer = "我,想,退,这张,票。",
+        audioToSpeak = "我想退这张票。"
+    ),
+    Exercise(
+        id = "u112_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请重复一遍。",
+        targetPinyin = "Qǐng chóngfù yī biàn.",
+        targetTranslation = "Tolong ulangi satu kali.",
+        sentenceWithBlank = "____ 重复 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "遍。:biàn.", "一:yī", "重复:chóngfù"),
+        correctAnswer = "请,遍。",
+        audioToSpeak = "请重复一遍。"
+    ),
+    Exercise(
+        id = "u112_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想退这张票。",
+        targetPinyin = "Wǒ xiǎng tuì zhèzhāng piào.",
+        targetTranslation = "Aku ingin mengembalikan tiket ini.",
+        sentenceWithBlank = "____ 想 退 这张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "票。:piào.", "想:xiǎng", "这张:zhèzhāng"),
+        correctAnswer = "我,票。",
+        audioToSpeak = "我想退这张票。"
+    ),
+    Exercise(
         id = "u112_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

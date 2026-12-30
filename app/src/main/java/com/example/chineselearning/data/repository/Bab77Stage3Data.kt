@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u77_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛暂停了。",
+        targetPinyin = "Bǐsài zàntíng le.",
+        targetTranslation = "Pertandingan dijeda sementara.",
+        dialogueSpeakerText = "他的动作很快。",
+        dialogueSpeakerPinyin = "Tā de dòngzuò hěn kuài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("暂停:zàntíng", "比赛:Bǐsài", "了。:le."),
+        correctAnswer = "比赛,暂停,了。",
+        audioToSpeak = "比赛暂停了。"
+    ),
+    Exercise(
+        id = "u77_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的动作很快。",
+        targetPinyin = "Tā de dòngzuò hěn kuài.",
+        targetTranslation = "Gerakannya sangat cepat.",
+        dialogueSpeakerText = "比赛暂停了。",
+        dialogueSpeakerPinyin = "Bǐsài zàntíng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "快。:kuài.", "动作:dòngzuò", "很:hěn", "的:de"),
+        correctAnswer = "他,的,动作,很,快。",
+        audioToSpeak = "他的动作很快。"
+    ),
+    Exercise(
+        id = "u77_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛暂停了。",
+        targetPinyin = "Bǐsài zàntíng le.",
+        targetTranslation = "Pertandingan dijeda sementara.",
+        sentenceWithBlank = "____ 暂停 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "了。:le.", "暂停:zàntíng", "他:Tā"),
+        correctAnswer = "比赛,了。",
+        audioToSpeak = "比赛暂停了。"
+    ),
+    Exercise(
+        id = "u77_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的动作很快。",
+        targetPinyin = "Tā de dòngzuò hěn kuài.",
+        targetTranslation = "Gerakannya sangat cepat.",
+        sentenceWithBlank = "____ 的 动作 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "快。:kuài.", "动作:dòngzuò", "很:hěn"),
+        correctAnswer = "他,快。",
+        audioToSpeak = "他的动作很快。"
+    ),
+    Exercise(
         id = "u77_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

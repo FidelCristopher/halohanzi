@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u232_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每一道工序都要严格检查",
+        targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
+        targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+        dialogueSpeakerText = "简化流程后工作效率提高了",
+        dialogueSpeakerPinyin = "Jiǎnhuà liúchéng hòu gōngzuò xiàolǜ tígāo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yí", "都:dōu", "要:yào", "检查:jiǎnchá", "每:Měi", "严格:yángé", "工序:gōngxù", "道:dào"),
+        correctAnswer = "每,一,道,工序,都,要,严格,检查",
+        audioToSpeak = "每一道工序都要严格检查。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "简化流程后工作效率提高了",
+        targetPinyin = "Jiǎnhuà liúchéng hòu gōngzuò xiàolǜ tígāo le",
+        targetTranslation = "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
+        dialogueSpeakerText = "每一道工序都要严格检查",
+        dialogueSpeakerPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "提高:tígāo", "简化:Jiǎnhuà", "效率:xiàolǜ", "后:hòu", "流程:liúchéng", "工作:gōngzuò"),
+        correctAnswer = "简化,流程,后,工作,效率,提高,了",
+        audioToSpeak = "简化流程后工作效率提高了。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每一道工序都要严格检查",
+        targetPinyin = "Měi yí dào gōngxù dōu yào yángé jiǎnchá",
+        targetTranslation = "Setiap tahap pengerjaan harus diperiksa dengan ketat.",
+        sentenceWithBlank = "____ 一 道 工序 都 要 严格 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每:Měi", "检查:jiǎnchá", "一:yí", "都:dōu"),
+        correctAnswer = "每,检查",
+        audioToSpeak = "每一道工序都要严格检查。"
+    ),
+    Exercise(
+        id = "u232_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "简化流程后工作效率提高了",
+        targetPinyin = "Jiǎnhuà liúchéng hòu gōngzuò xiàolǜ tígāo le",
+        targetTranslation = "Setelah alur kerja disederhanakan, efisiensi kerja meningkat.",
+        sentenceWithBlank = "____ 流程 后 工作 效率 提高 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("简化:Jiǎnhuà", "了:le", "提高:tígāo", "效率:xiàolǜ"),
+        correctAnswer = "简化,了",
+        audioToSpeak = "简化流程后工作效率提高了。"
+    ),
+    Exercise(
         id = "u232_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

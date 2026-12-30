@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u132_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公共场所禁止吸烟。",
+        targetPinyin = "Gōnggòng chǎngsuǒ jìnzhǐ xīyān.",
+        targetTranslation = "Di tempat umum dilarang merokok.",
+        dialogueSpeakerText = "职场竞争很激烈。",
+        dialogueSpeakerPinyin = "Zhíchǎng jìngzhēng hěn jīliè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公共:Gōnggòng", "场所:chǎngsuǒ", "吸烟。:xīyān.", "禁止:jìnzhǐ"),
+        correctAnswer = "公共,场所,禁止,吸烟。",
+        audioToSpeak = "公共场所禁止吸烟。"
+    ),
+    Exercise(
+        id = "u132_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "职场竞争很激烈。",
+        targetPinyin = "Zhíchǎng jìngzhēng hěn jīliè.",
+        targetTranslation = "Persaingan di dunia kerja sangat sengit.",
+        dialogueSpeakerText = "公共场所禁止吸烟。",
+        dialogueSpeakerPinyin = "Gōnggòng chǎngsuǒ jìnzhǐ xīyān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("职场:Zhíchǎng", "很:hěn", "竞争:jìngzhēng", "激烈。:jīliè."),
+        correctAnswer = "职场,竞争,很,激烈。",
+        audioToSpeak = "职场竞争很激烈。"
+    ),
+    Exercise(
+        id = "u132_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公共场所禁止吸烟。",
+        targetPinyin = "Gōnggòng chǎngsuǒ jìnzhǐ xīyān.",
+        targetTranslation = "Di tempat umum dilarang merokok.",
+        sentenceWithBlank = "____ 场所 禁止 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公共:Gōnggòng", "吸烟。:xīyān.", "场所:chǎngsuǒ", "禁止:jìnzhǐ"),
+        correctAnswer = "公共,吸烟。",
+        audioToSpeak = "公共场所禁止吸烟。"
+    ),
+    Exercise(
+        id = "u132_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "职场竞争很激烈。",
+        targetPinyin = "Zhíchǎng jìngzhēng hěn jīliè.",
+        targetTranslation = "Persaingan di dunia kerja sangat sengit.",
+        sentenceWithBlank = "____ 竞争 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("职场:Zhíchǎng", "激烈。:jīliè.", "很:hěn", "竞争:jìngzhēng"),
+        correctAnswer = "职场,激烈。",
+        audioToSpeak = "职场竞争很激烈。"
+    ),
+    Exercise(
         id = "u132_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

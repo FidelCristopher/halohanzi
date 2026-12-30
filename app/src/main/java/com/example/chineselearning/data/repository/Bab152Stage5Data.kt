@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u152_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在网上搜索资料。",
+        targetPinyin = "Wǒ zài wǎngshàng sōusuǒ zīliào.",
+        targetTranslation = "Saya mencari bahan di internet.",
+        dialogueSpeakerText = "主持人宣布了结果。",
+        dialogueSpeakerPinyin = "Zhǔchírén xuānbù le jiéguǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("网上:wǎngshàng", "我:Wǒ", "资料。:zīliào.", "搜索:sōusuǒ", "在:zài"),
+        correctAnswer = "我,在,网上,搜索,资料。",
+        audioToSpeak = "我在网上搜索资料。"
+    ),
+    Exercise(
+        id = "u152_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "主持人宣布了结果。",
+        targetPinyin = "Zhǔchírén xuānbù le jiéguǒ.",
+        targetTranslation = "Pembawa acara mengumumkan hasilnya.",
+        dialogueSpeakerText = "我在网上搜索资料。",
+        dialogueSpeakerPinyin = "Wǒ zài wǎngshàng sōusuǒ zīliào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("主持人:Zhǔchírén", "了:le", "结果。:jiéguǒ.", "宣布:xuānbù"),
+        correctAnswer = "主持人,宣布,了,结果。",
+        audioToSpeak = "主持人宣布了结果。"
+    ),
+    Exercise(
+        id = "u152_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在网上搜索资料。",
+        targetPinyin = "Wǒ zài wǎngshàng sōusuǒ zīliào.",
+        targetTranslation = "Saya mencari bahan di internet.",
+        sentenceWithBlank = "____ 在 网上 搜索 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "资料。:zīliào.", "网上:wǎngshàng", "搜索:sōusuǒ"),
+        correctAnswer = "我,资料。",
+        audioToSpeak = "我在网上搜索资料。"
+    ),
+    Exercise(
+        id = "u152_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "主持人宣布了结果。",
+        targetPinyin = "Zhǔchírén xuānbù le jiéguǒ.",
+        targetTranslation = "Pembawa acara mengumumkan hasilnya.",
+        sentenceWithBlank = "____ 宣布 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("主持人:Zhǔchírén", "结果。:jiéguǒ.", "了:le", "宣布:xuānbù"),
+        correctAnswer = "主持人,结果。",
+        audioToSpeak = "主持人宣布了结果。"
+    ),
+    Exercise(
         id = "u152_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u63_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这篇文章很短。",
+        targetPinyin = "Zhè piān wénzhāng hěn duǎn.",
+        targetTranslation = "Artikel ini sangat pendek.",
+        dialogueSpeakerText = "我正在写作文。",
+        dialogueSpeakerPinyin = "Wǒ zhèngzài xiě zuòwén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("短。:duǎn.", "很:hěn", "这:Zhè", "篇:piān", "文章:wénzhāng"),
+        correctAnswer = "这,篇,文章,很,短。",
+        audioToSpeak = "这篇文章很短。"
+    ),
+    Exercise(
+        id = "u63_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我正在写作文。",
+        targetPinyin = "Wǒ zhèngzài xiě zuòwén.",
+        targetTranslation = "Saya sedang menulis karangan.",
+        dialogueSpeakerText = "这篇文章很短。",
+        dialogueSpeakerPinyin = "Zhè piān wénzhāng hěn duǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("作文。:zuòwén.", "我:Wǒ", "正在:zhèngzài", "写:xiě"),
+        correctAnswer = "我,正在,写,作文。",
+        audioToSpeak = "我正在写作文。"
+    ),
+    Exercise(
+        id = "u63_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这篇文章很短。",
+        targetPinyin = "Zhè piān wénzhāng hěn duǎn.",
+        targetTranslation = "Artikel ini sangat pendek.",
+        sentenceWithBlank = "____ 篇 文章 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "短。:duǎn.", "很:hěn", "篇:piān"),
+        correctAnswer = "这,短。",
+        audioToSpeak = "这篇文章很短。"
+    ),
+    Exercise(
+        id = "u63_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我正在写作文。",
+        targetPinyin = "Wǒ zhèngzài xiě zuòwén.",
+        targetTranslation = "Saya sedang menulis karangan.",
+        sentenceWithBlank = "____ 正在 写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "作文。:zuòwén.", "正在:zhèngzài", "写:xiě"),
+        correctAnswer = "我,作文。",
+        audioToSpeak = "我正在写作文。"
+    ),
+    Exercise(
         id = "u63_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

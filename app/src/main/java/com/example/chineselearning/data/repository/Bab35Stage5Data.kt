@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u35_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我帮你搬箱子",
+        targetPinyin = "Wǒ bāng nǐ bān xiāngzi",
+        targetTranslation = "Saya bantu kamu mengangkat kotak.",
+        dialogueSpeakerText = "钥匙放在桌子上",
+        dialogueSpeakerPinyin = "Yàoshi fàng zài zhuōzi shàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "箱子:xiāngzi", "帮:bāng", "搬:bān", "你:nǐ"),
+        correctAnswer = "我,帮,你,搬,箱子",
+        audioToSpeak = "我帮你搬箱子。"
+    ),
+    Exercise(
+        id = "u35_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "钥匙放在桌子上",
+        targetPinyin = "Yàoshi fàng zài zhuōzi shàng",
+        targetTranslation = "Kunci ditaruh di atas meja.",
+        dialogueSpeakerText = "我帮你搬箱子",
+        dialogueSpeakerPinyin = "Wǒ bāng nǐ bān xiāngzi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上:shàng", "放:fàng", "桌子:zhuōzi", "在:zài", "钥匙:Yàoshi"),
+        correctAnswer = "钥匙,放,在,桌子,上",
+        audioToSpeak = "钥匙放在桌子上。"
+    ),
+    Exercise(
+        id = "u35_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我帮你搬箱子",
+        targetPinyin = "Wǒ bāng nǐ bān xiāngzi",
+        targetTranslation = "Saya bantu kamu mengangkat kotak.",
+        sentenceWithBlank = "____ 帮 你 搬 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "箱子:xiāngzi", "帮:bāng", "搬:bān"),
+        correctAnswer = "我,箱子",
+        audioToSpeak = "我帮你搬箱子。"
+    ),
+    Exercise(
+        id = "u35_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "钥匙放在桌子上",
+        targetPinyin = "Yàoshi fàng zài zhuōzi shàng",
+        targetTranslation = "Kunci ditaruh di atas meja.",
+        sentenceWithBlank = "____ 放 在 桌子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("钥匙:Yàoshi", "上:shàng", "放:fàng", "桌子:zhuōzi"),
+        correctAnswer = "钥匙,上",
+        audioToSpeak = "钥匙放在桌子上。"
+    ),
+    Exercise(
         id = "u35_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

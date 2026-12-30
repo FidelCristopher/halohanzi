@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u92_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们有三个小组。",
+        targetPinyin = "Wǒmen yǒu sān ge xiǎozǔ.",
+        targetTranslation = "Kami memiliki tiga kelompok kecil.",
+        dialogueSpeakerText = "他是什么国籍？",
+        dialogueSpeakerPinyin = "Tā shì shénme guójí?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "小组。:xiǎozǔ.", "有:yǒu", "个:ge", "三:sān"),
+        correctAnswer = "我们,有,三,个,小组。",
+        audioToSpeak = "我们有三个小组。"
+    ),
+    Exercise(
+        id = "u92_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是什么国籍？",
+        targetPinyin = "Tā shì shénme guójí?",
+        targetTranslation = "Apa kewarganegaraannya?",
+        dialogueSpeakerText = "我们有三个小组。",
+        dialogueSpeakerPinyin = "Wǒmen yǒu sān ge xiǎozǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "国籍？:guójí?", "是:shì", "什么:shénme"),
+        correctAnswer = "他,是,什么,国籍？",
+        audioToSpeak = "他是什么国籍？"
+    ),
+    Exercise(
+        id = "u92_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们有三个小组。",
+        targetPinyin = "Wǒmen yǒu sān ge xiǎozǔ.",
+        targetTranslation = "Kami memiliki tiga kelompok kecil.",
+        sentenceWithBlank = "____ 有 三 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "小组。:xiǎozǔ.", "有:yǒu", "个:ge"),
+        correctAnswer = "我们,小组。",
+        audioToSpeak = "我们有三个小组。"
+    ),
+    Exercise(
+        id = "u92_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是什么国籍？",
+        targetPinyin = "Tā shì shénme guójí?",
+        targetTranslation = "Apa kewarganegaraannya?",
+        sentenceWithBlank = "____ 是 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "国籍？:guójí?", "是:shì", "什么:shénme"),
+        correctAnswer = "他,国籍？",
+        audioToSpeak = "他是什么国籍？"
+    ),
+    Exercise(
         id = "u92_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

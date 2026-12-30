@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u7_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多吃新鲜水果",
+        targetPinyin = "Duō chī xīnxiān shuǐguǒ",
+        targetTranslation = "Banyak makan buah segar.",
+        dialogueSpeakerText = "这个苹果很甜",
+        dialogueSpeakerPinyin = "Zhè gè píngguǒ hěn tián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新鲜:xīnxiān", "水果:shuǐguǒ", "多:Duō", "吃:chī"),
+        correctAnswer = "多,吃,新鲜,水果",
+        audioToSpeak = "多吃新鲜水果。"
+    ),
+    Exercise(
+        id = "u7_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个苹果很甜",
+        targetPinyin = "Zhè gè píngguǒ hěn tián",
+        targetTranslation = "Apel ini sangat manis.",
+        dialogueSpeakerText = "多吃新鲜水果",
+        dialogueSpeakerPinyin = "Duō chī xīnxiān shuǐguǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "苹果:píngguǒ", "个:gè", "这:Zhè", "甜:tián"),
+        correctAnswer = "这,个,苹果,很,甜",
+        audioToSpeak = "这个苹果很甜。"
+    ),
+    Exercise(
+        id = "u7_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多吃新鲜水果",
+        targetPinyin = "Duō chī xīnxiān shuǐguǒ",
+        targetTranslation = "Banyak makan buah segar.",
+        sentenceWithBlank = "____ 吃 新鲜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "水果:shuǐguǒ", "新鲜:xīnxiān", "吃:chī"),
+        correctAnswer = "多,水果",
+        audioToSpeak = "多吃新鲜水果。"
+    ),
+    Exercise(
+        id = "u7_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个苹果很甜",
+        targetPinyin = "Zhè gè píngguǒ hěn tián",
+        targetTranslation = "Apel ini sangat manis.",
+        sentenceWithBlank = "____ 个 苹果 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "甜:tián", "很:hěn", "苹果:píngguǒ"),
+        correctAnswer = "这,甜",
+        audioToSpeak = "这个苹果很甜。"
+    ),
+    Exercise(
         id = "u7_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u39_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他刚从外地出差回来",
+        targetPinyin = "Tāgāng cóng wàidì chūchāi huílái",
+        targetTranslation = "Ia baru pulang dinas dari luar kota.",
+        dialogueSpeakerText = "学校下周正式放假",
+        dialogueSpeakerPinyin = "Xuéxiào xiàzhōu zhèngshì fàngjià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他刚:Tāgāng", "从:cóng", "回来:huílái", "外地:wàidì", "出差:chūchāi"),
+        correctAnswer = "他刚,从,外地,出差,回来",
+        audioToSpeak = "他刚从外地出差回来。"
+    ),
+    Exercise(
+        id = "u39_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校下周正式放假",
+        targetPinyin = "Xuéxiào xiàzhōu zhèngshì fàngjià",
+        targetTranslation = "Sekolah resmi libur minggu depan.",
+        dialogueSpeakerText = "他刚从外地出差回来",
+        dialogueSpeakerPinyin = "Tāgāng cóng wàidì chūchāi huílái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("放假:fàngjià", "下周:xiàzhōu", "学校:Xuéxiào", "正式:zhèngshì"),
+        correctAnswer = "学校,下周,正式,放假",
+        audioToSpeak = "学校下周正式放假。"
+    ),
+    Exercise(
+        id = "u39_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他刚从外地出差回来",
+        targetPinyin = "Tāgāng cóng wàidì chūchāi huílái",
+        targetTranslation = "Ia baru pulang dinas dari luar kota.",
+        sentenceWithBlank = "____ 从 外地 出差 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他刚:Tāgāng", "回来:huílái", "从:cóng", "外地:wàidì"),
+        correctAnswer = "他刚,回来",
+        audioToSpeak = "他刚从外地出差回来。"
+    ),
+    Exercise(
+        id = "u39_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校下周正式放假",
+        targetPinyin = "Xuéxiào xiàzhōu zhèngshì fàngjià",
+        targetTranslation = "Sekolah resmi libur minggu depan.",
+        sentenceWithBlank = "____ 下周 正式 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "放假:fàngjià", "下周:xiàzhōu", "正式:zhèngshì"),
+        correctAnswer = "学校,放假",
+        audioToSpeak = "学校下周正式放假。"
+    ),
+    Exercise(
         id = "u39_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

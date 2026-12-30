@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u231_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座港口每天都有很多货船",
+        targetPinyin = "Zhèzuò gǎngkǒu měitiān dōu yǒu hěnduō huòchuán",
+        targetTranslation = "Pelabuhan ini setiap hari kedatangan banyak kapal barang.",
+        dialogueSpeakerText = "现在航空物流越来越方便了",
+        dialogueSpeakerPinyin = "Xiànzài hángkōng wùliú yuèláiyuè fāngbiàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("货船:huòchuán", "港口:gǎngkǒu", "每天:měitiān", "都:dōu", "很多:hěnduō", "这座:Zhèzuò", "有:yǒu"),
+        correctAnswer = "这座,港口,每天,都,有,很多,货船",
+        audioToSpeak = "这座港口每天都有很多货船。"
+    ),
+    Exercise(
+        id = "u231_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在航空物流越来越方便了",
+        targetPinyin = "Xiànzài hángkōng wùliú yuèláiyuè fāngbiàn le",
+        targetTranslation = "Sekarang logistik penerbangan semakin praktis.",
+        dialogueSpeakerText = "这座港口每天都有很多货船",
+        dialogueSpeakerPinyin = "Zhèzuò gǎngkǒu měitiān dōu yǒu hěnduō huòchuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "航空:hángkōng", "现在:Xiànzài", "越来越:yuèláiyuè", "方便:fāngbiàn", "物流:wùliú"),
+        correctAnswer = "现在,航空,物流,越来越,方便,了",
+        audioToSpeak = "现在航空物流越来越方便了。"
+    ),
+    Exercise(
+        id = "u231_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座港口每天都有很多货船",
+        targetPinyin = "Zhèzuò gǎngkǒu měitiān dōu yǒu hěnduō huòchuán",
+        targetTranslation = "Pelabuhan ini setiap hari kedatangan banyak kapal barang.",
+        sentenceWithBlank = "____ 港口 每天 都 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "货船:huòchuán", "港口:gǎngkǒu", "每天:měitiān"),
+        correctAnswer = "这座,货船",
+        audioToSpeak = "这座港口每天都有很多货船。"
+    ),
+    Exercise(
+        id = "u231_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在航空物流越来越方便了",
+        targetPinyin = "Xiànzài hángkōng wùliú yuèláiyuè fāngbiàn le",
+        targetTranslation = "Sekarang logistik penerbangan semakin praktis.",
+        sentenceWithBlank = "____ 航空 物流 越来越 方便 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "了:le", "航空:hángkōng", "越来越:yuèláiyuè"),
+        correctAnswer = "现在,了",
+        audioToSpeak = "现在航空物流越来越方便了。"
+    ),
+    Exercise(
         id = "u231_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

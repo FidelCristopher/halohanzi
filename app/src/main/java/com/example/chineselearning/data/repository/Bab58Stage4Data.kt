@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u58_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你冷静一下。",
+        targetPinyin = "Qǐng nǐ lěngjìng yíxià.",
+        targetTranslation = "Tolong tenanglah sebentar.",
+        dialogueSpeakerText = "不要紧张，放松。",
+        dialogueSpeakerPinyin = "Búyào jǐnzhāng, fàngsōng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下。:yíxià.", "请:Qǐng", "你:nǐ", "冷静:lěngjìng"),
+        correctAnswer = "请,你,冷静,一下。",
+        audioToSpeak = "请你冷静一下。"
+    ),
+    Exercise(
+        id = "u58_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要紧张，放松。",
+        targetPinyin = "Búyào jǐnzhāng, fàngsōng.",
+        targetTranslation = "Jangan gugup, rileks saja.",
+        dialogueSpeakerText = "请你冷静一下。",
+        dialogueSpeakerPinyin = "Qǐng nǐ lěngjìng yíxià.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要:Búyào", "放松。:fàngsōng.", "紧张，:jǐnzhāng,"),
+        correctAnswer = "不要,紧张，,放松。",
+        audioToSpeak = "不要紧张，放松。"
+    ),
+    Exercise(
+        id = "u58_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你冷静一下。",
+        targetPinyin = "Qǐng nǐ lěngjìng yíxià.",
+        targetTranslation = "Tolong tenanglah sebentar.",
+        sentenceWithBlank = "____ 你 冷静 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下。:yíxià.", "你:nǐ", "冷静:lěngjìng"),
+        correctAnswer = "请,一下。",
+        audioToSpeak = "请你冷静一下。"
+    ),
+    Exercise(
+        id = "u58_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要紧张，放松。",
+        targetPinyin = "Búyào jǐnzhāng, fàngsōng.",
+        targetTranslation = "Jangan gugup, rileks saja.",
+        sentenceWithBlank = "____ 紧张， ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "放松。:fàngsōng.", "紧张，:jǐnzhāng,", "一下。:yíxià."),
+        correctAnswer = "不要,放松。",
+        audioToSpeak = "不要紧张，放松。"
+    ),
+    Exercise(
         id = "u58_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

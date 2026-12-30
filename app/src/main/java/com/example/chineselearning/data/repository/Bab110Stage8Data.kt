@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u110_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很好学。",
+        targetPinyin = "Tā hěn hào xué.",
+        targetTranslation = "Dia sangat gemar belajar.",
+        dialogueSpeakerText = "请删这张照片。",
+        dialogueSpeakerPinyin = "Qǐng shān zhè zhāng zhàopiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "学。:xué.", "很:hěn", "好:hào"),
+        correctAnswer = "他,很,好,学。",
+        audioToSpeak = "他很好学。"
+    ),
+    Exercise(
+        id = "u110_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请删这张照片。",
+        targetPinyin = "Qǐng shān zhè zhāng zhàopiàn.",
+        targetTranslation = "Tolong hapus foto ini.",
+        dialogueSpeakerText = "他很好学。",
+        dialogueSpeakerPinyin = "Tā hěn hào xué.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("删:shān", "照片。:zhàopiàn.", "张:zhāng", "请:Qǐng", "这:zhè"),
+        correctAnswer = "请,删,这,张,照片。",
+        audioToSpeak = "请删这张照片。"
+    ),
+    Exercise(
+        id = "u110_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很好学。",
+        targetPinyin = "Tā hěn hào xué.",
+        targetTranslation = "Dia sangat gemar belajar.",
+        sentenceWithBlank = "____ 很 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "学。:xué.", "很:hěn", "好:hào"),
+        correctAnswer = "他,学。",
+        audioToSpeak = "他很好学。"
+    ),
+    Exercise(
+        id = "u110_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请删这张照片。",
+        targetPinyin = "Qǐng shān zhè zhāng zhàopiàn.",
+        targetTranslation = "Tolong hapus foto ini.",
+        sentenceWithBlank = "____ 删 这 张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "照片。:zhàopiàn.", "删:shān", "张:zhāng"),
+        correctAnswer = "请,照片。",
+        audioToSpeak = "请删这张照片。"
+    ),
+    Exercise(
         id = "u110_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

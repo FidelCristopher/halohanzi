@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab193Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u193_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "面试时要做简短的自我介绍",
+        targetPinyin = "Miànshì shí yào zuò jiǎnduǎn de zìwǒ jièshào",
+        targetTranslation = "Saat wawancara harus melakukan perkenalan diri singkat.",
+        dialogueSpeakerText = "现在机场都有自助值机设备",
+        dialogueSpeakerPinyin = "Xiànzài jīchǎng dōu yǒu zìzhù zhíjī shèbèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "做:zuò", "的:de", "时:shí", "介绍:jièshào", "简短:jiǎnduǎn", "面试:Miànshì", "自我:zìwǒ"),
+        correctAnswer = "面试,时,要,做,简短,的,自我,介绍",
+        audioToSpeak = "面试时要做简短的自我介绍"
+    ),
+    Exercise(
+        id = "u193_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在机场都有自助值机设备",
+        targetPinyin = "Xiànzài jīchǎng dōu yǒu zìzhù zhíjī shèbèi",
+        targetTranslation = "Sekarang bandara semua punya mesin check-in mandiri.",
+        dialogueSpeakerText = "面试时要做简短的自我介绍",
+        dialogueSpeakerPinyin = "Miànshì shí yào zuò jiǎnduǎn de zìwǒ jièshào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("设备:shèbèi", "机场:jīchǎng", "值机:zhíjī", "都:dōu", "有:yǒu", "自助:zìzhù", "现在:Xiànzài"),
+        correctAnswer = "现在,机场,都,有,自助,值机,设备",
+        audioToSpeak = "现在机场都有自助值机设备"
+    ),
+    Exercise(
+        id = "u193_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "面试时要做简短的自我介绍",
+        targetPinyin = "Miànshì shí yào zuò jiǎnduǎn de zìwǒ jièshào",
+        targetTranslation = "Saat wawancara harus melakukan perkenalan diri singkat.",
+        sentenceWithBlank = "____ 时 要 做 简短 的 自我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("面试:Miànshì", "介绍:jièshào", "要:yào", "做:zuò"),
+        correctAnswer = "面试,介绍",
+        audioToSpeak = "面试时要做简短的自我介绍"
+    ),
+    Exercise(
+        id = "u193_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在机场都有自助值机设备",
+        targetPinyin = "Xiànzài jīchǎng dōu yǒu zìzhù zhíjī shèbèi",
+        targetTranslation = "Sekarang bandara semua punya mesin check-in mandiri.",
+        sentenceWithBlank = "____ 机场 都 有 自助 值机 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "设备:shèbèi", "机场:jīchǎng", "值机:zhíjī"),
+        correctAnswer = "现在,设备",
+        audioToSpeak = "现在机场都有自助值机设备"
+    ),
+    Exercise(
         id = "u193_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

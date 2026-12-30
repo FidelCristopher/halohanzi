@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u214_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她脸上总是挂着温暖的笑容",
+        targetPinyin = "Tā liǎnshàng zǒngshì guàzhe wēnnuǎn de xiàoróng",
+        targetTranslation = "Di wajahnya selalu tersungging senyuman hangat.",
+        dialogueSpeakerText = "这个例子举得非常恰当容易理解",
+        dialogueSpeakerPinyin = "Zhège lìzi jǔ de fēicháng qiàdàng róngyì lǐjiě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("总是:zǒngshì", "脸上:liǎnshàng", "笑容:xiàoróng", "的:de", "温暖:wēnnuǎn", "挂着:guàzhe", "她:Tā"),
+        correctAnswer = "她,脸上,总是,挂着,温暖,的,笑容",
+        audioToSpeak = "她脸上总是挂着温暖的笑容"
+    ),
+    Exercise(
+        id = "u214_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个例子举得非常恰当容易理解",
+        targetPinyin = "Zhège lìzi jǔ de fēicháng qiàdàng róngyì lǐjiě",
+        targetTranslation = "Contoh ini sangat tepat dan mudah dipahami.",
+        dialogueSpeakerText = "她脸上总是挂着温暖的笑容",
+        dialogueSpeakerPinyin = "Tā liǎnshàng zǒngshì guàzhe wēnnuǎn de xiàoróng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("例子:lìzi", "这个:Zhège", "非常:fēicháng", "理解:lǐjiě", "容易:róngyì", "得:de", "举:jǔ", "恰当:qiàdàng"),
+        correctAnswer = "这个,例子,举,得,非常,恰当,容易,理解",
+        audioToSpeak = "这个例子举得非常恰当容易理解"
+    ),
+    Exercise(
+        id = "u214_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她脸上总是挂着温暖的笑容",
+        targetPinyin = "Tā liǎnshàng zǒngshì guàzhe wēnnuǎn de xiàoróng",
+        targetTranslation = "Di wajahnya selalu tersungging senyuman hangat.",
+        sentenceWithBlank = "____ 脸上 总是 挂着 温暖 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "笑容:xiàoróng", "总是:zǒngshì", "脸上:liǎnshàng"),
+        correctAnswer = "她,笑容",
+        audioToSpeak = "她脸上总是挂着温暖的笑容"
+    ),
+    Exercise(
+        id = "u214_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个例子举得非常恰当容易理解",
+        targetPinyin = "Zhège lìzi jǔ de fēicháng qiàdàng róngyì lǐjiě",
+        targetTranslation = "Contoh ini sangat tepat dan mudah dipahami.",
+        sentenceWithBlank = "____ 例子 举 得 非常 恰当 容易 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "理解:lǐjiě", "例子:lìzi", "非常:fēicháng"),
+        correctAnswer = "这个,理解",
+        audioToSpeak = "这个例子举得非常恰当容易理解"
+    ),
+    Exercise(
         id = "u214_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u201_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做账的时候千万不能马虎",
+        targetPinyin = "Zuò zhàng de shíhou qiānwàn bùnéng mǎhu",
+        targetTranslation = "Saat membuat pembukuan jangan sampai ceroboh.",
+        dialogueSpeakerText = "他把烦恼都抛到了脑后",
+        dialogueSpeakerPinyin = "Tā bǎ fánnǎo dōu pāo dào le nǎohòu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "千万:qiānwàn", "马虎:mǎhu", "做:Zuò", "账:zhàng", "不能:bùnéng", "时候:shíhou"),
+        correctAnswer = "做,账,的,时候,千万,不能,马虎",
+        audioToSpeak = "做账的时候千万不能马虎"
+    ),
+    Exercise(
+        id = "u201_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他把烦恼都抛到了脑后",
+        targetPinyin = "Tā bǎ fánnǎo dōu pāo dào le nǎohòu",
+        targetTranslation = "Dia membuang semua kekhawatiran ke belakang kepala.",
+        dialogueSpeakerText = "做账的时候千万不能马虎",
+        dialogueSpeakerPinyin = "Zuò zhàng de shíhou qiānwàn bùnéng mǎhu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("烦恼:fánnǎo", "都:dōu", "他:Tā", "了:le", "脑后:nǎohòu", "把:bǎ", "到:dào", "抛:pāo"),
+        correctAnswer = "他,把,烦恼,都,抛,到,了,脑后",
+        audioToSpeak = "他把烦恼都抛到了脑后"
+    ),
+    Exercise(
+        id = "u201_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做账的时候千万不能马虎",
+        targetPinyin = "Zuò zhàng de shíhou qiānwàn bùnéng mǎhu",
+        targetTranslation = "Saat membuat pembukuan jangan sampai ceroboh.",
+        sentenceWithBlank = "____ 账 的 时候 千万 不能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做:Zuò", "马虎:mǎhu", "的:de", "千万:qiānwàn"),
+        correctAnswer = "做,马虎",
+        audioToSpeak = "做账的时候千万不能马虎"
+    ),
+    Exercise(
+        id = "u201_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他把烦恼都抛到了脑后",
+        targetPinyin = "Tā bǎ fánnǎo dōu pāo dào le nǎohòu",
+        targetTranslation = "Dia membuang semua kekhawatiran ke belakang kepala.",
+        sentenceWithBlank = "____ 把 烦恼 都 抛 到 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "脑后:nǎohòu", "烦恼:fánnǎo", "都:dōu"),
+        correctAnswer = "他,脑后",
+        audioToSpeak = "他把烦恼都抛到了脑后"
+    ),
+    Exercise(
         id = "u201_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

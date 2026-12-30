@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u48_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出发前先看看景区地图",
+        targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
+        targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
+        dialogueSpeakerText = "春天公园里到处都是花",
+        dialogueSpeakerPinyin = "Chūntiān gōngyuánlǐ dàochù dōushì huā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地图:dìtú", "看看:kànkan", "景区:jǐngqū", "出发:Chūfā", "前先:qiánxiān"),
+        correctAnswer = "出发,前先,看看,景区,地图",
+        audioToSpeak = "出发前先看看景区地图。"
+    ),
+    Exercise(
+        id = "u48_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天公园里到处都是花",
+        targetPinyin = "Chūntiān gōngyuánlǐ dàochù dōushì huā",
+        targetTranslation = "Musim semi di mana-mana di taman penuh bunga.",
+        dialogueSpeakerText = "出发前先看看景区地图",
+        dialogueSpeakerPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("到处:dàochù", "公园里:gōngyuánlǐ", "都是:dōushì", "春天:Chūntiān", "花:huā"),
+        correctAnswer = "春天,公园里,到处,都是,花",
+        audioToSpeak = "春天公园里到处都是花。"
+    ),
+    Exercise(
+        id = "u48_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出发前先看看景区地图",
+        targetPinyin = "Chūfā qiánxiān kànkan jǐngqū dìtú",
+        targetTranslation = "Sebelum berangkat lihat dulu peta kawasan wisata.",
+        sentenceWithBlank = "____ 前先 看看 景区 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出发:Chūfā", "地图:dìtú", "看看:kànkan", "景区:jǐngqū"),
+        correctAnswer = "出发,地图",
+        audioToSpeak = "出发前先看看景区地图。"
+    ),
+    Exercise(
+        id = "u48_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天公园里到处都是花",
+        targetPinyin = "Chūntiān gōngyuánlǐ dàochù dōushì huā",
+        targetTranslation = "Musim semi di mana-mana di taman penuh bunga.",
+        sentenceWithBlank = "____ 公园里 到处 都是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "花:huā", "到处:dàochù", "公园里:gōngyuánlǐ"),
+        correctAnswer = "春天,花",
+        audioToSpeak = "春天公园里到处都是花。"
+    ),
+    Exercise(
         id = "u48_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

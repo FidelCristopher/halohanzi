@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u95_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天叶子变黄了。",
+        targetPinyin = "Qiūtiān yèzi biàn huáng le.",
+        targetTranslation = "Di musim gugur daun berubah menjadi kuning.",
+        dialogueSpeakerText = "爸爸买了新茶叶。",
+        dialogueSpeakerPinyin = "Bàba mǎi le xīn cháyè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("秋天:Qiūtiān", "黄:huáng", "变:biàn", "了。:le.", "叶子:yèzi"),
+        correctAnswer = "秋天,叶子,变,黄,了。",
+        audioToSpeak = "秋天叶子变黄了。"
+    ),
+    Exercise(
+        id = "u95_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸买了新茶叶。",
+        targetPinyin = "Bàba mǎi le xīn cháyè.",
+        targetTranslation = "Ayah membeli daun teh baru.",
+        dialogueSpeakerText = "秋天叶子变黄了。",
+        dialogueSpeakerPinyin = "Qiūtiān yèzi biàn huáng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("买:mǎi", "茶叶。:cháyè.", "了:le", "爸爸:Bàba", "新:xīn"),
+        correctAnswer = "爸爸,买,了,新,茶叶。",
+        audioToSpeak = "爸爸买了新茶叶。"
+    ),
+    Exercise(
+        id = "u95_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天叶子变黄了。",
+        targetPinyin = "Qiūtiān yèzi biàn huáng le.",
+        targetTranslation = "Di musim gugur daun berubah menjadi kuning.",
+        sentenceWithBlank = "____ 叶子 变 黄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "了。:le.", "黄:huáng", "变:biàn"),
+        correctAnswer = "秋天,了。",
+        audioToSpeak = "秋天叶子变黄了。"
+    ),
+    Exercise(
+        id = "u95_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸买了新茶叶。",
+        targetPinyin = "Bàba mǎi le xīn cháyè.",
+        targetTranslation = "Ayah membeli daun teh baru.",
+        sentenceWithBlank = "____ 买 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "茶叶。:cháyè.", "买:mǎi", "了:le"),
+        correctAnswer = "爸爸,茶叶。",
+        audioToSpeak = "爸爸买了新茶叶。"
+    ),
+    Exercise(
         id = "u95_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

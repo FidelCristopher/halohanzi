@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab176Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u176_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种手机很先进。",
+        targetPinyin = "Zhè zhǒng shǒujī hěn xiānjìn.",
+        targetTranslation = "Ponsel jenis ini sangat canggih.",
+        dialogueSpeakerText = "我很有把握。",
+        dialogueSpeakerPinyin = "Wǒ hěn yǒu bǎwò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "先进。:xiānjìn.", "种:zhǒng", "这:Zhè", "手机:shǒujī"),
+        correctAnswer = "这,种,手机,很,先进。",
+        audioToSpeak = "这种手机很先进。"
+    ),
+    Exercise(
+        id = "u176_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很有把握。",
+        targetPinyin = "Wǒ hěn yǒu bǎwò.",
+        targetTranslation = "Saya sangat yakin.",
+        dialogueSpeakerText = "这种手机很先进。",
+        dialogueSpeakerPinyin = "Zhè zhǒng shǒujī hěn xiānjìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "把握。:bǎwò.", "有:yǒu", "很:hěn"),
+        correctAnswer = "我,很,有,把握。",
+        audioToSpeak = "我很有把握。"
+    ),
+    Exercise(
+        id = "u176_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种手机很先进。",
+        targetPinyin = "Zhè zhǒng shǒujī hěn xiānjìn.",
+        targetTranslation = "Ponsel jenis ini sangat canggih.",
+        sentenceWithBlank = "____ 种 手机 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "先进。:xiānjìn.", "很:hěn", "种:zhǒng"),
+        correctAnswer = "这,先进。",
+        audioToSpeak = "这种手机很先进。"
+    ),
+    Exercise(
+        id = "u176_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很有把握。",
+        targetPinyin = "Wǒ hěn yǒu bǎwò.",
+        targetTranslation = "Saya sangat yakin.",
+        sentenceWithBlank = "____ 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "把握。:bǎwò.", "有:yǒu", "很:hěn"),
+        correctAnswer = "我,把握。",
+        audioToSpeak = "我很有把握。"
+    ),
+    Exercise(
         id = "u176_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

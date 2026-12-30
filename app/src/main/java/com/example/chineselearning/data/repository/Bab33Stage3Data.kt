@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u33_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问可以试一下吗",
+        targetPinyin = "Qǐngwèn kěyǐ shì yíxià ma",
+        targetTranslation = "Permisi, boleh saya coba sebentar?",
+        dialogueSpeakerText = "这双运动鞋很轻",
+        dialogueSpeakerPinyin = "Zhèshuāng yùndòng xié hěn qīng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下:yíxià", "试:shì", "吗:ma", "可以:kěyǐ", "请问:Qǐngwèn"),
+        correctAnswer = "请问,可以,试,一下,吗",
+        audioToSpeak = "请问可以试一下吗。"
+    ),
+    Exercise(
+        id = "u33_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这双运动鞋很轻",
+        targetPinyin = "Zhèshuāng yùndòng xié hěn qīng",
+        targetTranslation = "Sepatu olahraga ini sangat ringan.",
+        dialogueSpeakerText = "请问可以试一下吗",
+        dialogueSpeakerPinyin = "Qǐngwèn kěyǐ shì yíxià ma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "运动:yùndòng", "轻:qīng", "鞋:xié", "这双:Zhèshuāng"),
+        correctAnswer = "这双,运动,鞋,很,轻",
+        audioToSpeak = "这双运动鞋很轻。"
+    ),
+    Exercise(
+        id = "u33_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问可以试一下吗",
+        targetPinyin = "Qǐngwèn kěyǐ shì yíxià ma",
+        targetTranslation = "Permisi, boleh saya coba sebentar?",
+        sentenceWithBlank = "____ 可以 试 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "吗:ma", "一下:yíxià", "试:shì"),
+        correctAnswer = "请问,吗",
+        audioToSpeak = "请问可以试一下吗。"
+    ),
+    Exercise(
+        id = "u33_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这双运动鞋很轻",
+        targetPinyin = "Zhèshuāng yùndòng xié hěn qīng",
+        targetTranslation = "Sepatu olahraga ini sangat ringan.",
+        sentenceWithBlank = "____ 运动 鞋 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这双:Zhèshuāng", "轻:qīng", "很:hěn", "运动:yùndòng"),
+        correctAnswer = "这双,轻",
+        audioToSpeak = "这双运动鞋很轻。"
+    ),
+    Exercise(
         id = "u33_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

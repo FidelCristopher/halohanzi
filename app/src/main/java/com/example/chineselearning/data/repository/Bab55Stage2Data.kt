@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u55_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一边喝茶一边聊天",
+        targetPinyin = "Dàjiā yìbiān hēchá yìbiān liáotiān",
+        targetTranslation = "Semua orang minum teh sambil mengobrol.",
+        dialogueSpeakerText = "这些水果一共多少钱",
+        dialogueSpeakerPinyin = "Zhèxiē shuǐguǒ yígòng duōshao qián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("聊天:liáotiān", "喝茶:hēchá", "一边:yìbiān", "一边:yìbiān", "大家:Dàjiā"),
+        correctAnswer = "大家,一边,喝茶,一边,聊天",
+        audioToSpeak = "大家一边喝茶一边聊天。"
+    ),
+    Exercise(
+        id = "u55_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些水果一共多少钱",
+        targetPinyin = "Zhèxiē shuǐguǒ yígòng duōshao qián",
+        targetTranslation = "Semua buah ini totalnya berapa rupiah?",
+        dialogueSpeakerText = "大家一边喝茶一边聊天",
+        dialogueSpeakerPinyin = "Dàjiā yìbiān hēchá yìbiān liáotiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("钱:qián", "这些:Zhèxiē", "水果:shuǐguǒ", "一共:yígòng", "多少:duōshao"),
+        correctAnswer = "这些,水果,一共,多少,钱",
+        audioToSpeak = "这些水果一共多少钱。"
+    ),
+    Exercise(
+        id = "u55_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一边喝茶一边聊天",
+        targetPinyin = "Dàjiā yìbiān hēchá yìbiān liáotiān",
+        targetTranslation = "Semua orang minum teh sambil mengobrol.",
+        sentenceWithBlank = "____ 一边 喝茶 一边 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "聊天:liáotiān", "喝茶:hēchá", "一边:yìbiān"),
+        correctAnswer = "大家,聊天",
+        audioToSpeak = "大家一边喝茶一边聊天。"
+    ),
+    Exercise(
+        id = "u55_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些水果一共多少钱",
+        targetPinyin = "Zhèxiē shuǐguǒ yígòng duōshao qián",
+        targetTranslation = "Semua buah ini totalnya berapa rupiah?",
+        sentenceWithBlank = "____ 水果 一共 多少 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "钱:qián", "水果:shuǐguǒ", "一共:yígòng"),
+        correctAnswer = "这些,钱",
+        audioToSpeak = "这些水果一共多少钱。"
+    ),
+    Exercise(
         id = "u55_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab199Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u199_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "买家具前要先量好房间尺寸",
+        targetPinyin = "Mǎi jiājù qián yào xiān liáng hǎo fángjiān chǐcùn",
+        targetTranslation = "Sebelum membeli perabot harus ukur dimensi ruangan dulu.",
+        dialogueSpeakerText = "办理护照需要准备两寸照片",
+        dialogueSpeakerPinyin = "Bànlǐ hùzhào xūyào zhǔnbèi liǎng cùn zhàopiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("先:xiān", "好:hǎo", "家具:jiājù", "房间:fángjiān", "量:liáng", "要:yào", "买:Mǎi", "尺寸:chǐcùn", "前:qián"),
+        correctAnswer = "买,家具,前,要,先,量,好,房间,尺寸",
+        audioToSpeak = "买家具前要先量好房间尺寸"
+    ),
+    Exercise(
+        id = "u199_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "办理护照需要准备两寸照片",
+        targetPinyin = "Bànlǐ hùzhào xūyào zhǔnbèi liǎng cùn zhàopiàn",
+        targetTranslation = "Mengurus paspor perlu menyiapkan foto ukuran dua cun.",
+        dialogueSpeakerText = "买家具前要先量好房间尺寸",
+        dialogueSpeakerPinyin = "Mǎi jiājù qián yào xiān liáng hǎo fángjiān chǐcùn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("护照:hùzhào", "照片:zhàopiàn", "准备:zhǔnbèi", "寸:cùn", "办理:Bànlǐ", "需要:xūyào", "两:liǎng"),
+        correctAnswer = "办理,护照,需要,准备,两,寸,照片",
+        audioToSpeak = "办理护照需要准备两寸照片"
+    ),
+    Exercise(
+        id = "u199_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "买家具前要先量好房间尺寸",
+        targetPinyin = "Mǎi jiājù qián yào xiān liáng hǎo fángjiān chǐcùn",
+        targetTranslation = "Sebelum membeli perabot harus ukur dimensi ruangan dulu.",
+        sentenceWithBlank = "____ 家具 前 要 先 量 好 房间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("买:Mǎi", "尺寸:chǐcùn", "先:xiān", "好:hǎo"),
+        correctAnswer = "买,尺寸",
+        audioToSpeak = "买家具前要先量好房间尺寸"
+    ),
+    Exercise(
+        id = "u199_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "办理护照需要准备两寸照片",
+        targetPinyin = "Bànlǐ hùzhào xūyào zhǔnbèi liǎng cùn zhàopiàn",
+        targetTranslation = "Mengurus paspor perlu menyiapkan foto ukuran dua cun.",
+        sentenceWithBlank = "____ 护照 需要 准备 两 寸 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("办理:Bànlǐ", "照片:zhàopiàn", "护照:hùzhào", "准备:zhǔnbèi"),
+        correctAnswer = "办理,照片",
+        audioToSpeak = "办理护照需要准备两寸照片"
+    ),
+    Exercise(
         id = "u199_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

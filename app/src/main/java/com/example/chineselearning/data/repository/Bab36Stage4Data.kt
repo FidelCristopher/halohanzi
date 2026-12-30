@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u36_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "集合地点在校门口",
+        targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
+        targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
+        dialogueSpeakerText = "小区中心有个花园",
+        dialogueSpeakerPinyin = "Xiǎoqū zhōngxīn yǒu gè huāyuán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地点:dìdiǎn", "集合:Jíhé", "校门口:xiàoménkǒu", "在:zài"),
+        correctAnswer = "集合,地点,在,校门口",
+        audioToSpeak = "集合地点在校门口。"
+    ),
+    Exercise(
+        id = "u36_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小区中心有个花园",
+        targetPinyin = "Xiǎoqū zhōngxīn yǒu gè huāyuán",
+        targetTranslation = "Di tengah kompleks ada sebuah taman bunga.",
+        dialogueSpeakerText = "集合地点在校门口",
+        dialogueSpeakerPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中心:zhōngxīn", "小区:Xiǎoqū", "有:yǒu", "花园:huāyuán", "个:gè"),
+        correctAnswer = "小区,中心,有,个,花园",
+        audioToSpeak = "小区中心有个花园。"
+    ),
+    Exercise(
+        id = "u36_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "集合地点在校门口",
+        targetPinyin = "Jíhé dìdiǎn zài xiàoménkǒu",
+        targetTranslation = "Titik kumpul ada di depan gerbang sekolah.",
+        sentenceWithBlank = "____ 地点 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("集合:Jíhé", "校门口:xiàoménkǒu", "地点:dìdiǎn", "在:zài"),
+        correctAnswer = "集合,校门口",
+        audioToSpeak = "集合地点在校门口。"
+    ),
+    Exercise(
+        id = "u36_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小区中心有个花园",
+        targetPinyin = "Xiǎoqū zhōngxīn yǒu gè huāyuán",
+        targetTranslation = "Di tengah kompleks ada sebuah taman bunga.",
+        sentenceWithBlank = "____ 中心 有 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小区:Xiǎoqū", "花园:huāyuán", "中心:zhōngxīn", "有:yǒu"),
+        correctAnswer = "小区,花园",
+        audioToSpeak = "小区中心有个花园。"
+    ),
+    Exercise(
         id = "u36_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

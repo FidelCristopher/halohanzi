@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u275_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她不仅精通中文还熟练掌握了日语",
+        targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
+        targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+        dialogueSpeakerText = "这家老店一贯坚持用新鲜食材做菜",
+        dialogueSpeakerPinyin = "Zhèjiā lǎodiàn yíguàn jiānchí yòng xīnxiān shícái zuòcài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("熟练:shúliàn", "了:le", "掌握:zhǎngwò", "中文:Zhōngwén", "还:hái", "她不仅:Tābùjǐn", "日语:Rìyǔ", "精通:jīngtōng"),
+        correctAnswer = "她不仅,精通,中文,还,熟练,掌握,了,日语",
+        audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家老店一贯坚持用新鲜食材做菜",
+        targetPinyin = "Zhèjiā lǎodiàn yíguàn jiānchí yòng xīnxiān shícái zuòcài",
+        targetTranslation = "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
+        dialogueSpeakerText = "她不仅精通中文还熟练掌握了日语",
+        dialogueSpeakerPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坚持:jiānchí", "老店:lǎodiàn", "食材:shícái", "用:yòng", "新鲜:xīnxiān", "做菜:zuòcài", "这家:Zhèjiā", "一贯:yíguàn"),
+        correctAnswer = "这家,老店,一贯,坚持,用,新鲜,食材,做菜",
+        audioToSpeak = "这家老店一贯坚持用新鲜食材做菜。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她不仅精通中文还熟练掌握了日语",
+        targetPinyin = "Tābùjǐn jīngtōng Zhōngwén hái shúliàn zhǎngwò le Rìyǔ",
+        targetTranslation = "Dia tidak hanya mahir bahasa Mandarin, juga fasih berbahasa Jepang.",
+        sentenceWithBlank = "____ 精通 中文 还 熟练 掌握 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她不仅:Tābùjǐn", "日语:Rìyǔ", "熟练:shúliàn", "了:le"),
+        correctAnswer = "她不仅,日语",
+        audioToSpeak = "她不仅精通中文还熟练掌握了日语。"
+    ),
+    Exercise(
+        id = "u275_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家老店一贯坚持用新鲜食材做菜",
+        targetPinyin = "Zhèjiā lǎodiàn yíguàn jiānchí yòng xīnxiān shícái zuòcài",
+        targetTranslation = "Restoran lama ini selalu konsisten memasak memakai bahan segar.",
+        sentenceWithBlank = "____ 老店 一贯 坚持 用 新鲜 食材 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "做菜:zuòcài", "坚持:jiānchí", "老店:lǎodiàn"),
+        correctAnswer = "这家,做菜",
+        audioToSpeak = "这家老店一贯坚持用新鲜食材做菜。"
+    ),
+    Exercise(
         id = "u275_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

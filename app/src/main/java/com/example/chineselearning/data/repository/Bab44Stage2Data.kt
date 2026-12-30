@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u44_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "进地铁站要刷交通卡",
+        targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
+        targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
+        dialogueSpeakerText = "老板来两斤新鲜苹果",
+        dialogueSpeakerPinyin = "Lǎobǎn láiliǎng jīn xīnxiān píngguǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("进地铁:Jìndìtiě", "站要:zhànyào", "交通:jiāotōng", "刷:shuā", "卡:kǎ"),
+        correctAnswer = "进地铁,站要,刷,交通,卡",
+        audioToSpeak = "进地铁站要刷交通卡。"
+    ),
+    Exercise(
+        id = "u44_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老板来两斤新鲜苹果",
+        targetPinyin = "Lǎobǎn láiliǎng jīn xīnxiān píngguǒ",
+        targetTranslation = "Pak, beli dua jin apel segar ya.",
+        dialogueSpeakerText = "进地铁站要刷交通卡",
+        dialogueSpeakerPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老板:Lǎobǎn", "苹果:píngguǒ", "来两:láiliǎng", "斤:jīn", "新鲜:xīnxiān"),
+        correctAnswer = "老板,来两,斤,新鲜,苹果",
+        audioToSpeak = "老板来两斤新鲜苹果。"
+    ),
+    Exercise(
+        id = "u44_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "进地铁站要刷交通卡",
+        targetPinyin = "Jìndìtiě zhànyào shuā jiāotōng kǎ",
+        targetTranslation = "Masuk stasiun MRT harus tempel kartu transportasi.",
+        sentenceWithBlank = "____ 站要 刷 交通 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("进地铁:Jìndìtiě", "卡:kǎ", "站要:zhànyào", "交通:jiāotōng"),
+        correctAnswer = "进地铁,卡",
+        audioToSpeak = "进地铁站要刷交通卡。"
+    ),
+    Exercise(
+        id = "u44_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老板来两斤新鲜苹果",
+        targetPinyin = "Lǎobǎn láiliǎng jīn xīnxiān píngguǒ",
+        targetTranslation = "Pak, beli dua jin apel segar ya.",
+        sentenceWithBlank = "____ 来两 斤 新鲜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老板:Lǎobǎn", "苹果:píngguǒ", "来两:láiliǎng", "斤:jīn"),
+        correctAnswer = "老板,苹果",
+        audioToSpeak = "老板来两斤新鲜苹果。"
+    ),
+    Exercise(
         id = "u44_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

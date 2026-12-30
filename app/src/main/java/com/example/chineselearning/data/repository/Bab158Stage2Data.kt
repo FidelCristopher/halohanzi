@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab158Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u158_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师指导我们学习。",
+        targetPinyin = "Lǎoshī zhǐdǎo wǒmen xuéxí.",
+        targetTranslation = "Guru membimbing kami belajar.",
+        dialogueSpeakerText = "他是著名导演。",
+        dialogueSpeakerPinyin = "Tā shì zhùmíng dǎoyǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("指导:zhǐdǎo", "学习。:xuéxí.", "老师:Lǎoshī", "我们:wǒmen"),
+        correctAnswer = "老师,指导,我们,学习。",
+        audioToSpeak = "老师指导我们学习。"
+    ),
+    Exercise(
+        id = "u158_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是著名导演。",
+        targetPinyin = "Tā shì zhùmíng dǎoyǎn.",
+        targetTranslation = "Dia adalah sutradara terkenal.",
+        dialogueSpeakerText = "老师指导我们学习。",
+        dialogueSpeakerPinyin = "Lǎoshī zhǐdǎo wǒmen xuéxí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("导演。:dǎoyǎn.", "是:shì", "著名:zhùmíng", "他:Tā"),
+        correctAnswer = "他,是,著名,导演。",
+        audioToSpeak = "他是著名导演。"
+    ),
+    Exercise(
+        id = "u158_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师指导我们学习。",
+        targetPinyin = "Lǎoshī zhǐdǎo wǒmen xuéxí.",
+        targetTranslation = "Guru membimbing kami belajar.",
+        sentenceWithBlank = "____ 指导 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "学习。:xuéxí.", "指导:zhǐdǎo", "我们:wǒmen"),
+        correctAnswer = "老师,学习。",
+        audioToSpeak = "老师指导我们学习。"
+    ),
+    Exercise(
+        id = "u158_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是著名导演。",
+        targetPinyin = "Tā shì zhùmíng dǎoyǎn.",
+        targetTranslation = "Dia adalah sutradara terkenal.",
+        sentenceWithBlank = "____ 是 著名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "导演。:dǎoyǎn.", "是:shì", "著名:zhùmíng"),
+        correctAnswer = "他,导演。",
+        audioToSpeak = "他是著名导演。"
+    ),
+    Exercise(
         id = "u158_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

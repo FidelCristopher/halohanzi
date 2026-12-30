@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u145_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "屋里有点暗。",
+        targetPinyin = "Wūlǐ yǒudiǎn àn.",
+        targetTranslation = "Di dalam ruangan agak gelap.",
+        dialogueSpeakerText = "天已经黑了。",
+        dialogueSpeakerPinyin = "Tiān yǐjīng hēi le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有点:yǒudiǎn", "屋里:Wūlǐ", "暗。:àn."),
+        correctAnswer = "屋里,有点,暗。",
+        audioToSpeak = "屋里有点暗。"
+    ),
+    Exercise(
+        id = "u145_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天已经黑了。",
+        targetPinyin = "Tiān yǐjīng hēi le.",
+        targetTranslation = "Langit sudah gelap.",
+        dialogueSpeakerText = "屋里有点暗。",
+        dialogueSpeakerPinyin = "Wūlǐ yǒudiǎn àn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "天:Tiān", "已经:yǐjīng", "黑:hēi"),
+        correctAnswer = "天,已经,黑,了。",
+        audioToSpeak = "天已经黑了。"
+    ),
+    Exercise(
+        id = "u145_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "屋里有点暗。",
+        targetPinyin = "Wūlǐ yǒudiǎn àn.",
+        targetTranslation = "Di dalam ruangan agak gelap.",
+        sentenceWithBlank = "____ 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("屋里:Wūlǐ", "暗。:àn.", "有点:yǒudiǎn", "了。:le."),
+        correctAnswer = "屋里,暗。",
+        audioToSpeak = "屋里有点暗。"
+    ),
+    Exercise(
+        id = "u145_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天已经黑了。",
+        targetPinyin = "Tiān yǐjīng hēi le.",
+        targetTranslation = "Langit sudah gelap.",
+        sentenceWithBlank = "____ 已经 黑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天:Tiān", "了。:le.", "已经:yǐjīng", "黑:hēi"),
+        correctAnswer = "天,了。",
+        audioToSpeak = "天已经黑了。"
+    ),
+    Exercise(
         id = "u145_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

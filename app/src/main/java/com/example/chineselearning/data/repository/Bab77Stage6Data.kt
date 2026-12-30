@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab77Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u77_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "对不起，打扰你了。",
+        targetPinyin = "Duìbuqǐ, dǎrǎo nǐ le.",
+        targetTranslation = "Maaf, saya sudah mengganggumu.",
+        dialogueSpeakerText = "我只是开玩笑。",
+        dialogueSpeakerPinyin = "Wǒ zhǐshì kāiwánxiào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "了。:le.", "打扰:dǎrǎo", "对不起，:Duìbuqǐ,"),
+        correctAnswer = "对不起，,打扰,你,了。",
+        audioToSpeak = "对不起，打扰你了。"
+    ),
+    Exercise(
+        id = "u77_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我只是开玩笑。",
+        targetPinyin = "Wǒ zhǐshì kāiwánxiào.",
+        targetTranslation = "Saya hanya bercanda.",
+        dialogueSpeakerText = "对不起，打扰你了。",
+        dialogueSpeakerPinyin = "Duìbuqǐ, dǎrǎo nǐ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("只是:zhǐshì", "开玩笑。:kāiwánxiào.", "我:Wǒ"),
+        correctAnswer = "我,只是,开玩笑。",
+        audioToSpeak = "我只是开玩笑。"
+    ),
+    Exercise(
+        id = "u77_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "对不起，打扰你了。",
+        targetPinyin = "Duìbuqǐ, dǎrǎo nǐ le.",
+        targetTranslation = "Maaf, saya sudah mengganggumu.",
+        sentenceWithBlank = "____ 打扰 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("对不起，:Duìbuqǐ,", "了。:le.", "你:nǐ", "打扰:dǎrǎo"),
+        correctAnswer = "对不起，,了。",
+        audioToSpeak = "对不起，打扰你了。"
+    ),
+    Exercise(
+        id = "u77_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我只是开玩笑。",
+        targetPinyin = "Wǒ zhǐshì kāiwánxiào.",
+        targetTranslation = "Saya hanya bercanda.",
+        sentenceWithBlank = "____ 只是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "开玩笑。:kāiwánxiào.", "只是:zhǐshì", "你:nǐ"),
+        correctAnswer = "我,开玩笑。",
+        audioToSpeak = "我只是开玩笑。"
+    ),
+    Exercise(
         id = "u77_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

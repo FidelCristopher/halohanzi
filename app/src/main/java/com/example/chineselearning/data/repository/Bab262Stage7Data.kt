@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u262_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末妈妈用面粉和鸡蛋做了香甜松饼",
+        targetPinyin = "Zhōumò māmayòng miànfěn hé jīdàn zuòle xiāngtián sōngbǐng",
+        targetTranslation = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur.",
+        dialogueSpeakerText = "老街两旁是用青砖砌成的传统民居",
+        dialogueSpeakerPinyin = "Lǎojiē liǎngpáng shìyòng qīngzhuān qìchéng de chuántǒng mínjū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈用:māmayòng", "香甜:xiāngtián", "面粉:miànfěn", "鸡蛋:jīdàn", "做了:zuòle", "周末:Zhōumò", "松饼:sōngbǐng", "和:hé"),
+        correctAnswer = "周末,妈妈用,面粉,和,鸡蛋,做了,香甜,松饼",
+        audioToSpeak = "周末妈妈用面粉和鸡蛋做了香甜松饼。"
+    ),
+    Exercise(
+        id = "u262_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老街两旁是用青砖砌成的传统民居",
+        targetPinyin = "Lǎojiē liǎngpáng shìyòng qīngzhuān qìchéng de chuántǒng mínjū",
+        targetTranslation = "Di kedua sisi jalan tua berdiri rumah tradisional dari batu bata abu-abu.",
+        dialogueSpeakerText = "周末妈妈用面粉和鸡蛋做了香甜松饼",
+        dialogueSpeakerPinyin = "Zhōumò māmayòng miànfěn hé jīdàn zuòle xiāngtián sōngbǐng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是用:shìyòng", "的:de", "民居:mínjū", "青砖:qīngzhuān", "老街:Lǎojiē", "传统:chuántǒng", "两旁:liǎngpáng", "砌成:qìchéng"),
+        correctAnswer = "老街,两旁,是用,青砖,砌成,的,传统,民居",
+        audioToSpeak = "老街两旁是用青砖砌成的传统民居。"
+    ),
+    Exercise(
+        id = "u262_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末妈妈用面粉和鸡蛋做了香甜松饼",
+        targetPinyin = "Zhōumò māmayòng miànfěn hé jīdàn zuòle xiāngtián sōngbǐng",
+        targetTranslation = "Akhir pekan Ibu membuat panekuk manis dari tepung terigu dan telur.",
+        sentenceWithBlank = "____ 妈妈用 面粉 和 鸡蛋 做了 香甜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "松饼:sōngbǐng", "妈妈用:māmayòng", "香甜:xiāngtián"),
+        correctAnswer = "周末,松饼",
+        audioToSpeak = "周末妈妈用面粉和鸡蛋做了香甜松饼。"
+    ),
+    Exercise(
+        id = "u262_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老街两旁是用青砖砌成的传统民居",
+        targetPinyin = "Lǎojiē liǎngpáng shìyòng qīngzhuān qìchéng de chuántǒng mínjū",
+        targetTranslation = "Di kedua sisi jalan tua berdiri rumah tradisional dari batu bata abu-abu.",
+        sentenceWithBlank = "____ 两旁 是用 青砖 砌成 的 传统 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老街:Lǎojiē", "民居:mínjū", "是用:shìyòng", "的:de"),
+        correctAnswer = "老街,民居",
+        audioToSpeak = "老街两旁是用青砖砌成的传统民居。"
+    ),
+    Exercise(
         id = "u262_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

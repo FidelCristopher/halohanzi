@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u61_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我明年大学毕业。",
+        targetPinyin = "Wǒ míngnián dàxué bìyè.",
+        targetTranslation = "Tahun depan saya lulus kuliah.",
+        dialogueSpeakerText = "姐姐是博士。",
+        dialogueSpeakerPinyin = "Jiějie shì bóshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "毕业。:bìyè.", "明年:míngnián", "大学:dàxué"),
+        correctAnswer = "我,明年,大学,毕业。",
+        audioToSpeak = "我明年大学毕业。"
+    ),
+    Exercise(
+        id = "u61_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐是博士。",
+        targetPinyin = "Jiějie shì bóshì.",
+        targetTranslation = "Kakak perempuan adalah seorang doktor.",
+        dialogueSpeakerText = "我明年大学毕业。",
+        dialogueSpeakerPinyin = "Wǒ míngnián dàxué bìyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "博士。:bóshì.", "姐姐:Jiějie"),
+        correctAnswer = "姐姐,是,博士。",
+        audioToSpeak = "姐姐是博士。"
+    ),
+    Exercise(
+        id = "u61_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我明年大学毕业。",
+        targetPinyin = "Wǒ míngnián dàxué bìyè.",
+        targetTranslation = "Tahun depan saya lulus kuliah.",
+        sentenceWithBlank = "____ 明年 大学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "毕业。:bìyè.", "明年:míngnián", "大学:dàxué"),
+        correctAnswer = "我,毕业。",
+        audioToSpeak = "我明年大学毕业。"
+    ),
+    Exercise(
+        id = "u61_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐是博士。",
+        targetPinyin = "Jiějie shì bóshì.",
+        targetTranslation = "Kakak perempuan adalah seorang doktor.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "博士。:bóshì.", "是:shì", "我:Wǒ"),
+        correctAnswer = "姐姐,博士。",
+        audioToSpeak = "姐姐是博士。"
+    ),
+    Exercise(
         id = "u61_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

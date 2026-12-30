@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u5_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你吃早饭了吗",
+        targetPinyin = "Nǐ chī zǎofàn le ma",
+        targetTranslation = "Kamu sudah sarapan?",
+        dialogueSpeakerText = "晚饭我在家吃",
+        dialogueSpeakerPinyin = "Wǎnfàn wǒ zài jiā chī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "吗:ma", "早饭:zǎofàn", "吃:chī", "了:le"),
+        correctAnswer = "你,吃,早饭,了,吗",
+        audioToSpeak = "你吃早饭了吗。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "晚饭我在家吃",
+        targetPinyin = "Wǎnfàn wǒ zài jiā chī",
+        targetTranslation = "Makan malam saya makan di rumah.",
+        dialogueSpeakerText = "你吃早饭了吗",
+        dialogueSpeakerPinyin = "Nǐ chī zǎofàn le ma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "我:wǒ", "在:zài", "晚饭:Wǎnfàn", "家:jiā"),
+        correctAnswer = "晚饭,我,在,家,吃",
+        audioToSpeak = "晚饭我在家吃。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你吃早饭了吗",
+        targetPinyin = "Nǐ chī zǎofàn le ma",
+        targetTranslation = "Kamu sudah sarapan?",
+        sentenceWithBlank = "____ 吃 早饭 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗:ma", "早饭:zǎofàn", "吃:chī"),
+        correctAnswer = "你,吗",
+        audioToSpeak = "你吃早饭了吗。"
+    ),
+    Exercise(
+        id = "u5_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "晚饭我在家吃",
+        targetPinyin = "Wǎnfàn wǒ zài jiā chī",
+        targetTranslation = "Makan malam saya makan di rumah.",
+        sentenceWithBlank = "____ 我 在 家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("晚饭:Wǎnfàn", "吃:chī", "我:wǒ", "在:zài"),
+        correctAnswer = "晚饭,吃",
+        audioToSpeak = "晚饭我在家吃。"
+    ),
+    Exercise(
         id = "u5_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

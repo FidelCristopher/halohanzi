@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u258_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "阅读优秀书籍可以让内心更加充实",
+        targetPinyin = "Yuèdú yōuxiù shūjí kěyǐ ràng nèixīn gèngjiā chōngshí",
+        targetTranslation = "Membaca buku-buku bermutu dapat membuat batin lebih kaya.",
+        dialogueSpeakerText = "弟弟非常好学遇到不懂的总爱提问",
+        dialogueSpeakerPinyin = "Dìdi fēicháng hàoxué yùdào bùdǒngde zǒng ài tíwèn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("充实:chōngshí", "可以:kěyǐ", "让:ràng", "内心:nèixīn", "书籍:shūjí", "优秀:yōuxiù", "更加:gèngjiā", "阅读:Yuèdú"),
+        correctAnswer = "阅读,优秀,书籍,可以,让,内心,更加,充实",
+        audioToSpeak = "阅读优秀书籍可以让内心更加充实。"
+    ),
+    Exercise(
+        id = "u258_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟非常好学遇到不懂的总爱提问",
+        targetPinyin = "Dìdi fēicháng hàoxué yùdào bùdǒngde zǒng ài tíwèn",
+        targetTranslation = "Adik sangat gemar belajar, kalau tidak paham selalu rajin bertanya.",
+        dialogueSpeakerText = "阅读优秀书籍可以让内心更加充实",
+        dialogueSpeakerPinyin = "Yuèdú yōuxiù shūjí kěyǐ ràng nèixīn gèngjiā chōngshí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("弟弟:Dìdi", "总:zǒng", "非常:fēicháng", "不懂的:bùdǒngde", "遇到:yùdào", "好学:hàoxué", "提问:tíwèn", "爱:ài"),
+        correctAnswer = "弟弟,非常,好学,遇到,不懂的,总,爱,提问",
+        audioToSpeak = "弟弟非常好学遇到不懂的总爱提问。"
+    ),
+    Exercise(
+        id = "u258_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "阅读优秀书籍可以让内心更加充实",
+        targetPinyin = "Yuèdú yōuxiù shūjí kěyǐ ràng nèixīn gèngjiā chōngshí",
+        targetTranslation = "Membaca buku-buku bermutu dapat membuat batin lebih kaya.",
+        sentenceWithBlank = "____ 优秀 书籍 可以 让 内心 更加 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("阅读:Yuèdú", "充实:chōngshí", "可以:kěyǐ", "让:ràng"),
+        correctAnswer = "阅读,充实",
+        audioToSpeak = "阅读优秀书籍可以让内心更加充实。"
+    ),
+    Exercise(
+        id = "u258_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟非常好学遇到不懂的总爱提问",
+        targetPinyin = "Dìdi fēicháng hàoxué yùdào bùdǒngde zǒng ài tíwèn",
+        targetTranslation = "Adik sangat gemar belajar, kalau tidak paham selalu rajin bertanya.",
+        sentenceWithBlank = "____ 非常 好学 遇到 不懂的 总 爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "提问:tíwèn", "总:zǒng", "非常:fēicháng"),
+        correctAnswer = "弟弟,提问",
+        audioToSpeak = "弟弟非常好学遇到不懂的总爱提问。"
+    ),
+    Exercise(
         id = "u258_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

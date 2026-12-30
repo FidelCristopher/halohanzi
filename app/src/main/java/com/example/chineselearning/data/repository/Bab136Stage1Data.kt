@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u136_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条河流很长。",
+        targetPinyin = "Zhètiáo héliú hěn cháng.",
+        targetTranslation = "Sungai ini sangat panjang.",
+        dialogueSpeakerText = "山区里有湖。",
+        dialogueSpeakerPinyin = "Shānqū lǐ yǒu hú.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("长。:cháng.", "这条:Zhètiáo", "河流:héliú", "很:hěn"),
+        correctAnswer = "这条,河流,很,长。",
+        audioToSpeak = "这条河流很长。"
+    ),
+    Exercise(
+        id = "u136_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山区里有湖。",
+        targetPinyin = "Shānqū lǐ yǒu hú.",
+        targetTranslation = "Di daerah pegunungan ada danau.",
+        dialogueSpeakerText = "这条河流很长。",
+        dialogueSpeakerPinyin = "Zhètiáo héliú hěn cháng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "山区:Shānqū", "有:yǒu", "湖。:hú."),
+        correctAnswer = "山区,里,有,湖。",
+        audioToSpeak = "山区里有湖。"
+    ),
+    Exercise(
+        id = "u136_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条河流很长。",
+        targetPinyin = "Zhètiáo héliú hěn cháng.",
+        targetTranslation = "Sungai ini sangat panjang.",
+        sentenceWithBlank = "____ 河流 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "长。:cháng.", "河流:héliú", "很:hěn"),
+        correctAnswer = "这条,长。",
+        audioToSpeak = "这条河流很长。"
+    ),
+    Exercise(
+        id = "u136_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山区里有湖。",
+        targetPinyin = "Shānqū lǐ yǒu hú.",
+        targetTranslation = "Di daerah pegunungan ada danau.",
+        sentenceWithBlank = "____ 里 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山区:Shānqū", "湖。:hú.", "里:lǐ", "有:yǒu"),
+        correctAnswer = "山区,湖。",
+        audioToSpeak = "山区里有湖。"
+    ),
+    Exercise(
         id = "u136_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

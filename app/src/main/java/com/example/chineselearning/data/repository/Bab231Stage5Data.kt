@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u231_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我刚才和司机通话了五分钟",
+        targetPinyin = "Wǒ gāngcái hé sījī tōnghuà le wǔfēnzhōng",
+        targetTranslation = "Saya barusan berbicara di telepon dengan sopir selama lima menit.",
+        dialogueSpeakerText = "山区的手机通讯信号变好了",
+        dialogueSpeakerPinyin = "Shānqū de shǒujī tōngxùn xìnhào biàn hǎo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "司机:sījī", "了:le", "通话:tōnghuà", "刚才:gāngcái", "五分钟:wǔfēnzhōng", "和:hé"),
+        correctAnswer = "我,刚才,和,司机,通话,了,五分钟",
+        audioToSpeak = "我刚才和司机通话了五分钟。"
+    ),
+    Exercise(
+        id = "u231_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山区的手机通讯信号变好了",
+        targetPinyin = "Shānqū de shǒujī tōngxùn xìnhào biàn hǎo le",
+        targetTranslation = "Sinyal komunikasi ponsel di daerah pegunungan sudah membaik.",
+        dialogueSpeakerText = "我刚才和司机通话了五分钟",
+        dialogueSpeakerPinyin = "Wǒ gāngcái hé sījī tōnghuà le wǔfēnzhōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("变:biàn", "通讯:tōngxùn", "信号:xìnhào", "的:de", "手机:shǒujī", "好:hǎo", "了:le", "山区:Shānqū"),
+        correctAnswer = "山区,的,手机,通讯,信号,变,好,了",
+        audioToSpeak = "山区的手机通讯信号变好了。"
+    ),
+    Exercise(
+        id = "u231_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我刚才和司机通话了五分钟",
+        targetPinyin = "Wǒ gāngcái hé sījī tōnghuà le wǔfēnzhōng",
+        targetTranslation = "Saya barusan berbicara di telepon dengan sopir selama lima menit.",
+        sentenceWithBlank = "____ 刚才 和 司机 通话 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "五分钟:wǔfēnzhōng", "司机:sījī", "了:le"),
+        correctAnswer = "我,五分钟",
+        audioToSpeak = "我刚才和司机通话了五分钟。"
+    ),
+    Exercise(
+        id = "u231_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山区的手机通讯信号变好了",
+        targetPinyin = "Shānqū de shǒujī tōngxùn xìnhào biàn hǎo le",
+        targetTranslation = "Sinyal komunikasi ponsel di daerah pegunungan sudah membaik.",
+        sentenceWithBlank = "____ 的 手机 通讯 信号 变 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山区:Shānqū", "了:le", "变:biàn", "通讯:tōngxùn"),
+        correctAnswer = "山区,了",
+        audioToSpeak = "山区的手机通讯信号变好了。"
+    ),
+    Exercise(
         id = "u231_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u251_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家公司负责代理多个知名品牌",
+        targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
+        targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+        dialogueSpeakerText = "这次读书节由市图书馆负责主办",
+        dialogueSpeakerPinyin = "Zhècì dúshūjié yóu shìtúshūguǎn fùzé zhǔbàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("代理:dàilǐ", "负责:fùzé", "多个:duōgè", "品牌:pǐnpái", "知名:zhīmíng", "这家:Zhèjiā", "公司:gōngsī"),
+        correctAnswer = "这家,公司,负责,代理,多个,知名,品牌",
+        audioToSpeak = "这家公司负责代理多个知名品牌。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次读书节由市图书馆负责主办",
+        targetPinyin = "Zhècì dúshūjié yóu shìtúshūguǎn fùzé zhǔbàn",
+        targetTranslation = "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
+        dialogueSpeakerText = "这家公司负责代理多个知名品牌",
+        dialogueSpeakerPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("负责:fùzé", "市图书馆:shìtúshūguǎn", "读书节:dúshūjié", "由:yóu", "主办:zhǔbàn", "这次:Zhècì"),
+        correctAnswer = "这次,读书节,由,市图书馆,负责,主办",
+        audioToSpeak = "这次读书节由市图书馆负责主办。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家公司负责代理多个知名品牌",
+        targetPinyin = "Zhèjiā gōngsī fùzé dàilǐ duōgè zhīmíng pǐnpái",
+        targetTranslation = "Perusahaan ini menjadi agen perwakilan beberapa merek ternama.",
+        sentenceWithBlank = "____ 公司 负责 代理 多个 知名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "品牌:pǐnpái", "代理:dàilǐ", "负责:fùzé"),
+        correctAnswer = "这家,品牌",
+        audioToSpeak = "这家公司负责代理多个知名品牌。"
+    ),
+    Exercise(
+        id = "u251_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次读书节由市图书馆负责主办",
+        targetPinyin = "Zhècì dúshūjié yóu shìtúshūguǎn fùzé zhǔbàn",
+        targetTranslation = "Festival buku kali ini diselenggarakan oleh perpustakaan kota.",
+        sentenceWithBlank = "____ 读书节 由 市图书馆 负责 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "主办:zhǔbàn", "负责:fùzé", "市图书馆:shìtúshūguǎn"),
+        correctAnswer = "这次,主办",
+        audioToSpeak = "这次读书节由市图书馆负责主办。"
+    ),
+    Exercise(
         id = "u251_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

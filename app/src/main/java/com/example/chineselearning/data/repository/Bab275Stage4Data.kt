@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u275_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "发了年终奖金后我给父母买了新衣服",
+        targetPinyin = "Fāle niánzhōng jiǎngjīn hòuwǒ gěi fùmǔ mǎile xīnyīfu",
+        targetTranslation = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua.",
+        dialogueSpeakerText = "今年春天来得比往年早了半个月左右",
+        dialogueSpeakerPinyin = "Jīnnián chūntiān láide bǐ wǎngnián zǎole bàngèyuè zuǒyòu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("奖金:jiǎngjīn", "发了:Fāle", "后我:hòuwǒ", "给:gěi", "买了:mǎile", "新衣服:xīnyīfu", "年终:niánzhōng", "父母:fùmǔ"),
+        correctAnswer = "发了,年终,奖金,后我,给,父母,买了,新衣服",
+        audioToSpeak = "发了年终奖金后我给父母买了新衣服。"
+    ),
+    Exercise(
+        id = "u275_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年春天来得比往年早了半个月左右",
+        targetPinyin = "Jīnnián chūntiān láide bǐ wǎngnián zǎole bàngèyuè zuǒyòu",
+        targetTranslation = "Musim semi tahun ini datang sekitar setengah bulan lebih awal dari biasanya.",
+        dialogueSpeakerText = "发了年终奖金后我给父母买了新衣服",
+        dialogueSpeakerPinyin = "Fāle niánzhōng jiǎngjīn hòuwǒ gěi fùmǔ mǎile xīnyīfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("半个月:bàngèyuè", "左右:zuǒyòu", "比:bǐ", "春天:chūntiān", "今年:Jīnnián", "往年:wǎngnián", "来得:láide", "早了:zǎole"),
+        correctAnswer = "今年,春天,来得,比,往年,早了,半个月,左右",
+        audioToSpeak = "今年春天来得比往年早了半个月左右。"
+    ),
+    Exercise(
+        id = "u275_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "发了年终奖金后我给父母买了新衣服",
+        targetPinyin = "Fāle niánzhōng jiǎngjīn hòuwǒ gěi fùmǔ mǎile xīnyīfu",
+        targetTranslation = "Setelah bonus akhir tahun cair, saya membelikan baju baru untuk orang tua.",
+        sentenceWithBlank = "____ 年终 奖金 后我 给 父母 买了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("发了:Fāle", "新衣服:xīnyīfu", "奖金:jiǎngjīn", "后我:hòuwǒ"),
+        correctAnswer = "发了,新衣服",
+        audioToSpeak = "发了年终奖金后我给父母买了新衣服。"
+    ),
+    Exercise(
+        id = "u275_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年春天来得比往年早了半个月左右",
+        targetPinyin = "Jīnnián chūntiān láide bǐ wǎngnián zǎole bàngèyuè zuǒyòu",
+        targetTranslation = "Musim semi tahun ini datang sekitar setengah bulan lebih awal dari biasanya.",
+        sentenceWithBlank = "____ 春天 来得 比 往年 早了 半个月 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "左右:zuǒyòu", "半个月:bàngèyuè", "比:bǐ"),
+        correctAnswer = "今年,左右",
+        audioToSpeak = "今年春天来得比往年早了半个月左右。"
+    ),
+    Exercise(
         id = "u275_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

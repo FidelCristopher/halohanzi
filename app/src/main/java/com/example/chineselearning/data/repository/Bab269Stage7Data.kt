@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u269_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清澈的溪水顺着山谷缓缓流入大河",
+        targetPinyin = "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé",
+        targetTranslation = "Air sungai kecil yang jernih mengalir pelan ke sungai besar.",
+        dialogueSpeakerText = "心情不好时听听音乐可以转移注意力",
+        dialogueSpeakerPinyin = "Xīnqíng bùhǎo shí tīngting yīnyuè kěyǐ zhuǎnyí zhùyìlì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大河:dàhé", "清澈的:Qīngchèdé", "缓缓:huǎnhuǎn", "流入:liúrù", "顺着:shùnzhe", "溪水:xīshuǐ", "山谷:shāngǔ"),
+        correctAnswer = "清澈的,溪水,顺着,山谷,缓缓,流入,大河",
+        audioToSpeak = "清澈的溪水顺着山谷缓缓流入大河。"
+    ),
+    Exercise(
+        id = "u269_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "心情不好时听听音乐可以转移注意力",
+        targetPinyin = "Xīnqíng bùhǎo shí tīngting yīnyuè kěyǐ zhuǎnyí zhùyìlì",
+        targetTranslation = "Saat suasana hati kurang baik, mendengar musik bisa mengalihkan perhatian.",
+        dialogueSpeakerText = "清澈的溪水顺着山谷缓缓流入大河",
+        dialogueSpeakerPinyin = "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("转移:zhuǎnyí", "听听:tīngting", "音乐:yīnyuè", "心情:Xīnqíng", "可以:kěyǐ", "时:shí", "不好:bùhǎo", "注意力:zhùyìlì"),
+        correctAnswer = "心情,不好,时,听听,音乐,可以,转移,注意力",
+        audioToSpeak = "心情不好时听听音乐可以转移注意力。"
+    ),
+    Exercise(
+        id = "u269_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清澈的溪水顺着山谷缓缓流入大河",
+        targetPinyin = "Qīngchèdé xīshuǐ shùnzhe shāngǔ huǎnhuǎn liúrù dàhé",
+        targetTranslation = "Air sungai kecil yang jernih mengalir pelan ke sungai besar.",
+        sentenceWithBlank = "____ 溪水 顺着 山谷 缓缓 流入 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清澈的:Qīngchèdé", "大河:dàhé", "缓缓:huǎnhuǎn", "流入:liúrù"),
+        correctAnswer = "清澈的,大河",
+        audioToSpeak = "清澈的溪水顺着山谷缓缓流入大河。"
+    ),
+    Exercise(
+        id = "u269_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "心情不好时听听音乐可以转移注意力",
+        targetPinyin = "Xīnqíng bùhǎo shí tīngting yīnyuè kěyǐ zhuǎnyí zhùyìlì",
+        targetTranslation = "Saat suasana hati kurang baik, mendengar musik bisa mengalihkan perhatian.",
+        sentenceWithBlank = "____ 不好 时 听听 音乐 可以 转移 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("心情:Xīnqíng", "注意力:zhùyìlì", "转移:zhuǎnyí", "听听:tīngting"),
+        correctAnswer = "心情,注意力",
+        audioToSpeak = "心情不好时听听音乐可以转移注意力。"
+    ),
+    Exercise(
         id = "u269_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

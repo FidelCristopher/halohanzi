@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u161_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司需要很多资金。",
+        targetPinyin = "Gōngsī xūyào hěn duō zījīn.",
+        targetTranslation = "Perusahaan membutuhkan banyak dana.",
+        dialogueSpeakerText = "他工作很投入。",
+        dialogueSpeakerPinyin = "Tā gōngzuò hěn tóurù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("需要:xūyào", "很:hěn", "多:duō", "公司:Gōngsī", "资金。:zījīn."),
+        correctAnswer = "公司,需要,很,多,资金。",
+        audioToSpeak = "公司需要很多资金。"
+    ),
+    Exercise(
+        id = "u161_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他工作很投入。",
+        targetPinyin = "Tā gōngzuò hěn tóurù.",
+        targetTranslation = "Dia sangat fokus dalam bekerja.",
+        dialogueSpeakerText = "公司需要很多资金。",
+        dialogueSpeakerPinyin = "Gōngsī xūyào hěn duō zījīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "很:hěn", "投入。:tóurù.", "工作:gōngzuò"),
+        correctAnswer = "他,工作,很,投入。",
+        audioToSpeak = "他工作很投入。"
+    ),
+    Exercise(
+        id = "u161_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司需要很多资金。",
+        targetPinyin = "Gōngsī xūyào hěn duō zījīn.",
+        targetTranslation = "Perusahaan membutuhkan banyak dana.",
+        sentenceWithBlank = "____ 需要 很 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "资金。:zījīn.", "需要:xūyào", "很:hěn"),
+        correctAnswer = "公司,资金。",
+        audioToSpeak = "公司需要很多资金。"
+    ),
+    Exercise(
+        id = "u161_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他工作很投入。",
+        targetPinyin = "Tā gōngzuò hěn tóurù.",
+        targetTranslation = "Dia sangat fokus dalam bekerja.",
+        sentenceWithBlank = "____ 工作 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "投入。:tóurù.", "很:hěn", "工作:gōngzuò"),
+        correctAnswer = "他,投入。",
+        audioToSpeak = "他工作很投入。"
+    ),
+    Exercise(
         id = "u161_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

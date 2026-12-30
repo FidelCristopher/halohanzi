@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u4_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你周末有时间吗",
+        targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
+        targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
+        dialogueSpeakerText = "请等我五分钟",
+        dialogueSpeakerPinyin = "Qǐng děng wǒ wǔ fēnzhōng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时间:shíjiān", "你:Nǐ", "有:yǒu", "吗:ma", "周末:zhōumò"),
+        correctAnswer = "你,周末,有,时间,吗",
+        audioToSpeak = "你周末有时间吗。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请等我五分钟",
+        targetPinyin = "Qǐng děng wǒ wǔ fēnzhōng",
+        targetTranslation = "Tolong tunggu saya lima menit.",
+        dialogueSpeakerText = "你周末有时间吗",
+        dialogueSpeakerPinyin = "Nǐ zhōumò yǒu shíjiān ma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "分钟:fēnzhōng", "我:wǒ", "五:wǔ", "等:děng"),
+        correctAnswer = "请,等,我,五,分钟",
+        audioToSpeak = "请等我五分钟。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你周末有时间吗",
+        targetPinyin = "Nǐ zhōumò yǒu shíjiān ma",
+        targetTranslation = "Apakah kamu ada waktu akhir pekan ini?",
+        sentenceWithBlank = "____ 周末 有 时间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗:ma", "时间:shíjiān", "有:yǒu"),
+        correctAnswer = "你,吗",
+        audioToSpeak = "你周末有时间吗。"
+    ),
+    Exercise(
+        id = "u4_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请等我五分钟",
+        targetPinyin = "Qǐng děng wǒ wǔ fēnzhōng",
+        targetTranslation = "Tolong tunggu saya lima menit.",
+        sentenceWithBlank = "____ 等 我 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "分钟:fēnzhōng", "我:wǒ", "五:wǔ"),
+        correctAnswer = "请,分钟",
+        audioToSpeak = "请等我五分钟。"
+    ),
+    Exercise(
         id = "u4_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

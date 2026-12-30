@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u86_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那位护士很温柔。",
+        targetPinyin = "Nà wèi hùshi hěn wēnróu.",
+        targetTranslation = "Perawat itu sangat lembut.",
+        dialogueSpeakerText = "小孩怕打针。",
+        dialogueSpeakerPinyin = "Xiǎohái pà dǎzhēn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "那:Nà", "温柔。:wēnróu.", "护士:hùshi", "位:wèi"),
+        correctAnswer = "那,位,护士,很,温柔。",
+        audioToSpeak = "那位护士很温柔。"
+    ),
+    Exercise(
+        id = "u86_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小孩怕打针。",
+        targetPinyin = "Xiǎohái pà dǎzhēn.",
+        targetTranslation = "Anak kecil takut disuntik.",
+        dialogueSpeakerText = "那位护士很温柔。",
+        dialogueSpeakerPinyin = "Nà wèi hùshi hěn wēnróu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小孩:Xiǎohái", "怕:pà", "打针。:dǎzhēn."),
+        correctAnswer = "小孩,怕,打针。",
+        audioToSpeak = "小孩怕打针。"
+    ),
+    Exercise(
+        id = "u86_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那位护士很温柔。",
+        targetPinyin = "Nà wèi hùshi hěn wēnróu.",
+        targetTranslation = "Perawat itu sangat lembut.",
+        sentenceWithBlank = "____ 位 护士 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "温柔。:wēnróu.", "很:hěn", "护士:hùshi"),
+        correctAnswer = "那,温柔。",
+        audioToSpeak = "那位护士很温柔。"
+    ),
+    Exercise(
+        id = "u86_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小孩怕打针。",
+        targetPinyin = "Xiǎohái pà dǎzhēn.",
+        targetTranslation = "Anak kecil takut disuntik.",
+        sentenceWithBlank = "____ 怕 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小孩:Xiǎohái", "打针。:dǎzhēn.", "怕:pà", "很:hěn"),
+        correctAnswer = "小孩,打针。",
+        audioToSpeak = "小孩怕打针。"
+    ),
+    Exercise(
         id = "u86_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

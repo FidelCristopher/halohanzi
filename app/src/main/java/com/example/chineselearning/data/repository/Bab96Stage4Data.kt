@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u96_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你来得正好！",
+        targetPinyin = "Nǐ lái de zhènghǎo!",
+        targetTranslation = "Kamu datang tepat sekali!",
+        dialogueSpeakerText = "八点左右见。",
+        dialogueSpeakerPinyin = "Bādiǎn zuǒyòu jiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "得:de", "你:Nǐ", "正好！:zhènghǎo!"),
+        correctAnswer = "你,来,得,正好！",
+        audioToSpeak = "你来得正好！"
+    ),
+    Exercise(
+        id = "u96_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "八点左右见。",
+        targetPinyin = "Bādiǎn zuǒyòu jiàn.",
+        targetTranslation = "Sampai jumpa sekitar pukul delapan.",
+        dialogueSpeakerText = "你来得正好！",
+        dialogueSpeakerPinyin = "Nǐ lái de zhènghǎo!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("见。:jiàn.", "左右:zuǒyòu", "八点:Bādiǎn"),
+        correctAnswer = "八点,左右,见。",
+        audioToSpeak = "八点左右见。"
+    ),
+    Exercise(
+        id = "u96_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你来得正好！",
+        targetPinyin = "Nǐ lái de zhènghǎo!",
+        targetTranslation = "Kamu datang tepat sekali!",
+        sentenceWithBlank = "____ 来 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "正好！:zhènghǎo!", "来:lái", "得:de"),
+        correctAnswer = "你,正好！",
+        audioToSpeak = "你来得正好！"
+    ),
+    Exercise(
+        id = "u96_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "八点左右见。",
+        targetPinyin = "Bādiǎn zuǒyòu jiàn.",
+        targetTranslation = "Sampai jumpa sekitar pukul delapan.",
+        sentenceWithBlank = "____ 左右 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("八点:Bādiǎn", "见。:jiàn.", "左右:zuǒyòu", "来:lái"),
+        correctAnswer = "八点,见。",
+        audioToSpeak = "八点左右见。"
+    ),
+    Exercise(
         id = "u96_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

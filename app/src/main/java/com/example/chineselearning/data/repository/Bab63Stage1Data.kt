@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u63_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "汉语语法不太难。",
+        targetPinyin = "Hànyǔ yǔfǎ bú tài nán.",
+        targetTranslation = "Tata bahasa Mandarin tidak terlalu sulit.",
+        dialogueSpeakerText = "我认识这些词语。",
+        dialogueSpeakerPinyin = "Wǒ rènshi zhèxiē cíyǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("难。:nán.", "太:tài", "不:bú", "汉语:Hànyǔ", "语法:yǔfǎ"),
+        correctAnswer = "汉语,语法,不,太,难。",
+        audioToSpeak = "汉语语法不太难。"
+    ),
+    Exercise(
+        id = "u63_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我认识这些词语。",
+        targetPinyin = "Wǒ rènshi zhèxiē cíyǔ.",
+        targetTranslation = "Saya mengenal kata-kata ini.",
+        dialogueSpeakerText = "汉语语法不太难。",
+        dialogueSpeakerPinyin = "Hànyǔ yǔfǎ bú tài nán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这些:zhèxiē", "词语。:cíyǔ.", "我:Wǒ", "认识:rènshi"),
+        correctAnswer = "我,认识,这些,词语。",
+        audioToSpeak = "我认识这些词语。"
+    ),
+    Exercise(
+        id = "u63_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "汉语语法不太难。",
+        targetPinyin = "Hànyǔ yǔfǎ bú tài nán.",
+        targetTranslation = "Tata bahasa Mandarin tidak terlalu sulit.",
+        sentenceWithBlank = "____ 语法 不 太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("汉语:Hànyǔ", "难。:nán.", "太:tài", "不:bú"),
+        correctAnswer = "汉语,难。",
+        audioToSpeak = "汉语语法不太难。"
+    ),
+    Exercise(
+        id = "u63_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我认识这些词语。",
+        targetPinyin = "Wǒ rènshi zhèxiē cíyǔ.",
+        targetTranslation = "Saya mengenal kata-kata ini.",
+        sentenceWithBlank = "____ 认识 这些 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "词语。:cíyǔ.", "这些:zhèxiē", "认识:rènshi"),
+        correctAnswer = "我,词语。",
+        audioToSpeak = "我认识这些词语。"
+    ),
+    Exercise(
         id = "u63_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u170_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你立即过来。",
+        targetPinyin = "Qǐng nǐ lìjí guòlái.",
+        targetTranslation = "Tolong kamu segera kemari.",
+        dialogueSpeakerText = "本周我们考试。",
+        dialogueSpeakerPinyin = "Běn zhōu wǒmen kǎoshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("立即:lìjí", "你:nǐ", "请:Qǐng", "过来。:guòlái."),
+        correctAnswer = "请,你,立即,过来。",
+        audioToSpeak = "请你立即过来。"
+    ),
+    Exercise(
+        id = "u170_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "本周我们考试。",
+        targetPinyin = "Běn zhōu wǒmen kǎoshì.",
+        targetTranslation = "Minggu ini kami ujian.",
+        dialogueSpeakerText = "请你立即过来。",
+        dialogueSpeakerPinyin = "Qǐng nǐ lìjí guòlái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("考试。:kǎoshì.", "我们:wǒmen", "本:Běn", "周:zhōu"),
+        correctAnswer = "本,周,我们,考试。",
+        audioToSpeak = "本周我们考试。"
+    ),
+    Exercise(
+        id = "u170_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你立即过来。",
+        targetPinyin = "Qǐng nǐ lìjí guòlái.",
+        targetTranslation = "Tolong kamu segera kemari.",
+        sentenceWithBlank = "____ 你 立即 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "过来。:guòlái.", "立即:lìjí", "你:nǐ"),
+        correctAnswer = "请,过来。",
+        audioToSpeak = "请你立即过来。"
+    ),
+    Exercise(
+        id = "u170_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "本周我们考试。",
+        targetPinyin = "Běn zhōu wǒmen kǎoshì.",
+        targetTranslation = "Minggu ini kami ujian.",
+        sentenceWithBlank = "____ 周 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("本:Běn", "考试。:kǎoshì.", "我们:wǒmen", "周:zhōu"),
+        correctAnswer = "本,考试。",
+        audioToSpeak = "本周我们考试。"
+    ),
+    Exercise(
         id = "u170_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

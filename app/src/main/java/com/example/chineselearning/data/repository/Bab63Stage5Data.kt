@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u63_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天写日记。",
+        targetPinyin = "Wǒ měitiān xiě rìjì.",
+        targetTranslation = "Saya menulis buku harian setiap hari.",
+        dialogueSpeakerText = "今天是什么日期？",
+        dialogueSpeakerPinyin = "Jīntiān shì shénme rìqī?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("日记。:rìjì.", "写:xiě", "每天:měitiān", "我:Wǒ"),
+        correctAnswer = "我,每天,写,日记。",
+        audioToSpeak = "我每天写日记。"
+    ),
+    Exercise(
+        id = "u63_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天是什么日期？",
+        targetPinyin = "Jīntiān shì shénme rìqī?",
+        targetTranslation = "Tanggal berapa hari ini?",
+        dialogueSpeakerText = "我每天写日记。",
+        dialogueSpeakerPinyin = "Wǒ měitiān xiě rìjì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "日期？:rìqī?", "是:shì", "什么:shénme"),
+        correctAnswer = "今天,是,什么,日期？",
+        audioToSpeak = "今天是什么日期？"
+    ),
+    Exercise(
+        id = "u63_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天写日记。",
+        targetPinyin = "Wǒ měitiān xiě rìjì.",
+        targetTranslation = "Saya menulis buku harian setiap hari.",
+        sentenceWithBlank = "____ 每天 写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "日记。:rìjì.", "写:xiě", "每天:měitiān"),
+        correctAnswer = "我,日记。",
+        audioToSpeak = "我每天写日记。"
+    ),
+    Exercise(
+        id = "u63_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天是什么日期？",
+        targetPinyin = "Jīntiān shì shénme rìqī?",
+        targetTranslation = "Tanggal berapa hari ini?",
+        sentenceWithBlank = "____ 是 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "日期？:rìqī?", "是:shì", "什么:shénme"),
+        correctAnswer = "今天,日期？",
+        audioToSpeak = "今天是什么日期？"
+    ),
+    Exercise(
         id = "u63_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

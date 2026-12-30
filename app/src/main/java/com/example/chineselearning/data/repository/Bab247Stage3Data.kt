@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u247_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师耐心地帮我纠正了发音错误",
+        targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
+        targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+        dialogueSpeakerText = "如果服务不好顾客可以拨打电话投诉",
+        dialogueSpeakerPinyin = "Rúguǒ fúwù bùhǎo gùkè kěyǐ bōdǎ diànhuà tóusù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("发音:fāyīn", "纠正:jiūzhèng", "错误:cuòwù", "老师:Lǎoshī", "耐心地:nàixīnde", "了:le", "我:wǒ", "帮:bāng"),
+        correctAnswer = "老师,耐心地,帮,我,纠正,了,发音,错误",
+        audioToSpeak = "老师耐心地帮我纠正了发音错误。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "如果服务不好顾客可以拨打电话投诉",
+        targetPinyin = "Rúguǒ fúwù bùhǎo gùkè kěyǐ bōdǎ diànhuà tóusù",
+        targetTranslation = "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
+        dialogueSpeakerText = "老师耐心地帮我纠正了发音错误",
+        dialogueSpeakerPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不好:bùhǎo", "电话:diànhuà", "投诉:tóusù", "服务:fúwù", "顾客:gùkè", "可以:kěyǐ", "拨打:bōdǎ", "如果:Rúguǒ"),
+        correctAnswer = "如果,服务,不好,顾客,可以,拨打,电话,投诉",
+        audioToSpeak = "如果服务不好顾客可以拨打电话投诉。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师耐心地帮我纠正了发音错误",
+        targetPinyin = "Lǎoshī nàixīnde bāng wǒ jiūzhèng le fāyīn cuòwù",
+        targetTranslation = "Guru dengan sabar membantu saya memperbaiki kesalahan pelafalan.",
+        sentenceWithBlank = "____ 耐心地 帮 我 纠正 了 发音 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "错误:cuòwù", "发音:fāyīn", "纠正:jiūzhèng"),
+        correctAnswer = "老师,错误",
+        audioToSpeak = "老师耐心地帮我纠正了发音错误。"
+    ),
+    Exercise(
+        id = "u247_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "如果服务不好顾客可以拨打电话投诉",
+        targetPinyin = "Rúguǒ fúwù bùhǎo gùkè kěyǐ bōdǎ diànhuà tóusù",
+        targetTranslation = "Jika layanan kurang baik, pelanggan bisa menelepon untuk mengeluh.",
+        sentenceWithBlank = "____ 服务 不好 顾客 可以 拨打 电话 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("如果:Rúguǒ", "投诉:tóusù", "不好:bùhǎo", "电话:diànhuà"),
+        correctAnswer = "如果,投诉",
+        audioToSpeak = "如果服务不好顾客可以拨打电话投诉。"
+    ),
+    Exercise(
         id = "u247_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

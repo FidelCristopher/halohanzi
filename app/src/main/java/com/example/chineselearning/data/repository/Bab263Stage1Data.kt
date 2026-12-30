@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u263_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我喜欢在家泡杯茶听古典音乐",
+        targetPinyin = "Zhōumò wǒ xǐhuan zàijiā pàobēichá tīng gǔdiǎn yīnyuè",
+        targetTranslation = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah.",
+        dialogueSpeakerText = "长城是全人类共同珍视的世界文化遗产",
+        dialogueSpeakerPinyin = "Chángchéngshì quánrénlèi gòngtóng zhēnshì de shìjiè wénhuà yíchǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "古典:gǔdiǎn", "音乐:yīnyuè", "喜欢:xǐhuan", "听:tīng", "在家:zàijiā", "周末:Zhōumò", "泡杯茶:pàobēichá"),
+        correctAnswer = "周末,我,喜欢,在家,泡杯茶,听,古典,音乐",
+        audioToSpeak = "周末我喜欢在家泡杯茶听古典音乐。"
+    ),
+    Exercise(
+        id = "u263_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "长城是全人类共同珍视的世界文化遗产",
+        targetPinyin = "Chángchéngshì quánrénlèi gòngtóng zhēnshì de shìjiè wénhuà yíchǎn",
+        targetTranslation = "Tembok Besar adalah warisan budaya dunia yang dijaga seluruh umat manusia.",
+        dialogueSpeakerText = "周末我喜欢在家泡杯茶听古典音乐",
+        dialogueSpeakerPinyin = "Zhōumò wǒ xǐhuan zàijiā pàobēichá tīng gǔdiǎn yīnyuè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("世界:shìjiè", "文化:wénhuà", "全人类:quánrénlèi", "的:de", "珍视:zhēnshì", "长城是:Chángchéngshì", "遗产:yíchǎn", "共同:gòngtóng"),
+        correctAnswer = "长城是,全人类,共同,珍视,的,世界,文化,遗产",
+        audioToSpeak = "长城是全人类共同珍视的世界文化遗产。"
+    ),
+    Exercise(
+        id = "u263_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我喜欢在家泡杯茶听古典音乐",
+        targetPinyin = "Zhōumò wǒ xǐhuan zàijiā pàobēichá tīng gǔdiǎn yīnyuè",
+        targetTranslation = "Akhir pekan saya suka menyeduh teh dan mendengarkan musik klasik di rumah.",
+        sentenceWithBlank = "____ 我 喜欢 在家 泡杯茶 听 古典 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "音乐:yīnyuè", "我:wǒ", "古典:gǔdiǎn"),
+        correctAnswer = "周末,音乐",
+        audioToSpeak = "周末我喜欢在家泡杯茶听古典音乐。"
+    ),
+    Exercise(
+        id = "u263_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "长城是全人类共同珍视的世界文化遗产",
+        targetPinyin = "Chángchéngshì quánrénlèi gòngtóng zhēnshì de shìjiè wénhuà yíchǎn",
+        targetTranslation = "Tembok Besar adalah warisan budaya dunia yang dijaga seluruh umat manusia.",
+        sentenceWithBlank = "____ 全人类 共同 珍视 的 世界 文化 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("长城是:Chángchéngshì", "遗产:yíchǎn", "世界:shìjiè", "文化:wénhuà"),
+        correctAnswer = "长城是,遗产",
+        audioToSpeak = "长城是全人类共同珍视的世界文化遗产。"
+    ),
+    Exercise(
         id = "u263_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

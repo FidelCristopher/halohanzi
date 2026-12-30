@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u49_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市四季分明",
+        targetPinyin = "Zhè zuò chéngshì sìjì fēnmíng",
+        targetTranslation = "Kota ini memiliki empat musim yang jelas.",
+        dialogueSpeakerText = "冬天下雪时风景很美",
+        dialogueSpeakerPinyin = "Dōngtiān xiàxuě shí fēngjǐng hěnměi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("城市:chéngshì", "分明:fēnmíng", "座:zuò", "这:Zhè", "四季:sìjì"),
+        correctAnswer = "这,座,城市,四季,分明",
+        audioToSpeak = "这座城市四季分明。"
+    ),
+    Exercise(
+        id = "u49_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天下雪时风景很美",
+        targetPinyin = "Dōngtiān xiàxuě shí fēngjǐng hěnměi",
+        targetTranslation = "Saat turun salju di musim dingin pemandangannya sangat indah.",
+        dialogueSpeakerText = "这座城市四季分明",
+        dialogueSpeakerPinyin = "Zhè zuò chéngshì sìjì fēnmíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时:shí", "冬天:Dōngtiān", "很美:hěnměi", "风景:fēngjǐng", "下雪:xiàxuě"),
+        correctAnswer = "冬天,下雪,时,风景,很美",
+        audioToSpeak = "冬天下雪时风景很美。"
+    ),
+    Exercise(
+        id = "u49_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市四季分明",
+        targetPinyin = "Zhè zuò chéngshì sìjì fēnmíng",
+        targetTranslation = "Kota ini memiliki empat musim yang jelas.",
+        sentenceWithBlank = "____ 座 城市 四季 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "分明:fēnmíng", "城市:chéngshì", "座:zuò"),
+        correctAnswer = "这,分明",
+        audioToSpeak = "这座城市四季分明。"
+    ),
+    Exercise(
+        id = "u49_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天下雪时风景很美",
+        targetPinyin = "Dōngtiān xiàxuě shí fēngjǐng hěnměi",
+        targetTranslation = "Saat turun salju di musim dingin pemandangannya sangat indah.",
+        sentenceWithBlank = "____ 下雪 时 风景 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "很美:hěnměi", "时:shí", "风景:fēngjǐng"),
+        correctAnswer = "冬天,很美",
+        audioToSpeak = "冬天下雪时风景很美。"
+    ),
+    Exercise(
         id = "u49_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

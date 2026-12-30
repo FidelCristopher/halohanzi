@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u41_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我上网查一下资料",
+        targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
+        targetTranslation = "Saya cari informasi sebentar di internet.",
+        dialogueSpeakerText = "掌握一门外语很有用",
+        dialogueSpeakerPinyin = "Zhǎngwò yìmén wàiyǔ hěn yǒuyòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("资料:zīliào", "我:Wǒ", "一下:yíxià", "查:chá", "上网:shàngwǎng"),
+        correctAnswer = "我,上网,查,一下,资料",
+        audioToSpeak = "我上网查一下资料。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "掌握一门外语很有用",
+        targetPinyin = "Zhǎngwò yìmén wàiyǔ hěn yǒuyòng",
+        targetTranslation = "Menguasai satu bahasa asing sangat berguna.",
+        dialogueSpeakerText = "我上网查一下资料",
+        dialogueSpeakerPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有用:yǒuyòng", "外语:wàiyǔ", "很:hěn", "一门:yìmén", "掌握:Zhǎngwò"),
+        correctAnswer = "掌握,一门,外语,很,有用",
+        audioToSpeak = "掌握一门外语很有用。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我上网查一下资料",
+        targetPinyin = "Wǒ shàngwǎng chá yíxià zīliào",
+        targetTranslation = "Saya cari informasi sebentar di internet.",
+        sentenceWithBlank = "____ 上网 查 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "资料:zīliào", "一下:yíxià", "查:chá"),
+        correctAnswer = "我,资料",
+        audioToSpeak = "我上网查一下资料。"
+    ),
+    Exercise(
+        id = "u41_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "掌握一门外语很有用",
+        targetPinyin = "Zhǎngwò yìmén wàiyǔ hěn yǒuyòng",
+        targetTranslation = "Menguasai satu bahasa asing sangat berguna.",
+        sentenceWithBlank = "____ 一门 外语 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("掌握:Zhǎngwò", "有用:yǒuyòng", "外语:wàiyǔ", "很:hěn"),
+        correctAnswer = "掌握,有用",
+        audioToSpeak = "掌握一门外语很有用。"
+    ),
+    Exercise(
         id = "u41_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab197Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u197_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "航班延误后航空公司给了乘客补偿",
+        targetPinyin = "Hángbān yánwù hòu hángkōnggōngsī gěi le chéngkè bǔcháng",
+        targetTranslation = "Setelah penerbangan tertunda maskapai memberi kompensasi penumpang.",
+        dialogueSpeakerText = "大家讨论后觉得这个方案很可行",
+        dialogueSpeakerPinyin = "Dàjiā tǎolùn hòu juéde zhège fāng’àn hěn kěxíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("航空公司:hángkōnggōngsī", "了:le", "补偿:bǔcháng", "延误:yánwù", "后:hòu", "航班:Hángbān", "给:gěi", "乘客:chéngkè"),
+        correctAnswer = "航班,延误,后,航空公司,给,了,乘客,补偿",
+        audioToSpeak = "航班延误后航空公司给了乘客补偿"
+    ),
+    Exercise(
+        id = "u197_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家讨论后觉得这个方案很可行",
+        targetPinyin = "Dàjiā tǎolùn hòu juéde zhège fāng’àn hěn kěxíng",
+        targetTranslation = "Setelah diskusi semua merasa rencana ini sangat layak.",
+        dialogueSpeakerText = "航班延误后航空公司给了乘客补偿",
+        dialogueSpeakerPinyin = "Hángbān yánwù hòu hángkōnggōngsī gěi le chéngkè bǔcháng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("讨论:tǎolùn", "很:hěn", "大家:Dàjiā", "方案:fāng’àn", "可行:kěxíng", "觉得:juéde", "这个:zhège", "后:hòu"),
+        correctAnswer = "大家,讨论,后,觉得,这个,方案,很,可行",
+        audioToSpeak = "大家讨论后觉得这个方案很可行"
+    ),
+    Exercise(
+        id = "u197_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "航班延误后航空公司给了乘客补偿",
+        targetPinyin = "Hángbān yánwù hòu hángkōnggōngsī gěi le chéngkè bǔcháng",
+        targetTranslation = "Setelah penerbangan tertunda maskapai memberi kompensasi penumpang.",
+        sentenceWithBlank = "____ 延误 后 航空公司 给 了 乘客 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("航班:Hángbān", "补偿:bǔcháng", "航空公司:hángkōnggōngsī", "了:le"),
+        correctAnswer = "航班,补偿",
+        audioToSpeak = "航班延误后航空公司给了乘客补偿"
+    ),
+    Exercise(
+        id = "u197_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家讨论后觉得这个方案很可行",
+        targetPinyin = "Dàjiā tǎolùn hòu juéde zhège fāng’àn hěn kěxíng",
+        targetTranslation = "Setelah diskusi semua merasa rencana ini sangat layak.",
+        sentenceWithBlank = "____ 讨论 后 觉得 这个 方案 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "可行:kěxíng", "讨论:tǎolùn", "很:hěn"),
+        correctAnswer = "大家,可行",
+        audioToSpeak = "大家讨论后觉得这个方案很可行"
+    ),
+    Exercise(
         id = "u197_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u154_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "市场需求很大。",
+        targetPinyin = "Shìchǎng xūqiú hěn dà.",
+        targetTranslation = "Permintaan pasar sangat besar.",
+        dialogueSpeakerText = "我的鼠标坏了。",
+        dialogueSpeakerPinyin = "Wǒ de shǔbiāo huài le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("需求:xūqiú", "很:hěn", "市场:Shìchǎng", "大。:dà."),
+        correctAnswer = "市场,需求,很,大。",
+        audioToSpeak = "市场需求很大。"
+    ),
+    Exercise(
+        id = "u154_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的鼠标坏了。",
+        targetPinyin = "Wǒ de shǔbiāo huài le.",
+        targetTranslation = "Tetikus saya rusak.",
+        dialogueSpeakerText = "市场需求很大。",
+        dialogueSpeakerPinyin = "Shìchǎng xūqiú hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "的:de", "坏:huài", "鼠标:shǔbiāo", "了。:le."),
+        correctAnswer = "我,的,鼠标,坏,了。",
+        audioToSpeak = "我的鼠标坏了。"
+    ),
+    Exercise(
+        id = "u154_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "市场需求很大。",
+        targetPinyin = "Shìchǎng xūqiú hěn dà.",
+        targetTranslation = "Permintaan pasar sangat besar.",
+        sentenceWithBlank = "____ 需求 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("市场:Shìchǎng", "大。:dà.", "需求:xūqiú", "很:hěn"),
+        correctAnswer = "市场,大。",
+        audioToSpeak = "市场需求很大。"
+    ),
+    Exercise(
+        id = "u154_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的鼠标坏了。",
+        targetPinyin = "Wǒ de shǔbiāo huài le.",
+        targetTranslation = "Tetikus saya rusak.",
+        sentenceWithBlank = "____ 的 鼠标 坏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "的:de", "坏:huài"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我的鼠标坏了。"
+    ),
+    Exercise(
         id = "u154_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

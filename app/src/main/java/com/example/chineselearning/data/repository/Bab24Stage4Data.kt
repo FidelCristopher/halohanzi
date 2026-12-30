@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u24_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请随手关一下门",
+        targetPinyin = "Qǐng suíshǒu guān yíxià mén",
+        targetTranslation = "Tolong tutup pintu setelah lewat.",
+        dialogueSpeakerText = "我在门口等你",
+        dialogueSpeakerPinyin = "Wǒ zài ménkǒu děng nǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下:yíxià", "请:Qǐng", "关:guān", "门:mén", "随手:suíshǒu"),
+        correctAnswer = "请,随手,关,一下,门",
+        audioToSpeak = "请随手关一下门。"
+    ),
+    Exercise(
+        id = "u24_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在门口等你",
+        targetPinyin = "Wǒ zài ménkǒu děng nǐ",
+        targetTranslation = "Saya menunggumu di depan gerbang.",
+        dialogueSpeakerText = "请随手关一下门",
+        dialogueSpeakerPinyin = "Qǐng suíshǒu guān yíxià mén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "等:děng", "门口:ménkǒu", "我:Wǒ", "在:zài"),
+        correctAnswer = "我,在,门口,等,你",
+        audioToSpeak = "我在门口等你。"
+    ),
+    Exercise(
+        id = "u24_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请随手关一下门",
+        targetPinyin = "Qǐng suíshǒu guān yíxià mén",
+        targetTranslation = "Tolong tutup pintu setelah lewat.",
+        sentenceWithBlank = "____ 随手 关 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "门:mén", "一下:yíxià", "关:guān"),
+        correctAnswer = "请,门",
+        audioToSpeak = "请随手关一下门。"
+    ),
+    Exercise(
+        id = "u24_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在门口等你",
+        targetPinyin = "Wǒ zài ménkǒu děng nǐ",
+        targetTranslation = "Saya menunggumu di depan gerbang.",
+        sentenceWithBlank = "____ 在 门口 等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你:nǐ", "等:děng", "门口:ménkǒu"),
+        correctAnswer = "我,你",
+        audioToSpeak = "我在门口等你。"
+    ),
+    Exercise(
         id = "u24_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

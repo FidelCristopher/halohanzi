@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u105_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "作业我全部做完了。",
+        targetPinyin = "Zuòyè wǒ quánbù zuò wánle.",
+        targetTranslation = "PR sudah kukerjakan semuanya.",
+        dialogueSpeakerText = "他们全都来了。",
+        dialogueSpeakerPinyin = "Tāmen quándōu lái le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "做:zuò", "全部:quánbù", "完了。:wánle.", "作业:Zuòyè"),
+        correctAnswer = "作业,我,全部,做,完了。",
+        audioToSpeak = "作业我全部做完了。"
+    ),
+    Exercise(
+        id = "u105_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们全都来了。",
+        targetPinyin = "Tāmen quándōu lái le.",
+        targetTranslation = "Mereka semuanya sudah datang.",
+        dialogueSpeakerText = "作业我全部做完了。",
+        dialogueSpeakerPinyin = "Zuòyè wǒ quánbù zuò wánle.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他们:Tāmen", "全都:quándōu", "来:lái", "了。:le."),
+        correctAnswer = "他们,全都,来,了。",
+        audioToSpeak = "他们全都来了。"
+    ),
+    Exercise(
+        id = "u105_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "作业我全部做完了。",
+        targetPinyin = "Zuòyè wǒ quánbù zuò wánle.",
+        targetTranslation = "PR sudah kukerjakan semuanya.",
+        sentenceWithBlank = "____ 我 全部 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("作业:Zuòyè", "完了。:wánle.", "我:wǒ", "做:zuò"),
+        correctAnswer = "作业,完了。",
+        audioToSpeak = "作业我全部做完了。"
+    ),
+    Exercise(
+        id = "u105_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们全都来了。",
+        targetPinyin = "Tāmen quándōu lái le.",
+        targetTranslation = "Mereka semuanya sudah datang.",
+        sentenceWithBlank = "____ 全都 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "了。:le.", "全都:quándōu", "来:lái"),
+        correctAnswer = "他们,了。",
+        audioToSpeak = "他们全都来了。"
+    ),
+    Exercise(
         id = "u105_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

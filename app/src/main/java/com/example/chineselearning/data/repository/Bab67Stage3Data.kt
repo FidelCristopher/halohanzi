@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u67_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我打印。",
+        targetPinyin = "Qǐng bāng wǒ dǎyìn.",
+        targetTranslation = "Tolong bantu saya mencetak.",
+        dialogueSpeakerText = "打印机坏了。",
+        dialogueSpeakerPinyin = "Dǎyìnjī huài le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮:bāng", "打印。:dǎyìn.", "请:Qǐng", "我:wǒ"),
+        correctAnswer = "请,帮,我,打印。",
+        audioToSpeak = "请帮我打印。"
+    ),
+    Exercise(
+        id = "u67_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "打印机坏了。",
+        targetPinyin = "Dǎyìnjī huài le.",
+        targetTranslation = "Printernya rusak.",
+        dialogueSpeakerText = "请帮我打印。",
+        dialogueSpeakerPinyin = "Qǐng bāng wǒ dǎyìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坏:huài", "了。:le.", "打印机:Dǎyìnjī"),
+        correctAnswer = "打印机,坏,了。",
+        audioToSpeak = "打印机坏了。"
+    ),
+    Exercise(
+        id = "u67_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我打印。",
+        targetPinyin = "Qǐng bāng wǒ dǎyìn.",
+        targetTranslation = "Tolong bantu saya mencetak.",
+        sentenceWithBlank = "____ 帮 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "打印。:dǎyìn.", "帮:bāng", "我:wǒ"),
+        correctAnswer = "请,打印。",
+        audioToSpeak = "请帮我打印。"
+    ),
+    Exercise(
+        id = "u67_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "打印机坏了。",
+        targetPinyin = "Dǎyìnjī huài le.",
+        targetTranslation = "Printernya rusak.",
+        sentenceWithBlank = "____ 坏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("打印机:Dǎyìnjī", "了。:le.", "坏:huài", "帮:bāng"),
+        correctAnswer = "打印机,了。",
+        audioToSpeak = "打印机坏了。"
+    ),
+    Exercise(
         id = "u67_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

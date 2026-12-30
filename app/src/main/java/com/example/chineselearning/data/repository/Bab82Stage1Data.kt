@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u82_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条道路很宽。",
+        targetPinyin = "Zhètiáo dàolù hěn kuān.",
+        targetTranslation = "Jalan ini sangat lebar.",
+        dialogueSpeakerText = "前面有一个十字路口。",
+        dialogueSpeakerPinyin = "Qiánmiàn yǒu yígè shízìlùkǒu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这条:Zhètiáo", "道路:dàolù", "很:hěn", "宽。:kuān."),
+        correctAnswer = "这条,道路,很,宽。",
+        audioToSpeak = "这条道路很宽。"
+    ),
+    Exercise(
+        id = "u82_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面有一个十字路口。",
+        targetPinyin = "Qiánmiàn yǒu yígè shízìlùkǒu.",
+        targetTranslation = "Di depan ada sebuah persimpangan jalan.",
+        dialogueSpeakerText = "这条道路很宽。",
+        dialogueSpeakerPinyin = "Zhètiáo dàolù hěn kuān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("十字路口。:shízìlùkǒu.", "有:yǒu", "一个:yígè", "前面:Qiánmiàn"),
+        correctAnswer = "前面,有,一个,十字路口。",
+        audioToSpeak = "前面有一个十字路口。"
+    ),
+    Exercise(
+        id = "u82_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条道路很宽。",
+        targetPinyin = "Zhètiáo dàolù hěn kuān.",
+        targetTranslation = "Jalan ini sangat lebar.",
+        sentenceWithBlank = "____ 道路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "宽。:kuān.", "道路:dàolù", "很:hěn"),
+        correctAnswer = "这条,宽。",
+        audioToSpeak = "这条道路很宽。"
+    ),
+    Exercise(
+        id = "u82_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面有一个十字路口。",
+        targetPinyin = "Qiánmiàn yǒu yígè shízìlùkǒu.",
+        targetTranslation = "Di depan ada sebuah persimpangan jalan.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "十字路口。:shízìlùkǒu.", "有:yǒu", "一个:yígè"),
+        correctAnswer = "前面,十字路口。",
+        audioToSpeak = "前面有一个十字路口。"
+    ),
+    Exercise(
         id = "u82_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

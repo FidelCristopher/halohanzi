@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u165_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他承认自己错了。",
+        targetPinyin = "Tā chéngrèn zìjǐ cuò le.",
+        targetTranslation = "Dia mengakui dirinya salah.",
+        dialogueSpeakerText = "这张票已经无效。",
+        dialogueSpeakerPinyin = "Zhè zhāng piào yǐjīng wúxiào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("承认:chéngrèn", "错:cuò", "自己:zìjǐ", "他:Tā", "了。:le."),
+        correctAnswer = "他,承认,自己,错,了。",
+        audioToSpeak = "他承认自己错了。"
+    ),
+    Exercise(
+        id = "u165_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张票已经无效。",
+        targetPinyin = "Zhè zhāng piào yǐjīng wúxiào.",
+        targetTranslation = "Tiket ini sudah tidak berlaku.",
+        dialogueSpeakerText = "他承认自己错了。",
+        dialogueSpeakerPinyin = "Tā chéngrèn zìjǐ cuò le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("无效。:wúxiào.", "张:zhāng", "已经:yǐjīng", "这:Zhè", "票:piào"),
+        correctAnswer = "这,张,票,已经,无效。",
+        audioToSpeak = "这张票已经无效。"
+    ),
+    Exercise(
+        id = "u165_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他承认自己错了。",
+        targetPinyin = "Tā chéngrèn zìjǐ cuò le.",
+        targetTranslation = "Dia mengakui dirinya salah.",
+        sentenceWithBlank = "____ 承认 自己 错 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "承认:chéngrèn", "错:cuò"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他承认自己错了。"
+    ),
+    Exercise(
+        id = "u165_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张票已经无效。",
+        targetPinyin = "Zhè zhāng piào yǐjīng wúxiào.",
+        targetTranslation = "Tiket ini sudah tidak berlaku.",
+        sentenceWithBlank = "____ 张 票 已经 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "无效。:wúxiào.", "张:zhāng", "已经:yǐjīng"),
+        correctAnswer = "这,无效。",
+        audioToSpeak = "这张票已经无效。"
+    ),
+    Exercise(
         id = "u165_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

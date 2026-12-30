@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u122_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天衣服有折扣。",
+        targetPinyin = "Jīntiān yīfu yǒu zhékòu.",
+        targetTranslation = "Hari ini baju ada diskon.",
+        dialogueSpeakerText = "这样可以省很多钱。",
+        dialogueSpeakerPinyin = "Zhèyàng kěyǐ shěng hěnduō qián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("折扣。:zhékòu.", "衣服:yīfu", "有:yǒu", "今天:Jīntiān"),
+        correctAnswer = "今天,衣服,有,折扣。",
+        audioToSpeak = "今天衣服有折扣。"
+    ),
+    Exercise(
+        id = "u122_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这样可以省很多钱。",
+        targetPinyin = "Zhèyàng kěyǐ shěng hěnduō qián.",
+        targetTranslation = "Dengan begini bisa menghemat banyak uang.",
+        dialogueSpeakerText = "今天衣服有折扣。",
+        dialogueSpeakerPinyin = "Jīntiān yīfu yǒu zhékòu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "这样:Zhèyàng", "省:shěng", "钱。:qián.", "很多:hěnduō"),
+        correctAnswer = "这样,可以,省,很多,钱。",
+        audioToSpeak = "这样可以省很多钱。"
+    ),
+    Exercise(
+        id = "u122_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天衣服有折扣。",
+        targetPinyin = "Jīntiān yīfu yǒu zhékòu.",
+        targetTranslation = "Hari ini baju ada diskon.",
+        sentenceWithBlank = "____ 衣服 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "折扣。:zhékòu.", "衣服:yīfu", "有:yǒu"),
+        correctAnswer = "今天,折扣。",
+        audioToSpeak = "今天衣服有折扣。"
+    ),
+    Exercise(
+        id = "u122_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这样可以省很多钱。",
+        targetPinyin = "Zhèyàng kěyǐ shěng hěnduō qián.",
+        targetTranslation = "Dengan begini bisa menghemat banyak uang.",
+        sentenceWithBlank = "____ 可以 省 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这样:Zhèyàng", "钱。:qián.", "可以:kěyǐ", "省:shěng"),
+        correctAnswer = "这样,钱。",
+        audioToSpeak = "这样可以省很多钱。"
+    ),
+    Exercise(
         id = "u122_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab257Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u257_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "秋天到了银杏树叶全部变黄了",
+        targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
+        targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+        dialogueSpeakerText = "扣子掉了我找根针帮你缝上",
+        dialogueSpeakerPinyin = "Kòuzi diàole wǒzhǎo gēn zhēn bāng nǐ féngshàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("银杏:yínxìng", "树叶:shùyè", "到了:dàole", "变:biàn", "秋天:Qiūtiān", "黄:huáng", "全部:quánbù", "了:le"),
+        correctAnswer = "秋天,到了,银杏,树叶,全部,变,黄,了",
+        audioToSpeak = "秋天到了银杏树叶全部变黄了。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "扣子掉了我找根针帮你缝上",
+        targetPinyin = "Kòuzi diàole wǒzhǎo gēn zhēn bāng nǐ féngshàng",
+        targetTranslation = "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
+        dialogueSpeakerText = "秋天到了银杏树叶全部变黄了",
+        dialogueSpeakerPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("针:zhēn", "我找:wǒzhǎo", "你:nǐ", "根:gēn", "帮:bāng", "扣子:Kòuzi", "掉了:diàole", "缝上:féngshàng"),
+        correctAnswer = "扣子,掉了,我找,根,针,帮,你,缝上",
+        audioToSpeak = "扣子掉了我找根针帮你缝上。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "秋天到了银杏树叶全部变黄了",
+        targetPinyin = "Qiūtiān dàole yínxìng shùyè quánbù biàn huáng le",
+        targetTranslation = "Musim gugur tiba, daun ginkgo semuanya berubah kuning.",
+        sentenceWithBlank = "____ 到了 银杏 树叶 全部 变 黄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("秋天:Qiūtiān", "了:le", "银杏:yínxìng", "树叶:shùyè"),
+        correctAnswer = "秋天,了",
+        audioToSpeak = "秋天到了银杏树叶全部变黄了。"
+    ),
+    Exercise(
+        id = "u257_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "扣子掉了我找根针帮你缝上",
+        targetPinyin = "Kòuzi diàole wǒzhǎo gēn zhēn bāng nǐ féngshàng",
+        targetTranslation = "Kancingnya lepas, saya cari jarum untuk menjahitnya kembali.",
+        sentenceWithBlank = "____ 掉了 我找 根 针 帮 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("扣子:Kòuzi", "缝上:féngshàng", "针:zhēn", "我找:wǒzhǎo"),
+        correctAnswer = "扣子,缝上",
+        audioToSpeak = "扣子掉了我找根针帮你缝上。"
+    ),
+    Exercise(
         id = "u257_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

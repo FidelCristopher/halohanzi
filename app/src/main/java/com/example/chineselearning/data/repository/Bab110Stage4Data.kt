@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u110_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎大家前来参观。",
+        targetPinyin = "Huānyíng dàjiā qiánlái cānguān.",
+        targetTranslation = "Selamat datang semuanya untuk berkunjung.",
+        dialogueSpeakerText = "孩子们围坐在一起。",
+        dialogueSpeakerPinyin = "Háizimen wéi zuò zài yīqǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("参观。:cānguān.", "欢迎:Huānyíng", "前来:qiánlái", "大家:dàjiā"),
+        correctAnswer = "欢迎,大家,前来,参观。",
+        audioToSpeak = "欢迎大家前来参观。"
+    ),
+    Exercise(
+        id = "u110_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们围坐在一起。",
+        targetPinyin = "Háizimen wéi zuò zài yīqǐ.",
+        targetTranslation = "Anak-anak duduk melingkar bersama.",
+        dialogueSpeakerText = "欢迎大家前来参观。",
+        dialogueSpeakerPinyin = "Huānyíng dàjiā qiánlái cānguān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坐:zuò", "在:zài", "一起。:yīqǐ.", "围:wéi", "孩子们:Háizimen"),
+        correctAnswer = "孩子们,围,坐,在,一起。",
+        audioToSpeak = "孩子们围坐在一起。"
+    ),
+    Exercise(
+        id = "u110_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎大家前来参观。",
+        targetPinyin = "Huānyíng dàjiā qiánlái cānguān.",
+        targetTranslation = "Selamat datang semuanya untuk berkunjung.",
+        sentenceWithBlank = "____ 大家 前来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "参观。:cānguān.", "前来:qiánlái", "大家:dàjiā"),
+        correctAnswer = "欢迎,参观。",
+        audioToSpeak = "欢迎大家前来参观。"
+    ),
+    Exercise(
+        id = "u110_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们围坐在一起。",
+        targetPinyin = "Háizimen wéi zuò zài yīqǐ.",
+        targetTranslation = "Anak-anak duduk melingkar bersama.",
+        sentenceWithBlank = "____ 围 坐 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子们:Háizimen", "一起。:yīqǐ.", "坐:zuò", "在:zài"),
+        correctAnswer = "孩子们,一起。",
+        audioToSpeak = "孩子们围坐在一起。"
+    ),
+    Exercise(
         id = "u110_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

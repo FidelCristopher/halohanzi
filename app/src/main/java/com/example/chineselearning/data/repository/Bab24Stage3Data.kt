@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u24_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请拿出你的本子",
+        targetPinyin = "Qǐng ná chū nǐde běnzi",
+        targetTranslation = "Silakan keluarkan buku catatanmu.",
+        dialogueSpeakerText = "我书包里有笔",
+        dialogueSpeakerPinyin = "Wǒ shūbāo lǐ yǒu bǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("拿:ná", "本子:běnzi", "出:chū", "你的:nǐde", "请:Qǐng"),
+        correctAnswer = "请,拿,出,你的,本子",
+        audioToSpeak = "请拿出你的本子。"
+    ),
+    Exercise(
+        id = "u24_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我书包里有笔",
+        targetPinyin = "Wǒ shūbāo lǐ yǒu bǐ",
+        targetTranslation = "Di dalam tas sekolah saya ada pena.",
+        dialogueSpeakerText = "请拿出你的本子",
+        dialogueSpeakerPinyin = "Qǐng ná chū nǐde běnzi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "里:lǐ", "笔:bǐ", "书包:shūbāo", "有:yǒu"),
+        correctAnswer = "我,书包,里,有,笔",
+        audioToSpeak = "我书包里有笔。"
+    ),
+    Exercise(
+        id = "u24_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请拿出你的本子",
+        targetPinyin = "Qǐng ná chū nǐde běnzi",
+        targetTranslation = "Silakan keluarkan buku catatanmu.",
+        sentenceWithBlank = "____ 拿 出 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "本子:běnzi", "拿:ná", "出:chū"),
+        correctAnswer = "请,本子",
+        audioToSpeak = "请拿出你的本子。"
+    ),
+    Exercise(
+        id = "u24_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我书包里有笔",
+        targetPinyin = "Wǒ shūbāo lǐ yǒu bǐ",
+        targetTranslation = "Di dalam tas sekolah saya ada pena.",
+        sentenceWithBlank = "____ 书包 里 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "笔:bǐ", "里:lǐ", "书包:shūbāo"),
+        correctAnswer = "我,笔",
+        audioToSpeak = "我书包里有笔。"
+    ),
+    Exercise(
         id = "u24_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

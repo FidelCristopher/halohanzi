@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab30Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u30_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这辆车十万块",
+        targetPinyin = "Zhèliàng chē shí wàn kuài",
+        targetTranslation = "Mobil ini seratus ribu yuan.",
+        dialogueSpeakerText = "周末商场里很热闹",
+        dialogueSpeakerPinyin = "Zhōumò shāngchǎng lǐ hěn rènao",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("车:chē", "万:wàn", "这辆:Zhèliàng", "块:kuài", "十:shí"),
+        correctAnswer = "这辆,车,十,万,块",
+        audioToSpeak = "这辆车十万块。"
+    ),
+    Exercise(
+        id = "u30_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末商场里很热闹",
+        targetPinyin = "Zhōumò shāngchǎng lǐ hěn rènao",
+        targetTranslation = "Akhir pekan di mal sangat ramai.",
+        dialogueSpeakerText = "这辆车十万块",
+        dialogueSpeakerPinyin = "Zhèliàng chē shí wàn kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("周末:Zhōumò", "商场:shāngchǎng", "很:hěn", "热闹:rènao", "里:lǐ"),
+        correctAnswer = "周末,商场,里,很,热闹",
+        audioToSpeak = "周末商场里很热闹。"
+    ),
+    Exercise(
+        id = "u30_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这辆车十万块",
+        targetPinyin = "Zhèliàng chē shí wàn kuài",
+        targetTranslation = "Mobil ini seratus ribu yuan.",
+        sentenceWithBlank = "____ 车 十 万 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这辆:Zhèliàng", "块:kuài", "车:chē", "万:wàn"),
+        correctAnswer = "这辆,块",
+        audioToSpeak = "这辆车十万块。"
+    ),
+    Exercise(
+        id = "u30_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末商场里很热闹",
+        targetPinyin = "Zhōumò shāngchǎng lǐ hěn rènao",
+        targetTranslation = "Akhir pekan di mal sangat ramai.",
+        sentenceWithBlank = "____ 商场 里 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "热闹:rènao", "商场:shāngchǎng", "很:hěn"),
+        correctAnswer = "周末,热闹",
+        audioToSpeak = "周末商场里很热闹。"
+    ),
+    Exercise(
         id = "u30_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

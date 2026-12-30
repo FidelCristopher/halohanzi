@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u165_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我把他当哥哥。",
+        targetPinyin = "Wǒ bǎ tā dàng gēge.",
+        targetTranslation = "Saya menganggap dia sebagai kakak laki-laki.",
+        dialogueSpeakerText = "别把玩笑当成真。",
+        dialogueSpeakerPinyin = "Bié bǎ wánxiào dàngchéng zhēn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "哥哥。:gēge.", "他:tā", "把:bǎ", "当:dàng"),
+        correctAnswer = "我,把,他,当,哥哥。",
+        audioToSpeak = "我把他当哥哥。"
+    ),
+    Exercise(
+        id = "u165_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别把玩笑当成真。",
+        targetPinyin = "Bié bǎ wánxiào dàngchéng zhēn.",
+        targetTranslation = "Jangan menganggap candaan sebagai hal serius.",
+        dialogueSpeakerText = "我把他当哥哥。",
+        dialogueSpeakerPinyin = "Wǒ bǎ tā dàng gēge.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("玩笑:wánxiào", "把:bǎ", "当成:dàngchéng", "别:Bié", "真。:zhēn."),
+        correctAnswer = "别,把,玩笑,当成,真。",
+        audioToSpeak = "别把玩笑当成真。"
+    ),
+    Exercise(
+        id = "u165_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我把他当哥哥。",
+        targetPinyin = "Wǒ bǎ tā dàng gēge.",
+        targetTranslation = "Saya menganggap dia sebagai kakak laki-laki.",
+        sentenceWithBlank = "____ 把 他 当 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "哥哥。:gēge.", "他:tā", "把:bǎ"),
+        correctAnswer = "我,哥哥。",
+        audioToSpeak = "我把他当哥哥。"
+    ),
+    Exercise(
+        id = "u165_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别把玩笑当成真。",
+        targetPinyin = "Bié bǎ wánxiào dàngchéng zhēn.",
+        targetTranslation = "Jangan menganggap candaan sebagai hal serius.",
+        sentenceWithBlank = "____ 把 玩笑 当成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "真。:zhēn.", "玩笑:wánxiào", "把:bǎ"),
+        correctAnswer = "别,真。",
+        audioToSpeak = "别把玩笑当成真。"
+    ),
+    Exercise(
         id = "u165_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

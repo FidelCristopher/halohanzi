@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u69_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他普通话很标准。",
+        targetPinyin = "Tā pǔtōnghuà hěn biāozhǔn.",
+        targetTranslation = "Bahasa Mandarin-nya sangat standar.",
+        dialogueSpeakerText = "祝你工作顺利！",
+        dialogueSpeakerPinyin = "Zhù nǐ gōngzuò shùnlì!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "普通话:pǔtōnghuà", "他:Tā", "标准。:biāozhǔn."),
+        correctAnswer = "他,普通话,很,标准。",
+        audioToSpeak = "他普通话很标准。"
+    ),
+    Exercise(
+        id = "u69_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你工作顺利！",
+        targetPinyin = "Zhù nǐ gōngzuò shùnlì!",
+        targetTranslation = "Semoga pekerjaanmu lancar!",
+        dialogueSpeakerText = "他普通话很标准。",
+        dialogueSpeakerPinyin = "Tā pǔtōnghuà hěn biāozhǔn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("祝:Zhù", "顺利！:shùnlì!", "你:nǐ", "工作:gōngzuò"),
+        correctAnswer = "祝,你,工作,顺利！",
+        audioToSpeak = "祝你工作顺利！"
+    ),
+    Exercise(
+        id = "u69_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他普通话很标准。",
+        targetPinyin = "Tā pǔtōnghuà hěn biāozhǔn.",
+        targetTranslation = "Bahasa Mandarin-nya sangat standar.",
+        sentenceWithBlank = "____ 普通话 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "标准。:biāozhǔn.", "很:hěn", "普通话:pǔtōnghuà"),
+        correctAnswer = "他,标准。",
+        audioToSpeak = "他普通话很标准。"
+    ),
+    Exercise(
+        id = "u69_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你工作顺利！",
+        targetPinyin = "Zhù nǐ gōngzuò shùnlì!",
+        targetTranslation = "Semoga pekerjaanmu lancar!",
+        sentenceWithBlank = "____ 你 工作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "顺利！:shùnlì!", "你:nǐ", "工作:gōngzuò"),
+        correctAnswer = "祝,顺利！",
+        audioToSpeak = "祝你工作顺利！"
+    ),
+    Exercise(
         id = "u69_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

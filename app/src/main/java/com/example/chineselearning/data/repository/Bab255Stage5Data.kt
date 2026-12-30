@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab255Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u255_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人工智能是当下发展最快的新兴行业",
+        targetPinyin = "Réngōngzhìnéng shì dāngxià fāzhǎn zuìkuài de xīnxīng hángyè",
+        targetTranslation = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini.",
+        dialogueSpeakerText = "他迫切希望尽快收到大学录取通知",
+        dialogueSpeakerPinyin = "Tā pòqiè xīwàng jǐnkuài shōudào dàxué lùqǔ tōngzhī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("发展:fāzhǎn", "新兴:xīnxīng", "最快:zuìkuài", "行业:hángyè", "是:shì", "人工智能:Réngōngzhìnéng", "当下:dāngxià", "的:de"),
+        correctAnswer = "人工智能,是,当下,发展,最快,的,新兴,行业",
+        audioToSpeak = "人工智能是当下发展最快的新兴行业。"
+    ),
+    Exercise(
+        id = "u255_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他迫切希望尽快收到大学录取通知",
+        targetPinyin = "Tā pòqiè xīwàng jǐnkuài shōudào dàxué lùqǔ tōngzhī",
+        targetTranslation = "Dia sangat berharap segera menerima surat penerimaan universitas.",
+        dialogueSpeakerText = "人工智能是当下发展最快的新兴行业",
+        dialogueSpeakerPinyin = "Réngōngzhìnéng shì dāngxià fāzhǎn zuìkuài de xīnxīng hángyè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("录取:lùqǔ", "迫切:pòqiè", "希望:xīwàng", "他:Tā", "尽快:jǐnkuài", "通知:tōngzhī", "大学:dàxué", "收到:shōudào"),
+        correctAnswer = "他,迫切,希望,尽快,收到,大学,录取,通知",
+        audioToSpeak = "他迫切希望尽快收到大学录取通知。"
+    ),
+    Exercise(
+        id = "u255_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人工智能是当下发展最快的新兴行业",
+        targetPinyin = "Réngōngzhìnéng shì dāngxià fāzhǎn zuìkuài de xīnxīng hángyè",
+        targetTranslation = "Kecerdasan buatan adalah industri baru berkembang tercepat saat ini.",
+        sentenceWithBlank = "____ 是 当下 发展 最快 的 新兴 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人工智能:Réngōngzhìnéng", "行业:hángyè", "发展:fāzhǎn", "新兴:xīnxīng"),
+        correctAnswer = "人工智能,行业",
+        audioToSpeak = "人工智能是当下发展最快的新兴行业。"
+    ),
+    Exercise(
+        id = "u255_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他迫切希望尽快收到大学录取通知",
+        targetPinyin = "Tā pòqiè xīwàng jǐnkuài shōudào dàxué lùqǔ tōngzhī",
+        targetTranslation = "Dia sangat berharap segera menerima surat penerimaan universitas.",
+        sentenceWithBlank = "____ 迫切 希望 尽快 收到 大学 录取 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "通知:tōngzhī", "录取:lùqǔ", "迫切:pòqiè"),
+        correctAnswer = "他,通知",
+        audioToSpeak = "他迫切希望尽快收到大学录取通知。"
+    ),
+    Exercise(
         id = "u255_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

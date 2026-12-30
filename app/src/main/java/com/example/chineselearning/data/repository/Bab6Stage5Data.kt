@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u6_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你家有几口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        targetTranslation = "Keluargamu ada berapa orang?",
+        dialogueSpeakerText = "小朋友你真棒",
+        dialogueSpeakerPinyin = "Xiǎopéngyǒu nǐ zhēn bàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("几:jǐ", "你:Nǐ", "口人:kǒurén", "有:yǒu", "家:jiā"),
+        correctAnswer = "你,家,有,几,口人",
+        audioToSpeak = "你家有几口人。"
+    ),
+    Exercise(
+        id = "u6_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小朋友你真棒",
+        targetPinyin = "Xiǎopéngyǒu nǐ zhēn bàng",
+        targetTranslation = "Adik kecil, kamu hebat sekali.",
+        dialogueSpeakerText = "你家有几口人",
+        dialogueSpeakerPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "棒:bàng", "小朋友:Xiǎopéngyǒu", "你:nǐ"),
+        correctAnswer = "小朋友,你,真,棒",
+        audioToSpeak = "小朋友你真棒。"
+    ),
+    Exercise(
+        id = "u6_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你家有几口人",
+        targetPinyin = "Nǐ jiā yǒu jǐ kǒurén",
+        targetTranslation = "Keluargamu ada berapa orang?",
+        sentenceWithBlank = "____ 家 有 几 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "口人:kǒurén", "几:jǐ", "有:yǒu"),
+        correctAnswer = "你,口人",
+        audioToSpeak = "你家有几口人。"
+    ),
+    Exercise(
+        id = "u6_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小朋友你真棒",
+        targetPinyin = "Xiǎopéngyǒu nǐ zhēn bàng",
+        targetTranslation = "Adik kecil, kamu hebat sekali.",
+        sentenceWithBlank = "____ 你 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小朋友:Xiǎopéngyǒu", "棒:bàng", "真:zhēn", "你:nǐ"),
+        correctAnswer = "小朋友,棒",
+        audioToSpeak = "小朋友你真棒。"
+    ),
+    Exercise(
         id = "u6_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

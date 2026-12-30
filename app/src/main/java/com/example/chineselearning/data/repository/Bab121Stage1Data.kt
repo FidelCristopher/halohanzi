@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u121_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚的天空很美。",
+        targetPinyin = "Bàngwǎn de tiānkōng hěn měi.",
+        targetTranslation = "Langit saat senja sangat indah.",
+        dialogueSpeakerText = "他半夜才回到家。",
+        dialogueSpeakerPinyin = "Tā bànyè cái huídào jiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("傍晚:Bàngwǎn", "美。:měi.", "天空:tiānkōng", "很:hěn", "的:de"),
+        correctAnswer = "傍晚,的,天空,很,美。",
+        audioToSpeak = "傍晚的天空很美。"
+    ),
+    Exercise(
+        id = "u121_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他半夜才回到家。",
+        targetPinyin = "Tā bànyè cái huídào jiā.",
+        targetTranslation = "Dia baru pulang ke rumah tengah malam.",
+        dialogueSpeakerText = "傍晚的天空很美。",
+        dialogueSpeakerPinyin = "Bàngwǎn de tiānkōng hěn měi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("家。:jiā.", "才:cái", "回到:huídào", "半夜:bànyè", "他:Tā"),
+        correctAnswer = "他,半夜,才,回到,家。",
+        audioToSpeak = "他半夜才回到家。"
+    ),
+    Exercise(
+        id = "u121_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚的天空很美。",
+        targetPinyin = "Bàngwǎn de tiānkōng hěn měi.",
+        targetTranslation = "Langit saat senja sangat indah.",
+        sentenceWithBlank = "____ 的 天空 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "美。:měi.", "天空:tiānkōng", "很:hěn"),
+        correctAnswer = "傍晚,美。",
+        audioToSpeak = "傍晚的天空很美。"
+    ),
+    Exercise(
+        id = "u121_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他半夜才回到家。",
+        targetPinyin = "Tā bànyè cái huídào jiā.",
+        targetTranslation = "Dia baru pulang ke rumah tengah malam.",
+        sentenceWithBlank = "____ 半夜 才 回到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "家。:jiā.", "才:cái", "回到:huídào"),
+        correctAnswer = "他,家。",
+        audioToSpeak = "他半夜才回到家。"
+    ),
+    Exercise(
         id = "u121_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

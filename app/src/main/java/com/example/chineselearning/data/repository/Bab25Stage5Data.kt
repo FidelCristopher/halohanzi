@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u25_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天游一会儿很凉快",
+        targetPinyin = "Xiàtiān yóu yíhuìr hěn liángkuai",
+        targetTranslation = "Musim panas berenang sebentar sangat segar.",
+        dialogueSpeakerText = "我每周去游泳两次",
+        dialogueSpeakerPinyin = "Wǒ měizhōu qù yóuyǒng liǎngcì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一会儿:yíhuìr", "凉快:liángkuai", "游:yóu", "夏天:Xiàtiān", "很:hěn"),
+        correctAnswer = "夏天,游,一会儿,很,凉快",
+        audioToSpeak = "夏天游一会儿很凉快。"
+    ),
+    Exercise(
+        id = "u25_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每周去游泳两次",
+        targetPinyin = "Wǒ měizhōu qù yóuyǒng liǎngcì",
+        targetTranslation = "Saya berenang dua kali setiap minggu.",
+        dialogueSpeakerText = "夏天游一会儿很凉快",
+        dialogueSpeakerPinyin = "Xiàtiān yóu yíhuìr hěn liángkuai",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("两次:liǎngcì", "去:qù", "每周:měizhōu", "我:Wǒ", "游泳:yóuyǒng"),
+        correctAnswer = "我,每周,去,游泳,两次",
+        audioToSpeak = "我每周去游泳两次。"
+    ),
+    Exercise(
+        id = "u25_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天游一会儿很凉快",
+        targetPinyin = "Xiàtiān yóu yíhuìr hěn liángkuai",
+        targetTranslation = "Musim panas berenang sebentar sangat segar.",
+        sentenceWithBlank = "____ 游 一会儿 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "凉快:liángkuai", "一会儿:yíhuìr", "游:yóu"),
+        correctAnswer = "夏天,凉快",
+        audioToSpeak = "夏天游一会儿很凉快。"
+    ),
+    Exercise(
+        id = "u25_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每周去游泳两次",
+        targetPinyin = "Wǒ měizhōu qù yóuyǒng liǎngcì",
+        targetTranslation = "Saya berenang dua kali setiap minggu.",
+        sentenceWithBlank = "____ 每周 去 游泳 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "两次:liǎngcì", "去:qù", "每周:měizhōu"),
+        correctAnswer = "我,两次",
+        audioToSpeak = "我每周去游泳两次。"
+    ),
+    Exercise(
         id = "u25_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

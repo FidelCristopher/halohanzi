@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u117_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间非常整齐。",
+        targetPinyin = "Fángjiān fēicháng zhěngqí.",
+        targetTranslation = "Kamarnya sangat rapi.",
+        dialogueSpeakerText = "大家都来齐了。",
+        dialogueSpeakerPinyin = "Dàjiā dōu lái qí le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("房间:Fángjiān", "非常:fēicháng", "整齐。:zhěngqí."),
+        correctAnswer = "房间,非常,整齐。",
+        audioToSpeak = "房间非常整齐。"
+    ),
+    Exercise(
+        id = "u117_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都来齐了。",
+        targetPinyin = "Dàjiā dōu lái qí le.",
+        targetTranslation = "Semuanya sudah datang lengkap.",
+        dialogueSpeakerText = "房间非常整齐。",
+        dialogueSpeakerPinyin = "Fángjiān fēicháng zhěngqí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "大家:Dàjiā", "齐:qí", "都:dōu", "来:lái"),
+        correctAnswer = "大家,都,来,齐,了。",
+        audioToSpeak = "大家都来齐了。"
+    ),
+    Exercise(
+        id = "u117_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间非常整齐。",
+        targetPinyin = "Fángjiān fēicháng zhěngqí.",
+        targetTranslation = "Kamarnya sangat rapi.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间:Fángjiān", "整齐。:zhěngqí.", "非常:fēicháng", "了。:le."),
+        correctAnswer = "房间,整齐。",
+        audioToSpeak = "房间非常整齐。"
+    ),
+    Exercise(
+        id = "u117_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都来齐了。",
+        targetPinyin = "Dàjiā dōu lái qí le.",
+        targetTranslation = "Semuanya sudah datang lengkap.",
+        sentenceWithBlank = "____ 都 来 齐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "了。:le.", "齐:qí", "都:dōu"),
+        correctAnswer = "大家,了。",
+        audioToSpeak = "大家都来齐了。"
+    ),
+    Exercise(
         id = "u117_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

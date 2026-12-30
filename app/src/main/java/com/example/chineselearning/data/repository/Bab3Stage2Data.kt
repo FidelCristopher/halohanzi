@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u3_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下午三点见",
+        targetPinyin = "Xiàwǔ sān diǎn jiàn",
+        targetTranslation = "Sampai jumpa pukul tiga sore.",
+        dialogueSpeakerText = "桌子上有四个",
+        dialogueSpeakerPinyin = "Zhuōzi shàng yǒu sì gè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("点:diǎn", "见:jiàn", "三:sān", "下午:Xiàwǔ"),
+        correctAnswer = "下午,三,点,见",
+        audioToSpeak = "下午三点见。"
+    ),
+    Exercise(
+        id = "u3_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有四个",
+        targetPinyin = "Zhuōzi shàng yǒu sì gè",
+        targetTranslation = "Di atas meja ada empat buah.",
+        dialogueSpeakerText = "下午三点见",
+        dialogueSpeakerPinyin = "Xiàwǔ sān diǎn jiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "个:gè", "四:sì", "上:shàng", "桌子:Zhuōzi"),
+        correctAnswer = "桌子,上,有,四,个",
+        audioToSpeak = "桌子上有四个。"
+    ),
+    Exercise(
+        id = "u3_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下午三点见",
+        targetPinyin = "Xiàwǔ sān diǎn jiàn",
+        targetTranslation = "Sampai jumpa pukul tiga sore.",
+        sentenceWithBlank = "____ 三 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下午:Xiàwǔ", "见:jiàn", "点:diǎn", "三:sān"),
+        correctAnswer = "下午,见",
+        audioToSpeak = "下午三点见。"
+    ),
+    Exercise(
+        id = "u3_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有四个",
+        targetPinyin = "Zhuōzi shàng yǒu sì gè",
+        targetTranslation = "Di atas meja ada empat buah.",
+        sentenceWithBlank = "____ 上 有 四 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子:Zhuōzi", "个:gè", "有:yǒu", "四:sì"),
+        correctAnswer = "桌子,个",
+        audioToSpeak = "桌子上有四个。"
+    ),
+    Exercise(
         id = "u3_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

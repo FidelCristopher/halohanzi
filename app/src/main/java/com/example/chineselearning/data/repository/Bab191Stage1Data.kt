@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u191_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他学中文的动机很简单",
+        targetPinyin = "Tā xué Zhōngwén de dòngjī hěn jiǎndān",
+        targetTranslation = "Motivasinya belajar bahasa Mandarin sangat sederhana.",
+        dialogueSpeakerText = "家人的支持是我前进的动力",
+        dialogueSpeakerPinyin = "Jiārén de zhīchí shì wǒ qiánjìn de dònglì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学:xué", "简单:jiǎndān", "中文:Zhōngwén", "的:de", "他:Tā", "动机:dòngjī", "很:hěn"),
+        correctAnswer = "他,学,中文,的,动机,很,简单",
+        audioToSpeak = "他学中文的动机很简单"
+    ),
+    Exercise(
+        id = "u191_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "家人的支持是我前进的动力",
+        targetPinyin = "Jiārén de zhīchí shì wǒ qiánjìn de dònglì",
+        targetTranslation = "Dukungan keluarga adalah tenaga pendorong saya maju.",
+        dialogueSpeakerText = "他学中文的动机很简单",
+        dialogueSpeakerPinyin = "Tā xué Zhōngwén de dòngjī hěn jiǎndān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "支持:zhīchí", "前进:qiánjìn", "动力:dònglì", "的:de", "的:de", "我:wǒ", "家人:Jiārén"),
+        correctAnswer = "家人,的,支持,是,我,前进,的,动力",
+        audioToSpeak = "家人的支持是我前进的动力"
+    ),
+    Exercise(
+        id = "u191_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他学中文的动机很简单",
+        targetPinyin = "Tā xué Zhōngwén de dòngjī hěn jiǎndān",
+        targetTranslation = "Motivasinya belajar bahasa Mandarin sangat sederhana.",
+        sentenceWithBlank = "____ 学 中文 的 动机 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "简单:jiǎndān", "学:xué", "中文:Zhōngwén"),
+        correctAnswer = "他,简单",
+        audioToSpeak = "他学中文的动机很简单"
+    ),
+    Exercise(
+        id = "u191_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "家人的支持是我前进的动力",
+        targetPinyin = "Jiārén de zhīchí shì wǒ qiánjìn de dònglì",
+        targetTranslation = "Dukungan keluarga adalah tenaga pendorong saya maju.",
+        sentenceWithBlank = "____ 的 支持 是 我 前进 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("家人:Jiārén", "动力:dònglì", "是:shì", "支持:zhīchí"),
+        correctAnswer = "家人,动力",
+        audioToSpeak = "家人的支持是我前进的动力"
+    ),
+    Exercise(
         id = "u191_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

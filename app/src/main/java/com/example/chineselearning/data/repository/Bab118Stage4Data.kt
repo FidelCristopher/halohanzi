@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u118_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的身材很好。",
+        targetPinyin = "Tāde shēncái hěn hǎo.",
+        targetTranslation = "Postur tubuhnya sangat bagus.",
+        dialogueSpeakerText = "这把尺子二十厘米。",
+        dialogueSpeakerPinyin = "Zhè bǎ chǐzi èrshí límǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "她的:Tāde", "身材:shēncái", "很:hěn"),
+        correctAnswer = "她的,身材,很,好。",
+        audioToSpeak = "她的身材很好。"
+    ),
+    Exercise(
+        id = "u118_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这把尺子二十厘米。",
+        targetPinyin = "Zhè bǎ chǐzi èrshí límǐ.",
+        targetTranslation = "Penggaris ini panjangnya dua puluh sentimeter.",
+        dialogueSpeakerText = "她的身材很好。",
+        dialogueSpeakerPinyin = "Tāde shēncái hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("二十:èrshí", "这:Zhè", "把:bǎ", "尺子:chǐzi", "厘米。:límǐ."),
+        correctAnswer = "这,把,尺子,二十,厘米。",
+        audioToSpeak = "这把尺子二十厘米。"
+    ),
+    Exercise(
+        id = "u118_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的身材很好。",
+        targetPinyin = "Tāde shēncái hěn hǎo.",
+        targetTranslation = "Postur tubuhnya sangat bagus.",
+        sentenceWithBlank = "____ 身材 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她的:Tāde", "好。:hǎo.", "身材:shēncái", "很:hěn"),
+        correctAnswer = "她的,好。",
+        audioToSpeak = "她的身材很好。"
+    ),
+    Exercise(
+        id = "u118_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这把尺子二十厘米。",
+        targetPinyin = "Zhè bǎ chǐzi èrshí límǐ.",
+        targetTranslation = "Penggaris ini panjangnya dua puluh sentimeter.",
+        sentenceWithBlank = "____ 把 尺子 二十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "厘米。:límǐ.", "二十:èrshí", "把:bǎ"),
+        correctAnswer = "这,厘米。",
+        audioToSpeak = "这把尺子二十厘米。"
+    ),
+    Exercise(
         id = "u118_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u100_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们的想法相同。",
+        targetPinyin = "Wǒmende xiǎngfǎ xiāngtóng.",
+        targetTranslation = "Pemikiran kita sama.",
+        dialogueSpeakerText = "他们穿同样的衣服。",
+        dialogueSpeakerPinyin = "Tāmen chuān tóngyàng de yīfu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("想法:xiǎngfǎ", "相同。:xiāngtóng.", "我们的:Wǒmende"),
+        correctAnswer = "我们的,想法,相同。",
+        audioToSpeak = "我们的想法相同。"
+    ),
+    Exercise(
+        id = "u100_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们穿同样的衣服。",
+        targetPinyin = "Tāmen chuān tóngyàng de yīfu.",
+        targetTranslation = "Mereka memakai baju yang sama.",
+        dialogueSpeakerText = "我们的想法相同。",
+        dialogueSpeakerPinyin = "Wǒmende xiǎngfǎ xiāngtóng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("衣服。:yīfu.", "他们:Tāmen", "穿:chuān", "同样:tóngyàng", "的:de"),
+        correctAnswer = "他们,穿,同样,的,衣服。",
+        audioToSpeak = "他们穿同样的衣服。"
+    ),
+    Exercise(
+        id = "u100_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们的想法相同。",
+        targetPinyin = "Wǒmende xiǎngfǎ xiāngtóng.",
+        targetTranslation = "Pemikiran kita sama.",
+        sentenceWithBlank = "____ 想法 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们的:Wǒmende", "相同。:xiāngtóng.", "想法:xiǎngfǎ", "衣服。:yīfu."),
+        correctAnswer = "我们的,相同。",
+        audioToSpeak = "我们的想法相同。"
+    ),
+    Exercise(
+        id = "u100_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们穿同样的衣服。",
+        targetPinyin = "Tāmen chuān tóngyàng de yīfu.",
+        targetTranslation = "Mereka memakai baju yang sama.",
+        sentenceWithBlank = "____ 穿 同样 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "衣服。:yīfu.", "穿:chuān", "同样:tóngyàng"),
+        correctAnswer = "他们,衣服。",
+        audioToSpeak = "他们穿同样的衣服。"
+    ),
+    Exercise(
         id = "u100_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

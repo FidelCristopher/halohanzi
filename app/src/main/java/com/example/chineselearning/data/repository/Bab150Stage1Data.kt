@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u150_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "劳动创造幸福。",
+        targetPinyin = "Láodòng chuàngzào xìngfú.",
+        targetTranslation = "Kerja keras menciptakan kebahagiaan.",
+        dialogueSpeakerText = "他发明了新工具。",
+        dialogueSpeakerPinyin = "Tā fāmíng le xīn gōngjù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("劳动:Láodòng", "幸福。:xìngfú.", "创造:chuàngzào"),
+        correctAnswer = "劳动,创造,幸福。",
+        audioToSpeak = "劳动创造幸福。"
+    ),
+    Exercise(
+        id = "u150_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他发明了新工具。",
+        targetPinyin = "Tā fāmíng le xīn gōngjù.",
+        targetTranslation = "Dia menemukan alat baru.",
+        dialogueSpeakerText = "劳动创造幸福。",
+        dialogueSpeakerPinyin = "Láodòng chuàngzào xìngfú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("工具。:gōngjù.", "新:xīn", "他:Tā", "了:le", "发明:fāmíng"),
+        correctAnswer = "他,发明,了,新,工具。",
+        audioToSpeak = "他发明了新工具。"
+    ),
+    Exercise(
+        id = "u150_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "劳动创造幸福。",
+        targetPinyin = "Láodòng chuàngzào xìngfú.",
+        targetTranslation = "Kerja keras menciptakan kebahagiaan.",
+        sentenceWithBlank = "____ 创造 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("劳动:Láodòng", "幸福。:xìngfú.", "创造:chuàngzào", "工具。:gōngjù."),
+        correctAnswer = "劳动,幸福。",
+        audioToSpeak = "劳动创造幸福。"
+    ),
+    Exercise(
+        id = "u150_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他发明了新工具。",
+        targetPinyin = "Tā fāmíng le xīn gōngjù.",
+        targetTranslation = "Dia menemukan alat baru.",
+        sentenceWithBlank = "____ 发明 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工具。:gōngjù.", "新:xīn", "了:le"),
+        correctAnswer = "他,工具。",
+        audioToSpeak = "他发明了新工具。"
+    ),
+    Exercise(
         id = "u150_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

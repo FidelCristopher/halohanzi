@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u61_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "期末快到了。",
+        targetPinyin = "Qīmò kuài dào le.",
+        targetTranslation = "Akhir semester segera tiba.",
+        dialogueSpeakerText = "我看这期节目。",
+        dialogueSpeakerPinyin = "Wǒ kàn zhè qī jiémù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("期末:Qīmò", "了。:le.", "到:dào", "快:kuài"),
+        correctAnswer = "期末,快,到,了。",
+        audioToSpeak = "期末快到了。"
+    ),
+    Exercise(
+        id = "u61_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我看这期节目。",
+        targetPinyin = "Wǒ kàn zhè qī jiémù.",
+        targetTranslation = "Saya menonton acara edisi ini.",
+        dialogueSpeakerText = "期末快到了。",
+        dialogueSpeakerPinyin = "Qīmò kuài dào le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "期:qī", "节目。:jiémù.", "这:zhè", "看:kàn"),
+        correctAnswer = "我,看,这,期,节目。",
+        audioToSpeak = "我看这期节目。"
+    ),
+    Exercise(
+        id = "u61_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "期末快到了。",
+        targetPinyin = "Qīmò kuài dào le.",
+        targetTranslation = "Akhir semester segera tiba.",
+        sentenceWithBlank = "____ 快 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("期末:Qīmò", "了。:le.", "到:dào", "快:kuài"),
+        correctAnswer = "期末,了。",
+        audioToSpeak = "期末快到了。"
+    ),
+    Exercise(
+        id = "u61_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我看这期节目。",
+        targetPinyin = "Wǒ kàn zhè qī jiémù.",
+        targetTranslation = "Saya menonton acara edisi ini.",
+        sentenceWithBlank = "____ 看 这 期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "节目。:jiémù.", "期:qī", "这:zhè"),
+        correctAnswer = "我,节目。",
+        audioToSpeak = "我看这期节目。"
+    ),
+    Exercise(
         id = "u61_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab149Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u149_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我同意这个结论。",
+        targetPinyin = "Wǒ tóngyì zhège jiélùn.",
+        targetTranslation = "Saya setuju dengan kesimpulan ini.",
+        dialogueSpeakerText = "做人要有原则。",
+        dialogueSpeakerPinyin = "Zuòrén yào yǒu yuánzé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "结论。:jiélùn.", "同意:tóngyì", "这个:zhège"),
+        correctAnswer = "我,同意,这个,结论。",
+        audioToSpeak = "我同意这个结论。"
+    ),
+    Exercise(
+        id = "u149_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "做人要有原则。",
+        targetPinyin = "Zuòrén yào yǒu yuánzé.",
+        targetTranslation = "Menjadi orang harus punya prinsip.",
+        dialogueSpeakerText = "我同意这个结论。",
+        dialogueSpeakerPinyin = "Wǒ tóngyì zhège jiélùn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "做人:Zuòrén", "原则。:yuánzé.", "要:yào"),
+        correctAnswer = "做人,要,有,原则。",
+        audioToSpeak = "做人要有原则。"
+    ),
+    Exercise(
+        id = "u149_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我同意这个结论。",
+        targetPinyin = "Wǒ tóngyì zhège jiélùn.",
+        targetTranslation = "Saya setuju dengan kesimpulan ini.",
+        sentenceWithBlank = "____ 同意 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "结论。:jiélùn.", "同意:tóngyì", "这个:zhège"),
+        correctAnswer = "我,结论。",
+        audioToSpeak = "我同意这个结论。"
+    ),
+    Exercise(
+        id = "u149_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "做人要有原则。",
+        targetPinyin = "Zuòrén yào yǒu yuánzé.",
+        targetTranslation = "Menjadi orang harus punya prinsip.",
+        sentenceWithBlank = "____ 要 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("做人:Zuòrén", "原则。:yuánzé.", "有:yǒu", "要:yào"),
+        correctAnswer = "做人,原则。",
+        audioToSpeak = "做人要有原则。"
+    ),
+    Exercise(
         id = "u149_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

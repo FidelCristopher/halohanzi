@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab199Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u199_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个行业都有自己的规矩",
+        targetPinyin = "Měi gè hángyè dōu yǒu zìjǐ de guīju",
+        targetTranslation = "Setiap industri memiliki aturannya sendiri.",
+        dialogueSpeakerText = "买药一定要去正规的药店",
+        dialogueSpeakerPinyin = "Mǎi yào yídìng yào qù zhèngguī de yàodiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("行业:hángyè", "个:gè", "自己:zìjǐ", "有:yǒu", "都:dōu", "每:Měi", "规矩:guīju", "的:de"),
+        correctAnswer = "每,个,行业,都,有,自己,的,规矩",
+        audioToSpeak = "每个行业都有自己的规矩"
+    ),
+    Exercise(
+        id = "u199_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "买药一定要去正规的药店",
+        targetPinyin = "Mǎi yào yídìng yào qù zhèngguī de yàodiàn",
+        targetTranslation = "Membeli obat harus ke apotek yang resmi.",
+        dialogueSpeakerText = "每个行业都有自己的规矩",
+        dialogueSpeakerPinyin = "Měi gè hángyè dōu yǒu zìjǐ de guīju",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "的:de", "一定:yídìng", "药店:yàodiàn", "买:Mǎi", "正规:zhèngguī", "药:yào", "要:yào"),
+        correctAnswer = "买,药,一定,要,去,正规,的,药店",
+        audioToSpeak = "买药一定要去正规的药店"
+    ),
+    Exercise(
+        id = "u199_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个行业都有自己的规矩",
+        targetPinyin = "Měi gè hángyè dōu yǒu zìjǐ de guīju",
+        targetTranslation = "Setiap industri memiliki aturannya sendiri.",
+        sentenceWithBlank = "____ 个 行业 都 有 自己 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每:Měi", "规矩:guīju", "行业:hángyè", "个:gè"),
+        correctAnswer = "每,规矩",
+        audioToSpeak = "每个行业都有自己的规矩"
+    ),
+    Exercise(
+        id = "u199_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "买药一定要去正规的药店",
+        targetPinyin = "Mǎi yào yídìng yào qù zhèngguī de yàodiàn",
+        targetTranslation = "Membeli obat harus ke apotek yang resmi.",
+        sentenceWithBlank = "____ 药 一定 要 去 正规 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("买:Mǎi", "药店:yàodiàn", "去:qù", "的:de"),
+        correctAnswer = "买,药店",
+        audioToSpeak = "买药一定要去正规的药店"
+    ),
+    Exercise(
         id = "u199_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

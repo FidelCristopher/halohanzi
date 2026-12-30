@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u98_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我弄好了。",
+        targetPinyin = "Wǒ nòng hǎo le.",
+        targetTranslation = "Aku sudah membereskannya.",
+        dialogueSpeakerText = "此次活动很成功。",
+        dialogueSpeakerPinyin = "Cǐcì huódòng hěn chénggōng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "了。:le.", "好:hǎo", "弄:nòng"),
+        correctAnswer = "我,弄,好,了。",
+        audioToSpeak = "我弄好了。"
+    ),
+    Exercise(
+        id = "u98_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "此次活动很成功。",
+        targetPinyin = "Cǐcì huódòng hěn chénggōng.",
+        targetTranslation = "Acara kali ini sangat sukses.",
+        dialogueSpeakerText = "我弄好了。",
+        dialogueSpeakerPinyin = "Wǒ nòng hǎo le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("此次:Cǐcì", "活动:huódòng", "成功。:chénggōng.", "很:hěn"),
+        correctAnswer = "此次,活动,很,成功。",
+        audioToSpeak = "此次活动很成功。"
+    ),
+    Exercise(
+        id = "u98_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我弄好了。",
+        targetPinyin = "Wǒ nòng hǎo le.",
+        targetTranslation = "Aku sudah membereskannya.",
+        sentenceWithBlank = "____ 弄 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "好:hǎo", "弄:nòng"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我弄好了。"
+    ),
+    Exercise(
+        id = "u98_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "此次活动很成功。",
+        targetPinyin = "Cǐcì huódòng hěn chénggōng.",
+        targetTranslation = "Acara kali ini sangat sukses.",
+        sentenceWithBlank = "____ 活动 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("此次:Cǐcì", "成功。:chénggōng.", "活动:huódòng", "很:hěn"),
+        correctAnswer = "此次,成功。",
+        audioToSpeak = "此次活动很成功。"
+    ),
+    Exercise(
         id = "u98_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u154_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他考过了五级。",
+        targetPinyin = "Tā kǎoguò le wǔ jí.",
+        targetTranslation = "Dia sudah lulus tingkat lima.",
+        dialogueSpeakerText = "这家店超级好吃。",
+        dialogueSpeakerPinyin = "Zhèjiā diàn chāojí hǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "考过:kǎoguò", "级。:jí.", "五:wǔ", "他:Tā"),
+        correctAnswer = "他,考过,了,五,级。",
+        audioToSpeak = "他考过了五级。"
+    ),
+    Exercise(
+        id = "u154_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店超级好吃。",
+        targetPinyin = "Zhèjiā diàn chāojí hǎochī.",
+        targetTranslation = "Restoran ini super enak.",
+        dialogueSpeakerText = "他考过了五级。",
+        dialogueSpeakerPinyin = "Tā kǎoguò le wǔ jí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("超级:chāojí", "好吃。:hǎochī.", "这家:Zhèjiā", "店:diàn"),
+        correctAnswer = "这家,店,超级,好吃。",
+        audioToSpeak = "这家店超级好吃。"
+    ),
+    Exercise(
+        id = "u154_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他考过了五级。",
+        targetPinyin = "Tā kǎoguò le wǔ jí.",
+        targetTranslation = "Dia sudah lulus tingkat lima.",
+        sentenceWithBlank = "____ 考过 了 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "级。:jí.", "了:le", "考过:kǎoguò"),
+        correctAnswer = "他,级。",
+        audioToSpeak = "他考过了五级。"
+    ),
+    Exercise(
+        id = "u154_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店超级好吃。",
+        targetPinyin = "Zhèjiā diàn chāojí hǎochī.",
+        targetTranslation = "Restoran ini super enak.",
+        sentenceWithBlank = "____ 店 超级 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "好吃。:hǎochī.", "超级:chāojí", "店:diàn"),
+        correctAnswer = "这家,好吃。",
+        audioToSpeak = "这家店超级好吃。"
+    ),
+    Exercise(
         id = "u154_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

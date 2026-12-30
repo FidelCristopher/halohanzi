@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u274_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看到老朋友突然出现我真是大吃一惊",
+        targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
+        targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+        dialogueSpeakerText = "国庆假期热门景区简直是人山人海",
+        dialogueSpeakerPinyin = "Guóqìng jiàqī rèmén jǐngqū jiǎnzhí shì rénshānrénhǎi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老朋友:lǎopéngyou", "我:wǒ", "真是:zhēnshì", "出现:chūxiàn", "突然:tūrán", "大吃一惊:dàchīyījīng", "看到:Kàndào"),
+        correctAnswer = "看到,老朋友,突然,出现,我,真是,大吃一惊",
+        audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "国庆假期热门景区简直是人山人海",
+        targetPinyin = "Guóqìng jiàqī rèmén jǐngqū jiǎnzhí shì rénshānrénhǎi",
+        targetTranslation = "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
+        dialogueSpeakerText = "看到老朋友突然出现我真是大吃一惊",
+        dialogueSpeakerPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人山人海:rénshānrénhǎi", "假期:jiàqī", "是:shì", "景区:jǐngqū", "国庆:Guóqìng", "热门:rèmén", "简直:jiǎnzhí"),
+        correctAnswer = "国庆,假期,热门,景区,简直,是,人山人海",
+        audioToSpeak = "国庆假期热门景区简直是人山人海。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看到老朋友突然出现我真是大吃一惊",
+        targetPinyin = "Kàndào lǎopéngyou tūrán chūxiàn wǒ zhēnshì dàchīyījīng",
+        targetTranslation = "Melihat teman lama tiba-tiba muncul, saya sungguh sangat terkejut.",
+        sentenceWithBlank = "____ 老朋友 突然 出现 我 真是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看到:Kàndào", "大吃一惊:dàchīyījīng", "老朋友:lǎopéngyou", "我:wǒ"),
+        correctAnswer = "看到,大吃一惊",
+        audioToSpeak = "看到老朋友突然出现我真是大吃一惊。"
+    ),
+    Exercise(
+        id = "u274_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "国庆假期热门景区简直是人山人海",
+        targetPinyin = "Guóqìng jiàqī rèmén jǐngqū jiǎnzhí shì rénshānrénhǎi",
+        targetTranslation = "Saat libur nasional, tempat wisata populer benar-benar lautan manusia.",
+        sentenceWithBlank = "____ 假期 热门 景区 简直 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("国庆:Guóqìng", "人山人海:rénshānrénhǎi", "假期:jiàqī", "是:shì"),
+        correctAnswer = "国庆,人山人海",
+        audioToSpeak = "国庆假期热门景区简直是人山人海。"
+    ),
+    Exercise(
         id = "u274_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

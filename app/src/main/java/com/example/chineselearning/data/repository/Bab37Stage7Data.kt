@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u37_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路边停着几辆车",
+        targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
+        targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
+        dialogueSpeakerText = "前面路口往右拐",
+        dialogueSpeakerPinyin = "Qiánmiàn lùkǒu wǎng yòu guǎi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("几:jǐ", "路边:Lùbiān", "车:chē", "辆:liàng", "停着:tíngzhe"),
+        correctAnswer = "路边,停着,几,辆,车",
+        audioToSpeak = "路边停着几辆车。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面路口往右拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng yòu guǎi",
+        targetTranslation = "Di persimpangan depan belok ke kanan.",
+        dialogueSpeakerText = "路边停着几辆车",
+        dialogueSpeakerPinyin = "Lùbiān tíngzhe jǐ liàng chē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("右:yòu", "前面:Qiánmiàn", "拐:guǎi", "往:wǎng", "路口:lùkǒu"),
+        correctAnswer = "前面,路口,往,右,拐",
+        audioToSpeak = "前面路口往右拐。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路边停着几辆车",
+        targetPinyin = "Lùbiān tíngzhe jǐ liàng chē",
+        targetTranslation = "Di tepi jalan terparkir beberapa mobil.",
+        sentenceWithBlank = "____ 停着 几 辆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路边:Lùbiān", "车:chē", "几:jǐ", "辆:liàng"),
+        correctAnswer = "路边,车",
+        audioToSpeak = "路边停着几辆车。"
+    ),
+    Exercise(
+        id = "u37_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面路口往右拐",
+        targetPinyin = "Qiánmiàn lùkǒu wǎng yòu guǎi",
+        targetTranslation = "Di persimpangan depan belok ke kanan.",
+        sentenceWithBlank = "____ 路口 往 右 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "拐:guǎi", "右:yòu", "往:wǎng"),
+        correctAnswer = "前面,拐",
+        audioToSpeak = "前面路口往右拐。"
+    ),
+    Exercise(
         id = "u37_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

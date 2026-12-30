@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u230_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们去参观了成都大熊猫繁育基地",
+        targetPinyin = "Zhōumò wǒmen qù cānguān le Chéngdū dàxióngmāo fányù jīdì",
+        targetTranslation = "Akhir pekan kami mengunjungi pusat penangkaran panda Chengdu.",
+        dialogueSpeakerText = "这条商业街两旁开满了特色小店铺",
+        dialogueSpeakerPinyin = "Zhètiáo shāngyèjiē liǎngpáng kāi mǎn le tèsè xiǎo diànpù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大熊猫:dàxióngmāo", "我们:wǒmen", "繁育:fányù", "去:qù", "周末:Zhōumò", "基地:jīdì", "参观:cānguān", "成都:Chéngdū", "了:le"),
+        correctAnswer = "周末,我们,去,参观,了,成都,大熊猫,繁育,基地",
+        audioToSpeak = "周末我们去参观了成都大熊猫繁育基地"
+    ),
+    Exercise(
+        id = "u230_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条商业街两旁开满了特色小店铺",
+        targetPinyin = "Zhètiáo shāngyèjiē liǎngpáng kāi mǎn le tèsè xiǎo diànpù",
+        targetTranslation = "Di kedua sisi jalan komersial ini penuh toko kecil khas.",
+        dialogueSpeakerText = "周末我们去参观了成都大熊猫繁育基地",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen qù cānguān le Chéngdū dàxióngmāo fányù jīdì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这条:Zhètiáo", "开:kāi", "满:mǎn", "了:le", "特色:tèsè", "小:xiǎo", "两旁:liǎngpáng", "商业街:shāngyèjiē", "店铺:diànpù"),
+        correctAnswer = "这条,商业街,两旁,开,满,了,特色,小,店铺",
+        audioToSpeak = "这条商业街两旁开满了特色小店铺"
+    ),
+    Exercise(
+        id = "u230_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们去参观了成都大熊猫繁育基地",
+        targetPinyin = "Zhōumò wǒmen qù cānguān le Chéngdū dàxióngmāo fányù jīdì",
+        targetTranslation = "Akhir pekan kami mengunjungi pusat penangkaran panda Chengdu.",
+        sentenceWithBlank = "____ 我们 去 参观 了 成都 大熊猫 繁育 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "基地:jīdì", "大熊猫:dàxióngmāo", "我们:wǒmen"),
+        correctAnswer = "周末,基地",
+        audioToSpeak = "周末我们去参观了成都大熊猫繁育基地"
+    ),
+    Exercise(
+        id = "u230_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条商业街两旁开满了特色小店铺",
+        targetPinyin = "Zhètiáo shāngyèjiē liǎngpáng kāi mǎn le tèsè xiǎo diànpù",
+        targetTranslation = "Di kedua sisi jalan komersial ini penuh toko kecil khas.",
+        sentenceWithBlank = "____ 商业街 两旁 开 满 了 特色 小 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "店铺:diànpù", "开:kāi", "满:mǎn"),
+        correctAnswer = "这条,店铺",
+        audioToSpeak = "这条商业街两旁开满了特色小店铺"
+    ),
+    Exercise(
         id = "u230_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

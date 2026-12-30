@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u73_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他微笑着点头。",
+        targetPinyin = "Tā wēixiàozhe diǎntóu.",
+        targetTranslation = "Dia mengangguk sambil tersenyum.",
+        dialogueSpeakerText = "请往里推。",
+        dialogueSpeakerPinyin = "Qǐng wǎng lǐ tuī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("点头。:diǎntóu.", "微笑着:wēixiàozhe", "他:Tā"),
+        correctAnswer = "他,微笑着,点头。",
+        audioToSpeak = "他微笑着点头。"
+    ),
+    Exercise(
+        id = "u73_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请往里推。",
+        targetPinyin = "Qǐng wǎng lǐ tuī.",
+        targetTranslation = "Silakan dorong ke dalam.",
+        dialogueSpeakerText = "他微笑着点头。",
+        dialogueSpeakerPinyin = "Tā wēixiàozhe diǎntóu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("推。:tuī.", "请:Qǐng", "往:wǎng", "里:lǐ"),
+        correctAnswer = "请,往,里,推。",
+        audioToSpeak = "请往里推。"
+    ),
+    Exercise(
+        id = "u73_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他微笑着点头。",
+        targetPinyin = "Tā wēixiàozhe diǎntóu.",
+        targetTranslation = "Dia mengangguk sambil tersenyum.",
+        sentenceWithBlank = "____ 微笑着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "点头。:diǎntóu.", "微笑着:wēixiàozhe", "推。:tuī."),
+        correctAnswer = "他,点头。",
+        audioToSpeak = "他微笑着点头。"
+    ),
+    Exercise(
+        id = "u73_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请往里推。",
+        targetPinyin = "Qǐng wǎng lǐ tuī.",
+        targetTranslation = "Silakan dorong ke dalam.",
+        sentenceWithBlank = "____ 往 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "推。:tuī.", "往:wǎng", "里:lǐ"),
+        correctAnswer = "请,推。",
+        audioToSpeak = "请往里推。"
+    ),
+    Exercise(
         id = "u73_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

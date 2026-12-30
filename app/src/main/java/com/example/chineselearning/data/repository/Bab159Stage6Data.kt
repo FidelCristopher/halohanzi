@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u159_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里没有年龄限制。",
+        targetPinyin = "Zhèlǐ méiyǒu niánlíng xiànzhì.",
+        targetTranslation = "Di sini tidak ada batasan usia.",
+        dialogueSpeakerText = "未来会更好。",
+        dialogueSpeakerPinyin = "Wèilái huì gèng hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("限制。:xiànzhì.", "年龄:niánlíng", "这里:Zhèlǐ", "没有:méiyǒu"),
+        correctAnswer = "这里,没有,年龄,限制。",
+        audioToSpeak = "这里没有年龄限制。"
+    ),
+    Exercise(
+        id = "u159_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "未来会更好。",
+        targetPinyin = "Wèilái huì gèng hǎo.",
+        targetTranslation = "Masa depan akan lebih baik.",
+        dialogueSpeakerText = "这里没有年龄限制。",
+        dialogueSpeakerPinyin = "Zhèlǐ méiyǒu niánlíng xiànzhì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("更:gèng", "会:huì", "未来:Wèilái", "好。:hǎo."),
+        correctAnswer = "未来,会,更,好。",
+        audioToSpeak = "未来会更好。"
+    ),
+    Exercise(
+        id = "u159_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里没有年龄限制。",
+        targetPinyin = "Zhèlǐ méiyǒu niánlíng xiànzhì.",
+        targetTranslation = "Di sini tidak ada batasan usia.",
+        sentenceWithBlank = "____ 没有 年龄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "限制。:xiànzhì.", "年龄:niánlíng", "没有:méiyǒu"),
+        correctAnswer = "这里,限制。",
+        audioToSpeak = "这里没有年龄限制。"
+    ),
+    Exercise(
+        id = "u159_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "未来会更好。",
+        targetPinyin = "Wèilái huì gèng hǎo.",
+        targetTranslation = "Masa depan akan lebih baik.",
+        sentenceWithBlank = "____ 会 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("未来:Wèilái", "好。:hǎo.", "更:gèng", "会:huì"),
+        correctAnswer = "未来,好。",
+        audioToSpeak = "未来会更好。"
+    ),
+    Exercise(
         id = "u159_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

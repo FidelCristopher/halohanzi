@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u233_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要制定一个切实可行的计划",
+        targetPinyin = "Wǒmen yào zhìdìng yígè qièshí kěxíng de jìhuà",
+        targetTranslation = "Kita harus menyusun rencana yang realistis dan dapat dijalankan.",
+        dialogueSpeakerText = "这家小饭馆菜好吃又实惠",
+        dialogueSpeakerPinyin = "Zhè jiā xiǎo fànguǎn cài hǎochī yòu shíhuì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一个:yígè", "切实:qièshí", "计划:jìhuà", "可行:kěxíng", "制定:zhìdìng", "要:yào", "的:de", "我们:Wǒmen"),
+        correctAnswer = "我们,要,制定,一个,切实,可行,的,计划",
+        audioToSpeak = "我们要制定一个切实可行的计划。"
+    ),
+    Exercise(
+        id = "u233_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家小饭馆菜好吃又实惠",
+        targetPinyin = "Zhè jiā xiǎo fànguǎn cài hǎochī yòu shíhuì",
+        targetTranslation = "Rumah makan kecil ini masakannya enak dan terjangkau.",
+        dialogueSpeakerText = "我们要制定一个切实可行的计划",
+        dialogueSpeakerPinyin = "Wǒmen yào zhìdìng yígè qièshí kěxíng de jìhuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("家:jiā", "好吃:hǎochī", "这:Zhè", "又:yòu", "菜:cài", "小:xiǎo", "实惠:shíhuì", "饭馆:fànguǎn"),
+        correctAnswer = "这,家,小,饭馆,菜,好吃,又,实惠",
+        audioToSpeak = "这家小饭馆菜好吃又实惠。"
+    ),
+    Exercise(
+        id = "u233_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要制定一个切实可行的计划",
+        targetPinyin = "Wǒmen yào zhìdìng yígè qièshí kěxíng de jìhuà",
+        targetTranslation = "Kita harus menyusun rencana yang realistis dan dapat dijalankan.",
+        sentenceWithBlank = "____ 要 制定 一个 切实 可行 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "计划:jìhuà", "一个:yígè", "切实:qièshí"),
+        correctAnswer = "我们,计划",
+        audioToSpeak = "我们要制定一个切实可行的计划。"
+    ),
+    Exercise(
+        id = "u233_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家小饭馆菜好吃又实惠",
+        targetPinyin = "Zhè jiā xiǎo fànguǎn cài hǎochī yòu shíhuì",
+        targetTranslation = "Rumah makan kecil ini masakannya enak dan terjangkau.",
+        sentenceWithBlank = "____ 家 小 饭馆 菜 好吃 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "实惠:shíhuì", "家:jiā", "好吃:hǎochī"),
+        correctAnswer = "这,实惠",
+        audioToSpeak = "这家小饭馆菜好吃又实惠。"
+    ),
+    Exercise(
         id = "u233_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

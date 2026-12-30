@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u271_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到困难别太悲观办法总比困难多",
+        targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
+        targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+        dialogueSpeakerText = "感冒了要多休息熬夜会加重病情",
+        dialogueSpeakerPinyin = "Gǎnmào leyào duō xiūxi áoyè huì jiāzhòng bìngqíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("困难:kùnnan", "困难:kùnnan", "悲观:bēiguān", "多:duō", "遇到:Yùdào", "总比:zǒngbǐ", "别太:biétài", "办法:bànfǎ"),
+        correctAnswer = "遇到,困难,别太,悲观,办法,总比,困难,多",
+        audioToSpeak = "遇到困难别太悲观办法总比困难多。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "感冒了要多休息熬夜会加重病情",
+        targetPinyin = "Gǎnmào leyào duō xiūxi áoyè huì jiāzhòng bìngqíng",
+        targetTranslation = "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
+        dialogueSpeakerText = "遇到困难别太悲观办法总比困难多",
+        dialogueSpeakerPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("感冒:Gǎnmào", "熬夜:áoyè", "加重:jiāzhòng", "多:duō", "病情:bìngqíng", "会:huì", "了要:leyào", "休息:xiūxi"),
+        correctAnswer = "感冒,了要,多,休息,熬夜,会,加重,病情",
+        audioToSpeak = "感冒了要多休息熬夜会加重病情。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到困难别太悲观办法总比困难多",
+        targetPinyin = "Yùdào kùnnan biétài bēiguān bànfǎ zǒngbǐ kùnnan duō",
+        targetTranslation = "Saat menemui kesulitan jangan terlalu pesimis, selalu ada jalan keluar.",
+        sentenceWithBlank = "____ 困难 别太 悲观 办法 总比 困难 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "多:duō", "困难:kùnnan", "悲观:bēiguān"),
+        correctAnswer = "遇到,多",
+        audioToSpeak = "遇到困难别太悲观办法总比困难多。"
+    ),
+    Exercise(
+        id = "u271_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "感冒了要多休息熬夜会加重病情",
+        targetPinyin = "Gǎnmào leyào duō xiūxi áoyè huì jiāzhòng bìngqíng",
+        targetTranslation = "Kalau sedang flu banyaklah istirahat, begadang akan memperparah sakit.",
+        sentenceWithBlank = "____ 了要 多 休息 熬夜 会 加重 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("感冒:Gǎnmào", "病情:bìngqíng", "熬夜:áoyè", "加重:jiāzhòng"),
+        correctAnswer = "感冒,病情",
+        audioToSpeak = "感冒了要多休息熬夜会加重病情。"
+    ),
+    Exercise(
         id = "u271_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

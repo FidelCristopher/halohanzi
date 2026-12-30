@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u108_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有一个愿望。",
+        targetPinyin = "Wǒ yǒu yīgè yuànwàng.",
+        targetTranslation = "Aku punya sebuah impian.",
+        dialogueSpeakerText = "我们去看望奶奶。",
+        dialogueSpeakerPinyin = "Wǒmen qù kànwàng nǎinai.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一个:yīgè", "愿望。:yuànwàng.", "有:yǒu", "我:Wǒ"),
+        correctAnswer = "我,有,一个,愿望。",
+        audioToSpeak = "我有一个愿望。"
+    ),
+    Exercise(
+        id = "u108_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去看望奶奶。",
+        targetPinyin = "Wǒmen qù kànwàng nǎinai.",
+        targetTranslation = "Kami pergi menjenguk nenek.",
+        dialogueSpeakerText = "我有一个愿望。",
+        dialogueSpeakerPinyin = "Wǒ yǒu yīgè yuànwàng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "看望:kànwàng", "去:qù", "奶奶。:nǎinai."),
+        correctAnswer = "我们,去,看望,奶奶。",
+        audioToSpeak = "我们去看望奶奶。"
+    ),
+    Exercise(
+        id = "u108_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有一个愿望。",
+        targetPinyin = "Wǒ yǒu yīgè yuànwàng.",
+        targetTranslation = "Aku punya sebuah impian.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "愿望。:yuànwàng.", "一个:yīgè", "有:yǒu"),
+        correctAnswer = "我,愿望。",
+        audioToSpeak = "我有一个愿望。"
+    ),
+    Exercise(
+        id = "u108_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去看望奶奶。",
+        targetPinyin = "Wǒmen qù kànwàng nǎinai.",
+        targetTranslation = "Kami pergi menjenguk nenek.",
+        sentenceWithBlank = "____ 去 看望 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "奶奶。:nǎinai.", "看望:kànwàng", "去:qù"),
+        correctAnswer = "我们,奶奶。",
+        audioToSpeak = "我们去看望奶奶。"
+    ),
+    Exercise(
         id = "u108_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

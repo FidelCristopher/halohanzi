@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u16_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我能帮你忙",
+        targetPinyin = "Wǒ néng bāng nǐ máng",
+        targetTranslation = "Saya bisa membantumu.",
+        dialogueSpeakerText = "这里可以拍照吗",
+        dialogueSpeakerPinyin = "Zhèlǐ kěyǐ pāizhào ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮:bāng", "忙:máng", "你:nǐ", "我:Wǒ", "能:néng"),
+        correctAnswer = "我,能,帮,你,忙",
+        audioToSpeak = "我能帮你忙。"
+    ),
+    Exercise(
+        id = "u16_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里可以拍照吗",
+        targetPinyin = "Zhèlǐ kěyǐ pāizhào ma",
+        targetTranslation = "Apakah di sini boleh berfoto?",
+        dialogueSpeakerText = "我能帮你忙",
+        dialogueSpeakerPinyin = "Wǒ néng bāng nǐ máng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "这里:Zhèlǐ", "拍照:pāizhào", "吗:ma"),
+        correctAnswer = "这里,可以,拍照,吗",
+        audioToSpeak = "这里可以拍照吗。"
+    ),
+    Exercise(
+        id = "u16_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我能帮你忙",
+        targetPinyin = "Wǒ néng bāng nǐ máng",
+        targetTranslation = "Saya bisa membantumu.",
+        sentenceWithBlank = "____ 能 帮 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "忙:máng", "帮:bāng", "你:nǐ"),
+        correctAnswer = "我,忙",
+        audioToSpeak = "我能帮你忙。"
+    ),
+    Exercise(
+        id = "u16_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里可以拍照吗",
+        targetPinyin = "Zhèlǐ kěyǐ pāizhào ma",
+        targetTranslation = "Apakah di sini boleh berfoto?",
+        sentenceWithBlank = "____ 可以 拍照 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "吗:ma", "可以:kěyǐ", "拍照:pāizhào"),
+        correctAnswer = "这里,吗",
+        audioToSpeak = "这里可以拍照吗。"
+    ),
+    Exercise(
         id = "u16_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

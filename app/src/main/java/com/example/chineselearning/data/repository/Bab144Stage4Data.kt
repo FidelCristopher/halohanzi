@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u144_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "红色气球飞起来了。",
+        targetPinyin = "Hóngsè qìqiú fēi qǐlái le.",
+        targetTranslation = "Balon merah terbang naik.",
+        dialogueSpeakerText = "世界充满新事物。",
+        dialogueSpeakerPinyin = "Shìjiè chōngmǎn xīn shìwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "起来:qǐlái", "气球:qìqiú", "飞:fēi", "红色:Hóngsè"),
+        correctAnswer = "红色,气球,飞,起来,了。",
+        audioToSpeak = "红色气球飞起来了。"
+    ),
+    Exercise(
+        id = "u144_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "世界充满新事物。",
+        targetPinyin = "Shìjiè chōngmǎn xīn shìwù.",
+        targetTranslation = "Dunia penuh dengan hal-hal baru.",
+        dialogueSpeakerText = "红色气球飞起来了。",
+        dialogueSpeakerPinyin = "Hóngsè qìqiú fēi qǐlái le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "充满:chōngmǎn", "世界:Shìjiè", "事物。:shìwù."),
+        correctAnswer = "世界,充满,新,事物。",
+        audioToSpeak = "世界充满新事物。"
+    ),
+    Exercise(
+        id = "u144_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "红色气球飞起来了。",
+        targetPinyin = "Hóngsè qìqiú fēi qǐlái le.",
+        targetTranslation = "Balon merah terbang naik.",
+        sentenceWithBlank = "____ 气球 飞 起来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("红色:Hóngsè", "了。:le.", "起来:qǐlái", "气球:qìqiú"),
+        correctAnswer = "红色,了。",
+        audioToSpeak = "红色气球飞起来了。"
+    ),
+    Exercise(
+        id = "u144_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "世界充满新事物。",
+        targetPinyin = "Shìjiè chōngmǎn xīn shìwù.",
+        targetTranslation = "Dunia penuh dengan hal-hal baru.",
+        sentenceWithBlank = "____ 充满 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("世界:Shìjiè", "事物。:shìwù.", "新:xīn", "充满:chōngmǎn"),
+        correctAnswer = "世界,事物。",
+        audioToSpeak = "世界充满新事物。"
+    ),
+    Exercise(
         id = "u144_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

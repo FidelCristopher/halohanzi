@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u23_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "过年全家一起团圆",
+        targetPinyin = "Guònián quánjiā yìqǐ tuányuán",
+        targetTranslation = "Saat Imlek seluruh keluarga berkumpul bersama.",
+        dialogueSpeakerText = "我已经准备好了",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng zhǔnbèi hǎo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("团圆:tuányuán", "过年:Guònián", "全家:quánjiā", "一起:yìqǐ"),
+        correctAnswer = "过年,全家,一起,团圆",
+        audioToSpeak = "过年全家一起团圆。"
+    ),
+    Exercise(
+        id = "u23_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经准备好了",
+        targetPinyin = "Wǒ yǐjīng zhǔnbèi hǎo le",
+        targetTranslation = "Saya sudah siap.",
+        dialogueSpeakerText = "过年全家一起团圆",
+        dialogueSpeakerPinyin = "Guònián quánjiā yìqǐ tuányuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准备:zhǔnbèi", "了:le", "已经:yǐjīng", "我:Wǒ", "好:hǎo"),
+        correctAnswer = "我,已经,准备,好,了",
+        audioToSpeak = "我已经准备好了。"
+    ),
+    Exercise(
+        id = "u23_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "过年全家一起团圆",
+        targetPinyin = "Guònián quánjiā yìqǐ tuányuán",
+        targetTranslation = "Saat Imlek seluruh keluarga berkumpul bersama.",
+        sentenceWithBlank = "____ 全家 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("过年:Guònián", "团圆:tuányuán", "全家:quánjiā", "一起:yìqǐ"),
+        correctAnswer = "过年,团圆",
+        audioToSpeak = "过年全家一起团圆。"
+    ),
+    Exercise(
+        id = "u23_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经准备好了",
+        targetPinyin = "Wǒ yǐjīng zhǔnbèi hǎo le",
+        targetTranslation = "Saya sudah siap.",
+        sentenceWithBlank = "____ 已经 准备 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "准备:zhǔnbèi", "已经:yǐjīng"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我已经准备好了。"
+    ),
+    Exercise(
         id = "u23_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u189_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个人的审美标准都不一样",
+        targetPinyin = "Měige rén de shěnměi biāozhǔn dōu bù yíyàng",
+        targetTranslation = "Standar estetika setiap orang berbeda-beda.",
+        dialogueSpeakerText = "他清楚地叙述了事情的经过",
+        dialogueSpeakerPinyin = "Tā qīngchu de xùshù le shìqing de jīngguò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("人:rén", "每个:Měige", "一样:yíyàng", "标准:biāozhǔn", "审美:shěnměi", "都:dōu", "的:de", "不:bù"),
+        correctAnswer = "每个,人,的,审美,标准,都,不,一样",
+        audioToSpeak = "每个人的审美标准都不一样"
+    ),
+    Exercise(
+        id = "u189_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他清楚地叙述了事情的经过",
+        targetPinyin = "Tā qīngchu de xùshù le shìqing de jīngguò",
+        targetTranslation = "Dia memaparkan jalannya peristiwa dengan jelas.",
+        dialogueSpeakerText = "每个人的审美标准都不一样",
+        dialogueSpeakerPinyin = "Měige rén de shěnměi biāozhǔn dōu bù yíyàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("清楚:qīngchu", "他:Tā", "了:le", "经过:jīngguò", "地:de", "叙述:xùshù", "事情:shìqing", "的:de"),
+        correctAnswer = "他,清楚,地,叙述,了,事情,的,经过",
+        audioToSpeak = "他清楚地叙述了事情的经过"
+    ),
+    Exercise(
+        id = "u189_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个人的审美标准都不一样",
+        targetPinyin = "Měige rén de shěnměi biāozhǔn dōu bù yíyàng",
+        targetTranslation = "Standar estetika setiap orang berbeda-beda.",
+        sentenceWithBlank = "____ 人 的 审美 标准 都 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měige", "一样:yíyàng", "人:rén", "标准:biāozhǔn"),
+        correctAnswer = "每个,一样",
+        audioToSpeak = "每个人的审美标准都不一样"
+    ),
+    Exercise(
+        id = "u189_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他清楚地叙述了事情的经过",
+        targetPinyin = "Tā qīngchu de xùshù le shìqing de jīngguò",
+        targetTranslation = "Dia memaparkan jalannya peristiwa dengan jelas.",
+        sentenceWithBlank = "____ 清楚 地 叙述 了 事情 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "经过:jīngguò", "清楚:qīngchu", "了:le"),
+        correctAnswer = "他,经过",
+        audioToSpeak = "他清楚地叙述了事情的经过"
+    ),
+    Exercise(
         id = "u189_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

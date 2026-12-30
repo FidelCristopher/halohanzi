@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab26Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u26_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请稍微等我一下",
+        targetPinyin = "Qǐng shāowēi děng wǒ yíxià",
+        targetTranslation = "Tolong tunggu saya sebentar.",
+        dialogueSpeakerText = "希望你早日康复",
+        dialogueSpeakerPinyin = "Xīwàng nǐ zǎorì kāngfù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "一下:yíxià", "等:děng", "请:Qǐng", "稍微:shāowēi"),
+        correctAnswer = "请,稍微,等,我,一下",
+        audioToSpeak = "请稍微等我一下。"
+    ),
+    Exercise(
+        id = "u26_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "希望你早日康复",
+        targetPinyin = "Xīwàng nǐ zǎorì kāngfù",
+        targetTranslation = "Semoga kamu lekas sembuh.",
+        dialogueSpeakerText = "请稍微等我一下",
+        dialogueSpeakerPinyin = "Qǐng shāowēi děng wǒ yíxià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早日:zǎorì", "你:nǐ", "康复:kāngfù", "希望:Xīwàng"),
+        correctAnswer = "希望,你,早日,康复",
+        audioToSpeak = "希望你早日康复。"
+    ),
+    Exercise(
+        id = "u26_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请稍微等我一下",
+        targetPinyin = "Qǐng shāowēi děng wǒ yíxià",
+        targetTranslation = "Tolong tunggu saya sebentar.",
+        sentenceWithBlank = "____ 稍微 等 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下:yíxià", "我:wǒ", "等:děng"),
+        correctAnswer = "请,一下",
+        audioToSpeak = "请稍微等我一下。"
+    ),
+    Exercise(
+        id = "u26_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "希望你早日康复",
+        targetPinyin = "Xīwàng nǐ zǎorì kāngfù",
+        targetTranslation = "Semoga kamu lekas sembuh.",
+        sentenceWithBlank = "____ 你 早日 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("希望:Xīwàng", "康复:kāngfù", "早日:zǎorì", "你:nǐ"),
+        correctAnswer = "希望,康复",
+        audioToSpeak = "希望你早日康复。"
+    ),
+    Exercise(
         id = "u26_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

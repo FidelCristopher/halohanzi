@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u261_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在电脑前坐久了站起来活动一下肩膀",
+        targetPinyin = "Zài diànnǎo qián zuòjiǔle zhànqǐlái huódòng yíxià jiānbǎng",
+        targetTranslation = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar.",
+        dialogueSpeakerText = "早上喝一碗热乎乎的小米粥很养胃",
+        dialogueSpeakerPinyin = "Zǎoshang hē yìwǎn rèhūhū de xiǎomǐ zhōuhěn yǎngwèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下:yíxià", "站起来:zhànqǐlái", "前:qián", "在:Zài", "坐久了:zuòjiǔle", "活动:huódòng", "肩膀:jiānbǎng", "电脑:diànnǎo"),
+        correctAnswer = "在,电脑,前,坐久了,站起来,活动,一下,肩膀",
+        audioToSpeak = "在电脑前坐久了站起来活动一下肩膀。"
+    ),
+    Exercise(
+        id = "u261_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上喝一碗热乎乎的小米粥很养胃",
+        targetPinyin = "Zǎoshang hē yìwǎn rèhūhū de xiǎomǐ zhōuhěn yǎngwèi",
+        targetTranslation = "Pagi hari minum semangkuk bubur hangat sangat baik bagi lambung.",
+        dialogueSpeakerText = "在电脑前坐久了站起来活动一下肩膀",
+        dialogueSpeakerPinyin = "Zài diànnǎo qián zuòjiǔle zhànqǐlái huódòng yíxià jiānbǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喝:hē", "粥很:zhōuhěn", "早上:Zǎoshang", "养胃:yǎngwèi", "的:de", "热乎乎:rèhūhū", "小米:xiǎomǐ", "一碗:yìwǎn"),
+        correctAnswer = "早上,喝,一碗,热乎乎,的,小米,粥很,养胃",
+        audioToSpeak = "早上喝一碗热乎乎的小米粥很养胃。"
+    ),
+    Exercise(
+        id = "u261_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在电脑前坐久了站起来活动一下肩膀",
+        targetPinyin = "Zài diànnǎo qián zuòjiǔle zhànqǐlái huódòng yíxià jiānbǎng",
+        targetTranslation = "Duduk lama di depan komputer, berdirilah gerakkan bahu sebentar.",
+        sentenceWithBlank = "____ 电脑 前 坐久了 站起来 活动 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "肩膀:jiānbǎng", "一下:yíxià", "站起来:zhànqǐlái"),
+        correctAnswer = "在,肩膀",
+        audioToSpeak = "在电脑前坐久了站起来活动一下肩膀。"
+    ),
+    Exercise(
+        id = "u261_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上喝一碗热乎乎的小米粥很养胃",
+        targetPinyin = "Zǎoshang hē yìwǎn rèhūhū de xiǎomǐ zhōuhěn yǎngwèi",
+        targetTranslation = "Pagi hari minum semangkuk bubur hangat sangat baik bagi lambung.",
+        sentenceWithBlank = "____ 喝 一碗 热乎乎 的 小米 粥很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "养胃:yǎngwèi", "喝:hē", "粥很:zhōuhěn"),
+        correctAnswer = "早上,养胃",
+        audioToSpeak = "早上喝一碗热乎乎的小米粥很养胃。"
+    ),
+    Exercise(
         id = "u261_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

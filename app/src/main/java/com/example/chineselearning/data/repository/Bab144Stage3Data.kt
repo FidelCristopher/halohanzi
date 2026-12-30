@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u144_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "箱子的重量不轻。",
+        targetPinyin = "Xiāngzi de zhòngliàng bù qīng.",
+        targetTranslation = "Berat koper ini tidak ringan.",
+        dialogueSpeakerText = "大象的特征很明显。",
+        dialogueSpeakerPinyin = "Dàxiàng de tèzhēng hěn míngxiǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("箱子:Xiāngzi", "的:de", "不:bù", "重量:zhòngliàng", "轻。:qīng."),
+        correctAnswer = "箱子,的,重量,不,轻。",
+        audioToSpeak = "箱子的重量不轻。"
+    ),
+    Exercise(
+        id = "u144_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大象的特征很明显。",
+        targetPinyin = "Dàxiàng de tèzhēng hěn míngxiǎn.",
+        targetTranslation = "Ciri khas gajah sangat jelas.",
+        dialogueSpeakerText = "箱子的重量不轻。",
+        dialogueSpeakerPinyin = "Xiāngzi de zhòngliàng bù qīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "很:hěn", "明显。:míngxiǎn.", "特征:tèzhēng", "大象:Dàxiàng"),
+        correctAnswer = "大象,的,特征,很,明显。",
+        audioToSpeak = "大象的特征很明显。"
+    ),
+    Exercise(
+        id = "u144_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "箱子的重量不轻。",
+        targetPinyin = "Xiāngzi de zhòngliàng bù qīng.",
+        targetTranslation = "Berat koper ini tidak ringan.",
+        sentenceWithBlank = "____ 的 重量 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("箱子:Xiāngzi", "轻。:qīng.", "的:de", "不:bù"),
+        correctAnswer = "箱子,轻。",
+        audioToSpeak = "箱子的重量不轻。"
+    ),
+    Exercise(
+        id = "u144_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大象的特征很明显。",
+        targetPinyin = "Dàxiàng de tèzhēng hěn míngxiǎn.",
+        targetTranslation = "Ciri khas gajah sangat jelas.",
+        sentenceWithBlank = "____ 的 特征 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大象:Dàxiàng", "明显。:míngxiǎn.", "的:de", "很:hěn"),
+        correctAnswer = "大象,明显。",
+        audioToSpeak = "大象的特征很明显。"
+    ),
+    Exercise(
         id = "u144_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

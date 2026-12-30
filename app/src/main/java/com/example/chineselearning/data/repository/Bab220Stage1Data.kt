@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u220_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "宇航员在太空站里开展了多项实验",
+        targetPinyin = "Yǔhángyuán zài tàikōng zhàn lǐ kāizhǎn le duōxiàng shíyàn",
+        targetTranslation = "Astronaut menjalankan berbagai eksperimen di stasiun luar angkasa.",
+        dialogueSpeakerText = "周末我们去天文馆用望远镜看星星",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen qù tiānwén guǎn yòng wàngyuǎnjìng kàn xīngxing",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("多项:duōxiàng", "开展:kāizhǎn", "宇航员:Yǔhángyuán", "实验:shíyàn", "太空:tàikōng", "在:zài", "站:zhàn", "里:lǐ", "了:le"),
+        correctAnswer = "宇航员,在,太空,站,里,开展,了,多项,实验",
+        audioToSpeak = "宇航员在太空站里开展了多项实验"
+    ),
+    Exercise(
+        id = "u220_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们去天文馆用望远镜看星星",
+        targetPinyin = "Zhōumò wǒmen qù tiānwén guǎn yòng wàngyuǎnjìng kàn xīngxing",
+        targetTranslation = "Akhir pekan kami ke planetarium melihat bintang dengan teleskop.",
+        dialogueSpeakerText = "宇航员在太空站里开展了多项实验",
+        dialogueSpeakerPinyin = "Yǔhángyuán zài tàikōng zhàn lǐ kāizhǎn le duōxiàng shíyàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:wǒmen", "去:qù", "望远镜:wàngyuǎnjìng", "馆:guǎn", "用:yòng", "星星:xīngxing", "看:kàn", "周末:Zhōumò", "天文:tiānwén"),
+        correctAnswer = "周末,我们,去,天文,馆,用,望远镜,看,星星",
+        audioToSpeak = "周末我们去天文馆用望远镜看星星"
+    ),
+    Exercise(
+        id = "u220_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "宇航员在太空站里开展了多项实验",
+        targetPinyin = "Yǔhángyuán zài tàikōng zhàn lǐ kāizhǎn le duōxiàng shíyàn",
+        targetTranslation = "Astronaut menjalankan berbagai eksperimen di stasiun luar angkasa.",
+        sentenceWithBlank = "____ 在 太空 站 里 开展 了 多项 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("宇航员:Yǔhángyuán", "实验:shíyàn", "多项:duōxiàng", "开展:kāizhǎn"),
+        correctAnswer = "宇航员,实验",
+        audioToSpeak = "宇航员在太空站里开展了多项实验"
+    ),
+    Exercise(
+        id = "u220_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们去天文馆用望远镜看星星",
+        targetPinyin = "Zhōumò wǒmen qù tiānwén guǎn yòng wàngyuǎnjìng kàn xīngxing",
+        targetTranslation = "Akhir pekan kami ke planetarium melihat bintang dengan teleskop.",
+        sentenceWithBlank = "____ 我们 去 天文 馆 用 望远镜 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "星星:xīngxing", "我们:wǒmen", "去:qù"),
+        correctAnswer = "周末,星星",
+        audioToSpeak = "周末我们去天文馆用望远镜看星星"
+    ),
+    Exercise(
         id = "u220_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

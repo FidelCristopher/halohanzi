@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u53_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道题其实并不难",
+        targetPinyin = "Zhèdào tí qíshí bìngbù nán",
+        targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
+        dialogueSpeakerText = "你还有其他问题吗",
+        dialogueSpeakerPinyin = "Nǐ háiyǒu qítā wèntí ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("其实:qíshí", "题:tí", "这道:Zhèdào", "难:nán", "并不:bìngbù"),
+        correctAnswer = "这道,题,其实,并不,难",
+        audioToSpeak = "这道题其实并不难。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你还有其他问题吗",
+        targetPinyin = "Nǐ háiyǒu qítā wèntí ma",
+        targetTranslation = "Apakah kamu masih punya pertanyaan lain?",
+        dialogueSpeakerText = "这道题其实并不难",
+        dialogueSpeakerPinyin = "Zhèdào tí qíshí bìngbù nán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("还有:háiyǒu", "问题:wèntí", "吗:ma", "其他:qítā", "你:Nǐ"),
+        correctAnswer = "你,还有,其他,问题,吗",
+        audioToSpeak = "你还有其他问题吗。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道题其实并不难",
+        targetPinyin = "Zhèdào tí qíshí bìngbù nán",
+        targetTranslation = "Soal ini sebenarnya tidak sulit sama sekali.",
+        sentenceWithBlank = "____ 题 其实 并不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这道:Zhèdào", "难:nán", "其实:qíshí", "题:tí"),
+        correctAnswer = "这道,难",
+        audioToSpeak = "这道题其实并不难。"
+    ),
+    Exercise(
+        id = "u53_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你还有其他问题吗",
+        targetPinyin = "Nǐ háiyǒu qítā wèntí ma",
+        targetTranslation = "Apakah kamu masih punya pertanyaan lain?",
+        sentenceWithBlank = "____ 还有 其他 问题 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗:ma", "还有:háiyǒu", "问题:wèntí"),
+        correctAnswer = "你,吗",
+        audioToSpeak = "你还有其他问题吗。"
+    ),
+    Exercise(
         id = "u53_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

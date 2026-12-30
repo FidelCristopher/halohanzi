@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u58_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我今天有点儿头痛。",
+        targetPinyin = "Wǒ jīntiān yǒudiǎnr tóutòng.",
+        targetTranslation = "Hari ini saya sedikit sakit kepala.",
+        dialogueSpeakerText = "他的压力很大。",
+        dialogueSpeakerPinyin = "Tā de yālì hěn dà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:jīntiān", "有点儿:yǒudiǎnr", "头痛。:tóutòng.", "我:Wǒ"),
+        correctAnswer = "我,今天,有点儿,头痛。",
+        audioToSpeak = "我今天有点儿头痛。"
+    ),
+    Exercise(
+        id = "u58_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的压力很大。",
+        targetPinyin = "Tā de yālì hěn dà.",
+        targetTranslation = "Tekanannya sangat besar.",
+        dialogueSpeakerText = "我今天有点儿头痛。",
+        dialogueSpeakerPinyin = "Wǒ jīntiān yǒudiǎnr tóutòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大。:dà.", "他:Tā", "很:hěn", "的:de", "压力:yālì"),
+        correctAnswer = "他,的,压力,很,大。",
+        audioToSpeak = "他的压力很大。"
+    ),
+    Exercise(
+        id = "u58_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我今天有点儿头痛。",
+        targetPinyin = "Wǒ jīntiān yǒudiǎnr tóutòng.",
+        targetTranslation = "Hari ini saya sedikit sakit kepala.",
+        sentenceWithBlank = "____ 今天 有点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "头痛。:tóutòng.", "今天:jīntiān", "有点儿:yǒudiǎnr"),
+        correctAnswer = "我,头痛。",
+        audioToSpeak = "我今天有点儿头痛。"
+    ),
+    Exercise(
+        id = "u58_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的压力很大。",
+        targetPinyin = "Tā de yālì hěn dà.",
+        targetTranslation = "Tekanannya sangat besar.",
+        sentenceWithBlank = "____ 的 压力 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "大。:dà.", "很:hěn", "的:de"),
+        correctAnswer = "他,大。",
+        audioToSpeak = "他的压力很大。"
+    ),
+    Exercise(
         id = "u58_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

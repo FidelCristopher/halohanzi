@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u256_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "图书馆借的书请在一个月内按时归还",
+        targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
+        targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+        dialogueSpeakerText = "这个方案的预算和实际花费有些出入",
+        dialogueSpeakerPinyin = "Zhège fāng'ànde yùsuàn hé shíjì huāfèi yǒuxiē chūrù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("图书馆:Túshūguǎn", "一个月:yígèyuè", "按时:ànshí", "书请:shūqǐng", "归还:guīhuán", "在:zài", "借的:jiède", "内:nèi"),
+        correctAnswer = "图书馆,借的,书请,在,一个月,内,按时,归还",
+        audioToSpeak = "图书馆借的书请在一个月内按时归还。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个方案的预算和实际花费有些出入",
+        targetPinyin = "Zhège fāng'ànde yùsuàn hé shíjì huāfèi yǒuxiē chūrù",
+        targetTranslation = "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
+        dialogueSpeakerText = "图书馆借的书请在一个月内按时归还",
+        dialogueSpeakerPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("实际:shíjì", "预算:yùsuàn", "和:hé", "方案的:fāng'ànde", "花费:huāfèi", "出入:chūrù", "有些:yǒuxiē", "这个:Zhège"),
+        correctAnswer = "这个,方案的,预算,和,实际,花费,有些,出入",
+        audioToSpeak = "这个方案的预算和实际花费有些出入。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "图书馆借的书请在一个月内按时归还",
+        targetPinyin = "Túshūguǎn jiède shūqǐng zài yígèyuè nèi ànshí guīhuán",
+        targetTranslation = "Buku pinjaman perpustakaan mohon dikembalikan tepat waktu dalam sebulan.",
+        sentenceWithBlank = "____ 借的 书请 在 一个月 内 按时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("图书馆:Túshūguǎn", "归还:guīhuán", "一个月:yígèyuè", "按时:ànshí"),
+        correctAnswer = "图书馆,归还",
+        audioToSpeak = "图书馆借的书请在一个月内按时归还。"
+    ),
+    Exercise(
+        id = "u256_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个方案的预算和实际花费有些出入",
+        targetPinyin = "Zhège fāng'ànde yùsuàn hé shíjì huāfèi yǒuxiē chūrù",
+        targetTranslation = "Anggaran rencana ini sedikit berselisih dengan pengeluaran aktual.",
+        sentenceWithBlank = "____ 方案的 预算 和 实际 花费 有些 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "出入:chūrù", "实际:shíjì", "预算:yùsuàn"),
+        correctAnswer = "这个,出入",
+        audioToSpeak = "这个方案的预算和实际花费有些出入。"
+    ),
+    Exercise(
         id = "u256_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

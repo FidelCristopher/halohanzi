@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u80_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你周末愉快！",
+        targetPinyin = "Zhù nǐ zhōumò yúkuài!",
+        targetTranslation = "Semoga akhir pekanmu menyenangkan!",
+        dialogueSpeakerText = "今天太热，我受不了了。",
+        dialogueSpeakerPinyin = "Jīntiān tàirè, wǒ shòubuliǎo le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("愉快！:yúkuài!", "你:nǐ", "周末:zhōumò", "祝:Zhù"),
+        correctAnswer = "祝,你,周末,愉快！",
+        audioToSpeak = "祝你周末愉快！"
+    ),
+    Exercise(
+        id = "u80_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天太热，我受不了了。",
+        targetPinyin = "Jīntiān tàirè, wǒ shòubuliǎo le.",
+        targetTranslation = "Hari ini terlalu panas, saya tidak tahan lagi.",
+        dialogueSpeakerText = "祝你周末愉快！",
+        dialogueSpeakerPinyin = "Zhù nǐ zhōumò yúkuài!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "受不了:shòubuliǎo", "太热，:tàirè,", "今天:Jīntiān", "了。:le."),
+        correctAnswer = "今天,太热，,我,受不了,了。",
+        audioToSpeak = "今天太热，我受不了了。"
+    ),
+    Exercise(
+        id = "u80_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你周末愉快！",
+        targetPinyin = "Zhù nǐ zhōumò yúkuài!",
+        targetTranslation = "Semoga akhir pekanmu menyenangkan!",
+        sentenceWithBlank = "____ 你 周末 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "愉快！:yúkuài!", "你:nǐ", "周末:zhōumò"),
+        correctAnswer = "祝,愉快！",
+        audioToSpeak = "祝你周末愉快！"
+    ),
+    Exercise(
+        id = "u80_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天太热，我受不了了。",
+        targetPinyin = "Jīntiān tàirè, wǒ shòubuliǎo le.",
+        targetTranslation = "Hari ini terlalu panas, saya tidak tahan lagi.",
+        sentenceWithBlank = "____ 太热， 我 受不了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了。:le.", "我:wǒ", "受不了:shòubuliǎo"),
+        correctAnswer = "今天,了。",
+        audioToSpeak = "今天太热，我受不了了。"
+    ),
+    Exercise(
         id = "u80_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

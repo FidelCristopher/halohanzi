@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u109_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请大胆地说。",
+        targetPinyin = "Qǐng dàdǎn de shuō.",
+        targetTranslation = "Silakan bicara dengan berani.",
+        dialogueSpeakerText = "他很有勇气。",
+        dialogueSpeakerPinyin = "Tā hěn yǒu yǒngqì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("说。:shuō.", "地:de", "大胆:dàdǎn", "请:Qǐng"),
+        correctAnswer = "请,大胆,地,说。",
+        audioToSpeak = "请大胆地说。"
+    ),
+    Exercise(
+        id = "u109_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很有勇气。",
+        targetPinyin = "Tā hěn yǒu yǒngqì.",
+        targetTranslation = "Dia punya banyak keberanian.",
+        dialogueSpeakerText = "请大胆地说。",
+        dialogueSpeakerPinyin = "Qǐng dàdǎn de shuō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "他:Tā", "勇气。:yǒngqì.", "有:yǒu"),
+        correctAnswer = "他,很,有,勇气。",
+        audioToSpeak = "他很有勇气。"
+    ),
+    Exercise(
+        id = "u109_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请大胆地说。",
+        targetPinyin = "Qǐng dàdǎn de shuō.",
+        targetTranslation = "Silakan bicara dengan berani.",
+        sentenceWithBlank = "____ 大胆 地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "说。:shuō.", "地:de", "大胆:dàdǎn"),
+        correctAnswer = "请,说。",
+        audioToSpeak = "请大胆地说。"
+    ),
+    Exercise(
+        id = "u109_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很有勇气。",
+        targetPinyin = "Tā hěn yǒu yǒngqì.",
+        targetTranslation = "Dia punya banyak keberanian.",
+        sentenceWithBlank = "____ 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "勇气。:yǒngqì.", "很:hěn", "有:yǒu"),
+        correctAnswer = "他,勇气。",
+        audioToSpeak = "他很有勇气。"
+    ),
+    Exercise(
         id = "u109_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

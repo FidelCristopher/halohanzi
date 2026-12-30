@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab176Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u176_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我临时有事。",
+        targetPinyin = "Wǒ línshí yǒu shì.",
+        targetTranslation = "Saya mendadak ada urusan.",
+        dialogueSpeakerText = "你可以随时来。",
+        dialogueSpeakerPinyin = "Nǐ kěyǐ suíshí lái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("事。:shì.", "我:Wǒ", "临时:línshí", "有:yǒu"),
+        correctAnswer = "我,临时,有,事。",
+        audioToSpeak = "我临时有事。"
+    ),
+    Exercise(
+        id = "u176_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你可以随时来。",
+        targetPinyin = "Nǐ kěyǐ suíshí lái.",
+        targetTranslation = "Kamu boleh datang kapan saja.",
+        dialogueSpeakerText = "我临时有事。",
+        dialogueSpeakerPinyin = "Wǒ línshí yǒu shì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("随时:suíshí", "来。:lái.", "可以:kěyǐ", "你:Nǐ"),
+        correctAnswer = "你,可以,随时,来。",
+        audioToSpeak = "你可以随时来。"
+    ),
+    Exercise(
+        id = "u176_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我临时有事。",
+        targetPinyin = "Wǒ línshí yǒu shì.",
+        targetTranslation = "Saya mendadak ada urusan.",
+        sentenceWithBlank = "____ 临时 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "事。:shì.", "临时:línshí", "有:yǒu"),
+        correctAnswer = "我,事。",
+        audioToSpeak = "我临时有事。"
+    ),
+    Exercise(
+        id = "u176_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你可以随时来。",
+        targetPinyin = "Nǐ kěyǐ suíshí lái.",
+        targetTranslation = "Kamu boleh datang kapan saja.",
+        sentenceWithBlank = "____ 可以 随时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "来。:lái.", "随时:suíshí", "可以:kěyǐ"),
+        correctAnswer = "你,来。",
+        audioToSpeak = "你可以随时来。"
+    ),
+    Exercise(
         id = "u176_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab243Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u243_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "服务员端来两碗热腾腾的牛肉面",
+        targetPinyin = "Fúwùyuán duān lái liǎngwǎn rèténgténg de niúròumiàn",
+        targetTranslation = "Pelayan membawakan dua mangkuk mi daging sapi yang masih panas.",
+        dialogueSpeakerText = "穿过这条小巷就能看到地铁站了",
+        dialogueSpeakerPinyin = "Chuānguò zhètiáo xiǎoxiàng jiùnéng kàndào dìtiězhàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "服务员:Fúwùyuán", "热腾腾:rèténgténg", "的:de", "端:duān", "牛肉面:niúròumiàn", "两碗:liǎngwǎn"),
+        correctAnswer = "服务员,端,来,两碗,热腾腾,的,牛肉面",
+        audioToSpeak = "服务员端来两碗热腾腾的牛肉面。"
+    ),
+    Exercise(
+        id = "u243_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "穿过这条小巷就能看到地铁站了",
+        targetPinyin = "Chuānguò zhètiáo xiǎoxiàng jiùnéng kàndào dìtiězhàn le",
+        targetTranslation = "Melewati gang kecil ini kita sudah bisa melihat stasiun MRT.",
+        dialogueSpeakerText = "服务员端来两碗热腾腾的牛肉面",
+        dialogueSpeakerPinyin = "Fúwùyuán duān lái liǎngwǎn rèténgténg de niúròumiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("就能:jiùnéng", "看到:kàndào", "穿过:Chuānguò", "了:le", "小巷:xiǎoxiàng", "地铁站:dìtiězhàn", "这条:zhètiáo"),
+        correctAnswer = "穿过,这条,小巷,就能,看到,地铁站,了",
+        audioToSpeak = "穿过这条小巷就能看到地铁站了。"
+    ),
+    Exercise(
+        id = "u243_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "服务员端来两碗热腾腾的牛肉面",
+        targetPinyin = "Fúwùyuán duān lái liǎngwǎn rèténgténg de niúròumiàn",
+        targetTranslation = "Pelayan membawakan dua mangkuk mi daging sapi yang masih panas.",
+        sentenceWithBlank = "____ 端 来 两碗 热腾腾 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("服务员:Fúwùyuán", "牛肉面:niúròumiàn", "来:lái", "热腾腾:rèténgténg"),
+        correctAnswer = "服务员,牛肉面",
+        audioToSpeak = "服务员端来两碗热腾腾的牛肉面。"
+    ),
+    Exercise(
+        id = "u243_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "穿过这条小巷就能看到地铁站了",
+        targetPinyin = "Chuānguò zhètiáo xiǎoxiàng jiùnéng kàndào dìtiězhàn le",
+        targetTranslation = "Melewati gang kecil ini kita sudah bisa melihat stasiun MRT.",
+        sentenceWithBlank = "____ 这条 小巷 就能 看到 地铁站 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("穿过:Chuānguò", "了:le", "就能:jiùnéng", "看到:kàndào"),
+        correctAnswer = "穿过,了",
+        audioToSpeak = "穿过这条小巷就能看到地铁站了。"
+    ),
+    Exercise(
         id = "u243_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u210_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坦诚沟通可以消除彼此的误会",
+        targetPinyin = "Tǎnchéng gōutōng kěyǐ xiāochú bǐcǐ de wùhuì",
+        targetTranslation = "Komunikasi terbuka bisa menghilangkan kesalahpahaman.",
+        dialogueSpeakerText = "游泳半小时可以消耗不少热量",
+        dialogueSpeakerPinyin = "Yóuyǒng bàn xiǎoshí kěyǐ xiāohào bùshǎo rèliàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("彼此:bǐcǐ", "可以:kěyǐ", "的:de", "坦诚:Tǎnchéng", "消除:xiāochú", "沟通:gōutōng", "误会:wùhuì"),
+        correctAnswer = "坦诚,沟通,可以,消除,彼此,的,误会",
+        audioToSpeak = "坦诚沟通可以消除彼此的误会"
+    ),
+    Exercise(
+        id = "u210_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "游泳半小时可以消耗不少热量",
+        targetPinyin = "Yóuyǒng bàn xiǎoshí kěyǐ xiāohào bùshǎo rèliàng",
+        targetTranslation = "Berenang setengah jam bisa membakar banyak kalori.",
+        dialogueSpeakerText = "坦诚沟通可以消除彼此的误会",
+        dialogueSpeakerPinyin = "Tǎnchéng gōutōng kěyǐ xiāochú bǐcǐ de wùhuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("消耗:xiāohào", "游泳:Yóuyǒng", "半:bàn", "可以:kěyǐ", "不少:bùshǎo", "小时:xiǎoshí", "热量:rèliàng"),
+        correctAnswer = "游泳,半,小时,可以,消耗,不少,热量",
+        audioToSpeak = "游泳半小时可以消耗不少热量"
+    ),
+    Exercise(
+        id = "u210_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坦诚沟通可以消除彼此的误会",
+        targetPinyin = "Tǎnchéng gōutōng kěyǐ xiāochú bǐcǐ de wùhuì",
+        targetTranslation = "Komunikasi terbuka bisa menghilangkan kesalahpahaman.",
+        sentenceWithBlank = "____ 沟通 可以 消除 彼此 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坦诚:Tǎnchéng", "误会:wùhuì", "彼此:bǐcǐ", "可以:kěyǐ"),
+        correctAnswer = "坦诚,误会",
+        audioToSpeak = "坦诚沟通可以消除彼此的误会"
+    ),
+    Exercise(
+        id = "u210_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "游泳半小时可以消耗不少热量",
+        targetPinyin = "Yóuyǒng bàn xiǎoshí kěyǐ xiāohào bùshǎo rèliàng",
+        targetTranslation = "Berenang setengah jam bisa membakar banyak kalori.",
+        sentenceWithBlank = "____ 半 小时 可以 消耗 不少 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("游泳:Yóuyǒng", "热量:rèliàng", "消耗:xiāohào", "半:bàn"),
+        correctAnswer = "游泳,热量",
+        audioToSpeak = "游泳半小时可以消耗不少热量"
+    ),
+    Exercise(
         id = "u210_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

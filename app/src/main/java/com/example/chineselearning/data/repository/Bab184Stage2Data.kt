@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u184_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我同意你的观点。",
+        targetPinyin = "Wǒ tóngyì nǐ de guāndiǎn.",
+        targetTranslation = "Saya setuju dengan pendapatmu.",
+        dialogueSpeakerText = "这本书很有价值。",
+        dialogueSpeakerPinyin = "Zhèběn shū hěn yǒu jiàzhí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "同意:tóngyì", "观点。:guāndiǎn.", "我:Wǒ", "的:de"),
+        correctAnswer = "我,同意,你,的,观点。",
+        audioToSpeak = "我同意你的观点。"
+    ),
+    Exercise(
+        id = "u184_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书很有价值。",
+        targetPinyin = "Zhèběn shū hěn yǒu jiàzhí.",
+        targetTranslation = "Buku ini sangat bernilai.",
+        dialogueSpeakerText = "我同意你的观点。",
+        dialogueSpeakerPinyin = "Wǒ tóngyì nǐ de guāndiǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("价值。:jiàzhí.", "这本:Zhèběn", "很:hěn", "有:yǒu", "书:shū"),
+        correctAnswer = "这本,书,很,有,价值。",
+        audioToSpeak = "这本书很有价值。"
+    ),
+    Exercise(
+        id = "u184_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我同意你的观点。",
+        targetPinyin = "Wǒ tóngyì nǐ de guāndiǎn.",
+        targetTranslation = "Saya setuju dengan pendapatmu.",
+        sentenceWithBlank = "____ 同意 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "观点。:guāndiǎn.", "你:nǐ", "同意:tóngyì"),
+        correctAnswer = "我,观点。",
+        audioToSpeak = "我同意你的观点。"
+    ),
+    Exercise(
+        id = "u184_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书很有价值。",
+        targetPinyin = "Zhèběn shū hěn yǒu jiàzhí.",
+        targetTranslation = "Buku ini sangat bernilai.",
+        sentenceWithBlank = "____ 书 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "价值。:jiàzhí.", "很:hěn", "有:yǒu"),
+        correctAnswer = "这本,价值。",
+        audioToSpeak = "这本书很有价值。"
+    ),
+    Exercise(
         id = "u184_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

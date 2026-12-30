@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab223Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u223_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这套服装巧妙融合了许多传统文化元素",
+        targetPinyin = "Zhètào fúzhuāng qiǎomiào rónghé le xǔduō chuántǒng wénhuà yuánsù",
+        targetTranslation = "Busana ini memadukan banyak unsur budaya tradisional dengan cerdik.",
+        dialogueSpeakerText = "不要把金属餐具放进微波炉里加热",
+        dialogueSpeakerPinyin = "Búyào bǎ jīnshǔ cānjù fàngjìn wēibōlú lǐ jiārè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "服装:fúzhuāng", "元素:yuánsù", "许多:xǔduō", "融合:rónghé", "巧妙:qiǎomiào", "文化:wénhuà", "这套:Zhètào", "传统:chuántǒng"),
+        correctAnswer = "这套,服装,巧妙,融合,了,许多,传统,文化,元素",
+        audioToSpeak = "这套服装巧妙融合了许多传统文化元素"
+    ),
+    Exercise(
+        id = "u223_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要把金属餐具放进微波炉里加热",
+        targetPinyin = "Búyào bǎ jīnshǔ cānjù fàngjìn wēibōlú lǐ jiārè",
+        targetTranslation = "Jangan masukkan alat makan logam ke dalam microwave.",
+        dialogueSpeakerText = "这套服装巧妙融合了许多传统文化元素",
+        dialogueSpeakerPinyin = "Zhètào fúzhuāng qiǎomiào rónghé le xǔduō chuántǒng wénhuà yuánsù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("放进:fàngjìn", "加热:jiārè", "里:lǐ", "把:bǎ", "金属:jīnshǔ", "微波炉:wēibōlú", "不要:Búyào", "餐具:cānjù"),
+        correctAnswer = "不要,把,金属,餐具,放进,微波炉,里,加热",
+        audioToSpeak = "不要把金属餐具放进微波炉里加热"
+    ),
+    Exercise(
+        id = "u223_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这套服装巧妙融合了许多传统文化元素",
+        targetPinyin = "Zhètào fúzhuāng qiǎomiào rónghé le xǔduō chuántǒng wénhuà yuánsù",
+        targetTranslation = "Busana ini memadukan banyak unsur budaya tradisional dengan cerdik.",
+        sentenceWithBlank = "____ 服装 巧妙 融合 了 许多 传统 文化 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这套:Zhètào", "元素:yuánsù", "了:le", "服装:fúzhuāng"),
+        correctAnswer = "这套,元素",
+        audioToSpeak = "这套服装巧妙融合了许多传统文化元素"
+    ),
+    Exercise(
+        id = "u223_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要把金属餐具放进微波炉里加热",
+        targetPinyin = "Búyào bǎ jīnshǔ cānjù fàngjìn wēibōlú lǐ jiārè",
+        targetTranslation = "Jangan masukkan alat makan logam ke dalam microwave.",
+        sentenceWithBlank = "____ 把 金属 餐具 放进 微波炉 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "加热:jiārè", "放进:fàngjìn", "里:lǐ"),
+        correctAnswer = "不要,加热",
+        audioToSpeak = "不要把金属餐具放进微波炉里加热"
+    ),
+    Exercise(
         id = "u223_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

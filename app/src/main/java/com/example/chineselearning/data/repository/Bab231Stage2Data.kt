@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u231_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐高铁去机场非常便捷",
+        targetPinyin = "Zuò gāotiě qù jīchǎng fēicháng biànjié",
+        targetTranslation = "Naik kereta cepat ke bandara sangat praktis dan cepat.",
+        dialogueSpeakerText = "今天早上高速公路一路畅通",
+        dialogueSpeakerPinyin = "Jīntiān zǎoshang gāosù gōnglù yílù chàngtōng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("高铁:gāotiě", "便捷:biànjié", "去:qù", "机场:jīchǎng", "非常:fēicháng", "坐:Zuò"),
+        correctAnswer = "坐,高铁,去,机场,非常,便捷",
+        audioToSpeak = "坐高铁去机场非常便捷。"
+    ),
+    Exercise(
+        id = "u231_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天早上高速公路一路畅通",
+        targetPinyin = "Jīntiān zǎoshang gāosù gōnglù yílù chàngtōng",
+        targetTranslation = "Pagi ini jalan tol lancar tanpa hambatan sepanjang jalan.",
+        dialogueSpeakerText = "坐高铁去机场非常便捷",
+        dialogueSpeakerPinyin = "Zuò gāotiě qù jīchǎng fēicháng biànjié",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "畅通:chàngtōng", "高速:gāosù", "早上:zǎoshang", "一路:yílù", "公路:gōnglù"),
+        correctAnswer = "今天,早上,高速,公路,一路,畅通",
+        audioToSpeak = "今天早上高速公路一路畅通。"
+    ),
+    Exercise(
+        id = "u231_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐高铁去机场非常便捷",
+        targetPinyin = "Zuò gāotiě qù jīchǎng fēicháng biànjié",
+        targetTranslation = "Naik kereta cepat ke bandara sangat praktis dan cepat.",
+        sentenceWithBlank = "____ 高铁 去 机场 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐:Zuò", "便捷:biànjié", "高铁:gāotiě", "去:qù"),
+        correctAnswer = "坐,便捷",
+        audioToSpeak = "坐高铁去机场非常便捷。"
+    ),
+    Exercise(
+        id = "u231_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天早上高速公路一路畅通",
+        targetPinyin = "Jīntiān zǎoshang gāosù gōnglù yílù chàngtōng",
+        targetTranslation = "Pagi ini jalan tol lancar tanpa hambatan sepanjang jalan.",
+        sentenceWithBlank = "____ 早上 高速 公路 一路 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "畅通:chàngtōng", "高速:gāosù", "早上:zǎoshang"),
+        correctAnswer = "今天,畅通",
+        audioToSpeak = "今天早上高速公路一路畅通。"
+    ),
+    Exercise(
         id = "u231_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

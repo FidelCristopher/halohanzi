@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u134_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子每天都在成长。",
+        targetPinyin = "Háizi měitiān dōu zài chéngzhǎng.",
+        targetTranslation = "Anak-anak bertumbuh setiap hari.",
+        dialogueSpeakerText = "他思想非常成熟。",
+        dialogueSpeakerPinyin = "Tā sīxiǎng fēicháng chéngshú.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("每天:měitiān", "成长。:chéngzhǎng.", "孩子:Háizi", "都:dōu", "在:zài"),
+        correctAnswer = "孩子,每天,都,在,成长。",
+        audioToSpeak = "孩子每天都在成长。"
+    ),
+    Exercise(
+        id = "u134_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他思想非常成熟。",
+        targetPinyin = "Tā sīxiǎng fēicháng chéngshú.",
+        targetTranslation = "Pemikirannya sangat dewasa.",
+        dialogueSpeakerText = "孩子每天都在成长。",
+        dialogueSpeakerPinyin = "Háizi měitiān dōu zài chéngzhǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "思想:sīxiǎng", "非常:fēicháng", "成熟。:chéngshú."),
+        correctAnswer = "他,思想,非常,成熟。",
+        audioToSpeak = "他思想非常成熟。"
+    ),
+    Exercise(
+        id = "u134_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子每天都在成长。",
+        targetPinyin = "Háizi měitiān dōu zài chéngzhǎng.",
+        targetTranslation = "Anak-anak bertumbuh setiap hari.",
+        sentenceWithBlank = "____ 每天 都 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "成长。:chéngzhǎng.", "每天:měitiān", "都:dōu"),
+        correctAnswer = "孩子,成长。",
+        audioToSpeak = "孩子每天都在成长。"
+    ),
+    Exercise(
+        id = "u134_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他思想非常成熟。",
+        targetPinyin = "Tā sīxiǎng fēicháng chéngshú.",
+        targetTranslation = "Pemikirannya sangat dewasa.",
+        sentenceWithBlank = "____ 思想 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "成熟。:chéngshú.", "思想:sīxiǎng", "非常:fēicháng"),
+        correctAnswer = "他,成熟。",
+        audioToSpeak = "他思想非常成熟。"
+    ),
+    Exercise(
         id = "u134_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

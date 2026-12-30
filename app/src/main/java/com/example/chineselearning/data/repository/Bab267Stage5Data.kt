@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab267Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u267_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上还是大晴天不料下午突然下雨了",
+        targetPinyin = "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le",
+        targetTranslation = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.",
+        dialogueSpeakerText = "我现在有点忙回头再给你回电话",
+        dialogueSpeakerPinyin = "Wǒ xiànzài yǒudiǎn máng huítóu zàigěi nǐ huídiànhuà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大晴天:dàqíngtiān", "早上:Zǎoshang", "突然:tūrán", "下午:xiàwǔ", "了:le", "不料:búliào", "下雨:xiàyǔ", "还是:háishì"),
+        correctAnswer = "早上,还是,大晴天,不料,下午,突然,下雨,了",
+        audioToSpeak = "早上还是大晴天不料下午突然下雨了。"
+    ),
+    Exercise(
+        id = "u267_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我现在有点忙回头再给你回电话",
+        targetPinyin = "Wǒ xiànzài yǒudiǎn máng huítóu zàigěi nǐ huídiànhuà",
+        targetTranslation = "Saya sekarang agak sibuk, nanti saya telepon balik ya.",
+        dialogueSpeakerText = "早上还是大晴天不料下午突然下雨了",
+        dialogueSpeakerPinyin = "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "有点:yǒudiǎn", "现在:xiànzài", "回头:huítóu", "再给:zàigěi", "回电话:huídiànhuà", "忙:máng", "我:Wǒ"),
+        correctAnswer = "我,现在,有点,忙,回头,再给,你,回电话",
+        audioToSpeak = "我现在有点忙回头再给你回电话。"
+    ),
+    Exercise(
+        id = "u267_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上还是大晴天不料下午突然下雨了",
+        targetPinyin = "Zǎoshang háishì dàqíngtiān búliào xiàwǔ tūrán xiàyǔ le",
+        targetTranslation = "Pagi masih cerah, tak disangka sore tiba-tiba turun hujan.",
+        sentenceWithBlank = "____ 还是 大晴天 不料 下午 突然 下雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "了:le", "大晴天:dàqíngtiān", "突然:tūrán"),
+        correctAnswer = "早上,了",
+        audioToSpeak = "早上还是大晴天不料下午突然下雨了。"
+    ),
+    Exercise(
+        id = "u267_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我现在有点忙回头再给你回电话",
+        targetPinyin = "Wǒ xiànzài yǒudiǎn máng huítóu zàigěi nǐ huídiànhuà",
+        targetTranslation = "Saya sekarang agak sibuk, nanti saya telepon balik ya.",
+        sentenceWithBlank = "____ 现在 有点 忙 回头 再给 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "回电话:huídiànhuà", "你:nǐ", "有点:yǒudiǎn"),
+        correctAnswer = "我,回电话",
+        audioToSpeak = "我现在有点忙回头再给你回电话。"
+    ),
+    Exercise(
         id = "u267_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

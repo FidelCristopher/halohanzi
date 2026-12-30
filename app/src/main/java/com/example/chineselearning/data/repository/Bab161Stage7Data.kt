@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u161_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小鸟有两只翅膀。",
+        targetPinyin = "Xiǎoniǎo yǒu liǎng zhī chìbǎng.",
+        targetTranslation = "Burung kecil punya dua sayap.",
+        dialogueSpeakerText = "他毕竟还是孩子。",
+        dialogueSpeakerPinyin = "Tā bìjìng hái shì háizi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("翅膀。:chìbǎng.", "两:liǎng", "只:zhī", "小鸟:Xiǎoniǎo", "有:yǒu"),
+        correctAnswer = "小鸟,有,两,只,翅膀。",
+        audioToSpeak = "小鸟有两只翅膀。"
+    ),
+    Exercise(
+        id = "u161_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他毕竟还是孩子。",
+        targetPinyin = "Tā bìjìng hái shì háizi.",
+        targetTranslation = "Bagaimanapun juga dia masih anak-anak.",
+        dialogueSpeakerText = "小鸟有两只翅膀。",
+        dialogueSpeakerPinyin = "Xiǎoniǎo yǒu liǎng zhī chìbǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "是:shì", "还:hái", "毕竟:bìjìng", "孩子。:háizi."),
+        correctAnswer = "他,毕竟,还,是,孩子。",
+        audioToSpeak = "他毕竟还是孩子。"
+    ),
+    Exercise(
+        id = "u161_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小鸟有两只翅膀。",
+        targetPinyin = "Xiǎoniǎo yǒu liǎng zhī chìbǎng.",
+        targetTranslation = "Burung kecil punya dua sayap.",
+        sentenceWithBlank = "____ 有 两 只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小鸟:Xiǎoniǎo", "翅膀。:chìbǎng.", "两:liǎng", "只:zhī"),
+        correctAnswer = "小鸟,翅膀。",
+        audioToSpeak = "小鸟有两只翅膀。"
+    ),
+    Exercise(
+        id = "u161_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他毕竟还是孩子。",
+        targetPinyin = "Tā bìjìng hái shì háizi.",
+        targetTranslation = "Bagaimanapun juga dia masih anak-anak.",
+        sentenceWithBlank = "____ 毕竟 还 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "孩子。:háizi.", "是:shì", "还:hái"),
+        correctAnswer = "他,孩子。",
+        audioToSpeak = "他毕竟还是孩子。"
+    ),
+    Exercise(
         id = "u161_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

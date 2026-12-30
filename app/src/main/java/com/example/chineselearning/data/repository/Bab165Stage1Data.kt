@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u165_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她担任我们班长。",
+        targetPinyin = "Tā dānrèn wǒmen bānzhǎng.",
+        targetTranslation = "Dia menjabat sebagai ketua kelas kami.",
+        dialogueSpeakerText = "欢迎大家积极参与。",
+        dialogueSpeakerPinyin = "Huānyíng dàjiā jījí cānyù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("担任:dānrèn", "班长。:bānzhǎng.", "她:Tā", "我们:wǒmen"),
+        correctAnswer = "她,担任,我们,班长。",
+        audioToSpeak = "她担任我们班长。"
+    ),
+    Exercise(
+        id = "u165_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎大家积极参与。",
+        targetPinyin = "Huānyíng dàjiā jījí cānyù.",
+        targetTranslation = "Selamat datang semuanya untuk berpartisipasi aktif.",
+        dialogueSpeakerText = "她担任我们班长。",
+        dialogueSpeakerPinyin = "Tā dānrèn wǒmen bānzhǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("积极:jījí", "参与。:cānyù.", "欢迎:Huānyíng", "大家:dàjiā"),
+        correctAnswer = "欢迎,大家,积极,参与。",
+        audioToSpeak = "欢迎大家积极参与。"
+    ),
+    Exercise(
+        id = "u165_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她担任我们班长。",
+        targetPinyin = "Tā dānrèn wǒmen bānzhǎng.",
+        targetTranslation = "Dia menjabat sebagai ketua kelas kami.",
+        sentenceWithBlank = "____ 担任 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "班长。:bānzhǎng.", "担任:dānrèn", "我们:wǒmen"),
+        correctAnswer = "她,班长。",
+        audioToSpeak = "她担任我们班长。"
+    ),
+    Exercise(
+        id = "u165_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎大家积极参与。",
+        targetPinyin = "Huānyíng dàjiā jījí cānyù.",
+        targetTranslation = "Selamat datang semuanya untuk berpartisipasi aktif.",
+        sentenceWithBlank = "____ 大家 积极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "参与。:cānyù.", "积极:jījí", "大家:dàjiā"),
+        correctAnswer = "欢迎,参与。",
+        audioToSpeak = "欢迎大家积极参与。"
+    ),
+    Exercise(
         id = "u165_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

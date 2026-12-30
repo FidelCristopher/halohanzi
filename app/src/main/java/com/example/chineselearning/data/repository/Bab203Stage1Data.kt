@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u203_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请大家自觉遵守公共场所秩序",
+        targetPinyin = "Qǐng dàjiā zìjué zūnshǒu gōnggòng chǎngsuǒ zhìxù",
+        targetTranslation = "Mohon semua sadar mematuhi ketertiban tempat umum.",
+        dialogueSpeakerText = "乘客们正在有序地排队上车",
+        dialogueSpeakerPinyin = "Chéngkè men zhèngzài yǒuxù de páiduì shàngchē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "大家:dàjiā", "公共:gōnggòng", "场所:chǎngsuǒ", "自觉:zìjué", "秩序:zhìxù", "遵守:zūnshǒu"),
+        correctAnswer = "请,大家,自觉,遵守,公共,场所,秩序",
+        audioToSpeak = "请大家自觉遵守公共场所秩序"
+    ),
+    Exercise(
+        id = "u203_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "乘客们正在有序地排队上车",
+        targetPinyin = "Chéngkè men zhèngzài yǒuxù de páiduì shàngchē",
+        targetTranslation = "Para penumpang sedang mengantre naik kendaraan dengan tertib.",
+        dialogueSpeakerText = "请大家自觉遵守公共场所秩序",
+        dialogueSpeakerPinyin = "Qǐng dàjiā zìjué zūnshǒu gōnggòng chǎngsuǒ zhìxù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("地:de", "乘客:Chéngkè", "排队:páiduì", "有序:yǒuxù", "正在:zhèngzài", "上车:shàngchē", "们:men"),
+        correctAnswer = "乘客,们,正在,有序,地,排队,上车",
+        audioToSpeak = "乘客们正在有序地排队上车"
+    ),
+    Exercise(
+        id = "u203_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请大家自觉遵守公共场所秩序",
+        targetPinyin = "Qǐng dàjiā zìjué zūnshǒu gōnggòng chǎngsuǒ zhìxù",
+        targetTranslation = "Mohon semua sadar mematuhi ketertiban tempat umum.",
+        sentenceWithBlank = "____ 大家 自觉 遵守 公共 场所 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "秩序:zhìxù", "大家:dàjiā", "公共:gōnggòng"),
+        correctAnswer = "请,秩序",
+        audioToSpeak = "请大家自觉遵守公共场所秩序"
+    ),
+    Exercise(
+        id = "u203_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "乘客们正在有序地排队上车",
+        targetPinyin = "Chéngkè men zhèngzài yǒuxù de páiduì shàngchē",
+        targetTranslation = "Para penumpang sedang mengantre naik kendaraan dengan tertib.",
+        sentenceWithBlank = "____ 们 正在 有序 地 排队 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("乘客:Chéngkè", "上车:shàngchē", "地:de", "排队:páiduì"),
+        correctAnswer = "乘客,上车",
+        audioToSpeak = "乘客们正在有序地排队上车"
+    ),
+    Exercise(
         id = "u203_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

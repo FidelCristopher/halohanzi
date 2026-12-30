@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u9_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我要买这个",
+        targetPinyin = "Wǒ yào mǎi zhège",
+        targetTranslation = "Saya mau membeli yang ini.",
+        dialogueSpeakerText = "那个杯子很好看",
+        dialogueSpeakerPinyin = "Nàge bēizi hěn hǎokàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "我:Wǒ", "要:yào", "买:mǎi"),
+        correctAnswer = "我,要,买,这个",
+        audioToSpeak = "我要买这个。"
+    ),
+    Exercise(
+        id = "u9_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那个杯子很好看",
+        targetPinyin = "Nàge bēizi hěn hǎokàn",
+        targetTranslation = "Gelas yang itu sangat bagus.",
+        dialogueSpeakerText = "我要买这个",
+        dialogueSpeakerPinyin = "Wǒ yào mǎi zhège",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "杯子:bēizi", "那个:Nàge", "好看:hǎokàn"),
+        correctAnswer = "那个,杯子,很,好看",
+        audioToSpeak = "那个杯子很好看。"
+    ),
+    Exercise(
+        id = "u9_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我要买这个",
+        targetPinyin = "Wǒ yào mǎi zhège",
+        targetTranslation = "Saya mau membeli yang ini.",
+        sentenceWithBlank = "____ 要 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "这个:zhège", "要:yào", "买:mǎi"),
+        correctAnswer = "我,这个",
+        audioToSpeak = "我要买这个。"
+    ),
+    Exercise(
+        id = "u9_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那个杯子很好看",
+        targetPinyin = "Nàge bēizi hěn hǎokàn",
+        targetTranslation = "Gelas yang itu sangat bagus.",
+        sentenceWithBlank = "____ 杯子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那个:Nàge", "好看:hǎokàn", "很:hěn", "杯子:bēizi"),
+        correctAnswer = "那个,好看",
+        audioToSpeak = "那个杯子很好看。"
+    ),
+    Exercise(
         id = "u9_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

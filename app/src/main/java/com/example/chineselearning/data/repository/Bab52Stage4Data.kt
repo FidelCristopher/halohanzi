@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u52_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本词典非常有用",
+        targetPinyin = "Zhè běn cídiǎn fēicháng yǒuyòng",
+        targetTranslation = "Kamus ini sangat berguna.",
+        dialogueSpeakerText = "谢谢你一直热情帮助我",
+        dialogueSpeakerPinyin = "Xièxienǐ yìzhí rèqíng bāngzhù wǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "这:Zhè", "本:běn", "词典:cídiǎn", "有用:yǒuyòng"),
+        correctAnswer = "这,本,词典,非常,有用",
+        audioToSpeak = "这本词典非常有用。"
+    ),
+    Exercise(
+        id = "u52_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你一直热情帮助我",
+        targetPinyin = "Xièxienǐ yìzhí rèqíng bāngzhù wǒ",
+        targetTranslation = "Terima kasih selalu ramah membantu saya.",
+        dialogueSpeakerText = "这本词典非常有用",
+        dialogueSpeakerPinyin = "Zhè běn cídiǎn fēicháng yǒuyòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("帮助:bāngzhù", "一直:yìzhí", "谢谢你:Xièxienǐ", "我:wǒ", "热情:rèqíng"),
+        correctAnswer = "谢谢你,一直,热情,帮助,我",
+        audioToSpeak = "谢谢你一直热情帮助我。"
+    ),
+    Exercise(
+        id = "u52_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本词典非常有用",
+        targetPinyin = "Zhè běn cídiǎn fēicháng yǒuyòng",
+        targetTranslation = "Kamus ini sangat berguna.",
+        sentenceWithBlank = "____ 本 词典 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "有用:yǒuyòng", "非常:fēicháng", "本:běn"),
+        correctAnswer = "这,有用",
+        audioToSpeak = "这本词典非常有用。"
+    ),
+    Exercise(
+        id = "u52_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你一直热情帮助我",
+        targetPinyin = "Xièxienǐ yìzhí rèqíng bāngzhù wǒ",
+        targetTranslation = "Terima kasih selalu ramah membantu saya.",
+        sentenceWithBlank = "____ 一直 热情 帮助 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢你:Xièxienǐ", "我:wǒ", "帮助:bāngzhù", "一直:yìzhí"),
+        correctAnswer = "谢谢你,我",
+        audioToSpeak = "谢谢你一直热情帮助我。"
+    ),
+    Exercise(
         id = "u52_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

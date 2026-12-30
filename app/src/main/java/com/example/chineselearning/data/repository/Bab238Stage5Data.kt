@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u238_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "付款前请核对一下账单金额",
+        targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
+        targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+        dialogueSpeakerText = "有些东西是金钱买不到的",
+        dialogueSpeakerPinyin = "Yǒuxiē dōngxi shì jīnqián mǎi bú dào de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("账单:zhàngdān", "一下:yíxià", "付款:Fùkuǎn", "请:qǐng", "金额:jīn'é", "核对:héduì", "前:qián"),
+        correctAnswer = "付款,前,请,核对,一下,账单,金额",
+        audioToSpeak = "付款前请核对一下账单金额。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有些东西是金钱买不到的",
+        targetPinyin = "Yǒuxiē dōngxi shì jīnqián mǎi bú dào de",
+        targetTranslation = "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
+        dialogueSpeakerText = "付款前请核对一下账单金额",
+        dialogueSpeakerPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有些:Yǒuxiē", "买:mǎi", "不:bú", "是:shì", "金钱:jīnqián", "到:dào", "的:de", "东西:dōngxi"),
+        correctAnswer = "有些,东西,是,金钱,买,不,到,的",
+        audioToSpeak = "有些东西是金钱买不到的。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "付款前请核对一下账单金额",
+        targetPinyin = "Fùkuǎn qián qǐng héduì yíxià zhàngdān jīn'é",
+        targetTranslation = "Sebelum membayar, harap periksa nominal tagihan terlebih dahulu.",
+        sentenceWithBlank = "____ 前 请 核对 一下 账单 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("付款:Fùkuǎn", "金额:jīn'é", "账单:zhàngdān", "一下:yíxià"),
+        correctAnswer = "付款,金额",
+        audioToSpeak = "付款前请核对一下账单金额。"
+    ),
+    Exercise(
+        id = "u238_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有些东西是金钱买不到的",
+        targetPinyin = "Yǒuxiē dōngxi shì jīnqián mǎi bú dào de",
+        targetTranslation = "Ada beberapa hal yang tidak dapat dibeli dengan uang.",
+        sentenceWithBlank = "____ 东西 是 金钱 买 不 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有些:Yǒuxiē", "的:de", "买:mǎi", "不:bú"),
+        correctAnswer = "有些,的",
+        audioToSpeak = "有些东西是金钱买不到的。"
+    ),
+    Exercise(
         id = "u238_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

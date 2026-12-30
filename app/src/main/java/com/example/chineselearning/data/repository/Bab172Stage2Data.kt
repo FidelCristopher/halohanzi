@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u172_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "电话一直占线。",
+        targetPinyin = "Diànhuà yìzhí zhànxiàn.",
+        targetTranslation = "Teleponnya terus-menerus sibuk.",
+        dialogueSpeakerText = "请给我留言。",
+        dialogueSpeakerPinyin = "Qǐng gěi wǒ liúyán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电话:Diànhuà", "占线。:zhànxiàn.", "一直:yìzhí"),
+        correctAnswer = "电话,一直,占线。",
+        audioToSpeak = "电话一直占线。"
+    ),
+    Exercise(
+        id = "u172_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请给我留言。",
+        targetPinyin = "Qǐng gěi wǒ liúyán.",
+        targetTranslation = "Silakan tinggalkan pesan untuk saya.",
+        dialogueSpeakerText = "电话一直占线。",
+        dialogueSpeakerPinyin = "Diànhuà yìzhí zhànxiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "我:wǒ", "给:gěi", "留言。:liúyán."),
+        correctAnswer = "请,给,我,留言。",
+        audioToSpeak = "请给我留言。"
+    ),
+    Exercise(
+        id = "u172_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "电话一直占线。",
+        targetPinyin = "Diànhuà yìzhí zhànxiàn.",
+        targetTranslation = "Teleponnya terus-menerus sibuk.",
+        sentenceWithBlank = "____ 一直 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("电话:Diànhuà", "占线。:zhànxiàn.", "一直:yìzhí", "请:Qǐng"),
+        correctAnswer = "电话,占线。",
+        audioToSpeak = "电话一直占线。"
+    ),
+    Exercise(
+        id = "u172_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请给我留言。",
+        targetPinyin = "Qǐng gěi wǒ liúyán.",
+        targetTranslation = "Silakan tinggalkan pesan untuk saya.",
+        sentenceWithBlank = "____ 给 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "留言。:liúyán.", "我:wǒ", "给:gěi"),
+        correctAnswer = "请,留言。",
+        audioToSpeak = "请给我留言。"
+    ),
+    Exercise(
         id = "u172_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u86_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的皮肤很好。",
+        targetPinyin = "Tā de pífū hěn hǎo.",
+        targetTranslation = "Kulitnya sangat bagus.",
+        dialogueSpeakerText = "我全身都很累。",
+        dialogueSpeakerPinyin = "Wǒ quánshēn dōu hěn lèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "很:hěn", "她:Tā", "的:de", "皮肤:pífū"),
+        correctAnswer = "她,的,皮肤,很,好。",
+        audioToSpeak = "她的皮肤很好。"
+    ),
+    Exercise(
+        id = "u86_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我全身都很累。",
+        targetPinyin = "Wǒ quánshēn dōu hěn lèi.",
+        targetTranslation = "Seluruh tubuh saya sangat lelah.",
+        dialogueSpeakerText = "她的皮肤很好。",
+        dialogueSpeakerPinyin = "Tā de pífū hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "都:dōu", "很:hěn", "全身:quánshēn", "累。:lèi."),
+        correctAnswer = "我,全身,都,很,累。",
+        audioToSpeak = "我全身都很累。"
+    ),
+    Exercise(
+        id = "u86_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的皮肤很好。",
+        targetPinyin = "Tā de pífū hěn hǎo.",
+        targetTranslation = "Kulitnya sangat bagus.",
+        sentenceWithBlank = "____ 的 皮肤 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好。:hǎo.", "很:hěn", "的:de"),
+        correctAnswer = "她,好。",
+        audioToSpeak = "她的皮肤很好。"
+    ),
+    Exercise(
+        id = "u86_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我全身都很累。",
+        targetPinyin = "Wǒ quánshēn dōu hěn lèi.",
+        targetTranslation = "Seluruh tubuh saya sangat lelah.",
+        sentenceWithBlank = "____ 全身 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "累。:lèi.", "都:dōu", "很:hěn"),
+        correctAnswer = "我,累。",
+        audioToSpeak = "我全身都很累。"
+    ),
+    Exercise(
         id = "u86_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

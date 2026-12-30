@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u142_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你别再犹豫了。",
+        targetPinyin = "Nǐ bié zài yóuyù le.",
+        targetTranslation = "Kamu jangan ragu-ragu lagi.",
+        dialogueSpeakerText = "小心别撞到桌子。",
+        dialogueSpeakerPinyin = "Xiǎoxīn bié zhuàng dào zhuōzi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:bié", "再:zài", "犹豫:yóuyù", "了。:le.", "你:Nǐ"),
+        correctAnswer = "你,别,再,犹豫,了。",
+        audioToSpeak = "你别再犹豫了。"
+    ),
+    Exercise(
+        id = "u142_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小心别撞到桌子。",
+        targetPinyin = "Xiǎoxīn bié zhuàng dào zhuōzi.",
+        targetTranslation = "Hati-hati jangan terbentur meja.",
+        dialogueSpeakerText = "你别再犹豫了。",
+        dialogueSpeakerPinyin = "Nǐ bié zài yóuyù le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("撞:zhuàng", "小心:Xiǎoxīn", "别:bié", "到:dào", "桌子。:zhuōzi."),
+        correctAnswer = "小心,别,撞,到,桌子。",
+        audioToSpeak = "小心别撞到桌子。"
+    ),
+    Exercise(
+        id = "u142_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你别再犹豫了。",
+        targetPinyin = "Nǐ bié zài yóuyù le.",
+        targetTranslation = "Kamu jangan ragu-ragu lagi.",
+        sentenceWithBlank = "____ 别 再 犹豫 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了。:le.", "别:bié", "再:zài"),
+        correctAnswer = "你,了。",
+        audioToSpeak = "你别再犹豫了。"
+    ),
+    Exercise(
+        id = "u142_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小心别撞到桌子。",
+        targetPinyin = "Xiǎoxīn bié zhuàng dào zhuōzi.",
+        targetTranslation = "Hati-hati jangan terbentur meja.",
+        sentenceWithBlank = "____ 别 撞 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小心:Xiǎoxīn", "桌子。:zhuōzi.", "撞:zhuàng", "别:bié"),
+        correctAnswer = "小心,桌子。",
+        audioToSpeak = "小心别撞到桌子。"
+    ),
+    Exercise(
         id = "u142_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

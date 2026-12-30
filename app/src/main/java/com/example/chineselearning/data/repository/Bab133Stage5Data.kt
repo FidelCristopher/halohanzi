@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab133Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u133_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吸烟对身体有害。",
+        targetPinyin = "Xīyān duì shēntǐ yǒuhài.",
+        targetTranslation = "Merokok berbahaya bagi tubuh.",
+        dialogueSpeakerText = "出门要防晒。",
+        dialogueSpeakerPinyin = "Chūmén yào fáng shài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吸烟:Xīyān", "对:duì", "有害。:yǒuhài.", "身体:shēntǐ"),
+        correctAnswer = "吸烟,对,身体,有害。",
+        audioToSpeak = "吸烟对身体有害。"
+    ),
+    Exercise(
+        id = "u133_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门要防晒。",
+        targetPinyin = "Chūmén yào fáng shài.",
+        targetTranslation = "Keluar rumah harus melindungi diri dari matahari.",
+        dialogueSpeakerText = "吸烟对身体有害。",
+        dialogueSpeakerPinyin = "Xīyān duì shēntǐ yǒuhài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "晒。:shài.", "防:fáng", "出门:Chūmén"),
+        correctAnswer = "出门,要,防,晒。",
+        audioToSpeak = "出门要防晒。"
+    ),
+    Exercise(
+        id = "u133_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吸烟对身体有害。",
+        targetPinyin = "Xīyān duì shēntǐ yǒuhài.",
+        targetTranslation = "Merokok berbahaya bagi tubuh.",
+        sentenceWithBlank = "____ 对 身体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吸烟:Xīyān", "有害。:yǒuhài.", "对:duì", "身体:shēntǐ"),
+        correctAnswer = "吸烟,有害。",
+        audioToSpeak = "吸烟对身体有害。"
+    ),
+    Exercise(
+        id = "u133_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门要防晒。",
+        targetPinyin = "Chūmén yào fáng shài.",
+        targetTranslation = "Keluar rumah harus melindungi diri dari matahari.",
+        sentenceWithBlank = "____ 要 防 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "晒。:shài.", "要:yào", "防:fáng"),
+        correctAnswer = "出门,晒。",
+        audioToSpeak = "出门要防晒。"
+    ),
+    Exercise(
         id = "u133_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

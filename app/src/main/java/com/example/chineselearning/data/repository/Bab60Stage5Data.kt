@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u60_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我接受你的建议。",
+        targetPinyin = "Wǒ jiēshòu nǐ de jiànyì.",
+        targetTranslation = "Saya menerima saranmu.",
+        dialogueSpeakerText = "他拒绝了我。",
+        dialogueSpeakerPinyin = "Tā jùjué le wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "的:de", "接受:jiēshòu", "建议。:jiànyì.", "我:Wǒ"),
+        correctAnswer = "我,接受,你,的,建议。",
+        audioToSpeak = "我接受你的建议。"
+    ),
+    Exercise(
+        id = "u60_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他拒绝了我。",
+        targetPinyin = "Tā jùjué le wǒ.",
+        targetTranslation = "Dia menolak saya.",
+        dialogueSpeakerText = "我接受你的建议。",
+        dialogueSpeakerPinyin = "Wǒ jiēshòu nǐ de jiànyì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我。:wǒ.", "他:Tā", "了:le", "拒绝:jùjué"),
+        correctAnswer = "他,拒绝,了,我。",
+        audioToSpeak = "他拒绝了我。"
+    ),
+    Exercise(
+        id = "u60_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我接受你的建议。",
+        targetPinyin = "Wǒ jiēshòu nǐ de jiànyì.",
+        targetTranslation = "Saya menerima saranmu.",
+        sentenceWithBlank = "____ 接受 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "建议。:jiànyì.", "你:nǐ", "的:de"),
+        correctAnswer = "我,建议。",
+        audioToSpeak = "我接受你的建议。"
+    ),
+    Exercise(
+        id = "u60_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他拒绝了我。",
+        targetPinyin = "Tā jùjué le wǒ.",
+        targetTranslation = "Dia menolak saya.",
+        sentenceWithBlank = "____ 拒绝 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "我。:wǒ.", "了:le", "拒绝:jùjué"),
+        correctAnswer = "他,我。",
+        audioToSpeak = "他拒绝了我。"
+    ),
+    Exercise(
         id = "u60_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

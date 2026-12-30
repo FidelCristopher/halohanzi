@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u177_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里交通很发达。",
+        targetPinyin = "Zhè lǐ jiāotōng hěn fādá.",
+        targetTranslation = "Transportasi di sini sangat maju.",
+        dialogueSpeakerText = "明天我去看展览。",
+        dialogueSpeakerPinyin = "Míngtiān wǒ qù kàn zhǎnlǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("交通:jiāotōng", "很:hěn", "这:Zhè", "发达。:fādá.", "里:lǐ"),
+        correctAnswer = "这,里,交通,很,发达。",
+        audioToSpeak = "这里交通很发达。"
+    ),
+    Exercise(
+        id = "u177_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我去看展览。",
+        targetPinyin = "Míngtiān wǒ qù kàn zhǎnlǎn.",
+        targetTranslation = "Besok saya pergi melihat pameran.",
+        dialogueSpeakerText = "这里交通很发达。",
+        dialogueSpeakerPinyin = "Zhè lǐ jiāotōng hěn fādá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看:kàn", "去:qù", "明天:Míngtiān", "我:wǒ", "展览。:zhǎnlǎn."),
+        correctAnswer = "明天,我,去,看,展览。",
+        audioToSpeak = "明天我去看展览。"
+    ),
+    Exercise(
+        id = "u177_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里交通很发达。",
+        targetPinyin = "Zhè lǐ jiāotōng hěn fādá.",
+        targetTranslation = "Transportasi di sini sangat maju.",
+        sentenceWithBlank = "____ 里 交通 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "发达。:fādá.", "交通:jiāotōng", "很:hěn"),
+        correctAnswer = "这,发达。",
+        audioToSpeak = "这里交通很发达。"
+    ),
+    Exercise(
+        id = "u177_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我去看展览。",
+        targetPinyin = "Míngtiān wǒ qù kàn zhǎnlǎn.",
+        targetTranslation = "Besok saya pergi melihat pameran.",
+        sentenceWithBlank = "____ 我 去 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "展览。:zhǎnlǎn.", "看:kàn", "去:qù"),
+        correctAnswer = "明天,展览。",
+        audioToSpeak = "明天我去看展览。"
+    ),
+    Exercise(
         id = "u177_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

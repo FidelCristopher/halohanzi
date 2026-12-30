@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab12Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u12_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我九点上班",
+        targetPinyin = "Wǒ jiǔ diǎn shàngbān",
+        targetTranslation = "Saya masuk kerja pukul sembilan.",
+        dialogueSpeakerText = "下班后一起吃饭",
+        dialogueSpeakerPinyin = "Xiàbān hòu yìqǐ chīfàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("点:diǎn", "上班:shàngbān", "我:Wǒ", "九:jiǔ"),
+        correctAnswer = "我,九,点,上班",
+        audioToSpeak = "我九点上班。"
+    ),
+    Exercise(
+        id = "u12_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下班后一起吃饭",
+        targetPinyin = "Xiàbān hòu yìqǐ chīfàn",
+        targetTranslation = "Sepulang kerja makan bersama yuk.",
+        dialogueSpeakerText = "我九点上班",
+        dialogueSpeakerPinyin = "Wǒ jiǔ diǎn shàngbān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下班:Xiàbān", "吃饭:chīfàn", "一起:yìqǐ", "后:hòu"),
+        correctAnswer = "下班,后,一起,吃饭",
+        audioToSpeak = "下班后一起吃饭。"
+    ),
+    Exercise(
+        id = "u12_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我九点上班",
+        targetPinyin = "Wǒ jiǔ diǎn shàngbān",
+        targetTranslation = "Saya masuk kerja pukul sembilan.",
+        sentenceWithBlank = "____ 九 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "上班:shàngbān", "点:diǎn", "九:jiǔ"),
+        correctAnswer = "我,上班",
+        audioToSpeak = "我九点上班。"
+    ),
+    Exercise(
+        id = "u12_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下班后一起吃饭",
+        targetPinyin = "Xiàbān hòu yìqǐ chīfàn",
+        targetTranslation = "Sepulang kerja makan bersama yuk.",
+        sentenceWithBlank = "____ 后 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下班:Xiàbān", "吃饭:chīfàn", "一起:yìqǐ", "后:hòu"),
+        correctAnswer = "下班,吃饭",
+        audioToSpeak = "下班后一起吃饭。"
+    ),
+    Exercise(
         id = "u12_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

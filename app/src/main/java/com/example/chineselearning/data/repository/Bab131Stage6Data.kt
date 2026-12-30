@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u131_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛非常激烈。",
+        targetPinyin = "Bǐsài fēicháng jīliè.",
+        targetTranslation = "Pertandingannya sangat sengit.",
+        dialogueSpeakerText = "请抓紧时间出发。",
+        dialogueSpeakerPinyin = "Qǐng zhuājǐn shíjiān chūfā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("激烈。:jīliè.", "非常:fēicháng", "比赛:Bǐsài"),
+        correctAnswer = "比赛,非常,激烈。",
+        audioToSpeak = "比赛非常激烈。"
+    ),
+    Exercise(
+        id = "u131_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请抓紧时间出发。",
+        targetPinyin = "Qǐng zhuājǐn shíjiān chūfā.",
+        targetTranslation = "Ayo cepat manfaatkan waktu untuk berangkat.",
+        dialogueSpeakerText = "比赛非常激烈。",
+        dialogueSpeakerPinyin = "Bǐsài fēicháng jīliè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "抓紧:zhuājǐn", "出发。:chūfā.", "时间:shíjiān"),
+        correctAnswer = "请,抓紧,时间,出发。",
+        audioToSpeak = "请抓紧时间出发。"
+    ),
+    Exercise(
+        id = "u131_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛非常激烈。",
+        targetPinyin = "Bǐsài fēicháng jīliè.",
+        targetTranslation = "Pertandingannya sangat sengit.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "激烈。:jīliè.", "非常:fēicháng", "请:Qǐng"),
+        correctAnswer = "比赛,激烈。",
+        audioToSpeak = "比赛非常激烈。"
+    ),
+    Exercise(
+        id = "u131_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请抓紧时间出发。",
+        targetPinyin = "Qǐng zhuājǐn shíjiān chūfā.",
+        targetTranslation = "Ayo cepat manfaatkan waktu untuk berangkat.",
+        sentenceWithBlank = "____ 抓紧 时间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "出发。:chūfā.", "抓紧:zhuājǐn", "时间:shíjiān"),
+        correctAnswer = "请,出发。",
+        audioToSpeak = "请抓紧时间出发。"
+    ),
+    Exercise(
         id = "u131_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

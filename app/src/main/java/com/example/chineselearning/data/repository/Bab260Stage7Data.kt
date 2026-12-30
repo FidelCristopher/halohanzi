@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u260_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爬了半天山大家又累又感到饥饿",
+        targetPinyin = "Pále bàntiān shān dàjiā yòulèi yòu gǎndào jī'è",
+        targetTranslation = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar.",
+        dialogueSpeakerText = "走了这么远我们找把长椅歇一会儿吧",
+        dialogueSpeakerPinyin = "Zǒule zhèmeyuǎn wǒmen zhǎobǎ chángyǐ xiē yíhuìr ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("半天:bàntiān", "爬了:Pále", "山:shān", "又:yòu", "饥饿:jī'è", "又累:yòulèi", "大家:dàjiā", "感到:gǎndào"),
+        correctAnswer = "爬了,半天,山,大家,又累,又,感到,饥饿",
+        audioToSpeak = "爬了半天山大家又累又感到饥饿。"
+    ),
+    Exercise(
+        id = "u260_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "走了这么远我们找把长椅歇一会儿吧",
+        targetPinyin = "Zǒule zhèmeyuǎn wǒmen zhǎobǎ chángyǐ xiē yíhuìr ba",
+        targetTranslation = "Sudah jalan sejauh ini, ayo cari bangku panjang istirahat sebentar.",
+        dialogueSpeakerText = "爬了半天山大家又累又感到饥饿",
+        dialogueSpeakerPinyin = "Pále bàntiān shān dàjiā yòulèi yòu gǎndào jī'è",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("长椅:chángyǐ", "我们:wǒmen", "吧:ba", "一会儿:yíhuìr", "找把:zhǎobǎ", "走了:Zǒule", "歇:xiē", "这么远:zhèmeyuǎn"),
+        correctAnswer = "走了,这么远,我们,找把,长椅,歇,一会儿,吧",
+        audioToSpeak = "走了这么远我们找把长椅歇一会儿吧。"
+    ),
+    Exercise(
+        id = "u260_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爬了半天山大家又累又感到饥饿",
+        targetPinyin = "Pále bàntiān shān dàjiā yòulèi yòu gǎndào jī'è",
+        targetTranslation = "Mendaki gunung setengah hari, semua orang lelah dan merasa lapar.",
+        sentenceWithBlank = "____ 半天 山 大家 又累 又 感到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爬了:Pále", "饥饿:jī'è", "半天:bàntiān", "山:shān"),
+        correctAnswer = "爬了,饥饿",
+        audioToSpeak = "爬了半天山大家又累又感到饥饿。"
+    ),
+    Exercise(
+        id = "u260_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "走了这么远我们找把长椅歇一会儿吧",
+        targetPinyin = "Zǒule zhèmeyuǎn wǒmen zhǎobǎ chángyǐ xiē yíhuìr ba",
+        targetTranslation = "Sudah jalan sejauh ini, ayo cari bangku panjang istirahat sebentar.",
+        sentenceWithBlank = "____ 这么远 我们 找把 长椅 歇 一会儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("走了:Zǒule", "吧:ba", "长椅:chángyǐ", "我们:wǒmen"),
+        correctAnswer = "走了,吧",
+        audioToSpeak = "走了这么远我们找把长椅歇一会儿吧。"
+    ),
+    Exercise(
         id = "u260_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

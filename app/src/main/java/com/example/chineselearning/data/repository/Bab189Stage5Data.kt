@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u189_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别把自己逼得太紧了",
+        targetPinyin = "Bié bǎ zìjǐ bī de tài jǐn le",
+        targetTranslation = "Jangan menekan dirimu sendiri terlalu keras.",
+        dialogueSpeakerText = "今天的任务千万别拖到明天",
+        dialogueSpeakerPinyin = "Jīntiān de rènwu qiānwàn bié tuō dào míngtiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("自己:zìjǐ", "别:Bié", "太:tài", "逼:bī", "得:de", "紧:jǐn", "把:bǎ", "了:le"),
+        correctAnswer = "别,把,自己,逼,得,太,紧,了",
+        audioToSpeak = "别把自己逼得太紧了"
+    ),
+    Exercise(
+        id = "u189_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的任务千万别拖到明天",
+        targetPinyin = "Jīntiān de rènwu qiānwàn bié tuō dào míngtiān",
+        targetTranslation = "Tugas hari ini jangan sampai ditunda ke besok.",
+        dialogueSpeakerText = "别把自己逼得太紧了",
+        dialogueSpeakerPinyin = "Bié bǎ zìjǐ bī de tài jǐn le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("到:dào", "今天:Jīntiān", "千万:qiānwàn", "拖:tuō", "别:bié", "明天:míngtiān", "的:de", "任务:rènwu"),
+        correctAnswer = "今天,的,任务,千万,别,拖,到,明天",
+        audioToSpeak = "今天的任务千万别拖到明天"
+    ),
+    Exercise(
+        id = "u189_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别把自己逼得太紧了",
+        targetPinyin = "Bié bǎ zìjǐ bī de tài jǐn le",
+        targetTranslation = "Jangan menekan dirimu sendiri terlalu keras.",
+        sentenceWithBlank = "____ 把 自己 逼 得 太 紧 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "了:le", "自己:zìjǐ", "太:tài"),
+        correctAnswer = "别,了",
+        audioToSpeak = "别把自己逼得太紧了"
+    ),
+    Exercise(
+        id = "u189_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的任务千万别拖到明天",
+        targetPinyin = "Jīntiān de rènwu qiānwàn bié tuō dào míngtiān",
+        targetTranslation = "Tugas hari ini jangan sampai ditunda ke besok.",
+        sentenceWithBlank = "____ 的 任务 千万 别 拖 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "明天:míngtiān", "到:dào", "千万:qiānwàn"),
+        correctAnswer = "今天,明天",
+        audioToSpeak = "今天的任务千万别拖到明天"
+    ),
+    Exercise(
         id = "u189_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

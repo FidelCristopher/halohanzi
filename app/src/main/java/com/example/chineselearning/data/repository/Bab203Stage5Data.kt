@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u203_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他做事一向认真负责从不拖延",
+        targetPinyin = "Tā zuòshì yíxiàng rènzhēn fùzé cóng bù tuōyán",
+        targetTranslation = "Dia selalu serius dan bertanggung jawab, tidak pernah menunda.",
+        dialogueSpeakerText = "请提前到达以便做好准备",
+        dialogueSpeakerPinyin = "Qǐng tíqián dàodá yǐbiàn zuòhǎo zhǔnbèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一向:yíxiàng", "做事:zuòshì", "负责:fùzé", "不:bù", "从:cóng", "他:Tā", "拖延:tuōyán", "认真:rènzhēn"),
+        correctAnswer = "他,做事,一向,认真,负责,从,不,拖延",
+        audioToSpeak = "他做事一向认真负责从不拖延"
+    ),
+    Exercise(
+        id = "u203_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请提前到达以便做好准备",
+        targetPinyin = "Qǐng tíqián dàodá yǐbiàn zuòhǎo zhǔnbèi",
+        targetTranslation = "Silakan tiba lebih awal agar bisa bersiap dengan baik.",
+        dialogueSpeakerText = "他做事一向认真负责从不拖延",
+        dialogueSpeakerPinyin = "Tā zuòshì yíxiàng rènzhēn fùzé cóng bù tuōyán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("以便:yǐbiàn", "请:Qǐng", "提前:tíqián", "到达:dàodá", "做好:zuòhǎo", "准备:zhǔnbèi"),
+        correctAnswer = "请,提前,到达,以便,做好,准备",
+        audioToSpeak = "请提前到达以便做好准备"
+    ),
+    Exercise(
+        id = "u203_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他做事一向认真负责从不拖延",
+        targetPinyin = "Tā zuòshì yíxiàng rènzhēn fùzé cóng bù tuōyán",
+        targetTranslation = "Dia selalu serius dan bertanggung jawab, tidak pernah menunda.",
+        sentenceWithBlank = "____ 做事 一向 认真 负责 从 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "拖延:tuōyán", "一向:yíxiàng", "做事:zuòshì"),
+        correctAnswer = "他,拖延",
+        audioToSpeak = "他做事一向认真负责从不拖延"
+    ),
+    Exercise(
+        id = "u203_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请提前到达以便做好准备",
+        targetPinyin = "Qǐng tíqián dàodá yǐbiàn zuòhǎo zhǔnbèi",
+        targetTranslation = "Silakan tiba lebih awal agar bisa bersiap dengan baik.",
+        sentenceWithBlank = "____ 提前 到达 以便 做好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "准备:zhǔnbèi", "以便:yǐbiàn", "提前:tíqián"),
+        correctAnswer = "请,准备",
+        audioToSpeak = "请提前到达以便做好准备"
+    ),
+    Exercise(
         id = "u203_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

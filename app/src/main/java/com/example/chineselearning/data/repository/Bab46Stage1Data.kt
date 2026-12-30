@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u46_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天学校举办秋季运动会",
+        targetPinyin = "Míngtiān xuéxiào jǔbàn qiūjì yùndònghuì",
+        targetTranslation = "Besok sekolah mengadakan pekan olahraga musim gugur.",
+        dialogueSpeakerText = "运动员们在赛场上奋力拼搏",
+        dialogueSpeakerPinyin = "Yùndòngyuán menzài sàichǎngshàng fènlì pīnbó",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("运动会:yùndònghuì", "明天:Míngtiān", "举办:jǔbàn", "秋季:qiūjì", "学校:xuéxiào"),
+        correctAnswer = "明天,学校,举办,秋季,运动会",
+        audioToSpeak = "明天学校举办秋季运动会。"
+    ),
+    Exercise(
+        id = "u46_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "运动员们在赛场上奋力拼搏",
+        targetPinyin = "Yùndòngyuán menzài sàichǎngshàng fènlì pīnbó",
+        targetTranslation = "Para atlet berjuang sekuat tenaga di arena.",
+        dialogueSpeakerText = "明天学校举办秋季运动会",
+        dialogueSpeakerPinyin = "Míngtiān xuéxiào jǔbàn qiūjì yùndònghuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("赛场上:sàichǎngshàng", "拼搏:pīnbó", "奋力:fènlì", "们在:menzài", "运动员:Yùndòngyuán"),
+        correctAnswer = "运动员,们在,赛场上,奋力,拼搏",
+        audioToSpeak = "运动员们在赛场上奋力拼搏。"
+    ),
+    Exercise(
+        id = "u46_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天学校举办秋季运动会",
+        targetPinyin = "Míngtiān xuéxiào jǔbàn qiūjì yùndònghuì",
+        targetTranslation = "Besok sekolah mengadakan pekan olahraga musim gugur.",
+        sentenceWithBlank = "____ 学校 举办 秋季 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "运动会:yùndònghuì", "举办:jǔbàn", "秋季:qiūjì"),
+        correctAnswer = "明天,运动会",
+        audioToSpeak = "明天学校举办秋季运动会。"
+    ),
+    Exercise(
+        id = "u46_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "运动员们在赛场上奋力拼搏",
+        targetPinyin = "Yùndòngyuán menzài sàichǎngshàng fènlì pīnbó",
+        targetTranslation = "Para atlet berjuang sekuat tenaga di arena.",
+        sentenceWithBlank = "____ 们在 赛场上 奋力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("运动员:Yùndòngyuán", "拼搏:pīnbó", "赛场上:sàichǎngshàng", "奋力:fènlì"),
+        correctAnswer = "运动员,拼搏",
+        audioToSpeak = "运动员们在赛场上奋力拼搏。"
+    ),
+    Exercise(
         id = "u46_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

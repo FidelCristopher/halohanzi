@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u127_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请移一下椅子。",
+        targetPinyin = "Qǐng yí yíxià yǐzi.",
+        targetTranslation = "Tolong geser kursinya sebentar.",
+        dialogueSpeakerText = "他们正在拍摄电影。",
+        dialogueSpeakerPinyin = "Tāmen zhèngzài pāishè diànyǐng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下:yíxià", "椅子。:yǐzi.", "请:Qǐng", "移:yí"),
+        correctAnswer = "请,移,一下,椅子。",
+        audioToSpeak = "请移一下椅子。"
+    ),
+    Exercise(
+        id = "u127_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们正在拍摄电影。",
+        targetPinyin = "Tāmen zhèngzài pāishè diànyǐng.",
+        targetTranslation = "Mereka sedang syuting film.",
+        dialogueSpeakerText = "请移一下椅子。",
+        dialogueSpeakerPinyin = "Qǐng yí yíxià yǐzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("拍摄:pāishè", "电影。:diànyǐng.", "他们:Tāmen", "正在:zhèngzài"),
+        correctAnswer = "他们,正在,拍摄,电影。",
+        audioToSpeak = "他们正在拍摄电影。"
+    ),
+    Exercise(
+        id = "u127_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请移一下椅子。",
+        targetPinyin = "Qǐng yí yíxià yǐzi.",
+        targetTranslation = "Tolong geser kursinya sebentar.",
+        sentenceWithBlank = "____ 移 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "椅子。:yǐzi.", "一下:yíxià", "移:yí"),
+        correctAnswer = "请,椅子。",
+        audioToSpeak = "请移一下椅子。"
+    ),
+    Exercise(
+        id = "u127_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们正在拍摄电影。",
+        targetPinyin = "Tāmen zhèngzài pāishè diànyǐng.",
+        targetTranslation = "Mereka sedang syuting film.",
+        sentenceWithBlank = "____ 正在 拍摄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "电影。:diànyǐng.", "拍摄:pāishè", "正在:zhèngzài"),
+        correctAnswer = "他们,电影。",
+        audioToSpeak = "他们正在拍摄电影。"
+    ),
+    Exercise(
         id = "u127_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

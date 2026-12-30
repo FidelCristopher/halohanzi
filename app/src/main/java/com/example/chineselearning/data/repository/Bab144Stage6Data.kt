@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u144_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地面非常干净。",
+        targetPinyin = "Dìmiàn fēicháng gānjìng.",
+        targetTranslation = "Lantai sangat bersih.",
+        dialogueSpeakerText = "地铁在地下运行。",
+        dialogueSpeakerPinyin = "Dìtiě zài dìxià yùnxíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("干净。:gānjìng.", "地面:Dìmiàn", "非常:fēicháng"),
+        correctAnswer = "地面,非常,干净。",
+        audioToSpeak = "地面非常干净。"
+    ),
+    Exercise(
+        id = "u144_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地铁在地下运行。",
+        targetPinyin = "Dìtiě zài dìxià yùnxíng.",
+        targetTranslation = "Kereta bawah tanah berjalan di bawah tanah.",
+        dialogueSpeakerText = "地面非常干净。",
+        dialogueSpeakerPinyin = "Dìmiàn fēicháng gānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("运行。:yùnxíng.", "地下:dìxià", "在:zài", "地铁:Dìtiě"),
+        correctAnswer = "地铁,在,地下,运行。",
+        audioToSpeak = "地铁在地下运行。"
+    ),
+    Exercise(
+        id = "u144_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地面非常干净。",
+        targetPinyin = "Dìmiàn fēicháng gānjìng.",
+        targetTranslation = "Lantai sangat bersih.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地面:Dìmiàn", "干净。:gānjìng.", "非常:fēicháng", "运行。:yùnxíng."),
+        correctAnswer = "地面,干净。",
+        audioToSpeak = "地面非常干净。"
+    ),
+    Exercise(
+        id = "u144_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地铁在地下运行。",
+        targetPinyin = "Dìtiě zài dìxià yùnxíng.",
+        targetTranslation = "Kereta bawah tanah berjalan di bawah tanah.",
+        sentenceWithBlank = "____ 在 地下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地铁:Dìtiě", "运行。:yùnxíng.", "地下:dìxià", "在:zài"),
+        correctAnswer = "地铁,运行。",
+        audioToSpeak = "地铁在地下运行。"
+    ),
+    Exercise(
         id = "u144_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

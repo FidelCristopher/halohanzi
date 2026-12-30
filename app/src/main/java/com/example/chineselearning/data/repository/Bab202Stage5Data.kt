@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u202_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请到三号窗口办理退票手续",
+        targetPinyin = "Qǐng dào sān hào chuāngkǒu bànlǐ tuìpiào shǒuxù",
+        targetTranslation = "Silakan ke loket nomor tiga untuk mengurus pengembalian tiket.",
+        dialogueSpeakerText = "买这台电脑可以选择分期付款",
+        dialogueSpeakerPinyin = "Mǎi zhè tái diànnǎo kěyǐ xuǎnzé fēnqī fùkuǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("窗口:chuāngkǒu", "请:Qǐng", "三:sān", "号:hào", "办理:bànlǐ", "退票:tuìpiào", "到:dào", "手续:shǒuxù"),
+        correctAnswer = "请,到,三,号,窗口,办理,退票,手续",
+        audioToSpeak = "请到三号窗口办理退票手续"
+    ),
+    Exercise(
+        id = "u202_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "买这台电脑可以选择分期付款",
+        targetPinyin = "Mǎi zhè tái diànnǎo kěyǐ xuǎnzé fēnqī fùkuǎn",
+        targetTranslation = "Membeli komputer ini bisa memilih pembayaran cicilan.",
+        dialogueSpeakerText = "请到三号窗口办理退票手续",
+        dialogueSpeakerPinyin = "Qǐng dào sān hào chuāngkǒu bànlǐ tuìpiào shǒuxù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("台:tái", "这:zhè", "分期:fēnqī", "电脑:diànnǎo", "选择:xuǎnzé", "买:Mǎi", "付款:fùkuǎn", "可以:kěyǐ"),
+        correctAnswer = "买,这,台,电脑,可以,选择,分期,付款",
+        audioToSpeak = "买这台电脑可以选择分期付款"
+    ),
+    Exercise(
+        id = "u202_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请到三号窗口办理退票手续",
+        targetPinyin = "Qǐng dào sān hào chuāngkǒu bànlǐ tuìpiào shǒuxù",
+        targetTranslation = "Silakan ke loket nomor tiga untuk mengurus pengembalian tiket.",
+        sentenceWithBlank = "____ 到 三 号 窗口 办理 退票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "手续:shǒuxù", "窗口:chuāngkǒu", "三:sān"),
+        correctAnswer = "请,手续",
+        audioToSpeak = "请到三号窗口办理退票手续"
+    ),
+    Exercise(
+        id = "u202_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "买这台电脑可以选择分期付款",
+        targetPinyin = "Mǎi zhè tái diànnǎo kěyǐ xuǎnzé fēnqī fùkuǎn",
+        targetTranslation = "Membeli komputer ini bisa memilih pembayaran cicilan.",
+        sentenceWithBlank = "____ 这 台 电脑 可以 选择 分期 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("买:Mǎi", "付款:fùkuǎn", "台:tái", "这:zhè"),
+        correctAnswer = "买,付款",
+        audioToSpeak = "买这台电脑可以选择分期付款"
+    ),
+    Exercise(
         id = "u202_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

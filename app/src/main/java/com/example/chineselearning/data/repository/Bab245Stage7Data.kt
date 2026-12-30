@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u245_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "鸡蛋和牛奶含有丰富的蛋白质",
+        targetPinyin = "Jīdàn hé niúnǎi hányǒu fēngfùde dànbáizhì",
+        targetTranslation = "Telur dan susu mengandung banyak protein.",
+        dialogueSpeakerText = "夏天被蚊子咬了一口皮肤很痒",
+        dialogueSpeakerPinyin = "Xiàtiān bèi wénzi yǎole yìkǒu pífū hěn yǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("含有:hányǒu", "和:hé", "丰富的:fēngfùde", "蛋白质:dànbáizhì", "鸡蛋:Jīdàn", "牛奶:niúnǎi"),
+        correctAnswer = "鸡蛋,和,牛奶,含有,丰富的,蛋白质",
+        audioToSpeak = "鸡蛋和牛奶含有丰富的蛋白质。"
+    ),
+    Exercise(
+        id = "u245_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天被蚊子咬了一口皮肤很痒",
+        targetPinyin = "Xiàtiān bèi wénzi yǎole yìkǒu pífū hěn yǎng",
+        targetTranslation = "Di musim panas digigit nyamuk membuat kulit sangat gatal.",
+        dialogueSpeakerText = "鸡蛋和牛奶含有丰富的蛋白质",
+        dialogueSpeakerPinyin = "Jīdàn hé niúnǎi hányǒu fēngfùde dànbáizhì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("痒:yǎng", "很:hěn", "被:bèi", "一口:yìkǒu", "咬了:yǎole", "夏天:Xiàtiān", "蚊子:wénzi", "皮肤:pífū"),
+        correctAnswer = "夏天,被,蚊子,咬了,一口,皮肤,很,痒",
+        audioToSpeak = "夏天被蚊子咬了一口皮肤很痒。"
+    ),
+    Exercise(
+        id = "u245_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "鸡蛋和牛奶含有丰富的蛋白质",
+        targetPinyin = "Jīdàn hé niúnǎi hányǒu fēngfùde dànbáizhì",
+        targetTranslation = "Telur dan susu mengandung banyak protein.",
+        sentenceWithBlank = "____ 和 牛奶 含有 丰富的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("鸡蛋:Jīdàn", "蛋白质:dànbáizhì", "含有:hányǒu", "和:hé"),
+        correctAnswer = "鸡蛋,蛋白质",
+        audioToSpeak = "鸡蛋和牛奶含有丰富的蛋白质。"
+    ),
+    Exercise(
+        id = "u245_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天被蚊子咬了一口皮肤很痒",
+        targetPinyin = "Xiàtiān bèi wénzi yǎole yìkǒu pífū hěn yǎng",
+        targetTranslation = "Di musim panas digigit nyamuk membuat kulit sangat gatal.",
+        sentenceWithBlank = "____ 被 蚊子 咬了 一口 皮肤 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "痒:yǎng", "很:hěn", "被:bèi"),
+        correctAnswer = "夏天,痒",
+        audioToSpeak = "夏天被蚊子咬了一口皮肤很痒。"
+    ),
+    Exercise(
         id = "u245_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

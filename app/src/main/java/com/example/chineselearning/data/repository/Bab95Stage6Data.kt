@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u95_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们两个年龄一样。",
+        targetPinyin = "Tāmen liǎngge niánlíng yíyàng.",
+        targetTranslation = "Usia mereka berdua sama.",
+        dialogueSpeakerText = "小猫生宝宝了。",
+        dialogueSpeakerPinyin = "Xiǎo māo shēng bǎobao le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("年龄:niánlíng", "两个:liǎngge", "他们:Tāmen", "一样。:yíyàng."),
+        correctAnswer = "他们,两个,年龄,一样。",
+        audioToSpeak = "他们两个年龄一样。"
+    ),
+    Exercise(
+        id = "u95_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小猫生宝宝了。",
+        targetPinyin = "Xiǎo māo shēng bǎobao le.",
+        targetTranslation = "Kucing kecil itu sudah melahirkan anak.",
+        dialogueSpeakerText = "他们两个年龄一样。",
+        dialogueSpeakerPinyin = "Tāmen liǎngge niánlíng yíyàng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("宝宝:bǎobao", "小:Xiǎo", "生:shēng", "猫:māo", "了。:le."),
+        correctAnswer = "小,猫,生,宝宝,了。",
+        audioToSpeak = "小猫生宝宝了。"
+    ),
+    Exercise(
+        id = "u95_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们两个年龄一样。",
+        targetPinyin = "Tāmen liǎngge niánlíng yíyàng.",
+        targetTranslation = "Usia mereka berdua sama.",
+        sentenceWithBlank = "____ 两个 年龄 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "一样。:yíyàng.", "年龄:niánlíng", "两个:liǎngge"),
+        correctAnswer = "他们,一样。",
+        audioToSpeak = "他们两个年龄一样。"
+    ),
+    Exercise(
+        id = "u95_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小猫生宝宝了。",
+        targetPinyin = "Xiǎo māo shēng bǎobao le.",
+        targetTranslation = "Kucing kecil itu sudah melahirkan anak.",
+        sentenceWithBlank = "____ 猫 生 宝宝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小:Xiǎo", "了。:le.", "宝宝:bǎobao", "生:shēng"),
+        correctAnswer = "小,了。",
+        audioToSpeak = "小猫生宝宝了。"
+    ),
+    Exercise(
         id = "u95_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

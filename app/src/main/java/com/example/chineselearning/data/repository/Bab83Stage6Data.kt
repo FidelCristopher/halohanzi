@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u83_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家旅馆很干净。",
+        targetPinyin = "Zhèjiā lǚguǎn hěn gānjìng.",
+        targetTranslation = "Penginapan ini sangat bersih.",
+        dialogueSpeakerText = "爸爸在客厅看电视。",
+        dialogueSpeakerPinyin = "Bàba zài kètīng kàn diànshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("干净。:gānjìng.", "旅馆:lǚguǎn", "这家:Zhèjiā", "很:hěn"),
+        correctAnswer = "这家,旅馆,很,干净。",
+        audioToSpeak = "这家旅馆很干净。"
+    ),
+    Exercise(
+        id = "u83_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸在客厅看电视。",
+        targetPinyin = "Bàba zài kètīng kàn diànshì.",
+        targetTranslation = "Ayah menonton televisi di ruang tamu.",
+        dialogueSpeakerText = "这家旅馆很干净。",
+        dialogueSpeakerPinyin = "Zhèjiā lǚguǎn hěn gānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "客厅:kètīng", "爸爸:Bàba", "看:kàn", "电视。:diànshì."),
+        correctAnswer = "爸爸,在,客厅,看,电视。",
+        audioToSpeak = "爸爸在客厅看电视。"
+    ),
+    Exercise(
+        id = "u83_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家旅馆很干净。",
+        targetPinyin = "Zhèjiā lǚguǎn hěn gānjìng.",
+        targetTranslation = "Penginapan ini sangat bersih.",
+        sentenceWithBlank = "____ 旅馆 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "干净。:gānjìng.", "旅馆:lǚguǎn", "很:hěn"),
+        correctAnswer = "这家,干净。",
+        audioToSpeak = "这家旅馆很干净。"
+    ),
+    Exercise(
+        id = "u83_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸在客厅看电视。",
+        targetPinyin = "Bàba zài kètīng kàn diànshì.",
+        targetTranslation = "Ayah menonton televisi di ruang tamu.",
+        sentenceWithBlank = "____ 在 客厅 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "电视。:diànshì.", "在:zài", "客厅:kètīng"),
+        correctAnswer = "爸爸,电视。",
+        audioToSpeak = "爸爸在客厅看电视。"
+    ),
+    Exercise(
         id = "u83_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

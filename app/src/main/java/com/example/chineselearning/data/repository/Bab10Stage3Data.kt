@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab10Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u10_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开车请注意安全",
+        targetPinyin = "Kāichē qǐng zhùyì ānquán",
+        targetTranslation = "Saat menyetir harap perhatikan keselamatan.",
+        dialogueSpeakerText = "我坐火车去",
+        dialogueSpeakerPinyin = "Wǒ zuò huǒchē qù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:qǐng", "开车:Kāichē", "注意:zhùyì", "安全:ānquán"),
+        correctAnswer = "开车,请,注意,安全",
+        audioToSpeak = "开车请注意安全。"
+    ),
+    Exercise(
+        id = "u10_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐火车去",
+        targetPinyin = "Wǒ zuò huǒchē qù",
+        targetTranslation = "Saya pergi naik kereta api.",
+        dialogueSpeakerText = "开车请注意安全",
+        dialogueSpeakerPinyin = "Kāichē qǐng zhùyì ānquán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "我:Wǒ", "坐:zuò", "火车:huǒchē"),
+        correctAnswer = "我,坐,火车,去",
+        audioToSpeak = "我坐火车去。"
+    ),
+    Exercise(
+        id = "u10_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开车请注意安全",
+        targetPinyin = "Kāichē qǐng zhùyì ānquán",
+        targetTranslation = "Saat menyetir harap perhatikan keselamatan.",
+        sentenceWithBlank = "____ 请 注意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开车:Kāichē", "安全:ānquán", "请:qǐng", "注意:zhùyì"),
+        correctAnswer = "开车,安全",
+        audioToSpeak = "开车请注意安全。"
+    ),
+    Exercise(
+        id = "u10_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐火车去",
+        targetPinyin = "Wǒ zuò huǒchē qù",
+        targetTranslation = "Saya pergi naik kereta api.",
+        sentenceWithBlank = "____ 坐 火车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "去:qù", "坐:zuò", "火车:huǒchē"),
+        correctAnswer = "我,去",
+        audioToSpeak = "我坐火车去。"
+    ),
+    Exercise(
         id = "u10_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

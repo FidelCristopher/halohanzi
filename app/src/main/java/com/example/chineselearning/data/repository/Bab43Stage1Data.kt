@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u43_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个网站资料很全",
+        targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
+        targetTranslation = "Materi di situs web ini sangat lengkap.",
+        dialogueSpeakerText = "坐地铁时戴耳机听歌",
+        dialogueSpeakerPinyin = "Zuò dìtiě shídài ěrjī tīnggē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "资料:zīliào", "全:quán", "网站:wǎngzhàn", "这个:Zhège"),
+        correctAnswer = "这个,网站,资料,很,全",
+        audioToSpeak = "这个网站资料很全。"
+    ),
+    Exercise(
+        id = "u43_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐地铁时戴耳机听歌",
+        targetPinyin = "Zuò dìtiě shídài ěrjī tīnggē",
+        targetTranslation = "Saat naik MRT pakai earphone mendengarkan lagu.",
+        dialogueSpeakerText = "这个网站资料很全",
+        dialogueSpeakerPinyin = "Zhège wǎngzhàn zīliào hěn quán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("地铁:dìtiě", "时戴:shídài", "听歌:tīnggē", "耳机:ěrjī", "坐:Zuò"),
+        correctAnswer = "坐,地铁,时戴,耳机,听歌",
+        audioToSpeak = "坐地铁时戴耳机听歌。"
+    ),
+    Exercise(
+        id = "u43_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个网站资料很全",
+        targetPinyin = "Zhège wǎngzhàn zīliào hěn quán",
+        targetTranslation = "Materi di situs web ini sangat lengkap.",
+        sentenceWithBlank = "____ 网站 资料 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "全:quán", "很:hěn", "资料:zīliào"),
+        correctAnswer = "这个,全",
+        audioToSpeak = "这个网站资料很全。"
+    ),
+    Exercise(
+        id = "u43_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐地铁时戴耳机听歌",
+        targetPinyin = "Zuò dìtiě shídài ěrjī tīnggē",
+        targetTranslation = "Saat naik MRT pakai earphone mendengarkan lagu.",
+        sentenceWithBlank = "____ 地铁 时戴 耳机 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐:Zuò", "听歌:tīnggē", "地铁:dìtiě", "时戴:shídài"),
+        correctAnswer = "坐,听歌",
+        audioToSpeak = "坐地铁时戴耳机听歌。"
+    ),
+    Exercise(
         id = "u43_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

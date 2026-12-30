@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u204_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这双运动鞋的款式很新颖",
+        targetPinyin = "Zhè shuāng yùndòngxié de kuǎnshì hěn xīnyǐng",
+        targetTranslation = "Model sepatu olahraga ini sangat baru dan segar.",
+        dialogueSpeakerText = "请问你的手机是什么型号的",
+        dialogueSpeakerPinyin = "Qǐngwèn nǐ de shǒujī shì shénme xínghào de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "款式:kuǎnshì", "很:hěn", "的:de", "新颖:xīnyǐng", "双:shuāng", "运动鞋:yùndòngxié"),
+        correctAnswer = "这,双,运动鞋,的,款式,很,新颖",
+        audioToSpeak = "这双运动鞋的款式很新颖"
+    ),
+    Exercise(
+        id = "u204_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问你的手机是什么型号的",
+        targetPinyin = "Qǐngwèn nǐ de shǒujī shì shénme xínghào de",
+        targetTranslation = "Permisi, ponsel Anda tipe model apa?",
+        dialogueSpeakerText = "这双运动鞋的款式很新颖",
+        dialogueSpeakerPinyin = "Zhè shuāng yùndòngxié de kuǎnshì hěn xīnyǐng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("什么:shénme", "型号:xínghào", "你:nǐ", "请问:Qǐngwèn", "手机:shǒujī", "的:de", "是:shì", "的:de"),
+        correctAnswer = "请问,你,的,手机,是,什么,型号,的",
+        audioToSpeak = "请问你的手机是什么型号的"
+    ),
+    Exercise(
+        id = "u204_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这双运动鞋的款式很新颖",
+        targetPinyin = "Zhè shuāng yùndòngxié de kuǎnshì hěn xīnyǐng",
+        targetTranslation = "Model sepatu olahraga ini sangat baru dan segar.",
+        sentenceWithBlank = "____ 双 运动鞋 的 款式 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "新颖:xīnyǐng", "款式:kuǎnshì", "很:hěn"),
+        correctAnswer = "这,新颖",
+        audioToSpeak = "这双运动鞋的款式很新颖"
+    ),
+    Exercise(
+        id = "u204_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问你的手机是什么型号的",
+        targetPinyin = "Qǐngwèn nǐ de shǒujī shì shénme xínghào de",
+        targetTranslation = "Permisi, ponsel Anda tipe model apa?",
+        sentenceWithBlank = "____ 你 的 手机 是 什么 型号 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "的:de", "什么:shénme", "型号:xínghào"),
+        correctAnswer = "请问,的",
+        audioToSpeak = "请问你的手机是什么型号的"
+    ),
+    Exercise(
         id = "u204_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

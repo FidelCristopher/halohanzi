@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab65Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u65_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是好主意！",
+        targetPinyin = "Zhè shì hǎo zhǔyi!",
+        targetTranslation = "Ini ide yang bagus!",
+        dialogueSpeakerText = "让我考虑一下。",
+        dialogueSpeakerPinyin = "Ràng wǒ kǎolǜ yíxià.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好:hǎo", "这:Zhè", "是:shì", "主意！:zhǔyi!"),
+        correctAnswer = "这,是,好,主意！",
+        audioToSpeak = "这是好主意！"
+    ),
+    Exercise(
+        id = "u65_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "让我考虑一下。",
+        targetPinyin = "Ràng wǒ kǎolǜ yíxià.",
+        targetTranslation = "Biar saya pertimbangkan sebentar.",
+        dialogueSpeakerText = "这是好主意！",
+        dialogueSpeakerPinyin = "Zhè shì hǎo zhǔyi!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("让:Ràng", "我:wǒ", "一下。:yíxià.", "考虑:kǎolǜ"),
+        correctAnswer = "让,我,考虑,一下。",
+        audioToSpeak = "让我考虑一下。"
+    ),
+    Exercise(
+        id = "u65_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是好主意！",
+        targetPinyin = "Zhè shì hǎo zhǔyi!",
+        targetTranslation = "Ini ide yang bagus!",
+        sentenceWithBlank = "____ 是 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "主意！:zhǔyi!", "好:hǎo", "是:shì"),
+        correctAnswer = "这,主意！",
+        audioToSpeak = "这是好主意！"
+    ),
+    Exercise(
+        id = "u65_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "让我考虑一下。",
+        targetPinyin = "Ràng wǒ kǎolǜ yíxià.",
+        targetTranslation = "Biar saya pertimbangkan sebentar.",
+        sentenceWithBlank = "____ 我 考虑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("让:Ràng", "一下。:yíxià.", "我:wǒ", "考虑:kǎolǜ"),
+        correctAnswer = "让,一下。",
+        audioToSpeak = "让我考虑一下。"
+    ),
+    Exercise(
         id = "u65_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

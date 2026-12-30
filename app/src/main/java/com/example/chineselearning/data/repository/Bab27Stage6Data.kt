@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab27Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u27_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事情很重要",
+        targetPinyin = "Zhè jiàn shìqing hěn zhòngyào",
+        targetTranslation = "Hal ini sangat penting.",
+        dialogueSpeakerText = "别忘了带雨伞",
+        dialogueSpeakerPinyin = "Bié wàng le dài yǔsǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("事情:shìqing", "重要:zhòngyào", "很:hěn", "这:Zhè", "件:jiàn"),
+        correctAnswer = "这,件,事情,很,重要",
+        audioToSpeak = "这件事情很重要。"
+    ),
+    Exercise(
+        id = "u27_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别忘了带雨伞",
+        targetPinyin = "Bié wàng le dài yǔsǎn",
+        targetTranslation = "Jangan lupa membawa payung.",
+        dialogueSpeakerText = "这件事情很重要",
+        dialogueSpeakerPinyin = "Zhè jiàn shìqing hěn zhòngyào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别:Bié", "带:dài", "忘:wàng", "雨伞:yǔsǎn", "了:le"),
+        correctAnswer = "别,忘,了,带,雨伞",
+        audioToSpeak = "别忘了带雨伞。"
+    ),
+    Exercise(
+        id = "u27_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事情很重要",
+        targetPinyin = "Zhè jiàn shìqing hěn zhòngyào",
+        targetTranslation = "Hal ini sangat penting.",
+        sentenceWithBlank = "____ 件 事情 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "重要:zhòngyào", "事情:shìqing", "很:hěn"),
+        correctAnswer = "这,重要",
+        audioToSpeak = "这件事情很重要。"
+    ),
+    Exercise(
+        id = "u27_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别忘了带雨伞",
+        targetPinyin = "Bié wàng le dài yǔsǎn",
+        targetTranslation = "Jangan lupa membawa payung.",
+        sentenceWithBlank = "____ 忘 了 带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "雨伞:yǔsǎn", "带:dài", "忘:wàng"),
+        correctAnswer = "别,雨伞",
+        audioToSpeak = "别忘了带雨伞。"
+    ),
+    Exercise(
         id = "u27_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

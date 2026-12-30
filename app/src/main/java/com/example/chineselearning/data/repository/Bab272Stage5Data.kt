@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u272_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有趣的课堂游戏充分调动了学生积极性",
+        targetPinyin = "Yǒuqùde kètáng yóuxì chōngfèn diàodòng le xuésheng jījíxìng",
+        targetTranslation = "Permainan kelas yang seru membangkitkan semangat belajar siswa.",
+        dialogueSpeakerText = "冬天早上汽车发动后声音很平稳",
+        dialogueSpeakerPinyin = "Dōngtiān zǎoshang qìchē fādòng hòu shēngyīn hěn píngwěn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("调动:diàodòng", "课堂:kètáng", "了:le", "学生:xuésheng", "充分:chōngfèn", "有趣的:Yǒuqùde", "游戏:yóuxì", "积极性:jījíxìng"),
+        correctAnswer = "有趣的,课堂,游戏,充分,调动,了,学生,积极性",
+        audioToSpeak = "有趣的课堂游戏充分调动了学生积极性。"
+    ),
+    Exercise(
+        id = "u272_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天早上汽车发动后声音很平稳",
+        targetPinyin = "Dōngtiān zǎoshang qìchē fādòng hòu shēngyīn hěn píngwěn",
+        targetTranslation = "Pagi musim dingin setelah mobil dinyalakan, suaranya sangat halus.",
+        dialogueSpeakerText = "有趣的课堂游戏充分调动了学生积极性",
+        dialogueSpeakerPinyin = "Yǒuqùde kètáng yóuxì chōngfèn diàodòng le xuésheng jījíxìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("冬天:Dōngtiān", "平稳:píngwěn", "发动:fādòng", "声音:shēngyīn", "很:hěn", "早上:zǎoshang", "汽车:qìchē", "后:hòu"),
+        correctAnswer = "冬天,早上,汽车,发动,后,声音,很,平稳",
+        audioToSpeak = "冬天早上汽车发动后声音很平稳。"
+    ),
+    Exercise(
+        id = "u272_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有趣的课堂游戏充分调动了学生积极性",
+        targetPinyin = "Yǒuqùde kètáng yóuxì chōngfèn diàodòng le xuésheng jījíxìng",
+        targetTranslation = "Permainan kelas yang seru membangkitkan semangat belajar siswa.",
+        sentenceWithBlank = "____ 课堂 游戏 充分 调动 了 学生 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有趣的:Yǒuqùde", "积极性:jījíxìng", "调动:diàodòng", "课堂:kètáng"),
+        correctAnswer = "有趣的,积极性",
+        audioToSpeak = "有趣的课堂游戏充分调动了学生积极性。"
+    ),
+    Exercise(
+        id = "u272_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天早上汽车发动后声音很平稳",
+        targetPinyin = "Dōngtiān zǎoshang qìchē fādòng hòu shēngyīn hěn píngwěn",
+        targetTranslation = "Pagi musim dingin setelah mobil dinyalakan, suaranya sangat halus.",
+        sentenceWithBlank = "____ 早上 汽车 发动 后 声音 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "平稳:píngwěn", "发动:fādòng", "声音:shēngyīn"),
+        correctAnswer = "冬天,平稳",
+        audioToSpeak = "冬天早上汽车发动后声音很平稳。"
+    ),
+    Exercise(
         id = "u272_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

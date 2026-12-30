@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u70_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是一名教师。",
+        targetPinyin = "Tā shì yīmíng jiàoshī.",
+        targetTranslation = "Dia adalah seorang guru.",
+        dialogueSpeakerText = "教练很严格。",
+        dialogueSpeakerPinyin = "Jiàoliàn hěn yángé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("教师。:jiàoshī.", "一名:yīmíng", "她:Tā", "是:shì"),
+        correctAnswer = "她,是,一名,教师。",
+        audioToSpeak = "她是一名教师。"
+    ),
+    Exercise(
+        id = "u70_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教练很严格。",
+        targetPinyin = "Jiàoliàn hěn yángé.",
+        targetTranslation = "Pelatihnya sangat disiplin.",
+        dialogueSpeakerText = "她是一名教师。",
+        dialogueSpeakerPinyin = "Tā shì yīmíng jiàoshī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("严格。:yángé.", "很:hěn", "教练:Jiàoliàn"),
+        correctAnswer = "教练,很,严格。",
+        audioToSpeak = "教练很严格。"
+    ),
+    Exercise(
+        id = "u70_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是一名教师。",
+        targetPinyin = "Tā shì yīmíng jiàoshī.",
+        targetTranslation = "Dia adalah seorang guru.",
+        sentenceWithBlank = "____ 是 一名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "教师。:jiàoshī.", "一名:yīmíng", "是:shì"),
+        correctAnswer = "她,教师。",
+        audioToSpeak = "她是一名教师。"
+    ),
+    Exercise(
+        id = "u70_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教练很严格。",
+        targetPinyin = "Jiàoliàn hěn yángé.",
+        targetTranslation = "Pelatihnya sangat disiplin.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教练:Jiàoliàn", "严格。:yángé.", "很:hěn", "教师。:jiàoshī."),
+        correctAnswer = "教练,严格。",
+        audioToSpeak = "教练很严格。"
+    ),
+    Exercise(
         id = "u70_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

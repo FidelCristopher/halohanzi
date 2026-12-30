@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u20_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面就是地铁站",
+        targetPinyin = "Qiánmiàn jiùshì dìtiězhàn",
+        targetTranslation = "Di depan persis stasiun MRT.",
+        dialogueSpeakerText = "后面有个停车场",
+        dialogueSpeakerPinyin = "Hòumiàn yǒu gè tíngchēchǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地铁站:dìtiězhàn", "就是:jiùshì", "前面:Qiánmiàn"),
+        correctAnswer = "前面,就是,地铁站",
+        audioToSpeak = "前面就是地铁站。"
+    ),
+    Exercise(
+        id = "u20_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "后面有个停车场",
+        targetPinyin = "Hòumiàn yǒu gè tíngchēchǎng",
+        targetTranslation = "Di belakang ada tempat parkir.",
+        dialogueSpeakerText = "前面就是地铁站",
+        dialogueSpeakerPinyin = "Qiánmiàn jiùshì dìtiězhàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("停车场:tíngchēchǎng", "个:gè", "有:yǒu", "后面:Hòumiàn"),
+        correctAnswer = "后面,有,个,停车场",
+        audioToSpeak = "后面有个停车场。"
+    ),
+    Exercise(
+        id = "u20_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面就是地铁站",
+        targetPinyin = "Qiánmiàn jiùshì dìtiězhàn",
+        targetTranslation = "Di depan persis stasiun MRT.",
+        sentenceWithBlank = "____ 就是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "地铁站:dìtiězhàn", "就是:jiùshì", "停车场:tíngchēchǎng"),
+        correctAnswer = "前面,地铁站",
+        audioToSpeak = "前面就是地铁站。"
+    ),
+    Exercise(
+        id = "u20_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "后面有个停车场",
+        targetPinyin = "Hòumiàn yǒu gè tíngchēchǎng",
+        targetTranslation = "Di belakang ada tempat parkir.",
+        sentenceWithBlank = "____ 有 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("后面:Hòumiàn", "停车场:tíngchēchǎng", "个:gè", "有:yǒu"),
+        correctAnswer = "后面,停车场",
+        audioToSpeak = "后面有个停车场。"
+    ),
+    Exercise(
         id = "u20_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u135_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想去非洲旅游。",
+        targetPinyin = "Wǒxiǎng qù Fēizhōu lǚyóu.",
+        targetTranslation = "Saya ingin berwisata ke Afrika.",
+        dialogueSpeakerText = "营业时间九点至六点。",
+        dialogueSpeakerPinyin = "Yíngyè shíjiān jiǔdiǎn zhì liùdiǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我想:Wǒxiǎng", "旅游。:lǚyóu.", "去:qù", "非洲:Fēizhōu"),
+        correctAnswer = "我想,去,非洲,旅游。",
+        audioToSpeak = "我想去非洲旅游。"
+    ),
+    Exercise(
+        id = "u135_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "营业时间九点至六点。",
+        targetPinyin = "Yíngyè shíjiān jiǔdiǎn zhì liùdiǎn.",
+        targetTranslation = "Jam buka pukul sembilan hingga pukul enam.",
+        dialogueSpeakerText = "我想去非洲旅游。",
+        dialogueSpeakerPinyin = "Wǒxiǎng qù Fēizhōu lǚyóu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("至:zhì", "六点。:liùdiǎn.", "九点:jiǔdiǎn", "时间:shíjiān", "营业:Yíngyè"),
+        correctAnswer = "营业,时间,九点,至,六点。",
+        audioToSpeak = "营业时间九点至六点。"
+    ),
+    Exercise(
+        id = "u135_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想去非洲旅游。",
+        targetPinyin = "Wǒxiǎng qù Fēizhōu lǚyóu.",
+        targetTranslation = "Saya ingin berwisata ke Afrika.",
+        sentenceWithBlank = "____ 去 非洲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我想:Wǒxiǎng", "旅游。:lǚyóu.", "去:qù", "非洲:Fēizhōu"),
+        correctAnswer = "我想,旅游。",
+        audioToSpeak = "我想去非洲旅游。"
+    ),
+    Exercise(
+        id = "u135_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "营业时间九点至六点。",
+        targetPinyin = "Yíngyè shíjiān jiǔdiǎn zhì liùdiǎn.",
+        targetTranslation = "Jam buka pukul sembilan hingga pukul enam.",
+        sentenceWithBlank = "____ 时间 九点 至 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("营业:Yíngyè", "六点。:liùdiǎn.", "至:zhì", "九点:jiǔdiǎn"),
+        correctAnswer = "营业,六点。",
+        audioToSpeak = "营业时间九点至六点。"
+    ),
+    Exercise(
         id = "u135_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

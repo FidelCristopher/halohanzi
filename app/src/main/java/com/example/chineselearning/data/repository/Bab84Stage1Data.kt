@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u84_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我住在市区。",
+        targetPinyin = "Wǒ zhù zài shìqū.",
+        targetTranslation = "Saya tinggal di pusat kota.",
+        dialogueSpeakerText = "郊区的空气很好。",
+        dialogueSpeakerPinyin = "Jiāoqū de kōngqì hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("住:zhù", "在:zài", "我:Wǒ", "市区。:shìqū."),
+        correctAnswer = "我,住,在,市区。",
+        audioToSpeak = "我住在市区。"
+    ),
+    Exercise(
+        id = "u84_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "郊区的空气很好。",
+        targetPinyin = "Jiāoqū de kōngqì hěn hǎo.",
+        targetTranslation = "Udara di pinggiran kota sangat segar.",
+        dialogueSpeakerText = "我住在市区。",
+        dialogueSpeakerPinyin = "Wǒ zhù zài shìqū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("空气:kōngqì", "的:de", "郊区:Jiāoqū", "好。:hǎo.", "很:hěn"),
+        correctAnswer = "郊区,的,空气,很,好。",
+        audioToSpeak = "郊区的空气很好。"
+    ),
+    Exercise(
+        id = "u84_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我住在市区。",
+        targetPinyin = "Wǒ zhù zài shìqū.",
+        targetTranslation = "Saya tinggal di pusat kota.",
+        sentenceWithBlank = "____ 住 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "市区。:shìqū.", "住:zhù", "在:zài"),
+        correctAnswer = "我,市区。",
+        audioToSpeak = "我住在市区。"
+    ),
+    Exercise(
+        id = "u84_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "郊区的空气很好。",
+        targetPinyin = "Jiāoqū de kōngqì hěn hǎo.",
+        targetTranslation = "Udara di pinggiran kota sangat segar.",
+        sentenceWithBlank = "____ 的 空气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("郊区:Jiāoqū", "好。:hǎo.", "空气:kōngqì", "的:de"),
+        correctAnswer = "郊区,好。",
+        audioToSpeak = "郊区的空气很好。"
+    ),
+    Exercise(
         id = "u84_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

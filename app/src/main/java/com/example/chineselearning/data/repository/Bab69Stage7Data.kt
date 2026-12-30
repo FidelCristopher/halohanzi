@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u69_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有问题请举手。",
+        targetPinyin = "Yǒu wèntí qǐng jǔshǒu.",
+        targetTranslation = "Jika ada pertanyaan silakan angkat tangan.",
+        dialogueSpeakerText = "请抬头看黑板。",
+        dialogueSpeakerPinyin = "Qǐng táitóu kàn hēibǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:Yǒu", "问题:wèntí", "举手。:jǔshǒu.", "请:qǐng"),
+        correctAnswer = "有,问题,请,举手。",
+        audioToSpeak = "有问题请举手。"
+    ),
+    Exercise(
+        id = "u69_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请抬头看黑板。",
+        targetPinyin = "Qǐng táitóu kàn hēibǎn.",
+        targetTranslation = "Silakan angkat kepala melihat papan tulis.",
+        dialogueSpeakerText = "有问题请举手。",
+        dialogueSpeakerPinyin = "Yǒu wèntí qǐng jǔshǒu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("抬头:táitóu", "请:Qǐng", "黑板。:hēibǎn.", "看:kàn"),
+        correctAnswer = "请,抬头,看,黑板。",
+        audioToSpeak = "请抬头看黑板。"
+    ),
+    Exercise(
+        id = "u69_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有问题请举手。",
+        targetPinyin = "Yǒu wèntí qǐng jǔshǒu.",
+        targetTranslation = "Jika ada pertanyaan silakan angkat tangan.",
+        sentenceWithBlank = "____ 问题 请 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "举手。:jǔshǒu.", "问题:wèntí", "请:qǐng"),
+        correctAnswer = "有,举手。",
+        audioToSpeak = "有问题请举手。"
+    ),
+    Exercise(
+        id = "u69_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请抬头看黑板。",
+        targetPinyin = "Qǐng táitóu kàn hēibǎn.",
+        targetTranslation = "Silakan angkat kepala melihat papan tulis.",
+        sentenceWithBlank = "____ 抬头 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "黑板。:hēibǎn.", "抬头:táitóu", "看:kàn"),
+        correctAnswer = "请,黑板。",
+        audioToSpeak = "请抬头看黑板。"
+    ),
+    Exercise(
         id = "u69_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

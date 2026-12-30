@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u153_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "借我用下尺子。",
+        targetPinyin = "Jiè wǒ yòng xià chǐzi.",
+        targetTranslation = "Pinjamkan saya penggaris sebentar.",
+        dialogueSpeakerText = "这条路很平。",
+        dialogueSpeakerPinyin = "Zhètiáo lù hěn píng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("借:Jiè", "尺子。:chǐzi.", "下:xià", "用:yòng", "我:wǒ"),
+        correctAnswer = "借,我,用,下,尺子。",
+        audioToSpeak = "借我用下尺子。"
+    ),
+    Exercise(
+        id = "u153_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条路很平。",
+        targetPinyin = "Zhètiáo lù hěn píng.",
+        targetTranslation = "Jalan ini sangat rata.",
+        dialogueSpeakerText = "借我用下尺子。",
+        dialogueSpeakerPinyin = "Jiè wǒ yòng xià chǐzi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("路:lù", "这条:Zhètiáo", "平。:píng.", "很:hěn"),
+        correctAnswer = "这条,路,很,平。",
+        audioToSpeak = "这条路很平。"
+    ),
+    Exercise(
+        id = "u153_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "借我用下尺子。",
+        targetPinyin = "Jiè wǒ yòng xià chǐzi.",
+        targetTranslation = "Pinjamkan saya penggaris sebentar.",
+        sentenceWithBlank = "____ 我 用 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("借:Jiè", "尺子。:chǐzi.", "下:xià", "用:yòng"),
+        correctAnswer = "借,尺子。",
+        audioToSpeak = "借我用下尺子。"
+    ),
+    Exercise(
+        id = "u153_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条路很平。",
+        targetPinyin = "Zhètiáo lù hěn píng.",
+        targetTranslation = "Jalan ini sangat rata.",
+        sentenceWithBlank = "____ 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "平。:píng.", "路:lù", "很:hěn"),
+        correctAnswer = "这条,平。",
+        audioToSpeak = "这条路很平。"
+    ),
+    Exercise(
         id = "u153_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

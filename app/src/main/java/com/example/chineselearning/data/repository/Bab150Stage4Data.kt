@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u150_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很想念家人。",
+        targetPinyin = "Wǒ hěn xiǎngniàn jiārén.",
+        targetTranslation = "Saya sangat merindukan keluarga.",
+        dialogueSpeakerText = "这里可以随意坐。",
+        dialogueSpeakerPinyin = "Zhèlǐ kěyǐ suíyì zuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "想念:xiǎngniàn", "家人。:jiārén.", "很:hěn"),
+        correctAnswer = "我,很,想念,家人。",
+        audioToSpeak = "我很想念家人。"
+    ),
+    Exercise(
+        id = "u150_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里可以随意坐。",
+        targetPinyin = "Zhèlǐ kěyǐ suíyì zuò.",
+        targetTranslation = "Di sini boleh duduk sesuka hati.",
+        dialogueSpeakerText = "我很想念家人。",
+        dialogueSpeakerPinyin = "Wǒ hěn xiǎngniàn jiārén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:Zhèlǐ", "可以:kěyǐ", "坐。:zuò.", "随意:suíyì"),
+        correctAnswer = "这里,可以,随意,坐。",
+        audioToSpeak = "这里可以随意坐。"
+    ),
+    Exercise(
+        id = "u150_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很想念家人。",
+        targetPinyin = "Wǒ hěn xiǎngniàn jiārén.",
+        targetTranslation = "Saya sangat merindukan keluarga.",
+        sentenceWithBlank = "____ 很 想念 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "家人。:jiārén.", "想念:xiǎngniàn", "很:hěn"),
+        correctAnswer = "我,家人。",
+        audioToSpeak = "我很想念家人。"
+    ),
+    Exercise(
+        id = "u150_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里可以随意坐。",
+        targetPinyin = "Zhèlǐ kěyǐ suíyì zuò.",
+        targetTranslation = "Di sini boleh duduk sesuka hati.",
+        sentenceWithBlank = "____ 可以 随意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "坐。:zuò.", "可以:kěyǐ", "随意:suíyì"),
+        correctAnswer = "这里,坐。",
+        audioToSpeak = "这里可以随意坐。"
+    ),
+    Exercise(
         id = "u150_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

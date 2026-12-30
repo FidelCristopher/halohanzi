@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u214_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "遇到困难不能逃要勇敢面对",
+        targetPinyin = "Yùdào kùnnan bùnéng táo yào yǒnggǎn miànduì",
+        targetTranslation = "Menghadapi kesulitan tidak boleh lari, harus berani hadapi.",
+        dialogueSpeakerText = "小偷刚想逃跑就被保安拦住了",
+        dialogueSpeakerPinyin = "Xiǎotōu gāng xiǎng táopǎo jiù bèi bǎo’ān lánzhù le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("勇敢:yǒnggǎn", "不能:bùnéng", "逃:táo", "遇到:Yùdào", "要:yào", "困难:kùnnan", "面对:miànduì"),
+        correctAnswer = "遇到,困难,不能,逃,要,勇敢,面对",
+        audioToSpeak = "遇到困难不能逃要勇敢面对"
+    ),
+    Exercise(
+        id = "u214_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小偷刚想逃跑就被保安拦住了",
+        targetPinyin = "Xiǎotōu gāng xiǎng táopǎo jiù bèi bǎo’ān lánzhù le",
+        targetTranslation = "Pencuri baru hendak kabur langsung dihadang satpam.",
+        dialogueSpeakerText = "遇到困难不能逃要勇敢面对",
+        dialogueSpeakerPinyin = "Yùdào kùnnan bùnéng táo yào yǒnggǎn miànduì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "想:xiǎng", "被:bèi", "刚:gāng", "保安:bǎo’ān", "拦住:lánzhù", "逃跑:táopǎo", "就:jiù", "小偷:Xiǎotōu"),
+        correctAnswer = "小偷,刚,想,逃跑,就,被,保安,拦住,了",
+        audioToSpeak = "小偷刚想逃跑就被保安拦住了"
+    ),
+    Exercise(
+        id = "u214_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "遇到困难不能逃要勇敢面对",
+        targetPinyin = "Yùdào kùnnan bùnéng táo yào yǒnggǎn miànduì",
+        targetTranslation = "Menghadapi kesulitan tidak boleh lari, harus berani hadapi.",
+        sentenceWithBlank = "____ 困难 不能 逃 要 勇敢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("遇到:Yùdào", "面对:miànduì", "勇敢:yǒnggǎn", "不能:bùnéng"),
+        correctAnswer = "遇到,面对",
+        audioToSpeak = "遇到困难不能逃要勇敢面对"
+    ),
+    Exercise(
+        id = "u214_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小偷刚想逃跑就被保安拦住了",
+        targetPinyin = "Xiǎotōu gāng xiǎng táopǎo jiù bèi bǎo’ān lánzhù le",
+        targetTranslation = "Pencuri baru hendak kabur langsung dihadang satpam.",
+        sentenceWithBlank = "____ 刚 想 逃跑 就 被 保安 拦住 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小偷:Xiǎotōu", "了:le", "想:xiǎng", "被:bèi"),
+        correctAnswer = "小偷,了",
+        audioToSpeak = "小偷刚想逃跑就被保安拦住了"
+    ),
+    Exercise(
         id = "u214_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

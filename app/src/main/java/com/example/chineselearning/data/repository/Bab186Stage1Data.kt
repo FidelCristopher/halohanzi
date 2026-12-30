@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u186_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我非常感激你的帮忙",
+        targetPinyin = "Wǒ fēicháng gǎnjī nǐ de bāngmáng",
+        targetTranslation = "Saya sangat berterima kasih atas bantuanmu.",
+        dialogueSpeakerText = "看完电影你有什么感想",
+        dialogueSpeakerPinyin = "Kàn wán diànyǐng nǐ yǒu shénme gǎnxiǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("感激:gǎnjī", "非常:fēicháng", "我:Wǒ", "帮忙:bāngmáng", "的:de", "你:nǐ"),
+        correctAnswer = "我,非常,感激,你,的,帮忙",
+        audioToSpeak = "我非常感激你的帮忙"
+    ),
+    Exercise(
+        id = "u186_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看完电影你有什么感想",
+        targetPinyin = "Kàn wán diànyǐng nǐ yǒu shénme gǎnxiǎng",
+        targetTranslation = "Setelah menonton film apa kesanmu?",
+        dialogueSpeakerText = "我非常感激你的帮忙",
+        dialogueSpeakerPinyin = "Wǒ fēicháng gǎnjī nǐ de bāngmáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("电影:diànyǐng", "你:nǐ", "有:yǒu", "感想:gǎnxiǎng", "完:wán", "什么:shénme", "看:Kàn"),
+        correctAnswer = "看,完,电影,你,有,什么,感想",
+        audioToSpeak = "看完电影你有什么感想"
+    ),
+    Exercise(
+        id = "u186_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我非常感激你的帮忙",
+        targetPinyin = "Wǒ fēicháng gǎnjī nǐ de bāngmáng",
+        targetTranslation = "Saya sangat berterima kasih atas bantuanmu.",
+        sentenceWithBlank = "____ 非常 感激 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "帮忙:bāngmáng", "感激:gǎnjī", "非常:fēicháng"),
+        correctAnswer = "我,帮忙",
+        audioToSpeak = "我非常感激你的帮忙"
+    ),
+    Exercise(
+        id = "u186_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看完电影你有什么感想",
+        targetPinyin = "Kàn wán diànyǐng nǐ yǒu shénme gǎnxiǎng",
+        targetTranslation = "Setelah menonton film apa kesanmu?",
+        sentenceWithBlank = "____ 完 电影 你 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看:Kàn", "感想:gǎnxiǎng", "电影:diànyǐng", "你:nǐ"),
+        correctAnswer = "看,感想",
+        audioToSpeak = "看完电影你有什么感想"
+    ),
+    Exercise(
         id = "u186_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

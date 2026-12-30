@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u249_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在很多国产电子产品质量非常好",
+        targetPinyin = "Xiànzài hěnduō guóchǎn diànzǐ chǎnpǐn zhìliàng fēicháng hǎo",
+        targetTranslation = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus.",
+        dialogueSpeakerText = "这次行业峰会让很多同行聚在一起",
+        dialogueSpeakerPinyin = "Zhècì hángyè fēnghuì ràng hěnduō tóngháng jùzài yìqǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好:hǎo", "电子:diànzǐ", "现在:Xiànzài", "产品:chǎnpǐn", "质量:zhìliàng", "非常:fēicháng", "国产:guóchǎn", "很多:hěnduō"),
+        correctAnswer = "现在,很多,国产,电子,产品,质量,非常,好",
+        audioToSpeak = "现在很多国产电子产品质量非常好。"
+    ),
+    Exercise(
+        id = "u249_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次行业峰会让很多同行聚在一起",
+        targetPinyin = "Zhècì hángyè fēnghuì ràng hěnduō tóngháng jùzài yìqǐ",
+        targetTranslation = "Konferensi industri ini mempertemukan banyak rekan seprofesi.",
+        dialogueSpeakerText = "现在很多国产电子产品质量非常好",
+        dialogueSpeakerPinyin = "Xiànzài hěnduō guóchǎn diànzǐ chǎnpǐn zhìliàng fēicháng hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这次:Zhècì", "很多:hěnduō", "行业:hángyè", "峰会:fēnghuì", "让:ràng", "一起:yìqǐ", "聚在:jùzài", "同行:tóngháng"),
+        correctAnswer = "这次,行业,峰会,让,很多,同行,聚在,一起",
+        audioToSpeak = "这次行业峰会让很多同行聚在一起。"
+    ),
+    Exercise(
+        id = "u249_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在很多国产电子产品质量非常好",
+        targetPinyin = "Xiànzài hěnduō guóchǎn diànzǐ chǎnpǐn zhìliàng fēicháng hǎo",
+        targetTranslation = "Sekarang banyak produk elektronik dalam negeri kualitasnya sangat bagus.",
+        sentenceWithBlank = "____ 很多 国产 电子 产品 质量 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "好:hǎo", "电子:diànzǐ", "产品:chǎnpǐn"),
+        correctAnswer = "现在,好",
+        audioToSpeak = "现在很多国产电子产品质量非常好。"
+    ),
+    Exercise(
+        id = "u249_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次行业峰会让很多同行聚在一起",
+        targetPinyin = "Zhècì hángyè fēnghuì ràng hěnduō tóngháng jùzài yìqǐ",
+        targetTranslation = "Konferensi industri ini mempertemukan banyak rekan seprofesi.",
+        sentenceWithBlank = "____ 行业 峰会 让 很多 同行 聚在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "一起:yìqǐ", "很多:hěnduō", "行业:hángyè"),
+        correctAnswer = "这次,一起",
+        audioToSpeak = "这次行业峰会让很多同行聚在一起。"
+    ),
+    Exercise(
         id = "u249_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

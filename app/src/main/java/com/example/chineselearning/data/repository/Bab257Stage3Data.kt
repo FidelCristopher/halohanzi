@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab257Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u257_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这位老教授一生出版了多部学术著作",
+        targetPinyin = "Zhèwèilǎo jiàoshòu yìshēng chūbǎn le duōbù xuéshù zhùzuò",
+        targetTranslation = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya.",
+        dialogueSpeakerText = "写毕业论文需要查阅大量中英文文献",
+        dialogueSpeakerPinyin = "Xiě bìyè lùnwén xūyào cháyuè dàliàng ZhōngYīngwén wénxiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出版:chūbǎn", "著作:zhùzuò", "多部:duōbù", "了:le", "一生:yìshēng", "学术:xuéshù", "这位老:Zhèwèilǎo", "教授:jiàoshòu"),
+        correctAnswer = "这位老,教授,一生,出版,了,多部,学术,著作",
+        audioToSpeak = "这位老教授一生出版了多部学术著作。"
+    ),
+    Exercise(
+        id = "u257_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "写毕业论文需要查阅大量中英文文献",
+        targetPinyin = "Xiě bìyè lùnwén xūyào cháyuè dàliàng ZhōngYīngwén wénxiàn",
+        targetTranslation = "Menulis skripsi perlu menelusuri banyak literatur Mandarin dan Inggris.",
+        dialogueSpeakerText = "这位老教授一生出版了多部学术著作",
+        dialogueSpeakerPinyin = "Zhèwèilǎo jiàoshòu yìshēng chūbǎn le duōbù xuéshù zhùzuò",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("文献:wénxiàn", "需要:xūyào", "毕业:bìyè", "论文:lùnwén", "中英文:ZhōngYīngwén", "查阅:cháyuè", "写:Xiě", "大量:dàliàng"),
+        correctAnswer = "写,毕业,论文,需要,查阅,大量,中英文,文献",
+        audioToSpeak = "写毕业论文需要查阅大量中英文文献。"
+    ),
+    Exercise(
+        id = "u257_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这位老教授一生出版了多部学术著作",
+        targetPinyin = "Zhèwèilǎo jiàoshòu yìshēng chūbǎn le duōbù xuéshù zhùzuò",
+        targetTranslation = "Profesor senior ini menerbitkan banyak karya tulis ilmiah sepanjang hidupnya.",
+        sentenceWithBlank = "____ 教授 一生 出版 了 多部 学术 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这位老:Zhèwèilǎo", "著作:zhùzuò", "出版:chūbǎn", "多部:duōbù"),
+        correctAnswer = "这位老,著作",
+        audioToSpeak = "这位老教授一生出版了多部学术著作。"
+    ),
+    Exercise(
+        id = "u257_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "写毕业论文需要查阅大量中英文文献",
+        targetPinyin = "Xiě bìyè lùnwén xūyào cháyuè dàliàng ZhōngYīngwén wénxiàn",
+        targetTranslation = "Menulis skripsi perlu menelusuri banyak literatur Mandarin dan Inggris.",
+        sentenceWithBlank = "____ 毕业 论文 需要 查阅 大量 中英文 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("写:Xiě", "文献:wénxiàn", "需要:xūyào", "毕业:bìyè"),
+        correctAnswer = "写,文献",
+        audioToSpeak = "写毕业论文需要查阅大量中英文文献。"
+    ),
+    Exercise(
         id = "u257_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u35_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在生活越来越方便",
+        targetPinyin = "Xiànzài shēnghuó yuèláiyuè fāngbiàn",
+        targetTranslation = "Sekarang kehidupan semakin lama semakin praktis.",
+        dialogueSpeakerText = "早起是个好习惯",
+        dialogueSpeakerPinyin = "Zǎoqǐ shì gè hǎo xíguàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("现在:Xiànzài", "方便:fāngbiàn", "生活:shēnghuó", "越来越:yuèláiyuè"),
+        correctAnswer = "现在,生活,越来越,方便",
+        audioToSpeak = "现在生活越来越方便。"
+    ),
+    Exercise(
+        id = "u35_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早起是个好习惯",
+        targetPinyin = "Zǎoqǐ shì gè hǎo xíguàn",
+        targetTranslation = "Bangun pagi adalah kebiasaan yang baik.",
+        dialogueSpeakerText = "现在生活越来越方便",
+        dialogueSpeakerPinyin = "Xiànzài shēnghuó yuèláiyuè fāngbiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "早起:Zǎoqǐ", "个:gè", "好:hǎo", "习惯:xíguàn"),
+        correctAnswer = "早起,是,个,好,习惯",
+        audioToSpeak = "早起是个好习惯。"
+    ),
+    Exercise(
+        id = "u35_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在生活越来越方便",
+        targetPinyin = "Xiànzài shēnghuó yuèláiyuè fāngbiàn",
+        targetTranslation = "Sekarang kehidupan semakin lama semakin praktis.",
+        sentenceWithBlank = "____ 生活 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "方便:fāngbiàn", "生活:shēnghuó", "越来越:yuèláiyuè"),
+        correctAnswer = "现在,方便",
+        audioToSpeak = "现在生活越来越方便。"
+    ),
+    Exercise(
+        id = "u35_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早起是个好习惯",
+        targetPinyin = "Zǎoqǐ shì gè hǎo xíguàn",
+        targetTranslation = "Bangun pagi adalah kebiasaan yang baik.",
+        sentenceWithBlank = "____ 是 个 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早起:Zǎoqǐ", "习惯:xíguàn", "是:shì", "个:gè"),
+        correctAnswer = "早起,习惯",
+        audioToSpeak = "早起是个好习惯。"
+    ),
+    Exercise(
         id = "u35_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

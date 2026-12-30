@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u165_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们应当互相帮助。",
+        targetPinyin = "Wǒmen yīngdāng hùxiāng bāngzhù.",
+        targetTranslation = "Kita seharusnya saling membantu.",
+        dialogueSpeakerText = "当前天气很冷。",
+        dialogueSpeakerPinyin = "Dāngqián tiānqì hěn lěng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("应当:yīngdāng", "互相:hùxiāng", "我们:Wǒmen", "帮助。:bāngzhù."),
+        correctAnswer = "我们,应当,互相,帮助。",
+        audioToSpeak = "我们应当互相帮助。"
+    ),
+    Exercise(
+        id = "u165_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当前天气很冷。",
+        targetPinyin = "Dāngqián tiānqì hěn lěng.",
+        targetTranslation = "Cuaca saat ini sangat dingin.",
+        dialogueSpeakerText = "我们应当互相帮助。",
+        dialogueSpeakerPinyin = "Wǒmen yīngdāng hùxiāng bāngzhù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("当前:Dāngqián", "冷。:lěng.", "天气:tiānqì", "很:hěn"),
+        correctAnswer = "当前,天气,很,冷。",
+        audioToSpeak = "当前天气很冷。"
+    ),
+    Exercise(
+        id = "u165_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们应当互相帮助。",
+        targetPinyin = "Wǒmen yīngdāng hùxiāng bāngzhù.",
+        targetTranslation = "Kita seharusnya saling membantu.",
+        sentenceWithBlank = "____ 应当 互相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "帮助。:bāngzhù.", "应当:yīngdāng", "互相:hùxiāng"),
+        correctAnswer = "我们,帮助。",
+        audioToSpeak = "我们应当互相帮助。"
+    ),
+    Exercise(
+        id = "u165_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当前天气很冷。",
+        targetPinyin = "Dāngqián tiānqì hěn lěng.",
+        targetTranslation = "Cuaca saat ini sangat dingin.",
+        sentenceWithBlank = "____ 天气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当前:Dāngqián", "冷。:lěng.", "天气:tiānqì", "很:hěn"),
+        correctAnswer = "当前,冷。",
+        audioToSpeak = "当前天气很冷。"
+    ),
+    Exercise(
         id = "u165_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

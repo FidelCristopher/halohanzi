@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab266Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u266_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "邻里之间发生小纠纷最好友好协商",
+        targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
+        targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+        dialogueSpeakerText = "文化大使为两国友谊做出了重要贡献",
+        dialogueSpeakerPinyin = "Wénhuà dàshǐwèi liǎngguó yǒuyì zuòchū le zhòngyào gòngxiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("邻里:Línlǐ", "纠纷:jiūfēn", "协商:xiéshāng", "发生:fāshēng", "之间:zhījiān", "最好:zuìhǎo", "友好:yǒuhǎo", "小:xiǎo"),
+        correctAnswer = "邻里,之间,发生,小,纠纷,最好,友好,协商",
+        audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "文化大使为两国友谊做出了重要贡献",
+        targetPinyin = "Wénhuà dàshǐwèi liǎngguó yǒuyì zuòchū le zhòngyào gòngxiàn",
+        targetTranslation = "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
+        dialogueSpeakerText = "邻里之间发生小纠纷最好友好协商",
+        dialogueSpeakerPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("两国:liǎngguó", "重要:zhòngyào", "了:le", "大使为:dàshǐwèi", "友谊:yǒuyì", "文化:Wénhuà", "做出:zuòchū", "贡献:gòngxiàn"),
+        correctAnswer = "文化,大使为,两国,友谊,做出,了,重要,贡献",
+        audioToSpeak = "文化大使为两国友谊做出了重要贡献。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "邻里之间发生小纠纷最好友好协商",
+        targetPinyin = "Línlǐ zhījiān fāshēng xiǎo jiūfēn zuìhǎo yǒuhǎo xiéshāng",
+        targetTranslation = "Jika terjadi perselisihan kecil antartetangga, sebaiknya musyawarah baik-baik.",
+        sentenceWithBlank = "____ 之间 发生 小 纠纷 最好 友好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("邻里:Línlǐ", "协商:xiéshāng", "纠纷:jiūfēn", "发生:fāshēng"),
+        correctAnswer = "邻里,协商",
+        audioToSpeak = "邻里之间发生小纠纷最好友好协商。"
+    ),
+    Exercise(
+        id = "u266_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "文化大使为两国友谊做出了重要贡献",
+        targetPinyin = "Wénhuà dàshǐwèi liǎngguó yǒuyì zuòchū le zhòngyào gòngxiàn",
+        targetTranslation = "Duta budaya memberi kontribusi penting bagi persahabatan kedua negara.",
+        sentenceWithBlank = "____ 大使为 两国 友谊 做出 了 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("文化:Wénhuà", "贡献:gòngxiàn", "两国:liǎngguó", "重要:zhòngyào"),
+        correctAnswer = "文化,贡献",
+        audioToSpeak = "文化大使为两国友谊做出了重要贡献。"
+    ),
+    Exercise(
         id = "u266_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

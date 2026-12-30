@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u8_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个多少钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
+        dialogueSpeakerText = "一瓶水三块",
+        dialogueSpeakerPinyin = "Yì píng shuǐ sān kuài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("个:gè", "这:Zhè", "钱:qián", "多少:duōshao"),
+        correctAnswer = "这,个,多少,钱",
+        audioToSpeak = "这个多少钱。"
+    ),
+    Exercise(
+        id = "u8_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "一瓶水三块",
+        targetPinyin = "Yì píng shuǐ sān kuài",
+        targetTranslation = "Sebotol air tiga yuan.",
+        dialogueSpeakerText = "这个多少钱",
+        dialogueSpeakerPinyin = "Zhè gè duōshao qián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("块:kuài", "瓶:píng", "三:sān", "一:Yì", "水:shuǐ"),
+        correctAnswer = "一,瓶,水,三,块",
+        audioToSpeak = "一瓶水三块。"
+    ),
+    Exercise(
+        id = "u8_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个多少钱",
+        targetPinyin = "Zhè gè duōshao qián",
+        targetTranslation = "Ini harganya berapa?",
+        sentenceWithBlank = "____ 个 多少 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "钱:qián", "个:gè", "多少:duōshao"),
+        correctAnswer = "这,钱",
+        audioToSpeak = "这个多少钱。"
+    ),
+    Exercise(
+        id = "u8_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "一瓶水三块",
+        targetPinyin = "Yì píng shuǐ sān kuài",
+        targetTranslation = "Sebotol air tiga yuan.",
+        sentenceWithBlank = "____ 瓶 水 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("一:Yì", "块:kuài", "瓶:píng", "三:sān"),
+        correctAnswer = "一,块",
+        audioToSpeak = "一瓶水三块。"
+    ),
+    Exercise(
         id = "u8_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

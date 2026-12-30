@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab180Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u180_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面路堵了。",
+        targetPinyin = "Qiánmiàn lù dǔ le.",
+        targetTranslation = "Jalan di depan macet.",
+        dialogueSpeakerText = "桌子上有一堆书。",
+        dialogueSpeakerPinyin = "Zhuōzishàng yǒu yī duī shū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前面:Qiánmiàn", "堵:dǔ", "了。:le.", "路:lù"),
+        correctAnswer = "前面,路,堵,了。",
+        audioToSpeak = "前面路堵了。"
+    ),
+    Exercise(
+        id = "u180_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有一堆书。",
+        targetPinyin = "Zhuōzishàng yǒu yī duī shū.",
+        targetTranslation = "Di atas meja ada setumpuk buku.",
+        dialogueSpeakerText = "前面路堵了。",
+        dialogueSpeakerPinyin = "Qiánmiàn lù dǔ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("堆:duī", "书。:shū.", "桌子上:Zhuōzishàng", "一:yī", "有:yǒu"),
+        correctAnswer = "桌子上,有,一,堆,书。",
+        audioToSpeak = "桌子上有一堆书。"
+    ),
+    Exercise(
+        id = "u180_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面路堵了。",
+        targetPinyin = "Qiánmiàn lù dǔ le.",
+        targetTranslation = "Jalan di depan macet.",
+        sentenceWithBlank = "____ 路 堵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "了。:le.", "堵:dǔ", "路:lù"),
+        correctAnswer = "前面,了。",
+        audioToSpeak = "前面路堵了。"
+    ),
+    Exercise(
+        id = "u180_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有一堆书。",
+        targetPinyin = "Zhuōzishàng yǒu yī duī shū.",
+        targetTranslation = "Di atas meja ada setumpuk buku.",
+        sentenceWithBlank = "____ 有 一 堆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子上:Zhuōzishàng", "书。:shū.", "堆:duī", "一:yī"),
+        correctAnswer = "桌子上,书。",
+        audioToSpeak = "桌子上有一堆书。"
+    ),
+    Exercise(
         id = "u180_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

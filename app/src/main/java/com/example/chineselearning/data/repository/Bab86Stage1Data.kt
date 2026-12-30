@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u86_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的肚子很饿。",
+        targetPinyin = "Wǒ de dùzi hěn è.",
+        targetTranslation = "Perut saya sangat lapar.",
+        dialogueSpeakerText = "他的鼻子不舒服。",
+        dialogueSpeakerPinyin = "Tā de bízi bù shūfu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "的:de", "我:Wǒ", "饿。:è.", "肚子:dùzi"),
+        correctAnswer = "我,的,肚子,很,饿。",
+        audioToSpeak = "我的肚子很饿。"
+    ),
+    Exercise(
+        id = "u86_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的鼻子不舒服。",
+        targetPinyin = "Tā de bízi bù shūfu.",
+        targetTranslation = "Hidungnya tidak nyaman.",
+        dialogueSpeakerText = "我的肚子很饿。",
+        dialogueSpeakerPinyin = "Wǒ de dùzi hěn è.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "鼻子:bízi", "不:bù", "舒服。:shūfu.", "的:de"),
+        correctAnswer = "他,的,鼻子,不,舒服。",
+        audioToSpeak = "他的鼻子不舒服。"
+    ),
+    Exercise(
+        id = "u86_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的肚子很饿。",
+        targetPinyin = "Wǒ de dùzi hěn è.",
+        targetTranslation = "Perut saya sangat lapar.",
+        sentenceWithBlank = "____ 的 肚子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "饿。:è.", "很:hěn", "的:de"),
+        correctAnswer = "我,饿。",
+        audioToSpeak = "我的肚子很饿。"
+    ),
+    Exercise(
+        id = "u86_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的鼻子不舒服。",
+        targetPinyin = "Tā de bízi bù shūfu.",
+        targetTranslation = "Hidungnya tidak nyaman.",
+        sentenceWithBlank = "____ 的 鼻子 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "舒服。:shūfu.", "鼻子:bízi", "不:bù"),
+        correctAnswer = "他,舒服。",
+        audioToSpeak = "他的鼻子不舒服。"
+    ),
+    Exercise(
         id = "u86_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

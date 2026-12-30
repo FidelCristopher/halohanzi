@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u172_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "闭幕式非常精彩。",
+        targetPinyin = "Bìmùshì fēicháng jīngcǎi.",
+        targetTranslation = "Upacara penutupannya sangat meriah.",
+        dialogueSpeakerText = "大家称他老师。",
+        dialogueSpeakerPinyin = "Dàjiā chēng tā lǎoshī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("精彩。:jīngcǎi.", "闭幕式:Bìmùshì", "非常:fēicháng"),
+        correctAnswer = "闭幕式,非常,精彩。",
+        audioToSpeak = "闭幕式非常精彩。"
+    ),
+    Exercise(
+        id = "u172_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家称他老师。",
+        targetPinyin = "Dàjiā chēng tā lǎoshī.",
+        targetTranslation = "Semua orang memanggilnya guru.",
+        dialogueSpeakerText = "闭幕式非常精彩。",
+        dialogueSpeakerPinyin = "Bìmùshì fēicháng jīngcǎi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("称:chēng", "他:tā", "老师。:lǎoshī.", "大家:Dàjiā"),
+        correctAnswer = "大家,称,他,老师。",
+        audioToSpeak = "大家称他老师。"
+    ),
+    Exercise(
+        id = "u172_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "闭幕式非常精彩。",
+        targetPinyin = "Bìmùshì fēicháng jīngcǎi.",
+        targetTranslation = "Upacara penutupannya sangat meriah.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("闭幕式:Bìmùshì", "精彩。:jīngcǎi.", "非常:fēicháng", "称:chēng"),
+        correctAnswer = "闭幕式,精彩。",
+        audioToSpeak = "闭幕式非常精彩。"
+    ),
+    Exercise(
+        id = "u172_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家称他老师。",
+        targetPinyin = "Dàjiā chēng tā lǎoshī.",
+        targetTranslation = "Semua orang memanggilnya guru.",
+        sentenceWithBlank = "____ 称 他 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "老师。:lǎoshī.", "称:chēng", "他:tā"),
+        correctAnswer = "大家,老师。",
+        audioToSpeak = "大家称他老师。"
+    ),
+    Exercise(
         id = "u172_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

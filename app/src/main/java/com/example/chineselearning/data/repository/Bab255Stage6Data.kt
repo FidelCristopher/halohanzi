@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab255Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u255_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要踏实付出努力总会有回报的",
+        targetPinyin = "Zhǐyào tāshi fùchū nǔlì zǒnghuì yǒu huíbào de",
+        targetTranslation = "Asal berusaha dengan tekun, pasti akan ada hasilnya.",
+        dialogueSpeakerText = "这只小狗非常听话叫它坐下就坐下",
+        dialogueSpeakerPinyin = "Zhèzhī xiǎogǒu fēicháng tīnghuà jiàotā zuòxià jiù zuòxià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "只要:Zhǐyào", "努力:nǔlì", "回报:huíbào", "总会:zǒnghuì", "有:yǒu", "付出:fùchū", "踏实:tāshi"),
+        correctAnswer = "只要,踏实,付出,努力,总会,有,回报,的",
+        audioToSpeak = "只要踏实付出努力总会有回报的。"
+    ),
+    Exercise(
+        id = "u255_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只小狗非常听话叫它坐下就坐下",
+        targetPinyin = "Zhèzhī xiǎogǒu fēicháng tīnghuà jiàotā zuòxià jiù zuòxià",
+        targetTranslation = "Anak anjing ini sangat patuh, disuruh duduk langsung duduk.",
+        dialogueSpeakerText = "只要踏实付出努力总会有回报的",
+        dialogueSpeakerPinyin = "Zhǐyào tāshi fùchū nǔlì zǒnghuì yǒu huíbào de",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坐下:zuòxià", "小狗:xiǎogǒu", "这只:Zhèzhī", "叫它:jiàotā", "坐下:zuòxià", "就:jiù", "非常:fēicháng", "听话:tīnghuà"),
+        correctAnswer = "这只,小狗,非常,听话,叫它,坐下,就,坐下",
+        audioToSpeak = "这只小狗非常听话叫它坐下就坐下。"
+    ),
+    Exercise(
+        id = "u255_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要踏实付出努力总会有回报的",
+        targetPinyin = "Zhǐyào tāshi fùchū nǔlì zǒnghuì yǒu huíbào de",
+        targetTranslation = "Asal berusaha dengan tekun, pasti akan ada hasilnya.",
+        sentenceWithBlank = "____ 踏实 付出 努力 总会 有 回报 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "的:de", "努力:nǔlì", "回报:huíbào"),
+        correctAnswer = "只要,的",
+        audioToSpeak = "只要踏实付出努力总会有回报的。"
+    ),
+    Exercise(
+        id = "u255_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只小狗非常听话叫它坐下就坐下",
+        targetPinyin = "Zhèzhī xiǎogǒu fēicháng tīnghuà jiàotā zuòxià jiù zuòxià",
+        targetTranslation = "Anak anjing ini sangat patuh, disuruh duduk langsung duduk.",
+        sentenceWithBlank = "____ 小狗 非常 听话 叫它 坐下 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这只:Zhèzhī", "坐下:zuòxià", "小狗:xiǎogǒu", "叫它:jiàotā"),
+        correctAnswer = "这只,坐下",
+        audioToSpeak = "这只小狗非常听话叫它坐下就坐下。"
+    ),
+    Exercise(
         id = "u255_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

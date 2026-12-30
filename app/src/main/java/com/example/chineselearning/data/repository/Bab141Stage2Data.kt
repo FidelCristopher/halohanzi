@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u141_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请合理利用时间。",
+        targetPinyin = "Qǐng hélǐ lìyòng shíjiān.",
+        targetTranslation = "Gunakan waktu dengan bijak.",
+        dialogueSpeakerText = "大雨对出行不利。",
+        dialogueSpeakerPinyin = "Dàyǔ duì chūxíng búlì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("利用:lìyòng", "请:Qǐng", "时间。:shíjiān.", "合理:hélǐ"),
+        correctAnswer = "请,合理,利用,时间。",
+        audioToSpeak = "请合理利用时间。"
+    ),
+    Exercise(
+        id = "u141_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大雨对出行不利。",
+        targetPinyin = "Dàyǔ duì chūxíng búlì.",
+        targetTranslation = "Hujan deras tidak menguntungkan untuk bepergian.",
+        dialogueSpeakerText = "请合理利用时间。",
+        dialogueSpeakerPinyin = "Qǐng hélǐ lìyòng shíjiān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("对:duì", "出行:chūxíng", "不利。:búlì.", "大雨:Dàyǔ"),
+        correctAnswer = "大雨,对,出行,不利。",
+        audioToSpeak = "大雨对出行不利。"
+    ),
+    Exercise(
+        id = "u141_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请合理利用时间。",
+        targetPinyin = "Qǐng hélǐ lìyòng shíjiān.",
+        targetTranslation = "Gunakan waktu dengan bijak.",
+        sentenceWithBlank = "____ 合理 利用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "时间。:shíjiān.", "利用:lìyòng", "合理:hélǐ"),
+        correctAnswer = "请,时间。",
+        audioToSpeak = "请合理利用时间。"
+    ),
+    Exercise(
+        id = "u141_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大雨对出行不利。",
+        targetPinyin = "Dàyǔ duì chūxíng búlì.",
+        targetTranslation = "Hujan deras tidak menguntungkan untuk bepergian.",
+        sentenceWithBlank = "____ 对 出行 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大雨:Dàyǔ", "不利。:búlì.", "对:duì", "出行:chūxíng"),
+        correctAnswer = "大雨,不利。",
+        audioToSpeak = "大雨对出行不利。"
+    ),
+    Exercise(
         id = "u141_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

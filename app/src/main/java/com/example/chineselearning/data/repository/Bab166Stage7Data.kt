@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab166Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u166_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在这里迷路了。",
+        targetPinyin = "Wǒ zài zhèlǐ mílùle.",
+        targetTranslation = "Saya tersesat di sini.",
+        dialogueSpeakerText = "我想单独走走。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng dāndú zǒuzou.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:zhèlǐ", "我:Wǒ", "在:zài", "迷路了。:mílùle."),
+        correctAnswer = "我,在,这里,迷路了。",
+        audioToSpeak = "我在这里迷路了。"
+    ),
+    Exercise(
+        id = "u166_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想单独走走。",
+        targetPinyin = "Wǒ xiǎng dāndú zǒuzou.",
+        targetTranslation = "Saya ingin jalan-jalan sendirian.",
+        dialogueSpeakerText = "我在这里迷路了。",
+        dialogueSpeakerPinyin = "Wǒ zài zhèlǐ mílùle.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走走。:zǒuzou.", "单独:dāndú", "想:xiǎng", "我:Wǒ"),
+        correctAnswer = "我,想,单独,走走。",
+        audioToSpeak = "我想单独走走。"
+    ),
+    Exercise(
+        id = "u166_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在这里迷路了。",
+        targetPinyin = "Wǒ zài zhèlǐ mílùle.",
+        targetTranslation = "Saya tersesat di sini.",
+        sentenceWithBlank = "____ 在 这里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "迷路了。:mílùle.", "这里:zhèlǐ", "在:zài"),
+        correctAnswer = "我,迷路了。",
+        audioToSpeak = "我在这里迷路了。"
+    ),
+    Exercise(
+        id = "u166_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想单独走走。",
+        targetPinyin = "Wǒ xiǎng dāndú zǒuzou.",
+        targetTranslation = "Saya ingin jalan-jalan sendirian.",
+        sentenceWithBlank = "____ 想 单独 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "走走。:zǒuzou.", "单独:dāndú", "想:xiǎng"),
+        correctAnswer = "我,走走。",
+        audioToSpeak = "我想单独走走。"
+    ),
+    Exercise(
         id = "u166_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

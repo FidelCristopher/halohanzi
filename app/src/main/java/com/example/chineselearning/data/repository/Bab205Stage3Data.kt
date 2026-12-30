@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u205_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次比赛我们队的排名上升了三位",
+        targetPinyin = "Zhè cì bǐsài wǒmen duì de páimíng shàngshēng le sān wèi",
+        targetTranslation = "Di lomba kali ini peringkat tim kita naik tiga posisi.",
+        dialogueSpeakerText = "这条街道是以一位科学家的名字命名的",
+        dialogueSpeakerPinyin = "Zhè tiáo jiēdào shì yǐ yí wèi kēxuéjiā de míngzi mìngmíng de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "比赛:bǐsài", "位:wèi", "排名:páimíng", "我们:wǒmen", "队:duì", "三:sān", "上升:shàngshēng", "了:le", "的:de", "次:cì"),
+        correctAnswer = "这,次,比赛,我们,队,的,排名,上升,了,三,位",
+        audioToSpeak = "这次比赛我们队的排名上升了三位"
+    ),
+    Exercise(
+        id = "u205_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条街道是以一位科学家的名字命名的",
+        targetPinyin = "Zhè tiáo jiēdào shì yǐ yí wèi kēxuéjiā de míngzi mìngmíng de",
+        targetTranslation = "Jalan ini dinamai menurut nama seorang ilmuwan.",
+        dialogueSpeakerText = "这次比赛我们队的排名上升了三位",
+        dialogueSpeakerPinyin = "Zhè cì bǐsài wǒmen duì de páimíng shàngshēng le sān wèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("命名:mìngmíng", "以:yǐ", "名字:míngzi", "是:shì", "条:tiáo", "这:Zhè", "街道:jiēdào", "的:de", "一:yí", "位:wèi", "科学家:kēxuéjiā", "的:de"),
+        correctAnswer = "这,条,街道,是,以,一,位,科学家,的,名字,命名,的",
+        audioToSpeak = "这条街道是以一位科学家的名字命名的"
+    ),
+    Exercise(
+        id = "u205_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次比赛我们队的排名上升了三位",
+        targetPinyin = "Zhè cì bǐsài wǒmen duì de páimíng shàngshēng le sān wèi",
+        targetTranslation = "Di lomba kali ini peringkat tim kita naik tiga posisi.",
+        sentenceWithBlank = "____ 次 比赛 我们 队 的 排名 上升 了 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "位:wèi", "比赛:bǐsài", "排名:páimíng"),
+        correctAnswer = "这,位",
+        audioToSpeak = "这次比赛我们队的排名上升了三位"
+    ),
+    Exercise(
+        id = "u205_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条街道是以一位科学家的名字命名的",
+        targetPinyin = "Zhè tiáo jiēdào shì yǐ yí wèi kēxuéjiā de míngzi mìngmíng de",
+        targetTranslation = "Jalan ini dinamai menurut nama seorang ilmuwan.",
+        sentenceWithBlank = "____ 条 街道 是 以 一 位 科学家 的 名字 命名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的:de", "命名:mìngmíng", "以:yǐ"),
+        correctAnswer = "这,的",
+        audioToSpeak = "这条街道是以一位科学家的名字命名的"
+    ),
+    Exercise(
         id = "u205_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

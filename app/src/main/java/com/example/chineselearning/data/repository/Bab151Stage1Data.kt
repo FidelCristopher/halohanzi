@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u151_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请集中注意力。",
+        targetPinyin = "Qǐng jízhōng zhùyìlì.",
+        targetTranslation = "Tolong pusatkan perhatian.",
+        dialogueSpeakerText = "他正在专心看书。",
+        dialogueSpeakerPinyin = "Tā zhèngzài zhuānxīn kànshū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("集中:jízhōng", "请:Qǐng", "注意力。:zhùyìlì."),
+        correctAnswer = "请,集中,注意力。",
+        audioToSpeak = "请集中注意力。"
+    ),
+    Exercise(
+        id = "u151_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他正在专心看书。",
+        targetPinyin = "Tā zhèngzài zhuānxīn kànshū.",
+        targetTranslation = "Dia sedang tekun membaca buku.",
+        dialogueSpeakerText = "请集中注意力。",
+        dialogueSpeakerPinyin = "Qǐng jízhōng zhùyìlì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "专心:zhuānxīn", "他:Tā", "看书。:kànshū."),
+        correctAnswer = "他,正在,专心,看书。",
+        audioToSpeak = "他正在专心看书。"
+    ),
+    Exercise(
+        id = "u151_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请集中注意力。",
+        targetPinyin = "Qǐng jízhōng zhùyìlì.",
+        targetTranslation = "Tolong pusatkan perhatian.",
+        sentenceWithBlank = "____ 集中 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "注意力。:zhùyìlì.", "集中:jízhōng", "正在:zhèngzài"),
+        correctAnswer = "请,注意力。",
+        audioToSpeak = "请集中注意力。"
+    ),
+    Exercise(
+        id = "u151_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他正在专心看书。",
+        targetPinyin = "Tā zhèngzài zhuānxīn kànshū.",
+        targetTranslation = "Dia sedang tekun membaca buku.",
+        sentenceWithBlank = "____ 正在 专心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "看书。:kànshū.", "正在:zhèngzài", "专心:zhuānxīn"),
+        correctAnswer = "他,看书。",
+        audioToSpeak = "他正在专心看书。"
+    ),
+    Exercise(
         id = "u151_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

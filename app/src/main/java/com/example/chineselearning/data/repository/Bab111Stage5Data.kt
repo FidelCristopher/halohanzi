@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u111_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大妈，您好！",
+        targetPinyin = "Dàmā, nín hǎo!",
+        targetTranslation = "Halo, Bibi!",
+        dialogueSpeakerText = "姥爷喜欢喝茶。",
+        dialogueSpeakerPinyin = "Lǎoye xǐhuan hē chá.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大妈，:Dàmā,", "好！:hǎo!", "您:nín"),
+        correctAnswer = "大妈，,您,好！",
+        audioToSpeak = "大妈，您好！"
+    ),
+    Exercise(
+        id = "u111_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姥爷喜欢喝茶。",
+        targetPinyin = "Lǎoye xǐhuan hē chá.",
+        targetTranslation = "Kakek suka minum teh.",
+        dialogueSpeakerText = "大妈，您好！",
+        dialogueSpeakerPinyin = "Dàmā, nín hǎo!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("茶。:chá.", "喝:hē", "喜欢:xǐhuan", "姥爷:Lǎoye"),
+        correctAnswer = "姥爷,喜欢,喝,茶。",
+        audioToSpeak = "姥爷喜欢喝茶。"
+    ),
+    Exercise(
+        id = "u111_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大妈，您好！",
+        targetPinyin = "Dàmā, nín hǎo!",
+        targetTranslation = "Halo, Bibi!",
+        sentenceWithBlank = "____ 您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大妈，:Dàmā,", "好！:hǎo!", "您:nín", "茶。:chá."),
+        correctAnswer = "大妈，,好！",
+        audioToSpeak = "大妈，您好！"
+    ),
+    Exercise(
+        id = "u111_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姥爷喜欢喝茶。",
+        targetPinyin = "Lǎoye xǐhuan hē chá.",
+        targetTranslation = "Kakek suka minum teh.",
+        sentenceWithBlank = "____ 喜欢 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姥爷:Lǎoye", "茶。:chá.", "喝:hē", "喜欢:xǐhuan"),
+        correctAnswer = "姥爷,茶。",
+        audioToSpeak = "姥爷喜欢喝茶。"
+    ),
+    Exercise(
         id = "u111_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

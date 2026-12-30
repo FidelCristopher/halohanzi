@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u232_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件外套的材质摸起来很舒服",
+        targetPinyin = "Zhèjiàn wàitào de cáizhì mōqǐlái hěn shūfu",
+        targetTranslation = "Bahan jaket ini terasa sangat nyaman saat disentuh.",
+        dialogueSpeakerText = "工厂每天需要大量优质原材料",
+        dialogueSpeakerPinyin = "Gōngchǎng měitiān xūyào dàliàng yōuzhì yuáncáiliào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "外套:wàitào", "舒服:shūfu", "这件:Zhèjiàn", "摸起来:mōqǐlái", "材质:cáizhì", "的:de"),
+        correctAnswer = "这件,外套,的,材质,摸起来,很,舒服",
+        audioToSpeak = "这件外套的材质摸起来很舒服。"
+    ),
+    Exercise(
+        id = "u232_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工厂每天需要大量优质原材料",
+        targetPinyin = "Gōngchǎng měitiān xūyào dàliàng yōuzhì yuáncáiliào",
+        targetTranslation = "Pabrik setiap hari membutuhkan banyak bahan mentah berkualitas.",
+        dialogueSpeakerText = "这件外套的材质摸起来很舒服",
+        dialogueSpeakerPinyin = "Zhèjiàn wàitào de cáizhì mōqǐlái hěn shūfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("原材料:yuáncáiliào", "大量:dàliàng", "每天:měitiān", "工厂:Gōngchǎng", "优质:yōuzhì", "需要:xūyào"),
+        correctAnswer = "工厂,每天,需要,大量,优质,原材料",
+        audioToSpeak = "工厂每天需要大量优质原材料。"
+    ),
+    Exercise(
+        id = "u232_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件外套的材质摸起来很舒服",
+        targetPinyin = "Zhèjiàn wàitào de cáizhì mōqǐlái hěn shūfu",
+        targetTranslation = "Bahan jaket ini terasa sangat nyaman saat disentuh.",
+        sentenceWithBlank = "____ 外套 的 材质 摸起来 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件:Zhèjiàn", "舒服:shūfu", "很:hěn", "外套:wàitào"),
+        correctAnswer = "这件,舒服",
+        audioToSpeak = "这件外套的材质摸起来很舒服。"
+    ),
+    Exercise(
+        id = "u232_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工厂每天需要大量优质原材料",
+        targetPinyin = "Gōngchǎng měitiān xūyào dàliàng yōuzhì yuáncáiliào",
+        targetTranslation = "Pabrik setiap hari membutuhkan banyak bahan mentah berkualitas.",
+        sentenceWithBlank = "____ 每天 需要 大量 优质 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工厂:Gōngchǎng", "原材料:yuáncáiliào", "大量:dàliàng", "每天:měitiān"),
+        correctAnswer = "工厂,原材料",
+        audioToSpeak = "工厂每天需要大量优质原材料。"
+    ),
+    Exercise(
         id = "u232_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

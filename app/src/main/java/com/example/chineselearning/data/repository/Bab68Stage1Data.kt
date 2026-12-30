@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u68_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你在哪个部门？",
+        targetPinyin = "Nǐ zài nǎge bùmén?",
+        targetTranslation = "Kamu di departemen mana?",
+        dialogueSpeakerText = "我们是一组。",
+        dialogueSpeakerPinyin = "Wǒmen shì yī zǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "在:zài", "哪个:nǎge", "部门？:bùmén?"),
+        correctAnswer = "你,在,哪个,部门？",
+        audioToSpeak = "你在哪个部门？"
+    ),
+    Exercise(
+        id = "u68_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们是一组。",
+        targetPinyin = "Wǒmen shì yī zǔ.",
+        targetTranslation = "Kita satu kelompok.",
+        dialogueSpeakerText = "你在哪个部门？",
+        dialogueSpeakerPinyin = "Nǐ zài nǎge bùmén?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:yī", "我们:Wǒmen", "组。:zǔ.", "是:shì"),
+        correctAnswer = "我们,是,一,组。",
+        audioToSpeak = "我们是一组。"
+    ),
+    Exercise(
+        id = "u68_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你在哪个部门？",
+        targetPinyin = "Nǐ zài nǎge bùmén?",
+        targetTranslation = "Kamu di departemen mana?",
+        sentenceWithBlank = "____ 在 哪个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "部门？:bùmén?", "在:zài", "哪个:nǎge"),
+        correctAnswer = "你,部门？",
+        audioToSpeak = "你在哪个部门？"
+    ),
+    Exercise(
+        id = "u68_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们是一组。",
+        targetPinyin = "Wǒmen shì yī zǔ.",
+        targetTranslation = "Kita satu kelompok.",
+        sentenceWithBlank = "____ 是 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "组。:zǔ.", "一:yī", "是:shì"),
+        correctAnswer = "我们,组。",
+        audioToSpeak = "我们是一组。"
+    ),
+    Exercise(
         id = "u68_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u245_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请各位游客紧紧跟随导游不要掉队",
+        targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
+        targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+        dialogueSpeakerText = "叫错别人的名字真是太尴尬了",
+        dialogueSpeakerPinyin = "Jiàocuò biérén de míngzi zhēnshì tài gāngà le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "不要:búyào", "掉队:diàoduì", "游客:yóukè", "各位:gèwèi", "紧紧:jǐnjǐn", "跟随:gēnsuí", "导游:dǎoyóu"),
+        correctAnswer = "请,各位,游客,紧紧,跟随,导游,不要,掉队",
+        audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "叫错别人的名字真是太尴尬了",
+        targetPinyin = "Jiàocuò biérén de míngzi zhēnshì tài gāngà le",
+        targetTranslation = "Salah memanggil nama orang lain sungguh sangat canggung.",
+        dialogueSpeakerText = "请各位游客紧紧跟随导游不要掉队",
+        dialogueSpeakerPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "尴尬:gāngà", "真是:zhēnshì", "叫错:Jiàocuò", "的:de", "别人:biérén", "名字:míngzi", "太:tài"),
+        correctAnswer = "叫错,别人,的,名字,真是,太,尴尬,了",
+        audioToSpeak = "叫错别人的名字真是太尴尬了。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请各位游客紧紧跟随导游不要掉队",
+        targetPinyin = "Qǐng gèwèi yóukè jǐnjǐn gēnsuí dǎoyóu búyào diàoduì",
+        targetTranslation = "Mohon para wisatawan mengikuti pemandu dengan dekat agar tidak tertinggal.",
+        sentenceWithBlank = "____ 各位 游客 紧紧 跟随 导游 不要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "掉队:diàoduì", "不要:búyào", "游客:yóukè"),
+        correctAnswer = "请,掉队",
+        audioToSpeak = "请各位游客紧紧跟随导游不要掉队。"
+    ),
+    Exercise(
+        id = "u245_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "叫错别人的名字真是太尴尬了",
+        targetPinyin = "Jiàocuò biérén de míngzi zhēnshì tài gāngà le",
+        targetTranslation = "Salah memanggil nama orang lain sungguh sangat canggung.",
+        sentenceWithBlank = "____ 别人 的 名字 真是 太 尴尬 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("叫错:Jiàocuò", "了:le", "尴尬:gāngà", "真是:zhēnshì"),
+        correctAnswer = "叫错,了",
+        audioToSpeak = "叫错别人的名字真是太尴尬了。"
+    ),
+    Exercise(
         id = "u245_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

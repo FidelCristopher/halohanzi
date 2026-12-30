@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab124Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u124_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有大型超市。",
+        targetPinyin = "Zhèlǐ yǒu dàxíng chāoshì.",
+        targetTranslation = "Di sini ada supermarket berskala besar.",
+        dialogueSpeakerText = "五大于三。",
+        dialogueSpeakerPinyin = "Wǔ dàyú sān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "这里:Zhèlǐ", "大型:dàxíng", "超市。:chāoshì."),
+        correctAnswer = "这里,有,大型,超市。",
+        audioToSpeak = "这里有大型超市。"
+    ),
+    Exercise(
+        id = "u124_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "五大于三。",
+        targetPinyin = "Wǔ dàyú sān.",
+        targetTranslation = "Lima lebih besar dari tiga.",
+        dialogueSpeakerText = "这里有大型超市。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu dàxíng chāoshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("五:Wǔ", "三。:sān.", "大于:dàyú"),
+        correctAnswer = "五,大于,三。",
+        audioToSpeak = "五大于三。"
+    ),
+    Exercise(
+        id = "u124_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有大型超市。",
+        targetPinyin = "Zhèlǐ yǒu dàxíng chāoshì.",
+        targetTranslation = "Di sini ada supermarket berskala besar.",
+        sentenceWithBlank = "____ 有 大型 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "超市。:chāoshì.", "有:yǒu", "大型:dàxíng"),
+        correctAnswer = "这里,超市。",
+        audioToSpeak = "这里有大型超市。"
+    ),
+    Exercise(
+        id = "u124_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "五大于三。",
+        targetPinyin = "Wǔ dàyú sān.",
+        targetTranslation = "Lima lebih besar dari tiga.",
+        sentenceWithBlank = "____ 大于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("五:Wǔ", "三。:sān.", "大于:dàyú", "有:yǒu"),
+        correctAnswer = "五,三。",
+        audioToSpeak = "五大于三。"
+    ),
+    Exercise(
         id = "u124_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

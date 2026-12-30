@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab156Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u156_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "记者采访了他。",
+        targetPinyin = "Jìzhě cǎifǎng le tā.",
+        targetTranslation = "Wartawan mewawancarainya.",
+        dialogueSpeakerText = "我请求你帮忙。",
+        dialogueSpeakerPinyin = "Wǒ qǐngqiú nǐ bāngmáng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "记者:Jìzhě", "采访:cǎifǎng", "他。:tā."),
+        correctAnswer = "记者,采访,了,他。",
+        audioToSpeak = "记者采访了他。"
+    ),
+    Exercise(
+        id = "u156_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我请求你帮忙。",
+        targetPinyin = "Wǒ qǐngqiú nǐ bāngmáng.",
+        targetTranslation = "Saya memohon bantuanmu.",
+        dialogueSpeakerText = "记者采访了他。",
+        dialogueSpeakerPinyin = "Jìzhě cǎifǎng le tā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "我:Wǒ", "帮忙。:bāngmáng.", "请求:qǐngqiú"),
+        correctAnswer = "我,请求,你,帮忙。",
+        audioToSpeak = "我请求你帮忙。"
+    ),
+    Exercise(
+        id = "u156_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "记者采访了他。",
+        targetPinyin = "Jìzhě cǎifǎng le tā.",
+        targetTranslation = "Wartawan mewawancarainya.",
+        sentenceWithBlank = "____ 采访 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("记者:Jìzhě", "他。:tā.", "了:le", "采访:cǎifǎng"),
+        correctAnswer = "记者,他。",
+        audioToSpeak = "记者采访了他。"
+    ),
+    Exercise(
+        id = "u156_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我请求你帮忙。",
+        targetPinyin = "Wǒ qǐngqiú nǐ bāngmáng.",
+        targetTranslation = "Saya memohon bantuanmu.",
+        sentenceWithBlank = "____ 请求 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "帮忙。:bāngmáng.", "你:nǐ", "请求:qǐngqiú"),
+        correctAnswer = "我,帮忙。",
+        audioToSpeak = "我请求你帮忙。"
+    ),
+    Exercise(
         id = "u156_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

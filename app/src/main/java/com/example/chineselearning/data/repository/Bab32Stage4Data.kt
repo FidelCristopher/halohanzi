@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u32_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "走累了歇歇脚",
+        targetPinyin = "Zǒu lèi le xiēxie jiǎo",
+        targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
+        dialogueSpeakerText = "这双鞋大小合适",
+        dialogueSpeakerPinyin = "Zhè shuāng xié dàxiǎo héshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("累:lèi", "脚:jiǎo", "走:Zǒu", "歇歇:xiēxie", "了:le"),
+        correctAnswer = "走,累,了,歇歇,脚",
+        audioToSpeak = "走累了歇歇脚。"
+    ),
+    Exercise(
+        id = "u32_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这双鞋大小合适",
+        targetPinyin = "Zhè shuāng xié dàxiǎo héshì",
+        targetTranslation = "Sepatu ini ukurannya pas.",
+        dialogueSpeakerText = "走累了歇歇脚",
+        dialogueSpeakerPinyin = "Zǒu lèi le xiēxie jiǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "大小:dàxiǎo", "合适:héshì", "双:shuāng", "鞋:xié"),
+        correctAnswer = "这,双,鞋,大小,合适",
+        audioToSpeak = "这双鞋大小合适。"
+    ),
+    Exercise(
+        id = "u32_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "走累了歇歇脚",
+        targetPinyin = "Zǒu lèi le xiēxie jiǎo",
+        targetTranslation = "Capek berjalan, istirahatkan kaki sebentar.",
+        sentenceWithBlank = "____ 累 了 歇歇 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("走:Zǒu", "脚:jiǎo", "累:lèi", "歇歇:xiēxie"),
+        correctAnswer = "走,脚",
+        audioToSpeak = "走累了歇歇脚。"
+    ),
+    Exercise(
+        id = "u32_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这双鞋大小合适",
+        targetPinyin = "Zhè shuāng xié dàxiǎo héshì",
+        targetTranslation = "Sepatu ini ukurannya pas.",
+        sentenceWithBlank = "____ 双 鞋 大小 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "合适:héshì", "大小:dàxiǎo", "双:shuāng"),
+        correctAnswer = "这,合适",
+        audioToSpeak = "这双鞋大小合适。"
+    ),
+    Exercise(
         id = "u32_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u183_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请大家保持安静。",
+        targetPinyin = "Qǐng dàjiā bǎochí ānjìng.",
+        targetTranslation = "Mohon semuanya menjaga ketenangan.",
+        dialogueSpeakerText = "大雨持续了三天。",
+        dialogueSpeakerPinyin = "Dàyǔ chíxù le sāntiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "安静。:ānjìng.", "大家:dàjiā", "保持:bǎochí"),
+        correctAnswer = "请,大家,保持,安静。",
+        audioToSpeak = "请大家保持安静。"
+    ),
+    Exercise(
+        id = "u183_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大雨持续了三天。",
+        targetPinyin = "Dàyǔ chíxù le sāntiān.",
+        targetTranslation = "Hujan deras berlangsung selama tiga hari.",
+        dialogueSpeakerText = "请大家保持安静。",
+        dialogueSpeakerPinyin = "Qǐng dàjiā bǎochí ānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "持续:chíxù", "三天。:sāntiān.", "大雨:Dàyǔ"),
+        correctAnswer = "大雨,持续,了,三天。",
+        audioToSpeak = "大雨持续了三天。"
+    ),
+    Exercise(
+        id = "u183_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请大家保持安静。",
+        targetPinyin = "Qǐng dàjiā bǎochí ānjìng.",
+        targetTranslation = "Mohon semuanya menjaga ketenangan.",
+        sentenceWithBlank = "____ 大家 保持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "安静。:ānjìng.", "大家:dàjiā", "保持:bǎochí"),
+        correctAnswer = "请,安静。",
+        audioToSpeak = "请大家保持安静。"
+    ),
+    Exercise(
+        id = "u183_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大雨持续了三天。",
+        targetPinyin = "Dàyǔ chíxù le sāntiān.",
+        targetTranslation = "Hujan deras berlangsung selama tiga hari.",
+        sentenceWithBlank = "____ 持续 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大雨:Dàyǔ", "三天。:sāntiān.", "了:le", "持续:chíxù"),
+        correctAnswer = "大雨,三天。",
+        audioToSpeak = "大雨持续了三天。"
+    ),
+    Exercise(
         id = "u183_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

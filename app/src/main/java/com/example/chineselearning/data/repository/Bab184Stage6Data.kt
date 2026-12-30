@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u184_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们班大多是女生。",
+        targetPinyin = "Wǒmen bān dàduō shì nǚshēng.",
+        targetTranslation = "Kelas kami sebagian besar perempuan.",
+        dialogueSpeakerText = "公园里游客众多。",
+        dialogueSpeakerPinyin = "Gōngyuán lǐ yóukè zhòngduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("班:bān", "女生。:nǚshēng.", "大多:dàduō", "是:shì", "我们:Wǒmen"),
+        correctAnswer = "我们,班,大多,是,女生。",
+        audioToSpeak = "我们班大多是女生。"
+    ),
+    Exercise(
+        id = "u184_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园里游客众多。",
+        targetPinyin = "Gōngyuán lǐ yóukè zhòngduō.",
+        targetTranslation = "Di taman pengunjungnya sangat banyak.",
+        dialogueSpeakerText = "我们班大多是女生。",
+        dialogueSpeakerPinyin = "Wǒmen bān dàduō shì nǚshēng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("游客:yóukè", "公园:Gōngyuán", "众多。:zhòngduō.", "里:lǐ"),
+        correctAnswer = "公园,里,游客,众多。",
+        audioToSpeak = "公园里游客众多。"
+    ),
+    Exercise(
+        id = "u184_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们班大多是女生。",
+        targetPinyin = "Wǒmen bān dàduō shì nǚshēng.",
+        targetTranslation = "Kelas kami sebagian besar perempuan.",
+        sentenceWithBlank = "____ 班 大多 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "女生。:nǚshēng.", "班:bān", "大多:dàduō"),
+        correctAnswer = "我们,女生。",
+        audioToSpeak = "我们班大多是女生。"
+    ),
+    Exercise(
+        id = "u184_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园里游客众多。",
+        targetPinyin = "Gōngyuán lǐ yóukè zhòngduō.",
+        targetTranslation = "Di taman pengunjungnya sangat banyak.",
+        sentenceWithBlank = "____ 里 游客 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "众多。:zhòngduō.", "游客:yóukè", "里:lǐ"),
+        correctAnswer = "公园,众多。",
+        audioToSpeak = "公园里游客众多。"
+    ),
+    Exercise(
         id = "u184_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

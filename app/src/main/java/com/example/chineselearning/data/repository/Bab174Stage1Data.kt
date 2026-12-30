@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u174_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是一座古城。",
+        targetPinyin = "Zhèshì yízuò gǔchéng.",
+        targetTranslation = "Ini adalah sebuah kota kuno.",
+        dialogueSpeakerText = "这个故事很古老。",
+        dialogueSpeakerPinyin = "Zhège gùshi hěn gǔlǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一座:yízuò", "这是:Zhèshì", "古城。:gǔchéng."),
+        correctAnswer = "这是,一座,古城。",
+        audioToSpeak = "这是一座古城。"
+    ),
+    Exercise(
+        id = "u174_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事很古老。",
+        targetPinyin = "Zhège gùshi hěn gǔlǎo.",
+        targetTranslation = "Cerita ini sangat kuno.",
+        dialogueSpeakerText = "这是一座古城。",
+        dialogueSpeakerPinyin = "Zhèshì yízuò gǔchéng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "很:hěn", "故事:gùshi", "古老。:gǔlǎo."),
+        correctAnswer = "这个,故事,很,古老。",
+        audioToSpeak = "这个故事很古老。"
+    ),
+    Exercise(
+        id = "u174_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是一座古城。",
+        targetPinyin = "Zhèshì yízuò gǔchéng.",
+        targetTranslation = "Ini adalah sebuah kota kuno.",
+        sentenceWithBlank = "____ 一座 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "古城。:gǔchéng.", "一座:yízuò", "这个:Zhège"),
+        correctAnswer = "这是,古城。",
+        audioToSpeak = "这是一座古城。"
+    ),
+    Exercise(
+        id = "u174_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事很古老。",
+        targetPinyin = "Zhège gùshi hěn gǔlǎo.",
+        targetTranslation = "Cerita ini sangat kuno.",
+        sentenceWithBlank = "____ 故事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "古老。:gǔlǎo.", "很:hěn", "故事:gùshi"),
+        correctAnswer = "这个,古老。",
+        audioToSpeak = "这个故事很古老。"
+    ),
+    Exercise(
         id = "u174_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

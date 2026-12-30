@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u42_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "文件已经发给你了",
+        targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
+        targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
+        dialogueSpeakerText = "请核对一下参会名单",
+        dialogueSpeakerPinyin = "Qǐng héduì yíxià cānhuì míngdān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("已经:yǐjīng", "你:nǐ", "了:le", "文件:Wénjiàn", "发给:fāgěi"),
+        correctAnswer = "文件,已经,发给,你,了",
+        audioToSpeak = "文件已经发给你了。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请核对一下参会名单",
+        targetPinyin = "Qǐng héduì yíxià cānhuì míngdān",
+        targetTranslation = "Tolong periksa ulang daftar nama peserta rapat.",
+        dialogueSpeakerText = "文件已经发给你了",
+        dialogueSpeakerPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("参会:cānhuì", "请:Qǐng", "核对:héduì", "一下:yíxià", "名单:míngdān"),
+        correctAnswer = "请,核对,一下,参会,名单",
+        audioToSpeak = "请核对一下参会名单。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "文件已经发给你了",
+        targetPinyin = "Wénjiàn yǐjīng fāgěi nǐ le",
+        targetTranslation = "Dokumen sudah dikirimkan kepada kamu.",
+        sentenceWithBlank = "____ 已经 发给 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("文件:Wénjiàn", "了:le", "已经:yǐjīng", "你:nǐ"),
+        correctAnswer = "文件,了",
+        audioToSpeak = "文件已经发给你了。"
+    ),
+    Exercise(
+        id = "u42_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请核对一下参会名单",
+        targetPinyin = "Qǐng héduì yíxià cānhuì míngdān",
+        targetTranslation = "Tolong periksa ulang daftar nama peserta rapat.",
+        sentenceWithBlank = "____ 核对 一下 参会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "名单:míngdān", "参会:cānhuì", "核对:héduì"),
+        correctAnswer = "请,名单",
+        audioToSpeak = "请核对一下参会名单。"
+    ),
+    Exercise(
         id = "u42_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

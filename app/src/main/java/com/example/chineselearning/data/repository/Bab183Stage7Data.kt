@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u183_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事很完整。",
+        targetPinyin = "Zhè gè gùshi hěn wánzhěng.",
+        targetTranslation = "Cerita ini sangat lengkap.",
+        dialogueSpeakerText = "这个价格很合理。",
+        dialogueSpeakerPinyin = "Zhè gè jiàgé hěn hélǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("故事:gùshi", "完整。:wánzhěng.", "很:hěn", "这:Zhè", "个:gè"),
+        correctAnswer = "这,个,故事,很,完整。",
+        audioToSpeak = "这个故事很完整。"
+    ),
+    Exercise(
+        id = "u183_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个价格很合理。",
+        targetPinyin = "Zhè gè jiàgé hěn hélǐ.",
+        targetTranslation = "Harga ini sangat masuk akal.",
+        dialogueSpeakerText = "这个故事很完整。",
+        dialogueSpeakerPinyin = "Zhè gè gùshi hěn wánzhěng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "个:gè", "合理。:hélǐ.", "价格:jiàgé", "很:hěn"),
+        correctAnswer = "这,个,价格,很,合理。",
+        audioToSpeak = "这个价格很合理。"
+    ),
+    Exercise(
+        id = "u183_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事很完整。",
+        targetPinyin = "Zhè gè gùshi hěn wánzhěng.",
+        targetTranslation = "Cerita ini sangat lengkap.",
+        sentenceWithBlank = "____ 个 故事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "完整。:wánzhěng.", "故事:gùshi", "很:hěn"),
+        correctAnswer = "这,完整。",
+        audioToSpeak = "这个故事很完整。"
+    ),
+    Exercise(
+        id = "u183_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个价格很合理。",
+        targetPinyin = "Zhè gè jiàgé hěn hélǐ.",
+        targetTranslation = "Harga ini sangat masuk akal.",
+        sentenceWithBlank = "____ 个 价格 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "合理。:hélǐ.", "个:gè", "价格:jiàgé"),
+        correctAnswer = "这,合理。",
+        audioToSpeak = "这个价格很合理。"
+    ),
+    Exercise(
         id = "u183_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

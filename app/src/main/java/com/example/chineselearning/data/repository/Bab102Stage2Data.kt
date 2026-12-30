@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u102_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影很好看。",
+        targetPinyin = "Zhè bù diànyǐng hěn hǎokàn.",
+        targetTranslation = "Film ini sangat bagus ditonton.",
+        dialogueSpeakerText = "这首歌很好听。",
+        dialogueSpeakerPinyin = "Zhè shǒu gē hěn hǎotīng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电影:diànyǐng", "部:bù", "很:hěn", "好看。:hǎokàn.", "这:Zhè"),
+        correctAnswer = "这,部,电影,很,好看。",
+        audioToSpeak = "这部电影很好看。"
+    ),
+    Exercise(
+        id = "u102_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌很好听。",
+        targetPinyin = "Zhè shǒu gē hěn hǎotīng.",
+        targetTranslation = "Lagu ini sangat enak didengar.",
+        dialogueSpeakerText = "这部电影很好看。",
+        dialogueSpeakerPinyin = "Zhè bù diànyǐng hěn hǎokàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好听。:hǎotīng.", "首:shǒu", "很:hěn", "这:Zhè", "歌:gē"),
+        correctAnswer = "这,首,歌,很,好听。",
+        audioToSpeak = "这首歌很好听。"
+    ),
+    Exercise(
+        id = "u102_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影很好看。",
+        targetPinyin = "Zhè bù diànyǐng hěn hǎokàn.",
+        targetTranslation = "Film ini sangat bagus ditonton.",
+        sentenceWithBlank = "____ 部 电影 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好看。:hǎokàn.", "电影:diànyǐng", "部:bù"),
+        correctAnswer = "这,好看。",
+        audioToSpeak = "这部电影很好看。"
+    ),
+    Exercise(
+        id = "u102_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌很好听。",
+        targetPinyin = "Zhè shǒu gē hěn hǎotīng.",
+        targetTranslation = "Lagu ini sangat enak didengar.",
+        sentenceWithBlank = "____ 首 歌 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好听。:hǎotīng.", "首:shǒu", "很:hěn"),
+        correctAnswer = "这,好听。",
+        audioToSpeak = "这首歌很好听。"
+    ),
+    Exercise(
         id = "u102_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

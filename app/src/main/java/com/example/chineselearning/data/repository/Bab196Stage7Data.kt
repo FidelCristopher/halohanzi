@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab196Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u196_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "行李箱的轮子坏了得去修一下",
+        targetPinyin = "Xínglixiāng de lúnzi huài le děi qù xiū yíxià",
+        targetTranslation = "Roda koper rusak, harus segera diperbaiki.",
+        dialogueSpeakerText = "下完棋请把棋子收进盒子里",
+        dialogueSpeakerPinyin = "Xià wán qí qǐng bǎ qízǐ shōu jìn hézi lǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坏:huài", "一下:yíxià", "的:de", "修:xiū", "轮子:lúnzi", "行李箱:Xínglixiāng", "去:qù", "了:le", "得:děi"),
+        correctAnswer = "行李箱,的,轮子,坏,了,得,去,修,一下",
+        audioToSpeak = "行李箱的轮子坏了得去修一下"
+    ),
+    Exercise(
+        id = "u196_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下完棋请把棋子收进盒子里",
+        targetPinyin = "Xià wán qí qǐng bǎ qízǐ shōu jìn hézi lǐ",
+        targetTranslation = "Selesai main catur tolong simpan bidak ke dalam kotak.",
+        dialogueSpeakerText = "行李箱的轮子坏了得去修一下",
+        dialogueSpeakerPinyin = "Xínglixiāng de lúnzi huài le děi qù xiū yíxià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下:Xià", "请:qǐng", "完:wán", "把:bǎ", "进:jìn", "棋:qí", "棋子:qízǐ", "盒子:hézi", "里:lǐ", "收:shōu"),
+        correctAnswer = "下,完,棋,请,把,棋子,收,进,盒子,里",
+        audioToSpeak = "下完棋请把棋子收进盒子里"
+    ),
+    Exercise(
+        id = "u196_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "行李箱的轮子坏了得去修一下",
+        targetPinyin = "Xínglixiāng de lúnzi huài le děi qù xiū yíxià",
+        targetTranslation = "Roda koper rusak, harus segera diperbaiki.",
+        sentenceWithBlank = "____ 的 轮子 坏 了 得 去 修 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("行李箱:Xínglixiāng", "一下:yíxià", "坏:huài", "的:de"),
+        correctAnswer = "行李箱,一下",
+        audioToSpeak = "行李箱的轮子坏了得去修一下"
+    ),
+    Exercise(
+        id = "u196_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下完棋请把棋子收进盒子里",
+        targetPinyin = "Xià wán qí qǐng bǎ qízǐ shōu jìn hézi lǐ",
+        targetTranslation = "Selesai main catur tolong simpan bidak ke dalam kotak.",
+        sentenceWithBlank = "____ 完 棋 请 把 棋子 收 进 盒子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下:Xià", "里:lǐ", "请:qǐng", "完:wán"),
+        correctAnswer = "下,里",
+        audioToSpeak = "下完棋请把棋子收进盒子里"
+    ),
+    Exercise(
         id = "u196_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

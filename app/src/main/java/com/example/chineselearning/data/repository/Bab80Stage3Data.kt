@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u80_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸在修自行车。",
+        targetPinyin = "Bàba zài xiū zìxíngchē.",
+        targetTranslation = "Ayah sedang memperbaiki sepeda.",
+        dialogueSpeakerText = "他会修理电脑。",
+        dialogueSpeakerPinyin = "Tā huì xiūlǐ diànnǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爸爸:Bàba", "自行车。:zìxíngchē.", "修:xiū", "在:zài"),
+        correctAnswer = "爸爸,在,修,自行车。",
+        audioToSpeak = "爸爸在修自行车。"
+    ),
+    Exercise(
+        id = "u80_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他会修理电脑。",
+        targetPinyin = "Tā huì xiūlǐ diànnǎo.",
+        targetTranslation = "Dia bisa memperbaiki komputer.",
+        dialogueSpeakerText = "爸爸在修自行车。",
+        dialogueSpeakerPinyin = "Bàba zài xiū zìxíngchē.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("修理:xiūlǐ", "他:Tā", "会:huì", "电脑。:diànnǎo."),
+        correctAnswer = "他,会,修理,电脑。",
+        audioToSpeak = "他会修理电脑。"
+    ),
+    Exercise(
+        id = "u80_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸在修自行车。",
+        targetPinyin = "Bàba zài xiū zìxíngchē.",
+        targetTranslation = "Ayah sedang memperbaiki sepeda.",
+        sentenceWithBlank = "____ 在 修 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "自行车。:zìxíngchē.", "修:xiū", "在:zài"),
+        correctAnswer = "爸爸,自行车。",
+        audioToSpeak = "爸爸在修自行车。"
+    ),
+    Exercise(
+        id = "u80_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他会修理电脑。",
+        targetPinyin = "Tā huì xiūlǐ diànnǎo.",
+        targetTranslation = "Dia bisa memperbaiki komputer.",
+        sentenceWithBlank = "____ 会 修理 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "电脑。:diànnǎo.", "修理:xiūlǐ", "会:huì"),
+        correctAnswer = "他,电脑。",
+        audioToSpeak = "他会修理电脑。"
+    ),
+    Exercise(
         id = "u80_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

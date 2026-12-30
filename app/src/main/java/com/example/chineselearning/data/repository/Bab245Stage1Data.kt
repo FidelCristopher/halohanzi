@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u245_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这批货物昨晚已经全部运进仓库",
+        targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
+        targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+        dialogueSpeakerText = "红酒最好储存在阴凉干燥的地方",
+        dialogueSpeakerPinyin = "Hóngjiǔ zuìhǎo chǔcún zài yīnliáng gānzào de dìfang",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("昨晚:zuówǎn", "仓库:cāngkù", "全部:quánbù", "运进:yùnjìn", "货物:huòwù", "已经:yǐjīng", "这批:Zhèpī"),
+        correctAnswer = "这批,货物,昨晚,已经,全部,运进,仓库",
+        audioToSpeak = "这批货物昨晚已经全部运进仓库。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "红酒最好储存在阴凉干燥的地方",
+        targetPinyin = "Hóngjiǔ zuìhǎo chǔcún zài yīnliáng gānzào de dìfang",
+        targetTranslation = "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
+        dialogueSpeakerText = "这批货物昨晚已经全部运进仓库",
+        dialogueSpeakerPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("阴凉:yīnliáng", "地方:dìfang", "干燥:gānzào", "红酒:Hóngjiǔ", "最好:zuìhǎo", "在:zài", "的:de", "储存:chǔcún"),
+        correctAnswer = "红酒,最好,储存,在,阴凉,干燥,的,地方",
+        audioToSpeak = "红酒最好储存在阴凉干燥的地方。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这批货物昨晚已经全部运进仓库",
+        targetPinyin = "Zhèpī huòwù zuówǎn yǐjīng quánbù yùnjìn cāngkù",
+        targetTranslation = "Barang-barang ini semalam sudah semuanya masuk ke gudang.",
+        sentenceWithBlank = "____ 货物 昨晚 已经 全部 运进 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这批:Zhèpī", "仓库:cāngkù", "昨晚:zuówǎn", "全部:quánbù"),
+        correctAnswer = "这批,仓库",
+        audioToSpeak = "这批货物昨晚已经全部运进仓库。"
+    ),
+    Exercise(
+        id = "u245_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "红酒最好储存在阴凉干燥的地方",
+        targetPinyin = "Hóngjiǔ zuìhǎo chǔcún zài yīnliáng gānzào de dìfang",
+        targetTranslation = "Anggur merah paling baik disimpan di tempat yang sejuk dan kering.",
+        sentenceWithBlank = "____ 最好 储存 在 阴凉 干燥 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("红酒:Hóngjiǔ", "地方:dìfang", "阴凉:yīnliáng", "干燥:gānzào"),
+        correctAnswer = "红酒,地方",
+        audioToSpeak = "红酒最好储存在阴凉干燥的地方。"
+    ),
+    Exercise(
         id = "u245_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

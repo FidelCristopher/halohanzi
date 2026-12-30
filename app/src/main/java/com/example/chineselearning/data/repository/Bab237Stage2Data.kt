@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u237_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "买团体门票可以享受八折优惠",
+        targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
+        targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+        dialogueSpeakerText = "中秋节是全家人团圆的好日子",
+        dialogueSpeakerPinyin = "Zhōngqiūjié shì quánjiārén tuányuán de hǎo rìzi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("可以:kěyǐ", "八折:bāzhé", "买:Mǎi", "团体:tuántǐ", "优惠:yōuhuì", "享受:xiǎngshòu", "门票:ménpiào"),
+        correctAnswer = "买,团体,门票,可以,享受,八折,优惠",
+        audioToSpeak = "买团体门票可以享受八折优惠。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中秋节是全家人团圆的好日子",
+        targetPinyin = "Zhōngqiūjié shì quánjiārén tuányuán de hǎo rìzi",
+        targetTranslation = "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
+        dialogueSpeakerText = "买团体门票可以享受八折优惠",
+        dialogueSpeakerPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("团圆:tuányuán", "中秋节:Zhōngqiūjié", "是:shì", "全家人:quánjiārén", "日子:rìzi", "的:de", "好:hǎo"),
+        correctAnswer = "中秋节,是,全家人,团圆,的,好,日子",
+        audioToSpeak = "中秋节是全家人团圆的好日子。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "买团体门票可以享受八折优惠",
+        targetPinyin = "Mǎi tuántǐ ménpiào kěyǐ xiǎngshòu bāzhé yōuhuì",
+        targetTranslation = "Membeli tiket rombongan bisa mendapat diskon dua puluh persen.",
+        sentenceWithBlank = "____ 团体 门票 可以 享受 八折 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("买:Mǎi", "优惠:yōuhuì", "可以:kěyǐ", "八折:bāzhé"),
+        correctAnswer = "买,优惠",
+        audioToSpeak = "买团体门票可以享受八折优惠。"
+    ),
+    Exercise(
+        id = "u237_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中秋节是全家人团圆的好日子",
+        targetPinyin = "Zhōngqiūjié shì quánjiārén tuányuán de hǎo rìzi",
+        targetTranslation = "Festival Pertengahan Musim Gugur adalah hari baik berkumpulnya seluruh keluarga.",
+        sentenceWithBlank = "____ 是 全家人 团圆 的 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中秋节:Zhōngqiūjié", "日子:rìzi", "团圆:tuányuán", "是:shì"),
+        correctAnswer = "中秋节,日子",
+        audioToSpeak = "中秋节是全家人团圆的好日子。"
+    ),
+    Exercise(
         id = "u237_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u190_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这无疑是一个正确的决定",
+        targetPinyin = "Zhè wúyí shì yí gè zhèngquè de juédìng",
+        targetTranslation = "Ini tidak diragukan lagi adalah keputusan yang tepat.",
+        dialogueSpeakerText = "我对这件事毫无印象",
+        dialogueSpeakerPinyin = "Wǒ duì zhè jiàn shì háowú yìnxiàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "无疑:wúyí", "是:shì", "个:gè", "决定:juédìng", "一:yí", "的:de", "正确:zhèngquè"),
+        correctAnswer = "这,无疑,是,一,个,正确,的,决定",
+        audioToSpeak = "这无疑是一个正确的决定"
+    ),
+    Exercise(
+        id = "u190_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我对这件事毫无印象",
+        targetPinyin = "Wǒ duì zhè jiàn shì háowú yìnxiàng",
+        targetTranslation = "Saya sama sekali tidak punya ingatan tentang hal ini.",
+        dialogueSpeakerText = "这无疑是一个正确的决定",
+        dialogueSpeakerPinyin = "Zhè wúyí shì yí gè zhèngquè de juédìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("对:duì", "毫无:háowú", "件:jiàn", "这:zhè", "事:shì", "印象:yìnxiàng", "我:Wǒ"),
+        correctAnswer = "我,对,这,件,事,毫无,印象",
+        audioToSpeak = "我对这件事毫无印象"
+    ),
+    Exercise(
+        id = "u190_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这无疑是一个正确的决定",
+        targetPinyin = "Zhè wúyí shì yí gè zhèngquè de juédìng",
+        targetTranslation = "Ini tidak diragukan lagi adalah keputusan yang tepat.",
+        sentenceWithBlank = "____ 无疑 是 一 个 正确 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "决定:juédìng", "无疑:wúyí", "是:shì"),
+        correctAnswer = "这,决定",
+        audioToSpeak = "这无疑是一个正确的决定"
+    ),
+    Exercise(
+        id = "u190_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我对这件事毫无印象",
+        targetPinyin = "Wǒ duì zhè jiàn shì háowú yìnxiàng",
+        targetTranslation = "Saya sama sekali tidak punya ingatan tentang hal ini.",
+        sentenceWithBlank = "____ 对 这 件 事 毫无 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "印象:yìnxiàng", "对:duì", "毫无:háowú"),
+        correctAnswer = "我,印象",
+        audioToSpeak = "我对这件事毫无印象"
+    ),
+    Exercise(
         id = "u190_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

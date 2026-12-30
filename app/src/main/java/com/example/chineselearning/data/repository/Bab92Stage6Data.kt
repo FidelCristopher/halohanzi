@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab92Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u92_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我本来想去。",
+        targetPinyin = "Wǒ běnlái xiǎng qù.",
+        targetTranslation = "Saya semula ingin pergi.",
+        dialogueSpeakerText = "原来是你呀！",
+        dialogueSpeakerPinyin = "Yuánlái shì nǐ ya!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去。:qù.", "我:Wǒ", "想:xiǎng", "本来:běnlái"),
+        correctAnswer = "我,本来,想,去。",
+        audioToSpeak = "我本来想去。"
+    ),
+    Exercise(
+        id = "u92_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "原来是你呀！",
+        targetPinyin = "Yuánlái shì nǐ ya!",
+        targetTranslation = "Ternyata kamu toh!",
+        dialogueSpeakerText = "我本来想去。",
+        dialogueSpeakerPinyin = "Wǒ běnlái xiǎng qù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("呀！:ya!", "原来:Yuánlái", "你:nǐ", "是:shì"),
+        correctAnswer = "原来,是,你,呀！",
+        audioToSpeak = "原来是你呀！"
+    ),
+    Exercise(
+        id = "u92_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我本来想去。",
+        targetPinyin = "Wǒ běnlái xiǎng qù.",
+        targetTranslation = "Saya semula ingin pergi.",
+        sentenceWithBlank = "____ 本来 想 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "去。:qù.", "想:xiǎng", "本来:běnlái"),
+        correctAnswer = "我,去。",
+        audioToSpeak = "我本来想去。"
+    ),
+    Exercise(
+        id = "u92_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "原来是你呀！",
+        targetPinyin = "Yuánlái shì nǐ ya!",
+        targetTranslation = "Ternyata kamu toh!",
+        sentenceWithBlank = "____ 是 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("原来:Yuánlái", "呀！:ya!", "你:nǐ", "是:shì"),
+        correctAnswer = "原来,呀！",
+        audioToSpeak = "原来是你呀！"
+    ),
+    Exercise(
         id = "u92_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

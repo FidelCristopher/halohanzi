@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab252Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u252_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "环保部门每天监测城市空气质量",
+        targetPinyin = "Huánbǎo bùmén měitiān jiāncè chéngshì kōngqì zhìliàng",
+        targetTranslation = "Dinas lingkungan setiap hari memantau kualitas udara kota.",
+        dialogueSpeakerText = "欢迎广大市民监督我们的服务质量",
+        dialogueSpeakerPinyin = "Huānyíng guǎngdà shìmín jiāndū wǒmen de fúwù zhìliàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("环保:Huánbǎo", "空气:kōngqì", "每天:měitiān", "监测:jiāncè", "质量:zhìliàng", "部门:bùmén", "城市:chéngshì"),
+        correctAnswer = "环保,部门,每天,监测,城市,空气,质量",
+        audioToSpeak = "环保部门每天监测城市空气质量。"
+    ),
+    Exercise(
+        id = "u252_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎广大市民监督我们的服务质量",
+        targetPinyin = "Huānyíng guǎngdà shìmín jiāndū wǒmen de fúwù zhìliàng",
+        targetTranslation = "Kami menyambut warga untuk mengawasi kualitas layanan kami.",
+        dialogueSpeakerText = "环保部门每天监测城市空气质量",
+        dialogueSpeakerPinyin = "Huánbǎo bùmén měitiān jiāncè chéngshì kōngqì zhìliàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("市民:shìmín", "我们:wǒmen", "服务:fúwù", "广大:guǎngdà", "的:de", "监督:jiāndū", "质量:zhìliàng", "欢迎:Huānyíng"),
+        correctAnswer = "欢迎,广大,市民,监督,我们,的,服务,质量",
+        audioToSpeak = "欢迎广大市民监督我们的服务质量。"
+    ),
+    Exercise(
+        id = "u252_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "环保部门每天监测城市空气质量",
+        targetPinyin = "Huánbǎo bùmén měitiān jiāncè chéngshì kōngqì zhìliàng",
+        targetTranslation = "Dinas lingkungan setiap hari memantau kualitas udara kota.",
+        sentenceWithBlank = "____ 部门 每天 监测 城市 空气 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("环保:Huánbǎo", "质量:zhìliàng", "空气:kōngqì", "每天:měitiān"),
+        correctAnswer = "环保,质量",
+        audioToSpeak = "环保部门每天监测城市空气质量。"
+    ),
+    Exercise(
+        id = "u252_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎广大市民监督我们的服务质量",
+        targetPinyin = "Huānyíng guǎngdà shìmín jiāndū wǒmen de fúwù zhìliàng",
+        targetTranslation = "Kami menyambut warga untuk mengawasi kualitas layanan kami.",
+        sentenceWithBlank = "____ 广大 市民 监督 我们 的 服务 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "质量:zhìliàng", "市民:shìmín", "我们:wǒmen"),
+        correctAnswer = "欢迎,质量",
+        audioToSpeak = "欢迎广大市民监督我们的服务质量。"
+    ),
+    Exercise(
         id = "u252_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

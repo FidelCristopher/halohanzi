@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u169_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我住在公寓里。",
+        targetPinyin = "Wǒ zhù zài gōngyùlǐ.",
+        targetTranslation = "Saya tinggal di dalam apartemen.",
+        dialogueSpeakerText = "我老公很会做饭。",
+        dialogueSpeakerPinyin = "Wǒ lǎogōng hěn huìzuòfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "在:zài", "公寓里。:gōngyùlǐ.", "住:zhù"),
+        correctAnswer = "我,住,在,公寓里。",
+        audioToSpeak = "我住在公寓里。"
+    ),
+    Exercise(
+        id = "u169_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我老公很会做饭。",
+        targetPinyin = "Wǒ lǎogōng hěn huìzuòfàn.",
+        targetTranslation = "Suami saya sangat pintar memasak.",
+        dialogueSpeakerText = "我住在公寓里。",
+        dialogueSpeakerPinyin = "Wǒ zhù zài gōngyùlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "我:Wǒ", "会做饭。:huìzuòfàn.", "老公:lǎogōng"),
+        correctAnswer = "我,老公,很,会做饭。",
+        audioToSpeak = "我老公很会做饭。"
+    ),
+    Exercise(
+        id = "u169_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我住在公寓里。",
+        targetPinyin = "Wǒ zhù zài gōngyùlǐ.",
+        targetTranslation = "Saya tinggal di dalam apartemen.",
+        sentenceWithBlank = "____ 住 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "公寓里。:gōngyùlǐ.", "在:zài", "住:zhù"),
+        correctAnswer = "我,公寓里。",
+        audioToSpeak = "我住在公寓里。"
+    ),
+    Exercise(
+        id = "u169_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我老公很会做饭。",
+        targetPinyin = "Wǒ lǎogōng hěn huìzuòfàn.",
+        targetTranslation = "Suami saya sangat pintar memasak.",
+        sentenceWithBlank = "____ 老公 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "会做饭。:huìzuòfàn.", "很:hěn", "老公:lǎogōng"),
+        correctAnswer = "我,会做饭。",
+        audioToSpeak = "我老公很会做饭。"
+    ),
+    Exercise(
         id = "u169_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

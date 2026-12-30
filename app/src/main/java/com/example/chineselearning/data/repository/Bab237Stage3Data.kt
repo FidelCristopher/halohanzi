@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u237_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她在教育行业从业已经十年了",
+        targetPinyin = "Tā zài jiàoyù hángyè cóngyè yǐjīng shínián le",
+        targetTranslation = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun.",
+        dialogueSpeakerText = "这次出差给他带来了新机遇",
+        dialogueSpeakerPinyin = "Zhècì chūchāi gěi tā dàilái le xīn jīyù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("已经:yǐjīng", "了:le", "十年:shínián", "从业:cóngyè", "行业:hángyè", "教育:jiàoyù", "她:Tā", "在:zài"),
+        correctAnswer = "她,在,教育,行业,从业,已经,十年,了",
+        audioToSpeak = "她在教育行业从业已经十年了。"
+    ),
+    Exercise(
+        id = "u237_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次出差给他带来了新机遇",
+        targetPinyin = "Zhècì chūchāi gěi tā dàilái le xīn jīyù",
+        targetTranslation = "Perjalanan dinas kali ini memberinya peluang baru.",
+        dialogueSpeakerText = "她在教育行业从业已经十年了",
+        dialogueSpeakerPinyin = "Tā zài jiàoyù hángyè cóngyè yǐjīng shínián le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("机遇:jīyù", "他:tā", "了:le", "出差:chūchāi", "这次:Zhècì", "新:xīn", "给:gěi", "带来:dàilái"),
+        correctAnswer = "这次,出差,给,他,带来,了,新,机遇",
+        audioToSpeak = "这次出差给他带来了新机遇。"
+    ),
+    Exercise(
+        id = "u237_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她在教育行业从业已经十年了",
+        targetPinyin = "Tā zài jiàoyù hángyè cóngyè yǐjīng shínián le",
+        targetTranslation = "Dia sudah berkarier di bidang pendidikan selama sepuluh tahun.",
+        sentenceWithBlank = "____ 在 教育 行业 从业 已经 十年 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "了:le", "已经:yǐjīng", "十年:shínián"),
+        correctAnswer = "她,了",
+        audioToSpeak = "她在教育行业从业已经十年了。"
+    ),
+    Exercise(
+        id = "u237_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次出差给他带来了新机遇",
+        targetPinyin = "Zhècì chūchāi gěi tā dàilái le xīn jīyù",
+        targetTranslation = "Perjalanan dinas kali ini memberinya peluang baru.",
+        sentenceWithBlank = "____ 出差 给 他 带来 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "机遇:jīyù", "他:tā", "了:le"),
+        correctAnswer = "这次,机遇",
+        audioToSpeak = "这次出差给他带来了新机遇。"
+    ),
+    Exercise(
         id = "u237_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

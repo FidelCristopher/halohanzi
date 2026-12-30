@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab240Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u240_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我去和合作方对接活动细节",
+        targetPinyin = "Míngtiān wǒ qù hé hézuòfāng duìjiē huódòng xìjié",
+        targetTranslation = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara.",
+        dialogueSpeakerText = "工程师很快修复了这个系统漏洞",
+        dialogueSpeakerPinyin = "Gōngchéngshī hěnkuài xiūfù le zhège xìtǒng lòudòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("活动:huódòng", "细节:xìjié", "对接:duìjiē", "明天:Míngtiān", "和:hé", "去:qù", "我:wǒ", "合作方:hézuòfāng"),
+        correctAnswer = "明天,我,去,和,合作方,对接,活动,细节",
+        audioToSpeak = "明天我去和合作方对接活动细节。"
+    ),
+    Exercise(
+        id = "u240_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工程师很快修复了这个系统漏洞",
+        targetPinyin = "Gōngchéngshī hěnkuài xiūfù le zhège xìtǒng lòudòng",
+        targetTranslation = "Insinyur dengan cepat memperbaiki celah sistem ini.",
+        dialogueSpeakerText = "明天我去和合作方对接活动细节",
+        dialogueSpeakerPinyin = "Míngtiān wǒ qù hé hézuòfāng duìjiē huódòng xìjié",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("系统:xìtǒng", "漏洞:lòudòng", "了:le", "很快:hěnkuài", "这个:zhège", "工程师:Gōngchéngshī", "修复:xiūfù"),
+        correctAnswer = "工程师,很快,修复,了,这个,系统,漏洞",
+        audioToSpeak = "工程师很快修复了这个系统漏洞。"
+    ),
+    Exercise(
+        id = "u240_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我去和合作方对接活动细节",
+        targetPinyin = "Míngtiān wǒ qù hé hézuòfāng duìjiē huódòng xìjié",
+        targetTranslation = "Besok saya pergi berkoordinasi dengan mitra mengenai detail acara.",
+        sentenceWithBlank = "____ 我 去 和 合作方 对接 活动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "细节:xìjié", "活动:huódòng", "对接:duìjiē"),
+        correctAnswer = "明天,细节",
+        audioToSpeak = "明天我去和合作方对接活动细节。"
+    ),
+    Exercise(
+        id = "u240_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工程师很快修复了这个系统漏洞",
+        targetPinyin = "Gōngchéngshī hěnkuài xiūfù le zhège xìtǒng lòudòng",
+        targetTranslation = "Insinyur dengan cepat memperbaiki celah sistem ini.",
+        sentenceWithBlank = "____ 很快 修复 了 这个 系统 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工程师:Gōngchéngshī", "漏洞:lòudòng", "系统:xìtǒng", "了:le"),
+        correctAnswer = "工程师,漏洞",
+        audioToSpeak = "工程师很快修复了这个系统漏洞。"
+    ),
+    Exercise(
         id = "u240_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

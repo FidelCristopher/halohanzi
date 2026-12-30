@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab201Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u201_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝愿大家新的一年身体健康",
+        targetPinyin = "Zhùyuàn dàjiā xīn de yì nián shēntǐ jiànkāng",
+        targetTranslation = "Semoga semua orang sehat di tahun yang baru.",
+        dialogueSpeakerText = "比赛的评分标准完全公开透明",
+        dialogueSpeakerPinyin = "Bǐsài de píngfēn biāozhǔn wánquán gōngkāi tòumíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("祝愿:Zhùyuàn", "的:de", "健康:jiànkāng", "身体:shēntǐ", "新:xīn", "大家:dàjiā", "一:yì", "年:nián"),
+        correctAnswer = "祝愿,大家,新,的,一,年,身体,健康",
+        audioToSpeak = "祝愿大家新的一年身体健康"
+    ),
+    Exercise(
+        id = "u201_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛的评分标准完全公开透明",
+        targetPinyin = "Bǐsài de píngfēn biāozhǔn wánquán gōngkāi tòumíng",
+        targetTranslation = "Standar penilaian lomba sepenuhnya terbuka dan transparan.",
+        dialogueSpeakerText = "祝愿大家新的一年身体健康",
+        dialogueSpeakerPinyin = "Zhùyuàn dàjiā xīn de yì nián shēntǐ jiànkāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("透明:tòumíng", "的:de", "比赛:Bǐsài", "评分:píngfēn", "完全:wánquán", "标准:biāozhǔn", "公开:gōngkāi"),
+        correctAnswer = "比赛,的,评分,标准,完全,公开,透明",
+        audioToSpeak = "比赛的评分标准完全公开透明"
+    ),
+    Exercise(
+        id = "u201_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝愿大家新的一年身体健康",
+        targetPinyin = "Zhùyuàn dàjiā xīn de yì nián shēntǐ jiànkāng",
+        targetTranslation = "Semoga semua orang sehat di tahun yang baru.",
+        sentenceWithBlank = "____ 大家 新 的 一 年 身体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝愿:Zhùyuàn", "健康:jiànkāng", "的:de", "身体:shēntǐ"),
+        correctAnswer = "祝愿,健康",
+        audioToSpeak = "祝愿大家新的一年身体健康"
+    ),
+    Exercise(
+        id = "u201_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛的评分标准完全公开透明",
+        targetPinyin = "Bǐsài de píngfēn biāozhǔn wánquán gōngkāi tòumíng",
+        targetTranslation = "Standar penilaian lomba sepenuhnya terbuka dan transparan.",
+        sentenceWithBlank = "____ 的 评分 标准 完全 公开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "透明:tòumíng", "的:de", "评分:píngfēn"),
+        correctAnswer = "比赛,透明",
+        audioToSpeak = "比赛的评分标准完全公开透明"
+    ),
+    Exercise(
         id = "u201_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

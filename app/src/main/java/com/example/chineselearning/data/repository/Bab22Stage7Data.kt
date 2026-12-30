@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u22_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "高铁跑得非常快",
+        targetPinyin = "Gāotiě pǎode fēicháng kuài",
+        targetTranslation = "Kereta cepat melaju sangat kencang.",
+        dialogueSpeakerText = "请慢一点儿开车",
+        dialogueSpeakerPinyin = "Qǐng màn yìdiǎnr kāichē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "高铁:Gāotiě", "跑得:pǎode", "快:kuài"),
+        correctAnswer = "高铁,跑得,非常,快",
+        audioToSpeak = "高铁跑得非常快。"
+    ),
+    Exercise(
+        id = "u22_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请慢一点儿开车",
+        targetPinyin = "Qǐng màn yìdiǎnr kāichē",
+        targetTranslation = "Tolong menyetir lebih pelan sedikit.",
+        dialogueSpeakerText = "高铁跑得非常快",
+        dialogueSpeakerPinyin = "Gāotiě pǎode fēicháng kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一点儿:yìdiǎnr", "慢:màn", "开车:kāichē", "请:Qǐng"),
+        correctAnswer = "请,慢,一点儿,开车",
+        audioToSpeak = "请慢一点儿开车。"
+    ),
+    Exercise(
+        id = "u22_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "高铁跑得非常快",
+        targetPinyin = "Gāotiě pǎode fēicháng kuài",
+        targetTranslation = "Kereta cepat melaju sangat kencang.",
+        sentenceWithBlank = "____ 跑得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("高铁:Gāotiě", "快:kuài", "非常:fēicháng", "跑得:pǎode"),
+        correctAnswer = "高铁,快",
+        audioToSpeak = "高铁跑得非常快。"
+    ),
+    Exercise(
+        id = "u22_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请慢一点儿开车",
+        targetPinyin = "Qǐng màn yìdiǎnr kāichē",
+        targetTranslation = "Tolong menyetir lebih pelan sedikit.",
+        sentenceWithBlank = "____ 慢 一点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "开车:kāichē", "一点儿:yìdiǎnr", "慢:màn"),
+        correctAnswer = "请,开车",
+        audioToSpeak = "请慢一点儿开车。"
+    ),
+    Exercise(
         id = "u22_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

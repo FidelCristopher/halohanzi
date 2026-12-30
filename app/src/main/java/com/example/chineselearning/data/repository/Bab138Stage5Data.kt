@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u138_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里如此美丽。",
+        targetPinyin = "Zhèlǐ rúcǐ měilì.",
+        targetTranslation = "Di sini begitu indah.",
+        dialogueSpeakerText = "我随后就来。",
+        dialogueSpeakerPinyin = "Wǒ suíhòu jiù lái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("美丽。:měilì.", "如此:rúcǐ", "这里:Zhèlǐ"),
+        correctAnswer = "这里,如此,美丽。",
+        audioToSpeak = "这里如此美丽。"
+    ),
+    Exercise(
+        id = "u138_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我随后就来。",
+        targetPinyin = "Wǒ suíhòu jiù lái.",
+        targetTranslation = "Saya segera datang setelah ini.",
+        dialogueSpeakerText = "这里如此美丽。",
+        dialogueSpeakerPinyin = "Zhèlǐ rúcǐ měilì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("来。:lái.", "就:jiù", "随后:suíhòu", "我:Wǒ"),
+        correctAnswer = "我,随后,就,来。",
+        audioToSpeak = "我随后就来。"
+    ),
+    Exercise(
+        id = "u138_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里如此美丽。",
+        targetPinyin = "Zhèlǐ rúcǐ měilì.",
+        targetTranslation = "Di sini begitu indah.",
+        sentenceWithBlank = "____ 如此 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "美丽。:měilì.", "如此:rúcǐ", "来。:lái."),
+        correctAnswer = "这里,美丽。",
+        audioToSpeak = "这里如此美丽。"
+    ),
+    Exercise(
+        id = "u138_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我随后就来。",
+        targetPinyin = "Wǒ suíhòu jiù lái.",
+        targetTranslation = "Saya segera datang setelah ini.",
+        sentenceWithBlank = "____ 随后 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "来。:lái.", "就:jiù", "随后:suíhòu"),
+        correctAnswer = "我,来。",
+        audioToSpeak = "我随后就来。"
+    ),
+    Exercise(
         id = "u138_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

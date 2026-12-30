@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab208Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u208_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然这款相机价格昂贵但画质极佳",
+        targetPinyin = "Suīrán zhè kuǎn xiàngjī jiàgé ángguì dàn huàzhì jíjiā",
+        targetTranslation = "Meski kamera ini harganya mahal tapi kualitas gambarnya luar biasa.",
+        dialogueSpeakerText = "用图表展示数据让报告更直观",
+        dialogueSpeakerPinyin = "Yòng túbiǎo zhǎnshì shùjù ràng bàogào gèng zhíguān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("昂贵:ángguì", "极佳:jíjiā", "画质:huàzhì", "但:dàn", "相机:xiàngjī", "虽然:Suīrán", "价格:jiàgé", "这:zhè", "款:kuǎn"),
+        correctAnswer = "虽然,这,款,相机,价格,昂贵,但,画质,极佳",
+        audioToSpeak = "虽然这款相机价格昂贵但画质极佳"
+    ),
+    Exercise(
+        id = "u208_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "用图表展示数据让报告更直观",
+        targetPinyin = "Yòng túbiǎo zhǎnshì shùjù ràng bàogào gèng zhíguān",
+        targetTranslation = "Memakai grafik menampilkan data membuat laporan lebih jelas.",
+        dialogueSpeakerText = "虽然这款相机价格昂贵但画质极佳",
+        dialogueSpeakerPinyin = "Suīrán zhè kuǎn xiàngjī jiàgé ángguì dàn huàzhì jíjiā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("直观:zhíguān", "报告:bàogào", "展示:zhǎnshì", "更:gèng", "让:ràng", "用:Yòng", "图表:túbiǎo", "数据:shùjù"),
+        correctAnswer = "用,图表,展示,数据,让,报告,更,直观",
+        audioToSpeak = "用图表展示数据让报告更直观"
+    ),
+    Exercise(
+        id = "u208_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然这款相机价格昂贵但画质极佳",
+        targetPinyin = "Suīrán zhè kuǎn xiàngjī jiàgé ángguì dàn huàzhì jíjiā",
+        targetTranslation = "Meski kamera ini harganya mahal tapi kualitas gambarnya luar biasa.",
+        sentenceWithBlank = "____ 这 款 相机 价格 昂贵 但 画质 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "极佳:jíjiā", "昂贵:ángguì", "画质:huàzhì"),
+        correctAnswer = "虽然,极佳",
+        audioToSpeak = "虽然这款相机价格昂贵但画质极佳"
+    ),
+    Exercise(
+        id = "u208_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "用图表展示数据让报告更直观",
+        targetPinyin = "Yòng túbiǎo zhǎnshì shùjù ràng bàogào gèng zhíguān",
+        targetTranslation = "Memakai grafik menampilkan data membuat laporan lebih jelas.",
+        sentenceWithBlank = "____ 图表 展示 数据 让 报告 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("用:Yòng", "直观:zhíguān", "报告:bàogào", "展示:zhǎnshì"),
+        correctAnswer = "用,直观",
+        audioToSpeak = "用图表展示数据让报告更直观"
+    ),
+    Exercise(
         id = "u208_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

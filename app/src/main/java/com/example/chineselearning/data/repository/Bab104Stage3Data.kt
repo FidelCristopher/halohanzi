@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u104_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "仅剩五分钟了。",
+        targetPinyin = "Jǐn shèng wǔ fēnzhōng le.",
+        targetTranslation = "Hanya tersisa lima menit lagi.",
+        dialogueSpeakerText = "别光说，要做。",
+        dialogueSpeakerPinyin = "Bié guāng shuō, yào zuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("五:wǔ", "分钟:fēnzhōng", "剩:shèng", "了。:le.", "仅:Jǐn"),
+        correctAnswer = "仅,剩,五,分钟,了。",
+        audioToSpeak = "仅剩五分钟了。"
+    ),
+    Exercise(
+        id = "u104_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别光说，要做。",
+        targetPinyin = "Bié guāng shuō, yào zuò.",
+        targetTranslation = "Jangan hanya bicara, harus dikerjakan.",
+        dialogueSpeakerText = "仅剩五分钟了。",
+        dialogueSpeakerPinyin = "Jǐn shèng wǔ fēnzhōng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("说，:shuō,", "做。:zuò.", "光:guāng", "别:Bié", "要:yào"),
+        correctAnswer = "别,光,说，,要,做。",
+        audioToSpeak = "别光说，要做。"
+    ),
+    Exercise(
+        id = "u104_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "仅剩五分钟了。",
+        targetPinyin = "Jǐn shèng wǔ fēnzhōng le.",
+        targetTranslation = "Hanya tersisa lima menit lagi.",
+        sentenceWithBlank = "____ 剩 五 分钟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("仅:Jǐn", "了。:le.", "五:wǔ", "分钟:fēnzhōng"),
+        correctAnswer = "仅,了。",
+        audioToSpeak = "仅剩五分钟了。"
+    ),
+    Exercise(
+        id = "u104_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别光说，要做。",
+        targetPinyin = "Bié guāng shuō, yào zuò.",
+        targetTranslation = "Jangan hanya bicara, harus dikerjakan.",
+        sentenceWithBlank = "____ 光 说， 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "做。:zuò.", "说，:shuō,", "光:guāng"),
+        correctAnswer = "别,做。",
+        audioToSpeak = "别光说，要做。"
+    ),
+    Exercise(
         id = "u104_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

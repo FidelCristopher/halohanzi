@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u239_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出于安全考虑请大家系好安全带",
+        targetPinyin = "Chūyú ānquán kǎolǜ qǐng dàjiā jìhǎo ānquándài",
+        targetTranslation = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman.",
+        dialogueSpeakerText = "这种材料轻便而且易于清洗",
+        dialogueSpeakerPinyin = "Zhèzhǒng cáiliào qīngbiàn érqiě yìyú qīngxǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("系好:jìhǎo", "考虑:kǎolǜ", "安全带:ānquándài", "请:qǐng", "大家:dàjiā", "安全:ānquán", "出于:Chūyú"),
+        correctAnswer = "出于,安全,考虑,请,大家,系好,安全带",
+        audioToSpeak = "出于安全考虑请大家系好安全带。"
+    ),
+    Exercise(
+        id = "u239_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种材料轻便而且易于清洗",
+        targetPinyin = "Zhèzhǒng cáiliào qīngbiàn érqiě yìyú qīngxǐ",
+        targetTranslation = "Bahan ini ringan dan mudah dibersihkan.",
+        dialogueSpeakerText = "出于安全考虑请大家系好安全带",
+        dialogueSpeakerPinyin = "Chūyú ānquán kǎolǜ qǐng dàjiā jìhǎo ānquándài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("材料:cáiliào", "而且:érqiě", "清洗:qīngxǐ", "易于:yìyú", "这种:Zhèzhǒng", "轻便:qīngbiàn"),
+        correctAnswer = "这种,材料,轻便,而且,易于,清洗",
+        audioToSpeak = "这种材料轻便而且易于清洗。"
+    ),
+    Exercise(
+        id = "u239_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出于安全考虑请大家系好安全带",
+        targetPinyin = "Chūyú ānquán kǎolǜ qǐng dàjiā jìhǎo ānquándài",
+        targetTranslation = "Demi pertimbangan keamanan, mohon semua mengenakan sabuk pengaman.",
+        sentenceWithBlank = "____ 安全 考虑 请 大家 系好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出于:Chūyú", "安全带:ānquándài", "系好:jìhǎo", "考虑:kǎolǜ"),
+        correctAnswer = "出于,安全带",
+        audioToSpeak = "出于安全考虑请大家系好安全带。"
+    ),
+    Exercise(
+        id = "u239_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种材料轻便而且易于清洗",
+        targetPinyin = "Zhèzhǒng cáiliào qīngbiàn érqiě yìyú qīngxǐ",
+        targetTranslation = "Bahan ini ringan dan mudah dibersihkan.",
+        sentenceWithBlank = "____ 材料 轻便 而且 易于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这种:Zhèzhǒng", "清洗:qīngxǐ", "材料:cáiliào", "而且:érqiě"),
+        correctAnswer = "这种,清洗",
+        audioToSpeak = "这种材料轻便而且易于清洗。"
+    ),
+    Exercise(
         id = "u239_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

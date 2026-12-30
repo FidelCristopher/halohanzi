@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab31Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u31_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你一直关心我",
+        targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
+        targetTranslation = "Terima kasih selalu peduli pada saya.",
+        dialogueSpeakerText = "我们关系非常好",
+        dialogueSpeakerPinyin = "Wǒmen guānxì fēicháng hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "一直:yìzhí", "关心:guānxīn", "我:wǒ", "谢谢:Xièxie"),
+        correctAnswer = "谢谢,你,一直,关心,我",
+        audioToSpeak = "谢谢你一直关心我。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们关系非常好",
+        targetPinyin = "Wǒmen guānxì fēicháng hǎo",
+        targetTranslation = "Hubungan kami sangat akrab.",
+        dialogueSpeakerText = "谢谢你一直关心我",
+        dialogueSpeakerPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("关系:guānxì", "好:hǎo", "非常:fēicháng", "我们:Wǒmen"),
+        correctAnswer = "我们,关系,非常,好",
+        audioToSpeak = "我们关系非常好。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你一直关心我",
+        targetPinyin = "Xièxie nǐ yìzhí guānxīn wǒ",
+        targetTranslation = "Terima kasih selalu peduli pada saya.",
+        sentenceWithBlank = "____ 你 一直 关心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "我:wǒ", "你:nǐ", "一直:yìzhí"),
+        correctAnswer = "谢谢,我",
+        audioToSpeak = "谢谢你一直关心我。"
+    ),
+    Exercise(
+        id = "u31_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们关系非常好",
+        targetPinyin = "Wǒmen guānxì fēicháng hǎo",
+        targetTranslation = "Hubungan kami sangat akrab.",
+        sentenceWithBlank = "____ 关系 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "好:hǎo", "关系:guānxì", "非常:fēicháng"),
+        correctAnswer = "我们,好",
+        audioToSpeak = "我们关系非常好。"
+    ),
+    Exercise(
         id = "u31_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

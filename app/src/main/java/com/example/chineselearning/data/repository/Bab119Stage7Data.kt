@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u119_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这朵玫瑰很红。",
+        targetPinyin = "Zhè duǒ méigui hěn hóng.",
+        targetTranslation = "Sekuntum mawar ini sangat merah.",
+        dialogueSpeakerText = "他今天显得很高兴。",
+        dialogueSpeakerPinyin = "Tā jīntiān xiǎnde hěn gāoxìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("朵:duǒ", "这:Zhè", "很:hěn", "红。:hóng.", "玫瑰:méigui"),
+        correctAnswer = "这,朵,玫瑰,很,红。",
+        audioToSpeak = "这朵玫瑰很红。"
+    ),
+    Exercise(
+        id = "u119_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他今天显得很高兴。",
+        targetPinyin = "Tā jīntiān xiǎnde hěn gāoxìng.",
+        targetTranslation = "Dia hari ini tampak sangat senang.",
+        dialogueSpeakerText = "这朵玫瑰很红。",
+        dialogueSpeakerPinyin = "Zhè duǒ méigui hěn hóng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:jīntiān", "高兴。:gāoxìng.", "很:hěn", "显得:xiǎnde", "他:Tā"),
+        correctAnswer = "他,今天,显得,很,高兴。",
+        audioToSpeak = "他今天显得很高兴。"
+    ),
+    Exercise(
+        id = "u119_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这朵玫瑰很红。",
+        targetPinyin = "Zhè duǒ méigui hěn hóng.",
+        targetTranslation = "Sekuntum mawar ini sangat merah.",
+        sentenceWithBlank = "____ 朵 玫瑰 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "红。:hóng.", "朵:duǒ", "很:hěn"),
+        correctAnswer = "这,红。",
+        audioToSpeak = "这朵玫瑰很红。"
+    ),
+    Exercise(
+        id = "u119_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他今天显得很高兴。",
+        targetPinyin = "Tā jīntiān xiǎnde hěn gāoxìng.",
+        targetTranslation = "Dia hari ini tampak sangat senang.",
+        sentenceWithBlank = "____ 今天 显得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "高兴。:gāoxìng.", "今天:jīntiān", "很:hěn"),
+        correctAnswer = "他,高兴。",
+        audioToSpeak = "他今天显得很高兴。"
+    ),
+    Exercise(
         id = "u119_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

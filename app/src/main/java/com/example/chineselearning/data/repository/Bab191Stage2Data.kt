@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u191_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们渴望早点见到爸爸",
+        targetPinyin = "Háizi men kěwàng zǎodiǎn jiàndào bàba",
+        targetTranslation = "Anak-anak sangat mendambakan segera bertemu ayah.",
+        dialogueSpeakerText = "大家都盼望着假期快点到来",
+        dialogueSpeakerPinyin = "Dàjiā dōu pànwàng zhe jiàqī kuàidiǎn dàolái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("孩子:Háizi", "早点:zǎodiǎn", "见到:jiàndào", "们:men", "渴望:kěwàng", "爸爸:bàba"),
+        correctAnswer = "孩子,们,渴望,早点,见到,爸爸",
+        audioToSpeak = "孩子们渴望早点见到爸爸"
+    ),
+    Exercise(
+        id = "u191_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都盼望着假期快点到来",
+        targetPinyin = "Dàjiā dōu pànwàng zhe jiàqī kuàidiǎn dàolái",
+        targetTranslation = "Semua orang menanti-nantikan liburan segera tiba.",
+        dialogueSpeakerText = "孩子们渴望早点见到爸爸",
+        dialogueSpeakerPinyin = "Háizi men kěwàng zǎodiǎn jiàndào bàba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("假期:jiàqī", "大家:Dàjiā", "都:dōu", "着:zhe", "盼望:pànwàng", "快点:kuàidiǎn", "到来:dàolái"),
+        correctAnswer = "大家,都,盼望,着,假期,快点,到来",
+        audioToSpeak = "大家都盼望着假期快点到来"
+    ),
+    Exercise(
+        id = "u191_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们渴望早点见到爸爸",
+        targetPinyin = "Háizi men kěwàng zǎodiǎn jiàndào bàba",
+        targetTranslation = "Anak-anak sangat mendambakan segera bertemu ayah.",
+        sentenceWithBlank = "____ 们 渴望 早点 见到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "爸爸:bàba", "早点:zǎodiǎn", "见到:jiàndào"),
+        correctAnswer = "孩子,爸爸",
+        audioToSpeak = "孩子们渴望早点见到爸爸"
+    ),
+    Exercise(
+        id = "u191_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都盼望着假期快点到来",
+        targetPinyin = "Dàjiā dōu pànwàng zhe jiàqī kuàidiǎn dàolái",
+        targetTranslation = "Semua orang menanti-nantikan liburan segera tiba.",
+        sentenceWithBlank = "____ 都 盼望 着 假期 快点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "到来:dàolái", "假期:jiàqī", "都:dōu"),
+        correctAnswer = "大家,到来",
+        audioToSpeak = "大家都盼望着假期快点到来"
+    ),
+    Exercise(
         id = "u191_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

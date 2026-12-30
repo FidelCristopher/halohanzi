@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u108_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面好冷，我冻坏了。",
+        targetPinyin = "Wàimiàn hǎolěng, wǒ dònghuài le.",
+        targetTranslation = "Di luar dingin sekali, aku kedinginan.",
+        dialogueSpeakerText = "这车不能超速。",
+        dialogueSpeakerPinyin = "Zhè chē bùnéng chāo sù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "外面:Wàimiàn", "冻坏:dònghuài", "好冷，:hǎolěng,", "我:wǒ"),
+        correctAnswer = "外面,好冷，,我,冻坏,了。",
+        audioToSpeak = "外面好冷，我冻坏了。"
+    ),
+    Exercise(
+        id = "u108_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这车不能超速。",
+        targetPinyin = "Zhè chē bùnéng chāo sù.",
+        targetTranslation = "Mobil ini tidak boleh melebihi batas kecepatan.",
+        dialogueSpeakerText = "外面好冷，我冻坏了。",
+        dialogueSpeakerPinyin = "Wàimiàn hǎolěng, wǒ dònghuài le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("超:chāo", "车:chē", "不能:bùnéng", "速。:sù.", "这:Zhè"),
+        correctAnswer = "这,车,不能,超,速。",
+        audioToSpeak = "这车不能超速。"
+    ),
+    Exercise(
+        id = "u108_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面好冷，我冻坏了。",
+        targetPinyin = "Wàimiàn hǎolěng, wǒ dònghuài le.",
+        targetTranslation = "Di luar dingin sekali, aku kedinginan.",
+        sentenceWithBlank = "____ 好冷， 我 冻坏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了。:le.", "冻坏:dònghuài", "好冷，:hǎolěng,"),
+        correctAnswer = "外面,了。",
+        audioToSpeak = "外面好冷，我冻坏了。"
+    ),
+    Exercise(
+        id = "u108_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这车不能超速。",
+        targetPinyin = "Zhè chē bùnéng chāo sù.",
+        targetTranslation = "Mobil ini tidak boleh melebihi batas kecepatan.",
+        sentenceWithBlank = "____ 车 不能 超 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "速。:sù.", "超:chāo", "车:chē"),
+        correctAnswer = "这,速。",
+        audioToSpeak = "这车不能超速。"
+    ),
+    Exercise(
         id = "u108_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab266Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u266_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "安全是我们出行旅游的第一前提",
+        targetPinyin = "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí",
+        targetTranslation = "Keamanan adalah syarat utama kita saat bepergian wisata.",
+        dialogueSpeakerText = "假设明天下雨我们就改去博物馆",
+        dialogueSpeakerPinyin = "Jiǎshè míngtiān xiàyǔ wǒmen jiù gǎiqù bówùguǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("安全:Ānquán", "旅游:lǚyóu", "前提:qiántí", "是:shì", "第一:dìyī", "的:de", "我们:wǒmen", "出行:chūxíng"),
+        correctAnswer = "安全,是,我们,出行,旅游,的,第一,前提",
+        audioToSpeak = "安全是我们出行旅游的第一前提。"
+    ),
+    Exercise(
+        id = "u266_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "假设明天下雨我们就改去博物馆",
+        targetPinyin = "Jiǎshè míngtiān xiàyǔ wǒmen jiù gǎiqù bówùguǎn",
+        targetTranslation = "Andaikan besok hujan, kita ganti pergi ke museum.",
+        dialogueSpeakerText = "安全是我们出行旅游的第一前提",
+        dialogueSpeakerPinyin = "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("改去:gǎiqù", "博物馆:bówùguǎn", "就:jiù", "下雨:xiàyǔ", "假设:Jiǎshè", "我们:wǒmen", "明天:míngtiān"),
+        correctAnswer = "假设,明天,下雨,我们,就,改去,博物馆",
+        audioToSpeak = "假设明天下雨我们就改去博物馆。"
+    ),
+    Exercise(
+        id = "u266_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "安全是我们出行旅游的第一前提",
+        targetPinyin = "Ānquán shì wǒmen chūxíng lǚyóu de dìyī qiántí",
+        targetTranslation = "Keamanan adalah syarat utama kita saat bepergian wisata.",
+        sentenceWithBlank = "____ 是 我们 出行 旅游 的 第一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("安全:Ānquán", "前提:qiántí", "旅游:lǚyóu", "是:shì"),
+        correctAnswer = "安全,前提",
+        audioToSpeak = "安全是我们出行旅游的第一前提。"
+    ),
+    Exercise(
+        id = "u266_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "假设明天下雨我们就改去博物馆",
+        targetPinyin = "Jiǎshè míngtiān xiàyǔ wǒmen jiù gǎiqù bówùguǎn",
+        targetTranslation = "Andaikan besok hujan, kita ganti pergi ke museum.",
+        sentenceWithBlank = "____ 明天 下雨 我们 就 改去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("假设:Jiǎshè", "博物馆:bówùguǎn", "改去:gǎiqù", "就:jiù"),
+        correctAnswer = "假设,博物馆",
+        audioToSpeak = "假设明天下雨我们就改去博物馆。"
+    ),
+    Exercise(
         id = "u266_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

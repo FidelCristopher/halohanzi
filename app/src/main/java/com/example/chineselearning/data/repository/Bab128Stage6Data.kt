@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u128_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你衣服穿反了。",
+        targetPinyin = "Nǐ yīfu chuān fǎn le.",
+        targetTranslation = "Bajumu dipakai terbalik.",
+        dialogueSpeakerText = "不能违反交通规则。",
+        dialogueSpeakerPinyin = "Bùnéng wéifǎn jiāotōng guīzé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("衣服:yīfu", "你:Nǐ", "反:fǎn", "穿:chuān", "了。:le."),
+        correctAnswer = "你,衣服,穿,反,了。",
+        audioToSpeak = "你衣服穿反了。"
+    ),
+    Exercise(
+        id = "u128_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不能违反交通规则。",
+        targetPinyin = "Bùnéng wéifǎn jiāotōng guīzé.",
+        targetTranslation = "Tidak boleh melanggar aturan lalu lintas.",
+        dialogueSpeakerText = "你衣服穿反了。",
+        dialogueSpeakerPinyin = "Nǐ yīfu chuān fǎn le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("交通:jiāotōng", "违反:wéifǎn", "不能:Bùnéng", "规则。:guīzé."),
+        correctAnswer = "不能,违反,交通,规则。",
+        audioToSpeak = "不能违反交通规则。"
+    ),
+    Exercise(
+        id = "u128_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你衣服穿反了。",
+        targetPinyin = "Nǐ yīfu chuān fǎn le.",
+        targetTranslation = "Bajumu dipakai terbalik.",
+        sentenceWithBlank = "____ 衣服 穿 反 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "了。:le.", "衣服:yīfu", "反:fǎn"),
+        correctAnswer = "你,了。",
+        audioToSpeak = "你衣服穿反了。"
+    ),
+    Exercise(
+        id = "u128_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不能违反交通规则。",
+        targetPinyin = "Bùnéng wéifǎn jiāotōng guīzé.",
+        targetTranslation = "Tidak boleh melanggar aturan lalu lintas.",
+        sentenceWithBlank = "____ 违反 交通 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不能:Bùnéng", "规则。:guīzé.", "交通:jiāotōng", "违反:wéifǎn"),
+        correctAnswer = "不能,规则。",
+        audioToSpeak = "不能违反交通规则。"
+    ),
+    Exercise(
         id = "u128_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

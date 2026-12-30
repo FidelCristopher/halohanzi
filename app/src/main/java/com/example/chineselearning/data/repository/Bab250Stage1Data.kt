@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u250_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们珍惜来之不易的和平幸福生活",
+        targetPinyin = "Wǒmen zhēnxī láizhībúyì de hépíng xìngfú shēnghuó",
+        targetTranslation = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat.",
+        dialogueSpeakerText = "邻里之间互相帮助社区气氛非常和谐",
+        dialogueSpeakerPinyin = "Línlǐ zhījiān hùxiāng bāngzhù shèqū qìfēn fēicháng héxié",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "来之不易:láizhībúyì", "生活:shēnghuó", "珍惜:zhēnxī", "的:de", "和平:hépíng", "幸福:xìngfú"),
+        correctAnswer = "我们,珍惜,来之不易,的,和平,幸福,生活",
+        audioToSpeak = "我们珍惜来之不易的和平幸福生活。"
+    ),
+    Exercise(
+        id = "u250_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "邻里之间互相帮助社区气氛非常和谐",
+        targetPinyin = "Línlǐ zhījiān hùxiāng bāngzhù shèqū qìfēn fēicháng héxié",
+        targetTranslation = "Tetangga saling membantu sehingga suasana lingkungan sangat harmonis.",
+        dialogueSpeakerText = "我们珍惜来之不易的和平幸福生活",
+        dialogueSpeakerPinyin = "Wǒmen zhēnxī láizhībúyì de hépíng xìngfú shēnghuó",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("之间:zhījiān", "非常:fēicháng", "社区:shèqū", "互相:hùxiāng", "气氛:qìfēn", "帮助:bāngzhù", "和谐:héxié", "邻里:Línlǐ"),
+        correctAnswer = "邻里,之间,互相,帮助,社区,气氛,非常,和谐",
+        audioToSpeak = "邻里之间互相帮助社区气氛非常和谐。"
+    ),
+    Exercise(
+        id = "u250_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们珍惜来之不易的和平幸福生活",
+        targetPinyin = "Wǒmen zhēnxī láizhībúyì de hépíng xìngfú shēnghuó",
+        targetTranslation = "Kita menghargai kehidupan damai dan bahagia yang tidak mudah didapat.",
+        sentenceWithBlank = "____ 珍惜 来之不易 的 和平 幸福 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "生活:shēnghuó", "来之不易:láizhībúyì", "珍惜:zhēnxī"),
+        correctAnswer = "我们,生活",
+        audioToSpeak = "我们珍惜来之不易的和平幸福生活。"
+    ),
+    Exercise(
+        id = "u250_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "邻里之间互相帮助社区气氛非常和谐",
+        targetPinyin = "Línlǐ zhījiān hùxiāng bāngzhù shèqū qìfēn fēicháng héxié",
+        targetTranslation = "Tetangga saling membantu sehingga suasana lingkungan sangat harmonis.",
+        sentenceWithBlank = "____ 之间 互相 帮助 社区 气氛 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("邻里:Línlǐ", "和谐:héxié", "之间:zhījiān", "非常:fēicháng"),
+        correctAnswer = "邻里,和谐",
+        audioToSpeak = "邻里之间互相帮助社区气氛非常和谐。"
+    ),
+    Exercise(
         id = "u250_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

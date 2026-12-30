@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u142_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个味道很独特。",
+        targetPinyin = "Zhège wèidào hěn dútè.",
+        targetTranslation = "Rasanya sangat unik.",
+        dialogueSpeakerText = "两件事性质不同。",
+        dialogueSpeakerPinyin = "Liǎngjiàn shì xìngzhì bùtóng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "独特。:dútè.", "很:hěn", "味道:wèidào"),
+        correctAnswer = "这个,味道,很,独特。",
+        audioToSpeak = "这个味道很独特。"
+    ),
+    Exercise(
+        id = "u142_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "两件事性质不同。",
+        targetPinyin = "Liǎngjiàn shì xìngzhì bùtóng.",
+        targetTranslation = "Sifat kedua hal ini berbeda.",
+        dialogueSpeakerText = "这个味道很独特。",
+        dialogueSpeakerPinyin = "Zhège wèidào hěn dútè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("性质:xìngzhì", "不同。:bùtóng.", "两件:Liǎngjiàn", "事:shì"),
+        correctAnswer = "两件,事,性质,不同。",
+        audioToSpeak = "两件事性质不同。"
+    ),
+    Exercise(
+        id = "u142_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个味道很独特。",
+        targetPinyin = "Zhège wèidào hěn dútè.",
+        targetTranslation = "Rasanya sangat unik.",
+        sentenceWithBlank = "____ 味道 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "独特。:dútè.", "很:hěn", "味道:wèidào"),
+        correctAnswer = "这个,独特。",
+        audioToSpeak = "这个味道很独特。"
+    ),
+    Exercise(
+        id = "u142_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "两件事性质不同。",
+        targetPinyin = "Liǎngjiàn shì xìngzhì bùtóng.",
+        targetTranslation = "Sifat kedua hal ini berbeda.",
+        sentenceWithBlank = "____ 事 性质 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("两件:Liǎngjiàn", "不同。:bùtóng.", "性质:xìngzhì", "事:shì"),
+        correctAnswer = "两件,不同。",
+        audioToSpeak = "两件事性质不同。"
+    ),
+    Exercise(
         id = "u142_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

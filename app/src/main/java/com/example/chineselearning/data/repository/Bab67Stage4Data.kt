@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u67_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚我要加班。",
+        targetPinyin = "Jīnwǎn wǒ yào jiābān.",
+        targetTranslation = "Malam ini saya harus lembur.",
+        dialogueSpeakerText = "明天交报告。",
+        dialogueSpeakerPinyin = "Míngtiān jiāo bàogào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("加班。:jiābān.", "我:wǒ", "今晚:Jīnwǎn", "要:yào"),
+        correctAnswer = "今晚,我,要,加班。",
+        audioToSpeak = "今晚我要加班。"
+    ),
+    Exercise(
+        id = "u67_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天交报告。",
+        targetPinyin = "Míngtiān jiāo bàogào.",
+        targetTranslation = "Besok menyerahkan laporan.",
+        dialogueSpeakerText = "今晚我要加班。",
+        dialogueSpeakerPinyin = "Jīnwǎn wǒ yào jiābān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("交:jiāo", "明天:Míngtiān", "报告。:bàogào."),
+        correctAnswer = "明天,交,报告。",
+        audioToSpeak = "明天交报告。"
+    ),
+    Exercise(
+        id = "u67_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚我要加班。",
+        targetPinyin = "Jīnwǎn wǒ yào jiābān.",
+        targetTranslation = "Malam ini saya harus lembur.",
+        sentenceWithBlank = "____ 我 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "加班。:jiābān.", "我:wǒ", "要:yào"),
+        correctAnswer = "今晚,加班。",
+        audioToSpeak = "今晚我要加班。"
+    ),
+    Exercise(
+        id = "u67_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天交报告。",
+        targetPinyin = "Míngtiān jiāo bàogào.",
+        targetTranslation = "Besok menyerahkan laporan.",
+        sentenceWithBlank = "____ 交 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "报告。:bàogào.", "交:jiāo", "加班。:jiābān."),
+        correctAnswer = "明天,报告。",
+        audioToSpeak = "明天交报告。"
+    ),
+    Exercise(
         id = "u67_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

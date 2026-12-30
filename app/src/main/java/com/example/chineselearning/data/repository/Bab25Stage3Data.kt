@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u25_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "昨晚的足球赛真精彩",
+        targetPinyin = "Zuówǎn de zúqiúsài zhēn jīngcǎi",
+        targetTranslation = "Pertandingan sepak bola semalam sungguh seru.",
+        dialogueSpeakerText = "哥哥很会打篮球",
+        dialogueSpeakerPinyin = "Gēge hěn huì dǎ lánqiú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("精彩:jīngcǎi", "昨晚:Zuówǎn", "足球赛:zúqiúsài", "真:zhēn", "的:de"),
+        correctAnswer = "昨晚,的,足球赛,真,精彩",
+        audioToSpeak = "昨晚的足球赛真精彩。"
+    ),
+    Exercise(
+        id = "u25_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥很会打篮球",
+        targetPinyin = "Gēge hěn huì dǎ lánqiú",
+        targetTranslation = "Kakak sangat pandai main basket.",
+        dialogueSpeakerText = "昨晚的足球赛真精彩",
+        dialogueSpeakerPinyin = "Zuówǎn de zúqiúsài zhēn jīngcǎi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("哥哥:Gēge", "很:hěn", "篮球:lánqiú", "打:dǎ", "会:huì"),
+        correctAnswer = "哥哥,很,会,打,篮球",
+        audioToSpeak = "哥哥很会打篮球。"
+    ),
+    Exercise(
+        id = "u25_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "昨晚的足球赛真精彩",
+        targetPinyin = "Zuówǎn de zúqiúsài zhēn jīngcǎi",
+        targetTranslation = "Pertandingan sepak bola semalam sungguh seru.",
+        sentenceWithBlank = "____ 的 足球赛 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("昨晚:Zuówǎn", "精彩:jīngcǎi", "足球赛:zúqiúsài", "真:zhēn"),
+        correctAnswer = "昨晚,精彩",
+        audioToSpeak = "昨晚的足球赛真精彩。"
+    ),
+    Exercise(
+        id = "u25_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥很会打篮球",
+        targetPinyin = "Gēge hěn huì dǎ lánqiú",
+        targetTranslation = "Kakak sangat pandai main basket.",
+        sentenceWithBlank = "____ 很 会 打 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "篮球:lánqiú", "很:hěn", "打:dǎ"),
+        correctAnswer = "哥哥,篮球",
+        audioToSpeak = "哥哥很会打篮球。"
+    ),
+    Exercise(
         id = "u25_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

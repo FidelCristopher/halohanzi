@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u130_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最近菜价涨了。",
+        targetPinyin = "Zuìjìn càijià zhǎng le.",
+        targetTranslation = "Belakangan harga sayur naik.",
+        dialogueSpeakerText = "总之，健康最重要。",
+        dialogueSpeakerPinyin = "Zǒngzhī, jiànkāng zuì zhòngyào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "菜价:càijià", "最近:Zuìjìn", "涨:zhǎng"),
+        correctAnswer = "最近,菜价,涨,了。",
+        audioToSpeak = "最近菜价涨了。"
+    ),
+    Exercise(
+        id = "u130_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "总之，健康最重要。",
+        targetPinyin = "Zǒngzhī, jiànkāng zuì zhòngyào.",
+        targetTranslation = "Singkatnya, kesehatan yang paling penting.",
+        dialogueSpeakerText = "最近菜价涨了。",
+        dialogueSpeakerPinyin = "Zuìjìn càijià zhǎng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("健康:jiànkāng", "重要。:zhòngyào.", "最:zuì", "总之，:Zǒngzhī,"),
+        correctAnswer = "总之，,健康,最,重要。",
+        audioToSpeak = "总之，健康最重要。"
+    ),
+    Exercise(
+        id = "u130_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最近菜价涨了。",
+        targetPinyin = "Zuìjìn càijià zhǎng le.",
+        targetTranslation = "Belakangan harga sayur naik.",
+        sentenceWithBlank = "____ 菜价 涨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最近:Zuìjìn", "了。:le.", "菜价:càijià", "涨:zhǎng"),
+        correctAnswer = "最近,了。",
+        audioToSpeak = "最近菜价涨了。"
+    ),
+    Exercise(
+        id = "u130_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "总之，健康最重要。",
+        targetPinyin = "Zǒngzhī, jiànkāng zuì zhòngyào.",
+        targetTranslation = "Singkatnya, kesehatan yang paling penting.",
+        sentenceWithBlank = "____ 健康 最 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("总之，:Zǒngzhī,", "重要。:zhòngyào.", "健康:jiànkāng", "最:zuì"),
+        correctAnswer = "总之，,重要。",
+        audioToSpeak = "总之，健康最重要。"
+    ),
+    Exercise(
         id = "u130_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

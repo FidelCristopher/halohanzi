@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u38_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问地铁站在哪个方向",
+        targetPinyin = "Qǐngwèn dìtiě zhànzài nǎge fāngxiàng",
+        targetTranslation = "Permisi, stasiun MRT di arah mana?",
+        dialogueSpeakerText = "汽车向前慢慢开去",
+        dialogueSpeakerPinyin = "Qìchē xiàng qián mànmàn kāiqù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地铁:dìtiě", "方向:fāngxiàng", "哪个:nǎge", "请问:Qǐngwèn", "站在:zhànzài"),
+        correctAnswer = "请问,地铁,站在,哪个,方向",
+        audioToSpeak = "请问地铁站在哪个方向。"
+    ),
+    Exercise(
+        id = "u38_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "汽车向前慢慢开去",
+        targetPinyin = "Qìchē xiàng qián mànmàn kāiqù",
+        targetTranslation = "Mobil melaju perlahan ke arah depan.",
+        dialogueSpeakerText = "请问地铁站在哪个方向",
+        dialogueSpeakerPinyin = "Qǐngwèn dìtiě zhànzài nǎge fāngxiàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("慢慢:mànmàn", "向:xiàng", "开去:kāiqù", "汽车:Qìchē", "前:qián"),
+        correctAnswer = "汽车,向,前,慢慢,开去",
+        audioToSpeak = "汽车向前慢慢开去。"
+    ),
+    Exercise(
+        id = "u38_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问地铁站在哪个方向",
+        targetPinyin = "Qǐngwèn dìtiě zhànzài nǎge fāngxiàng",
+        targetTranslation = "Permisi, stasiun MRT di arah mana?",
+        sentenceWithBlank = "____ 地铁 站在 哪个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "方向:fāngxiàng", "地铁:dìtiě", "哪个:nǎge"),
+        correctAnswer = "请问,方向",
+        audioToSpeak = "请问地铁站在哪个方向。"
+    ),
+    Exercise(
+        id = "u38_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "汽车向前慢慢开去",
+        targetPinyin = "Qìchē xiàng qián mànmàn kāiqù",
+        targetTranslation = "Mobil melaju perlahan ke arah depan.",
+        sentenceWithBlank = "____ 向 前 慢慢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("汽车:Qìchē", "开去:kāiqù", "慢慢:mànmàn", "向:xiàng"),
+        correctAnswer = "汽车,开去",
+        audioToSpeak = "汽车向前慢慢开去。"
+    ),
+    Exercise(
         id = "u38_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

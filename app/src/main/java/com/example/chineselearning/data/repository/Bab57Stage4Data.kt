@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u57_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起干杯！",
+        targetPinyin = "Wǒmen yìqǐ gānbēi!",
+        targetTranslation = "Mari kita bersulang bersama!",
+        dialogueSpeakerText = "请明天联系我。",
+        dialogueSpeakerPinyin = "Qǐng míngtiān liánxì wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("干杯！:gānbēi!", "我们:Wǒmen", "一起:yìqǐ"),
+        correctAnswer = "我们,一起,干杯！",
+        audioToSpeak = "我们一起干杯！"
+    ),
+    Exercise(
+        id = "u57_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请明天联系我。",
+        targetPinyin = "Qǐng míngtiān liánxì wǒ.",
+        targetTranslation = "Tolong hubungi saya besok.",
+        dialogueSpeakerText = "我们一起干杯！",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ gānbēi!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("联系:liánxì", "我。:wǒ.", "明天:míngtiān", "请:Qǐng"),
+        correctAnswer = "请,明天,联系,我。",
+        audioToSpeak = "请明天联系我。"
+    ),
+    Exercise(
+        id = "u57_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起干杯！",
+        targetPinyin = "Wǒmen yìqǐ gānbēi!",
+        targetTranslation = "Mari kita bersulang bersama!",
+        sentenceWithBlank = "____ 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "干杯！:gānbēi!", "一起:yìqǐ", "联系:liánxì"),
+        correctAnswer = "我们,干杯！",
+        audioToSpeak = "我们一起干杯！"
+    ),
+    Exercise(
+        id = "u57_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请明天联系我。",
+        targetPinyin = "Qǐng míngtiān liánxì wǒ.",
+        targetTranslation = "Tolong hubungi saya besok.",
+        sentenceWithBlank = "____ 明天 联系 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "我。:wǒ.", "联系:liánxì", "明天:míngtiān"),
+        correctAnswer = "请,我。",
+        audioToSpeak = "请明天联系我。"
+    ),
+    Exercise(
         id = "u57_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u119_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当时生活很艰苦。",
+        targetPinyin = "Dāngshí shēnghuó hěn jiānkǔ.",
+        targetTranslation = "Hidup pada waktu itu sangat sulit.",
+        dialogueSpeakerText = "他是会议主席。",
+        dialogueSpeakerPinyin = "Tā shì huìyì zhǔxí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "当时:Dāngshí", "艰苦。:jiānkǔ.", "生活:shēnghuó"),
+        correctAnswer = "当时,生活,很,艰苦。",
+        audioToSpeak = "当时生活很艰苦。"
+    ),
+    Exercise(
+        id = "u119_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是会议主席。",
+        targetPinyin = "Tā shì huìyì zhǔxí.",
+        targetTranslation = "Dia adalah ketua rapat.",
+        dialogueSpeakerText = "当时生活很艰苦。",
+        dialogueSpeakerPinyin = "Dāngshí shēnghuó hěn jiānkǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("主席。:zhǔxí.", "他:Tā", "是:shì", "会议:huìyì"),
+        correctAnswer = "他,是,会议,主席。",
+        audioToSpeak = "他是会议主席。"
+    ),
+    Exercise(
+        id = "u119_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当时生活很艰苦。",
+        targetPinyin = "Dāngshí shēnghuó hěn jiānkǔ.",
+        targetTranslation = "Hidup pada waktu itu sangat sulit.",
+        sentenceWithBlank = "____ 生活 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当时:Dāngshí", "艰苦。:jiānkǔ.", "很:hěn", "生活:shēnghuó"),
+        correctAnswer = "当时,艰苦。",
+        audioToSpeak = "当时生活很艰苦。"
+    ),
+    Exercise(
+        id = "u119_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是会议主席。",
+        targetPinyin = "Tā shì huìyì zhǔxí.",
+        targetTranslation = "Dia adalah ketua rapat.",
+        sentenceWithBlank = "____ 是 会议 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "主席。:zhǔxí.", "是:shì", "会议:huìyì"),
+        correctAnswer = "他,主席。",
+        audioToSpeak = "他是会议主席。"
+    ),
+    Exercise(
         id = "u119_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

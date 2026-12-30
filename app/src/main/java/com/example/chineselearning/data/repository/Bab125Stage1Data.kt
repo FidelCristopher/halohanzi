@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u125_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你一路平安！",
+        targetPinyin = "Zhù nǐ yílù píng’ān!",
+        targetTranslation = "Semoga kamu selamat di jalan!",
+        dialogueSpeakerText = "请系好安全带。",
+        dialogueSpeakerPinyin = "Qǐng jìhǎo ānquándài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一路:yílù", "祝:Zhù", "你:nǐ", "平安！:píng’ān!"),
+        correctAnswer = "祝,你,一路,平安！",
+        audioToSpeak = "祝你一路平安！"
+    ),
+    Exercise(
+        id = "u125_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请系好安全带。",
+        targetPinyin = "Qǐng jìhǎo ānquándài.",
+        targetTranslation = "Silakan pasang sabuk pengaman.",
+        dialogueSpeakerText = "祝你一路平安！",
+        dialogueSpeakerPinyin = "Zhù nǐ yílù píng’ān!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("系好:jìhǎo", "安全带。:ānquándài.", "请:Qǐng"),
+        correctAnswer = "请,系好,安全带。",
+        audioToSpeak = "请系好安全带。"
+    ),
+    Exercise(
+        id = "u125_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你一路平安！",
+        targetPinyin = "Zhù nǐ yílù píng’ān!",
+        targetTranslation = "Semoga kamu selamat di jalan!",
+        sentenceWithBlank = "____ 你 一路 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "平安！:píng’ān!", "一路:yílù", "你:nǐ"),
+        correctAnswer = "祝,平安！",
+        audioToSpeak = "祝你一路平安！"
+    ),
+    Exercise(
+        id = "u125_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请系好安全带。",
+        targetPinyin = "Qǐng jìhǎo ānquándài.",
+        targetTranslation = "Silakan pasang sabuk pengaman.",
+        sentenceWithBlank = "____ 系好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "安全带。:ānquándài.", "系好:jìhǎo", "一路:yílù"),
+        correctAnswer = "请,安全带。",
+        audioToSpeak = "请系好安全带。"
+    ),
+    Exercise(
         id = "u125_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

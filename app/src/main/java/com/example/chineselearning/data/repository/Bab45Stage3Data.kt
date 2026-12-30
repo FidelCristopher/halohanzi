@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u45_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每年最好做一次体检检查",
+        targetPinyin = "Měinián zuìhǎozuò yícì tǐjiǎn jiǎnchá",
+        targetTranslation = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali.",
+        dialogueSpeakerText = "听完好消息我感到很开心",
+        dialogueSpeakerPinyin = "Tīngwán hǎoxiāoxi wǒgǎndào hěn kāixīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("体检:tǐjiǎn", "检查:jiǎnchá", "每年:Měinián", "最好做:zuìhǎozuò", "一次:yícì"),
+        correctAnswer = "每年,最好做,一次,体检,检查",
+        audioToSpeak = "每年最好做一次体检检查。"
+    ),
+    Exercise(
+        id = "u45_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听完好消息我感到很开心",
+        targetPinyin = "Tīngwán hǎoxiāoxi wǒgǎndào hěn kāixīn",
+        targetTranslation = "Mendengar kabar baik itu saya merasa sangat gembira.",
+        dialogueSpeakerText = "每年最好做一次体检检查",
+        dialogueSpeakerPinyin = "Měinián zuìhǎozuò yícì tǐjiǎn jiǎnchá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "开心:kāixīn", "听完:Tīngwán", "好消息:hǎoxiāoxi", "我感到:wǒgǎndào"),
+        correctAnswer = "听完,好消息,我感到,很,开心",
+        audioToSpeak = "听完好消息我感到很开心。"
+    ),
+    Exercise(
+        id = "u45_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每年最好做一次体检检查",
+        targetPinyin = "Měinián zuìhǎozuò yícì tǐjiǎn jiǎnchá",
+        targetTranslation = "Sebaiknya lakukan pemeriksaan kesehatan setahun sekali.",
+        sentenceWithBlank = "____ 最好做 一次 体检 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每年:Měinián", "检查:jiǎnchá", "体检:tǐjiǎn", "最好做:zuìhǎozuò"),
+        correctAnswer = "每年,检查",
+        audioToSpeak = "每年最好做一次体检检查。"
+    ),
+    Exercise(
+        id = "u45_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听完好消息我感到很开心",
+        targetPinyin = "Tīngwán hǎoxiāoxi wǒgǎndào hěn kāixīn",
+        targetTranslation = "Mendengar kabar baik itu saya merasa sangat gembira.",
+        sentenceWithBlank = "____ 好消息 我感到 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听完:Tīngwán", "开心:kāixīn", "很:hěn", "好消息:hǎoxiāoxi"),
+        correctAnswer = "听完,开心",
+        audioToSpeak = "听完好消息我感到很开心。"
+    ),
+    Exercise(
         id = "u45_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

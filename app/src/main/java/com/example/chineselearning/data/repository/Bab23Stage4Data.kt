@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u23_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请提前准备好票",
+        targetPinyin = "Qǐng tíqián zhǔnbèi hǎo piào",
+        targetTranslation = "Harap siapkan tiket terlebih dahulu.",
+        dialogueSpeakerText = "博物馆门票免费预约",
+        dialogueSpeakerPinyin = "Bówùguǎn ménpiào miǎnfèi yùyuē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好:hǎo", "提前:tíqián", "票:piào", "请:Qǐng", "准备:zhǔnbèi"),
+        correctAnswer = "请,提前,准备,好,票",
+        audioToSpeak = "请提前准备好票。"
+    ),
+    Exercise(
+        id = "u23_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "博物馆门票免费预约",
+        targetPinyin = "Bówùguǎn ménpiào miǎnfèi yùyuē",
+        targetTranslation = "Tiket masuk museum gratis dengan reservasi.",
+        dialogueSpeakerText = "请提前准备好票",
+        dialogueSpeakerPinyin = "Qǐng tíqián zhǔnbèi hǎo piào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("门票:ménpiào", "免费:miǎnfèi", "博物馆:Bówùguǎn", "预约:yùyuē"),
+        correctAnswer = "博物馆,门票,免费,预约",
+        audioToSpeak = "博物馆门票免费预约。"
+    ),
+    Exercise(
+        id = "u23_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请提前准备好票",
+        targetPinyin = "Qǐng tíqián zhǔnbèi hǎo piào",
+        targetTranslation = "Harap siapkan tiket terlebih dahulu.",
+        sentenceWithBlank = "____ 提前 准备 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "票:piào", "好:hǎo", "提前:tíqián"),
+        correctAnswer = "请,票",
+        audioToSpeak = "请提前准备好票。"
+    ),
+    Exercise(
+        id = "u23_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "博物馆门票免费预约",
+        targetPinyin = "Bówùguǎn ménpiào miǎnfèi yùyuē",
+        targetTranslation = "Tiket masuk museum gratis dengan reservasi.",
+        sentenceWithBlank = "____ 门票 免费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("博物馆:Bówùguǎn", "预约:yùyuē", "门票:ménpiào", "免费:miǎnfèi"),
+        correctAnswer = "博物馆,预约",
+        audioToSpeak = "博物馆门票免费预约。"
+    ),
+    Exercise(
         id = "u23_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

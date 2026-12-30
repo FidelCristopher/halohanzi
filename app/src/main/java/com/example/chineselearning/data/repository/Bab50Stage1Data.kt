@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u50_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "以前这里是一片农田",
+        targetPinyin = "Yǐqián zhèlǐ shìyí piàn nóngtián",
+        targetTranslation = "Dahulu di sini adalah hamparan sawah.",
+        dialogueSpeakerText = "毕业以后我想当老师",
+        dialogueSpeakerPinyin = "Bìyè yǐhòu wǒxiǎng dāng lǎoshī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("片:piàn", "以前:Yǐqián", "这里:zhèlǐ", "是一:shìyí", "农田:nóngtián"),
+        correctAnswer = "以前,这里,是一,片,农田",
+        audioToSpeak = "以前这里是一片农田。"
+    ),
+    Exercise(
+        id = "u50_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "毕业以后我想当老师",
+        targetPinyin = "Bìyè yǐhòu wǒxiǎng dāng lǎoshī",
+        targetTranslation = "Setelah lulus saya ingin menjadi guru.",
+        dialogueSpeakerText = "以前这里是一片农田",
+        dialogueSpeakerPinyin = "Yǐqián zhèlǐ shìyí piàn nóngtián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("以后:yǐhòu", "我想:wǒxiǎng", "毕业:Bìyè", "当:dāng", "老师:lǎoshī"),
+        correctAnswer = "毕业,以后,我想,当,老师",
+        audioToSpeak = "毕业以后我想当老师。"
+    ),
+    Exercise(
+        id = "u50_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "以前这里是一片农田",
+        targetPinyin = "Yǐqián zhèlǐ shìyí piàn nóngtián",
+        targetTranslation = "Dahulu di sini adalah hamparan sawah.",
+        sentenceWithBlank = "____ 这里 是一 片 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("以前:Yǐqián", "农田:nóngtián", "片:piàn", "这里:zhèlǐ"),
+        correctAnswer = "以前,农田",
+        audioToSpeak = "以前这里是一片农田。"
+    ),
+    Exercise(
+        id = "u50_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "毕业以后我想当老师",
+        targetPinyin = "Bìyè yǐhòu wǒxiǎng dāng lǎoshī",
+        targetTranslation = "Setelah lulus saya ingin menjadi guru.",
+        sentenceWithBlank = "____ 以后 我想 当 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("毕业:Bìyè", "老师:lǎoshī", "以后:yǐhòu", "我想:wǒxiǎng"),
+        correctAnswer = "毕业,老师",
+        audioToSpeak = "毕业以后我想当老师。"
+    ),
+    Exercise(
         id = "u50_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

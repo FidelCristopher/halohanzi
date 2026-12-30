@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab64Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u64_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他正在读硕士。",
+        targetPinyin = "Tā zhèngzài dú shuòshì.",
+        targetTranslation = "Dia sedang kuliah magister.",
+        dialogueSpeakerText = "我的听力进步了。",
+        dialogueSpeakerPinyin = "Wǒ de tīnglì jìnbù le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("硕士。:shuòshì.", "他:Tā", "正在:zhèngzài", "读:dú"),
+        correctAnswer = "他,正在,读,硕士。",
+        audioToSpeak = "他正在读硕士。"
+    ),
+    Exercise(
+        id = "u64_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我的听力进步了。",
+        targetPinyin = "Wǒ de tīnglì jìnbù le.",
+        targetTranslation = "Kemampuan menyimak saya meningkat.",
+        dialogueSpeakerText = "他正在读硕士。",
+        dialogueSpeakerPinyin = "Tā zhèngzài dú shuòshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "我:Wǒ", "听力:tīnglì", "进步:jìnbù", "了。:le."),
+        correctAnswer = "我,的,听力,进步,了。",
+        audioToSpeak = "我的听力进步了。"
+    ),
+    Exercise(
+        id = "u64_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他正在读硕士。",
+        targetPinyin = "Tā zhèngzài dú shuòshì.",
+        targetTranslation = "Dia sedang kuliah magister.",
+        sentenceWithBlank = "____ 正在 读 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "硕士。:shuòshì.", "正在:zhèngzài", "读:dú"),
+        correctAnswer = "他,硕士。",
+        audioToSpeak = "他正在读硕士。"
+    ),
+    Exercise(
+        id = "u64_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我的听力进步了。",
+        targetPinyin = "Wǒ de tīnglì jìnbù le.",
+        targetTranslation = "Kemampuan menyimak saya meningkat.",
+        sentenceWithBlank = "____ 的 听力 进步 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "的:de", "听力:tīnglì"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我的听力进步了。"
+    ),
+    Exercise(
         id = "u64_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

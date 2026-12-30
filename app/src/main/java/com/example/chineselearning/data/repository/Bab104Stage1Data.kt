@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u104_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天他肯定会来。",
+        targetPinyin = "Míngtiān tā kěndìng huì lái.",
+        targetTranslation = "Besok dia pasti akan datang.",
+        dialogueSpeakerText = "这家店确实很好吃。",
+        dialogueSpeakerPinyin = "Zhèjiā diàn quèshí hěnhǎochī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("肯定:kěndìng", "他:tā", "会:huì", "明天:Míngtiān", "来。:lái."),
+        correctAnswer = "明天,他,肯定,会,来。",
+        audioToSpeak = "明天他肯定会来。"
+    ),
+    Exercise(
+        id = "u104_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店确实很好吃。",
+        targetPinyin = "Zhèjiā diàn quèshí hěnhǎochī.",
+        targetTranslation = "Restoran ini memang sangat enak.",
+        dialogueSpeakerText = "明天他肯定会来。",
+        dialogueSpeakerPinyin = "Míngtiān tā kěndìng huì lái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这家:Zhèjiā", "很好吃。:hěnhǎochī.", "确实:quèshí", "店:diàn"),
+        correctAnswer = "这家,店,确实,很好吃。",
+        audioToSpeak = "这家店确实很好吃。"
+    ),
+    Exercise(
+        id = "u104_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天他肯定会来。",
+        targetPinyin = "Míngtiān tā kěndìng huì lái.",
+        targetTranslation = "Besok dia pasti akan datang.",
+        sentenceWithBlank = "____ 他 肯定 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "来。:lái.", "肯定:kěndìng", "他:tā"),
+        correctAnswer = "明天,来。",
+        audioToSpeak = "明天他肯定会来。"
+    ),
+    Exercise(
+        id = "u104_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店确实很好吃。",
+        targetPinyin = "Zhèjiā diàn quèshí hěnhǎochī.",
+        targetTranslation = "Restoran ini memang sangat enak.",
+        sentenceWithBlank = "____ 店 确实 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "很好吃。:hěnhǎochī.", "确实:quèshí", "店:diàn"),
+        correctAnswer = "这家,很好吃。",
+        audioToSpeak = "这家店确实很好吃。"
+    ),
+    Exercise(
         id = "u104_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

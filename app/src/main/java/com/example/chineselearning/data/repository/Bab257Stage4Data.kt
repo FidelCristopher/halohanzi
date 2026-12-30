@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab257Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u257_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末街区里开了很多文艺风格的书店",
+        targetPinyin = "Zhōumò jiēqū lǐ kāile hěnduō wényì fēnggéde shūdiàn",
+        targetTranslation = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra.",
+        dialogueSpeakerText = "孩子们在舞台上欢快地歌唱祖国",
+        dialogueSpeakerPinyin = "Háizimen zài wǔtái shàng huānkuàide gēchàng zǔguó",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很多:hěnduō", "里:lǐ", "书店:shūdiàn", "周末:Zhōumò", "街区:jiēqū", "风格的:fēnggéde", "开了:kāile", "文艺:wényì"),
+        correctAnswer = "周末,街区,里,开了,很多,文艺,风格的,书店",
+        audioToSpeak = "周末街区里开了很多文艺风格的书店。"
+    ),
+    Exercise(
+        id = "u257_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子们在舞台上欢快地歌唱祖国",
+        targetPinyin = "Háizimen zài wǔtái shàng huānkuàide gēchàng zǔguó",
+        targetTranslation = "Anak-anak bernyanyi dengan riang di atas panggung.",
+        dialogueSpeakerText = "周末街区里开了很多文艺风格的书店",
+        dialogueSpeakerPinyin = "Zhōumò jiēqū lǐ kāile hěnduō wényì fēnggéde shūdiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("上:shàng", "在:zài", "欢快地:huānkuàide", "歌唱:gēchàng", "孩子们:Háizimen", "舞台:wǔtái", "祖国:zǔguó"),
+        correctAnswer = "孩子们,在,舞台,上,欢快地,歌唱,祖国",
+        audioToSpeak = "孩子们在舞台上欢快地歌唱祖国。"
+    ),
+    Exercise(
+        id = "u257_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末街区里开了很多文艺风格的书店",
+        targetPinyin = "Zhōumò jiēqū lǐ kāile hěnduō wényì fēnggéde shūdiàn",
+        targetTranslation = "Di kawasan itu buka banyak toko buku bergaya seni dan sastra.",
+        sentenceWithBlank = "____ 街区 里 开了 很多 文艺 风格的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "书店:shūdiàn", "很多:hěnduō", "里:lǐ"),
+        correctAnswer = "周末,书店",
+        audioToSpeak = "周末街区里开了很多文艺风格的书店。"
+    ),
+    Exercise(
+        id = "u257_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子们在舞台上欢快地歌唱祖国",
+        targetPinyin = "Háizimen zài wǔtái shàng huānkuàide gēchàng zǔguó",
+        targetTranslation = "Anak-anak bernyanyi dengan riang di atas panggung.",
+        sentenceWithBlank = "____ 在 舞台 上 欢快地 歌唱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子们:Háizimen", "祖国:zǔguó", "上:shàng", "在:zài"),
+        correctAnswer = "孩子们,祖国",
+        audioToSpeak = "孩子们在舞台上欢快地歌唱祖国。"
+    ),
+    Exercise(
         id = "u257_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

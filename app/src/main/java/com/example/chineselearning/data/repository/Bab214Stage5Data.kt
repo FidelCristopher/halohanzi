@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u214_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外出旅行安全是首要考虑的因素",
+        targetPinyin = "Wàichū lǚxíng ānquán shì shǒuyào kǎolǜ de yīnsù",
+        targetTranslation = "Bepergian wisata, keselamatan adalah faktor utama.",
+        dialogueSpeakerText = "高等数学是我们专业的必修课",
+        dialogueSpeakerPinyin = "Gāoděng shùxué shì wǒmen zhuānyè de bìxiū kè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("旅行:lǚxíng", "考虑:kǎolǜ", "首要:shǒuyào", "的:de", "是:shì", "安全:ānquán", "外出:Wàichū", "因素:yīnsù"),
+        correctAnswer = "外出,旅行,安全,是,首要,考虑,的,因素",
+        audioToSpeak = "外出旅行安全是首要考虑的因素"
+    ),
+    Exercise(
+        id = "u214_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "高等数学是我们专业的必修课",
+        targetPinyin = "Gāoděng shùxué shì wǒmen zhuānyè de bìxiū kè",
+        targetTranslation = "Matematika lanjutan adalah mata kuliah wajib jurusan kami.",
+        dialogueSpeakerText = "外出旅行安全是首要考虑的因素",
+        dialogueSpeakerPinyin = "Wàichū lǚxíng ānquán shì shǒuyào kǎolǜ de yīnsù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("课:kè", "高等:Gāoděng", "我们:wǒmen", "的:de", "数学:shùxué", "专业:zhuānyè", "是:shì", "必修:bìxiū"),
+        correctAnswer = "高等,数学,是,我们,专业,的,必修,课",
+        audioToSpeak = "高等数学是我们专业的必修课"
+    ),
+    Exercise(
+        id = "u214_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外出旅行安全是首要考虑的因素",
+        targetPinyin = "Wàichū lǚxíng ānquán shì shǒuyào kǎolǜ de yīnsù",
+        targetTranslation = "Bepergian wisata, keselamatan adalah faktor utama.",
+        sentenceWithBlank = "____ 旅行 安全 是 首要 考虑 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外出:Wàichū", "因素:yīnsù", "旅行:lǚxíng", "考虑:kǎolǜ"),
+        correctAnswer = "外出,因素",
+        audioToSpeak = "外出旅行安全是首要考虑的因素"
+    ),
+    Exercise(
+        id = "u214_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "高等数学是我们专业的必修课",
+        targetPinyin = "Gāoděng shùxué shì wǒmen zhuānyè de bìxiū kè",
+        targetTranslation = "Matematika lanjutan adalah mata kuliah wajib jurusan kami.",
+        sentenceWithBlank = "____ 数学 是 我们 专业 的 必修 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("高等:Gāoděng", "课:kè", "我们:wǒmen", "的:de"),
+        correctAnswer = "高等,课",
+        audioToSpeak = "高等数学是我们专业的必修课"
+    ),
+    Exercise(
         id = "u214_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

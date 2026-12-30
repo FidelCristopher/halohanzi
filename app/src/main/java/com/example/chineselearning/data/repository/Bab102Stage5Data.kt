@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u102_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐在第三排。",
+        targetPinyin = "Wǒ zuò zài dìsān pái.",
+        targetTranslation = "Aku duduk di baris ketiga.",
+        dialogueSpeakerText = "一列火车过去了。",
+        dialogueSpeakerPinyin = "Yí liè huǒchē guòqù le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坐:zuò", "第三:dìsān", "在:zài", "我:Wǒ", "排。:pái."),
+        correctAnswer = "我,坐,在,第三,排。",
+        audioToSpeak = "我坐在第三排。"
+    ),
+    Exercise(
+        id = "u102_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "一列火车过去了。",
+        targetPinyin = "Yí liè huǒchē guòqù le.",
+        targetTranslation = "Serangkaian kereta api baru saja lewat.",
+        dialogueSpeakerText = "我坐在第三排。",
+        dialogueSpeakerPinyin = "Wǒ zuò zài dìsān pái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:Yí", "火车:huǒchē", "了。:le.", "列:liè", "过去:guòqù"),
+        correctAnswer = "一,列,火车,过去,了。",
+        audioToSpeak = "一列火车过去了。"
+    ),
+    Exercise(
+        id = "u102_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐在第三排。",
+        targetPinyin = "Wǒ zuò zài dìsān pái.",
+        targetTranslation = "Aku duduk di baris ketiga.",
+        sentenceWithBlank = "____ 坐 在 第三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "排。:pái.", "坐:zuò", "第三:dìsān"),
+        correctAnswer = "我,排。",
+        audioToSpeak = "我坐在第三排。"
+    ),
+    Exercise(
+        id = "u102_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "一列火车过去了。",
+        targetPinyin = "Yí liè huǒchē guòqù le.",
+        targetTranslation = "Serangkaian kereta api baru saja lewat.",
+        sentenceWithBlank = "____ 列 火车 过去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("一:Yí", "了。:le.", "火车:huǒchē", "列:liè"),
+        correctAnswer = "一,了。",
+        audioToSpeak = "一列火车过去了。"
+    ),
+    Exercise(
         id = "u102_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

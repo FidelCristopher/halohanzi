@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab169Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u169_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请改正这个错误。",
+        targetPinyin = "Qǐng gǎizhèng zhège cuòwù.",
+        targetTranslation = "Silakan betulkan kesalahan ini.",
+        dialogueSpeakerText = "我要修改作业。",
+        dialogueSpeakerPinyin = "Wǒ yào xiūgǎi zuòyè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "改正:gǎizhèng", "错误。:cuòwù.", "请:Qǐng"),
+        correctAnswer = "请,改正,这个,错误。",
+        audioToSpeak = "请改正这个错误。"
+    ),
+    Exercise(
+        id = "u169_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我要修改作业。",
+        targetPinyin = "Wǒ yào xiūgǎi zuòyè.",
+        targetTranslation = "Saya mau merevisi pekerjaan rumah.",
+        dialogueSpeakerText = "请改正这个错误。",
+        dialogueSpeakerPinyin = "Qǐng gǎizhèng zhège cuòwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("修改:xiūgǎi", "我:Wǒ", "作业。:zuòyè.", "要:yào"),
+        correctAnswer = "我,要,修改,作业。",
+        audioToSpeak = "我要修改作业。"
+    ),
+    Exercise(
+        id = "u169_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请改正这个错误。",
+        targetPinyin = "Qǐng gǎizhèng zhège cuòwù.",
+        targetTranslation = "Silakan betulkan kesalahan ini.",
+        sentenceWithBlank = "____ 改正 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "错误。:cuòwù.", "这个:zhège", "改正:gǎizhèng"),
+        correctAnswer = "请,错误。",
+        audioToSpeak = "请改正这个错误。"
+    ),
+    Exercise(
+        id = "u169_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我要修改作业。",
+        targetPinyin = "Wǒ yào xiūgǎi zuòyè.",
+        targetTranslation = "Saya mau merevisi pekerjaan rumah.",
+        sentenceWithBlank = "____ 要 修改 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "作业。:zuòyè.", "修改:xiūgǎi", "要:yào"),
+        correctAnswer = "我,作业。",
+        audioToSpeak = "我要修改作业。"
+    ),
+    Exercise(
         id = "u169_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

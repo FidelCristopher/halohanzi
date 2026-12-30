@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u58_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我现在很烦。",
+        targetPinyin = "Wǒ xiànzài hěn fán.",
+        targetTranslation = "Saya sedang sangat kesal sekarang.",
+        dialogueSpeakerText = "他非常后悔。",
+        dialogueSpeakerPinyin = "Tā fēicháng hòuhuǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "现在:xiànzài", "烦。:fán.", "很:hěn"),
+        correctAnswer = "我,现在,很,烦。",
+        audioToSpeak = "我现在很烦。"
+    ),
+    Exercise(
+        id = "u58_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他非常后悔。",
+        targetPinyin = "Tā fēicháng hòuhuǐ.",
+        targetTranslation = "Dia sangat menyesal.",
+        dialogueSpeakerText = "我现在很烦。",
+        dialogueSpeakerPinyin = "Wǒ xiànzài hěn fán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "后悔。:hòuhuǐ.", "他:Tā"),
+        correctAnswer = "他,非常,后悔。",
+        audioToSpeak = "他非常后悔。"
+    ),
+    Exercise(
+        id = "u58_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我现在很烦。",
+        targetPinyin = "Wǒ xiànzài hěn fán.",
+        targetTranslation = "Saya sedang sangat kesal sekarang.",
+        sentenceWithBlank = "____ 现在 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "烦。:fán.", "现在:xiànzài", "很:hěn"),
+        correctAnswer = "我,烦。",
+        audioToSpeak = "我现在很烦。"
+    ),
+    Exercise(
+        id = "u58_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他非常后悔。",
+        targetPinyin = "Tā fēicháng hòuhuǐ.",
+        targetTranslation = "Dia sangat menyesal.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "后悔。:hòuhuǐ.", "非常:fēicháng", "我:Wǒ"),
+        correctAnswer = "他,后悔。",
+        audioToSpeak = "他非常后悔。"
+    ),
+    Exercise(
         id = "u58_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u211_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "来到这座城市一定要品尝当地小吃",
+        targetPinyin = "Lái dào zhè zuò chéngshì yídìng yào pǐncháng dāngdì xiǎochī",
+        targetTranslation = "Datang ke kota ini wajib mencicipi jajanan lokal.",
+        dialogueSpeakerText = "天气太热的时候我通常没什么食欲",
+        dialogueSpeakerPinyin = "Tiānqì tài rè de shíhou wǒ tōngcháng méishénme shíyù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("小吃:xiǎochī", "这:zhè", "品尝:pǐncháng", "来:Lái", "当地:dāngdì", "到:dào", "要:yào", "座:zuò", "城市:chéngshì", "一定:yídìng"),
+        correctAnswer = "来,到,这,座,城市,一定,要,品尝,当地,小吃",
+        audioToSpeak = "来到这座城市一定要品尝当地小吃"
+    ),
+    Exercise(
+        id = "u211_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气太热的时候我通常没什么食欲",
+        targetPinyin = "Tiānqì tài rè de shíhou wǒ tōngcháng méishénme shíyù",
+        targetTranslation = "Saat cuaca terlalu panas saya biasanya kurang nafsu makan.",
+        dialogueSpeakerText = "来到这座城市一定要品尝当地小吃",
+        dialogueSpeakerPinyin = "Lái dào zhè zuò chéngshì yídìng yào pǐncháng dāngdì xiǎochī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("热:rè", "太:tài", "我:wǒ", "天气:Tiānqì", "通常:tōngcháng", "的:de", "时候:shíhou", "没什么:méishénme", "食欲:shíyù"),
+        correctAnswer = "天气,太,热,的,时候,我,通常,没什么,食欲",
+        audioToSpeak = "天气太热的时候我通常没什么食欲"
+    ),
+    Exercise(
+        id = "u211_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "来到这座城市一定要品尝当地小吃",
+        targetPinyin = "Lái dào zhè zuò chéngshì yídìng yào pǐncháng dāngdì xiǎochī",
+        targetTranslation = "Datang ke kota ini wajib mencicipi jajanan lokal.",
+        sentenceWithBlank = "____ 到 这 座 城市 一定 要 品尝 当地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("来:Lái", "小吃:xiǎochī", "这:zhè", "品尝:pǐncháng"),
+        correctAnswer = "来,小吃",
+        audioToSpeak = "来到这座城市一定要品尝当地小吃"
+    ),
+    Exercise(
+        id = "u211_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气太热的时候我通常没什么食欲",
+        targetPinyin = "Tiānqì tài rè de shíhou wǒ tōngcháng méishénme shíyù",
+        targetTranslation = "Saat cuaca terlalu panas saya biasanya kurang nafsu makan.",
+        sentenceWithBlank = "____ 太 热 的 时候 我 通常 没什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "食欲:shíyù", "热:rè", "太:tài"),
+        correctAnswer = "天气,食欲",
+        audioToSpeak = "天气太热的时候我通常没什么食欲"
+    ),
+    Exercise(
         id = "u211_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

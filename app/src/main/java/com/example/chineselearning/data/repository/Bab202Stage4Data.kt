@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab202Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u202_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们把教室布置得非常温馨",
+        targetPinyin = "Wǒmen bǎ jiàoshì bùzhì de fēicháng wēnxīn",
+        targetTranslation = "Kami mendekorasi ruang kelas dengan sangat hangat.",
+        dialogueSpeakerText = "妈妈买了一块柔软的棉布",
+        dialogueSpeakerPinyin = "Māma mǎi le yí kuài róuruǎn de mián bù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("得:de", "布置:bùzhì", "教室:jiàoshì", "温馨:wēnxīn", "我们:Wǒmen", "非常:fēicháng", "把:bǎ"),
+        correctAnswer = "我们,把,教室,布置,得,非常,温馨",
+        audioToSpeak = "我们把教室布置得非常温馨"
+    ),
+    Exercise(
+        id = "u202_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈买了一块柔软的棉布",
+        targetPinyin = "Māma mǎi le yí kuài róuruǎn de mián bù",
+        targetTranslation = "Ibu membeli sepotong kain katun yang lembut.",
+        dialogueSpeakerText = "我们把教室布置得非常温馨",
+        dialogueSpeakerPinyin = "Wǒmen bǎ jiàoshì bùzhì de fēicháng wēnxīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("一:yí", "柔软:róuruǎn", "棉:mián", "了:le", "的:de", "妈妈:Māma", "买:mǎi", "块:kuài", "布:bù"),
+        correctAnswer = "妈妈,买,了,一,块,柔软,的,棉,布",
+        audioToSpeak = "妈妈买了一块柔软的棉布"
+    ),
+    Exercise(
+        id = "u202_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们把教室布置得非常温馨",
+        targetPinyin = "Wǒmen bǎ jiàoshì bùzhì de fēicháng wēnxīn",
+        targetTranslation = "Kami mendekorasi ruang kelas dengan sangat hangat.",
+        sentenceWithBlank = "____ 把 教室 布置 得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "温馨:wēnxīn", "得:de", "布置:bùzhì"),
+        correctAnswer = "我们,温馨",
+        audioToSpeak = "我们把教室布置得非常温馨"
+    ),
+    Exercise(
+        id = "u202_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈买了一块柔软的棉布",
+        targetPinyin = "Māma mǎi le yí kuài róuruǎn de mián bù",
+        targetTranslation = "Ibu membeli sepotong kain katun yang lembut.",
+        sentenceWithBlank = "____ 买 了 一 块 柔软 的 棉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "布:bù", "一:yí", "柔软:róuruǎn"),
+        correctAnswer = "妈妈,布",
+        audioToSpeak = "妈妈买了一块柔软的棉布"
+    ),
+    Exercise(
         id = "u202_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

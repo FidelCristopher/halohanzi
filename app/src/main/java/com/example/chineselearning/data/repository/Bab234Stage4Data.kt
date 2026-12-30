@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u234_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气预报说明天下雨的概率很高",
+        targetPinyin = "Tiānqìyùbào shuō míngtiān xiàyǔ de gàilǜ hěn gāo",
+        targetTranslation = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi.",
+        dialogueSpeakerText = "大家一起努力让成功率大大提高",
+        dialogueSpeakerPinyin = "Dàjiā yìqǐ nǔlì ràng chénggōng lǜ dàdà tígāo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "概率:gàilǜ", "明天:míngtiān", "天气预报:Tiānqìyùbào", "的:de", "下雨:xiàyǔ", "高:gāo", "说:shuō"),
+        correctAnswer = "天气预报,说,明天,下雨,的,概率,很,高",
+        audioToSpeak = "天气预报说明天下雨的概率很高。"
+    ),
+    Exercise(
+        id = "u234_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一起努力让成功率大大提高",
+        targetPinyin = "Dàjiā yìqǐ nǔlì ràng chénggōng lǜ dàdà tígāo",
+        targetTranslation = "Semua bekerja keras bersama sehingga rasio keberhasilan meningkat drastis.",
+        dialogueSpeakerText = "天气预报说明天下雨的概率很高",
+        dialogueSpeakerPinyin = "Tiānqìyùbào shuō míngtiān xiàyǔ de gàilǜ hěn gāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("努力:nǔlì", "提高:tígāo", "大家:Dàjiā", "让:ràng", "率:lǜ", "大大:dàdà", "一起:yìqǐ", "成功:chénggōng"),
+        correctAnswer = "大家,一起,努力,让,成功,率,大大,提高",
+        audioToSpeak = "大家一起努力让成功率大大提高。"
+    ),
+    Exercise(
+        id = "u234_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气预报说明天下雨的概率很高",
+        targetPinyin = "Tiānqìyùbào shuō míngtiān xiàyǔ de gàilǜ hěn gāo",
+        targetTranslation = "Prakiraan cuaca mengatakan kemungkinan hujan besok sangat tinggi.",
+        sentenceWithBlank = "____ 说 明天 下雨 的 概率 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气预报:Tiānqìyùbào", "高:gāo", "很:hěn", "概率:gàilǜ"),
+        correctAnswer = "天气预报,高",
+        audioToSpeak = "天气预报说明天下雨的概率很高。"
+    ),
+    Exercise(
+        id = "u234_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一起努力让成功率大大提高",
+        targetPinyin = "Dàjiā yìqǐ nǔlì ràng chénggōng lǜ dàdà tígāo",
+        targetTranslation = "Semua bekerja keras bersama sehingga rasio keberhasilan meningkat drastis.",
+        sentenceWithBlank = "____ 一起 努力 让 成功 率 大大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "提高:tígāo", "努力:nǔlì", "让:ràng"),
+        correctAnswer = "大家,提高",
+        audioToSpeak = "大家一起努力让成功率大大提高。"
+    ),
+    Exercise(
         id = "u234_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

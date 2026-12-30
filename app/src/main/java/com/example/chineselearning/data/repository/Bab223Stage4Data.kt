@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab223Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u223_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有趣的实验激发了孩子们对科学的热爱",
+        targetPinyin = "Yǒuqùde shíyàn jīfā le háizi men duì kēxué de rè’ài",
+        targetTranslation = "Eksperimen seru membangkitkan kecintaan anak-anak pada sains.",
+        dialogueSpeakerText = "你刚才那番话给了我很大的启发",
+        dialogueSpeakerPinyin = "Nǐ gāngcái nà fān huà gěi le wǒ hěn dà de qǐfā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("孩子:háizi", "实验:shíyàn", "了:le", "热爱:rè’ài", "激发:jīfā", "有趣的:Yǒuqùde", "科学:kēxué", "对:duì", "的:de", "们:men"),
+        correctAnswer = "有趣的,实验,激发,了,孩子,们,对,科学,的,热爱",
+        audioToSpeak = "有趣的实验激发了孩子们对科学的热爱"
+    ),
+    Exercise(
+        id = "u223_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你刚才那番话给了我很大的启发",
+        targetPinyin = "Nǐ gāngcái nà fān huà gěi le wǒ hěn dà de qǐfā",
+        targetTranslation = "Ucapanmu barusan memberi saya inspirasi yang sangat besar.",
+        dialogueSpeakerText = "有趣的实验激发了孩子们对科学的热爱",
+        dialogueSpeakerPinyin = "Yǒuqùde shíyàn jīfā le háizi men duì kēxué de rè’ài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("番:fān", "很:hěn", "话:huà", "的:de", "刚才:gāngcái", "我:wǒ", "你:Nǐ", "启发:qǐfā", "给:gěi", "了:le", "大:dà", "那:nà"),
+        correctAnswer = "你,刚才,那,番,话,给,了,我,很,大,的,启发",
+        audioToSpeak = "你刚才那番话给了我很大的启发"
+    ),
+    Exercise(
+        id = "u223_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有趣的实验激发了孩子们对科学的热爱",
+        targetPinyin = "Yǒuqùde shíyàn jīfā le háizi men duì kēxué de rè’ài",
+        targetTranslation = "Eksperimen seru membangkitkan kecintaan anak-anak pada sains.",
+        sentenceWithBlank = "____ 实验 激发 了 孩子 们 对 科学 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有趣的:Yǒuqùde", "热爱:rè’ài", "孩子:háizi", "实验:shíyàn"),
+        correctAnswer = "有趣的,热爱",
+        audioToSpeak = "有趣的实验激发了孩子们对科学的热爱"
+    ),
+    Exercise(
+        id = "u223_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你刚才那番话给了我很大的启发",
+        targetPinyin = "Nǐ gāngcái nà fān huà gěi le wǒ hěn dà de qǐfā",
+        targetTranslation = "Ucapanmu barusan memberi saya inspirasi yang sangat besar.",
+        sentenceWithBlank = "____ 刚才 那 番 话 给 了 我 很 大 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "启发:qǐfā", "番:fān", "很:hěn"),
+        correctAnswer = "你,启发",
+        audioToSpeak = "你刚才那番话给了我很大的启发"
+    ),
+    Exercise(
         id = "u223_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

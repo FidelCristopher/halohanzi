@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u48_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚的月亮又圆又亮",
+        targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
+        targetTranslation = "Bulan malam ini bulat dan sangat terang.",
+        dialogueSpeakerText = "早起去山顶看日出",
+        dialogueSpeakerPinyin = "Zǎoqǐ qùshān dǐng kàn rìchū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今晚:Jīnwǎn", "的:de", "又圆:yòuyuán", "又亮:yòuliàng", "月亮:yuèliang"),
+        correctAnswer = "今晚,的,月亮,又圆,又亮",
+        audioToSpeak = "今晚的月亮又圆又亮。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早起去山顶看日出",
+        targetPinyin = "Zǎoqǐ qùshān dǐng kàn rìchū",
+        targetTranslation = "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
+        dialogueSpeakerText = "今晚的月亮又圆又亮",
+        dialogueSpeakerPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("日出:rìchū", "去山:qùshān", "早起:Zǎoqǐ", "看:kàn", "顶:dǐng"),
+        correctAnswer = "早起,去山,顶,看,日出",
+        audioToSpeak = "早起去山顶看日出。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚的月亮又圆又亮",
+        targetPinyin = "Jīnwǎn de yuèliang yòuyuán yòuliàng",
+        targetTranslation = "Bulan malam ini bulat dan sangat terang.",
+        sentenceWithBlank = "____ 的 月亮 又圆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "又亮:yòuliàng", "的:de", "又圆:yòuyuán"),
+        correctAnswer = "今晚,又亮",
+        audioToSpeak = "今晚的月亮又圆又亮。"
+    ),
+    Exercise(
+        id = "u48_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早起去山顶看日出",
+        targetPinyin = "Zǎoqǐ qùshān dǐng kàn rìchū",
+        targetTranslation = "Bangun pagi naik ke puncak gunung melihat matahari terbit.",
+        sentenceWithBlank = "____ 去山 顶 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早起:Zǎoqǐ", "日出:rìchū", "去山:qùshān", "看:kàn"),
+        correctAnswer = "早起,日出",
+        audioToSpeak = "早起去山顶看日出。"
+    ),
+    Exercise(
         id = "u48_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

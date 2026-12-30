@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u50_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你最近工作忙不忙",
+        targetPinyin = "Nǐ zuìjìn gōngzuò mángbù máng",
+        targetTranslation = "Akhir-akhir ini pekerjaanmu sibuk tidak?",
+        dialogueSpeakerText = "这座古城历史悠久",
+        dialogueSpeakerPinyin = "Zhè zuò gǔchéng lìshǐ yōujiǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("忙:máng", "忙不:mángbù", "你:Nǐ", "工作:gōngzuò", "最近:zuìjìn"),
+        correctAnswer = "你,最近,工作,忙不,忙",
+        audioToSpeak = "你最近工作忙不忙。"
+    ),
+    Exercise(
+        id = "u50_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座古城历史悠久",
+        targetPinyin = "Zhè zuò gǔchéng lìshǐ yōujiǔ",
+        targetTranslation = "Kota kuno ini memiliki sejarah panjang.",
+        dialogueSpeakerText = "你最近工作忙不忙",
+        dialogueSpeakerPinyin = "Nǐ zuìjìn gōngzuò mángbù máng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("座:zuò", "历史:lìshǐ", "这:Zhè", "悠久:yōujiǔ", "古城:gǔchéng"),
+        correctAnswer = "这,座,古城,历史,悠久",
+        audioToSpeak = "这座古城历史悠久。"
+    ),
+    Exercise(
+        id = "u50_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你最近工作忙不忙",
+        targetPinyin = "Nǐ zuìjìn gōngzuò mángbù máng",
+        targetTranslation = "Akhir-akhir ini pekerjaanmu sibuk tidak?",
+        sentenceWithBlank = "____ 最近 工作 忙不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "忙:máng", "忙不:mángbù", "工作:gōngzuò"),
+        correctAnswer = "你,忙",
+        audioToSpeak = "你最近工作忙不忙。"
+    ),
+    Exercise(
+        id = "u50_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座古城历史悠久",
+        targetPinyin = "Zhè zuò gǔchéng lìshǐ yōujiǔ",
+        targetTranslation = "Kota kuno ini memiliki sejarah panjang.",
+        sentenceWithBlank = "____ 座 古城 历史 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "悠久:yōujiǔ", "座:zuò", "历史:lìshǐ"),
+        correctAnswer = "这,悠久",
+        audioToSpeak = "这座古城历史悠久。"
+    ),
+    Exercise(
         id = "u50_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u132_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们队险胜。",
+        targetPinyin = "Wǒmen duì xiǎn shèng.",
+        targetTranslation = "Tim kami menang tipis.",
+        dialogueSpeakerText = "她开车非常熟练。",
+        dialogueSpeakerPinyin = "Tā kāichē fēicháng shúliàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("队:duì", "险:xiǎn", "胜。:shèng.", "我们:Wǒmen"),
+        correctAnswer = "我们,队,险,胜。",
+        audioToSpeak = "我们队险胜。"
+    ),
+    Exercise(
+        id = "u132_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她开车非常熟练。",
+        targetPinyin = "Tā kāichē fēicháng shúliàn.",
+        targetTranslation = "Dia mengemudi dengan sangat mahir.",
+        dialogueSpeakerText = "我们队险胜。",
+        dialogueSpeakerPinyin = "Wǒmen duì xiǎn shèng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "她:Tā", "熟练。:shúliàn.", "开车:kāichē"),
+        correctAnswer = "她,开车,非常,熟练。",
+        audioToSpeak = "她开车非常熟练。"
+    ),
+    Exercise(
+        id = "u132_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们队险胜。",
+        targetPinyin = "Wǒmen duì xiǎn shèng.",
+        targetTranslation = "Tim kami menang tipis.",
+        sentenceWithBlank = "____ 队 险 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "胜。:shèng.", "队:duì", "险:xiǎn"),
+        correctAnswer = "我们,胜。",
+        audioToSpeak = "我们队险胜。"
+    ),
+    Exercise(
+        id = "u132_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她开车非常熟练。",
+        targetPinyin = "Tā kāichē fēicháng shúliàn.",
+        targetTranslation = "Dia mengemudi dengan sangat mahir.",
+        sentenceWithBlank = "____ 开车 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "熟练。:shúliàn.", "非常:fēicháng", "开车:kāichē"),
+        correctAnswer = "她,熟练。",
+        audioToSpeak = "她开车非常熟练。"
+    ),
+    Exercise(
         id = "u132_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u87_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们队赢了！",
+        targetPinyin = "Wǒmen duì yíng le!",
+        targetTranslation = "Tim kami menang!",
+        dialogueSpeakerText = "他打败了对手。",
+        dialogueSpeakerPinyin = "Tā dǎbài le duìshǒu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("队:duì", "了！:le!", "我们:Wǒmen", "赢:yíng"),
+        correctAnswer = "我们,队,赢,了！",
+        audioToSpeak = "我们队赢了！"
+    ),
+    Exercise(
+        id = "u87_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他打败了对手。",
+        targetPinyin = "Tā dǎbài le duìshǒu.",
+        targetTranslation = "Dia mengalahkan lawan.",
+        dialogueSpeakerText = "我们队赢了！",
+        dialogueSpeakerPinyin = "Wǒmen duì yíng le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "打败:dǎbài", "了:le", "对手。:duìshǒu."),
+        correctAnswer = "他,打败,了,对手。",
+        audioToSpeak = "他打败了对手。"
+    ),
+    Exercise(
+        id = "u87_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们队赢了！",
+        targetPinyin = "Wǒmen duì yíng le!",
+        targetTranslation = "Tim kami menang!",
+        sentenceWithBlank = "____ 队 赢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "了！:le!", "队:duì", "赢:yíng"),
+        correctAnswer = "我们,了！",
+        audioToSpeak = "我们队赢了！"
+    ),
+    Exercise(
+        id = "u87_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他打败了对手。",
+        targetPinyin = "Tā dǎbài le duìshǒu.",
+        targetTranslation = "Dia mengalahkan lawan.",
+        sentenceWithBlank = "____ 打败 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "对手。:duìshǒu.", "打败:dǎbài", "了:le"),
+        correctAnswer = "他,对手。",
+        audioToSpeak = "他打败了对手。"
+    ),
+    Exercise(
         id = "u87_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

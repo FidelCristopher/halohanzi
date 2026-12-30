@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u217_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家咖啡馆的阅读氛围非常安静舒适",
+        targetPinyin = "Zhèjiā kāfēiguǎn de yuèdú fēnwéi fēicháng ānjìng shūshì",
+        targetTranslation = "Suasana membaca di kafe ini sangat tenang dan nyaman.",
+        dialogueSpeakerText = "音乐一响起聚会的气氛立刻热闹起来",
+        dialogueSpeakerPinyin = "Yīnyuè yì xiǎngqǐ jùhuì de qìfēn lìkè rènao qǐlái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "非常:fēicháng", "这家:Zhèjiā", "舒适:shūshì", "安静:ānjìng", "氛围:fēnwéi", "阅读:yuèdú", "咖啡馆:kāfēiguǎn"),
+        correctAnswer = "这家,咖啡馆,的,阅读,氛围,非常,安静,舒适",
+        audioToSpeak = "这家咖啡馆的阅读氛围非常安静舒适"
+    ),
+    Exercise(
+        id = "u217_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "音乐一响起聚会的气氛立刻热闹起来",
+        targetPinyin = "Yīnyuè yì xiǎngqǐ jùhuì de qìfēn lìkè rènao qǐlái",
+        targetTranslation = "Begitu musik berbunyi suasana pesta langsung meriah.",
+        dialogueSpeakerText = "这家咖啡馆的阅读氛围非常安静舒适",
+        dialogueSpeakerPinyin = "Zhèjiā kāfēiguǎn de yuèdú fēnwéi fēicháng ānjìng shūshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("立刻:lìkè", "响起:xiǎngqǐ", "音乐:Yīnyuè", "聚会:jùhuì", "的:de", "气氛:qìfēn", "起来:qǐlái", "热闹:rènao", "一:yì"),
+        correctAnswer = "音乐,一,响起,聚会,的,气氛,立刻,热闹,起来",
+        audioToSpeak = "音乐一响起聚会的气氛立刻热闹起来"
+    ),
+    Exercise(
+        id = "u217_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家咖啡馆的阅读氛围非常安静舒适",
+        targetPinyin = "Zhèjiā kāfēiguǎn de yuèdú fēnwéi fēicháng ānjìng shūshì",
+        targetTranslation = "Suasana membaca di kafe ini sangat tenang dan nyaman.",
+        sentenceWithBlank = "____ 咖啡馆 的 阅读 氛围 非常 安静 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "舒适:shūshì", "的:de", "非常:fēicháng"),
+        correctAnswer = "这家,舒适",
+        audioToSpeak = "这家咖啡馆的阅读氛围非常安静舒适"
+    ),
+    Exercise(
+        id = "u217_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "音乐一响起聚会的气氛立刻热闹起来",
+        targetPinyin = "Yīnyuè yì xiǎngqǐ jùhuì de qìfēn lìkè rènao qǐlái",
+        targetTranslation = "Begitu musik berbunyi suasana pesta langsung meriah.",
+        sentenceWithBlank = "____ 一 响起 聚会 的 气氛 立刻 热闹 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("音乐:Yīnyuè", "起来:qǐlái", "立刻:lìkè", "响起:xiǎngqǐ"),
+        correctAnswer = "音乐,起来",
+        audioToSpeak = "音乐一响起聚会的气氛立刻热闹起来"
+    ),
+    Exercise(
         id = "u217_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

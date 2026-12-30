@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u182_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快走不然迟到了。",
+        targetPinyin = "Kuài zǒu bùrán chídào le.",
+        targetTranslation = "Cepat jalan, kalau tidak nanti terlambat.",
+        dialogueSpeakerText = "要不我们明天去？",
+        dialogueSpeakerPinyin = "Yàobù wǒmen míngtiān qù?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快:Kuài", "走:zǒu", "迟到:chídào", "不然:bùrán", "了。:le."),
+        correctAnswer = "快,走,不然,迟到,了。",
+        audioToSpeak = "快走不然迟到了。"
+    ),
+    Exercise(
+        id = "u182_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "要不我们明天去？",
+        targetPinyin = "Yàobù wǒmen míngtiān qù?",
+        targetTranslation = "Bagaimana kalau kita pergi besok?",
+        dialogueSpeakerText = "快走不然迟到了。",
+        dialogueSpeakerPinyin = "Kuài zǒu bùrán chídào le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("明天:míngtiān", "要不:Yàobù", "我们:wǒmen", "去？:qù?"),
+        correctAnswer = "要不,我们,明天,去？",
+        audioToSpeak = "要不我们明天去？"
+    ),
+    Exercise(
+        id = "u182_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快走不然迟到了。",
+        targetPinyin = "Kuài zǒu bùrán chídào le.",
+        targetTranslation = "Cepat jalan, kalau tidak nanti terlambat.",
+        sentenceWithBlank = "____ 走 不然 迟到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "了。:le.", "走:zǒu", "迟到:chídào"),
+        correctAnswer = "快,了。",
+        audioToSpeak = "快走不然迟到了。"
+    ),
+    Exercise(
+        id = "u182_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "要不我们明天去？",
+        targetPinyin = "Yàobù wǒmen míngtiān qù?",
+        targetTranslation = "Bagaimana kalau kita pergi besok?",
+        sentenceWithBlank = "____ 我们 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("要不:Yàobù", "去？:qù?", "明天:míngtiān", "我们:wǒmen"),
+        correctAnswer = "要不,去？",
+        audioToSpeak = "要不我们明天去？"
+    ),
+    Exercise(
         id = "u182_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

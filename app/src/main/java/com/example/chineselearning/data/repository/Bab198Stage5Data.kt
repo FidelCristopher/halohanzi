@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u198_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座雪山的海拔超过五千米",
+        targetPinyin = "Zhè zuò xuěshān de hǎibá chāoguò wǔqiān mǐ",
+        targetTranslation = "Ketinggian gunung salju ini melebihi lima ribu meter.",
+        dialogueSpeakerText = "夕阳照在平静的海面上特别美",
+        dialogueSpeakerPinyin = "Xīyáng zhào zài píngjìng de hǎimiàn shàng tèbié měi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("米:mǐ", "这:Zhè", "座:zuò", "海拔:hǎibá", "五千:wǔqiān", "雪山:xuěshān", "的:de", "超过:chāoguò"),
+        correctAnswer = "这,座,雪山,的,海拔,超过,五千,米",
+        audioToSpeak = "这座雪山的海拔超过五千米"
+    ),
+    Exercise(
+        id = "u198_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夕阳照在平静的海面上特别美",
+        targetPinyin = "Xīyáng zhào zài píngjìng de hǎimiàn shàng tèbié měi",
+        targetTranslation = "Matahari terbenam menyinari permukaan laut yang tenang sangat indah.",
+        dialogueSpeakerText = "这座雪山的海拔超过五千米",
+        dialogueSpeakerPinyin = "Zhè zuò xuěshān de hǎibá chāoguò wǔqiān mǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("美:měi", "的:de", "夕阳:Xīyáng", "海面:hǎimiàn", "平静:píngjìng", "照:zhào", "在:zài", "上:shàng", "特别:tèbié"),
+        correctAnswer = "夕阳,照,在,平静,的,海面,上,特别,美",
+        audioToSpeak = "夕阳照在平静的海面上特别美"
+    ),
+    Exercise(
+        id = "u198_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座雪山的海拔超过五千米",
+        targetPinyin = "Zhè zuò xuěshān de hǎibá chāoguò wǔqiān mǐ",
+        targetTranslation = "Ketinggian gunung salju ini melebihi lima ribu meter.",
+        sentenceWithBlank = "____ 座 雪山 的 海拔 超过 五千 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "米:mǐ", "座:zuò", "海拔:hǎibá"),
+        correctAnswer = "这,米",
+        audioToSpeak = "这座雪山的海拔超过五千米"
+    ),
+    Exercise(
+        id = "u198_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夕阳照在平静的海面上特别美",
+        targetPinyin = "Xīyáng zhào zài píngjìng de hǎimiàn shàng tèbié měi",
+        targetTranslation = "Matahari terbenam menyinari permukaan laut yang tenang sangat indah.",
+        sentenceWithBlank = "____ 照 在 平静 的 海面 上 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夕阳:Xīyáng", "美:měi", "的:de", "海面:hǎimiàn"),
+        correctAnswer = "夕阳,美",
+        audioToSpeak = "夕阳照在平静的海面上特别美"
+    ),
+    Exercise(
         id = "u198_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

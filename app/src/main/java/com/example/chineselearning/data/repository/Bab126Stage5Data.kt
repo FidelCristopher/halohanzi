@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u126_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "机器人会扫地。",
+        targetPinyin = "Jīqìrén huì sǎodì.",
+        targetTranslation = "Robot bisa menyapu lantai.",
+        dialogueSpeakerText = "这是研究机构。",
+        dialogueSpeakerPinyin = "Zhèshì yánjiū jīgòu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("机器人:Jīqìrén", "会:huì", "扫地。:sǎodì."),
+        correctAnswer = "机器人,会,扫地。",
+        audioToSpeak = "机器人会扫地。"
+    ),
+    Exercise(
+        id = "u126_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是研究机构。",
+        targetPinyin = "Zhèshì yánjiū jīgòu.",
+        targetTranslation = "Ini adalah lembaga penelitian.",
+        dialogueSpeakerText = "机器人会扫地。",
+        dialogueSpeakerPinyin = "Jīqìrén huì sǎodì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("研究:yánjiū", "这是:Zhèshì", "机构。:jīgòu."),
+        correctAnswer = "这是,研究,机构。",
+        audioToSpeak = "这是研究机构。"
+    ),
+    Exercise(
+        id = "u126_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "机器人会扫地。",
+        targetPinyin = "Jīqìrén huì sǎodì.",
+        targetTranslation = "Robot bisa menyapu lantai.",
+        sentenceWithBlank = "____ 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("机器人:Jīqìrén", "扫地。:sǎodì.", "会:huì", "研究:yánjiū"),
+        correctAnswer = "机器人,扫地。",
+        audioToSpeak = "机器人会扫地。"
+    ),
+    Exercise(
+        id = "u126_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是研究机构。",
+        targetPinyin = "Zhèshì yánjiū jīgòu.",
+        targetTranslation = "Ini adalah lembaga penelitian.",
+        sentenceWithBlank = "____ 研究 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "机构。:jīgòu.", "研究:yánjiū", "机器人:Jīqìrén"),
+        correctAnswer = "这是,机构。",
+        audioToSpeak = "这是研究机构。"
+    ),
+    Exercise(
         id = "u126_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

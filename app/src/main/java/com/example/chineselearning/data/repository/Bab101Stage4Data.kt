@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u101_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我永远记得你。",
+        targetPinyin = "Wǒ yǒngyuǎn jìde nǐ.",
+        targetTranslation = "Aku akan mengingatmu selamanya.",
+        dialogueSpeakerText = "外面仍然在下雨。",
+        dialogueSpeakerPinyin = "Wàimiàn réngrán zài xiàyǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你。:nǐ.", "永远:yǒngyuǎn", "记得:jìde", "我:Wǒ"),
+        correctAnswer = "我,永远,记得,你。",
+        audioToSpeak = "我永远记得你。"
+    ),
+    Exercise(
+        id = "u101_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面仍然在下雨。",
+        targetPinyin = "Wàimiàn réngrán zài xiàyǔ.",
+        targetTranslation = "Di luar masih saja turun hujan.",
+        dialogueSpeakerText = "我永远记得你。",
+        dialogueSpeakerPinyin = "Wǒ yǒngyuǎn jìde nǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "外面:Wàimiàn", "仍然:réngrán", "下雨。:xiàyǔ."),
+        correctAnswer = "外面,仍然,在,下雨。",
+        audioToSpeak = "外面仍然在下雨。"
+    ),
+    Exercise(
+        id = "u101_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我永远记得你。",
+        targetPinyin = "Wǒ yǒngyuǎn jìde nǐ.",
+        targetTranslation = "Aku akan mengingatmu selamanya.",
+        sentenceWithBlank = "____ 永远 记得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你。:nǐ.", "永远:yǒngyuǎn", "记得:jìde"),
+        correctAnswer = "我,你。",
+        audioToSpeak = "我永远记得你。"
+    ),
+    Exercise(
+        id = "u101_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面仍然在下雨。",
+        targetPinyin = "Wàimiàn réngrán zài xiàyǔ.",
+        targetTranslation = "Di luar masih saja turun hujan.",
+        sentenceWithBlank = "____ 仍然 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "下雨。:xiàyǔ.", "在:zài", "仍然:réngrán"),
+        correctAnswer = "外面,下雨。",
+        audioToSpeak = "外面仍然在下雨。"
+    ),
+    Exercise(
         id = "u101_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u36_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坐电梯上十层",
+        targetPinyin = "Wǒmen zuò diàntī shàngshí céng",
+        targetTranslation = "Kita naik lift ke lantai sepuluh.",
+        dialogueSpeakerText = "出门在外注意安全",
+        dialogueSpeakerPinyin = "Chūmén zàiwài zhùyì ānquán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坐:zuò", "电梯:diàntī", "上十:shàngshí", "层:céng", "我们:Wǒmen"),
+        correctAnswer = "我们,坐,电梯,上十,层",
+        audioToSpeak = "我们坐电梯上十层。"
+    ),
+    Exercise(
+        id = "u36_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门在外注意安全",
+        targetPinyin = "Chūmén zàiwài zhùyì ānquán",
+        targetTranslation = "Saat bepergian di luar perhatikan keselamatan.",
+        dialogueSpeakerText = "我们坐电梯上十层",
+        dialogueSpeakerPinyin = "Wǒmen zuò diàntī shàngshí céng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("安全:ānquán", "注意:zhùyì", "出门:Chūmén", "在外:zàiwài"),
+        correctAnswer = "出门,在外,注意,安全",
+        audioToSpeak = "出门在外注意安全。"
+    ),
+    Exercise(
+        id = "u36_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坐电梯上十层",
+        targetPinyin = "Wǒmen zuò diàntī shàngshí céng",
+        targetTranslation = "Kita naik lift ke lantai sepuluh.",
+        sentenceWithBlank = "____ 坐 电梯 上十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "层:céng", "坐:zuò", "电梯:diàntī"),
+        correctAnswer = "我们,层",
+        audioToSpeak = "我们坐电梯上十层。"
+    ),
+    Exercise(
+        id = "u36_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门在外注意安全",
+        targetPinyin = "Chūmén zàiwài zhùyì ānquán",
+        targetTranslation = "Saat bepergian di luar perhatikan keselamatan.",
+        sentenceWithBlank = "____ 在外 注意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "安全:ānquán", "注意:zhùyì", "在外:zàiwài"),
+        correctAnswer = "出门,安全",
+        audioToSpeak = "出门在外注意安全。"
+    ),
+    Exercise(
         id = "u36_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

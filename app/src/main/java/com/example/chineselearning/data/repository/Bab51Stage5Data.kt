@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u51_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这位老同学你还认得吗",
+        targetPinyin = "Zhèwèilǎo tóngxué nǐhái rènde ma",
+        targetTranslation = "Apakah kamu masih mengenali teman lama ini?",
+        dialogueSpeakerText = "出门千万别忘记锁门",
+        dialogueSpeakerPinyin = "Chūmén qiānwàn bié wàngjì suǒmén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这位老:Zhèwèilǎo", "吗:ma", "你还:nǐhái", "同学:tóngxué", "认得:rènde"),
+        correctAnswer = "这位老,同学,你还,认得,吗",
+        audioToSpeak = "这位老同学你还认得吗。"
+    ),
+    Exercise(
+        id = "u51_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门千万别忘记锁门",
+        targetPinyin = "Chūmén qiānwàn bié wàngjì suǒmén",
+        targetTranslation = "Saat keluar rumah jangan sampai lupa mengunci pintu.",
+        dialogueSpeakerText = "这位老同学你还认得吗",
+        dialogueSpeakerPinyin = "Zhèwèilǎo tóngxué nǐhái rènde ma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("锁门:suǒmén", "出门:Chūmén", "千万:qiānwàn", "忘记:wàngjì", "别:bié"),
+        correctAnswer = "出门,千万,别,忘记,锁门",
+        audioToSpeak = "出门千万别忘记锁门。"
+    ),
+    Exercise(
+        id = "u51_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这位老同学你还认得吗",
+        targetPinyin = "Zhèwèilǎo tóngxué nǐhái rènde ma",
+        targetTranslation = "Apakah kamu masih mengenali teman lama ini?",
+        sentenceWithBlank = "____ 同学 你还 认得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这位老:Zhèwèilǎo", "吗:ma", "你还:nǐhái", "同学:tóngxué"),
+        correctAnswer = "这位老,吗",
+        audioToSpeak = "这位老同学你还认得吗。"
+    ),
+    Exercise(
+        id = "u51_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门千万别忘记锁门",
+        targetPinyin = "Chūmén qiānwàn bié wàngjì suǒmén",
+        targetTranslation = "Saat keluar rumah jangan sampai lupa mengunci pintu.",
+        sentenceWithBlank = "____ 千万 别 忘记 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "锁门:suǒmén", "千万:qiānwàn", "忘记:wàngjì"),
+        correctAnswer = "出门,锁门",
+        audioToSpeak = "出门千万别忘记锁门。"
+    ),
+    Exercise(
         id = "u51_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab243Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u243_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这栋写字楼里有上千名公司职员",
+        targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
+        targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+        dialogueSpeakerText = "这个重点项目由李经理负责主导",
+        dialogueSpeakerPinyin = "Zhège zhòngdiǎn xiàngmù yóu Lǐjīnglǐ fùzé zhǔdǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("写字楼:xiězìlóu", "这栋:Zhèdòng", "职员:zhíyuán", "上千:shàngqiān", "公司:gōngsī", "有:yǒu", "名:míng", "里:lǐ"),
+        correctAnswer = "这栋,写字楼,里,有,上千,名,公司,职员",
+        audioToSpeak = "这栋写字楼里有上千名公司职员。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个重点项目由李经理负责主导",
+        targetPinyin = "Zhège zhòngdiǎn xiàngmù yóu Lǐjīnglǐ fùzé zhǔdǎo",
+        targetTranslation = "Proyek utama ini dipimpin oleh Manajer Li.",
+        dialogueSpeakerText = "这栋写字楼里有上千名公司职员",
+        dialogueSpeakerPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("项目:xiàngmù", "李经理:Lǐjīnglǐ", "负责:fùzé", "主导:zhǔdǎo", "重点:zhòngdiǎn", "这个:Zhège", "由:yóu"),
+        correctAnswer = "这个,重点,项目,由,李经理,负责,主导",
+        audioToSpeak = "这个重点项目由李经理负责主导。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这栋写字楼里有上千名公司职员",
+        targetPinyin = "Zhèdòng xiězìlóu lǐ yǒu shàngqiān míng gōngsī zhíyuán",
+        targetTranslation = "Di gedung perkantoran ini ada lebih dari seribu pegawai perusahaan.",
+        sentenceWithBlank = "____ 写字楼 里 有 上千 名 公司 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这栋:Zhèdòng", "职员:zhíyuán", "写字楼:xiězìlóu", "上千:shàngqiān"),
+        correctAnswer = "这栋,职员",
+        audioToSpeak = "这栋写字楼里有上千名公司职员。"
+    ),
+    Exercise(
+        id = "u243_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个重点项目由李经理负责主导",
+        targetPinyin = "Zhège zhòngdiǎn xiàngmù yóu Lǐjīnglǐ fùzé zhǔdǎo",
+        targetTranslation = "Proyek utama ini dipimpin oleh Manajer Li.",
+        sentenceWithBlank = "____ 重点 项目 由 李经理 负责 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "主导:zhǔdǎo", "项目:xiàngmù", "李经理:Lǐjīnglǐ"),
+        correctAnswer = "这个,主导",
+        audioToSpeak = "这个重点项目由李经理负责主导。"
+    ),
+    Exercise(
         id = "u243_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

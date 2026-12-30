@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u17_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那个男孩儿很活泼",
+        targetPinyin = "Nàge nánháiér hěn huópō",
+        targetTranslation = "Anak laki-laki itu sangat aktif.",
+        dialogueSpeakerText = "这个女孩儿爱画画",
+        dialogueSpeakerPinyin = "Zhège nǚháiér ài huàhuà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("活泼:huópō", "很:hěn", "男孩儿:nánháiér", "那个:Nàge"),
+        correctAnswer = "那个,男孩儿,很,活泼",
+        audioToSpeak = "那个男孩儿很活泼。"
+    ),
+    Exercise(
+        id = "u17_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个女孩儿爱画画",
+        targetPinyin = "Zhège nǚháiér ài huàhuà",
+        targetTranslation = "Anak perempuan ini suka melukis.",
+        dialogueSpeakerText = "那个男孩儿很活泼",
+        dialogueSpeakerPinyin = "Nàge nánháiér hěn huópō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("画画:huàhuà", "女孩儿:nǚháiér", "这个:Zhège", "爱:ài"),
+        correctAnswer = "这个,女孩儿,爱,画画",
+        audioToSpeak = "这个女孩儿爱画画。"
+    ),
+    Exercise(
+        id = "u17_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那个男孩儿很活泼",
+        targetPinyin = "Nàge nánháiér hěn huópō",
+        targetTranslation = "Anak laki-laki itu sangat aktif.",
+        sentenceWithBlank = "____ 男孩儿 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那个:Nàge", "活泼:huópō", "很:hěn", "男孩儿:nánháiér"),
+        correctAnswer = "那个,活泼",
+        audioToSpeak = "那个男孩儿很活泼。"
+    ),
+    Exercise(
+        id = "u17_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个女孩儿爱画画",
+        targetPinyin = "Zhège nǚháiér ài huàhuà",
+        targetTranslation = "Anak perempuan ini suka melukis.",
+        sentenceWithBlank = "____ 女孩儿 爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "画画:huàhuà", "女孩儿:nǚháiér", "爱:ài"),
+        correctAnswer = "这个,画画",
+        audioToSpeak = "这个女孩儿爱画画。"
+    ),
+    Exercise(
         id = "u17_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

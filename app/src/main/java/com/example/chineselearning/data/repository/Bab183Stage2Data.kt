@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u183_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我正在处理工作。",
+        targetPinyin = "Wǒ zhèngzài chǔlǐ gōngzuò.",
+        targetTranslation = "Saya sedang menangani pekerjaan.",
+        dialogueSpeakerText = "他很容易处。",
+        dialogueSpeakerPinyin = "Tā hěn róngyì chǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("处理:chǔlǐ", "正在:zhèngzài", "工作。:gōngzuò.", "我:Wǒ"),
+        correctAnswer = "我,正在,处理,工作。",
+        audioToSpeak = "我正在处理工作。"
+    ),
+    Exercise(
+        id = "u183_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很容易处。",
+        targetPinyin = "Tā hěn róngyì chǔ.",
+        targetTranslation = "Ia sangat mudah diajak bergaul.",
+        dialogueSpeakerText = "我正在处理工作。",
+        dialogueSpeakerPinyin = "Wǒ zhèngzài chǔlǐ gōngzuò.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("处。:chǔ.", "很:hěn", "他:Tā", "容易:róngyì"),
+        correctAnswer = "他,很,容易,处。",
+        audioToSpeak = "他很容易处。"
+    ),
+    Exercise(
+        id = "u183_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我正在处理工作。",
+        targetPinyin = "Wǒ zhèngzài chǔlǐ gōngzuò.",
+        targetTranslation = "Saya sedang menangani pekerjaan.",
+        sentenceWithBlank = "____ 正在 处理 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "工作。:gōngzuò.", "处理:chǔlǐ", "正在:zhèngzài"),
+        correctAnswer = "我,工作。",
+        audioToSpeak = "我正在处理工作。"
+    ),
+    Exercise(
+        id = "u183_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很容易处。",
+        targetPinyin = "Tā hěn róngyì chǔ.",
+        targetTranslation = "Ia sangat mudah diajak bergaul.",
+        sentenceWithBlank = "____ 很 容易 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "处。:chǔ.", "很:hěn", "容易:róngyì"),
+        correctAnswer = "他,处。",
+        audioToSpeak = "他很容易处。"
+    ),
+    Exercise(
         id = "u183_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

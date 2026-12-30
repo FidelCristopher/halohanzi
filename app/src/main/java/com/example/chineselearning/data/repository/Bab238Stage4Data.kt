@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab238Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u238_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每月定投一点指数基金",
+        targetPinyin = "Wǒ měiyuè dìngtóu yìdiǎn zhǐshù jījīn",
+        targetTranslation = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan.",
+        dialogueSpeakerText = "今年的新鲜草莓已经提前上市了",
+        dialogueSpeakerPinyin = "Jīnnián de xīnxiān cǎoméi yǐjīng tíqián shàngshì le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("指数:zhǐshù", "每月:měiyuè", "基金:jījīn", "我:Wǒ", "一点:yìdiǎn", "定投:dìngtóu"),
+        correctAnswer = "我,每月,定投,一点,指数,基金",
+        audioToSpeak = "我每月定投一点指数基金。"
+    ),
+    Exercise(
+        id = "u238_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年的新鲜草莓已经提前上市了",
+        targetPinyin = "Jīnnián de xīnxiān cǎoméi yǐjīng tíqián shàngshì le",
+        targetTranslation = "Stroberi segar tahun ini sudah rilis di pasar lebih awal.",
+        dialogueSpeakerText = "我每月定投一点指数基金",
+        dialogueSpeakerPinyin = "Wǒ měiyuè dìngtóu yìdiǎn zhǐshù jījīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今年:Jīnnián", "已经:yǐjīng", "提前:tíqián", "上市:shàngshì", "的:de", "草莓:cǎoméi", "了:le", "新鲜:xīnxiān"),
+        correctAnswer = "今年,的,新鲜,草莓,已经,提前,上市,了",
+        audioToSpeak = "今年的新鲜草莓已经提前上市了。"
+    ),
+    Exercise(
+        id = "u238_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每月定投一点指数基金",
+        targetPinyin = "Wǒ měiyuè dìngtóu yìdiǎn zhǐshù jījīn",
+        targetTranslation = "Saya rutin menabung sedikit di reksa dana indeks setiap bulan.",
+        sentenceWithBlank = "____ 每月 定投 一点 指数 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "基金:jījīn", "指数:zhǐshù", "每月:měiyuè"),
+        correctAnswer = "我,基金",
+        audioToSpeak = "我每月定投一点指数基金。"
+    ),
+    Exercise(
+        id = "u238_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年的新鲜草莓已经提前上市了",
+        targetPinyin = "Jīnnián de xīnxiān cǎoméi yǐjīng tíqián shàngshì le",
+        targetTranslation = "Stroberi segar tahun ini sudah rilis di pasar lebih awal.",
+        sentenceWithBlank = "____ 的 新鲜 草莓 已经 提前 上市 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "了:le", "已经:yǐjīng", "提前:tíqián"),
+        correctAnswer = "今年,了",
+        audioToSpeak = "今年的新鲜草莓已经提前上市了。"
+    ),
+    Exercise(
         id = "u238_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u179_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们性格很相似。",
+        targetPinyin = "Tāmen xìnggé hěn xiāngsì.",
+        targetTranslation = "Sifat mereka sangat mirip.",
+        dialogueSpeakerText = "这个比喻很好。",
+        dialogueSpeakerPinyin = "Zhè gè bǐyù hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("相似。:xiāngsì.", "性格:xìnggé", "他们:Tāmen", "很:hěn"),
+        correctAnswer = "他们,性格,很,相似。",
+        audioToSpeak = "他们性格很相似。"
+    ),
+    Exercise(
+        id = "u179_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个比喻很好。",
+        targetPinyin = "Zhè gè bǐyù hěn hǎo.",
+        targetTranslation = "Perumpamaan ini sangat bagus.",
+        dialogueSpeakerText = "他们性格很相似。",
+        dialogueSpeakerPinyin = "Tāmen xìnggé hěn xiāngsì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "比喻:bǐyù", "这:Zhè", "个:gè", "好。:hǎo."),
+        correctAnswer = "这,个,比喻,很,好。",
+        audioToSpeak = "这个比喻很好。"
+    ),
+    Exercise(
+        id = "u179_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们性格很相似。",
+        targetPinyin = "Tāmen xìnggé hěn xiāngsì.",
+        targetTranslation = "Sifat mereka sangat mirip.",
+        sentenceWithBlank = "____ 性格 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "相似。:xiāngsì.", "性格:xìnggé", "很:hěn"),
+        correctAnswer = "他们,相似。",
+        audioToSpeak = "他们性格很相似。"
+    ),
+    Exercise(
+        id = "u179_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个比喻很好。",
+        targetPinyin = "Zhè gè bǐyù hěn hǎo.",
+        targetTranslation = "Perumpamaan ini sangat bagus.",
+        sentenceWithBlank = "____ 个 比喻 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好。:hǎo.", "很:hěn", "比喻:bǐyù"),
+        correctAnswer = "这,好。",
+        audioToSpeak = "这个比喻很好。"
+    ),
+    Exercise(
         id = "u179_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

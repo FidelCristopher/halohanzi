@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u183_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请系好安全带。",
+        targetPinyin = "Qǐng jì hǎo ānquándài.",
+        targetTranslation = "Silakan pasang sabuk pengaman dengan baik.",
+        dialogueSpeakerText = "时间需要调整一下。",
+        dialogueSpeakerPinyin = "Shíjiān xūyào tiáozhěng yíxià.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("系:jì", "好:hǎo", "请:Qǐng", "安全带。:ānquándài."),
+        correctAnswer = "请,系,好,安全带。",
+        audioToSpeak = "请系好安全带。"
+    ),
+    Exercise(
+        id = "u183_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间需要调整一下。",
+        targetPinyin = "Shíjiān xūyào tiáozhěng yíxià.",
+        targetTranslation = "Waktunya perlu disesuaikan sebentar.",
+        dialogueSpeakerText = "请系好安全带。",
+        dialogueSpeakerPinyin = "Qǐng jì hǎo ānquándài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时间:Shíjiān", "一下。:yíxià.", "需要:xūyào", "调整:tiáozhěng"),
+        correctAnswer = "时间,需要,调整,一下。",
+        audioToSpeak = "时间需要调整一下。"
+    ),
+    Exercise(
+        id = "u183_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请系好安全带。",
+        targetPinyin = "Qǐng jì hǎo ānquándài.",
+        targetTranslation = "Silakan pasang sabuk pengaman dengan baik.",
+        sentenceWithBlank = "____ 系 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "安全带。:ānquándài.", "系:jì", "好:hǎo"),
+        correctAnswer = "请,安全带。",
+        audioToSpeak = "请系好安全带。"
+    ),
+    Exercise(
+        id = "u183_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间需要调整一下。",
+        targetPinyin = "Shíjiān xūyào tiáozhěng yíxià.",
+        targetTranslation = "Waktunya perlu disesuaikan sebentar.",
+        sentenceWithBlank = "____ 需要 调整 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "一下。:yíxià.", "需要:xūyào", "调整:tiáozhěng"),
+        correctAnswer = "时间,一下。",
+        audioToSpeak = "时间需要调整一下。"
+    ),
+    Exercise(
         id = "u183_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

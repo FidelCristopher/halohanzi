@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u153_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在计算费用。",
+        targetPinyin = "Wǒ zài jìsuàn fèiyòng.",
+        targetTranslation = "Saya sedang menghitung biaya.",
+        dialogueSpeakerText = "他买了新计算机。",
+        dialogueSpeakerPinyin = "Tā mǎi le xīn jìsuànjī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("费用。:fèiyòng.", "在:zài", "计算:jìsuàn", "我:Wǒ"),
+        correctAnswer = "我,在,计算,费用。",
+        audioToSpeak = "我在计算费用。"
+    ),
+    Exercise(
+        id = "u153_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他买了新计算机。",
+        targetPinyin = "Tā mǎi le xīn jìsuànjī.",
+        targetTranslation = "Dia membeli komputer baru.",
+        dialogueSpeakerText = "我在计算费用。",
+        dialogueSpeakerPinyin = "Wǒ zài jìsuàn fèiyòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "了:le", "他:Tā", "计算机。:jìsuànjī.", "买:mǎi"),
+        correctAnswer = "他,买,了,新,计算机。",
+        audioToSpeak = "他买了新计算机。"
+    ),
+    Exercise(
+        id = "u153_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在计算费用。",
+        targetPinyin = "Wǒ zài jìsuàn fèiyòng.",
+        targetTranslation = "Saya sedang menghitung biaya.",
+        sentenceWithBlank = "____ 在 计算 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "费用。:fèiyòng.", "在:zài", "计算:jìsuàn"),
+        correctAnswer = "我,费用。",
+        audioToSpeak = "我在计算费用。"
+    ),
+    Exercise(
+        id = "u153_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他买了新计算机。",
+        targetPinyin = "Tā mǎi le xīn jìsuànjī.",
+        targetTranslation = "Dia membeli komputer baru.",
+        sentenceWithBlank = "____ 买 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "计算机。:jìsuànjī.", "新:xīn", "了:le"),
+        correctAnswer = "他,计算机。",
+        audioToSpeak = "他买了新计算机。"
+    ),
+    Exercise(
         id = "u153_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

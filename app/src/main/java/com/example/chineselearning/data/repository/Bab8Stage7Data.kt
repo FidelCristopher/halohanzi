@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u8_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请便宜一点儿吧",
+        targetPinyin = "Qǐng piányi yìdiǎnr ba",
+        targetTranslation = "Tolong murahkan sedikit ya.",
+        dialogueSpeakerText = "这双鞋有点儿大",
+        dialogueSpeakerPinyin = "Zhè shuāng xié yǒudiǎnr dà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一点儿:yìdiǎnr", "吧:ba", "请:Qǐng", "便宜:piányi"),
+        correctAnswer = "请,便宜,一点儿,吧",
+        audioToSpeak = "请便宜一点儿吧。"
+    ),
+    Exercise(
+        id = "u8_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这双鞋有点儿大",
+        targetPinyin = "Zhè shuāng xié yǒudiǎnr dà",
+        targetTranslation = "Sepatu ini agak kebesaran.",
+        dialogueSpeakerText = "请便宜一点儿吧",
+        dialogueSpeakerPinyin = "Qǐng piányi yìdiǎnr ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("双:shuāng", "有点儿:yǒudiǎnr", "大:dà", "这:Zhè", "鞋:xié"),
+        correctAnswer = "这,双,鞋,有点儿,大",
+        audioToSpeak = "这双鞋有点儿大。"
+    ),
+    Exercise(
+        id = "u8_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请便宜一点儿吧",
+        targetPinyin = "Qǐng piányi yìdiǎnr ba",
+        targetTranslation = "Tolong murahkan sedikit ya.",
+        sentenceWithBlank = "____ 便宜 一点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "吧:ba", "一点儿:yìdiǎnr", "便宜:piányi"),
+        correctAnswer = "请,吧",
+        audioToSpeak = "请便宜一点儿吧。"
+    ),
+    Exercise(
+        id = "u8_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这双鞋有点儿大",
+        targetPinyin = "Zhè shuāng xié yǒudiǎnr dà",
+        targetTranslation = "Sepatu ini agak kebesaran.",
+        sentenceWithBlank = "____ 双 鞋 有点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "大:dà", "双:shuāng", "有点儿:yǒudiǎnr"),
+        correctAnswer = "这,大",
+        audioToSpeak = "这双鞋有点儿大。"
+    ),
+    Exercise(
         id = "u8_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

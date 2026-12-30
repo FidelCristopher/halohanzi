@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u28_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天快要到来了",
+        targetPinyin = "Chūntiān kuàiyào dào lái le",
+        targetTranslation = "Musim semi sebentar lagi tiba.",
+        dialogueSpeakerText = "他正看报纸呢",
+        dialogueSpeakerPinyin = "Tā zhèng kàn bàozhǐ ne",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快要:kuàiyào", "了:le", "春天:Chūntiān", "到:dào", "来:lái"),
+        correctAnswer = "春天,快要,到,来,了",
+        audioToSpeak = "春天快要到来了。"
+    ),
+    Exercise(
+        id = "u28_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他正看报纸呢",
+        targetPinyin = "Tā zhèng kàn bàozhǐ ne",
+        targetTranslation = "Dia sedang membaca koran.",
+        dialogueSpeakerText = "春天快要到来了",
+        dialogueSpeakerPinyin = "Chūntiān kuàiyào dào lái le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正:zhèng", "呢:ne", "看:kàn", "他:Tā", "报纸:bàozhǐ"),
+        correctAnswer = "他,正,看,报纸,呢",
+        audioToSpeak = "他正看报纸呢。"
+    ),
+    Exercise(
+        id = "u28_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天快要到来了",
+        targetPinyin = "Chūntiān kuàiyào dào lái le",
+        targetTranslation = "Musim semi sebentar lagi tiba.",
+        sentenceWithBlank = "____ 快要 到 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "了:le", "快要:kuàiyào", "到:dào"),
+        correctAnswer = "春天,了",
+        audioToSpeak = "春天快要到来了。"
+    ),
+    Exercise(
+        id = "u28_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他正看报纸呢",
+        targetPinyin = "Tā zhèng kàn bàozhǐ ne",
+        targetTranslation = "Dia sedang membaca koran.",
+        sentenceWithBlank = "____ 正 看 报纸 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "呢:ne", "正:zhèng", "看:kàn"),
+        correctAnswer = "他,呢",
+        audioToSpeak = "他正看报纸呢。"
+    ),
+    Exercise(
         id = "u28_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

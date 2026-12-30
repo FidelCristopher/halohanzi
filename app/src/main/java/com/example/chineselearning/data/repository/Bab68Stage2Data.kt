@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u68_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谁负责这件事？",
+        targetPinyin = "Shéi fùzé zhè jiànshì?",
+        targetTranslation = "Siapa yang bertanggung jawab atas hal ini?",
+        dialogueSpeakerText = "这是我的责任。",
+        dialogueSpeakerPinyin = "Zhèshì wǒde zérèn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("负责:fùzé", "这:zhè", "谁:Shéi", "件事？:jiànshì?"),
+        correctAnswer = "谁,负责,这,件事？",
+        audioToSpeak = "谁负责这件事？"
+    ),
+    Exercise(
+        id = "u68_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的责任。",
+        targetPinyin = "Zhèshì wǒde zérèn.",
+        targetTranslation = "Ini adalah tanggung jawab saya.",
+        dialogueSpeakerText = "谁负责这件事？",
+        dialogueSpeakerPinyin = "Shéi fùzé zhè jiànshì?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这是:Zhèshì", "我的:wǒde", "责任。:zérèn."),
+        correctAnswer = "这是,我的,责任。",
+        audioToSpeak = "这是我的责任。"
+    ),
+    Exercise(
+        id = "u68_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谁负责这件事？",
+        targetPinyin = "Shéi fùzé zhè jiànshì?",
+        targetTranslation = "Siapa yang bertanggung jawab atas hal ini?",
+        sentenceWithBlank = "____ 负责 这 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谁:Shéi", "件事？:jiànshì?", "负责:fùzé", "这:zhè"),
+        correctAnswer = "谁,件事？",
+        audioToSpeak = "谁负责这件事？"
+    ),
+    Exercise(
+        id = "u68_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的责任。",
+        targetPinyin = "Zhèshì wǒde zérèn.",
+        targetTranslation = "Ini adalah tanggung jawab saya.",
+        sentenceWithBlank = "____ 我的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "责任。:zérèn.", "我的:wǒde", "负责:fùzé"),
+        correctAnswer = "这是,责任。",
+        audioToSpeak = "这是我的责任。"
+    ),
+    Exercise(
         id = "u68_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

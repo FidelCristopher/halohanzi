@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab2Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u2_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是我同学",
+        targetPinyin = "Tā shì wǒ tóngxué",
+        targetTranslation = "Dia adalah teman sekelas saya.",
+        dialogueSpeakerText = "我们是好朋友",
+        dialogueSpeakerPinyin = "Wǒmen shì hǎo péngyou",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "同学:tóngxué", "我:wǒ", "是:shì"),
+        correctAnswer = "他,是,我,同学",
+        audioToSpeak = "他是我同学。"
+    ),
+    Exercise(
+        id = "u2_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们是好朋友",
+        targetPinyin = "Wǒmen shì hǎo péngyou",
+        targetTranslation = "Kami adalah sahabat baik.",
+        dialogueSpeakerText = "他是我同学",
+        dialogueSpeakerPinyin = "Tā shì wǒ tóngxué",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "是:shì", "我们:Wǒmen", "朋友:péngyou"),
+        correctAnswer = "我们,是,好,朋友",
+        audioToSpeak = "我们是好朋友。"
+    ),
+    Exercise(
+        id = "u2_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是我同学",
+        targetPinyin = "Tā shì wǒ tóngxué",
+        targetTranslation = "Dia adalah teman sekelas saya.",
+        sentenceWithBlank = "____ 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "同学:tóngxué", "我:wǒ", "是:shì"),
+        correctAnswer = "他,同学",
+        audioToSpeak = "他是我同学。"
+    ),
+    Exercise(
+        id = "u2_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们是好朋友",
+        targetPinyin = "Wǒmen shì hǎo péngyou",
+        targetTranslation = "Kami adalah sahabat baik.",
+        sentenceWithBlank = "____ 是 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "朋友:péngyou", "好:hǎo", "是:shì"),
+        correctAnswer = "我们,朋友",
+        audioToSpeak = "我们是好朋友。"
+    ),
+    Exercise(
         id = "u2_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

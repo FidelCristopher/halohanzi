@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u9_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请坐在这儿",
+        targetPinyin = "Qǐng zuò zài zhèr",
+        targetTranslation = "Silakan duduk di sini.",
+        dialogueSpeakerText = "这里环境真安静",
+        dialogueSpeakerPinyin = "Zhèlǐ huánjìng zhēn ānjìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "坐:zuò", "这儿:zhèr", "请:Qǐng"),
+        correctAnswer = "请,坐,在,这儿",
+        audioToSpeak = "请坐在这儿。"
+    ),
+    Exercise(
+        id = "u9_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里环境真安静",
+        targetPinyin = "Zhèlǐ huánjìng zhēn ānjìng",
+        targetTranslation = "Lingkungan di sini benar-benar tenang.",
+        dialogueSpeakerText = "请坐在这儿",
+        dialogueSpeakerPinyin = "Qǐng zuò zài zhèr",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:Zhèlǐ", "安静:ānjìng", "环境:huánjìng", "真:zhēn"),
+        correctAnswer = "这里,环境,真,安静",
+        audioToSpeak = "这里环境真安静。"
+    ),
+    Exercise(
+        id = "u9_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请坐在这儿",
+        targetPinyin = "Qǐng zuò zài zhèr",
+        targetTranslation = "Silakan duduk di sini.",
+        sentenceWithBlank = "____ 坐 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "这儿:zhèr", "在:zài", "坐:zuò"),
+        correctAnswer = "请,这儿",
+        audioToSpeak = "请坐在这儿。"
+    ),
+    Exercise(
+        id = "u9_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里环境真安静",
+        targetPinyin = "Zhèlǐ huánjìng zhēn ānjìng",
+        targetTranslation = "Lingkungan di sini benar-benar tenang.",
+        sentenceWithBlank = "____ 环境 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "安静:ānjìng", "环境:huánjìng", "真:zhēn"),
+        correctAnswer = "这里,安静",
+        audioToSpeak = "这里环境真安静。"
+    ),
+    Exercise(
         id = "u9_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

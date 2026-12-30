@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u272_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看书运动做饭这个周末过得非常充实",
+        targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
+        targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+        dialogueSpeakerText = "听到获奖消息她难以抑制内心的喜悦",
+        dialogueSpeakerPinyin = "Tīngdào huòjiǎng xiāoxitā nányǐ yìzhì nèixīn de xǐyuè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("看书:Kànshū", "充实:chōngshí", "运动:yùndòng", "做饭:zuòfàn", "这个:zhège", "周末:zhōumò", "非常:fēicháng", "过得:guòde"),
+        correctAnswer = "看书,运动,做饭,这个,周末,过得,非常,充实",
+        audioToSpeak = "看书运动做饭这个周末过得非常充实。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听到获奖消息她难以抑制内心的喜悦",
+        targetPinyin = "Tīngdào huòjiǎng xiāoxitā nányǐ yìzhì nèixīn de xǐyuè",
+        targetTranslation = "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
+        dialogueSpeakerText = "看书运动做饭这个周末过得非常充实",
+        dialogueSpeakerPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("抑制:yìzhì", "听到:Tīngdào", "的:de", "难以:nányǐ", "喜悦:xǐyuè", "消息她:xiāoxitā", "获奖:huòjiǎng", "内心:nèixīn"),
+        correctAnswer = "听到,获奖,消息她,难以,抑制,内心,的,喜悦",
+        audioToSpeak = "听到获奖消息她难以抑制内心的喜悦。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看书运动做饭这个周末过得非常充实",
+        targetPinyin = "Kànshū yùndòng zuòfàn zhège zhōumò guòde fēicháng chōngshí",
+        targetTranslation = "Membaca, olahraga, dan memasak, akhir pekan ini sangat bermakna.",
+        sentenceWithBlank = "____ 运动 做饭 这个 周末 过得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看书:Kànshū", "充实:chōngshí", "运动:yùndòng", "做饭:zuòfàn"),
+        correctAnswer = "看书,充实",
+        audioToSpeak = "看书运动做饭这个周末过得非常充实。"
+    ),
+    Exercise(
+        id = "u272_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听到获奖消息她难以抑制内心的喜悦",
+        targetPinyin = "Tīngdào huòjiǎng xiāoxitā nányǐ yìzhì nèixīn de xǐyuè",
+        targetTranslation = "Mendengar kabar menang penghargaan, dia tak kuasa menahan rasa gembira.",
+        sentenceWithBlank = "____ 获奖 消息她 难以 抑制 内心 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听到:Tīngdào", "喜悦:xǐyuè", "抑制:yìzhì", "的:de"),
+        correctAnswer = "听到,喜悦",
+        audioToSpeak = "听到获奖消息她难以抑制内心的喜悦。"
+    ),
+    Exercise(
         id = "u272_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

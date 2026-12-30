@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab22Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u22_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面就是车站",
+        targetPinyin = "Qiánmiàn jiù shì chēzhàn",
+        targetTranslation = "Di depan persis adalah halte.",
+        dialogueSpeakerText = "还有两站就到了",
+        dialogueSpeakerPinyin = "Háiyǒu liǎngzhàn jiù dào le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前面:Qiánmiàn", "就:jiù", "车站:chēzhàn", "是:shì"),
+        correctAnswer = "前面,就,是,车站",
+        audioToSpeak = "前面就是车站。"
+    ),
+    Exercise(
+        id = "u22_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "还有两站就到了",
+        targetPinyin = "Háiyǒu liǎngzhàn jiù dào le",
+        targetTranslation = "Tinggal dua stasiun lagi langsung sampai.",
+        dialogueSpeakerText = "前面就是车站",
+        dialogueSpeakerPinyin = "Qiánmiàn jiù shì chēzhàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("两站:liǎngzhàn", "到:dào", "了:le", "还有:Háiyǒu", "就:jiù"),
+        correctAnswer = "还有,两站,就,到,了",
+        audioToSpeak = "还有两站就到了。"
+    ),
+    Exercise(
+        id = "u22_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面就是车站",
+        targetPinyin = "Qiánmiàn jiù shì chēzhàn",
+        targetTranslation = "Di depan persis adalah halte.",
+        sentenceWithBlank = "____ 就 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "车站:chēzhàn", "就:jiù", "是:shì"),
+        correctAnswer = "前面,车站",
+        audioToSpeak = "前面就是车站。"
+    ),
+    Exercise(
+        id = "u22_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "还有两站就到了",
+        targetPinyin = "Háiyǒu liǎngzhàn jiù dào le",
+        targetTranslation = "Tinggal dua stasiun lagi langsung sampai.",
+        sentenceWithBlank = "____ 两站 就 到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("还有:Háiyǒu", "了:le", "两站:liǎngzhàn", "到:dào"),
+        correctAnswer = "还有,了",
+        audioToSpeak = "还有两站就到了。"
+    ),
+    Exercise(
         id = "u22_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

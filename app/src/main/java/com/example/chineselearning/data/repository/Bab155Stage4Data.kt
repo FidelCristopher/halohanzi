@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u155_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家热烈鼓掌。",
+        targetPinyin = "Dàjiā rèliè gǔzhǎng.",
+        targetTranslation = "Semua orang bertepuk tangan meriah.",
+        dialogueSpeakerText = "今天是最佳时机。",
+        dialogueSpeakerPinyin = "Jīntiān shì zuìjiā shíjī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家:Dàjiā", "鼓掌。:gǔzhǎng.", "热烈:rèliè"),
+        correctAnswer = "大家,热烈,鼓掌。",
+        audioToSpeak = "大家热烈鼓掌。"
+    ),
+    Exercise(
+        id = "u155_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天是最佳时机。",
+        targetPinyin = "Jīntiān shì zuìjiā shíjī.",
+        targetTranslation = "Hari ini adalah waktu terbaik.",
+        dialogueSpeakerText = "大家热烈鼓掌。",
+        dialogueSpeakerPinyin = "Dàjiā rèliè gǔzhǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "时机。:shíjī.", "是:shì", "最佳:zuìjiā"),
+        correctAnswer = "今天,是,最佳,时机。",
+        audioToSpeak = "今天是最佳时机。"
+    ),
+    Exercise(
+        id = "u155_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家热烈鼓掌。",
+        targetPinyin = "Dàjiā rèliè gǔzhǎng.",
+        targetTranslation = "Semua orang bertepuk tangan meriah.",
+        sentenceWithBlank = "____ 热烈 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "鼓掌。:gǔzhǎng.", "热烈:rèliè", "今天:Jīntiān"),
+        correctAnswer = "大家,鼓掌。",
+        audioToSpeak = "大家热烈鼓掌。"
+    ),
+    Exercise(
+        id = "u155_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天是最佳时机。",
+        targetPinyin = "Jīntiān shì zuìjiā shíjī.",
+        targetTranslation = "Hari ini adalah waktu terbaik.",
+        sentenceWithBlank = "____ 是 最佳 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "时机。:shíjī.", "是:shì", "最佳:zuìjiā"),
+        correctAnswer = "今天,时机。",
+        audioToSpeak = "今天是最佳时机。"
+    ),
+    Exercise(
         id = "u155_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

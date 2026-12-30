@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u150_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有问题可以提问。",
+        targetPinyin = "Yǒu wèntí kěyǐ tíwèn.",
+        targetTranslation = "Kalau ada pertanyaan boleh diajukan.",
+        dialogueSpeakerText = "请填写这份问卷。",
+        dialogueSpeakerPinyin = "Qǐng tiánxiě zhèfèn wènjuàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("提问。:tíwèn.", "问题:wèntí", "可以:kěyǐ", "有:Yǒu"),
+        correctAnswer = "有,问题,可以,提问。",
+        audioToSpeak = "有问题可以提问。"
+    ),
+    Exercise(
+        id = "u150_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请填写这份问卷。",
+        targetPinyin = "Qǐng tiánxiě zhèfèn wènjuàn.",
+        targetTranslation = "Tolong isi kuesioner ini.",
+        dialogueSpeakerText = "有问题可以提问。",
+        dialogueSpeakerPinyin = "Yǒu wèntí kěyǐ tíwèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这份:zhèfèn", "请:Qǐng", "问卷。:wènjuàn.", "填写:tiánxiě"),
+        correctAnswer = "请,填写,这份,问卷。",
+        audioToSpeak = "请填写这份问卷。"
+    ),
+    Exercise(
+        id = "u150_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有问题可以提问。",
+        targetPinyin = "Yǒu wèntí kěyǐ tíwèn.",
+        targetTranslation = "Kalau ada pertanyaan boleh diajukan.",
+        sentenceWithBlank = "____ 问题 可以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "提问。:tíwèn.", "问题:wèntí", "可以:kěyǐ"),
+        correctAnswer = "有,提问。",
+        audioToSpeak = "有问题可以提问。"
+    ),
+    Exercise(
+        id = "u150_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请填写这份问卷。",
+        targetPinyin = "Qǐng tiánxiě zhèfèn wènjuàn.",
+        targetTranslation = "Tolong isi kuesioner ini.",
+        sentenceWithBlank = "____ 填写 这份 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "问卷。:wènjuàn.", "这份:zhèfèn", "填写:tiánxiě"),
+        correctAnswer = "请,问卷。",
+        audioToSpeak = "请填写这份问卷。"
+    ),
+    Exercise(
         id = "u150_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

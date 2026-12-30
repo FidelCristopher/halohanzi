@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u119_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸正在炒菜。",
+        targetPinyin = "Bàba zhèngzài chǎo cài.",
+        targetTranslation = "Ayah sedang menumis sayur.",
+        dialogueSpeakerText = "妈妈煮了一碗面。",
+        dialogueSpeakerPinyin = "Māma zhǔle yì wǎn miàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("炒:chǎo", "正在:zhèngzài", "爸爸:Bàba", "菜。:cài."),
+        correctAnswer = "爸爸,正在,炒,菜。",
+        audioToSpeak = "爸爸正在炒菜。"
+    ),
+    Exercise(
+        id = "u119_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈煮了一碗面。",
+        targetPinyin = "Māma zhǔle yì wǎn miàn.",
+        targetTranslation = "Ibu merebus semangkuk mi.",
+        dialogueSpeakerText = "爸爸正在炒菜。",
+        dialogueSpeakerPinyin = "Bàba zhèngzài chǎo cài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("面。:miàn.", "妈妈:Māma", "一:yì", "碗:wǎn", "煮了:zhǔle"),
+        correctAnswer = "妈妈,煮了,一,碗,面。",
+        audioToSpeak = "妈妈煮了一碗面。"
+    ),
+    Exercise(
+        id = "u119_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸正在炒菜。",
+        targetPinyin = "Bàba zhèngzài chǎo cài.",
+        targetTranslation = "Ayah sedang menumis sayur.",
+        sentenceWithBlank = "____ 正在 炒 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "菜。:cài.", "炒:chǎo", "正在:zhèngzài"),
+        correctAnswer = "爸爸,菜。",
+        audioToSpeak = "爸爸正在炒菜。"
+    ),
+    Exercise(
+        id = "u119_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈煮了一碗面。",
+        targetPinyin = "Māma zhǔle yì wǎn miàn.",
+        targetTranslation = "Ibu merebus semangkuk mi.",
+        sentenceWithBlank = "____ 煮了 一 碗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "面。:miàn.", "一:yì", "碗:wǎn"),
+        correctAnswer = "妈妈,面。",
+        audioToSpeak = "妈妈煮了一碗面。"
+    ),
+    Exercise(
         id = "u119_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

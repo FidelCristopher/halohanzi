@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u263_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "由于大雾封路户外活动被迫临时取消",
+        targetPinyin = "Yóuyú dàwù fēnglù hùwài huódòng bèipò línshí qǔxiāo",
+        targetTranslation = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan.",
+        dialogueSpeakerText = "平静的湖面犹如一面巨大的镜子",
+        dialogueSpeakerPinyin = "Píngjìng de húmiàn yóurú yímiàn jùdàde jìngzi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("临时:línshí", "户外:hùwài", "取消:qǔxiāo", "封路:fēnglù", "由于:Yóuyú", "活动:huódòng", "大雾:dàwù", "被迫:bèipò"),
+        correctAnswer = "由于,大雾,封路,户外,活动,被迫,临时,取消",
+        audioToSpeak = "由于大雾封路户外活动被迫临时取消。"
+    ),
+    Exercise(
+        id = "u263_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "平静的湖面犹如一面巨大的镜子",
+        targetPinyin = "Píngjìng de húmiàn yóurú yímiàn jùdàde jìngzi",
+        targetTranslation = "Permukaan danau yang tenang bagaikan sebuah cermin raksasa.",
+        dialogueSpeakerText = "由于大雾封路户外活动被迫临时取消",
+        dialogueSpeakerPinyin = "Yóuyú dàwù fēnglù hùwài huódòng bèipò línshí qǔxiāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "湖面:húmiàn", "犹如:yóurú", "平静:Píngjìng", "一面:yímiàn", "巨大的:jùdàde", "镜子:jìngzi"),
+        correctAnswer = "平静,的,湖面,犹如,一面,巨大的,镜子",
+        audioToSpeak = "平静的湖面犹如一面巨大的镜子。"
+    ),
+    Exercise(
+        id = "u263_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "由于大雾封路户外活动被迫临时取消",
+        targetPinyin = "Yóuyú dàwù fēnglù hùwài huódòng bèipò línshí qǔxiāo",
+        targetTranslation = "Akibat kabut tebal menutup jalan, acara luar ruangan terpaksa dibatalkan.",
+        sentenceWithBlank = "____ 大雾 封路 户外 活动 被迫 临时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("由于:Yóuyú", "取消:qǔxiāo", "临时:línshí", "户外:hùwài"),
+        correctAnswer = "由于,取消",
+        audioToSpeak = "由于大雾封路户外活动被迫临时取消。"
+    ),
+    Exercise(
+        id = "u263_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "平静的湖面犹如一面巨大的镜子",
+        targetPinyin = "Píngjìng de húmiàn yóurú yímiàn jùdàde jìngzi",
+        targetTranslation = "Permukaan danau yang tenang bagaikan sebuah cermin raksasa.",
+        sentenceWithBlank = "____ 的 湖面 犹如 一面 巨大的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("平静:Píngjìng", "镜子:jìngzi", "的:de", "湖面:húmiàn"),
+        correctAnswer = "平静,镜子",
+        audioToSpeak = "平静的湖面犹如一面巨大的镜子。"
+    ),
+    Exercise(
         id = "u263_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

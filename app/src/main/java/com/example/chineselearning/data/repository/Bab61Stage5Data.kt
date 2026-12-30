@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u61_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想申请奖学金。",
+        targetPinyin = "Wǒ xiǎng shēnqǐng jiǎngxuéjīn.",
+        targetTranslation = "Saya ingin mengajukan beasiswa.",
+        dialogueSpeakerText = "哥哥是研究生。",
+        dialogueSpeakerPinyin = "Gēge shì yánjiūshēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("想:xiǎng", "申请:shēnqǐng", "我:Wǒ", "奖学金。:jiǎngxuéjīn."),
+        correctAnswer = "我,想,申请,奖学金。",
+        audioToSpeak = "我想申请奖学金。"
+    ),
+    Exercise(
+        id = "u61_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥是研究生。",
+        targetPinyin = "Gēge shì yánjiūshēng.",
+        targetTranslation = "Kakak laki-laki adalah mahasiswa pascasarjana.",
+        dialogueSpeakerText = "我想申请奖学金。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng shēnqǐng jiǎngxuéjīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("哥哥:Gēge", "研究生。:yánjiūshēng.", "是:shì"),
+        correctAnswer = "哥哥,是,研究生。",
+        audioToSpeak = "哥哥是研究生。"
+    ),
+    Exercise(
+        id = "u61_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想申请奖学金。",
+        targetPinyin = "Wǒ xiǎng shēnqǐng jiǎngxuéjīn.",
+        targetTranslation = "Saya ingin mengajukan beasiswa.",
+        sentenceWithBlank = "____ 想 申请 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "奖学金。:jiǎngxuéjīn.", "想:xiǎng", "申请:shēnqǐng"),
+        correctAnswer = "我,奖学金。",
+        audioToSpeak = "我想申请奖学金。"
+    ),
+    Exercise(
+        id = "u61_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥是研究生。",
+        targetPinyin = "Gēge shì yánjiūshēng.",
+        targetTranslation = "Kakak laki-laki adalah mahasiswa pascasarjana.",
+        sentenceWithBlank = "____ 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "研究生。:yánjiūshēng.", "是:shì", "想:xiǎng"),
+        correctAnswer = "哥哥,研究生。",
+        audioToSpeak = "哥哥是研究生。"
+    ),
+    Exercise(
         id = "u61_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

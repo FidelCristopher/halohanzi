@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u163_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机软件需要更新。",
+        targetPinyin = "Shǒujī ruǎnjiàn xūyào gēngxīn.",
+        targetTranslation = "Aplikasi ponsel perlu diperbarui.",
+        dialogueSpeakerText = "我们要不断创新。",
+        dialogueSpeakerPinyin = "Wǒmen yào búduàn chuàngxīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("需要:xūyào", "手机:Shǒujī", "更新。:gēngxīn.", "软件:ruǎnjiàn"),
+        correctAnswer = "手机,软件,需要,更新。",
+        audioToSpeak = "手机软件需要更新。"
+    ),
+    Exercise(
+        id = "u163_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要不断创新。",
+        targetPinyin = "Wǒmen yào búduàn chuàngxīn.",
+        targetTranslation = "Kita harus terus berinovasi.",
+        dialogueSpeakerText = "手机软件需要更新。",
+        dialogueSpeakerPinyin = "Shǒujī ruǎnjiàn xūyào gēngxīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "不断:búduàn", "我们:Wǒmen", "创新。:chuàngxīn."),
+        correctAnswer = "我们,要,不断,创新。",
+        audioToSpeak = "我们要不断创新。"
+    ),
+    Exercise(
+        id = "u163_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机软件需要更新。",
+        targetPinyin = "Shǒujī ruǎnjiàn xūyào gēngxīn.",
+        targetTranslation = "Aplikasi ponsel perlu diperbarui.",
+        sentenceWithBlank = "____ 软件 需要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "更新。:gēngxīn.", "需要:xūyào", "软件:ruǎnjiàn"),
+        correctAnswer = "手机,更新。",
+        audioToSpeak = "手机软件需要更新。"
+    ),
+    Exercise(
+        id = "u163_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要不断创新。",
+        targetPinyin = "Wǒmen yào búduàn chuàngxīn.",
+        targetTranslation = "Kita harus terus berinovasi.",
+        sentenceWithBlank = "____ 要 不断 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "创新。:chuàngxīn.", "要:yào", "不断:búduàn"),
+        correctAnswer = "我们,创新。",
+        audioToSpeak = "我们要不断创新。"
+    ),
+    Exercise(
         id = "u163_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

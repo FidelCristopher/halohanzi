@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u113_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面太吵了。",
+        targetPinyin = "Wàimiàn tài chǎo le.",
+        targetTranslation = "Di luar terlalu bising.",
+        dialogueSpeakerText = "不要总是抱怨。",
+        dialogueSpeakerPinyin = "Bùyào zǒngshì bàoyuàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "外面:Wàimiàn", "太:tài", "吵:chǎo"),
+        correctAnswer = "外面,太,吵,了。",
+        audioToSpeak = "外面太吵了。"
+    ),
+    Exercise(
+        id = "u113_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要总是抱怨。",
+        targetPinyin = "Bùyào zǒngshì bàoyuàn.",
+        targetTranslation = "Jangan selalu mengeluh.",
+        dialogueSpeakerText = "外面太吵了。",
+        dialogueSpeakerPinyin = "Wàimiàn tài chǎo le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("抱怨。:bàoyuàn.", "不要:Bùyào", "总是:zǒngshì"),
+        correctAnswer = "不要,总是,抱怨。",
+        audioToSpeak = "不要总是抱怨。"
+    ),
+    Exercise(
+        id = "u113_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面太吵了。",
+        targetPinyin = "Wàimiàn tài chǎo le.",
+        targetTranslation = "Di luar terlalu bising.",
+        sentenceWithBlank = "____ 太 吵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了。:le.", "太:tài", "吵:chǎo"),
+        correctAnswer = "外面,了。",
+        audioToSpeak = "外面太吵了。"
+    ),
+    Exercise(
+        id = "u113_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要总是抱怨。",
+        targetPinyin = "Bùyào zǒngshì bàoyuàn.",
+        targetTranslation = "Jangan selalu mengeluh.",
+        sentenceWithBlank = "____ 总是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Bùyào", "抱怨。:bàoyuàn.", "总是:zǒngshì", "了。:le."),
+        correctAnswer = "不要,抱怨。",
+        audioToSpeak = "不要总是抱怨。"
+    ),
+    Exercise(
         id = "u113_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u216_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天的草原上牛羊成群风景如画",
+        targetPinyin = "Xiàtiān de cǎoyuán shàng niúyáng chéngqún fēngjǐng rú huà",
+        targetTranslation = "Di padang rumput musim panas ternak bergerombol bagai lukisan.",
+        dialogueSpeakerText = "初次去高原旅行要注意预防缺氧",
+        dialogueSpeakerPinyin = "Chūcì qù gāoyuán lǚxíng yào zhùyì yùfáng quēyǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("风景:fēngjǐng", "牛羊:niúyáng", "画:huà", "上:shàng", "夏天:Xiàtiān", "如:rú", "的:de", "成群:chéngqún", "草原:cǎoyuán"),
+        correctAnswer = "夏天,的,草原,上,牛羊,成群,风景,如,画",
+        audioToSpeak = "夏天的草原上牛羊成群风景如画"
+    ),
+    Exercise(
+        id = "u216_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "初次去高原旅行要注意预防缺氧",
+        targetPinyin = "Chūcì qù gāoyuán lǚxíng yào zhùyì yùfáng quēyǎng",
+        targetTranslation = "Pertama kali wisata ke dataran tinggi harus waspada kurang oksigen.",
+        dialogueSpeakerText = "夏天的草原上牛羊成群风景如画",
+        dialogueSpeakerPinyin = "Xiàtiān de cǎoyuán shàng niúyáng chéngqún fēngjǐng rú huà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("缺氧:quēyǎng", "旅行:lǚxíng", "去:qù", "预防:yùfáng", "高原:gāoyuán", "要:yào", "初次:Chūcì", "注意:zhùyì"),
+        correctAnswer = "初次,去,高原,旅行,要,注意,预防,缺氧",
+        audioToSpeak = "初次去高原旅行要注意预防缺氧"
+    ),
+    Exercise(
+        id = "u216_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天的草原上牛羊成群风景如画",
+        targetPinyin = "Xiàtiān de cǎoyuán shàng niúyáng chéngqún fēngjǐng rú huà",
+        targetTranslation = "Di padang rumput musim panas ternak bergerombol bagai lukisan.",
+        sentenceWithBlank = "____ 的 草原 上 牛羊 成群 风景 如 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "画:huà", "风景:fēngjǐng", "牛羊:niúyáng"),
+        correctAnswer = "夏天,画",
+        audioToSpeak = "夏天的草原上牛羊成群风景如画"
+    ),
+    Exercise(
+        id = "u216_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "初次去高原旅行要注意预防缺氧",
+        targetPinyin = "Chūcì qù gāoyuán lǚxíng yào zhùyì yùfáng quēyǎng",
+        targetTranslation = "Pertama kali wisata ke dataran tinggi harus waspada kurang oksigen.",
+        sentenceWithBlank = "____ 去 高原 旅行 要 注意 预防 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("初次:Chūcì", "缺氧:quēyǎng", "旅行:lǚxíng", "去:qù"),
+        correctAnswer = "初次,缺氧",
+        audioToSpeak = "初次去高原旅行要注意预防缺氧"
+    ),
+    Exercise(
         id = "u216_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

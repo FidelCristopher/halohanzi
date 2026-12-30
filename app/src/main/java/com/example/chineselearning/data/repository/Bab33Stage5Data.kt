@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u33_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "骑车下雨穿雨衣更安全",
+        targetPinyin = "Qíchē xiàyǔchuān yǔyī gèng ānquán",
+        targetTranslation = "Naik sepeda saat hujan memakai jas hujan lebih aman.",
+        dialogueSpeakerText = "出门记得带把伞",
+        dialogueSpeakerPinyin = "Chūmén jìde dài bǎ sǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("骑车:Qíchē", "安全:ānquán", "下雨穿:xiàyǔchuān", "更:gèng", "雨衣:yǔyī"),
+        correctAnswer = "骑车,下雨穿,雨衣,更,安全",
+        audioToSpeak = "骑车下雨穿雨衣更安全。"
+    ),
+    Exercise(
+        id = "u33_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门记得带把伞",
+        targetPinyin = "Chūmén jìde dài bǎ sǎn",
+        targetTranslation = "Keluar rumah ingat bawa payung.",
+        dialogueSpeakerText = "骑车下雨穿雨衣更安全",
+        dialogueSpeakerPinyin = "Qíchē xiàyǔchuān yǔyī gèng ānquán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("出门:Chūmén", "带:dài", "记得:jìde", "把:bǎ", "伞:sǎn"),
+        correctAnswer = "出门,记得,带,把,伞",
+        audioToSpeak = "出门记得带把伞。"
+    ),
+    Exercise(
+        id = "u33_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "骑车下雨穿雨衣更安全",
+        targetPinyin = "Qíchē xiàyǔchuān yǔyī gèng ānquán",
+        targetTranslation = "Naik sepeda saat hujan memakai jas hujan lebih aman.",
+        sentenceWithBlank = "____ 下雨穿 雨衣 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("骑车:Qíchē", "安全:ānquán", "下雨穿:xiàyǔchuān", "更:gèng"),
+        correctAnswer = "骑车,安全",
+        audioToSpeak = "骑车下雨穿雨衣更安全。"
+    ),
+    Exercise(
+        id = "u33_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门记得带把伞",
+        targetPinyin = "Chūmén jìde dài bǎ sǎn",
+        targetTranslation = "Keluar rumah ingat bawa payung.",
+        sentenceWithBlank = "____ 记得 带 把 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "伞:sǎn", "带:dài", "记得:jìde"),
+        correctAnswer = "出门,伞",
+        audioToSpeak = "出门记得带把伞。"
+    ),
+    Exercise(
         id = "u33_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

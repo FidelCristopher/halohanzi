@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab56Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u56_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "非常感谢你！",
+        targetPinyin = "Fēicháng gǎnxiè nǐ!",
+        targetTranslation = "Terima kasih banyak kepadamu!",
+        dialogueSpeakerText = "请你原谅我。",
+        dialogueSpeakerPinyin = "Qǐng nǐ yuánliàng wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:Fēicháng", "你！:nǐ!", "感谢:gǎnxiè"),
+        correctAnswer = "非常,感谢,你！",
+        audioToSpeak = "非常感谢你！"
+    ),
+    Exercise(
+        id = "u56_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你原谅我。",
+        targetPinyin = "Qǐng nǐ yuánliàng wǒ.",
+        targetTranslation = "Tolong maafkan saya.",
+        dialogueSpeakerText = "非常感谢你！",
+        dialogueSpeakerPinyin = "Fēicháng gǎnxiè nǐ!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我。:wǒ.", "请:Qǐng", "你:nǐ", "原谅:yuánliàng"),
+        correctAnswer = "请,你,原谅,我。",
+        audioToSpeak = "请你原谅我。"
+    ),
+    Exercise(
+        id = "u56_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "非常感谢你！",
+        targetPinyin = "Fēicháng gǎnxiè nǐ!",
+        targetTranslation = "Terima kasih banyak kepadamu!",
+        sentenceWithBlank = "____ 感谢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("非常:Fēicháng", "你！:nǐ!", "感谢:gǎnxiè", "我。:wǒ."),
+        correctAnswer = "非常,你！",
+        audioToSpeak = "非常感谢你！"
+    ),
+    Exercise(
+        id = "u56_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你原谅我。",
+        targetPinyin = "Qǐng nǐ yuánliàng wǒ.",
+        targetTranslation = "Tolong maafkan saya.",
+        sentenceWithBlank = "____ 你 原谅 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "我。:wǒ.", "你:nǐ", "原谅:yuánliàng"),
+        correctAnswer = "请,我。",
+        audioToSpeak = "请你原谅我。"
+    ),
+    Exercise(
         id = "u56_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

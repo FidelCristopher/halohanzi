@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u82_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "火车的速度很快。",
+        targetPinyin = "Huǒchēde sùdù hěn kuài.",
+        targetTranslation = "Kecepatan kereta sangat tinggi.",
+        dialogueSpeakerText = "请慢点，降低车速。",
+        dialogueSpeakerPinyin = "Qǐng màndiǎn, jiàngdī chēsù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "快。:kuài.", "火车的:Huǒchēde", "速度:sùdù"),
+        correctAnswer = "火车的,速度,很,快。",
+        audioToSpeak = "火车的速度很快。"
+    ),
+    Exercise(
+        id = "u82_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请慢点，降低车速。",
+        targetPinyin = "Qǐng màndiǎn, jiàngdī chēsù.",
+        targetTranslation = "Tolong pelan-pelan, kurangi kecepatan kendaraan.",
+        dialogueSpeakerText = "火车的速度很快。",
+        dialogueSpeakerPinyin = "Huǒchēde sùdù hěn kuài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("车速。:chēsù.", "慢点，:màndiǎn,", "请:Qǐng", "降低:jiàngdī"),
+        correctAnswer = "请,慢点，,降低,车速。",
+        audioToSpeak = "请慢点，降低车速。"
+    ),
+    Exercise(
+        id = "u82_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "火车的速度很快。",
+        targetPinyin = "Huǒchēde sùdù hěn kuài.",
+        targetTranslation = "Kecepatan kereta sangat tinggi.",
+        sentenceWithBlank = "____ 速度 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("火车的:Huǒchēde", "快。:kuài.", "很:hěn", "速度:sùdù"),
+        correctAnswer = "火车的,快。",
+        audioToSpeak = "火车的速度很快。"
+    ),
+    Exercise(
+        id = "u82_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请慢点，降低车速。",
+        targetPinyin = "Qǐng màndiǎn, jiàngdī chēsù.",
+        targetTranslation = "Tolong pelan-pelan, kurangi kecepatan kendaraan.",
+        sentenceWithBlank = "____ 慢点， 降低 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "车速。:chēsù.", "慢点，:màndiǎn,", "降低:jiàngdī"),
+        correctAnswer = "请,车速。",
+        audioToSpeak = "请慢点，降低车速。"
+    ),
+    Exercise(
         id = "u82_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

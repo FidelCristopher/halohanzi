@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u269_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "当今社会终身学习变得越来越重要",
+        targetPinyin = "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào",
+        targetTranslation = "Di masyarakat masa kini, belajar sepanjang hayat makin penting.",
+        dialogueSpeakerText = "这座海滨城市常年气候温暖如春",
+        dialogueSpeakerPinyin = "Zhèzuò hǎibīn chéngshì chángnián qìhòu wēnnuǎn rúchūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("变得:biànde", "当今:Dāngjīn", "终身:zhōngshēn", "越来越:yuèláiyuè", "重要:zhòngyào", "学习:xuéxí", "社会:shèhuì"),
+        correctAnswer = "当今,社会,终身,学习,变得,越来越,重要",
+        audioToSpeak = "当今社会终身学习变得越来越重要。"
+    ),
+    Exercise(
+        id = "u269_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座海滨城市常年气候温暖如春",
+        targetPinyin = "Zhèzuò hǎibīn chéngshì chángnián qìhòu wēnnuǎn rúchūn",
+        targetTranslation = "Kota pesisir ini sepanjang tahun iklimnya hangat seperti musim semi.",
+        dialogueSpeakerText = "当今社会终身学习变得越来越重要",
+        dialogueSpeakerPinyin = "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("常年:chángnián", "这座:Zhèzuò", "气候:qìhòu", "城市:chéngshì", "温暖:wēnnuǎn", "海滨:hǎibīn", "如春:rúchūn"),
+        correctAnswer = "这座,海滨,城市,常年,气候,温暖,如春",
+        audioToSpeak = "这座海滨城市常年气候温暖如春。"
+    ),
+    Exercise(
+        id = "u269_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "当今社会终身学习变得越来越重要",
+        targetPinyin = "Dāngjīn shèhuì zhōngshēn xuéxí biànde yuèláiyuè zhòngyào",
+        targetTranslation = "Di masyarakat masa kini, belajar sepanjang hayat makin penting.",
+        sentenceWithBlank = "____ 社会 终身 学习 变得 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("当今:Dāngjīn", "重要:zhòngyào", "变得:biànde", "终身:zhōngshēn"),
+        correctAnswer = "当今,重要",
+        audioToSpeak = "当今社会终身学习变得越来越重要。"
+    ),
+    Exercise(
+        id = "u269_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座海滨城市常年气候温暖如春",
+        targetPinyin = "Zhèzuò hǎibīn chéngshì chángnián qìhòu wēnnuǎn rúchūn",
+        targetTranslation = "Kota pesisir ini sepanjang tahun iklimnya hangat seperti musim semi.",
+        sentenceWithBlank = "____ 海滨 城市 常年 气候 温暖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "如春:rúchūn", "常年:chángnián", "气候:qìhòu"),
+        correctAnswer = "这座,如春",
+        audioToSpeak = "这座海滨城市常年气候温暖如春。"
+    ),
+    Exercise(
         id = "u269_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

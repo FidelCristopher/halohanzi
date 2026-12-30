@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u134_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶正在浇花。",
+        targetPinyin = "Nǎinai zhèngzài jiāo huā.",
+        targetTranslation = "Nenek sedang menyiram bunga.",
+        dialogueSpeakerText = "我给你冲杯茶。",
+        dialogueSpeakerPinyin = "Wǒgěi nǐ chōng bēi chá.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "浇:jiāo", "奶奶:Nǎinai", "花。:huā."),
+        correctAnswer = "奶奶,正在,浇,花。",
+        audioToSpeak = "奶奶正在浇花。"
+    ),
+    Exercise(
+        id = "u134_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我给你冲杯茶。",
+        targetPinyin = "Wǒgěi nǐ chōng bēi chá.",
+        targetTranslation = "Saya seduhkan secangkir teh untukmu.",
+        dialogueSpeakerText = "奶奶正在浇花。",
+        dialogueSpeakerPinyin = "Nǎinai zhèngzài jiāo huā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("杯:bēi", "冲:chōng", "我给:Wǒgěi", "茶。:chá.", "你:nǐ"),
+        correctAnswer = "我给,你,冲,杯,茶。",
+        audioToSpeak = "我给你冲杯茶。"
+    ),
+    Exercise(
+        id = "u134_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶正在浇花。",
+        targetPinyin = "Nǎinai zhèngzài jiāo huā.",
+        targetTranslation = "Nenek sedang menyiram bunga.",
+        sentenceWithBlank = "____ 正在 浇 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "花。:huā.", "正在:zhèngzài", "浇:jiāo"),
+        correctAnswer = "奶奶,花。",
+        audioToSpeak = "奶奶正在浇花。"
+    ),
+    Exercise(
+        id = "u134_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我给你冲杯茶。",
+        targetPinyin = "Wǒgěi nǐ chōng bēi chá.",
+        targetTranslation = "Saya seduhkan secangkir teh untukmu.",
+        sentenceWithBlank = "____ 你 冲 杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我给:Wǒgěi", "茶。:chá.", "杯:bēi", "冲:chōng"),
+        correctAnswer = "我给,茶。",
+        audioToSpeak = "我给你冲杯茶。"
+    ),
+    Exercise(
         id = "u134_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u41_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请听下面这段对话",
+        targetPinyin = "Qǐngtīng xiàmiàn zhè duàn duìhuà",
+        targetTranslation = "Silakan dengarkan dialog berikut ini.",
+        dialogueSpeakerText = "她积极举手回答问题",
+        dialogueSpeakerPinyin = "Tā jījí jǔshǒu huídá wèntí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("段:duàn", "对话:duìhuà", "请听:Qǐngtīng", "下面:xiàmiàn", "这:zhè"),
+        correctAnswer = "请听,下面,这,段,对话",
+        audioToSpeak = "请听下面这段对话。"
+    ),
+    Exercise(
+        id = "u41_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她积极举手回答问题",
+        targetPinyin = "Tā jījí jǔshǒu huídá wèntí",
+        targetTranslation = "Ia aktif mengangkat tangan menjawab pertanyaan.",
+        dialogueSpeakerText = "请听下面这段对话",
+        dialogueSpeakerPinyin = "Qǐngtīng xiàmiàn zhè duàn duìhuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("问题:wèntí", "举手:jǔshǒu", "她:Tā", "积极:jījí", "回答:huídá"),
+        correctAnswer = "她,积极,举手,回答,问题",
+        audioToSpeak = "她积极举手回答问题。"
+    ),
+    Exercise(
+        id = "u41_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请听下面这段对话",
+        targetPinyin = "Qǐngtīng xiàmiàn zhè duàn duìhuà",
+        targetTranslation = "Silakan dengarkan dialog berikut ini.",
+        sentenceWithBlank = "____ 下面 这 段 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请听:Qǐngtīng", "对话:duìhuà", "段:duàn", "下面:xiàmiàn"),
+        correctAnswer = "请听,对话",
+        audioToSpeak = "请听下面这段对话。"
+    ),
+    Exercise(
+        id = "u41_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她积极举手回答问题",
+        targetPinyin = "Tā jījí jǔshǒu huídá wèntí",
+        targetTranslation = "Ia aktif mengangkat tangan menjawab pertanyaan.",
+        sentenceWithBlank = "____ 积极 举手 回答 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "问题:wèntí", "举手:jǔshǒu", "积极:jījí"),
+        correctAnswer = "她,问题",
+        audioToSpeak = "她积极举手回答问题。"
+    ),
+    Exercise(
         id = "u41_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

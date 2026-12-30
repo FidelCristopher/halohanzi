@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab162Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u162_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北京有很多胡同。",
+        targetPinyin = "Běijīng yǒu hěn duō hútòng.",
+        targetTranslation = "Beijing memiliki banyak gang tradisional.",
+        dialogueSpeakerText = "这张画不丑。",
+        dialogueSpeakerPinyin = "Zhè zhāng huà bù chǒu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "很:hěn", "北京:Běijīng", "多:duō", "胡同。:hútòng."),
+        correctAnswer = "北京,有,很,多,胡同。",
+        audioToSpeak = "北京有很多胡同。"
+    ),
+    Exercise(
+        id = "u162_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张画不丑。",
+        targetPinyin = "Zhè zhāng huà bù chǒu.",
+        targetTranslation = "Lukisan ini tidak jelek.",
+        dialogueSpeakerText = "北京有很多胡同。",
+        dialogueSpeakerPinyin = "Běijīng yǒu hěn duō hútòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("丑。:chǒu.", "张:zhāng", "这:Zhè", "不:bù", "画:huà"),
+        correctAnswer = "这,张,画,不,丑。",
+        audioToSpeak = "这张画不丑。"
+    ),
+    Exercise(
+        id = "u162_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北京有很多胡同。",
+        targetPinyin = "Běijīng yǒu hěn duō hútòng.",
+        targetTranslation = "Beijing memiliki banyak gang tradisional.",
+        sentenceWithBlank = "____ 有 很 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北京:Běijīng", "胡同。:hútòng.", "有:yǒu", "很:hěn"),
+        correctAnswer = "北京,胡同。",
+        audioToSpeak = "北京有很多胡同。"
+    ),
+    Exercise(
+        id = "u162_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张画不丑。",
+        targetPinyin = "Zhè zhāng huà bù chǒu.",
+        targetTranslation = "Lukisan ini tidak jelek.",
+        sentenceWithBlank = "____ 张 画 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "丑。:chǒu.", "张:zhāng", "不:bù"),
+        correctAnswer = "这,丑。",
+        audioToSpeak = "这张画不丑。"
+    ),
+    Exercise(
         id = "u162_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u112_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问，您贵姓？",
+        targetPinyin = "Qǐngwèn, nín guìxìng?",
+        targetTranslation = "Permisi, siapa marga Anda?",
+        dialogueSpeakerText = "我们非常尊敬老师。",
+        dialogueSpeakerPinyin = "Wǒmen fēicháng zūnjìng lǎoshī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("贵姓？:guìxìng?", "您:nín", "请问，:Qǐngwèn,"),
+        correctAnswer = "请问，,您,贵姓？",
+        audioToSpeak = "请问，您贵姓？"
+    ),
+    Exercise(
+        id = "u112_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们非常尊敬老师。",
+        targetPinyin = "Wǒmen fēicháng zūnjìng lǎoshī.",
+        targetTranslation = "Kami sangat menghormati guru.",
+        dialogueSpeakerText = "请问，您贵姓？",
+        dialogueSpeakerPinyin = "Qǐngwèn, nín guìxìng?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "老师。:lǎoshī.", "非常:fēicháng", "尊敬:zūnjìng"),
+        correctAnswer = "我们,非常,尊敬,老师。",
+        audioToSpeak = "我们非常尊敬老师。"
+    ),
+    Exercise(
+        id = "u112_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问，您贵姓？",
+        targetPinyin = "Qǐngwèn, nín guìxìng?",
+        targetTranslation = "Permisi, siapa marga Anda?",
+        sentenceWithBlank = "____ 您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问，:Qǐngwèn,", "贵姓？:guìxìng?", "您:nín", "我们:Wǒmen"),
+        correctAnswer = "请问，,贵姓？",
+        audioToSpeak = "请问，您贵姓？"
+    ),
+    Exercise(
+        id = "u112_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们非常尊敬老师。",
+        targetPinyin = "Wǒmen fēicháng zūnjìng lǎoshī.",
+        targetTranslation = "Kami sangat menghormati guru.",
+        sentenceWithBlank = "____ 非常 尊敬 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "老师。:lǎoshī.", "非常:fēicháng", "尊敬:zūnjìng"),
+        correctAnswer = "我们,老师。",
+        audioToSpeak = "我们非常尊敬老师。"
+    ),
+    Exercise(
         id = "u112_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

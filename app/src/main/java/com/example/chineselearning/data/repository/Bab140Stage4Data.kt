@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u140_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天果然下雨了。",
+        targetPinyin = "Jīntiān guǒrán xiàyǔ le.",
+        targetTranslation = "Hari ini memang turun hujan.",
+        dialogueSpeakerText = "这只是偶然。",
+        dialogueSpeakerPinyin = "Zhè zhǐ shì ǒurán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "今天:Jīntiān", "下雨:xiàyǔ", "果然:guǒrán"),
+        correctAnswer = "今天,果然,下雨,了。",
+        audioToSpeak = "今天果然下雨了。"
+    ),
+    Exercise(
+        id = "u140_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只是偶然。",
+        targetPinyin = "Zhè zhǐ shì ǒurán.",
+        targetTranslation = "Ini hanyalah kebetulan.",
+        dialogueSpeakerText = "今天果然下雨了。",
+        dialogueSpeakerPinyin = "Jīntiān guǒrán xiàyǔ le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "偶然。:ǒurán.", "是:shì", "只:zhǐ"),
+        correctAnswer = "这,只,是,偶然。",
+        audioToSpeak = "这只是偶然。"
+    ),
+    Exercise(
+        id = "u140_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天果然下雨了。",
+        targetPinyin = "Jīntiān guǒrán xiàyǔ le.",
+        targetTranslation = "Hari ini memang turun hujan.",
+        sentenceWithBlank = "____ 果然 下雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "了。:le.", "下雨:xiàyǔ", "果然:guǒrán"),
+        correctAnswer = "今天,了。",
+        audioToSpeak = "今天果然下雨了。"
+    ),
+    Exercise(
+        id = "u140_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只是偶然。",
+        targetPinyin = "Zhè zhǐ shì ǒurán.",
+        targetTranslation = "Ini hanyalah kebetulan.",
+        sentenceWithBlank = "____ 只 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "偶然。:ǒurán.", "是:shì", "只:zhǐ"),
+        correctAnswer = "这,偶然。",
+        audioToSpeak = "这只是偶然。"
+    ),
+    Exercise(
         id = "u140_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

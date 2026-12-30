@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u224_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "高原的生态环境非常脆弱需要细心保护",
+        targetPinyin = "Gāoyuán de shēngtài huánjìng fēicháng cuìruò xūyào xìxīn bǎohù",
+        targetTranslation = "Lingkungan ekologi dataran tinggi sangat rapuh perlu dijaga teliti.",
+        dialogueSpeakerText = "翻看老照片总能想起难忘的青春岁月",
+        dialogueSpeakerPinyin = "Fānkàn lǎo zhàopiàn zǒngnéng xiǎngqǐ nánwàng de qīngchūn suìyuè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("需要:xūyào", "高原:Gāoyuán", "生态:shēngtài", "非常:fēicháng", "细心:xìxīn", "环境:huánjìng", "脆弱:cuìruò", "保护:bǎohù", "的:de"),
+        correctAnswer = "高原,的,生态,环境,非常,脆弱,需要,细心,保护",
+        audioToSpeak = "高原的生态环境非常脆弱需要细心保护"
+    ),
+    Exercise(
+        id = "u224_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "翻看老照片总能想起难忘的青春岁月",
+        targetPinyin = "Fānkàn lǎo zhàopiàn zǒngnéng xiǎngqǐ nánwàng de qīngchūn suìyuè",
+        targetTranslation = "Melihat foto lama selalu mengingatkan masa muda yang tak terlupakan.",
+        dialogueSpeakerText = "高原的生态环境非常脆弱需要细心保护",
+        dialogueSpeakerPinyin = "Gāoyuán de shēngtài huánjìng fēicháng cuìruò xūyào xìxīn bǎohù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "难忘:nánwàng", "翻看:Fānkàn", "青春:qīngchūn", "照片:zhàopiàn", "老:lǎo", "岁月:suìyuè", "总能:zǒngnéng", "想起:xiǎngqǐ"),
+        correctAnswer = "翻看,老,照片,总能,想起,难忘,的,青春,岁月",
+        audioToSpeak = "翻看老照片总能想起难忘的青春岁月"
+    ),
+    Exercise(
+        id = "u224_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "高原的生态环境非常脆弱需要细心保护",
+        targetPinyin = "Gāoyuán de shēngtài huánjìng fēicháng cuìruò xūyào xìxīn bǎohù",
+        targetTranslation = "Lingkungan ekologi dataran tinggi sangat rapuh perlu dijaga teliti.",
+        sentenceWithBlank = "____ 的 生态 环境 非常 脆弱 需要 细心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("高原:Gāoyuán", "保护:bǎohù", "需要:xūyào", "生态:shēngtài"),
+        correctAnswer = "高原,保护",
+        audioToSpeak = "高原的生态环境非常脆弱需要细心保护"
+    ),
+    Exercise(
+        id = "u224_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "翻看老照片总能想起难忘的青春岁月",
+        targetPinyin = "Fānkàn lǎo zhàopiàn zǒngnéng xiǎngqǐ nánwàng de qīngchūn suìyuè",
+        targetTranslation = "Melihat foto lama selalu mengingatkan masa muda yang tak terlupakan.",
+        sentenceWithBlank = "____ 老 照片 总能 想起 难忘 的 青春 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("翻看:Fānkàn", "岁月:suìyuè", "的:de", "难忘:nánwàng"),
+        correctAnswer = "翻看,岁月",
+        audioToSpeak = "翻看老照片总能想起难忘的青春岁月"
+    ),
+    Exercise(
         id = "u224_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u258_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹从小就展现出极高的绘画天赋",
+        targetPinyin = "Mèimei cóngxiǎo jiù zhǎnxiàn chū jígāode huìhuà tiānfù",
+        targetTranslation = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi.",
+        dialogueSpeakerText = "我书架上收藏了很多经典漫画书",
+        dialogueSpeakerPinyin = "Wǒshūjià shàng shōucáng le hěnduō jīngdiǎn mànhuà shū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妹妹:Mèimei", "就:jiù", "极高的:jígāode", "出:chū", "从小:cóngxiǎo", "天赋:tiānfù", "展现:zhǎnxiàn", "绘画:huìhuà"),
+        correctAnswer = "妹妹,从小,就,展现,出,极高的,绘画,天赋",
+        audioToSpeak = "妹妹从小就展现出极高的绘画天赋。"
+    ),
+    Exercise(
+        id = "u258_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我书架上收藏了很多经典漫画书",
+        targetPinyin = "Wǒshūjià shàng shōucáng le hěnduō jīngdiǎn mànhuà shū",
+        targetTranslation = "Di rak buku saya tersimpan banyak koleksi buku komik klasik.",
+        dialogueSpeakerText = "妹妹从小就展现出极高的绘画天赋",
+        dialogueSpeakerPinyin = "Mèimei cóngxiǎo jiù zhǎnxiàn chū jígāode huìhuà tiānfù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("收藏:shōucáng", "书:shū", "上:shàng", "很多:hěnduō", "经典:jīngdiǎn", "了:le", "漫画:mànhuà", "我书架:Wǒshūjià"),
+        correctAnswer = "我书架,上,收藏,了,很多,经典,漫画,书",
+        audioToSpeak = "我书架上收藏了很多经典漫画书。"
+    ),
+    Exercise(
+        id = "u258_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹从小就展现出极高的绘画天赋",
+        targetPinyin = "Mèimei cóngxiǎo jiù zhǎnxiàn chū jígāode huìhuà tiānfù",
+        targetTranslation = "Adik perempuan sejak kecil menunjukkan bakat melukis yang tinggi.",
+        sentenceWithBlank = "____ 从小 就 展现 出 极高的 绘画 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "天赋:tiānfù", "就:jiù", "极高的:jígāode"),
+        correctAnswer = "妹妹,天赋",
+        audioToSpeak = "妹妹从小就展现出极高的绘画天赋。"
+    ),
+    Exercise(
+        id = "u258_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我书架上收藏了很多经典漫画书",
+        targetPinyin = "Wǒshūjià shàng shōucáng le hěnduō jīngdiǎn mànhuà shū",
+        targetTranslation = "Di rak buku saya tersimpan banyak koleksi buku komik klasik.",
+        sentenceWithBlank = "____ 上 收藏 了 很多 经典 漫画 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我书架:Wǒshūjià", "书:shū", "收藏:shōucáng", "上:shàng"),
+        correctAnswer = "我书架,书",
+        audioToSpeak = "我书架上收藏了很多经典漫画书。"
+    ),
+    Exercise(
         id = "u258_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

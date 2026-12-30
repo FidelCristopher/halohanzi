@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u177_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司研发新产品。",
+        targetPinyin = "Gōngsī yánfā xīn chǎnpǐn.",
+        targetTranslation = "Perusahaan meneliti dan mengembangkan produk baru.",
+        dialogueSpeakerText = "学校开展新活动。",
+        dialogueSpeakerPinyin = "Xuéxiào kāizhǎn xīn huódòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("产品。:chǎnpǐn.", "公司:Gōngsī", "研发:yánfā", "新:xīn"),
+        correctAnswer = "公司,研发,新,产品。",
+        audioToSpeak = "公司研发新产品。"
+    ),
+    Exercise(
+        id = "u177_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校开展新活动。",
+        targetPinyin = "Xuéxiào kāizhǎn xīn huódòng.",
+        targetTranslation = "Sekolah melaksanakan kegiatan baru.",
+        dialogueSpeakerText = "公司研发新产品。",
+        dialogueSpeakerPinyin = "Gōngsī yánfā xīn chǎnpǐn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "学校:Xuéxiào", "开展:kāizhǎn", "活动。:huódòng."),
+        correctAnswer = "学校,开展,新,活动。",
+        audioToSpeak = "学校开展新活动。"
+    ),
+    Exercise(
+        id = "u177_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司研发新产品。",
+        targetPinyin = "Gōngsī yánfā xīn chǎnpǐn.",
+        targetTranslation = "Perusahaan meneliti dan mengembangkan produk baru.",
+        sentenceWithBlank = "____ 研发 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "产品。:chǎnpǐn.", "研发:yánfā", "新:xīn"),
+        correctAnswer = "公司,产品。",
+        audioToSpeak = "公司研发新产品。"
+    ),
+    Exercise(
+        id = "u177_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校开展新活动。",
+        targetPinyin = "Xuéxiào kāizhǎn xīn huódòng.",
+        targetTranslation = "Sekolah melaksanakan kegiatan baru.",
+        sentenceWithBlank = "____ 开展 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "活动。:huódòng.", "新:xīn", "开展:kāizhǎn"),
+        correctAnswer = "学校,活动。",
+        audioToSpeak = "学校开展新活动。"
+    ),
+    Exercise(
         id = "u177_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

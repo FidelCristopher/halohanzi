@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u118_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多吃蔬菜对身体好。",
+        targetPinyin = "Duō chī shūcài duì shēntǐhǎo.",
+        targetTranslation = "Banyak makan sayuran baik untuk tubuh.",
+        dialogueSpeakerText = "我喜欢吃煮玉米。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan chī zhǔ yùmǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吃:chī", "多:Duō", "身体好。:shēntǐhǎo.", "蔬菜:shūcài", "对:duì"),
+        correctAnswer = "多,吃,蔬菜,对,身体好。",
+        audioToSpeak = "多吃蔬菜对身体好。"
+    ),
+    Exercise(
+        id = "u118_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢吃煮玉米。",
+        targetPinyin = "Wǒ xǐhuan chī zhǔ yùmǐ.",
+        targetTranslation = "Saya suka makan jagung rebus.",
+        dialogueSpeakerText = "多吃蔬菜对身体好。",
+        dialogueSpeakerPinyin = "Duō chī shūcài duì shēntǐhǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "吃:chī", "玉米。:yùmǐ.", "喜欢:xǐhuan", "煮:zhǔ"),
+        correctAnswer = "我,喜欢,吃,煮,玉米。",
+        audioToSpeak = "我喜欢吃煮玉米。"
+    ),
+    Exercise(
+        id = "u118_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多吃蔬菜对身体好。",
+        targetPinyin = "Duō chī shūcài duì shēntǐhǎo.",
+        targetTranslation = "Banyak makan sayuran baik untuk tubuh.",
+        sentenceWithBlank = "____ 吃 蔬菜 对 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "身体好。:shēntǐhǎo.", "吃:chī", "蔬菜:shūcài"),
+        correctAnswer = "多,身体好。",
+        audioToSpeak = "多吃蔬菜对身体好。"
+    ),
+    Exercise(
+        id = "u118_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢吃煮玉米。",
+        targetPinyin = "Wǒ xǐhuan chī zhǔ yùmǐ.",
+        targetTranslation = "Saya suka makan jagung rebus.",
+        sentenceWithBlank = "____ 喜欢 吃 煮 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "玉米。:yùmǐ.", "吃:chī", "喜欢:xǐhuan"),
+        correctAnswer = "我,玉米。",
+        audioToSpeak = "我喜欢吃煮玉米。"
+    ),
+    Exercise(
         id = "u118_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab257Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u257_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈从小就教我背诵古代诗词",
+        targetPinyin = "Māma cóngxiǎo jiù jiāo wǒ bèisòng gǔdài shīcí",
+        targetTranslation = "Ibu sejak kecil mengajari saya menghafal puisi klasik.",
+        dialogueSpeakerText = "我喜欢在咖啡馆里读现代诗歌",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan zài kāfēiguǎn lǐ dú xiàndài shīgē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "从小:cóngxiǎo", "我:wǒ", "诗词:shīcí", "古代:gǔdài", "妈妈:Māma", "教:jiāo", "背诵:bèisòng"),
+        correctAnswer = "妈妈,从小,就,教,我,背诵,古代,诗词",
+        audioToSpeak = "妈妈从小就教我背诵古代诗词。"
+    ),
+    Exercise(
+        id = "u257_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢在咖啡馆里读现代诗歌",
+        targetPinyin = "Wǒ xǐhuan zài kāfēiguǎn lǐ dú xiàndài shīgē",
+        targetTranslation = "Saya suka membaca puisi modern di dalam kafe.",
+        dialogueSpeakerText = "妈妈从小就教我背诵古代诗词",
+        dialogueSpeakerPinyin = "Māma cóngxiǎo jiù jiāo wǒ bèisòng gǔdài shīcí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "我:Wǒ", "现代:xiàndài", "读:dú", "在:zài", "喜欢:xǐhuan", "诗歌:shīgē", "咖啡馆:kāfēiguǎn"),
+        correctAnswer = "我,喜欢,在,咖啡馆,里,读,现代,诗歌",
+        audioToSpeak = "我喜欢在咖啡馆里读现代诗歌。"
+    ),
+    Exercise(
+        id = "u257_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈从小就教我背诵古代诗词",
+        targetPinyin = "Māma cóngxiǎo jiù jiāo wǒ bèisòng gǔdài shīcí",
+        targetTranslation = "Ibu sejak kecil mengajari saya menghafal puisi klasik.",
+        sentenceWithBlank = "____ 从小 就 教 我 背诵 古代 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "诗词:shīcí", "就:jiù", "从小:cóngxiǎo"),
+        correctAnswer = "妈妈,诗词",
+        audioToSpeak = "妈妈从小就教我背诵古代诗词。"
+    ),
+    Exercise(
+        id = "u257_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢在咖啡馆里读现代诗歌",
+        targetPinyin = "Wǒ xǐhuan zài kāfēiguǎn lǐ dú xiàndài shīgē",
+        targetTranslation = "Saya suka membaca puisi modern di dalam kafe.",
+        sentenceWithBlank = "____ 喜欢 在 咖啡馆 里 读 现代 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "诗歌:shīgē", "里:lǐ", "现代:xiàndài"),
+        correctAnswer = "我,诗歌",
+        audioToSpeak = "我喜欢在咖啡馆里读现代诗歌。"
+    ),
+    Exercise(
         id = "u257_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

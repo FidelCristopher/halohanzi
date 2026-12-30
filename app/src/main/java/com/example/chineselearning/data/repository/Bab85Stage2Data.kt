@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u85_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北部冬天很冷。",
+        targetPinyin = "Běibù dōngtiān hěn lěng.",
+        targetTranslation = "Musim dingin di bagian utara sangat dingin.",
+        dialogueSpeakerText = "南部经常下雨。",
+        dialogueSpeakerPinyin = "Nánbù jīngcháng xiàyǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "冷。:lěng.", "北部:Běibù", "冬天:dōngtiān"),
+        correctAnswer = "北部,冬天,很,冷。",
+        audioToSpeak = "北部冬天很冷。"
+    ),
+    Exercise(
+        id = "u85_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "南部经常下雨。",
+        targetPinyin = "Nánbù jīngcháng xiàyǔ.",
+        targetTranslation = "Di bagian selatan sering turun hujan.",
+        dialogueSpeakerText = "北部冬天很冷。",
+        dialogueSpeakerPinyin = "Běibù dōngtiān hěn lěng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("经常:jīngcháng", "下雨。:xiàyǔ.", "南部:Nánbù"),
+        correctAnswer = "南部,经常,下雨。",
+        audioToSpeak = "南部经常下雨。"
+    ),
+    Exercise(
+        id = "u85_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北部冬天很冷。",
+        targetPinyin = "Běibù dōngtiān hěn lěng.",
+        targetTranslation = "Musim dingin di bagian utara sangat dingin.",
+        sentenceWithBlank = "____ 冬天 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北部:Běibù", "冷。:lěng.", "很:hěn", "冬天:dōngtiān"),
+        correctAnswer = "北部,冷。",
+        audioToSpeak = "北部冬天很冷。"
+    ),
+    Exercise(
+        id = "u85_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "南部经常下雨。",
+        targetPinyin = "Nánbù jīngcháng xiàyǔ.",
+        targetTranslation = "Di bagian selatan sering turun hujan.",
+        sentenceWithBlank = "____ 经常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("南部:Nánbù", "下雨。:xiàyǔ.", "经常:jīngcháng", "很:hěn"),
+        correctAnswer = "南部,下雨。",
+        audioToSpeak = "南部经常下雨。"
+    ),
+    Exercise(
         id = "u85_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

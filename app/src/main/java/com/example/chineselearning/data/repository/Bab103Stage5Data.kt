@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u103_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有问题尽管问我。",
+        targetPinyin = "Yǒu wèntí jǐnguǎn wèn wǒ.",
+        targetTranslation = "Kalau ada pertanyaan jangan ragu tanya aku.",
+        dialogueSpeakerText = "他很高，而我很矮。",
+        dialogueSpeakerPinyin = "Tā hěngāo, ér wǒ hěn'ǎi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("问题:wèntí", "问:wèn", "尽管:jǐnguǎn", "有:Yǒu", "我。:wǒ."),
+        correctAnswer = "有,问题,尽管,问,我。",
+        audioToSpeak = "有问题尽管问我。"
+    ),
+    Exercise(
+        id = "u103_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很高，而我很矮。",
+        targetPinyin = "Tā hěngāo, ér wǒ hěn'ǎi.",
+        targetTranslation = "Dia sangat tinggi, sedangkan aku pendek.",
+        dialogueSpeakerText = "有问题尽管问我。",
+        dialogueSpeakerPinyin = "Yǒu wèntí jǐnguǎn wèn wǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很矮。:hěn'ǎi.", "很高，:hěngāo,", "而:ér", "我:wǒ", "他:Tā"),
+        correctAnswer = "他,很高，,而,我,很矮。",
+        audioToSpeak = "他很高，而我很矮。"
+    ),
+    Exercise(
+        id = "u103_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有问题尽管问我。",
+        targetPinyin = "Yǒu wèntí jǐnguǎn wèn wǒ.",
+        targetTranslation = "Kalau ada pertanyaan jangan ragu tanya aku.",
+        sentenceWithBlank = "____ 问题 尽管 问 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "我。:wǒ.", "问题:wèntí", "问:wèn"),
+        correctAnswer = "有,我。",
+        audioToSpeak = "有问题尽管问我。"
+    ),
+    Exercise(
+        id = "u103_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很高，而我很矮。",
+        targetPinyin = "Tā hěngāo, ér wǒ hěn'ǎi.",
+        targetTranslation = "Dia sangat tinggi, sedangkan aku pendek.",
+        sentenceWithBlank = "____ 很高， 而 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "很矮。:hěn'ǎi.", "很高，:hěngāo,", "而:ér"),
+        correctAnswer = "他,很矮。",
+        audioToSpeak = "他很高，而我很矮。"
+    ),
+    Exercise(
         id = "u103_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

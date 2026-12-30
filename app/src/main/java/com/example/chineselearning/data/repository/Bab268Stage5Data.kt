@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u268_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地图软件的路线导航非常精准好用",
+        targetPinyin = "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng",
+        targetTranslation = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.",
+        dialogueSpeakerText = "大家看着镜头微笑一二三拍合照啦",
+        dialogueSpeakerPinyin = "Dàjiā kànzhe jìngtóu wēixiào yī'èrsān pāi hézhào la",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好用:hǎoyòng", "地图:Dìtú", "导航:dǎoháng", "非常:fēicháng", "软件:ruǎnjiàn", "的:de", "精准:jīngzhǔn", "路线:lùxiàn"),
+        correctAnswer = "地图,软件,的,路线,导航,非常,精准,好用",
+        audioToSpeak = "地图软件的路线导航非常精准好用。"
+    ),
+    Exercise(
+        id = "u268_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家看着镜头微笑一二三拍合照啦",
+        targetPinyin = "Dàjiā kànzhe jìngtóu wēixiào yī'èrsān pāi hézhào la",
+        targetTranslation = "Semua lihat ke lensa dan tersenyum, satu dua tiga, foto bersama!",
+        dialogueSpeakerText = "地图软件的路线导航非常精准好用",
+        dialogueSpeakerPinyin = "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("合照:hézhào", "镜头:jìngtóu", "微笑:wēixiào", "拍:pāi", "看着:kànzhe", "一二三:yī'èrsān", "啦:la", "大家:Dàjiā"),
+        correctAnswer = "大家,看着,镜头,微笑,一二三,拍,合照,啦",
+        audioToSpeak = "大家看着镜头微笑一二三拍合照啦。"
+    ),
+    Exercise(
+        id = "u268_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地图软件的路线导航非常精准好用",
+        targetPinyin = "Dìtú ruǎnjiàn de lùxiàn dǎoháng fēicháng jīngzhǔn hǎoyòng",
+        targetTranslation = "Navigasi rute di aplikasi peta sangat akurat dan mudah dipakai.",
+        sentenceWithBlank = "____ 软件 的 路线 导航 非常 精准 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地图:Dìtú", "好用:hǎoyòng", "导航:dǎoháng", "非常:fēicháng"),
+        correctAnswer = "地图,好用",
+        audioToSpeak = "地图软件的路线导航非常精准好用。"
+    ),
+    Exercise(
+        id = "u268_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家看着镜头微笑一二三拍合照啦",
+        targetPinyin = "Dàjiā kànzhe jìngtóu wēixiào yī'èrsān pāi hézhào la",
+        targetTranslation = "Semua lihat ke lensa dan tersenyum, satu dua tiga, foto bersama!",
+        sentenceWithBlank = "____ 看着 镜头 微笑 一二三 拍 合照 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "啦:la", "合照:hézhào", "镜头:jìngtóu"),
+        correctAnswer = "大家,啦",
+        audioToSpeak = "大家看着镜头微笑一二三拍合照啦。"
+    ),
+    Exercise(
         id = "u268_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

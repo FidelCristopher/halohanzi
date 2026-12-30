@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u147_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很会表达。",
+        targetPinyin = "Tā hěn huì biǎodá.",
+        targetTranslation = "Dia pandai mengekspresikan diri.",
+        dialogueSpeakerText = "我代表大家发言。",
+        dialogueSpeakerPinyin = "Wǒ dàibiǎo dàjiā fāyán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "表达。:biǎodá.", "他:Tā", "会:huì"),
+        correctAnswer = "他,很,会,表达。",
+        audioToSpeak = "他很会表达。"
+    ),
+    Exercise(
+        id = "u147_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我代表大家发言。",
+        targetPinyin = "Wǒ dàibiǎo dàjiā fāyán.",
+        targetTranslation = "Saya berbicara mewakili semua orang.",
+        dialogueSpeakerText = "他很会表达。",
+        dialogueSpeakerPinyin = "Tā hěn huì biǎodá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大家:dàjiā", "发言。:fāyán.", "我:Wǒ", "代表:dàibiǎo"),
+        correctAnswer = "我,代表,大家,发言。",
+        audioToSpeak = "我代表大家发言。"
+    ),
+    Exercise(
+        id = "u147_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很会表达。",
+        targetPinyin = "Tā hěn huì biǎodá.",
+        targetTranslation = "Dia pandai mengekspresikan diri.",
+        sentenceWithBlank = "____ 很 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "表达。:biǎodá.", "很:hěn", "会:huì"),
+        correctAnswer = "他,表达。",
+        audioToSpeak = "他很会表达。"
+    ),
+    Exercise(
+        id = "u147_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我代表大家发言。",
+        targetPinyin = "Wǒ dàibiǎo dàjiā fāyán.",
+        targetTranslation = "Saya berbicara mewakili semua orang.",
+        sentenceWithBlank = "____ 代表 大家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "发言。:fāyán.", "大家:dàjiā", "代表:dàibiǎo"),
+        correctAnswer = "我,发言。",
+        audioToSpeak = "我代表大家发言。"
+    ),
+    Exercise(
         id = "u147_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

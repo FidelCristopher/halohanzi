@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u206_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "因天气原因今日航班略有延误",
+        targetPinyin = "Yīn tiānqì yuányīn jīnrì hángbān lüèyǒu yánwù",
+        targetTranslation = "Karena faktor cuaca penerbangan hari ini sedikit tertunda.",
+        dialogueSpeakerText = "这本书的第一章写得非常吸引人",
+        dialogueSpeakerPinyin = "Zhè běn shū de dìyī zhāng xiě de fēicháng xīyǐnrén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("延误:yánwù", "天气:tiānqì", "因:Yīn", "原因:yuányīn", "航班:hángbān", "略有:lüèyǒu", "今日:jīnrì"),
+        correctAnswer = "因,天气,原因,今日,航班,略有,延误",
+        audioToSpeak = "因天气原因今日航班略有延误"
+    ),
+    Exercise(
+        id = "u206_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书的第一章写得非常吸引人",
+        targetPinyin = "Zhè běn shū de dìyī zhāng xiě de fēicháng xīyǐnrén",
+        targetTranslation = "Bab pertama buku ini ditulis sangat menarik.",
+        dialogueSpeakerText = "因天气原因今日航班略有延误",
+        dialogueSpeakerPinyin = "Yīn tiānqì yuányīn jīnrì hángbān lüèyǒu yánwù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "第一:dìyī", "的:de", "本:běn", "吸引人:xīyǐnrén", "非常:fēicháng", "得:de", "写:xiě", "书:shū", "章:zhāng"),
+        correctAnswer = "这,本,书,的,第一,章,写,得,非常,吸引人",
+        audioToSpeak = "这本书的第一章写得非常吸引人"
+    ),
+    Exercise(
+        id = "u206_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "因天气原因今日航班略有延误",
+        targetPinyin = "Yīn tiānqì yuányīn jīnrì hángbān lüèyǒu yánwù",
+        targetTranslation = "Karena faktor cuaca penerbangan hari ini sedikit tertunda.",
+        sentenceWithBlank = "____ 天气 原因 今日 航班 略有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("因:Yīn", "延误:yánwù", "天气:tiānqì", "原因:yuányīn"),
+        correctAnswer = "因,延误",
+        audioToSpeak = "因天气原因今日航班略有延误"
+    ),
+    Exercise(
+        id = "u206_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书的第一章写得非常吸引人",
+        targetPinyin = "Zhè běn shū de dìyī zhāng xiě de fēicháng xīyǐnrén",
+        targetTranslation = "Bab pertama buku ini ditulis sangat menarik.",
+        sentenceWithBlank = "____ 本 书 的 第一 章 写 得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "吸引人:xīyǐnrén", "第一:dìyī", "的:de"),
+        correctAnswer = "这,吸引人",
+        audioToSpeak = "这本书的第一章写得非常吸引人"
+    ),
+    Exercise(
         id = "u206_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

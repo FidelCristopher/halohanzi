@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u275_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上八点是上班交通高峰容易堵车",
+        targetPinyin = "Zǎoshang bādiǎn shì shàngbān jiāotōng gāofēng róngyì dǔchē",
+        targetTranslation = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet.",
+        dialogueSpeakerText = "站在山峰顶上俯瞰云海景色非常壮观",
+        dialogueSpeakerPinyin = "Zhànzài shānfēng dǐngshàng fǔkàn yúnhǎi jǐngsè fēicháng zhuàngguān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("容易:róngyì", "八点:bādiǎn", "堵车:dǔchē", "高峰:gāofēng", "早上:Zǎoshang", "交通:jiāotōng", "是:shì", "上班:shàngbān"),
+        correctAnswer = "早上,八点,是,上班,交通,高峰,容易,堵车",
+        audioToSpeak = "早上八点是上班交通高峰容易堵车。"
+    ),
+    Exercise(
+        id = "u275_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "站在山峰顶上俯瞰云海景色非常壮观",
+        targetPinyin = "Zhànzài shānfēng dǐngshàng fǔkàn yúnhǎi jǐngsè fēicháng zhuàngguān",
+        targetTranslation = "Berdiri di puncak gunung memandang lautan awan, pemandangannya megah.",
+        dialogueSpeakerText = "早上八点是上班交通高峰容易堵车",
+        dialogueSpeakerPinyin = "Zǎoshang bādiǎn shì shàngbān jiāotōng gāofēng róngyì dǔchē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("云海:yúnhǎi", "顶上:dǐngshàng", "俯瞰:fǔkàn", "景色:jǐngsè", "壮观:zhuàngguān", "站在:Zhànzài", "山峰:shānfēng", "非常:fēicháng"),
+        correctAnswer = "站在,山峰,顶上,俯瞰,云海,景色,非常,壮观",
+        audioToSpeak = "站在山峰顶上俯瞰云海景色非常壮观。"
+    ),
+    Exercise(
+        id = "u275_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上八点是上班交通高峰容易堵车",
+        targetPinyin = "Zǎoshang bādiǎn shì shàngbān jiāotōng gāofēng róngyì dǔchē",
+        targetTranslation = "Pukul delapan pagi adalah jam sibuk berangkat kerja, mudah macet.",
+        sentenceWithBlank = "____ 八点 是 上班 交通 高峰 容易 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "堵车:dǔchē", "容易:róngyì", "八点:bādiǎn"),
+        correctAnswer = "早上,堵车",
+        audioToSpeak = "早上八点是上班交通高峰容易堵车。"
+    ),
+    Exercise(
+        id = "u275_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "站在山峰顶上俯瞰云海景色非常壮观",
+        targetPinyin = "Zhànzài shānfēng dǐngshàng fǔkàn yúnhǎi jǐngsè fēicháng zhuàngguān",
+        targetTranslation = "Berdiri di puncak gunung memandang lautan awan, pemandangannya megah.",
+        sentenceWithBlank = "____ 山峰 顶上 俯瞰 云海 景色 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("站在:Zhànzài", "壮观:zhuàngguān", "云海:yúnhǎi", "顶上:dǐngshàng"),
+        correctAnswer = "站在,壮观",
+        audioToSpeak = "站在山峰顶上俯瞰云海景色非常壮观。"
+    ),
+    Exercise(
         id = "u275_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

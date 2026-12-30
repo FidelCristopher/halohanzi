@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u160_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是进口水果。",
+        targetPinyin = "Zhè shì jìnkǒu shuǐguǒ.",
+        targetTranslation = "Ini adalah buah impor.",
+        dialogueSpeakerText = "我们一起向前前进。",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ xiàngqián qiánjìn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "这:Zhè", "进口:jìnkǒu", "水果。:shuǐguǒ."),
+        correctAnswer = "这,是,进口,水果。",
+        audioToSpeak = "这是进口水果。"
+    ),
+    Exercise(
+        id = "u160_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起向前前进。",
+        targetPinyin = "Wǒmen yìqǐ xiàngqián qiánjìn.",
+        targetTranslation = "Kita bersama-sama maju ke depan.",
+        dialogueSpeakerText = "这是进口水果。",
+        dialogueSpeakerPinyin = "Zhè shì jìnkǒu shuǐguǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("前进。:qiánjìn.", "我们:Wǒmen", "向前:xiàngqián", "一起:yìqǐ"),
+        correctAnswer = "我们,一起,向前,前进。",
+        audioToSpeak = "我们一起向前前进。"
+    ),
+    Exercise(
+        id = "u160_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是进口水果。",
+        targetPinyin = "Zhè shì jìnkǒu shuǐguǒ.",
+        targetTranslation = "Ini adalah buah impor.",
+        sentenceWithBlank = "____ 是 进口 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "水果。:shuǐguǒ.", "是:shì", "进口:jìnkǒu"),
+        correctAnswer = "这,水果。",
+        audioToSpeak = "这是进口水果。"
+    ),
+    Exercise(
+        id = "u160_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起向前前进。",
+        targetPinyin = "Wǒmen yìqǐ xiàngqián qiánjìn.",
+        targetTranslation = "Kita bersama-sama maju ke depan.",
+        sentenceWithBlank = "____ 一起 向前 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "前进。:qiánjìn.", "向前:xiàngqián", "一起:yìqǐ"),
+        correctAnswer = "我们,前进。",
+        audioToSpeak = "我们一起向前前进。"
+    ),
+    Exercise(
         id = "u160_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

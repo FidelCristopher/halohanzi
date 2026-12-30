@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u207_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学习时别看手机以免分散注意力",
+        targetPinyin = "Xuéxí shí bié kàn shǒujī yǐmiǎn fēnsàn zhùyìlì",
+        targetTranslation = "Saat belajar jangan lihat ponsel agar fokus tidak terpecah.",
+        dialogueSpeakerText = "吃葡萄时要把葡萄籽吐出来",
+        dialogueSpeakerPinyin = "Chī pútao shí yào bǎ pútao zǐ tǔ chūlái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学习:Xuéxí", "看:kàn", "分散:fēnsàn", "注意力:zhùyìlì", "时:shí", "别:bié", "以免:yǐmiǎn", "手机:shǒujī"),
+        correctAnswer = "学习,时,别,看,手机,以免,分散,注意力",
+        audioToSpeak = "学习时别看手机以免分散注意力"
+    ),
+    Exercise(
+        id = "u207_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吃葡萄时要把葡萄籽吐出来",
+        targetPinyin = "Chī pútao shí yào bǎ pútao zǐ tǔ chūlái",
+        targetTranslation = "Saat makan anggur bijinya harus dikeluarkan.",
+        dialogueSpeakerText = "学习时别看手机以免分散注意力",
+        dialogueSpeakerPinyin = "Xuéxí shí bié kàn shǒujī yǐmiǎn fēnsàn zhùyìlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吐:tǔ", "葡萄:pútao", "把:bǎ", "吃:Chī", "籽:zǐ", "葡萄:pútao", "时:shí", "要:yào", "出来:chūlái"),
+        correctAnswer = "吃,葡萄,时,要,把,葡萄,籽,吐,出来",
+        audioToSpeak = "吃葡萄时要把葡萄籽吐出来"
+    ),
+    Exercise(
+        id = "u207_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学习时别看手机以免分散注意力",
+        targetPinyin = "Xuéxí shí bié kàn shǒujī yǐmiǎn fēnsàn zhùyìlì",
+        targetTranslation = "Saat belajar jangan lihat ponsel agar fokus tidak terpecah.",
+        sentenceWithBlank = "____ 时 别 看 手机 以免 分散 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学习:Xuéxí", "注意力:zhùyìlì", "看:kàn", "分散:fēnsàn"),
+        correctAnswer = "学习,注意力",
+        audioToSpeak = "学习时别看手机以免分散注意力"
+    ),
+    Exercise(
+        id = "u207_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吃葡萄时要把葡萄籽吐出来",
+        targetPinyin = "Chī pútao shí yào bǎ pútao zǐ tǔ chūlái",
+        targetTranslation = "Saat makan anggur bijinya harus dikeluarkan.",
+        sentenceWithBlank = "____ 葡萄 时 要 把 葡萄 籽 吐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吃:Chī", "出来:chūlái", "吐:tǔ", "葡萄:pútao"),
+        correctAnswer = "吃,出来",
+        audioToSpeak = "吃葡萄时要把葡萄籽吐出来"
+    ),
+    Exercise(
         id = "u207_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

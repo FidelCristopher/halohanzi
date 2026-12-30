@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u244_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "很多手机厂商今年推出了折叠屏手机",
+        targetPinyin = "Hěnduō shǒujī chǎngshāng jīnnián tuīchūle zhédiépíng shǒujī",
+        targetTranslation = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat.",
+        dialogueSpeakerText = "大学毕业后他和朋友创办了工作室",
+        dialogueSpeakerPinyin = "Dàxuébìyè hòu tā hé péngyou chuàngbàn le gōngzuòshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今年:jīnnián", "很多:Hěnduō", "手机:shǒujī", "推出了:tuīchūle", "厂商:chǎngshāng", "折叠屏:zhédiépíng", "手机:shǒujī"),
+        correctAnswer = "很多,手机,厂商,今年,推出了,折叠屏,手机",
+        audioToSpeak = "很多手机厂商今年推出了折叠屏手机。"
+    ),
+    Exercise(
+        id = "u244_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大学毕业后他和朋友创办了工作室",
+        targetPinyin = "Dàxuébìyè hòu tā hé péngyou chuàngbàn le gōngzuòshì",
+        targetTranslation = "Setelah lulus kuliah, dia mendirikan studio bersama temannya.",
+        dialogueSpeakerText = "很多手机厂商今年推出了折叠屏手机",
+        dialogueSpeakerPinyin = "Hěnduō shǒujī chǎngshāng jīnnián tuīchūle zhédiépíng shǒujī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "后:hòu", "他:tā", "和:hé", "朋友:péngyou", "大学毕业:Dàxuébìyè", "创办:chuàngbàn", "工作室:gōngzuòshì"),
+        correctAnswer = "大学毕业,后,他,和,朋友,创办,了,工作室",
+        audioToSpeak = "大学毕业后他和朋友创办了工作室。"
+    ),
+    Exercise(
+        id = "u244_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "很多手机厂商今年推出了折叠屏手机",
+        targetPinyin = "Hěnduō shǒujī chǎngshāng jīnnián tuīchūle zhédiépíng shǒujī",
+        targetTranslation = "Banyak produsen ponsel tahun ini merilis ponsel layar lipat.",
+        sentenceWithBlank = "____ 手机 厂商 今年 推出了 折叠屏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("很多:Hěnduō", "手机:shǒujī", "今年:jīnnián", "推出了:tuīchūle"),
+        correctAnswer = "很多,手机",
+        audioToSpeak = "很多手机厂商今年推出了折叠屏手机。"
+    ),
+    Exercise(
+        id = "u244_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大学毕业后他和朋友创办了工作室",
+        targetPinyin = "Dàxuébìyè hòu tā hé péngyou chuàngbàn le gōngzuòshì",
+        targetTranslation = "Setelah lulus kuliah, dia mendirikan studio bersama temannya.",
+        sentenceWithBlank = "____ 后 他 和 朋友 创办 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大学毕业:Dàxuébìyè", "工作室:gōngzuòshì", "了:le", "后:hòu"),
+        correctAnswer = "大学毕业,工作室",
+        audioToSpeak = "大学毕业后他和朋友创办了工作室。"
+    ),
+    Exercise(
         id = "u244_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

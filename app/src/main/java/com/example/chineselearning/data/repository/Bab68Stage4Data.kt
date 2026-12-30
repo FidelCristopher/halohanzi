@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u68_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请查看邮件。",
+        targetPinyin = "Qǐng chákàn yóujiàn.",
+        targetTranslation = "Silakan periksa email.",
+        dialogueSpeakerText = "先看说明书吧。",
+        dialogueSpeakerPinyin = "Xiān kàn shuōmíngshū ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "查看:chákàn", "邮件。:yóujiàn."),
+        correctAnswer = "请,查看,邮件。",
+        audioToSpeak = "请查看邮件。"
+    ),
+    Exercise(
+        id = "u68_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "先看说明书吧。",
+        targetPinyin = "Xiān kàn shuōmíngshū ba.",
+        targetTranslation = "Baca buku petunjuknya dulu ya.",
+        dialogueSpeakerText = "请查看邮件。",
+        dialogueSpeakerPinyin = "Qǐng chákàn yóujiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吧。:ba.", "说明书:shuōmíngshū", "看:kàn", "先:Xiān"),
+        correctAnswer = "先,看,说明书,吧。",
+        audioToSpeak = "先看说明书吧。"
+    ),
+    Exercise(
+        id = "u68_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请查看邮件。",
+        targetPinyin = "Qǐng chákàn yóujiàn.",
+        targetTranslation = "Silakan periksa email.",
+        sentenceWithBlank = "____ 查看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "邮件。:yóujiàn.", "查看:chákàn", "吧。:ba."),
+        correctAnswer = "请,邮件。",
+        audioToSpeak = "请查看邮件。"
+    ),
+    Exercise(
+        id = "u68_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "先看说明书吧。",
+        targetPinyin = "Xiān kàn shuōmíngshū ba.",
+        targetTranslation = "Baca buku petunjuknya dulu ya.",
+        sentenceWithBlank = "____ 看 说明书 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("先:Xiān", "吧。:ba.", "说明书:shuōmíngshū", "看:kàn"),
+        correctAnswer = "先,吧。",
+        audioToSpeak = "先看说明书吧。"
+    ),
+    Exercise(
         id = "u68_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

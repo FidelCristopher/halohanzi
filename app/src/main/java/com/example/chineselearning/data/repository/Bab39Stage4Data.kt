@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u39_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们在门口照相吧",
+        targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
+        targetTranslation = "Yuk kita berfoto di depan pintu.",
+        dialogueSpeakerText = "这张风景照片拍得真好",
+        dialogueSpeakerPinyin = "Zhèzhāng fēngjǐng zhàopiàn pāide zhēnhǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "我们:Wǒmen", "照相:zhàoxiàng", "吧:ba", "门口:ménkǒu"),
+        correctAnswer = "我们,在,门口,照相,吧",
+        audioToSpeak = "我们在门口照相吧。"
+    ),
+    Exercise(
+        id = "u39_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这张风景照片拍得真好",
+        targetPinyin = "Zhèzhāng fēngjǐng zhàopiàn pāide zhēnhǎo",
+        targetTranslation = "Foto pemandangan ini hasilnya bagus sekali.",
+        dialogueSpeakerText = "我们在门口照相吧",
+        dialogueSpeakerPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这张:Zhèzhāng", "拍得:pāide", "真好:zhēnhǎo", "风景:fēngjǐng", "照片:zhàopiàn"),
+        correctAnswer = "这张,风景,照片,拍得,真好",
+        audioToSpeak = "这张风景照片拍得真好。"
+    ),
+    Exercise(
+        id = "u39_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们在门口照相吧",
+        targetPinyin = "Wǒmen zài ménkǒu zhàoxiàng ba",
+        targetTranslation = "Yuk kita berfoto di depan pintu.",
+        sentenceWithBlank = "____ 在 门口 照相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧:ba", "在:zài", "照相:zhàoxiàng"),
+        correctAnswer = "我们,吧",
+        audioToSpeak = "我们在门口照相吧。"
+    ),
+    Exercise(
+        id = "u39_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这张风景照片拍得真好",
+        targetPinyin = "Zhèzhāng fēngjǐng zhàopiàn pāide zhēnhǎo",
+        targetTranslation = "Foto pemandangan ini hasilnya bagus sekali.",
+        sentenceWithBlank = "____ 风景 照片 拍得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这张:Zhèzhāng", "真好:zhēnhǎo", "拍得:pāide", "风景:fēngjǐng"),
+        correctAnswer = "这张,真好",
+        audioToSpeak = "这张风景照片拍得真好。"
+    ),
+    Exercise(
         id = "u39_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

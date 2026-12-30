@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u99_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气多么好！",
+        targetPinyin = "Jīntiān tiānqì duōme hǎo!",
+        targetTranslation = "Betapa cerahnya cuaca hari ini!",
+        dialogueSpeakerText = "他更加努力了。",
+        dialogueSpeakerPinyin = "Tā gèngjiā nǔlì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("天气:tiānqì", "好！:hǎo!", "今天:Jīntiān", "多么:duōme"),
+        correctAnswer = "今天,天气,多么,好！",
+        audioToSpeak = "今天天气多么好！"
+    ),
+    Exercise(
+        id = "u99_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他更加努力了。",
+        targetPinyin = "Tā gèngjiā nǔlì le.",
+        targetTranslation = "Dia menjadi semakin giat.",
+        dialogueSpeakerText = "今天天气多么好！",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì duōme hǎo!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "努力:nǔlì", "了。:le.", "更加:gèngjiā"),
+        correctAnswer = "他,更加,努力,了。",
+        audioToSpeak = "他更加努力了。"
+    ),
+    Exercise(
+        id = "u99_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气多么好！",
+        targetPinyin = "Jīntiān tiānqì duōme hǎo!",
+        targetTranslation = "Betapa cerahnya cuaca hari ini!",
+        sentenceWithBlank = "____ 天气 多么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "好！:hǎo!", "天气:tiānqì", "多么:duōme"),
+        correctAnswer = "今天,好！",
+        audioToSpeak = "今天天气多么好！"
+    ),
+    Exercise(
+        id = "u99_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他更加努力了。",
+        targetPinyin = "Tā gèngjiā nǔlì le.",
+        targetTranslation = "Dia menjadi semakin giat.",
+        sentenceWithBlank = "____ 更加 努力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "努力:nǔlì", "更加:gèngjiā"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他更加努力了。"
+    ),
+    Exercise(
         id = "u99_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u232_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这碗面的料给得非常足",
+        targetPinyin = "Zhèwǎn miàn de liào gěide fēicháng zú",
+        targetTranslation = "Isian bahan semangkuk mi ini diberikan sangat melimpah.",
+        dialogueSpeakerText = "谁也没料到今天会下大雪",
+        dialogueSpeakerPinyin = "Shéi yě méi liàodào jīntiān huì xià dàxuě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("给得:gěide", "的:de", "料:liào", "这碗:Zhèwǎn", "非常:fēicháng", "面:miàn", "足:zú"),
+        correctAnswer = "这碗,面,的,料,给得,非常,足",
+        audioToSpeak = "这碗面的料给得非常足。"
+    ),
+    Exercise(
+        id = "u232_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谁也没料到今天会下大雪",
+        targetPinyin = "Shéi yě méi liàodào jīntiān huì xià dàxuě",
+        targetTranslation = "Tidak ada yang memperkirakan hari ini akan turun salju lebat.",
+        dialogueSpeakerText = "这碗面的料给得非常足",
+        dialogueSpeakerPinyin = "Zhèwǎn miàn de liào gěide fēicháng zú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:jīntiān", "料到:liàodào", "下:xià", "也:yě", "谁:Shéi", "会:huì", "大雪:dàxuě", "没:méi"),
+        correctAnswer = "谁,也,没,料到,今天,会,下,大雪",
+        audioToSpeak = "谁也没料到今天会下大雪。"
+    ),
+    Exercise(
+        id = "u232_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这碗面的料给得非常足",
+        targetPinyin = "Zhèwǎn miàn de liào gěide fēicháng zú",
+        targetTranslation = "Isian bahan semangkuk mi ini diberikan sangat melimpah.",
+        sentenceWithBlank = "____ 面 的 料 给得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这碗:Zhèwǎn", "足:zú", "给得:gěide", "的:de"),
+        correctAnswer = "这碗,足",
+        audioToSpeak = "这碗面的料给得非常足。"
+    ),
+    Exercise(
+        id = "u232_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谁也没料到今天会下大雪",
+        targetPinyin = "Shéi yě méi liàodào jīntiān huì xià dàxuě",
+        targetTranslation = "Tidak ada yang memperkirakan hari ini akan turun salju lebat.",
+        sentenceWithBlank = "____ 也 没 料到 今天 会 下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谁:Shéi", "大雪:dàxuě", "今天:jīntiān", "料到:liàodào"),
+        correctAnswer = "谁,大雪",
+        audioToSpeak = "谁也没料到今天会下大雪。"
+    ),
+    Exercise(
         id = "u232_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

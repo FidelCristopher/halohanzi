@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u57_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谁在敲门？",
+        targetPinyin = "Shéi zài qiāo mén?",
+        targetTranslation = "Siapa yang sedang mengetuk pintu?",
+        dialogueSpeakerText = "不要乱扔东西。",
+        dialogueSpeakerPinyin = "Búyào luàn rēng dōngxi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("敲:qiāo", "在:zài", "谁:Shéi", "门？:mén?"),
+        correctAnswer = "谁,在,敲,门？",
+        audioToSpeak = "谁在敲门？"
+    ),
+    Exercise(
+        id = "u57_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要乱扔东西。",
+        targetPinyin = "Búyào luàn rēng dōngxi.",
+        targetTranslation = "Jangan membuang barang sembarangan.",
+        dialogueSpeakerText = "谁在敲门？",
+        dialogueSpeakerPinyin = "Shéi zài qiāo mén?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("扔:rēng", "不要:Búyào", "东西。:dōngxi.", "乱:luàn"),
+        correctAnswer = "不要,乱,扔,东西。",
+        audioToSpeak = "不要乱扔东西。"
+    ),
+    Exercise(
+        id = "u57_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谁在敲门？",
+        targetPinyin = "Shéi zài qiāo mén?",
+        targetTranslation = "Siapa yang sedang mengetuk pintu?",
+        sentenceWithBlank = "____ 在 敲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谁:Shéi", "门？:mén?", "敲:qiāo", "在:zài"),
+        correctAnswer = "谁,门？",
+        audioToSpeak = "谁在敲门？"
+    ),
+    Exercise(
+        id = "u57_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要乱扔东西。",
+        targetPinyin = "Búyào luàn rēng dōngxi.",
+        targetTranslation = "Jangan membuang barang sembarangan.",
+        sentenceWithBlank = "____ 乱 扔 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "东西。:dōngxi.", "扔:rēng", "乱:luàn"),
+        correctAnswer = "不要,东西。",
+        audioToSpeak = "不要乱扔东西。"
+    ),
+    Exercise(
         id = "u57_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

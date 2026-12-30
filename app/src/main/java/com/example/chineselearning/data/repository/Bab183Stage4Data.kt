@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u183_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师分配了任务。",
+        targetPinyin = "Lǎoshī fēnpèi le rènwu.",
+        targetTranslation = "Guru membagi tugas.",
+        dialogueSpeakerText = "计划正在顺利推进。",
+        dialogueSpeakerPinyin = "Jìhuà zhèngzài shùnlì tuījìn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "分配:fēnpèi", "老师:Lǎoshī", "任务。:rènwu."),
+        correctAnswer = "老师,分配,了,任务。",
+        audioToSpeak = "老师分配了任务。"
+    ),
+    Exercise(
+        id = "u183_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "计划正在顺利推进。",
+        targetPinyin = "Jìhuà zhèngzài shùnlì tuījìn.",
+        targetTranslation = "Rencana sedang berjalan maju dengan lancar.",
+        dialogueSpeakerText = "老师分配了任务。",
+        dialogueSpeakerPinyin = "Lǎoshī fēnpèi le rènwu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "推进。:tuījìn.", "计划:Jìhuà", "顺利:shùnlì"),
+        correctAnswer = "计划,正在,顺利,推进。",
+        audioToSpeak = "计划正在顺利推进。"
+    ),
+    Exercise(
+        id = "u183_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师分配了任务。",
+        targetPinyin = "Lǎoshī fēnpèi le rènwu.",
+        targetTranslation = "Guru membagi tugas.",
+        sentenceWithBlank = "____ 分配 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "任务。:rènwu.", "了:le", "分配:fēnpèi"),
+        correctAnswer = "老师,任务。",
+        audioToSpeak = "老师分配了任务。"
+    ),
+    Exercise(
+        id = "u183_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "计划正在顺利推进。",
+        targetPinyin = "Jìhuà zhèngzài shùnlì tuījìn.",
+        targetTranslation = "Rencana sedang berjalan maju dengan lancar.",
+        sentenceWithBlank = "____ 正在 顺利 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("计划:Jìhuà", "推进。:tuījìn.", "正在:zhèngzài", "顺利:shùnlì"),
+        correctAnswer = "计划,推进。",
+        audioToSpeak = "计划正在顺利推进。"
+    ),
+    Exercise(
         id = "u183_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

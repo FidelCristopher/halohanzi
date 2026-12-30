@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab231Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u231_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门前记得先看看路况",
+        targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
+        targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+        dialogueSpeakerText = "下完雨后路面有点滑",
+        dialogueSpeakerPinyin = "Xià wán yǔ hòu lùmiàn yǒudiǎn huá",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("前:qián", "看看:kànkan", "先:xiān", "记得:jìde", "出门:Chūmén", "路况:lùkuàng"),
+        correctAnswer = "出门,前,记得,先,看看,路况",
+        audioToSpeak = "出门前记得先看看路况。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下完雨后路面有点滑",
+        targetPinyin = "Xià wán yǔ hòu lùmiàn yǒudiǎn huá",
+        targetTranslation = "Setelah hujan reda, permukaan jalan agak licin.",
+        dialogueSpeakerText = "出门前记得先看看路况",
+        dialogueSpeakerPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("滑:huá", "后:hòu", "有点:yǒudiǎn", "路面:lùmiàn", "下:Xià", "完:wán", "雨:yǔ"),
+        correctAnswer = "下,完,雨,后,路面,有点,滑",
+        audioToSpeak = "下完雨后路面有点滑。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门前记得先看看路况",
+        targetPinyin = "Chūmén qián jìde xiān kànkan lùkuàng",
+        targetTranslation = "Sebelum keluar rumah, ingat cek kondisi jalan dulu.",
+        sentenceWithBlank = "____ 前 记得 先 看看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "路况:lùkuàng", "前:qián", "看看:kànkan"),
+        correctAnswer = "出门,路况",
+        audioToSpeak = "出门前记得先看看路况。"
+    ),
+    Exercise(
+        id = "u231_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下完雨后路面有点滑",
+        targetPinyin = "Xià wán yǔ hòu lùmiàn yǒudiǎn huá",
+        targetTranslation = "Setelah hujan reda, permukaan jalan agak licin.",
+        sentenceWithBlank = "____ 完 雨 后 路面 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下:Xià", "滑:huá", "后:hòu", "有点:yǒudiǎn"),
+        correctAnswer = "下,滑",
+        audioToSpeak = "下完雨后路面有点滑。"
+    ),
+    Exercise(
         id = "u231_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

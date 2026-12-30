@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u55_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哥哥明年去上海留学",
+        targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
+        targetTranslation = "Kakak tahun depan studi ke Shanghai.",
+        dialogueSpeakerText = "这家书店是不久前新开的",
+        dialogueSpeakerPinyin = "Zhèjiā shūdiànshì bùjiǔ qiánxīn kāide",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上海:Shànghǎi", "哥哥:Gēge", "明年:míngnián", "去:qù", "留学:liúxué"),
+        correctAnswer = "哥哥,明年,去,上海,留学",
+        audioToSpeak = "哥哥明年去上海留学。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家书店是不久前新开的",
+        targetPinyin = "Zhèjiā shūdiànshì bùjiǔ qiánxīn kāide",
+        targetTranslation = "Toko buku ini baru saja buka belum lama ini.",
+        dialogueSpeakerText = "哥哥明年去上海留学",
+        dialogueSpeakerPinyin = "Gēge míngnián qù Shànghǎi liúxué",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("前新:qiánxīn", "不久:bùjiǔ", "这家:Zhèjiā", "开的:kāide", "书店是:shūdiànshì"),
+        correctAnswer = "这家,书店是,不久,前新,开的",
+        audioToSpeak = "这家书店是不久前新开的。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哥哥明年去上海留学",
+        targetPinyin = "Gēge míngnián qù Shànghǎi liúxué",
+        targetTranslation = "Kakak tahun depan studi ke Shanghai.",
+        sentenceWithBlank = "____ 明年 去 上海 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哥哥:Gēge", "留学:liúxué", "上海:Shànghǎi", "明年:míngnián"),
+        correctAnswer = "哥哥,留学",
+        audioToSpeak = "哥哥明年去上海留学。"
+    ),
+    Exercise(
+        id = "u55_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家书店是不久前新开的",
+        targetPinyin = "Zhèjiā shūdiànshì bùjiǔ qiánxīn kāide",
+        targetTranslation = "Toko buku ini baru saja buka belum lama ini.",
+        sentenceWithBlank = "____ 书店是 不久 前新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "开的:kāide", "前新:qiánxīn", "不久:bùjiǔ"),
+        correctAnswer = "这家,开的",
+        audioToSpeak = "这家书店是不久前新开的。"
+    ),
+    Exercise(
         id = "u55_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

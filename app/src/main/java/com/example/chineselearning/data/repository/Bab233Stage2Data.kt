@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u233_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "产品出厂前都经过严格检验",
+        targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
+        targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+        dialogueSpeakerText = "登录账号时需要手机短信验证",
+        dialogueSpeakerPinyin = "Dēnglù zhànghào shí xūyào shǒujī duǎnxìn yànzhèng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("产品:Chǎnpǐn", "前:qián", "经过:jīngguò", "都:dōu", "出厂:chūchǎng", "严格:yángé", "检验:jiǎnyàn"),
+        correctAnswer = "产品,出厂,前,都,经过,严格,检验",
+        audioToSpeak = "产品出厂前都经过严格检验。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "登录账号时需要手机短信验证",
+        targetPinyin = "Dēnglù zhànghào shí xūyào shǒujī duǎnxìn yànzhèng",
+        targetTranslation = "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
+        dialogueSpeakerText = "产品出厂前都经过严格检验",
+        dialogueSpeakerPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("登录:Dēnglù", "账号:zhànghào", "短信:duǎnxìn", "时:shí", "验证:yànzhèng", "手机:shǒujī", "需要:xūyào"),
+        correctAnswer = "登录,账号,时,需要,手机,短信,验证",
+        audioToSpeak = "登录账号时需要手机短信验证。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "产品出厂前都经过严格检验",
+        targetPinyin = "Chǎnpǐn chūchǎng qián dōu jīngguò yángé jiǎnyàn",
+        targetTranslation = "Sebelum keluar pabrik, produk melewati pemeriksaan ketat.",
+        sentenceWithBlank = "____ 出厂 前 都 经过 严格 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("产品:Chǎnpǐn", "检验:jiǎnyàn", "前:qián", "经过:jīngguò"),
+        correctAnswer = "产品,检验",
+        audioToSpeak = "产品出厂前都经过严格检验。"
+    ),
+    Exercise(
+        id = "u233_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "登录账号时需要手机短信验证",
+        targetPinyin = "Dēnglù zhànghào shí xūyào shǒujī duǎnxìn yànzhèng",
+        targetTranslation = "Saat masuk akun, diperlukan verifikasi SMS ponsel.",
+        sentenceWithBlank = "____ 账号 时 需要 手机 短信 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("登录:Dēnglù", "验证:yànzhèng", "账号:zhànghào", "短信:duǎnxìn"),
+        correctAnswer = "登录,验证",
+        audioToSpeak = "登录账号时需要手机短信验证。"
+    ),
+    Exercise(
         id = "u233_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

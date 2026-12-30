@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab268Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u268_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款特价咖啡每人限购两杯",
+        targetPinyin = "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi",
+        targetTranslation = "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang.",
+        dialogueSpeakerText = "任何事情都有限度凡事要懂得适可而止",
+        dialogueSpeakerPinyin = "Rènhé shìqing dōuyǒu xiàndù fánshì yào dǒngde shìkě'érzhǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这款:Zhèkuǎn", "两杯:liǎngbēi", "特价:tèjià", "每人:měirén", "限:xiàn", "购:gòu", "咖啡:kāfēi"),
+        correctAnswer = "这款,特价,咖啡,每人,限,购,两杯",
+        audioToSpeak = "这款特价咖啡每人限购两杯。"
+    ),
+    Exercise(
+        id = "u268_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "任何事情都有限度凡事要懂得适可而止",
+        targetPinyin = "Rènhé shìqing dōuyǒu xiàndù fánshì yào dǒngde shìkě'érzhǐ",
+        targetTranslation = "Segala sesuatu ada batasnya, kita harus tahu kapan berhenti.",
+        dialogueSpeakerText = "这款特价咖啡每人限购两杯",
+        dialogueSpeakerPinyin = "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("限度:xiàndù", "适可而止:shìkě'érzhǐ", "任何:Rènhé", "懂得:dǒngde", "事情:shìqing", "凡事:fánshì", "要:yào", "都有:dōuyǒu"),
+        correctAnswer = "任何,事情,都有,限度,凡事,要,懂得,适可而止",
+        audioToSpeak = "任何事情都有限度凡事要懂得适可而止。"
+    ),
+    Exercise(
+        id = "u268_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款特价咖啡每人限购两杯",
+        targetPinyin = "Zhèkuǎn tèjià kāfēi měirén xiàn gòu liǎngbēi",
+        targetTranslation = "Kopi promo ini dibatasi pembelian maksimal dua gelas per orang.",
+        sentenceWithBlank = "____ 特价 咖啡 每人 限 购 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "两杯:liǎngbēi", "特价:tèjià", "每人:měirén"),
+        correctAnswer = "这款,两杯",
+        audioToSpeak = "这款特价咖啡每人限购两杯。"
+    ),
+    Exercise(
+        id = "u268_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "任何事情都有限度凡事要懂得适可而止",
+        targetPinyin = "Rènhé shìqing dōuyǒu xiàndù fánshì yào dǒngde shìkě'érzhǐ",
+        targetTranslation = "Segala sesuatu ada batasnya, kita harus tahu kapan berhenti.",
+        sentenceWithBlank = "____ 事情 都有 限度 凡事 要 懂得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("任何:Rènhé", "适可而止:shìkě'érzhǐ", "限度:xiàndù", "懂得:dǒngde"),
+        correctAnswer = "任何,适可而止",
+        audioToSpeak = "任何事情都有限度凡事要懂得适可而止。"
+    ),
+    Exercise(
         id = "u268_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

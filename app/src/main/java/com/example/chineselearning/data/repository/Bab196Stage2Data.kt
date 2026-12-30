@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab196Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u196_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节时晚辈要给长辈拜年",
+        targetPinyin = "Chūnjié shí wǎnbèi yào gěi zhǎngbèi bàinián",
+        targetTranslation = "Saat Imlek yang muda memberi salam tahun baru pada yang lebih tua.",
+        dialogueSpeakerText = "我们应该铭记祖先的智慧",
+        dialogueSpeakerPinyin = "Wǒmen yīnggāi míngjì zǔxiān de zhìhuì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "要:yào", "春节:Chūnjié", "长辈:zhǎngbèi", "晚辈:wǎnbèi", "给:gěi", "拜年:bàinián"),
+        correctAnswer = "春节,时,晚辈,要,给,长辈,拜年",
+        audioToSpeak = "春节时晚辈要给长辈拜年"
+    ),
+    Exercise(
+        id = "u196_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们应该铭记祖先的智慧",
+        targetPinyin = "Wǒmen yīnggāi míngjì zǔxiān de zhìhuì",
+        targetTranslation = "Kita harus mengenang kebijaksanaan leluhur.",
+        dialogueSpeakerText = "春节时晚辈要给长辈拜年",
+        dialogueSpeakerPinyin = "Chūnjié shí wǎnbèi yào gěi zhǎngbèi bàinián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("应该:yīnggāi", "祖先:zǔxiān", "智慧:zhìhuì", "我们:Wǒmen", "铭记:míngjì", "的:de"),
+        correctAnswer = "我们,应该,铭记,祖先,的,智慧",
+        audioToSpeak = "我们应该铭记祖先的智慧"
+    ),
+    Exercise(
+        id = "u196_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节时晚辈要给长辈拜年",
+        targetPinyin = "Chūnjié shí wǎnbèi yào gěi zhǎngbèi bàinián",
+        targetTranslation = "Saat Imlek yang muda memberi salam tahun baru pada yang lebih tua.",
+        sentenceWithBlank = "____ 时 晚辈 要 给 长辈 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节:Chūnjié", "拜年:bàinián", "时:shí", "要:yào"),
+        correctAnswer = "春节,拜年",
+        audioToSpeak = "春节时晚辈要给长辈拜年"
+    ),
+    Exercise(
+        id = "u196_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们应该铭记祖先的智慧",
+        targetPinyin = "Wǒmen yīnggāi míngjì zǔxiān de zhìhuì",
+        targetTranslation = "Kita harus mengenang kebijaksanaan leluhur.",
+        sentenceWithBlank = "____ 应该 铭记 祖先 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "智慧:zhìhuì", "应该:yīnggāi", "祖先:zǔxiān"),
+        correctAnswer = "我们,智慧",
+        audioToSpeak = "我们应该铭记祖先的智慧"
+    ),
+    Exercise(
         id = "u196_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

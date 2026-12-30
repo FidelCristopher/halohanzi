@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u211_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷年轻时曾在部队当过兵",
+        targetPinyin = "Yéye niánqīng shí céng zài bùduì dāng guo bīng",
+        targetTranslation = "Kakek waktu muda pernah menjadi prajurit di tentara.",
+        dialogueSpeakerText = "小狗看到主人回家高兴地扑了上来",
+        dialogueSpeakerPinyin = "Xiǎogǒu kàndào zhǔrén huíjiā gāoxìng de pū le shànglái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "当:dāng", "时:shí", "部队:bùduì", "曾:céng", "年轻:niánqīng", "过:guo", "兵:bīng", "爷爷:Yéye"),
+        correctAnswer = "爷爷,年轻,时,曾,在,部队,当,过,兵",
+        audioToSpeak = "爷爷年轻时曾在部队当过兵"
+    ),
+    Exercise(
+        id = "u211_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗看到主人回家高兴地扑了上来",
+        targetPinyin = "Xiǎogǒu kàndào zhǔrén huíjiā gāoxìng de pū le shànglái",
+        targetTranslation = "Anak anjing melihat pemilik pulang langsung menghambur gembira.",
+        dialogueSpeakerText = "爷爷年轻时曾在部队当过兵",
+        dialogueSpeakerPinyin = "Yéye niánqīng shí céng zài bùduì dāng guo bīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看到:kàndào", "地:de", "高兴:gāoxìng", "小狗:Xiǎogǒu", "主人:zhǔrén", "回家:huíjiā", "上来:shànglái", "扑:pū", "了:le"),
+        correctAnswer = "小狗,看到,主人,回家,高兴,地,扑,了,上来",
+        audioToSpeak = "小狗看到主人回家高兴地扑了上来"
+    ),
+    Exercise(
+        id = "u211_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷年轻时曾在部队当过兵",
+        targetPinyin = "Yéye niánqīng shí céng zài bùduì dāng guo bīng",
+        targetTranslation = "Kakek waktu muda pernah menjadi prajurit di tentara.",
+        sentenceWithBlank = "____ 年轻 时 曾 在 部队 当 过 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "兵:bīng", "在:zài", "当:dāng"),
+        correctAnswer = "爷爷,兵",
+        audioToSpeak = "爷爷年轻时曾在部队当过兵"
+    ),
+    Exercise(
+        id = "u211_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗看到主人回家高兴地扑了上来",
+        targetPinyin = "Xiǎogǒu kàndào zhǔrén huíjiā gāoxìng de pū le shànglái",
+        targetTranslation = "Anak anjing melihat pemilik pulang langsung menghambur gembira.",
+        sentenceWithBlank = "____ 看到 主人 回家 高兴 地 扑 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "上来:shànglái", "看到:kàndào", "地:de"),
+        correctAnswer = "小狗,上来",
+        audioToSpeak = "小狗看到主人回家高兴地扑了上来"
+    ),
+    Exercise(
         id = "u211_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u251_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是一道非常典型的四川家常菜",
+        targetPinyin = "Zhèshì yídào fēicháng diǎnxíng de Sìchuān jiāchángcài",
+        targetTranslation = "Ini adalah hidangan rumahan yang sangat khas Sichuan.",
+        dialogueSpeakerText = "我刚到车站公交车就恰好来了",
+        dialogueSpeakerPinyin = "Wǒ gāng dào chēzhàn gōngjiāochē jiù qiàhǎo láile",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "一道:yídào", "四川:Sìchuān", "家常菜:jiāchángcài", "典型:diǎnxíng", "这是:Zhèshì", "的:de"),
+        correctAnswer = "这是,一道,非常,典型,的,四川,家常菜",
+        audioToSpeak = "这是一道非常典型的四川家常菜。"
+    ),
+    Exercise(
+        id = "u251_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我刚到车站公交车就恰好来了",
+        targetPinyin = "Wǒ gāng dào chēzhàn gōngjiāochē jiù qiàhǎo láile",
+        targetTranslation = "Saya baru tiba di halte, busnya pas sekali datang.",
+        dialogueSpeakerText = "这是一道非常典型的四川家常菜",
+        dialogueSpeakerPinyin = "Zhèshì yídào fēicháng diǎnxíng de Sìchuān jiāchángcài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("就:jiù", "到:dào", "来了:láile", "恰好:qiàhǎo", "刚:gāng", "公交车:gōngjiāochē", "车站:chēzhàn", "我:Wǒ"),
+        correctAnswer = "我,刚,到,车站,公交车,就,恰好,来了",
+        audioToSpeak = "我刚到车站公交车就恰好来了。"
+    ),
+    Exercise(
+        id = "u251_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是一道非常典型的四川家常菜",
+        targetPinyin = "Zhèshì yídào fēicháng diǎnxíng de Sìchuān jiāchángcài",
+        targetTranslation = "Ini adalah hidangan rumahan yang sangat khas Sichuan.",
+        sentenceWithBlank = "____ 一道 非常 典型 的 四川 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "家常菜:jiāchángcài", "非常:fēicháng", "一道:yídào"),
+        correctAnswer = "这是,家常菜",
+        audioToSpeak = "这是一道非常典型的四川家常菜。"
+    ),
+    Exercise(
+        id = "u251_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我刚到车站公交车就恰好来了",
+        targetPinyin = "Wǒ gāng dào chēzhàn gōngjiāochē jiù qiàhǎo láile",
+        targetTranslation = "Saya baru tiba di halte, busnya pas sekali datang.",
+        sentenceWithBlank = "____ 刚 到 车站 公交车 就 恰好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "来了:láile", "就:jiù", "到:dào"),
+        correctAnswer = "我,来了",
+        audioToSpeak = "我刚到车站公交车就恰好来了。"
+    ),
+    Exercise(
         id = "u251_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

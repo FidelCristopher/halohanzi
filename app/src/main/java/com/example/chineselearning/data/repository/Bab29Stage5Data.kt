@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u29_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门记得带手机",
+        targetPinyin = "Chūmén jìde dài shǒujī",
+        targetTranslation = "Keluar rumah ingat bawa ponsel.",
+        dialogueSpeakerText = "请介绍一下你自己",
+        dialogueSpeakerPinyin = "Qǐng jièshào yíxià nǐ zìjǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出门:Chūmén", "记得:jìde", "手机:shǒujī", "带:dài"),
+        correctAnswer = "出门,记得,带,手机",
+        audioToSpeak = "出门记得带手机。"
+    ),
+    Exercise(
+        id = "u29_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请介绍一下你自己",
+        targetPinyin = "Qǐng jièshào yíxià nǐ zìjǐ",
+        targetTranslation = "Silakan perkenalkan dirimu sebentar.",
+        dialogueSpeakerText = "出门记得带手机",
+        dialogueSpeakerPinyin = "Chūmén jìde dài shǒujī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "介绍:jièshào", "自己:zìjǐ", "你:nǐ", "一下:yíxià"),
+        correctAnswer = "请,介绍,一下,你,自己",
+        audioToSpeak = "请介绍一下你自己。"
+    ),
+    Exercise(
+        id = "u29_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门记得带手机",
+        targetPinyin = "Chūmén jìde dài shǒujī",
+        targetTranslation = "Keluar rumah ingat bawa ponsel.",
+        sentenceWithBlank = "____ 记得 带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "手机:shǒujī", "记得:jìde", "带:dài"),
+        correctAnswer = "出门,手机",
+        audioToSpeak = "出门记得带手机。"
+    ),
+    Exercise(
+        id = "u29_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请介绍一下你自己",
+        targetPinyin = "Qǐng jièshào yíxià nǐ zìjǐ",
+        targetTranslation = "Silakan perkenalkan dirimu sebentar.",
+        sentenceWithBlank = "____ 介绍 一下 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "自己:zìjǐ", "介绍:jièshào", "你:nǐ"),
+        correctAnswer = "请,自己",
+        audioToSpeak = "请介绍一下你自己。"
+    ),
+    Exercise(
         id = "u29_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u29_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你为什么喜欢中文",
+        targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
+        targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
+        dialogueSpeakerText = "虽然很累但是开心",
+        dialogueSpeakerPinyin = "Suīrán hěn lèi dànshì kāixīn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "为什么:wèishénme", "中文:Zhōngwén", "喜欢:xǐhuan"),
+        correctAnswer = "你,为什么,喜欢,中文",
+        audioToSpeak = "你为什么喜欢中文。"
+    ),
+    Exercise(
+        id = "u29_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然很累但是开心",
+        targetPinyin = "Suīrán hěn lèi dànshì kāixīn",
+        targetTranslation = "Meskipun lelah tetapi senang.",
+        dialogueSpeakerText = "你为什么喜欢中文",
+        dialogueSpeakerPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("虽然:Suīrán", "但是:dànshì", "累:lèi", "很:hěn", "开心:kāixīn"),
+        correctAnswer = "虽然,很,累,但是,开心",
+        audioToSpeak = "虽然很累但是开心。"
+    ),
+    Exercise(
+        id = "u29_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你为什么喜欢中文",
+        targetPinyin = "Nǐ wèishénme xǐhuan Zhōngwén",
+        targetTranslation = "Mengapa kamu suka bahasa Mandarin?",
+        sentenceWithBlank = "____ 为什么 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "中文:Zhōngwén", "为什么:wèishénme", "喜欢:xǐhuan"),
+        correctAnswer = "你,中文",
+        audioToSpeak = "你为什么喜欢中文。"
+    ),
+    Exercise(
+        id = "u29_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然很累但是开心",
+        targetPinyin = "Suīrán hěn lèi dànshì kāixīn",
+        targetTranslation = "Meskipun lelah tetapi senang.",
+        sentenceWithBlank = "____ 很 累 但是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "开心:kāixīn", "但是:dànshì", "累:lèi"),
+        correctAnswer = "虽然,开心",
+        audioToSpeak = "虽然很累但是开心。"
+    ),
+    Exercise(
         id = "u29_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

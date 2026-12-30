@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u28_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我休息一会儿就来",
+        targetPinyin = "Wǒ xiūxi yíhuìér jiù lái",
+        targetTranslation = "Saya istirahat sebentar lalu datang.",
+        dialogueSpeakerText = "我已经吃过饭了",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng chīguò fàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("休息:xiūxi", "一会儿:yíhuìér", "我:Wǒ", "就:jiù", "来:lái"),
+        correctAnswer = "我,休息,一会儿,就,来",
+        audioToSpeak = "我休息一会儿就来。"
+    ),
+    Exercise(
+        id = "u28_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经吃过饭了",
+        targetPinyin = "Wǒ yǐjīng chīguò fàn le",
+        targetTranslation = "Saya sudah makan.",
+        dialogueSpeakerText = "我休息一会儿就来",
+        dialogueSpeakerPinyin = "Wǒ xiūxi yíhuìér jiù lái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃过:chīguò", "饭:fàn", "已经:yǐjīng", "我:Wǒ", "了:le"),
+        correctAnswer = "我,已经,吃过,饭,了",
+        audioToSpeak = "我已经吃过饭了。"
+    ),
+    Exercise(
+        id = "u28_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我休息一会儿就来",
+        targetPinyin = "Wǒ xiūxi yíhuìér jiù lái",
+        targetTranslation = "Saya istirahat sebentar lalu datang.",
+        sentenceWithBlank = "____ 休息 一会儿 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "来:lái", "休息:xiūxi", "一会儿:yíhuìér"),
+        correctAnswer = "我,来",
+        audioToSpeak = "我休息一会儿就来。"
+    ),
+    Exercise(
+        id = "u28_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经吃过饭了",
+        targetPinyin = "Wǒ yǐjīng chīguò fàn le",
+        targetTranslation = "Saya sudah makan.",
+        sentenceWithBlank = "____ 已经 吃过 饭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "吃过:chīguò", "饭:fàn"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我已经吃过饭了。"
+    ),
+    Exercise(
         id = "u28_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

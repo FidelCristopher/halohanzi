@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u192_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这位年轻音乐家非常有才华",
+        targetPinyin = "Zhè wèi niánqīng yīnyuèjiā fēicháng yǒu cáihuá",
+        targetTranslation = "Musisi muda ini sangat berbakat.",
+        dialogueSpeakerText = "实践能让人发挥自己的才能",
+        dialogueSpeakerPinyin = "Shíjiàn néng ràng rén fāhuī zìjǐ de cáinéng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("年轻:niánqīng", "有:yǒu", "才华:cáihuá", "位:wèi", "音乐家:yīnyuèjiā", "这:Zhè", "非常:fēicháng"),
+        correctAnswer = "这,位,年轻,音乐家,非常,有,才华",
+        audioToSpeak = "这位年轻音乐家非常有才华"
+    ),
+    Exercise(
+        id = "u192_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "实践能让人发挥自己的才能",
+        targetPinyin = "Shíjiàn néng ràng rén fāhuī zìjǐ de cáinéng",
+        targetTranslation = "Praktik membuat orang bisa mengembangkan kemampuannya.",
+        dialogueSpeakerText = "这位年轻音乐家非常有才华",
+        dialogueSpeakerPinyin = "Zhè wèi niánqīng yīnyuèjiā fēicháng yǒu cáihuá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "让:ràng", "自己:zìjǐ", "发挥:fāhuī", "才能:cáinéng", "人:rén", "能:néng", "实践:Shíjiàn"),
+        correctAnswer = "实践,能,让,人,发挥,自己,的,才能",
+        audioToSpeak = "实践能让人发挥自己的才能"
+    ),
+    Exercise(
+        id = "u192_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这位年轻音乐家非常有才华",
+        targetPinyin = "Zhè wèi niánqīng yīnyuèjiā fēicháng yǒu cáihuá",
+        targetTranslation = "Musisi muda ini sangat berbakat.",
+        sentenceWithBlank = "____ 位 年轻 音乐家 非常 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "才华:cáihuá", "年轻:niánqīng", "有:yǒu"),
+        correctAnswer = "这,才华",
+        audioToSpeak = "这位年轻音乐家非常有才华"
+    ),
+    Exercise(
+        id = "u192_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "实践能让人发挥自己的才能",
+        targetPinyin = "Shíjiàn néng ràng rén fāhuī zìjǐ de cáinéng",
+        targetTranslation = "Praktik membuat orang bisa mengembangkan kemampuannya.",
+        sentenceWithBlank = "____ 能 让 人 发挥 自己 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("实践:Shíjiàn", "才能:cáinéng", "的:de", "让:ràng"),
+        correctAnswer = "实践,才能",
+        audioToSpeak = "实践能让人发挥自己的才能"
+    ),
+    Exercise(
         id = "u192_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

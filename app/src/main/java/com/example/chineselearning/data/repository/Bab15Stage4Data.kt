@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u15_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "有不懂的就问",
+        targetPinyin = "Yǒu bùdǒng de jiù wèn",
+        targetTranslation = "Kalau ada yang tidak paham langsung tanya.",
+        dialogueSpeakerText = "您找哪位老师",
+        dialogueSpeakerPinyin = "Nín zhǎo nǎwèi lǎoshī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "就:jiù", "有:Yǒu", "不懂:bùdǒng", "问:wèn"),
+        correctAnswer = "有,不懂,的,就,问",
+        audioToSpeak = "有不懂的就问。"
+    ),
+    Exercise(
+        id = "u15_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "您找哪位老师",
+        targetPinyin = "Nín zhǎo nǎwèi lǎoshī",
+        targetTranslation = "Anda mencari guru yang mana?",
+        dialogueSpeakerText = "有不懂的就问",
+        dialogueSpeakerPinyin = "Yǒu bùdǒng de jiù wèn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师:lǎoshī", "找:zhǎo", "哪位:nǎwèi", "您:Nín"),
+        correctAnswer = "您,找,哪位,老师",
+        audioToSpeak = "您找哪位老师。"
+    ),
+    Exercise(
+        id = "u15_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "有不懂的就问",
+        targetPinyin = "Yǒu bùdǒng de jiù wèn",
+        targetTranslation = "Kalau ada yang tidak paham langsung tanya.",
+        sentenceWithBlank = "____ 不懂 的 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("有:Yǒu", "问:wèn", "的:de", "就:jiù"),
+        correctAnswer = "有,问",
+        audioToSpeak = "有不懂的就问。"
+    ),
+    Exercise(
+        id = "u15_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "您找哪位老师",
+        targetPinyin = "Nín zhǎo nǎwèi lǎoshī",
+        targetTranslation = "Anda mencari guru yang mana?",
+        sentenceWithBlank = "____ 找 哪位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("您:Nín", "老师:lǎoshī", "找:zhǎo", "哪位:nǎwèi"),
+        correctAnswer = "您,老师",
+        audioToSpeak = "您找哪位老师。"
+    ),
+    Exercise(
         id = "u15_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

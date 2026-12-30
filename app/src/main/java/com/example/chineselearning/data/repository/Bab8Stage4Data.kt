@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u8_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "一共多少钱呀",
+        targetPinyin = "Yígòng duōshao qián ya",
+        targetTranslation = "Semuanya total berapa ya?",
+        dialogueSpeakerText = "这件衣服不贵",
+        dialogueSpeakerPinyin = "Zhè jiàn yīfu bú guì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("多少:duōshao", "呀:ya", "一共:Yígòng", "钱:qián"),
+        correctAnswer = "一共,多少,钱,呀",
+        audioToSpeak = "一共多少钱呀。"
+    ),
+    Exercise(
+        id = "u8_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件衣服不贵",
+        targetPinyin = "Zhè jiàn yīfu bú guì",
+        targetTranslation = "Baju ini tidak mahal.",
+        dialogueSpeakerText = "一共多少钱呀",
+        dialogueSpeakerPinyin = "Yígòng duōshao qián ya",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("衣服:yīfu", "不:bú", "件:jiàn", "这:Zhè", "贵:guì"),
+        correctAnswer = "这,件,衣服,不,贵",
+        audioToSpeak = "这件衣服不贵。"
+    ),
+    Exercise(
+        id = "u8_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "一共多少钱呀",
+        targetPinyin = "Yígòng duōshao qián ya",
+        targetTranslation = "Semuanya total berapa ya?",
+        sentenceWithBlank = "____ 多少 钱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("一共:Yígòng", "呀:ya", "多少:duōshao", "钱:qián"),
+        correctAnswer = "一共,呀",
+        audioToSpeak = "一共多少钱呀。"
+    ),
+    Exercise(
+        id = "u8_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件衣服不贵",
+        targetPinyin = "Zhè jiàn yīfu bú guì",
+        targetTranslation = "Baju ini tidak mahal.",
+        sentenceWithBlank = "____ 件 衣服 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "贵:guì", "衣服:yīfu", "不:bú"),
+        correctAnswer = "这,贵",
+        audioToSpeak = "这件衣服不贵。"
+    ),
+    Exercise(
         id = "u8_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

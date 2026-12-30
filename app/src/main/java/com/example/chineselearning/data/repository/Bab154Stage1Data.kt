@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab154Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u154_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天有听力测试。",
+        targetPinyin = "Míngtiān yǒu tīnglì cèshì.",
+        targetTranslation = "Besok ada tes menyimak.",
+        dialogueSpeakerText = "我这次考试及格了。",
+        dialogueSpeakerPinyin = "Wǒ zhècì kǎoshì jígé le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("测试。:cèshì.", "听力:tīnglì", "明天:Míngtiān", "有:yǒu"),
+        correctAnswer = "明天,有,听力,测试。",
+        audioToSpeak = "明天有听力测试。"
+    ),
+    Exercise(
+        id = "u154_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我这次考试及格了。",
+        targetPinyin = "Wǒ zhècì kǎoshì jígé le.",
+        targetTranslation = "Saya lulus ujian kali ini.",
+        dialogueSpeakerText = "明天有听力测试。",
+        dialogueSpeakerPinyin = "Míngtiān yǒu tīnglì cèshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("及格:jígé", "了。:le.", "考试:kǎoshì", "我:Wǒ", "这次:zhècì"),
+        correctAnswer = "我,这次,考试,及格,了。",
+        audioToSpeak = "我这次考试及格了。"
+    ),
+    Exercise(
+        id = "u154_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天有听力测试。",
+        targetPinyin = "Míngtiān yǒu tīnglì cèshì.",
+        targetTranslation = "Besok ada tes menyimak.",
+        sentenceWithBlank = "____ 有 听力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "测试。:cèshì.", "听力:tīnglì", "有:yǒu"),
+        correctAnswer = "明天,测试。",
+        audioToSpeak = "明天有听力测试。"
+    ),
+    Exercise(
+        id = "u154_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我这次考试及格了。",
+        targetPinyin = "Wǒ zhècì kǎoshì jígé le.",
+        targetTranslation = "Saya lulus ujian kali ini.",
+        sentenceWithBlank = "____ 这次 考试 及格 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "及格:jígé", "考试:kǎoshì"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我这次考试及格了。"
+    ),
+    Exercise(
         id = "u154_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u249_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "发错消息后两分钟内可以撤回",
+        targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
+        targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+        dialogueSpeakerText = "傍晚时分台风的风力已经明显减弱",
+        dialogueSpeakerPinyin = "Bàngwǎn shífēn táifēng de fēnglì yǐjīng míngxiǎn jiǎnruò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("内:nèi", "后:hòu", "可以:kěyǐ", "消息:xiāoxi", "两分钟:liǎngfēnzhōng", "撤回:chèhuí", "发错:Fācuò"),
+        correctAnswer = "发错,消息,后,两分钟,内,可以,撤回",
+        audioToSpeak = "发错消息后两分钟内可以撤回。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "傍晚时分台风的风力已经明显减弱",
+        targetPinyin = "Bàngwǎn shífēn táifēng de fēnglì yǐjīng míngxiǎn jiǎnruò",
+        targetTranslation = "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
+        dialogueSpeakerText = "发错消息后两分钟内可以撤回",
+        dialogueSpeakerPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时分:shífēn", "的:de", "风力:fēnglì", "减弱:jiǎnruò", "傍晚:Bàngwǎn", "明显:míngxiǎn", "已经:yǐjīng", "台风:táifēng"),
+        correctAnswer = "傍晚,时分,台风,的,风力,已经,明显,减弱",
+        audioToSpeak = "傍晚时分台风的风力已经明显减弱。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "发错消息后两分钟内可以撤回",
+        targetPinyin = "Fācuò xiāoxi hòu liǎngfēnzhōng nèi kěyǐ chèhuí",
+        targetTranslation = "Setelah salah kirim pesan, dalam dua menit masih bisa ditarik kembali.",
+        sentenceWithBlank = "____ 消息 后 两分钟 内 可以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("发错:Fācuò", "撤回:chèhuí", "内:nèi", "后:hòu"),
+        correctAnswer = "发错,撤回",
+        audioToSpeak = "发错消息后两分钟内可以撤回。"
+    ),
+    Exercise(
+        id = "u249_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "傍晚时分台风的风力已经明显减弱",
+        targetPinyin = "Bàngwǎn shífēn táifēng de fēnglì yǐjīng míngxiǎn jiǎnruò",
+        targetTranslation = "Menjelang sore, kekuatan angin topan sudah melemah drastis.",
+        sentenceWithBlank = "____ 时分 台风 的 风力 已经 明显 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("傍晚:Bàngwǎn", "减弱:jiǎnruò", "时分:shífēn", "的:de"),
+        correctAnswer = "傍晚,减弱",
+        audioToSpeak = "傍晚时分台风的风力已经明显减弱。"
+    ),
+    Exercise(
         id = "u249_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

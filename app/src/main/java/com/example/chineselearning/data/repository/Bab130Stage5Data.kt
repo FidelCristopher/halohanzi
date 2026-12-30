@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u130_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他经营一家餐厅。",
+        targetPinyin = "Tā jīngyíng yìjiā cāntīng.",
+        targetTranslation = "Dia mengelola sebuah restoran.",
+        dialogueSpeakerText = "这次旅行收获很多。",
+        dialogueSpeakerPinyin = "Zhècì lǚxíng shōuhuò hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "经营:jīngyíng", "一家:yìjiā", "餐厅。:cāntīng."),
+        correctAnswer = "他,经营,一家,餐厅。",
+        audioToSpeak = "他经营一家餐厅。"
+    ),
+    Exercise(
+        id = "u130_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次旅行收获很多。",
+        targetPinyin = "Zhècì lǚxíng shōuhuò hěnduō.",
+        targetTranslation = "Perjalanan ini memberi banyak pengalaman.",
+        dialogueSpeakerText = "他经营一家餐厅。",
+        dialogueSpeakerPinyin = "Tā jīngyíng yìjiā cāntīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很多。:hěnduō.", "这次:Zhècì", "旅行:lǚxíng", "收获:shōuhuò"),
+        correctAnswer = "这次,旅行,收获,很多。",
+        audioToSpeak = "这次旅行收获很多。"
+    ),
+    Exercise(
+        id = "u130_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他经营一家餐厅。",
+        targetPinyin = "Tā jīngyíng yìjiā cāntīng.",
+        targetTranslation = "Dia mengelola sebuah restoran.",
+        sentenceWithBlank = "____ 经营 一家 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "餐厅。:cāntīng.", "经营:jīngyíng", "一家:yìjiā"),
+        correctAnswer = "他,餐厅。",
+        audioToSpeak = "他经营一家餐厅。"
+    ),
+    Exercise(
+        id = "u130_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次旅行收获很多。",
+        targetPinyin = "Zhècì lǚxíng shōuhuò hěnduō.",
+        targetTranslation = "Perjalanan ini memberi banyak pengalaman.",
+        sentenceWithBlank = "____ 旅行 收获 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "很多。:hěnduō.", "旅行:lǚxíng", "收获:shōuhuò"),
+        correctAnswer = "这次,很多。",
+        audioToSpeak = "这次旅行收获很多。"
+    ),
+    Exercise(
         id = "u130_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

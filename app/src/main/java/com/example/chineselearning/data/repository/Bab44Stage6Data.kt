@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u44_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天吃根香蕉补充能量",
+        targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
+        targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
+        dialogueSpeakerText = "草原上有成群的白羊",
+        dialogueSpeakerPinyin = "Cǎoyuán shàngyǒu chéngqún debái yáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("香蕉:xiāngjiāo", "补充:bǔchōng", "每天:Měitiān", "吃根:chīgēn", "能量:néngliàng"),
+        correctAnswer = "每天,吃根,香蕉,补充,能量",
+        audioToSpeak = "每天吃根香蕉补充能量。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "草原上有成群的白羊",
+        targetPinyin = "Cǎoyuán shàngyǒu chéngqún debái yáng",
+        targetTranslation = "Di padang rumput ada kawanan domba putih.",
+        dialogueSpeakerText = "每天吃根香蕉补充能量",
+        dialogueSpeakerPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的白:debái", "成群:chéngqún", "草原:Cǎoyuán", "上有:shàngyǒu", "羊:yáng"),
+        correctAnswer = "草原,上有,成群,的白,羊",
+        audioToSpeak = "草原上有成群的白羊。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天吃根香蕉补充能量",
+        targetPinyin = "Měitiān chīgēn xiāngjiāo bǔchōng néngliàng",
+        targetTranslation = "Setiap hari makan sepotong pisang menambah energi.",
+        sentenceWithBlank = "____ 吃根 香蕉 补充 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "能量:néngliàng", "香蕉:xiāngjiāo", "补充:bǔchōng"),
+        correctAnswer = "每天,能量",
+        audioToSpeak = "每天吃根香蕉补充能量。"
+    ),
+    Exercise(
+        id = "u44_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "草原上有成群的白羊",
+        targetPinyin = "Cǎoyuán shàngyǒu chéngqún debái yáng",
+        targetTranslation = "Di padang rumput ada kawanan domba putih.",
+        sentenceWithBlank = "____ 上有 成群 的白 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("草原:Cǎoyuán", "羊:yáng", "的白:debái", "成群:chéngqún"),
+        correctAnswer = "草原,羊",
+        audioToSpeak = "草原上有成群的白羊。"
+    ),
+    Exercise(
         id = "u44_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

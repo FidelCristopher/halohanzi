@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab216Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u216_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个环保新举措引起了网友们的热议",
+        targetPinyin = "Zhège huánbǎo xīn jǔcuò yǐnqǐ le wǎngyǒu men de rèyì",
+        targetTranslation = "Inisiatif ramah lingkungan baru ini memicu diskusi hangat warganet.",
+        dialogueSpeakerText = "面对别人的质疑他用事实证明了自己",
+        dialogueSpeakerPinyin = "Miànduì biérén de zhìyí tā yòng shìshí zhèngmíng le zìjǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "举措:jǔcuò", "环保:huánbǎo", "们:men", "新:xīn", "的:de", "网友:wǎngyǒu", "热议:rèyì", "这个:Zhège", "引起:yǐnqǐ"),
+        correctAnswer = "这个,环保,新,举措,引起,了,网友,们,的,热议",
+        audioToSpeak = "这个环保新举措引起了网友们的热议"
+    ),
+    Exercise(
+        id = "u216_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "面对别人的质疑他用事实证明了自己",
+        targetPinyin = "Miànduì biérén de zhìyí tā yòng shìshí zhèngmíng le zìjǐ",
+        targetTranslation = "Menghadapi keraguan orang lain dia membuktikan diri dengan fakta.",
+        dialogueSpeakerText = "这个环保新举措引起了网友们的热议",
+        dialogueSpeakerPinyin = "Zhège huánbǎo xīn jǔcuò yǐnqǐ le wǎngyǒu men de rèyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "事实:shìshí", "他:tā", "证明:zhèngmíng", "自己:zìjǐ", "别人:biérén", "质疑:zhìyí", "面对:Miànduì", "的:de", "用:yòng"),
+        correctAnswer = "面对,别人,的,质疑,他,用,事实,证明,了,自己",
+        audioToSpeak = "面对别人的质疑他用事实证明了自己"
+    ),
+    Exercise(
+        id = "u216_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个环保新举措引起了网友们的热议",
+        targetPinyin = "Zhège huánbǎo xīn jǔcuò yǐnqǐ le wǎngyǒu men de rèyì",
+        targetTranslation = "Inisiatif ramah lingkungan baru ini memicu diskusi hangat warganet.",
+        sentenceWithBlank = "____ 环保 新 举措 引起 了 网友 们 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "热议:rèyì", "了:le", "举措:jǔcuò"),
+        correctAnswer = "这个,热议",
+        audioToSpeak = "这个环保新举措引起了网友们的热议"
+    ),
+    Exercise(
+        id = "u216_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "面对别人的质疑他用事实证明了自己",
+        targetPinyin = "Miànduì biérén de zhìyí tā yòng shìshí zhèngmíng le zìjǐ",
+        targetTranslation = "Menghadapi keraguan orang lain dia membuktikan diri dengan fakta.",
+        sentenceWithBlank = "____ 别人 的 质疑 他 用 事实 证明 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("面对:Miànduì", "自己:zìjǐ", "了:le", "事实:shìshí"),
+        correctAnswer = "面对,自己",
+        audioToSpeak = "面对别人的质疑他用事实证明了自己"
+    ),
+    Exercise(
         id = "u216_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

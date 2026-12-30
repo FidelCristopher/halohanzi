@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u94_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小心别玩火！",
+        targetPinyin = "Xiǎoxīn bié wán huǒ!",
+        targetTranslation = "Hati-hati jangan bermain api!",
+        dialogueSpeakerText = "厨房里有很多烟。",
+        dialogueSpeakerPinyin = "Chúfáng lǐ yǒu hěnduō yān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("玩:wán", "火！:huǒ!", "小心:Xiǎoxīn", "别:bié"),
+        correctAnswer = "小心,别,玩,火！",
+        audioToSpeak = "小心别玩火！"
+    ),
+    Exercise(
+        id = "u94_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "厨房里有很多烟。",
+        targetPinyin = "Chúfáng lǐ yǒu hěnduō yān.",
+        targetTranslation = "Di dapur ada banyak asap.",
+        dialogueSpeakerText = "小心别玩火！",
+        dialogueSpeakerPinyin = "Xiǎoxīn bié wán huǒ!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("厨房:Chúfáng", "有:yǒu", "烟。:yān.", "很多:hěnduō", "里:lǐ"),
+        correctAnswer = "厨房,里,有,很多,烟。",
+        audioToSpeak = "厨房里有很多烟。"
+    ),
+    Exercise(
+        id = "u94_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小心别玩火！",
+        targetPinyin = "Xiǎoxīn bié wán huǒ!",
+        targetTranslation = "Hati-hati jangan bermain api!",
+        sentenceWithBlank = "____ 别 玩 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小心:Xiǎoxīn", "火！:huǒ!", "玩:wán", "别:bié"),
+        correctAnswer = "小心,火！",
+        audioToSpeak = "小心别玩火！"
+    ),
+    Exercise(
+        id = "u94_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "厨房里有很多烟。",
+        targetPinyin = "Chúfáng lǐ yǒu hěnduō yān.",
+        targetTranslation = "Di dapur ada banyak asap.",
+        sentenceWithBlank = "____ 里 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("厨房:Chúfáng", "烟。:yān.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "厨房,烟。",
+        audioToSpeak = "厨房里有很多烟。"
+    ),
+    Exercise(
         id = "u94_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

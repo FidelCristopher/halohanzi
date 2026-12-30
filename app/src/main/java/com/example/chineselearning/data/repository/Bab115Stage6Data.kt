@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u115_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "橙子非常甜。",
+        targetPinyin = "Chéngzi fēicháng tián.",
+        targetTranslation = "Jeruk manisnya sangat manis.",
+        dialogueSpeakerText = "熊猫爱吃竹子。",
+        dialogueSpeakerPinyin = "Xióngmāo ài chī zhúzi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("橙子:Chéngzi", "非常:fēicháng", "甜。:tián."),
+        correctAnswer = "橙子,非常,甜。",
+        audioToSpeak = "橙子非常甜。"
+    ),
+    Exercise(
+        id = "u115_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "熊猫爱吃竹子。",
+        targetPinyin = "Xióngmāo ài chī zhúzi.",
+        targetTranslation = "Panda suka makan bambu.",
+        dialogueSpeakerText = "橙子非常甜。",
+        dialogueSpeakerPinyin = "Chéngzi fēicháng tián.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("熊猫:Xióngmāo", "吃:chī", "竹子。:zhúzi.", "爱:ài"),
+        correctAnswer = "熊猫,爱,吃,竹子。",
+        audioToSpeak = "熊猫爱吃竹子。"
+    ),
+    Exercise(
+        id = "u115_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "橙子非常甜。",
+        targetPinyin = "Chéngzi fēicháng tián.",
+        targetTranslation = "Jeruk manisnya sangat manis.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("橙子:Chéngzi", "甜。:tián.", "非常:fēicháng", "熊猫:Xióngmāo"),
+        correctAnswer = "橙子,甜。",
+        audioToSpeak = "橙子非常甜。"
+    ),
+    Exercise(
+        id = "u115_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "熊猫爱吃竹子。",
+        targetPinyin = "Xióngmāo ài chī zhúzi.",
+        targetTranslation = "Panda suka makan bambu.",
+        sentenceWithBlank = "____ 爱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("熊猫:Xióngmāo", "竹子。:zhúzi.", "吃:chī", "爱:ài"),
+        correctAnswer = "熊猫,竹子。",
+        audioToSpeak = "熊猫爱吃竹子。"
+    ),
+    Exercise(
         id = "u115_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

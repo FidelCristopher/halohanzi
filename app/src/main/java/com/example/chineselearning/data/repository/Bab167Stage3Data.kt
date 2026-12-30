@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u167_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "列车马上就开。",
+        targetPinyin = "Lièchē mǎshàng jiù kāi.",
+        targetTranslation = "Kereta api akan segera berangkat.",
+        dialogueSpeakerText = "这里修了铁路。",
+        dialogueSpeakerPinyin = "Zhèlǐ xiū le tiělù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("马上:mǎshàng", "就:jiù", "列车:Lièchē", "开。:kāi."),
+        correctAnswer = "列车,马上,就,开。",
+        audioToSpeak = "列车马上就开。"
+    ),
+    Exercise(
+        id = "u167_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里修了铁路。",
+        targetPinyin = "Zhèlǐ xiū le tiělù.",
+        targetTranslation = "Di sini telah dibangun rel kereta api.",
+        dialogueSpeakerText = "列车马上就开。",
+        dialogueSpeakerPinyin = "Lièchē mǎshàng jiù kāi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("铁路。:tiělù.", "了:le", "这里:Zhèlǐ", "修:xiū"),
+        correctAnswer = "这里,修,了,铁路。",
+        audioToSpeak = "这里修了铁路。"
+    ),
+    Exercise(
+        id = "u167_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "列车马上就开。",
+        targetPinyin = "Lièchē mǎshàng jiù kāi.",
+        targetTranslation = "Kereta api akan segera berangkat.",
+        sentenceWithBlank = "____ 马上 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("列车:Lièchē", "开。:kāi.", "马上:mǎshàng", "就:jiù"),
+        correctAnswer = "列车,开。",
+        audioToSpeak = "列车马上就开。"
+    ),
+    Exercise(
+        id = "u167_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里修了铁路。",
+        targetPinyin = "Zhèlǐ xiū le tiělù.",
+        targetTranslation = "Di sini telah dibangun rel kereta api.",
+        sentenceWithBlank = "____ 修 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "铁路。:tiělù.", "了:le", "修:xiū"),
+        correctAnswer = "这里,铁路。",
+        audioToSpeak = "这里修了铁路。"
+    ),
+    Exercise(
         id = "u167_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

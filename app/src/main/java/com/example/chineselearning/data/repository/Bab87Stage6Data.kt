@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u87_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别失望，下次再来。",
+        targetPinyin = "Bié shīwàng, xiàcì zài lái.",
+        targetTranslation = "Jangan kecewa, lain kali coba lagi.",
+        dialogueSpeakerText = "对手非常强。",
+        dialogueSpeakerPinyin = "Duìshǒu fēicháng qiáng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("失望，:shīwàng,", "再:zài", "别:Bié", "来。:lái.", "下次:xiàcì"),
+        correctAnswer = "别,失望，,下次,再,来。",
+        audioToSpeak = "别失望，下次再来。"
+    ),
+    Exercise(
+        id = "u87_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "对手非常强。",
+        targetPinyin = "Duìshǒu fēicháng qiáng.",
+        targetTranslation = "Lawannya sangat tangguh.",
+        dialogueSpeakerText = "别失望，下次再来。",
+        dialogueSpeakerPinyin = "Bié shīwàng, xiàcì zài lái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("强。:qiáng.", "对手:Duìshǒu", "非常:fēicháng"),
+        correctAnswer = "对手,非常,强。",
+        audioToSpeak = "对手非常强。"
+    ),
+    Exercise(
+        id = "u87_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别失望，下次再来。",
+        targetPinyin = "Bié shīwàng, xiàcì zài lái.",
+        targetTranslation = "Jangan kecewa, lain kali coba lagi.",
+        sentenceWithBlank = "____ 失望， 下次 再 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "来。:lái.", "失望，:shīwàng,", "再:zài"),
+        correctAnswer = "别,来。",
+        audioToSpeak = "别失望，下次再来。"
+    ),
+    Exercise(
+        id = "u87_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "对手非常强。",
+        targetPinyin = "Duìshǒu fēicháng qiáng.",
+        targetTranslation = "Lawannya sangat tangguh.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("对手:Duìshǒu", "强。:qiáng.", "非常:fēicháng", "失望，:shīwàng,"),
+        correctAnswer = "对手,强。",
+        audioToSpeak = "对手非常强。"
+    ),
+    Exercise(
         id = "u87_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u206_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "离开房间前请随手关掉电灯开关",
+        targetPinyin = "Líkāi fángjiān qián qǐng suíshǒu guāndiào diàndēng kāiguān",
+        targetTranslation = "Sebelum meninggalkan kamar tolong matikan sakelar lampu.",
+        dialogueSpeakerText = "冬天洗澡前记得提前打开热水器",
+        dialogueSpeakerPinyin = "Dōngtiān xǐzǎo qián jìde tíqián dǎkāi rèshuǐqì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("随手:suíshǒu", "前:qián", "离开:Líkāi", "电灯:diàndēng", "开关:kāiguān", "房间:fángjiān", "请:qǐng", "关掉:guāndiào"),
+        correctAnswer = "离开,房间,前,请,随手,关掉,电灯,开关",
+        audioToSpeak = "离开房间前请随手关掉电灯开关"
+    ),
+    Exercise(
+        id = "u206_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天洗澡前记得提前打开热水器",
+        targetPinyin = "Dōngtiān xǐzǎo qián jìde tíqián dǎkāi rèshuǐqì",
+        targetTranslation = "Musim dingin sebelum mandi ingat nyalakan pemanas air lebih dulu.",
+        dialogueSpeakerText = "离开房间前请随手关掉电灯开关",
+        dialogueSpeakerPinyin = "Líkāi fángjiān qián qǐng suíshǒu guāndiào diàndēng kāiguān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("前:qián", "洗澡:xǐzǎo", "冬天:Dōngtiān", "打开:dǎkāi", "热水器:rèshuǐqì", "记得:jìde", "提前:tíqián"),
+        correctAnswer = "冬天,洗澡,前,记得,提前,打开,热水器",
+        audioToSpeak = "冬天洗澡前记得提前打开热水器"
+    ),
+    Exercise(
+        id = "u206_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "离开房间前请随手关掉电灯开关",
+        targetPinyin = "Líkāi fángjiān qián qǐng suíshǒu guāndiào diàndēng kāiguān",
+        targetTranslation = "Sebelum meninggalkan kamar tolong matikan sakelar lampu.",
+        sentenceWithBlank = "____ 房间 前 请 随手 关掉 电灯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("离开:Líkāi", "开关:kāiguān", "随手:suíshǒu", "前:qián"),
+        correctAnswer = "离开,开关",
+        audioToSpeak = "离开房间前请随手关掉电灯开关"
+    ),
+    Exercise(
+        id = "u206_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天洗澡前记得提前打开热水器",
+        targetPinyin = "Dōngtiān xǐzǎo qián jìde tíqián dǎkāi rèshuǐqì",
+        targetTranslation = "Musim dingin sebelum mandi ingat nyalakan pemanas air lebih dulu.",
+        sentenceWithBlank = "____ 洗澡 前 记得 提前 打开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "热水器:rèshuǐqì", "前:qián", "洗澡:xǐzǎo"),
+        correctAnswer = "冬天,热水器",
+        audioToSpeak = "冬天洗澡前记得提前打开热水器"
+    ),
+    Exercise(
         id = "u206_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

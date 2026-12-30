@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab271Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u271_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部优质纪录片上映后热度一直很高",
+        targetPinyin = "Zhèbù yōuzhì jìlùpiàn shàngyìng hòu rèdù yìzhí hěngāo",
+        targetTranslation = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang.",
+        dialogueSpeakerText = "这支铅笔的笔尖断了需要削一下",
+        dialogueSpeakerPinyin = "Zhèzhī qiānbǐ de bǐ jiān duànle xūyào xiāoyíxià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("纪录片:jìlùpiàn", "优质:yōuzhì", "热度:rèdù", "一直:yìzhí", "很高:hěngāo", "上映:shàngyìng", "这部:Zhèbù", "后:hòu"),
+        correctAnswer = "这部,优质,纪录片,上映,后,热度,一直,很高",
+        audioToSpeak = "这部优质纪录片上映后热度一直很高。"
+    ),
+    Exercise(
+        id = "u271_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这支铅笔的笔尖断了需要削一下",
+        targetPinyin = "Zhèzhī qiānbǐ de bǐ jiān duànle xūyào xiāoyíxià",
+        targetTranslation = "Ujung runcing pensil ini patah, perlu diraut sebentar.",
+        dialogueSpeakerText = "这部优质纪录片上映后热度一直很高",
+        dialogueSpeakerPinyin = "Zhèbù yōuzhì jìlùpiàn shàngyìng hòu rèdù yìzhí hěngāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("铅笔:qiānbǐ", "尖:jiān", "需要:xūyào", "笔:bǐ", "这支:Zhèzhī", "断了:duànle", "的:de", "削一下:xiāoyíxià"),
+        correctAnswer = "这支,铅笔,的,笔,尖,断了,需要,削一下",
+        audioToSpeak = "这支铅笔的笔尖断了需要削一下。"
+    ),
+    Exercise(
+        id = "u271_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部优质纪录片上映后热度一直很高",
+        targetPinyin = "Zhèbù yōuzhì jìlùpiàn shàngyìng hòu rèdù yìzhí hěngāo",
+        targetTranslation = "Dokumenter bermutu ini popularitasnya terus tinggi sejak tayang.",
+        sentenceWithBlank = "____ 优质 纪录片 上映 后 热度 一直 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "很高:hěngāo", "纪录片:jìlùpiàn", "优质:yōuzhì"),
+        correctAnswer = "这部,很高",
+        audioToSpeak = "这部优质纪录片上映后热度一直很高。"
+    ),
+    Exercise(
+        id = "u271_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这支铅笔的笔尖断了需要削一下",
+        targetPinyin = "Zhèzhī qiānbǐ de bǐ jiān duànle xūyào xiāoyíxià",
+        targetTranslation = "Ujung runcing pensil ini patah, perlu diraut sebentar.",
+        sentenceWithBlank = "____ 铅笔 的 笔 尖 断了 需要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这支:Zhèzhī", "削一下:xiāoyíxià", "铅笔:qiānbǐ", "尖:jiān"),
+        correctAnswer = "这支,削一下",
+        audioToSpeak = "这支铅笔的笔尖断了需要削一下。"
+    ),
+    Exercise(
         id = "u271_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

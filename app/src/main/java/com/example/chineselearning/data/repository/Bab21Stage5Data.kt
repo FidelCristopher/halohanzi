@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u21_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坐电梯上去吧",
+        targetPinyin = "Wǒmen zuò diàntī shàngqù ba",
+        targetTranslation = "Kita naik lift ke atas yuk.",
+        dialogueSpeakerText = "快下来吃早饭了",
+        dialogueSpeakerPinyin = "Kuài xiàlái chī zǎofàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上去:shàngqù", "吧:ba", "坐:zuò", "我们:Wǒmen", "电梯:diàntī"),
+        correctAnswer = "我们,坐,电梯,上去,吧",
+        audioToSpeak = "我们坐电梯上去吧。"
+    ),
+    Exercise(
+        id = "u21_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快下来吃早饭了",
+        targetPinyin = "Kuài xiàlái chī zǎofàn le",
+        targetTranslation = "Cepat turun ke sini sarapan.",
+        dialogueSpeakerText = "我们坐电梯上去吧",
+        dialogueSpeakerPinyin = "Wǒmen zuò diàntī shàngqù ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早饭:zǎofàn", "了:le", "吃:chī", "快:Kuài", "下来:xiàlái"),
+        correctAnswer = "快,下来,吃,早饭,了",
+        audioToSpeak = "快下来吃早饭了。"
+    ),
+    Exercise(
+        id = "u21_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坐电梯上去吧",
+        targetPinyin = "Wǒmen zuò diàntī shàngqù ba",
+        targetTranslation = "Kita naik lift ke atas yuk.",
+        sentenceWithBlank = "____ 坐 电梯 上去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧:ba", "上去:shàngqù", "坐:zuò"),
+        correctAnswer = "我们,吧",
+        audioToSpeak = "我们坐电梯上去吧。"
+    ),
+    Exercise(
+        id = "u21_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快下来吃早饭了",
+        targetPinyin = "Kuài xiàlái chī zǎofàn le",
+        targetTranslation = "Cepat turun ke sini sarapan.",
+        sentenceWithBlank = "____ 下来 吃 早饭 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "了:le", "早饭:zǎofàn", "吃:chī"),
+        correctAnswer = "快,了",
+        audioToSpeak = "快下来吃早饭了。"
+    ),
+    Exercise(
         id = "u21_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u41_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请用新词造个句子",
+        targetPinyin = "Qǐngyòng xīncí zào gè jùzi",
+        targetTranslation = "Silakan buat satu kalimat dengan kata baru.",
+        dialogueSpeakerText = "请翻到第二十页",
+        dialogueSpeakerPinyin = "Qǐng fāndào dì èrshí yè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("个:gè", "句子:jùzi", "造:zào", "请用:Qǐngyòng", "新词:xīncí"),
+        correctAnswer = "请用,新词,造,个,句子",
+        audioToSpeak = "请用新词造个句子。"
+    ),
+    Exercise(
+        id = "u41_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请翻到第二十页",
+        targetPinyin = "Qǐng fāndào dì èrshí yè",
+        targetTranslation = "Silakan buka halaman dua puluh.",
+        dialogueSpeakerText = "请用新词造个句子",
+        dialogueSpeakerPinyin = "Qǐngyòng xīncí zào gè jùzi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("第:dì", "翻到:fāndào", "页:yè", "请:Qǐng", "二十:èrshí"),
+        correctAnswer = "请,翻到,第,二十,页",
+        audioToSpeak = "请翻到第二十页。"
+    ),
+    Exercise(
+        id = "u41_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请用新词造个句子",
+        targetPinyin = "Qǐngyòng xīncí zào gè jùzi",
+        targetTranslation = "Silakan buat satu kalimat dengan kata baru.",
+        sentenceWithBlank = "____ 新词 造 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请用:Qǐngyòng", "句子:jùzi", "个:gè", "造:zào"),
+        correctAnswer = "请用,句子",
+        audioToSpeak = "请用新词造个句子。"
+    ),
+    Exercise(
+        id = "u41_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请翻到第二十页",
+        targetPinyin = "Qǐng fāndào dì èrshí yè",
+        targetTranslation = "Silakan buka halaman dua puluh.",
+        sentenceWithBlank = "____ 翻到 第 二十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "页:yè", "第:dì", "翻到:fāndào"),
+        correctAnswer = "请,页",
+        audioToSpeak = "请翻到第二十页。"
+    ),
+    Exercise(
         id = "u41_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u74_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "减少使用塑料袋。",
+        targetPinyin = "Jiǎnshǎo shǐyòng sùliào dài.",
+        targetTranslation = "Kurangi penggunaan kantong plastik.",
+        dialogueSpeakerText = "准备好材料了。",
+        dialogueSpeakerPinyin = "Zhǔnbèi hǎo cáiliào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("袋。:dài.", "塑料:sùliào", "减少:Jiǎnshǎo", "使用:shǐyòng"),
+        correctAnswer = "减少,使用,塑料,袋。",
+        audioToSpeak = "减少使用塑料袋。"
+    ),
+    Exercise(
+        id = "u74_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "准备好材料了。",
+        targetPinyin = "Zhǔnbèi hǎo cáiliào le.",
+        targetTranslation = "Bahannya sudah siap.",
+        dialogueSpeakerText = "减少使用塑料袋。",
+        dialogueSpeakerPinyin = "Jiǎnshǎo shǐyòng sùliào dài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准备:Zhǔnbèi", "好:hǎo", "材料:cáiliào", "了。:le."),
+        correctAnswer = "准备,好,材料,了。",
+        audioToSpeak = "准备好材料了。"
+    ),
+    Exercise(
+        id = "u74_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "减少使用塑料袋。",
+        targetPinyin = "Jiǎnshǎo shǐyòng sùliào dài.",
+        targetTranslation = "Kurangi penggunaan kantong plastik.",
+        sentenceWithBlank = "____ 使用 塑料 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("减少:Jiǎnshǎo", "袋。:dài.", "塑料:sùliào", "使用:shǐyòng"),
+        correctAnswer = "减少,袋。",
+        audioToSpeak = "减少使用塑料袋。"
+    ),
+    Exercise(
+        id = "u74_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "准备好材料了。",
+        targetPinyin = "Zhǔnbèi hǎo cáiliào le.",
+        targetTranslation = "Bahannya sudah siap.",
+        sentenceWithBlank = "____ 好 材料 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("准备:Zhǔnbèi", "了。:le.", "好:hǎo", "材料:cáiliào"),
+        correctAnswer = "准备,了。",
+        audioToSpeak = "准备好材料了。"
+    ),
+    Exercise(
         id = "u74_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab117Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u117_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条被子很暖和。",
+        targetPinyin = "Zhè tiáo bèizi hěn nuǎnhuo.",
+        targetTranslation = "Selimut ini sangat hangat.",
+        dialogueSpeakerText = "请打开那个台灯。",
+        dialogueSpeakerPinyin = "Qǐng dǎkāi nàge táidēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("被子:bèizi", "暖和。:nuǎnhuo.", "条:tiáo", "很:hěn", "这:Zhè"),
+        correctAnswer = "这,条,被子,很,暖和。",
+        audioToSpeak = "这条被子很暖和。"
+    ),
+    Exercise(
+        id = "u117_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请打开那个台灯。",
+        targetPinyin = "Qǐng dǎkāi nàge táidēng.",
+        targetTranslation = "Tolong nyalakan lampu meja itu.",
+        dialogueSpeakerText = "这条被子很暖和。",
+        dialogueSpeakerPinyin = "Zhè tiáo bèizi hěn nuǎnhuo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打开:dǎkāi", "台灯。:táidēng.", "请:Qǐng", "那个:nàge"),
+        correctAnswer = "请,打开,那个,台灯。",
+        audioToSpeak = "请打开那个台灯。"
+    ),
+    Exercise(
+        id = "u117_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条被子很暖和。",
+        targetPinyin = "Zhè tiáo bèizi hěn nuǎnhuo.",
+        targetTranslation = "Selimut ini sangat hangat.",
+        sentenceWithBlank = "____ 条 被子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "暖和。:nuǎnhuo.", "被子:bèizi", "条:tiáo"),
+        correctAnswer = "这,暖和。",
+        audioToSpeak = "这条被子很暖和。"
+    ),
+    Exercise(
+        id = "u117_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请打开那个台灯。",
+        targetPinyin = "Qǐng dǎkāi nàge táidēng.",
+        targetTranslation = "Tolong nyalakan lampu meja itu.",
+        sentenceWithBlank = "____ 打开 那个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "台灯。:táidēng.", "打开:dǎkāi", "那个:nàge"),
+        correctAnswer = "请,台灯。",
+        audioToSpeak = "请打开那个台灯。"
+    ),
+    Exercise(
         id = "u117_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

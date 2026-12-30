@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u227_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家品牌刚上市的新款耳机音质很棒",
+        targetPinyin = "Zhèjiā pǐnpái gāng shàngshì de xīnkuǎn ěrjī yīnzhì hěn bàng",
+        targetTranslation = "Earphone model terbaru merek ini kualitas suaranya sangat mantap.",
+        dialogueSpeakerText = "你的广告创意非常新颖让人眼前一亮",
+        dialogueSpeakerPinyin = "Nǐ de guǎnggào chuàngyì fēicháng xīnyǐng ràngrén yǎnqiányíliàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("棒:bàng", "的:de", "上市:shàngshì", "刚:gāng", "音质:yīnzhì", "新款:xīnkuǎn", "品牌:pǐnpái", "很:hěn", "耳机:ěrjī", "这家:Zhèjiā"),
+        correctAnswer = "这家,品牌,刚,上市,的,新款,耳机,音质,很,棒",
+        audioToSpeak = "这家品牌刚上市的新款耳机音质很棒"
+    ),
+    Exercise(
+        id = "u227_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的广告创意非常新颖让人眼前一亮",
+        targetPinyin = "Nǐ de guǎnggào chuàngyì fēicháng xīnyǐng ràngrén yǎnqiányíliàng",
+        targetTranslation = "Ide iklanmu sangat segar dan langsung menarik perhatian.",
+        dialogueSpeakerText = "这家品牌刚上市的新款耳机音质很棒",
+        dialogueSpeakerPinyin = "Zhèjiā pǐnpái gāng shàngshì de xīnkuǎn ěrjī yīnzhì hěn bàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("创意:chuàngyì", "你:Nǐ", "的:de", "让人:ràngrén", "广告:guǎnggào", "非常:fēicháng", "眼前一亮:yǎnqiányíliàng", "新颖:xīnyǐng"),
+        correctAnswer = "你,的,广告,创意,非常,新颖,让人,眼前一亮",
+        audioToSpeak = "你的广告创意非常新颖让人眼前一亮"
+    ),
+    Exercise(
+        id = "u227_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家品牌刚上市的新款耳机音质很棒",
+        targetPinyin = "Zhèjiā pǐnpái gāng shàngshì de xīnkuǎn ěrjī yīnzhì hěn bàng",
+        targetTranslation = "Earphone model terbaru merek ini kualitas suaranya sangat mantap.",
+        sentenceWithBlank = "____ 品牌 刚 上市 的 新款 耳机 音质 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "棒:bàng", "的:de", "上市:shàngshì"),
+        correctAnswer = "这家,棒",
+        audioToSpeak = "这家品牌刚上市的新款耳机音质很棒"
+    ),
+    Exercise(
+        id = "u227_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的广告创意非常新颖让人眼前一亮",
+        targetPinyin = "Nǐ de guǎnggào chuàngyì fēicháng xīnyǐng ràngrén yǎnqiányíliàng",
+        targetTranslation = "Ide iklanmu sangat segar dan langsung menarik perhatian.",
+        sentenceWithBlank = "____ 的 广告 创意 非常 新颖 让人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "眼前一亮:yǎnqiányíliàng", "创意:chuàngyì", "的:de"),
+        correctAnswer = "你,眼前一亮",
+        audioToSpeak = "你的广告创意非常新颖让人眼前一亮"
+    ),
+    Exercise(
         id = "u227_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

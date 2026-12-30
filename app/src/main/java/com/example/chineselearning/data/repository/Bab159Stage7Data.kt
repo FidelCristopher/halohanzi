@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u159_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那里有一个水池。",
+        targetPinyin = "Nàlǐ yǒu yígè shuǐchí.",
+        targetTranslation = "Di sana ada sebuah kolam air.",
+        dialogueSpeakerText = "大家称为好老师。",
+        dialogueSpeakerPinyin = "Dàjiā chēngwéi hǎo lǎoshī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("水池。:shuǐchí.", "那里:Nàlǐ", "有:yǒu", "一个:yígè"),
+        correctAnswer = "那里,有,一个,水池。",
+        audioToSpeak = "那里有一个水池。"
+    ),
+    Exercise(
+        id = "u159_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家称为好老师。",
+        targetPinyin = "Dàjiā chēngwéi hǎo lǎoshī.",
+        targetTranslation = "Semua orang menyebutnya guru yang baik.",
+        dialogueSpeakerText = "那里有一个水池。",
+        dialogueSpeakerPinyin = "Nàlǐ yǒu yígè shuǐchí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师。:lǎoshī.", "大家:Dàjiā", "称为:chēngwéi", "好:hǎo"),
+        correctAnswer = "大家,称为,好,老师。",
+        audioToSpeak = "大家称为好老师。"
+    ),
+    Exercise(
+        id = "u159_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那里有一个水池。",
+        targetPinyin = "Nàlǐ yǒu yígè shuǐchí.",
+        targetTranslation = "Di sana ada sebuah kolam air.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那里:Nàlǐ", "水池。:shuǐchí.", "有:yǒu", "一个:yígè"),
+        correctAnswer = "那里,水池。",
+        audioToSpeak = "那里有一个水池。"
+    ),
+    Exercise(
+        id = "u159_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家称为好老师。",
+        targetPinyin = "Dàjiā chēngwéi hǎo lǎoshī.",
+        targetTranslation = "Semua orang menyebutnya guru yang baik.",
+        sentenceWithBlank = "____ 称为 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "老师。:lǎoshī.", "称为:chēngwéi", "好:hǎo"),
+        correctAnswer = "大家,老师。",
+        audioToSpeak = "大家称为好老师。"
+    ),
+    Exercise(
         id = "u159_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

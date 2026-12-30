@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u73_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的生意很好。",
+        targetPinyin = "Tāde shēngyi hěn hǎo.",
+        targetTranslation = "Bisnisnya sangat lancar.",
+        dialogueSpeakerText = "今年赚了不少钱。",
+        dialogueSpeakerPinyin = "Jīnnián zhuàn le bùshǎoqián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他的:Tāde", "很:hěn", "生意:shēngyi", "好。:hǎo."),
+        correctAnswer = "他的,生意,很,好。",
+        audioToSpeak = "他的生意很好。"
+    ),
+    Exercise(
+        id = "u73_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年赚了不少钱。",
+        targetPinyin = "Jīnnián zhuàn le bùshǎoqián.",
+        targetTranslation = "Tahun ini menghasilkan cukup banyak uang.",
+        dialogueSpeakerText = "他的生意很好。",
+        dialogueSpeakerPinyin = "Tāde shēngyi hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("赚:zhuàn", "不少钱。:bùshǎoqián.", "了:le", "今年:Jīnnián"),
+        correctAnswer = "今年,赚,了,不少钱。",
+        audioToSpeak = "今年赚了不少钱。"
+    ),
+    Exercise(
+        id = "u73_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的生意很好。",
+        targetPinyin = "Tāde shēngyi hěn hǎo.",
+        targetTranslation = "Bisnisnya sangat lancar.",
+        sentenceWithBlank = "____ 生意 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "好。:hǎo.", "很:hěn", "生意:shēngyi"),
+        correctAnswer = "他的,好。",
+        audioToSpeak = "他的生意很好。"
+    ),
+    Exercise(
+        id = "u73_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年赚了不少钱。",
+        targetPinyin = "Jīnnián zhuàn le bùshǎoqián.",
+        targetTranslation = "Tahun ini menghasilkan cukup banyak uang.",
+        sentenceWithBlank = "____ 赚 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "不少钱。:bùshǎoqián.", "赚:zhuàn", "了:le"),
+        correctAnswer = "今年,不少钱。",
+        audioToSpeak = "今年赚了不少钱。"
+    ),
+    Exercise(
         id = "u73_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

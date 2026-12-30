@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab244Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u244_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "借阅图书馆的书籍要爱护别损坏",
+        targetPinyin = "Jièyuè túshūguǎn de shūjí yào àihù bié sǔnhuài",
+        targetTranslation = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak.",
+        dialogueSpeakerText = "长时间戴耳机听大声音乐会损伤听力",
+        dialogueSpeakerPinyin = "Chángshíjiān dàiěrjī tīng dàshēng yīnyuè huì sǔnshāng tīnglì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "别:bié", "要:yào", "爱护:àihù", "损坏:sǔnhuài", "书籍:shūjí", "借阅:Jièyuè", "图书馆:túshūguǎn"),
+        correctAnswer = "借阅,图书馆,的,书籍,要,爱护,别,损坏",
+        audioToSpeak = "借阅图书馆的书籍要爱护别损坏。"
+    ),
+    Exercise(
+        id = "u244_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "长时间戴耳机听大声音乐会损伤听力",
+        targetPinyin = "Chángshíjiān dàiěrjī tīng dàshēng yīnyuè huì sǔnshāng tīnglì",
+        targetTranslation = "Memakai headset terlalu lama dengan volume keras dapat merusak pendengaran.",
+        dialogueSpeakerText = "借阅图书馆的书籍要爱护别损坏",
+        dialogueSpeakerPinyin = "Jièyuè túshūguǎn de shūjí yào àihù bié sǔnhuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大声:dàshēng", "会:huì", "听力:tīnglì", "长时间:Chángshíjiān", "听:tīng", "戴耳机:dàiěrjī", "损伤:sǔnshāng", "音乐:yīnyuè"),
+        correctAnswer = "长时间,戴耳机,听,大声,音乐,会,损伤,听力",
+        audioToSpeak = "长时间戴耳机听大声音乐会损伤听力。"
+    ),
+    Exercise(
+        id = "u244_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "借阅图书馆的书籍要爱护别损坏",
+        targetPinyin = "Jièyuè túshūguǎn de shūjí yào àihù bié sǔnhuài",
+        targetTranslation = "Buku yang dipinjam dari perpustakaan harus dijaga agar tidak rusak.",
+        sentenceWithBlank = "____ 图书馆 的 书籍 要 爱护 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("借阅:Jièyuè", "损坏:sǔnhuài", "的:de", "别:bié"),
+        correctAnswer = "借阅,损坏",
+        audioToSpeak = "借阅图书馆的书籍要爱护别损坏。"
+    ),
+    Exercise(
+        id = "u244_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "长时间戴耳机听大声音乐会损伤听力",
+        targetPinyin = "Chángshíjiān dàiěrjī tīng dàshēng yīnyuè huì sǔnshāng tīnglì",
+        targetTranslation = "Memakai headset terlalu lama dengan volume keras dapat merusak pendengaran.",
+        sentenceWithBlank = "____ 戴耳机 听 大声 音乐 会 损伤 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("长时间:Chángshíjiān", "听力:tīnglì", "大声:dàshēng", "会:huì"),
+        correctAnswer = "长时间,听力",
+        audioToSpeak = "长时间戴耳机听大声音乐会损伤听力。"
+    ),
+    Exercise(
         id = "u244_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

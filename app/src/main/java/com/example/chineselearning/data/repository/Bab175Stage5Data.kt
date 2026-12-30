@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab175Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u175_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天汇率是多少？",
+        targetPinyin = "Jīntiān huìlǜ shì duōshao?",
+        targetTranslation = "Berapa kurs mata uang hari ini?",
+        dialogueSpeakerText = "妹妹被大学录取了。",
+        dialogueSpeakerPinyin = "Mèimei bèi dàxué lùqǔle.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("汇率:huìlǜ", "是:shì", "多少？:duōshao?", "今天:Jīntiān"),
+        correctAnswer = "今天,汇率,是,多少？",
+        audioToSpeak = "今天汇率是多少？"
+    ),
+    Exercise(
+        id = "u175_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹被大学录取了。",
+        targetPinyin = "Mèimei bèi dàxué lùqǔle.",
+        targetTranslation = "Adik perempuan sudah diterima di universitas.",
+        dialogueSpeakerText = "今天汇率是多少？",
+        dialogueSpeakerPinyin = "Jīntiān huìlǜ shì duōshao?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("妹妹:Mèimei", "大学:dàxué", "被:bèi", "录取了。:lùqǔle."),
+        correctAnswer = "妹妹,被,大学,录取了。",
+        audioToSpeak = "妹妹被大学录取了。"
+    ),
+    Exercise(
+        id = "u175_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天汇率是多少？",
+        targetPinyin = "Jīntiān huìlǜ shì duōshao?",
+        targetTranslation = "Berapa kurs mata uang hari ini?",
+        sentenceWithBlank = "____ 汇率 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "多少？:duōshao?", "汇率:huìlǜ", "是:shì"),
+        correctAnswer = "今天,多少？",
+        audioToSpeak = "今天汇率是多少？"
+    ),
+    Exercise(
+        id = "u175_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹被大学录取了。",
+        targetPinyin = "Mèimei bèi dàxué lùqǔle.",
+        targetTranslation = "Adik perempuan sudah diterima di universitas.",
+        sentenceWithBlank = "____ 被 大学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "录取了。:lùqǔle.", "大学:dàxué", "被:bèi"),
+        correctAnswer = "妹妹,录取了。",
+        audioToSpeak = "妹妹被大学录取了。"
+    ),
+    Exercise(
         id = "u175_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

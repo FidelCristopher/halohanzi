@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab47Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u47_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听轻音乐能放松心情",
+        targetPinyin = "Tīngqīng yīnyuè néng fàngsōng xīnqíng",
+        targetTranslation = "Mendengarkan musik lembut bisa merilekskan pikiran.",
+        dialogueSpeakerText = "今晚的迎新晚会节目真丰富",
+        dialogueSpeakerPinyin = "Jīnwǎnde yíngxīn wǎnhuì jiémùzhēn fēngfù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("能:néng", "心情:xīnqíng", "放松:fàngsōng", "音乐:yīnyuè", "听轻:Tīngqīng"),
+        correctAnswer = "听轻,音乐,能,放松,心情",
+        audioToSpeak = "听轻音乐能放松心情。"
+    ),
+    Exercise(
+        id = "u47_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚的迎新晚会节目真丰富",
+        targetPinyin = "Jīnwǎnde yíngxīn wǎnhuì jiémùzhēn fēngfù",
+        targetTranslation = "Acara pertunjukan pesta penyambutan malam ini sangat beragam.",
+        dialogueSpeakerText = "听轻音乐能放松心情",
+        dialogueSpeakerPinyin = "Tīngqīng yīnyuè néng fàngsōng xīnqíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("丰富:fēngfù", "迎新:yíngxīn", "晚会:wǎnhuì", "节目真:jiémùzhēn", "今晚的:Jīnwǎnde"),
+        correctAnswer = "今晚的,迎新,晚会,节目真,丰富",
+        audioToSpeak = "今晚的迎新晚会节目真丰富。"
+    ),
+    Exercise(
+        id = "u47_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听轻音乐能放松心情",
+        targetPinyin = "Tīngqīng yīnyuè néng fàngsōng xīnqíng",
+        targetTranslation = "Mendengarkan musik lembut bisa merilekskan pikiran.",
+        sentenceWithBlank = "____ 音乐 能 放松 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听轻:Tīngqīng", "心情:xīnqíng", "能:néng", "放松:fàngsōng"),
+        correctAnswer = "听轻,心情",
+        audioToSpeak = "听轻音乐能放松心情。"
+    ),
+    Exercise(
+        id = "u47_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚的迎新晚会节目真丰富",
+        targetPinyin = "Jīnwǎnde yíngxīn wǎnhuì jiémùzhēn fēngfù",
+        targetTranslation = "Acara pertunjukan pesta penyambutan malam ini sangat beragam.",
+        sentenceWithBlank = "____ 迎新 晚会 节目真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚的:Jīnwǎnde", "丰富:fēngfù", "迎新:yíngxīn", "晚会:wǎnhuì"),
+        correctAnswer = "今晚的,丰富",
+        audioToSpeak = "今晚的迎新晚会节目真丰富。"
+    ),
+    Exercise(
         id = "u47_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

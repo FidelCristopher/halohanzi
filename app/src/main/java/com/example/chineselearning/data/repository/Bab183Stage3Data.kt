@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab183Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u183_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们现在就行动。",
+        targetPinyin = "Wǒmen xiànzài jiù xíngdòng.",
+        targetTranslation = "Kita bertindak sekarang juga.",
+        dialogueSpeakerText = "大家一起动手做饭。",
+        dialogueSpeakerPinyin = "Dàjiā yìqǐ dòngshǒu zuòfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "我们:Wǒmen", "现在:xiànzài", "行动。:xíngdòng."),
+        correctAnswer = "我们,现在,就,行动。",
+        audioToSpeak = "我们现在就行动。"
+    ),
+    Exercise(
+        id = "u183_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一起动手做饭。",
+        targetPinyin = "Dàjiā yìqǐ dòngshǒu zuòfàn.",
+        targetTranslation = "Semua orang bersama-sama mulai memasak.",
+        dialogueSpeakerText = "我们现在就行动。",
+        dialogueSpeakerPinyin = "Wǒmen xiànzài jiù xíngdòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("动手:dòngshǒu", "大家:Dàjiā", "做饭。:zuòfàn.", "一起:yìqǐ"),
+        correctAnswer = "大家,一起,动手,做饭。",
+        audioToSpeak = "大家一起动手做饭。"
+    ),
+    Exercise(
+        id = "u183_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们现在就行动。",
+        targetPinyin = "Wǒmen xiànzài jiù xíngdòng.",
+        targetTranslation = "Kita bertindak sekarang juga.",
+        sentenceWithBlank = "____ 现在 就 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "行动。:xíngdòng.", "就:jiù", "现在:xiànzài"),
+        correctAnswer = "我们,行动。",
+        audioToSpeak = "我们现在就行动。"
+    ),
+    Exercise(
+        id = "u183_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一起动手做饭。",
+        targetPinyin = "Dàjiā yìqǐ dòngshǒu zuòfàn.",
+        targetTranslation = "Semua orang bersama-sama mulai memasak.",
+        sentenceWithBlank = "____ 一起 动手 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "做饭。:zuòfàn.", "动手:dòngshǒu", "一起:yìqǐ"),
+        correctAnswer = "大家,做饭。",
+        audioToSpeak = "大家一起动手做饭。"
+    ),
+    Exercise(
         id = "u183_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

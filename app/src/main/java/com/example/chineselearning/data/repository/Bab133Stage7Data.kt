@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab133Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u133_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条围巾很暖和。",
+        targetPinyin = "Zhètiáo wéijīn hěn nuǎnhuo.",
+        targetTranslation = "Syal ini sangat hangat.",
+        dialogueSpeakerText = "甲队领先两分。",
+        dialogueSpeakerPinyin = "Jiǎ duì lǐngxiān liǎngfēn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "这条:Zhètiáo", "围巾:wéijīn", "暖和。:nuǎnhuo."),
+        correctAnswer = "这条,围巾,很,暖和。",
+        audioToSpeak = "这条围巾很暖和。"
+    ),
+    Exercise(
+        id = "u133_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "甲队领先两分。",
+        targetPinyin = "Jiǎ duì lǐngxiān liǎngfēn.",
+        targetTranslation = "Tim A unggul dua poin.",
+        dialogueSpeakerText = "这条围巾很暖和。",
+        dialogueSpeakerPinyin = "Zhètiáo wéijīn hěn nuǎnhuo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("领先:lǐngxiān", "两分。:liǎngfēn.", "甲:Jiǎ", "队:duì"),
+        correctAnswer = "甲,队,领先,两分。",
+        audioToSpeak = "甲队领先两分。"
+    ),
+    Exercise(
+        id = "u133_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条围巾很暖和。",
+        targetPinyin = "Zhètiáo wéijīn hěn nuǎnhuo.",
+        targetTranslation = "Syal ini sangat hangat.",
+        sentenceWithBlank = "____ 围巾 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "暖和。:nuǎnhuo.", "很:hěn", "围巾:wéijīn"),
+        correctAnswer = "这条,暖和。",
+        audioToSpeak = "这条围巾很暖和。"
+    ),
+    Exercise(
+        id = "u133_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "甲队领先两分。",
+        targetPinyin = "Jiǎ duì lǐngxiān liǎngfēn.",
+        targetTranslation = "Tim A unggul dua poin.",
+        sentenceWithBlank = "____ 队 领先 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("甲:Jiǎ", "两分。:liǎngfēn.", "领先:lǐngxiān", "队:duì"),
+        correctAnswer = "甲,两分。",
+        audioToSpeak = "甲队领先两分。"
+    ),
+    Exercise(
         id = "u133_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

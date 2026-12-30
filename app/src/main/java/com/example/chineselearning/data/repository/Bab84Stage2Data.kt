@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u84_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈在厨房做饭。",
+        targetPinyin = "Māma zài chúfáng zuòfàn.",
+        targetTranslation = "Ibu sedang memasak di dapur.",
+        dialogueSpeakerText = "院子里有很多花。",
+        dialogueSpeakerPinyin = "Yuànzi lǐ yǒu hěnduō huā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:Māma", "在:zài", "做饭。:zuòfàn.", "厨房:chúfáng"),
+        correctAnswer = "妈妈,在,厨房,做饭。",
+        audioToSpeak = "妈妈在厨房做饭。"
+    ),
+    Exercise(
+        id = "u84_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "院子里有很多花。",
+        targetPinyin = "Yuànzi lǐ yǒu hěnduō huā.",
+        targetTranslation = "Di halaman rumah ada banyak bunga.",
+        dialogueSpeakerText = "妈妈在厨房做饭。",
+        dialogueSpeakerPinyin = "Māma zài chúfáng zuòfàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "很多:hěnduō", "里:lǐ", "花。:huā.", "院子:Yuànzi"),
+        correctAnswer = "院子,里,有,很多,花。",
+        audioToSpeak = "院子里有很多花。"
+    ),
+    Exercise(
+        id = "u84_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈在厨房做饭。",
+        targetPinyin = "Māma zài chúfáng zuòfàn.",
+        targetTranslation = "Ibu sedang memasak di dapur.",
+        sentenceWithBlank = "____ 在 厨房 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "做饭。:zuòfàn.", "在:zài", "厨房:chúfáng"),
+        correctAnswer = "妈妈,做饭。",
+        audioToSpeak = "妈妈在厨房做饭。"
+    ),
+    Exercise(
+        id = "u84_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "院子里有很多花。",
+        targetPinyin = "Yuànzi lǐ yǒu hěnduō huā.",
+        targetTranslation = "Di halaman rumah ada banyak bunga.",
+        sentenceWithBlank = "____ 里 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("院子:Yuànzi", "花。:huā.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "院子,花。",
+        audioToSpeak = "院子里有很多花。"
+    ),
+    Exercise(
         id = "u84_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

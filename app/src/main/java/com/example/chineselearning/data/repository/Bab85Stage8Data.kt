@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u85_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下周有期中考试。",
+        targetPinyin = "Xiàzhōu yǒu qīzhōng kǎoshì.",
+        targetTranslation = "Minggu depan ada ujian tengah semester.",
+        dialogueSpeakerText = "那位是一位中年男士。",
+        dialogueSpeakerPinyin = "Nàwèi shì yíwèi zhōngnián nánshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("期中:qīzhōng", "有:yǒu", "考试。:kǎoshì.", "下周:Xiàzhōu"),
+        correctAnswer = "下周,有,期中,考试。",
+        audioToSpeak = "下周有期中考试。"
+    ),
+    Exercise(
+        id = "u85_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那位是一位中年男士。",
+        targetPinyin = "Nàwèi shì yíwèi zhōngnián nánshì.",
+        targetTranslation = "Itu adalah seorang pria paruh baya.",
+        dialogueSpeakerText = "下周有期中考试。",
+        dialogueSpeakerPinyin = "Xiàzhōu yǒu qīzhōng kǎoshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("男士。:nánshì.", "那位:Nàwèi", "一位:yíwèi", "是:shì", "中年:zhōngnián"),
+        correctAnswer = "那位,是,一位,中年,男士。",
+        audioToSpeak = "那位是一位中年男士。"
+    ),
+    Exercise(
+        id = "u85_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下周有期中考试。",
+        targetPinyin = "Xiàzhōu yǒu qīzhōng kǎoshì.",
+        targetTranslation = "Minggu depan ada ujian tengah semester.",
+        sentenceWithBlank = "____ 有 期中 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下周:Xiàzhōu", "考试。:kǎoshì.", "期中:qīzhōng", "有:yǒu"),
+        correctAnswer = "下周,考试。",
+        audioToSpeak = "下周有期中考试。"
+    ),
+    Exercise(
+        id = "u85_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那位是一位中年男士。",
+        targetPinyin = "Nàwèi shì yíwèi zhōngnián nánshì.",
+        targetTranslation = "Itu adalah seorang pria paruh baya.",
+        sentenceWithBlank = "____ 是 一位 中年 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那位:Nàwèi", "男士。:nánshì.", "一位:yíwèi", "是:shì"),
+        correctAnswer = "那位,男士。",
+        audioToSpeak = "那位是一位中年男士。"
+    ),
+    Exercise(
         id = "u85_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

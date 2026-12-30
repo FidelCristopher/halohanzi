@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab68Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u68_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "从此他很努力。",
+        targetPinyin = "Cóngcǐ tā hěn nǔlì.",
+        targetTranslation = "Sejak saat itu dia sangat giat.",
+        dialogueSpeakerText = "我每天收听广播。",
+        dialogueSpeakerPinyin = "Wǒ měitiān shōutīng guǎngbō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "努力。:nǔlì.", "从此:Cóngcǐ", "他:tā"),
+        correctAnswer = "从此,他,很,努力。",
+        audioToSpeak = "从此他很努力。"
+    ),
+    Exercise(
+        id = "u68_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天收听广播。",
+        targetPinyin = "Wǒ měitiān shōutīng guǎngbō.",
+        targetTranslation = "Saya mendengarkan siaran radio setiap hari.",
+        dialogueSpeakerText = "从此他很努力。",
+        dialogueSpeakerPinyin = "Cóngcǐ tā hěn nǔlì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "收听:shōutīng", "广播。:guǎngbō.", "每天:měitiān"),
+        correctAnswer = "我,每天,收听,广播。",
+        audioToSpeak = "我每天收听广播。"
+    ),
+    Exercise(
+        id = "u68_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "从此他很努力。",
+        targetPinyin = "Cóngcǐ tā hěn nǔlì.",
+        targetTranslation = "Sejak saat itu dia sangat giat.",
+        sentenceWithBlank = "____ 他 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("从此:Cóngcǐ", "努力。:nǔlì.", "很:hěn", "他:tā"),
+        correctAnswer = "从此,努力。",
+        audioToSpeak = "从此他很努力。"
+    ),
+    Exercise(
+        id = "u68_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天收听广播。",
+        targetPinyin = "Wǒ měitiān shōutīng guǎngbō.",
+        targetTranslation = "Saya mendengarkan siaran radio setiap hari.",
+        sentenceWithBlank = "____ 每天 收听 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "广播。:guǎngbō.", "收听:shōutīng", "每天:měitiān"),
+        correctAnswer = "我,广播。",
+        audioToSpeak = "我每天收听广播。"
+    ),
+    Exercise(
         id = "u68_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

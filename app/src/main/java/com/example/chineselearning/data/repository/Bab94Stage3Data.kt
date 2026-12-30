@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u94_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的气候很好。",
+        targetPinyin = "Zhèlǐ de qìhòu hěn hǎo.",
+        targetTranslation = "Iklim di sini sangat bagus.",
+        dialogueSpeakerText = "茶已经凉了。",
+        dialogueSpeakerPinyin = "Chá yǐjīng liáng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("气候:qìhòu", "这里:Zhèlǐ", "好。:hǎo.", "的:de", "很:hěn"),
+        correctAnswer = "这里,的,气候,很,好。",
+        audioToSpeak = "这里的气候很好。"
+    ),
+    Exercise(
+        id = "u94_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "茶已经凉了。",
+        targetPinyin = "Chá yǐjīng liáng le.",
+        targetTranslation = "Tehnya sudah dingin.",
+        dialogueSpeakerText = "这里的气候很好。",
+        dialogueSpeakerPinyin = "Zhèlǐ de qìhòu hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("凉:liáng", "了。:le.", "茶:Chá", "已经:yǐjīng"),
+        correctAnswer = "茶,已经,凉,了。",
+        audioToSpeak = "茶已经凉了。"
+    ),
+    Exercise(
+        id = "u94_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的气候很好。",
+        targetPinyin = "Zhèlǐ de qìhòu hěn hǎo.",
+        targetTranslation = "Iklim di sini sangat bagus.",
+        sentenceWithBlank = "____ 的 气候 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "好。:hǎo.", "气候:qìhòu", "的:de"),
+        correctAnswer = "这里,好。",
+        audioToSpeak = "这里的气候很好。"
+    ),
+    Exercise(
+        id = "u94_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "茶已经凉了。",
+        targetPinyin = "Chá yǐjīng liáng le.",
+        targetTranslation = "Tehnya sudah dingin.",
+        sentenceWithBlank = "____ 已经 凉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("茶:Chá", "了。:le.", "凉:liáng", "已经:yǐjīng"),
+        correctAnswer = "茶,了。",
+        audioToSpeak = "茶已经凉了。"
+    ),
+    Exercise(
         id = "u94_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

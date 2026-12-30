@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u17_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她丈夫是医生",
+        targetPinyin = "Tā zhàngfu shì yīshēng",
+        targetTranslation = "Suaminya adalah dokter.",
+        dialogueSpeakerText = "他妻子很温柔",
+        dialogueSpeakerPinyin = "Tā qīzi hěn wēnróu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("丈夫:zhàngfu", "她:Tā", "是:shì", "医生:yīshēng"),
+        correctAnswer = "她,丈夫,是,医生",
+        audioToSpeak = "她丈夫是医生。"
+    ),
+    Exercise(
+        id = "u17_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他妻子很温柔",
+        targetPinyin = "Tā qīzi hěn wēnróu",
+        targetTranslation = "Istrinya sangat lembut.",
+        dialogueSpeakerText = "她丈夫是医生",
+        dialogueSpeakerPinyin = "Tā zhàngfu shì yīshēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("妻子:qīzi", "他:Tā", "温柔:wēnróu", "很:hěn"),
+        correctAnswer = "他,妻子,很,温柔",
+        audioToSpeak = "他妻子很温柔。"
+    ),
+    Exercise(
+        id = "u17_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她丈夫是医生",
+        targetPinyin = "Tā zhàngfu shì yīshēng",
+        targetTranslation = "Suaminya adalah dokter.",
+        sentenceWithBlank = "____ 丈夫 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "医生:yīshēng", "丈夫:zhàngfu", "是:shì"),
+        correctAnswer = "她,医生",
+        audioToSpeak = "她丈夫是医生。"
+    ),
+    Exercise(
+        id = "u17_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他妻子很温柔",
+        targetPinyin = "Tā qīzi hěn wēnróu",
+        targetTranslation = "Istrinya sangat lembut.",
+        sentenceWithBlank = "____ 妻子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "温柔:wēnróu", "妻子:qīzi", "很:hěn"),
+        correctAnswer = "他,温柔",
+        audioToSpeak = "他妻子很温柔。"
+    ),
+    Exercise(
         id = "u17_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

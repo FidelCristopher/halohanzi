@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u218_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天来了万物复苏到处一片翠绿",
+        targetPinyin = "Chūntiān láile wànwù fùsū dàochù yípiàn cuìlǜ",
+        targetTranslation = "Musim semi tiba, segala makhluk bangkit, di mana-mana hijau segar.",
+        dialogueSpeakerText = "我们在院子里新种了三株桂花树",
+        dialogueSpeakerPinyin = "Wǒmen zài yuànzi lǐ xīn zhòng le sān zhū guìhuāshù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一片:yípiàn", "到处:dàochù", "春天:Chūntiān", "翠绿:cuìlǜ", "复苏:fùsū", "来了:láile", "万物:wànwù"),
+        correctAnswer = "春天,来了,万物,复苏,到处,一片,翠绿",
+        audioToSpeak = "春天来了万物复苏到处一片翠绿"
+    ),
+    Exercise(
+        id = "u218_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们在院子里新种了三株桂花树",
+        targetPinyin = "Wǒmen zài yuànzi lǐ xīn zhòng le sān zhū guìhuāshù",
+        targetTranslation = "Kami baru menanam tiga batang pohon osmanthus di halaman.",
+        dialogueSpeakerText = "春天来了万物复苏到处一片翠绿",
+        dialogueSpeakerPinyin = "Chūntiān láile wànwù fùsū dàochù yípiàn cuìlǜ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "里:lǐ", "种:zhòng", "新:xīn", "了:le", "株:zhū", "院子:yuànzi", "在:zài", "桂花树:guìhuāshù", "三:sān"),
+        correctAnswer = "我们,在,院子,里,新,种,了,三,株,桂花树",
+        audioToSpeak = "我们在院子里新种了三株桂花树"
+    ),
+    Exercise(
+        id = "u218_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天来了万物复苏到处一片翠绿",
+        targetPinyin = "Chūntiān láile wànwù fùsū dàochù yípiàn cuìlǜ",
+        targetTranslation = "Musim semi tiba, segala makhluk bangkit, di mana-mana hijau segar.",
+        sentenceWithBlank = "____ 来了 万物 复苏 到处 一片 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "翠绿:cuìlǜ", "一片:yípiàn", "到处:dàochù"),
+        correctAnswer = "春天,翠绿",
+        audioToSpeak = "春天来了万物复苏到处一片翠绿"
+    ),
+    Exercise(
+        id = "u218_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们在院子里新种了三株桂花树",
+        targetPinyin = "Wǒmen zài yuànzi lǐ xīn zhòng le sān zhū guìhuāshù",
+        targetTranslation = "Kami baru menanam tiga batang pohon osmanthus di halaman.",
+        sentenceWithBlank = "____ 在 院子 里 新 种 了 三 株 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "桂花树:guìhuāshù", "里:lǐ", "种:zhòng"),
+        correctAnswer = "我们,桂花树",
+        audioToSpeak = "我们在院子里新种了三株桂花树"
+    ),
+    Exercise(
         id = "u218_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

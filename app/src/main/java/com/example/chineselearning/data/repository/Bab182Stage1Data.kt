@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u182_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喝茶或是咖啡？",
+        targetPinyin = "Hē chá huòshì kāfēi?",
+        targetTranslation = "Minum teh atau kopi?",
+        dialogueSpeakerText = "老师及同学都来。",
+        dialogueSpeakerPinyin = "Lǎoshī jí tóngxué dōu lái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("或是:huòshì", "咖啡？:kāfēi?", "喝:Hē", "茶:chá"),
+        correctAnswer = "喝,茶,或是,咖啡？",
+        audioToSpeak = "喝茶或是咖啡？"
+    ),
+    Exercise(
+        id = "u182_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师及同学都来。",
+        targetPinyin = "Lǎoshī jí tóngxué dōu lái.",
+        targetTranslation = "Guru serta teman sekelas semuanya datang.",
+        dialogueSpeakerText = "喝茶或是咖啡？",
+        dialogueSpeakerPinyin = "Hē chá huòshì kāfēi?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "来。:lái.", "同学:tóngxué", "老师:Lǎoshī", "及:jí"),
+        correctAnswer = "老师,及,同学,都,来。",
+        audioToSpeak = "老师及同学都来。"
+    ),
+    Exercise(
+        id = "u182_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喝茶或是咖啡？",
+        targetPinyin = "Hē chá huòshì kāfēi?",
+        targetTranslation = "Minum teh atau kopi?",
+        sentenceWithBlank = "____ 茶 或是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喝:Hē", "咖啡？:kāfēi?", "或是:huòshì", "茶:chá"),
+        correctAnswer = "喝,咖啡？",
+        audioToSpeak = "喝茶或是咖啡？"
+    ),
+    Exercise(
+        id = "u182_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师及同学都来。",
+        targetPinyin = "Lǎoshī jí tóngxué dōu lái.",
+        targetTranslation = "Guru serta teman sekelas semuanya datang.",
+        sentenceWithBlank = "____ 及 同学 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "来。:lái.", "都:dōu", "同学:tóngxué"),
+        correctAnswer = "老师,来。",
+        audioToSpeak = "老师及同学都来。"
+    ),
+    Exercise(
         id = "u182_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

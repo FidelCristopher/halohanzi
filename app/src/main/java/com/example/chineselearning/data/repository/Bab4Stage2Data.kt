@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u4_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天星期几呀",
+        targetPinyin = "Jīntiān xīngqī jǐ ya",
+        targetTranslation = "Hari ini hari apa ya?",
+        dialogueSpeakerText = "星期天我休息一天",
+        dialogueSpeakerPinyin = "Xīngqītiān wǒ xiūxi yìtiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("呀:ya", "星期:xīngqī", "几:jǐ", "今天:Jīntiān"),
+        correctAnswer = "今天,星期,几,呀",
+        audioToSpeak = "今天星期几呀。"
+    ),
+    Exercise(
+        id = "u4_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "星期天我休息一天",
+        targetPinyin = "Xīngqītiān wǒ xiūxi yìtiān",
+        targetTranslation = "Hari Minggu saya istirahat seharian.",
+        dialogueSpeakerText = "今天星期几呀",
+        dialogueSpeakerPinyin = "Jīntiān xīngqī jǐ ya",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:wǒ", "星期天:Xīngqītiān", "休息:xiūxi", "一天:yìtiān"),
+        correctAnswer = "星期天,我,休息,一天",
+        audioToSpeak = "星期天我休息一天。"
+    ),
+    Exercise(
+        id = "u4_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天星期几呀",
+        targetPinyin = "Jīntiān xīngqī jǐ ya",
+        targetTranslation = "Hari ini hari apa ya?",
+        sentenceWithBlank = "____ 星期 几 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "呀:ya", "星期:xīngqī", "几:jǐ"),
+        correctAnswer = "今天,呀",
+        audioToSpeak = "今天星期几呀。"
+    ),
+    Exercise(
+        id = "u4_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "星期天我休息一天",
+        targetPinyin = "Xīngqītiān wǒ xiūxi yìtiān",
+        targetTranslation = "Hari Minggu saya istirahat seharian.",
+        sentenceWithBlank = "____ 我 休息 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("星期天:Xīngqītiān", "一天:yìtiān", "我:wǒ", "休息:xiūxi"),
+        correctAnswer = "星期天,一天",
+        audioToSpeak = "星期天我休息一天。"
+    ),
+    Exercise(
         id = "u4_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

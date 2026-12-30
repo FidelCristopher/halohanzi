@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u59_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "火车将要开了。",
+        targetPinyin = "Huǒchē jiāngyào kāi le.",
+        targetTranslation = "Kereta akan segera berangkat.",
+        dialogueSpeakerText = "这里安全性很高。",
+        dialogueSpeakerPinyin = "Zhèlǐ ānquán xìng hěn gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开:kāi", "了。:le.", "将要:jiāngyào", "火车:Huǒchē"),
+        correctAnswer = "火车,将要,开,了。",
+        audioToSpeak = "火车将要开了。"
+    ),
+    Exercise(
+        id = "u59_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里安全性很高。",
+        targetPinyin = "Zhèlǐ ānquán xìng hěn gāo.",
+        targetTranslation = "Tingkat keamanan di sini sangat tinggi.",
+        dialogueSpeakerText = "火车将要开了。",
+        dialogueSpeakerPinyin = "Huǒchē jiāngyào kāi le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "性:xìng", "这里:Zhèlǐ", "安全:ānquán", "高。:gāo."),
+        correctAnswer = "这里,安全,性,很,高。",
+        audioToSpeak = "这里安全性很高。"
+    ),
+    Exercise(
+        id = "u59_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "火车将要开了。",
+        targetPinyin = "Huǒchē jiāngyào kāi le.",
+        targetTranslation = "Kereta akan segera berangkat.",
+        sentenceWithBlank = "____ 将要 开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("火车:Huǒchē", "了。:le.", "开:kāi", "将要:jiāngyào"),
+        correctAnswer = "火车,了。",
+        audioToSpeak = "火车将要开了。"
+    ),
+    Exercise(
+        id = "u59_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里安全性很高。",
+        targetPinyin = "Zhèlǐ ānquán xìng hěn gāo.",
+        targetTranslation = "Tingkat keamanan di sini sangat tinggi.",
+        sentenceWithBlank = "____ 安全 性 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "高。:gāo.", "很:hěn", "性:xìng"),
+        correctAnswer = "这里,高。",
+        audioToSpeak = "这里安全性很高。"
+    ),
+    Exercise(
         id = "u59_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

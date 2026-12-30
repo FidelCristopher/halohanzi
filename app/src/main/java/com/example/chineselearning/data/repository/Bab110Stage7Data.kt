@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u110_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件衣服刚好。",
+        targetPinyin = "Zhè jiàn yīfu gānghǎo.",
+        targetTranslation = "Baju ini ukurannya pas sekali.",
+        dialogueSpeakerText = "请尽快回来。",
+        dialogueSpeakerPinyin = "Qǐng jǐnkuài huílái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("刚好。:gānghǎo.", "这:Zhè", "件:jiàn", "衣服:yīfu"),
+        correctAnswer = "这,件,衣服,刚好。",
+        audioToSpeak = "这件衣服刚好。"
+    ),
+    Exercise(
+        id = "u110_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请尽快回来。",
+        targetPinyin = "Qǐng jǐnkuài huílái.",
+        targetTranslation = "Tolong pulang secepat mungkin.",
+        dialogueSpeakerText = "这件衣服刚好。",
+        dialogueSpeakerPinyin = "Zhè jiàn yīfu gānghǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("尽快:jǐnkuài", "回来。:huílái.", "请:Qǐng"),
+        correctAnswer = "请,尽快,回来。",
+        audioToSpeak = "请尽快回来。"
+    ),
+    Exercise(
+        id = "u110_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件衣服刚好。",
+        targetPinyin = "Zhè jiàn yīfu gānghǎo.",
+        targetTranslation = "Baju ini ukurannya pas sekali.",
+        sentenceWithBlank = "____ 件 衣服 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "刚好。:gānghǎo.", "件:jiàn", "衣服:yīfu"),
+        correctAnswer = "这,刚好。",
+        audioToSpeak = "这件衣服刚好。"
+    ),
+    Exercise(
+        id = "u110_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请尽快回来。",
+        targetPinyin = "Qǐng jǐnkuài huílái.",
+        targetTranslation = "Tolong pulang secepat mungkin.",
+        sentenceWithBlank = "____ 尽快 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "回来。:huílái.", "尽快:jǐnkuài", "刚好。:gānghǎo."),
+        correctAnswer = "请,回来。",
+        audioToSpeak = "请尽快回来。"
+    ),
+    Exercise(
         id = "u110_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

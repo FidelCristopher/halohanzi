@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab118Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u118_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师强调了安全。",
+        targetPinyin = "Lǎoshī qiángdiào le ānquán.",
+        targetTranslation = "Guru menekankan keselamatan.",
+        dialogueSpeakerText = "大家纷纷表示同意。",
+        dialogueSpeakerPinyin = "Dàjiā fēnfēn biǎoshì tóngyì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老师:Lǎoshī", "了:le", "强调:qiángdiào", "安全。:ānquán."),
+        correctAnswer = "老师,强调,了,安全。",
+        audioToSpeak = "老师强调了安全。"
+    ),
+    Exercise(
+        id = "u118_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家纷纷表示同意。",
+        targetPinyin = "Dàjiā fēnfēn biǎoshì tóngyì.",
+        targetTranslation = "Semua orang satu per satu menyatakan setuju.",
+        dialogueSpeakerText = "老师强调了安全。",
+        dialogueSpeakerPinyin = "Lǎoshī qiángdiào le ānquán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大家:Dàjiā", "纷纷:fēnfēn", "表示:biǎoshì", "同意。:tóngyì."),
+        correctAnswer = "大家,纷纷,表示,同意。",
+        audioToSpeak = "大家纷纷表示同意。"
+    ),
+    Exercise(
+        id = "u118_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师强调了安全。",
+        targetPinyin = "Lǎoshī qiángdiào le ānquán.",
+        targetTranslation = "Guru menekankan keselamatan.",
+        sentenceWithBlank = "____ 强调 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "安全。:ānquán.", "了:le", "强调:qiángdiào"),
+        correctAnswer = "老师,安全。",
+        audioToSpeak = "老师强调了安全。"
+    ),
+    Exercise(
+        id = "u118_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家纷纷表示同意。",
+        targetPinyin = "Dàjiā fēnfēn biǎoshì tóngyì.",
+        targetTranslation = "Semua orang satu per satu menyatakan setuju.",
+        sentenceWithBlank = "____ 纷纷 表示 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "同意。:tóngyì.", "纷纷:fēnfēn", "表示:biǎoshì"),
+        correctAnswer = "大家,同意。",
+        audioToSpeak = "大家纷纷表示同意。"
+    ),
+    Exercise(
         id = "u118_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

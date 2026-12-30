@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u16_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家晚上好呀",
+        targetPinyin = "Dàjiā wǎnshang hǎo ya",
+        targetTranslation = "Selamat malam semuanya.",
+        dialogueSpeakerText = "我们都喜欢中文",
+        dialogueSpeakerPinyin = "Wǒmen dōu xǐhuan Zhōngwén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("晚上:wǎnshang", "大家:Dàjiā", "好:hǎo", "呀:ya"),
+        correctAnswer = "大家,晚上,好,呀",
+        audioToSpeak = "大家晚上好呀。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们都喜欢中文",
+        targetPinyin = "Wǒmen dōu xǐhuan Zhōngwén",
+        targetTranslation = "Kami semua suka bahasa Mandarin.",
+        dialogueSpeakerText = "大家晚上好呀",
+        dialogueSpeakerPinyin = "Dàjiā wǎnshang hǎo ya",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中文:Zhōngwén", "喜欢:xǐhuan", "我们:Wǒmen", "都:dōu"),
+        correctAnswer = "我们,都,喜欢,中文",
+        audioToSpeak = "我们都喜欢中文。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家晚上好呀",
+        targetPinyin = "Dàjiā wǎnshang hǎo ya",
+        targetTranslation = "Selamat malam semuanya.",
+        sentenceWithBlank = "____ 晚上 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "呀:ya", "晚上:wǎnshang", "好:hǎo"),
+        correctAnswer = "大家,呀",
+        audioToSpeak = "大家晚上好呀。"
+    ),
+    Exercise(
+        id = "u16_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们都喜欢中文",
+        targetPinyin = "Wǒmen dōu xǐhuan Zhōngwén",
+        targetTranslation = "Kami semua suka bahasa Mandarin.",
+        sentenceWithBlank = "____ 都 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "中文:Zhōngwén", "喜欢:xǐhuan", "都:dōu"),
+        correctAnswer = "我们,中文",
+        audioToSpeak = "我们都喜欢中文。"
+    ),
+    Exercise(
         id = "u16_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u221_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学习语言需要持久的耐心和坚持",
+        targetPinyin = "Xuéxí yǔyán xūyào chíjiǔ de nàixīn hé jiānchí",
+        targetTranslation = "Belajar bahasa membutuhkan kesabaran dan ketekunan jangka panjang.",
+        dialogueSpeakerText = "持有学生证参观博物馆可以买半价票",
+        dialogueSpeakerPinyin = "Chíyǒu xuéshengzhèng cānguān bówùguǎn kěyǐ mǎi bànjiàpiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("语言:yǔyán", "学习:Xuéxí", "耐心:nàixīn", "持久:chíjiǔ", "坚持:jiānchí", "和:hé", "的:de", "需要:xūyào"),
+        correctAnswer = "学习,语言,需要,持久,的,耐心,和,坚持",
+        audioToSpeak = "学习语言需要持久的耐心和坚持"
+    ),
+    Exercise(
+        id = "u221_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "持有学生证参观博物馆可以买半价票",
+        targetPinyin = "Chíyǒu xuéshengzhèng cānguān bówùguǎn kěyǐ mǎi bànjiàpiào",
+        targetTranslation = "Pemegang kartu pelajar bisa membeli tiket setengah harga di museum.",
+        dialogueSpeakerText = "学习语言需要持久的耐心和坚持",
+        dialogueSpeakerPinyin = "Xuéxí yǔyán xūyào chíjiǔ de nàixīn hé jiānchí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("买:mǎi", "参观:cānguān", "学生证:xuéshengzhèng", "半价票:bànjiàpiào", "可以:kěyǐ", "博物馆:bówùguǎn", "持有:Chíyǒu"),
+        correctAnswer = "持有,学生证,参观,博物馆,可以,买,半价票",
+        audioToSpeak = "持有学生证参观博物馆可以买半价票"
+    ),
+    Exercise(
+        id = "u221_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学习语言需要持久的耐心和坚持",
+        targetPinyin = "Xuéxí yǔyán xūyào chíjiǔ de nàixīn hé jiānchí",
+        targetTranslation = "Belajar bahasa membutuhkan kesabaran dan ketekunan jangka panjang.",
+        sentenceWithBlank = "____ 语言 需要 持久 的 耐心 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学习:Xuéxí", "坚持:jiānchí", "语言:yǔyán", "耐心:nàixīn"),
+        correctAnswer = "学习,坚持",
+        audioToSpeak = "学习语言需要持久的耐心和坚持"
+    ),
+    Exercise(
+        id = "u221_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "持有学生证参观博物馆可以买半价票",
+        targetPinyin = "Chíyǒu xuéshengzhèng cānguān bówùguǎn kěyǐ mǎi bànjiàpiào",
+        targetTranslation = "Pemegang kartu pelajar bisa membeli tiket setengah harga di museum.",
+        sentenceWithBlank = "____ 学生证 参观 博物馆 可以 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("持有:Chíyǒu", "半价票:bànjiàpiào", "买:mǎi", "参观:cānguān"),
+        correctAnswer = "持有,半价票",
+        audioToSpeak = "持有学生证参观博物馆可以买半价票"
+    ),
+    Exercise(
         id = "u221_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

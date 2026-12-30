@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u146_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去博物馆。",
+        targetPinyin = "Wǒmen qù bówùguǎn.",
+        targetTranslation = "Kami pergi ke museum.",
+        dialogueSpeakerText = "孩子上幼儿园了。",
+        dialogueSpeakerPinyin = "Háizi shàng yòu’éryuán le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "博物馆。:bówùguǎn.", "去:qù"),
+        correctAnswer = "我们,去,博物馆。",
+        audioToSpeak = "我们去博物馆。"
+    ),
+    Exercise(
+        id = "u146_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子上幼儿园了。",
+        targetPinyin = "Háizi shàng yòu’éryuán le.",
+        targetTranslation = "Anak itu sudah masuk taman kanak-kanak.",
+        dialogueSpeakerText = "我们去博物馆。",
+        dialogueSpeakerPinyin = "Wǒmen qù bówùguǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "幼儿园:yòu’éryuán", "孩子:Háizi", "上:shàng"),
+        correctAnswer = "孩子,上,幼儿园,了。",
+        audioToSpeak = "孩子上幼儿园了。"
+    ),
+    Exercise(
+        id = "u146_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去博物馆。",
+        targetPinyin = "Wǒmen qù bówùguǎn.",
+        targetTranslation = "Kami pergi ke museum.",
+        sentenceWithBlank = "____ 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "博物馆。:bówùguǎn.", "去:qù", "了。:le."),
+        correctAnswer = "我们,博物馆。",
+        audioToSpeak = "我们去博物馆。"
+    ),
+    Exercise(
+        id = "u146_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子上幼儿园了。",
+        targetPinyin = "Háizi shàng yòu’éryuán le.",
+        targetTranslation = "Anak itu sudah masuk taman kanak-kanak.",
+        sentenceWithBlank = "____ 上 幼儿园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "了。:le.", "幼儿园:yòu’éryuán", "上:shàng"),
+        correctAnswer = "孩子,了。",
+        audioToSpeak = "孩子上幼儿园了。"
+    ),
+    Exercise(
         id = "u146_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u115_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小白兔子很可爱。",
+        targetPinyin = "Xiǎobái tùzi hěn kě'ài.",
+        targetTranslation = "Kelinci putih kecil sangat lucu.",
+        dialogueSpeakerText = "鸭子会游泳。",
+        dialogueSpeakerPinyin = "Yāzi huì yóuyǒng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "小白:Xiǎobái", "可爱。:kě'ài.", "兔子:tùzi"),
+        correctAnswer = "小白,兔子,很,可爱。",
+        audioToSpeak = "小白兔子很可爱。"
+    ),
+    Exercise(
+        id = "u115_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "鸭子会游泳。",
+        targetPinyin = "Yāzi huì yóuyǒng.",
+        targetTranslation = "Bebek bisa berenang.",
+        dialogueSpeakerText = "小白兔子很可爱。",
+        dialogueSpeakerPinyin = "Xiǎobái tùzi hěn kě'ài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "鸭子:Yāzi", "游泳。:yóuyǒng."),
+        correctAnswer = "鸭子,会,游泳。",
+        audioToSpeak = "鸭子会游泳。"
+    ),
+    Exercise(
+        id = "u115_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小白兔子很可爱。",
+        targetPinyin = "Xiǎobái tùzi hěn kě'ài.",
+        targetTranslation = "Kelinci putih kecil sangat lucu.",
+        sentenceWithBlank = "____ 兔子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小白:Xiǎobái", "可爱。:kě'ài.", "很:hěn", "兔子:tùzi"),
+        correctAnswer = "小白,可爱。",
+        audioToSpeak = "小白兔子很可爱。"
+    ),
+    Exercise(
+        id = "u115_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "鸭子会游泳。",
+        targetPinyin = "Yāzi huì yóuyǒng.",
+        targetTranslation = "Bebek bisa berenang.",
+        sentenceWithBlank = "____ 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("鸭子:Yāzi", "游泳。:yóuyǒng.", "会:huì", "很:hěn"),
+        correctAnswer = "鸭子,游泳。",
+        audioToSpeak = "鸭子会游泳。"
+    ),
+    Exercise(
         id = "u115_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

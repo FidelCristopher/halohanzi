@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab41Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u41_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "语言是沟通的桥梁",
+        targetPinyin = "Yǔyán shì gōutōng de qiáoliáng",
+        targetTranslation = "Bahasa adalah jembatan komunikasi.",
+        dialogueSpeakerText = "这句话说得真好",
+        dialogueSpeakerPinyin = "Zhèjù huàshuō de zhēn hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "沟通:gōutōng", "是:shì", "语言:Yǔyán", "桥梁:qiáoliáng"),
+        correctAnswer = "语言,是,沟通,的,桥梁",
+        audioToSpeak = "语言是沟通的桥梁。"
+    ),
+    Exercise(
+        id = "u41_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这句话说得真好",
+        targetPinyin = "Zhèjù huàshuō de zhēn hǎo",
+        targetTranslation = "Kalimat ini diucapkan dengan sangat tepat.",
+        dialogueSpeakerText = "语言是沟通的桥梁",
+        dialogueSpeakerPinyin = "Yǔyán shì gōutōng de qiáoliáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "话说:huàshuō", "真:zhēn", "得:de", "这句:Zhèjù"),
+        correctAnswer = "这句,话说,得,真,好",
+        audioToSpeak = "这句话说得真好。"
+    ),
+    Exercise(
+        id = "u41_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "语言是沟通的桥梁",
+        targetPinyin = "Yǔyán shì gōutōng de qiáoliáng",
+        targetTranslation = "Bahasa adalah jembatan komunikasi.",
+        sentenceWithBlank = "____ 是 沟通 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("语言:Yǔyán", "桥梁:qiáoliáng", "的:de", "沟通:gōutōng"),
+        correctAnswer = "语言,桥梁",
+        audioToSpeak = "语言是沟通的桥梁。"
+    ),
+    Exercise(
+        id = "u41_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这句话说得真好",
+        targetPinyin = "Zhèjù huàshuō de zhēn hǎo",
+        targetTranslation = "Kalimat ini diucapkan dengan sangat tepat.",
+        sentenceWithBlank = "____ 话说 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这句:Zhèjù", "好:hǎo", "话说:huàshuō", "真:zhēn"),
+        correctAnswer = "这句,好",
+        audioToSpeak = "这句话说得真好。"
+    ),
+    Exercise(
         id = "u41_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u265_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年轻一代正在用新方式传承传统文化",
+        targetPinyin = "Niánqīng yídài zhèngzài yòngxīn fāngshì chuánchéng chuántǒng wénhuà",
+        targetTranslation = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru.",
+        dialogueSpeakerText = "我们可以借鉴别人的成功经验少走弯路",
+        dialogueSpeakerPinyin = "Wǒmenkěyǐ jièjiàn biérén de chénggōng jīngyàn shǎozǒu wānlù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("用新:yòngxīn", "方式:fāngshì", "年轻:Niánqīng", "正在:zhèngzài", "传统:chuántǒng", "一代:yídài", "文化:wénhuà", "传承:chuánchéng"),
+        correctAnswer = "年轻,一代,正在,用新,方式,传承,传统,文化",
+        audioToSpeak = "年轻一代正在用新方式传承传统文化。"
+    ),
+    Exercise(
+        id = "u265_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们可以借鉴别人的成功经验少走弯路",
+        targetPinyin = "Wǒmenkěyǐ jièjiàn biérén de chénggōng jīngyàn shǎozǒu wānlù",
+        targetTranslation = "Kita dapat mengambil pelajaran dari pengalaman sukses orang lain.",
+        dialogueSpeakerText = "年轻一代正在用新方式传承传统文化",
+        dialogueSpeakerPinyin = "Niánqīng yídài zhèngzài yòngxīn fāngshì chuánchéng chuántǒng wénhuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("成功:chénggōng", "弯路:wānlù", "我们可以:Wǒmenkěyǐ", "别人:biérén", "借鉴:jièjiàn", "的:de", "少走:shǎozǒu", "经验:jīngyàn"),
+        correctAnswer = "我们可以,借鉴,别人,的,成功,经验,少走,弯路",
+        audioToSpeak = "我们可以借鉴别人的成功经验少走弯路。"
+    ),
+    Exercise(
+        id = "u265_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年轻一代正在用新方式传承传统文化",
+        targetPinyin = "Niánqīng yídài zhèngzài yòngxīn fāngshì chuánchéng chuántǒng wénhuà",
+        targetTranslation = "Generasi muda sedang melestarikan budaya tradisional dengan cara baru.",
+        sentenceWithBlank = "____ 一代 正在 用新 方式 传承 传统 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年轻:Niánqīng", "文化:wénhuà", "用新:yòngxīn", "方式:fāngshì"),
+        correctAnswer = "年轻,文化",
+        audioToSpeak = "年轻一代正在用新方式传承传统文化。"
+    ),
+    Exercise(
+        id = "u265_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们可以借鉴别人的成功经验少走弯路",
+        targetPinyin = "Wǒmenkěyǐ jièjiàn biérén de chénggōng jīngyàn shǎozǒu wānlù",
+        targetTranslation = "Kita dapat mengambil pelajaran dari pengalaman sukses orang lain.",
+        sentenceWithBlank = "____ 借鉴 别人 的 成功 经验 少走 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们可以:Wǒmenkěyǐ", "弯路:wānlù", "成功:chénggōng", "别人:biérén"),
+        correctAnswer = "我们可以,弯路",
+        audioToSpeak = "我们可以借鉴别人的成功经验少走弯路。"
+    ),
+    Exercise(
         id = "u265_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

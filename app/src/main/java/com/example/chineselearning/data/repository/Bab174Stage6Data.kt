@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab174Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u174_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我找中介租房。",
+        targetPinyin = "Wǒ zhǎo zhōngjiè zūfáng.",
+        targetTranslation = "Saya mencari agen untuk menyewa rumah.",
+        dialogueSpeakerText = "他能承受压力。",
+        dialogueSpeakerPinyin = "Tā néng chéngshòu yālì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中介:zhōngjiè", "我:Wǒ", "租房。:zūfáng.", "找:zhǎo"),
+        correctAnswer = "我,找,中介,租房。",
+        audioToSpeak = "我找中介租房。"
+    ),
+    Exercise(
+        id = "u174_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他能承受压力。",
+        targetPinyin = "Tā néng chéngshòu yālì.",
+        targetTranslation = "Dia bisa menanggung tekanan.",
+        dialogueSpeakerText = "我找中介租房。",
+        dialogueSpeakerPinyin = "Wǒ zhǎo zhōngjiè zūfáng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("承受:chéngshòu", "他:Tā", "压力。:yālì.", "能:néng"),
+        correctAnswer = "他,能,承受,压力。",
+        audioToSpeak = "他能承受压力。"
+    ),
+    Exercise(
+        id = "u174_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我找中介租房。",
+        targetPinyin = "Wǒ zhǎo zhōngjiè zūfáng.",
+        targetTranslation = "Saya mencari agen untuk menyewa rumah.",
+        sentenceWithBlank = "____ 找 中介 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "租房。:zūfáng.", "中介:zhōngjiè", "找:zhǎo"),
+        correctAnswer = "我,租房。",
+        audioToSpeak = "我找中介租房。"
+    ),
+    Exercise(
+        id = "u174_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他能承受压力。",
+        targetPinyin = "Tā néng chéngshòu yālì.",
+        targetTranslation = "Dia bisa menanggung tekanan.",
+        sentenceWithBlank = "____ 能 承受 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "压力。:yālì.", "承受:chéngshòu", "能:néng"),
+        correctAnswer = "他,压力。",
+        audioToSpeak = "他能承受压力。"
+    ),
+    Exercise(
         id = "u174_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

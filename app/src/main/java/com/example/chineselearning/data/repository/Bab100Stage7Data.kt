@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u100_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那里有一棵树。",
+        targetPinyin = "Nàlǐ yǒu yì kē shù.",
+        targetTranslation = "Di sana ada sebatang pohon.",
+        dialogueSpeakerText = "会议将明天开始。",
+        dialogueSpeakerPinyin = "Huìyì jiāng míngtiān kāishǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "一:yì", "那里:Nàlǐ", "棵:kē", "树。:shù."),
+        correctAnswer = "那里,有,一,棵,树。",
+        audioToSpeak = "那里有一棵树。"
+    ),
+    Exercise(
+        id = "u100_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "会议将明天开始。",
+        targetPinyin = "Huìyì jiāng míngtiān kāishǐ.",
+        targetTranslation = "Rapat akan dimulai besok.",
+        dialogueSpeakerText = "那里有一棵树。",
+        dialogueSpeakerPinyin = "Nàlǐ yǒu yì kē shù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("将:jiāng", "开始。:kāishǐ.", "明天:míngtiān", "会议:Huìyì"),
+        correctAnswer = "会议,将,明天,开始。",
+        audioToSpeak = "会议将明天开始。"
+    ),
+    Exercise(
+        id = "u100_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那里有一棵树。",
+        targetPinyin = "Nàlǐ yǒu yì kē shù.",
+        targetTranslation = "Di sana ada sebatang pohon.",
+        sentenceWithBlank = "____ 有 一 棵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那里:Nàlǐ", "树。:shù.", "有:yǒu", "一:yì"),
+        correctAnswer = "那里,树。",
+        audioToSpeak = "那里有一棵树。"
+    ),
+    Exercise(
+        id = "u100_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "会议将明天开始。",
+        targetPinyin = "Huìyì jiāng míngtiān kāishǐ.",
+        targetTranslation = "Rapat akan dimulai besok.",
+        sentenceWithBlank = "____ 将 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("会议:Huìyì", "开始。:kāishǐ.", "将:jiāng", "明天:míngtiān"),
+        correctAnswer = "会议,开始。",
+        audioToSpeak = "会议将明天开始。"
+    ),
+    Exercise(
         id = "u100_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

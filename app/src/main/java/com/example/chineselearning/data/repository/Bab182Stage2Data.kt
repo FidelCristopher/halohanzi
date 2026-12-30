@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u182_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们是同班同学。",
+        targetPinyin = "Wǒmen shì tóng bān tóngxué.",
+        targetTranslation = "Kami adalah teman sekelas.",
+        dialogueSpeakerText = "下雨因而路很滑。",
+        dialogueSpeakerPinyin = "Xiàyǔ yīn’ér lù hěn huá.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "同:tóng", "我们:Wǒmen", "班:bān", "同学。:tóngxué."),
+        correctAnswer = "我们,是,同,班,同学。",
+        audioToSpeak = "我们是同班同学。"
+    ),
+    Exercise(
+        id = "u182_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下雨因而路很滑。",
+        targetPinyin = "Xiàyǔ yīn’ér lù hěn huá.",
+        targetTranslation = "Turun hujan sehingga jalan sangat licin.",
+        dialogueSpeakerText = "我们是同班同学。",
+        dialogueSpeakerPinyin = "Wǒmen shì tóng bān tóngxué.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下雨:Xiàyǔ", "因而:yīn’ér", "很:hěn", "路:lù", "滑。:huá."),
+        correctAnswer = "下雨,因而,路,很,滑。",
+        audioToSpeak = "下雨因而路很滑。"
+    ),
+    Exercise(
+        id = "u182_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们是同班同学。",
+        targetPinyin = "Wǒmen shì tóng bān tóngxué.",
+        targetTranslation = "Kami adalah teman sekelas.",
+        sentenceWithBlank = "____ 是 同 班 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "同学。:tóngxué.", "是:shì", "同:tóng"),
+        correctAnswer = "我们,同学。",
+        audioToSpeak = "我们是同班同学。"
+    ),
+    Exercise(
+        id = "u182_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下雨因而路很滑。",
+        targetPinyin = "Xiàyǔ yīn’ér lù hěn huá.",
+        targetTranslation = "Turun hujan sehingga jalan sangat licin.",
+        sentenceWithBlank = "____ 因而 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下雨:Xiàyǔ", "滑。:huá.", "因而:yīn’ér", "很:hěn"),
+        correctAnswer = "下雨,滑。",
+        audioToSpeak = "下雨因而路很滑。"
+    ),
+    Exercise(
         id = "u182_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

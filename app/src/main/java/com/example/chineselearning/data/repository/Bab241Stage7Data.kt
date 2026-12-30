@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab241Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u241_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "走路时要挺起胸保持良好姿势",
+        targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
+        targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+        dialogueSpeakerText = "多吃蔬菜有助于保护血管健康",
+        dialogueSpeakerPinyin = "Duō chī shūcài yǒuzhùyú bǎohù xuèguǎn jiànkāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("挺起:tǐngqǐ", "良好:liánghǎo", "时:shí", "要:yào", "走路:Zǒulù", "胸:xiōng", "保持:bǎochí", "姿势:zīshì"),
+        correctAnswer = "走路,时,要,挺起,胸,保持,良好,姿势",
+        audioToSpeak = "走路时要挺起胸保持良好姿势。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多吃蔬菜有助于保护血管健康",
+        targetPinyin = "Duō chī shūcài yǒuzhùyú bǎohù xuèguǎn jiànkāng",
+        targetTranslation = "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
+        dialogueSpeakerText = "走路时要挺起胸保持良好姿势",
+        dialogueSpeakerPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("蔬菜:shūcài", "有助于:yǒuzhùyú", "血管:xuèguǎn", "吃:chī", "保护:bǎohù", "健康:jiànkāng", "多:Duō"),
+        correctAnswer = "多,吃,蔬菜,有助于,保护,血管,健康",
+        audioToSpeak = "多吃蔬菜有助于保护血管健康。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "走路时要挺起胸保持良好姿势",
+        targetPinyin = "Zǒulù shí yào tǐngqǐ xiōng bǎochí liánghǎo zīshì",
+        targetTranslation = "Saat berjalan, busungkan dada untuk menjaga postur tubuh yang baik.",
+        sentenceWithBlank = "____ 时 要 挺起 胸 保持 良好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("走路:Zǒulù", "姿势:zīshì", "挺起:tǐngqǐ", "良好:liánghǎo"),
+        correctAnswer = "走路,姿势",
+        audioToSpeak = "走路时要挺起胸保持良好姿势。"
+    ),
+    Exercise(
+        id = "u241_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多吃蔬菜有助于保护血管健康",
+        targetPinyin = "Duō chī shūcài yǒuzhùyú bǎohù xuèguǎn jiànkāng",
+        targetTranslation = "Banyak makan sayuran membantu menjaga kesehatan pembuluh darah.",
+        sentenceWithBlank = "____ 吃 蔬菜 有助于 保护 血管 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "健康:jiànkāng", "蔬菜:shūcài", "有助于:yǒuzhùyú"),
+        correctAnswer = "多,健康",
+        audioToSpeak = "多吃蔬菜有助于保护血管健康。"
+    ),
+    Exercise(
         id = "u241_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

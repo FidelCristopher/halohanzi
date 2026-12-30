@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab251Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u251_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过认真筛选我们找到合适的供应商",
+        targetPinyin = "Jīngguò rènzhēn shāixuǎn wǒmen zhǎodào héshìde gōngyìngshāng",
+        targetTranslation = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat.",
+        dialogueSpeakerText = "学校正在选拔参加演讲比赛的选手",
+        dialogueSpeakerPinyin = "Xuéxiào zhèngzài xuǎnbá cānjiā yǎnjiǎng bǐsài de xuǎnshǒu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("经过:Jīngguò", "供应商:gōngyìngshāng", "合适的:héshìde", "我们:wǒmen", "找到:zhǎodào", "认真:rènzhēn", "筛选:shāixuǎn"),
+        correctAnswer = "经过,认真,筛选,我们,找到,合适的,供应商",
+        audioToSpeak = "经过认真筛选我们找到合适的供应商。"
+    ),
+    Exercise(
+        id = "u251_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学校正在选拔参加演讲比赛的选手",
+        targetPinyin = "Xuéxiào zhèngzài xuǎnbá cānjiā yǎnjiǎng bǐsài de xuǎnshǒu",
+        targetTranslation = "Sekolah sedang menyeleksi peserta untuk lomba pidato.",
+        dialogueSpeakerText = "经过认真筛选我们找到合适的供应商",
+        dialogueSpeakerPinyin = "Jīngguò rènzhēn shāixuǎn wǒmen zhǎodào héshìde gōngyìngshāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("参加:cānjiā", "学校:Xuéxiào", "的:de", "选拔:xuǎnbá", "演讲:yǎnjiǎng", "选手:xuǎnshǒu", "正在:zhèngzài", "比赛:bǐsài"),
+        correctAnswer = "学校,正在,选拔,参加,演讲,比赛,的,选手",
+        audioToSpeak = "学校正在选拔参加演讲比赛的选手。"
+    ),
+    Exercise(
+        id = "u251_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过认真筛选我们找到合适的供应商",
+        targetPinyin = "Jīngguò rènzhēn shāixuǎn wǒmen zhǎodào héshìde gōngyìngshāng",
+        targetTranslation = "Setelah penyaringan cermat, kami menemukan pemasok yang tepat.",
+        sentenceWithBlank = "____ 认真 筛选 我们 找到 合适的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "供应商:gōngyìngshāng", "合适的:héshìde", "我们:wǒmen"),
+        correctAnswer = "经过,供应商",
+        audioToSpeak = "经过认真筛选我们找到合适的供应商。"
+    ),
+    Exercise(
+        id = "u251_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学校正在选拔参加演讲比赛的选手",
+        targetPinyin = "Xuéxiào zhèngzài xuǎnbá cānjiā yǎnjiǎng bǐsài de xuǎnshǒu",
+        targetTranslation = "Sekolah sedang menyeleksi peserta untuk lomba pidato.",
+        sentenceWithBlank = "____ 正在 选拔 参加 演讲 比赛 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学校:Xuéxiào", "选手:xuǎnshǒu", "参加:cānjiā", "的:de"),
+        correctAnswer = "学校,选手",
+        audioToSpeak = "学校正在选拔参加演讲比赛的选手。"
+    ),
+    Exercise(
         id = "u251_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

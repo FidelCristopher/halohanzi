@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u270_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经历过挫折后他变得更加成熟坚强",
+        targetPinyin = "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng",
+        targetTranslation = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.",
+        dialogueSpeakerText = "今年夏天的气温比以往稍微凉爽一点",
+        dialogueSpeakerPinyin = "Jīnnián xiàtiānde qìwēn bǐ yǐwǎng shāowēi liángshuǎng yìdiǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("挫折:cuòzhé", "后他:hòutā", "更加:gèngjiā", "过:guò", "变得:biànde", "坚强:jiānqiáng", "经历:Jīnglì", "成熟:chéngshú"),
+        correctAnswer = "经历,过,挫折,后他,变得,更加,成熟,坚强",
+        audioToSpeak = "经历过挫折后他变得更加成熟坚强。"
+    ),
+    Exercise(
+        id = "u270_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年夏天的气温比以往稍微凉爽一点",
+        targetPinyin = "Jīnnián xiàtiānde qìwēn bǐ yǐwǎng shāowēi liángshuǎng yìdiǎn",
+        targetTranslation = "Suhu musim panas tahun ini sedikit lebih sejuk dibanding sebelumnya.",
+        dialogueSpeakerText = "经历过挫折后他变得更加成熟坚强",
+        dialogueSpeakerPinyin = "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("夏天的:xiàtiānde", "稍微:shāowēi", "凉爽:liángshuǎng", "比:bǐ", "以往:yǐwǎng", "气温:qìwēn", "一点:yìdiǎn", "今年:Jīnnián"),
+        correctAnswer = "今年,夏天的,气温,比,以往,稍微,凉爽,一点",
+        audioToSpeak = "今年夏天的气温比以往稍微凉爽一点。"
+    ),
+    Exercise(
+        id = "u270_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经历过挫折后他变得更加成熟坚强",
+        targetPinyin = "Jīnglì guò cuòzhé hòutā biànde gèngjiā chéngshú jiānqiáng",
+        targetTranslation = "Setelah melewati rintangan, dia menjadi lebih dewasa dan tangguh.",
+        sentenceWithBlank = "____ 过 挫折 后他 变得 更加 成熟 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经历:Jīnglì", "坚强:jiānqiáng", "挫折:cuòzhé", "后他:hòutā"),
+        correctAnswer = "经历,坚强",
+        audioToSpeak = "经历过挫折后他变得更加成熟坚强。"
+    ),
+    Exercise(
+        id = "u270_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年夏天的气温比以往稍微凉爽一点",
+        targetPinyin = "Jīnnián xiàtiānde qìwēn bǐ yǐwǎng shāowēi liángshuǎng yìdiǎn",
+        targetTranslation = "Suhu musim panas tahun ini sedikit lebih sejuk dibanding sebelumnya.",
+        sentenceWithBlank = "____ 夏天的 气温 比 以往 稍微 凉爽 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "一点:yìdiǎn", "夏天的:xiàtiānde", "稍微:shāowēi"),
+        correctAnswer = "今年,一点",
+        audioToSpeak = "今年夏天的气温比以往稍微凉爽一点。"
+    ),
+    Exercise(
         id = "u270_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

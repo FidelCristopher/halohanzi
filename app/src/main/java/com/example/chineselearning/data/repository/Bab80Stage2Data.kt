@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u80_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你一定可以，加油！",
+        targetPinyin = "Nǐ yídìng kěyǐ, jiāyóu!",
+        targetTranslation = "Kamu pasti bisa, semangat!",
+        dialogueSpeakerText = "前面有一个加油站。",
+        dialogueSpeakerPinyin = "Qiánmiàn yǒu yígè jiāyóuzhàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("加油！:jiāyóu!", "可以，:kěyǐ,", "你:Nǐ", "一定:yídìng"),
+        correctAnswer = "你,一定,可以，,加油！",
+        audioToSpeak = "你一定可以，加油！"
+    ),
+    Exercise(
+        id = "u80_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面有一个加油站。",
+        targetPinyin = "Qiánmiàn yǒu yígè jiāyóuzhàn.",
+        targetTranslation = "Di depan ada sebuah pom bensin.",
+        dialogueSpeakerText = "你一定可以，加油！",
+        dialogueSpeakerPinyin = "Nǐ yídìng kěyǐ, jiāyóu!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("加油站。:jiāyóuzhàn.", "前面:Qiánmiàn", "有:yǒu", "一个:yígè"),
+        correctAnswer = "前面,有,一个,加油站。",
+        audioToSpeak = "前面有一个加油站。"
+    ),
+    Exercise(
+        id = "u80_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你一定可以，加油！",
+        targetPinyin = "Nǐ yídìng kěyǐ, jiāyóu!",
+        targetTranslation = "Kamu pasti bisa, semangat!",
+        sentenceWithBlank = "____ 一定 可以， ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "加油！:jiāyóu!", "可以，:kěyǐ,", "一定:yídìng"),
+        correctAnswer = "你,加油！",
+        audioToSpeak = "你一定可以，加油！"
+    ),
+    Exercise(
+        id = "u80_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面有一个加油站。",
+        targetPinyin = "Qiánmiàn yǒu yígè jiāyóuzhàn.",
+        targetTranslation = "Di depan ada sebuah pom bensin.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "加油站。:jiāyóuzhàn.", "有:yǒu", "一个:yígè"),
+        correctAnswer = "前面,加油站。",
+        audioToSpeak = "前面有一个加油站。"
+    ),
+    Exercise(
         id = "u80_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

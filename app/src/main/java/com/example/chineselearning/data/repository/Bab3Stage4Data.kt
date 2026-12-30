@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u3_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有两个哥哥",
+        targetPinyin = "Wǒ yǒu liǎng gè gēge",
+        targetTranslation = "Saya punya dua kakak laki-laki.",
+        dialogueSpeakerText = "今天气温零度",
+        dialogueSpeakerPinyin = "Jīntiān qìwēn líng dù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("哥哥:gēge", "我:Wǒ", "个:gè", "有:yǒu", "两:liǎng"),
+        correctAnswer = "我,有,两,个,哥哥",
+        audioToSpeak = "我有两个哥哥。"
+    ),
+    Exercise(
+        id = "u3_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天气温零度",
+        targetPinyin = "Jīntiān qìwēn líng dù",
+        targetTranslation = "Suhu hari ini nol derajat.",
+        dialogueSpeakerText = "我有两个哥哥",
+        dialogueSpeakerPinyin = "Wǒ yǒu liǎng gè gēge",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:Jīntiān", "零:líng", "度:dù", "气温:qìwēn"),
+        correctAnswer = "今天,气温,零,度",
+        audioToSpeak = "今天气温零度。"
+    ),
+    Exercise(
+        id = "u3_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有两个哥哥",
+        targetPinyin = "Wǒ yǒu liǎng gè gēge",
+        targetTranslation = "Saya punya dua kakak laki-laki.",
+        sentenceWithBlank = "____ 有 两 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "哥哥:gēge", "个:gè", "有:yǒu"),
+        correctAnswer = "我,哥哥",
+        audioToSpeak = "我有两个哥哥。"
+    ),
+    Exercise(
+        id = "u3_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天气温零度",
+        targetPinyin = "Jīntiān qìwēn líng dù",
+        targetTranslation = "Suhu hari ini nol derajat.",
+        sentenceWithBlank = "____ 气温 零 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "度:dù", "零:líng", "气温:qìwēn"),
+        correctAnswer = "今天,度",
+        audioToSpeak = "今天气温零度。"
+    ),
+    Exercise(
         id = "u3_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

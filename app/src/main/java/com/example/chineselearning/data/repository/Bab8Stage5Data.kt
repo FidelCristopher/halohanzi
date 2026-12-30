@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u8_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个太贵了",
+        targetPinyin = "Zhè gè tài guì le",
+        targetTranslation = "Ini terlalu mahal.",
+        dialogueSpeakerText = "今天穿什么衣服",
+        dialogueSpeakerPinyin = "Jīntiān chuān shénme yīfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "个:gè", "太:tài", "贵:guì", "这:Zhè"),
+        correctAnswer = "这,个,太,贵,了",
+        audioToSpeak = "这个太贵了。"
+    ),
+    Exercise(
+        id = "u8_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天穿什么衣服",
+        targetPinyin = "Jīntiān chuān shénme yīfu",
+        targetTranslation = "Hari ini pakai baju apa?",
+        dialogueSpeakerText = "这个太贵了",
+        dialogueSpeakerPinyin = "Zhè gè tài guì le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("穿:chuān", "今天:Jīntiān", "什么:shénme", "衣服:yīfu"),
+        correctAnswer = "今天,穿,什么,衣服",
+        audioToSpeak = "今天穿什么衣服。"
+    ),
+    Exercise(
+        id = "u8_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个太贵了",
+        targetPinyin = "Zhè gè tài guì le",
+        targetTranslation = "Ini terlalu mahal.",
+        sentenceWithBlank = "____ 个 太 贵 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "了:le", "个:gè", "太:tài"),
+        correctAnswer = "这,了",
+        audioToSpeak = "这个太贵了。"
+    ),
+    Exercise(
+        id = "u8_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天穿什么衣服",
+        targetPinyin = "Jīntiān chuān shénme yīfu",
+        targetTranslation = "Hari ini pakai baju apa?",
+        sentenceWithBlank = "____ 穿 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "衣服:yīfu", "穿:chuān", "什么:shénme"),
+        correctAnswer = "今天,衣服",
+        audioToSpeak = "今天穿什么衣服。"
+    ),
+    Exercise(
         id = "u8_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

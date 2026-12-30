@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u191_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "沙漠里的植物生命力非常强",
+        targetPinyin = "Shāmò lǐ de zhíwù shēngmìnglì fēicháng qiáng",
+        targetTranslation = "Tumbuhan di gurun memiliki daya hidup yang sangat kuat.",
+        dialogueSpeakerText = "我们应该保护野生动物",
+        dialogueSpeakerPinyin = "Wǒmen yīnggāi bǎohù yěshēng dòngwù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("里:lǐ", "强:qiáng", "非常:fēicháng", "植物:zhíwù", "生命力:shēngmìnglì", "的:de", "沙漠:Shāmò"),
+        correctAnswer = "沙漠,里,的,植物,生命力,非常,强",
+        audioToSpeak = "沙漠里的植物生命力非常强"
+    ),
+    Exercise(
+        id = "u191_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们应该保护野生动物",
+        targetPinyin = "Wǒmen yīnggāi bǎohù yěshēng dòngwù",
+        targetTranslation = "Kita harus melindungi satwa liar.",
+        dialogueSpeakerText = "沙漠里的植物生命力非常强",
+        dialogueSpeakerPinyin = "Shāmò lǐ de zhíwù shēngmìnglì fēicháng qiáng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("野生:yěshēng", "动物:dòngwù", "应该:yīnggāi", "保护:bǎohù", "我们:Wǒmen"),
+        correctAnswer = "我们,应该,保护,野生,动物",
+        audioToSpeak = "我们应该保护野生动物"
+    ),
+    Exercise(
+        id = "u191_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "沙漠里的植物生命力非常强",
+        targetPinyin = "Shāmò lǐ de zhíwù shēngmìnglì fēicháng qiáng",
+        targetTranslation = "Tumbuhan di gurun memiliki daya hidup yang sangat kuat.",
+        sentenceWithBlank = "____ 里 的 植物 生命力 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("沙漠:Shāmò", "强:qiáng", "里:lǐ", "非常:fēicháng"),
+        correctAnswer = "沙漠,强",
+        audioToSpeak = "沙漠里的植物生命力非常强"
+    ),
+    Exercise(
+        id = "u191_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们应该保护野生动物",
+        targetPinyin = "Wǒmen yīnggāi bǎohù yěshēng dòngwù",
+        targetTranslation = "Kita harus melindungi satwa liar.",
+        sentenceWithBlank = "____ 应该 保护 野生 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "动物:dòngwù", "野生:yěshēng", "应该:yīnggāi"),
+        correctAnswer = "我们,动物",
+        audioToSpeak = "我们应该保护野生动物"
+    ),
+    Exercise(
         id = "u191_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

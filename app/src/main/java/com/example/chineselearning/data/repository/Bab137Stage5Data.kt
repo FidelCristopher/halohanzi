@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab137Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u137_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请在这里等候。",
+        targetPinyin = "Qǐng zài zhèlǐ děnghòu.",
+        targetTranslation = "Silakan menunggu di sini.",
+        dialogueSpeakerText = "明天天气如何？",
+        dialogueSpeakerPinyin = "Míngtiān tiānqì rúhé?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("等候。:děnghòu.", "这里:zhèlǐ", "在:zài", "请:Qǐng"),
+        correctAnswer = "请,在,这里,等候。",
+        audioToSpeak = "请在这里等候。"
+    ),
+    Exercise(
+        id = "u137_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天天气如何？",
+        targetPinyin = "Míngtiān tiānqì rúhé?",
+        targetTranslation = "Bagaimana cuaca besok?",
+        dialogueSpeakerText = "请在这里等候。",
+        dialogueSpeakerPinyin = "Qǐng zài zhèlǐ děnghòu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("天气:tiānqì", "明天:Míngtiān", "如何？:rúhé?"),
+        correctAnswer = "明天,天气,如何？",
+        audioToSpeak = "明天天气如何？"
+    ),
+    Exercise(
+        id = "u137_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请在这里等候。",
+        targetPinyin = "Qǐng zài zhèlǐ děnghòu.",
+        targetTranslation = "Silakan menunggu di sini.",
+        sentenceWithBlank = "____ 在 这里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "等候。:děnghòu.", "这里:zhèlǐ", "在:zài"),
+        correctAnswer = "请,等候。",
+        audioToSpeak = "请在这里等候。"
+    ),
+    Exercise(
+        id = "u137_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天天气如何？",
+        targetPinyin = "Míngtiān tiānqì rúhé?",
+        targetTranslation = "Bagaimana cuaca besok?",
+        sentenceWithBlank = "____ 天气 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "如何？:rúhé?", "天气:tiānqì", "等候。:děnghòu."),
+        correctAnswer = "明天,如何？",
+        audioToSpeak = "明天天气如何？"
+    ),
+    Exercise(
         id = "u137_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

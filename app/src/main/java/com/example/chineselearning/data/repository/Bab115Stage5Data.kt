@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u115_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请明天提交作业。",
+        targetPinyin = "Qǐng míngtiān tíjiāo zuòyè.",
+        targetTranslation = "Harap serahkan tugas besok.",
+        dialogueSpeakerText = "我替你去买。",
+        dialogueSpeakerPinyin = "Wǒ tì nǐ qù mǎi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明天:míngtiān", "提交:tíjiāo", "作业。:zuòyè.", "请:Qǐng"),
+        correctAnswer = "请,明天,提交,作业。",
+        audioToSpeak = "请明天提交作业。"
+    ),
+    Exercise(
+        id = "u115_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我替你去买。",
+        targetPinyin = "Wǒ tì nǐ qù mǎi.",
+        targetTranslation = "Aku membelinya menggantikanmu.",
+        dialogueSpeakerText = "请明天提交作业。",
+        dialogueSpeakerPinyin = "Qǐng míngtiān tíjiāo zuòyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "去:qù", "替:tì", "你:nǐ", "买。:mǎi."),
+        correctAnswer = "我,替,你,去,买。",
+        audioToSpeak = "我替你去买。"
+    ),
+    Exercise(
+        id = "u115_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请明天提交作业。",
+        targetPinyin = "Qǐng míngtiān tíjiāo zuòyè.",
+        targetTranslation = "Harap serahkan tugas besok.",
+        sentenceWithBlank = "____ 明天 提交 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "作业。:zuòyè.", "明天:míngtiān", "提交:tíjiāo"),
+        correctAnswer = "请,作业。",
+        audioToSpeak = "请明天提交作业。"
+    ),
+    Exercise(
+        id = "u115_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我替你去买。",
+        targetPinyin = "Wǒ tì nǐ qù mǎi.",
+        targetTranslation = "Aku membelinya menggantikanmu.",
+        sentenceWithBlank = "____ 替 你 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "买。:mǎi.", "去:qù", "替:tì"),
+        correctAnswer = "我,买。",
+        audioToSpeak = "我替你去买。"
+    ),
+    Exercise(
         id = "u115_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

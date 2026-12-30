@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u93_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "河水一直往前流。",
+        targetPinyin = "Héshuǐ yìzhí wǎng qián liú.",
+        targetTranslation = "Air sungai terus mengalir ke depan.",
+        dialogueSpeakerText = "请留下你的电话。",
+        dialogueSpeakerPinyin = "Qǐng liúxia nǐ de diànhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一直:yìzhí", "河水:Héshuǐ", "流。:liú.", "前:qián", "往:wǎng"),
+        correctAnswer = "河水,一直,往,前,流。",
+        audioToSpeak = "河水一直往前流。"
+    ),
+    Exercise(
+        id = "u93_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请留下你的电话。",
+        targetPinyin = "Qǐng liúxia nǐ de diànhuà.",
+        targetTranslation = "Silakan tinggalkan nomor teleponmu.",
+        dialogueSpeakerText = "河水一直往前流。",
+        dialogueSpeakerPinyin = "Héshuǐ yìzhí wǎng qián liú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("留下:liúxia", "你:nǐ", "请:Qǐng", "的:de", "电话。:diànhuà."),
+        correctAnswer = "请,留下,你,的,电话。",
+        audioToSpeak = "请留下你的电话。"
+    ),
+    Exercise(
+        id = "u93_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "河水一直往前流。",
+        targetPinyin = "Héshuǐ yìzhí wǎng qián liú.",
+        targetTranslation = "Air sungai terus mengalir ke depan.",
+        sentenceWithBlank = "____ 一直 往 前 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("河水:Héshuǐ", "流。:liú.", "一直:yìzhí", "前:qián"),
+        correctAnswer = "河水,流。",
+        audioToSpeak = "河水一直往前流。"
+    ),
+    Exercise(
+        id = "u93_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请留下你的电话。",
+        targetPinyin = "Qǐng liúxia nǐ de diànhuà.",
+        targetTranslation = "Silakan tinggalkan nomor teleponmu.",
+        sentenceWithBlank = "____ 留下 你 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "电话。:diànhuà.", "留下:liúxia", "你:nǐ"),
+        correctAnswer = "请,电话。",
+        audioToSpeak = "请留下你的电话。"
+    ),
+    Exercise(
         id = "u93_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

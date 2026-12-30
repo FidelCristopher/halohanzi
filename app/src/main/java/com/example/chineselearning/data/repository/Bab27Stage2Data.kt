@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab27Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u27_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "阳台上的花开了",
+        targetPinyin = "Yángtái shàngde huā kāi le",
+        targetTranslation = "Bunga di balkon sudah mekar.",
+        dialogueSpeakerText = "树枝上停着两只鸟",
+        dialogueSpeakerPinyin = "Shùzhī shàng tíngzhe liǎngzhī niǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("开:kāi", "上的:shàngde", "了:le", "花:huā", "阳台:Yángtái"),
+        correctAnswer = "阳台,上的,花,开,了",
+        audioToSpeak = "阳台上的花开了。"
+    ),
+    Exercise(
+        id = "u27_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "树枝上停着两只鸟",
+        targetPinyin = "Shùzhī shàng tíngzhe liǎngzhī niǎo",
+        targetTranslation = "Di dahan pohon hinggap dua ekor burung.",
+        dialogueSpeakerText = "阳台上的花开了",
+        dialogueSpeakerPinyin = "Yángtái shàngde huā kāi le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("鸟:niǎo", "树枝:Shùzhī", "上:shàng", "停着:tíngzhe", "两只:liǎngzhī"),
+        correctAnswer = "树枝,上,停着,两只,鸟",
+        audioToSpeak = "树枝上停着两只鸟。"
+    ),
+    Exercise(
+        id = "u27_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "阳台上的花开了",
+        targetPinyin = "Yángtái shàngde huā kāi le",
+        targetTranslation = "Bunga di balkon sudah mekar.",
+        sentenceWithBlank = "____ 上的 花 开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("阳台:Yángtái", "了:le", "开:kāi", "上的:shàngde"),
+        correctAnswer = "阳台,了",
+        audioToSpeak = "阳台上的花开了。"
+    ),
+    Exercise(
+        id = "u27_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "树枝上停着两只鸟",
+        targetPinyin = "Shùzhī shàng tíngzhe liǎngzhī niǎo",
+        targetTranslation = "Di dahan pohon hinggap dua ekor burung.",
+        sentenceWithBlank = "____ 上 停着 两只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("树枝:Shùzhī", "鸟:niǎo", "上:shàng", "停着:tíngzhe"),
+        correctAnswer = "树枝,鸟",
+        audioToSpeak = "树枝上停着两只鸟。"
+    ),
+    Exercise(
         id = "u27_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

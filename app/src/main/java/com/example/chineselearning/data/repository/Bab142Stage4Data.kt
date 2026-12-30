@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u142_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新手机功能很多。",
+        targetPinyin = "Xīn shǒujī gōngnéng hěn duō.",
+        targetTranslation = "Ponsel baru fungsinya sangat banyak.",
+        dialogueSpeakerText = "姐姐非常能干。",
+        dialogueSpeakerPinyin = "Jiějie fēicháng nénggàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:Xīn", "多。:duō.", "很:hěn", "手机:shǒujī", "功能:gōngnéng"),
+        correctAnswer = "新,手机,功能,很,多。",
+        audioToSpeak = "新手机功能很多。"
+    ),
+    Exercise(
+        id = "u142_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐非常能干。",
+        targetPinyin = "Jiějie fēicháng nénggàn.",
+        targetTranslation = "Kakak perempuan sangat terampil.",
+        dialogueSpeakerText = "新手机功能很多。",
+        dialogueSpeakerPinyin = "Xīn shǒujī gōngnéng hěn duō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "能干。:nénggàn.", "姐姐:Jiějie"),
+        correctAnswer = "姐姐,非常,能干。",
+        audioToSpeak = "姐姐非常能干。"
+    ),
+    Exercise(
+        id = "u142_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新手机功能很多。",
+        targetPinyin = "Xīn shǒujī gōngnéng hěn duō.",
+        targetTranslation = "Ponsel baru fungsinya sangat banyak.",
+        sentenceWithBlank = "____ 手机 功能 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "多。:duō.", "很:hěn", "手机:shǒujī"),
+        correctAnswer = "新,多。",
+        audioToSpeak = "新手机功能很多。"
+    ),
+    Exercise(
+        id = "u142_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐非常能干。",
+        targetPinyin = "Jiějie fēicháng nénggàn.",
+        targetTranslation = "Kakak perempuan sangat terampil.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "能干。:nénggàn.", "非常:fēicháng", "新:Xīn"),
+        correctAnswer = "姐姐,能干。",
+        audioToSpeak = "姐姐非常能干。"
+    ),
+    Exercise(
         id = "u142_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

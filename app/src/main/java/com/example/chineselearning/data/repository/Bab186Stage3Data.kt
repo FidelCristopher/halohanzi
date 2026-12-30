@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u186_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我真佩服她的耐心和勇气",
+        targetPinyin = "Wǒ zhēn pèifú tā de nàixīn hé yǒngqì",
+        targetTranslation = "Saya sungguh mengagumi kesabaran dan keberaniannya.",
+        dialogueSpeakerText = "他这个举动让大家很感动",
+        dialogueSpeakerPinyin = "Tā zhège jǔdòng ràng dàjiā hěn gǎndòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "耐心:nàixīn", "佩服:pèifú", "真:zhēn", "和:hé", "勇气:yǒngqì", "我:Wǒ", "她:tā"),
+        correctAnswer = "我,真,佩服,她,的,耐心,和,勇气",
+        audioToSpeak = "我真佩服她的耐心和勇气"
+    ),
+    Exercise(
+        id = "u186_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他这个举动让大家很感动",
+        targetPinyin = "Tā zhège jǔdòng ràng dàjiā hěn gǎndòng",
+        targetTranslation = "Tindakannya ini membuat semua orang terharu.",
+        dialogueSpeakerText = "我真佩服她的耐心和勇气",
+        dialogueSpeakerPinyin = "Wǒ zhēn pèifú tā de nàixīn hé yǒngqì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("举动:jǔdòng", "很:hěn", "大家:dàjiā", "他:Tā", "这个:zhège", "让:ràng", "感动:gǎndòng"),
+        correctAnswer = "他,这个,举动,让,大家,很,感动",
+        audioToSpeak = "他这个举动让大家很感动"
+    ),
+    Exercise(
+        id = "u186_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我真佩服她的耐心和勇气",
+        targetPinyin = "Wǒ zhēn pèifú tā de nàixīn hé yǒngqì",
+        targetTranslation = "Saya sungguh mengagumi kesabaran dan keberaniannya.",
+        sentenceWithBlank = "____ 真 佩服 她 的 耐心 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "勇气:yǒngqì", "的:de", "耐心:nàixīn"),
+        correctAnswer = "我,勇气",
+        audioToSpeak = "我真佩服她的耐心和勇气"
+    ),
+    Exercise(
+        id = "u186_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他这个举动让大家很感动",
+        targetPinyin = "Tā zhège jǔdòng ràng dàjiā hěn gǎndòng",
+        targetTranslation = "Tindakannya ini membuat semua orang terharu.",
+        sentenceWithBlank = "____ 这个 举动 让 大家 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "感动:gǎndòng", "举动:jǔdòng", "很:hěn"),
+        correctAnswer = "他,感动",
+        audioToSpeak = "他这个举动让大家很感动"
+    ),
+    Exercise(
         id = "u186_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

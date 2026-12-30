@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u49_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气比较舒服",
+        targetPinyin = "Jīntiān tiānqì bǐjiào shūfu",
+        targetTranslation = "Cuaca hari ini lumayan nyaman.",
+        dialogueSpeakerText = "雨季出门常备雨伞",
+        dialogueSpeakerPinyin = "Yǔ jì chūmén chángbèi yǔsǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("比较:bǐjiào", "天气:tiānqì", "舒服:shūfu", "今天:Jīntiān"),
+        correctAnswer = "今天,天气,比较,舒服",
+        audioToSpeak = "今天天气比较舒服。"
+    ),
+    Exercise(
+        id = "u49_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨季出门常备雨伞",
+        targetPinyin = "Yǔ jì chūmén chángbèi yǔsǎn",
+        targetTranslation = "Saat musim hujan selalu siapkan payung jika keluar.",
+        dialogueSpeakerText = "今天天气比较舒服",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì bǐjiào shūfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("季:jì", "出门:chūmén", "常备:chángbèi", "雨:Yǔ", "雨伞:yǔsǎn"),
+        correctAnswer = "雨,季,出门,常备,雨伞",
+        audioToSpeak = "雨季出门常备雨伞。"
+    ),
+    Exercise(
+        id = "u49_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气比较舒服",
+        targetPinyin = "Jīntiān tiānqì bǐjiào shūfu",
+        targetTranslation = "Cuaca hari ini lumayan nyaman.",
+        sentenceWithBlank = "____ 天气 比较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "舒服:shūfu", "比较:bǐjiào", "天气:tiānqì"),
+        correctAnswer = "今天,舒服",
+        audioToSpeak = "今天天气比较舒服。"
+    ),
+    Exercise(
+        id = "u49_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨季出门常备雨伞",
+        targetPinyin = "Yǔ jì chūmén chángbèi yǔsǎn",
+        targetTranslation = "Saat musim hujan selalu siapkan payung jika keluar.",
+        sentenceWithBlank = "____ 季 出门 常备 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨:Yǔ", "雨伞:yǔsǎn", "季:jì", "出门:chūmén"),
+        correctAnswer = "雨,雨伞",
+        audioToSpeak = "雨季出门常备雨伞。"
+    ),
+    Exercise(
         id = "u49_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

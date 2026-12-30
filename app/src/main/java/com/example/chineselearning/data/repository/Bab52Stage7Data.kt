@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u52_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "行就这么愉快决定了",
+        targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
+        targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
+        dialogueSpeakerText = "熬夜伤身体这样可不行",
+        dialogueSpeakerPinyin = "Áoyèshāng shēntǐ zhèyàng kě bùxíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("愉快:yúkuài", "决定:juédìng", "行就:Xíngjiù", "了:le", "这么:zhème"),
+        correctAnswer = "行就,这么,愉快,决定,了",
+        audioToSpeak = "行就这么愉快决定了。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "熬夜伤身体这样可不行",
+        targetPinyin = "Áoyèshāng shēntǐ zhèyàng kě bùxíng",
+        targetTranslation = "Begadang merusak tubuh, begini tidak boleh ya.",
+        dialogueSpeakerText = "行就这么愉快决定了",
+        dialogueSpeakerPinyin = "Xíngjiù zhème yúkuài juédìng le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("身体:shēntǐ", "可:kě", "熬夜伤:Áoyèshāng", "这样:zhèyàng", "不行:bùxíng"),
+        correctAnswer = "熬夜伤,身体,这样,可,不行",
+        audioToSpeak = "熬夜伤身体这样可不行。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "行就这么愉快决定了",
+        targetPinyin = "Xíngjiù zhème yúkuài juédìng le",
+        targetTranslation = "Oke, diputuskan dengan gembira begitu ya.",
+        sentenceWithBlank = "____ 这么 愉快 决定 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("行就:Xíngjiù", "了:le", "愉快:yúkuài", "决定:juédìng"),
+        correctAnswer = "行就,了",
+        audioToSpeak = "行就这么愉快决定了。"
+    ),
+    Exercise(
+        id = "u52_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "熬夜伤身体这样可不行",
+        targetPinyin = "Áoyèshāng shēntǐ zhèyàng kě bùxíng",
+        targetTranslation = "Begadang merusak tubuh, begini tidak boleh ya.",
+        sentenceWithBlank = "____ 身体 这样 可 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("熬夜伤:Áoyèshāng", "不行:bùxíng", "身体:shēntǐ", "可:kě"),
+        correctAnswer = "熬夜伤,不行",
+        audioToSpeak = "熬夜伤身体这样可不行。"
+    ),
+    Exercise(
         id = "u52_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

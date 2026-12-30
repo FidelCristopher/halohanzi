@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u246_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次比赛的报名时间周五截止",
+        targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
+        targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+        dialogueSpeakerText = "到目前为止一切准备工作都很顺利",
+        dialogueSpeakerPinyin = "Dào mùqián wéizhǐ yíqiè zhǔnbèi gōngzuò dōuhěn shùnlì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("报名:bàomíng", "周五:zhōuwǔ", "这次:Zhècì", "时间:shíjiān", "的:de", "截止:jiézhǐ", "比赛:bǐsài"),
+        correctAnswer = "这次,比赛,的,报名,时间,周五,截止",
+        audioToSpeak = "这次比赛的报名时间周五截止。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "到目前为止一切准备工作都很顺利",
+        targetPinyin = "Dào mùqián wéizhǐ yíqiè zhǔnbèi gōngzuò dōuhěn shùnlì",
+        targetTranslation = "Hingga saat ini semua persiapan berjalan sangat lancar.",
+        dialogueSpeakerText = "这次比赛的报名时间周五截止",
+        dialogueSpeakerPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("为止:wéizhǐ", "一切:yíqiè", "都很:dōuhěn", "到:Dào", "顺利:shùnlì", "工作:gōngzuò", "准备:zhǔnbèi", "目前:mùqián"),
+        correctAnswer = "到,目前,为止,一切,准备,工作,都很,顺利",
+        audioToSpeak = "到目前为止一切准备工作都很顺利。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次比赛的报名时间周五截止",
+        targetPinyin = "Zhècì bǐsài de bàomíng shíjiān zhōuwǔ jiézhǐ",
+        targetTranslation = "Waktu pendaftaran lomba kali ini ditutup hari Jumat.",
+        sentenceWithBlank = "____ 比赛 的 报名 时间 周五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "截止:jiézhǐ", "报名:bàomíng", "周五:zhōuwǔ"),
+        correctAnswer = "这次,截止",
+        audioToSpeak = "这次比赛的报名时间周五截止。"
+    ),
+    Exercise(
+        id = "u246_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "到目前为止一切准备工作都很顺利",
+        targetPinyin = "Dào mùqián wéizhǐ yíqiè zhǔnbèi gōngzuò dōuhěn shùnlì",
+        targetTranslation = "Hingga saat ini semua persiapan berjalan sangat lancar.",
+        sentenceWithBlank = "____ 目前 为止 一切 准备 工作 都很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("到:Dào", "顺利:shùnlì", "为止:wéizhǐ", "一切:yíqiè"),
+        correctAnswer = "到,顺利",
+        audioToSpeak = "到目前为止一切准备工作都很顺利。"
+    ),
+    Exercise(
         id = "u246_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

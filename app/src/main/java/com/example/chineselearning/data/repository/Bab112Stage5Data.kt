@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u112_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请耐心等待。",
+        targetPinyin = "Qǐng nàixīn děngdài.",
+        targetTranslation = "Harap menunggu dengan sabar.",
+        dialogueSpeakerText = "我很期待假期。",
+        dialogueSpeakerPinyin = "Wǒ hěn qīdài jiàqī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "耐心:nàixīn", "等待。:děngdài."),
+        correctAnswer = "请,耐心,等待。",
+        audioToSpeak = "请耐心等待。"
+    ),
+    Exercise(
+        id = "u112_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很期待假期。",
+        targetPinyin = "Wǒ hěn qīdài jiàqī.",
+        targetTranslation = "Aku sangat menantikan liburan.",
+        dialogueSpeakerText = "请耐心等待。",
+        dialogueSpeakerPinyin = "Qǐng nàixīn děngdài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "我:Wǒ", "假期。:jiàqī.", "期待:qīdài"),
+        correctAnswer = "我,很,期待,假期。",
+        audioToSpeak = "我很期待假期。"
+    ),
+    Exercise(
+        id = "u112_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请耐心等待。",
+        targetPinyin = "Qǐng nàixīn děngdài.",
+        targetTranslation = "Harap menunggu dengan sabar.",
+        sentenceWithBlank = "____ 耐心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "等待。:děngdài.", "耐心:nàixīn", "很:hěn"),
+        correctAnswer = "请,等待。",
+        audioToSpeak = "请耐心等待。"
+    ),
+    Exercise(
+        id = "u112_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很期待假期。",
+        targetPinyin = "Wǒ hěn qīdài jiàqī.",
+        targetTranslation = "Aku sangat menantikan liburan.",
+        sentenceWithBlank = "____ 很 期待 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "假期。:jiàqī.", "很:hěn", "期待:qīdài"),
+        correctAnswer = "我,假期。",
+        audioToSpeak = "我很期待假期。"
+    ),
+    Exercise(
         id = "u112_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

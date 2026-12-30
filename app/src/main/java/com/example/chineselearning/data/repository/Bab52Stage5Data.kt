@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab52Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u52_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "找到合适方法事半功倍",
+        targetPinyin = "Zhǎodào héshì fāngfǎ shìbàngōngbèi",
+        targetTranslation = "Menemukan metode yang tepat membuat hasil berlipat ganda.",
+        dialogueSpeakerText = "这道家常菜做法很简单",
+        dialogueSpeakerPinyin = "Zhèdào jiāchángcài zuòfǎ hěn jiǎndān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("事半功倍:shìbàngōngbèi", "合适:héshì", "找到:Zhǎodào", "方法:fāngfǎ"),
+        correctAnswer = "找到,合适,方法,事半功倍",
+        audioToSpeak = "找到合适方法事半功倍。"
+    ),
+    Exercise(
+        id = "u52_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道家常菜做法很简单",
+        targetPinyin = "Zhèdào jiāchángcài zuòfǎ hěn jiǎndān",
+        targetTranslation = "Cara membuat masakan rumahan ini sangat sederhana.",
+        dialogueSpeakerText = "找到合适方法事半功倍",
+        dialogueSpeakerPinyin = "Zhǎodào héshì fāngfǎ shìbàngōngbèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("简单:jiǎndān", "做法:zuòfǎ", "很:hěn", "这道:Zhèdào", "家常菜:jiāchángcài"),
+        correctAnswer = "这道,家常菜,做法,很,简单",
+        audioToSpeak = "这道家常菜做法很简单。"
+    ),
+    Exercise(
+        id = "u52_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "找到合适方法事半功倍",
+        targetPinyin = "Zhǎodào héshì fāngfǎ shìbàngōngbèi",
+        targetTranslation = "Menemukan metode yang tepat membuat hasil berlipat ganda.",
+        sentenceWithBlank = "____ 合适 方法 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("找到:Zhǎodào", "事半功倍:shìbàngōngbèi", "合适:héshì", "方法:fāngfǎ"),
+        correctAnswer = "找到,事半功倍",
+        audioToSpeak = "找到合适方法事半功倍。"
+    ),
+    Exercise(
+        id = "u52_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道家常菜做法很简单",
+        targetPinyin = "Zhèdào jiāchángcài zuòfǎ hěn jiǎndān",
+        targetTranslation = "Cara membuat masakan rumahan ini sangat sederhana.",
+        sentenceWithBlank = "____ 家常菜 做法 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这道:Zhèdào", "简单:jiǎndān", "做法:zuòfǎ", "很:hěn"),
+        correctAnswer = "这道,简单",
+        audioToSpeak = "这道家常菜做法很简单。"
+    ),
+    Exercise(
         id = "u52_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

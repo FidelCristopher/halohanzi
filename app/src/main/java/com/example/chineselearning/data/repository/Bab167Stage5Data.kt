@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab167Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u167_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条路线很近。",
+        targetPinyin = "Zhètiáo lùxiàn hěn jìn.",
+        targetTranslation = "Rute ini sangat dekat.",
+        dialogueSpeakerText = "明天的行程很满。",
+        dialogueSpeakerPinyin = "Míngtiān de xíngchéng hěnmǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "这条:Zhètiáo", "路线:lùxiàn", "近。:jìn."),
+        correctAnswer = "这条,路线,很,近。",
+        audioToSpeak = "这条路线很近。"
+    ),
+    Exercise(
+        id = "u167_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天的行程很满。",
+        targetPinyin = "Míngtiān de xíngchéng hěnmǎn.",
+        targetTranslation = "Jadwal perjalanan besok sangat padat.",
+        dialogueSpeakerText = "这条路线很近。",
+        dialogueSpeakerPinyin = "Zhètiáo lùxiàn hěn jìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("行程:xíngchéng", "很满。:hěnmǎn.", "的:de", "明天:Míngtiān"),
+        correctAnswer = "明天,的,行程,很满。",
+        audioToSpeak = "明天的行程很满。"
+    ),
+    Exercise(
+        id = "u167_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条路线很近。",
+        targetPinyin = "Zhètiáo lùxiàn hěn jìn.",
+        targetTranslation = "Rute ini sangat dekat.",
+        sentenceWithBlank = "____ 路线 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "近。:jìn.", "很:hěn", "路线:lùxiàn"),
+        correctAnswer = "这条,近。",
+        audioToSpeak = "这条路线很近。"
+    ),
+    Exercise(
+        id = "u167_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天的行程很满。",
+        targetPinyin = "Míngtiān de xíngchéng hěnmǎn.",
+        targetTranslation = "Jadwal perjalanan besok sangat padat.",
+        sentenceWithBlank = "____ 的 行程 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "很满。:hěnmǎn.", "行程:xíngchéng", "的:de"),
+        correctAnswer = "明天,很满。",
+        audioToSpeak = "明天的行程很满。"
+    ),
+    Exercise(
         id = "u167_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

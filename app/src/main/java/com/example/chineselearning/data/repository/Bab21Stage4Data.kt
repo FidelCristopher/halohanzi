@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u21_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门记得带钥匙",
+        targetPinyin = "Chūmén jìde dài yàoshi",
+        targetTranslation = "Keluar rumah ingat bawa kunci.",
+        dialogueSpeakerText = "我在二楼你上来吧",
+        dialogueSpeakerPinyin = "Wǒzài èrlóu nǐ shànglái ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出门:Chūmén", "记得:jìde", "钥匙:yàoshi", "带:dài"),
+        correctAnswer = "出门,记得,带,钥匙",
+        audioToSpeak = "出门记得带钥匙。"
+    ),
+    Exercise(
+        id = "u21_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在二楼你上来吧",
+        targetPinyin = "Wǒzài èrlóu nǐ shànglái ba",
+        targetTranslation = "Saya di lantai dua, kamu naik ke sini ya.",
+        dialogueSpeakerText = "出门记得带钥匙",
+        dialogueSpeakerPinyin = "Chūmén jìde dài yàoshi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("二楼:èrlóu", "你:nǐ", "上来:shànglái", "吧:ba", "我在:Wǒzài"),
+        correctAnswer = "我在,二楼,你,上来,吧",
+        audioToSpeak = "我在二楼你上来吧。"
+    ),
+    Exercise(
+        id = "u21_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门记得带钥匙",
+        targetPinyin = "Chūmén jìde dài yàoshi",
+        targetTranslation = "Keluar rumah ingat bawa kunci.",
+        sentenceWithBlank = "____ 记得 带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "钥匙:yàoshi", "记得:jìde", "带:dài"),
+        correctAnswer = "出门,钥匙",
+        audioToSpeak = "出门记得带钥匙。"
+    ),
+    Exercise(
+        id = "u21_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在二楼你上来吧",
+        targetPinyin = "Wǒzài èrlóu nǐ shànglái ba",
+        targetTranslation = "Saya di lantai dua, kamu naik ke sini ya.",
+        sentenceWithBlank = "____ 二楼 你 上来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我在:Wǒzài", "吧:ba", "二楼:èrlóu", "你:nǐ"),
+        correctAnswer = "我在,吧",
+        audioToSpeak = "我在二楼你上来吧。"
+    ),
+    Exercise(
         id = "u21_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

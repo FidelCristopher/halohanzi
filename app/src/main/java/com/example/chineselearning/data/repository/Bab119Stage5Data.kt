@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u119_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹很喜欢吃甜品。",
+        targetPinyin = "Mèimei hěn xǐhuan chī tiánpǐn.",
+        targetTranslation = "Adik perempuan sangat suka makan makanan manis.",
+        dialogueSpeakerText = "桌子上有一些点心。",
+        dialogueSpeakerPinyin = "Zhuōzishàng yǒu yìxiē diǎnxin.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "妹妹:Mèimei", "吃:chī", "喜欢:xǐhuan", "甜品。:tiánpǐn."),
+        correctAnswer = "妹妹,很,喜欢,吃,甜品。",
+        audioToSpeak = "妹妹很喜欢吃甜品。"
+    ),
+    Exercise(
+        id = "u119_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌子上有一些点心。",
+        targetPinyin = "Zhuōzishàng yǒu yìxiē diǎnxin.",
+        targetTranslation = "Di atas meja ada beberapa camilan.",
+        dialogueSpeakerText = "妹妹很喜欢吃甜品。",
+        dialogueSpeakerPinyin = "Mèimei hěn xǐhuan chī tiánpǐn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "点心。:diǎnxin.", "桌子上:Zhuōzishàng", "一些:yìxiē"),
+        correctAnswer = "桌子上,有,一些,点心。",
+        audioToSpeak = "桌子上有一些点心。"
+    ),
+    Exercise(
+        id = "u119_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹很喜欢吃甜品。",
+        targetPinyin = "Mèimei hěn xǐhuan chī tiánpǐn.",
+        targetTranslation = "Adik perempuan sangat suka makan makanan manis.",
+        sentenceWithBlank = "____ 很 喜欢 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "甜品。:tiánpǐn.", "很:hěn", "吃:chī"),
+        correctAnswer = "妹妹,甜品。",
+        audioToSpeak = "妹妹很喜欢吃甜品。"
+    ),
+    Exercise(
+        id = "u119_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌子上有一些点心。",
+        targetPinyin = "Zhuōzishàng yǒu yìxiē diǎnxin.",
+        targetTranslation = "Di atas meja ada beberapa camilan.",
+        sentenceWithBlank = "____ 有 一些 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌子上:Zhuōzishàng", "点心。:diǎnxin.", "有:yǒu", "一些:yìxiē"),
+        correctAnswer = "桌子上,点心。",
+        audioToSpeak = "桌子上有一些点心。"
+    ),
+    Exercise(
         id = "u119_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

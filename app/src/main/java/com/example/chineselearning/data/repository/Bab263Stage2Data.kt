@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u263_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天暖和了全家人打算周末开车出游",
+        targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
+        targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+        dialogueSpeakerText = "祝你这次云南之行旅途平安愉快",
+        dialogueSpeakerPinyin = "Zhù nǐ zhècì Yúnnán zhīxíng lǚtú píng'ān yúkuài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("暖和了:nuǎnhuole", "开车:kāichē", "周末:zhōumò", "出游:chūyóu", "春天:Chūntiān", "全家人:quánjiārén", "打算:dǎsuàn"),
+        correctAnswer = "春天,暖和了,全家人,打算,周末,开车,出游",
+        audioToSpeak = "春天暖和了全家人打算周末开车出游。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你这次云南之行旅途平安愉快",
+        targetPinyin = "Zhù nǐ zhècì Yúnnán zhīxíng lǚtú píng'ān yúkuài",
+        targetTranslation = "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
+        dialogueSpeakerText = "春天暖和了全家人打算周末开车出游",
+        dialogueSpeakerPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("旅途:lǚtú", "云南:Yúnnán", "平安:píng'ān", "祝:Zhù", "这次:zhècì", "愉快:yúkuài", "你:nǐ", "之行:zhīxíng"),
+        correctAnswer = "祝,你,这次,云南,之行,旅途,平安,愉快",
+        audioToSpeak = "祝你这次云南之行旅途平安愉快。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天暖和了全家人打算周末开车出游",
+        targetPinyin = "Chūntiān nuǎnhuole quánjiārén dǎsuàn zhōumò kāichē chūyóu",
+        targetTranslation = "Musim semi sudah hangat, sekeluarga berencana jalan-jalan akhir pekan.",
+        sentenceWithBlank = "____ 暖和了 全家人 打算 周末 开车 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "出游:chūyóu", "暖和了:nuǎnhuole", "开车:kāichē"),
+        correctAnswer = "春天,出游",
+        audioToSpeak = "春天暖和了全家人打算周末开车出游。"
+    ),
+    Exercise(
+        id = "u263_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你这次云南之行旅途平安愉快",
+        targetPinyin = "Zhù nǐ zhècì Yúnnán zhīxíng lǚtú píng'ān yúkuài",
+        targetTranslation = "Semoga perjalananmu ke Yunnan kali ini aman dan menyenangkan.",
+        sentenceWithBlank = "____ 你 这次 云南 之行 旅途 平安 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "愉快:yúkuài", "旅途:lǚtú", "云南:Yúnnán"),
+        correctAnswer = "祝,愉快",
+        audioToSpeak = "祝你这次云南之行旅途平安愉快。"
+    ),
+    Exercise(
         id = "u263_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

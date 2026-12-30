@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u139_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我早已知道了。",
+        targetPinyin = "Wǒ zǎoyǐ zhīdào le.",
+        targetTranslation = "Saya sudah tahu sejak lama.",
+        dialogueSpeakerText = "这是我的相册。",
+        dialogueSpeakerPinyin = "Zhè shì wǒde xiàngcè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("知道:zhīdào", "了。:le.", "我:Wǒ", "早已:zǎoyǐ"),
+        correctAnswer = "我,早已,知道,了。",
+        audioToSpeak = "我早已知道了。"
+    ),
+    Exercise(
+        id = "u139_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的相册。",
+        targetPinyin = "Zhè shì wǒde xiàngcè.",
+        targetTranslation = "Ini adalah album foto saya.",
+        dialogueSpeakerText = "我早已知道了。",
+        dialogueSpeakerPinyin = "Wǒ zǎoyǐ zhīdào le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "相册。:xiàngcè.", "这:Zhè", "我的:wǒde"),
+        correctAnswer = "这,是,我的,相册。",
+        audioToSpeak = "这是我的相册。"
+    ),
+    Exercise(
+        id = "u139_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我早已知道了。",
+        targetPinyin = "Wǒ zǎoyǐ zhīdào le.",
+        targetTranslation = "Saya sudah tahu sejak lama.",
+        sentenceWithBlank = "____ 早已 知道 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "知道:zhīdào", "早已:zǎoyǐ"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我早已知道了。"
+    ),
+    Exercise(
+        id = "u139_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的相册。",
+        targetPinyin = "Zhè shì wǒde xiàngcè.",
+        targetTranslation = "Ini adalah album foto saya.",
+        sentenceWithBlank = "____ 是 我的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "相册。:xiàngcè.", "是:shì", "我的:wǒde"),
+        correctAnswer = "这,相册。",
+        audioToSpeak = "这是我的相册。"
+    ),
+    Exercise(
         id = "u139_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

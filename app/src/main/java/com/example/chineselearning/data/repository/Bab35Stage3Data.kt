@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u35_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天开空调很凉快",
+        targetPinyin = "Xiàtiān kāi kōngtiáo hěn liángkuai",
+        targetTranslation = "Musim panas menyalakan AC sangat sejuk.",
+        dialogueSpeakerText = "水果放进冰箱保鲜",
+        dialogueSpeakerPinyin = "Shuǐguǒ fàng jìn bīngxiāng bǎoxiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("夏天:Xiàtiān", "凉快:liángkuai", "空调:kōngtiáo", "很:hěn", "开:kāi"),
+        correctAnswer = "夏天,开,空调,很,凉快",
+        audioToSpeak = "夏天开空调很凉快。"
+    ),
+    Exercise(
+        id = "u35_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水果放进冰箱保鲜",
+        targetPinyin = "Shuǐguǒ fàng jìn bīngxiāng bǎoxiān",
+        targetTranslation = "Buah masukkan ke kulkas agar tetap segar.",
+        dialogueSpeakerText = "夏天开空调很凉快",
+        dialogueSpeakerPinyin = "Xiàtiān kāi kōngtiáo hěn liángkuai",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水果:Shuǐguǒ", "冰箱:bīngxiāng", "放:fàng", "进:jìn", "保鲜:bǎoxiān"),
+        correctAnswer = "水果,放,进,冰箱,保鲜",
+        audioToSpeak = "水果放进冰箱保鲜。"
+    ),
+    Exercise(
+        id = "u35_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天开空调很凉快",
+        targetPinyin = "Xiàtiān kāi kōngtiáo hěn liángkuai",
+        targetTranslation = "Musim panas menyalakan AC sangat sejuk.",
+        sentenceWithBlank = "____ 开 空调 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "凉快:liángkuai", "空调:kōngtiáo", "很:hěn"),
+        correctAnswer = "夏天,凉快",
+        audioToSpeak = "夏天开空调很凉快。"
+    ),
+    Exercise(
+        id = "u35_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水果放进冰箱保鲜",
+        targetPinyin = "Shuǐguǒ fàng jìn bīngxiāng bǎoxiān",
+        targetTranslation = "Buah masukkan ke kulkas agar tetap segar.",
+        sentenceWithBlank = "____ 放 进 冰箱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水果:Shuǐguǒ", "保鲜:bǎoxiān", "冰箱:bīngxiāng", "放:fàng"),
+        correctAnswer = "水果,保鲜",
+        audioToSpeak = "水果放进冰箱保鲜。"
+    ),
+    Exercise(
         id = "u35_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

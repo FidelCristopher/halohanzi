@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u172_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间缩短了很多。",
+        targetPinyin = "Shíjiān suōduǎn le hěnduō.",
+        targetTranslation = "Waktunya sudah dipersingkat banyak.",
+        dialogueSpeakerText = "这是新的模式。",
+        dialogueSpeakerPinyin = "Zhè shì xīnde móshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很多。:hěnduō.", "缩短:suōduǎn", "时间:Shíjiān", "了:le"),
+        correctAnswer = "时间,缩短,了,很多。",
+        audioToSpeak = "时间缩短了很多。"
+    ),
+    Exercise(
+        id = "u172_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是新的模式。",
+        targetPinyin = "Zhè shì xīnde móshì.",
+        targetTranslation = "Ini adalah pola yang baru.",
+        dialogueSpeakerText = "时间缩短了很多。",
+        dialogueSpeakerPinyin = "Shíjiān suōduǎn le hěnduō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "模式。:móshì.", "新的:xīnde", "这:Zhè"),
+        correctAnswer = "这,是,新的,模式。",
+        audioToSpeak = "这是新的模式。"
+    ),
+    Exercise(
+        id = "u172_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间缩短了很多。",
+        targetPinyin = "Shíjiān suōduǎn le hěnduō.",
+        targetTranslation = "Waktunya sudah dipersingkat banyak.",
+        sentenceWithBlank = "____ 缩短 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "很多。:hěnduō.", "缩短:suōduǎn", "了:le"),
+        correctAnswer = "时间,很多。",
+        audioToSpeak = "时间缩短了很多。"
+    ),
+    Exercise(
+        id = "u172_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是新的模式。",
+        targetPinyin = "Zhè shì xīnde móshì.",
+        targetTranslation = "Ini adalah pola yang baru.",
+        sentenceWithBlank = "____ 是 新的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "模式。:móshì.", "是:shì", "新的:xīnde"),
+        correctAnswer = "这,模式。",
+        audioToSpeak = "这是新的模式。"
+    ),
+    Exercise(
         id = "u172_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

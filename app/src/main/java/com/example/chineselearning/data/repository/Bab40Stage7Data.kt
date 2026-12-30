@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u40_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次考试成绩进步了",
+        targetPinyin = "Zhècì kǎoshì chéngjì jìnbù le",
+        targetTranslation = "Nilai ujian kali ini mengalami kemajuan.",
+        dialogueSpeakerText = "下午四点半准时放学",
+        dialogueSpeakerPinyin = "Xiàwǔ sìdiǎnbàn zhǔnshí fàngxué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这次:Zhècì", "进步:jìnbù", "了:le", "考试:kǎoshì", "成绩:chéngjì"),
+        correctAnswer = "这次,考试,成绩,进步,了",
+        audioToSpeak = "这次考试成绩进步了。"
+    ),
+    Exercise(
+        id = "u40_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下午四点半准时放学",
+        targetPinyin = "Xiàwǔ sìdiǎnbàn zhǔnshí fàngxué",
+        targetTranslation = "Sore pukul setengah lima tepat pulang sekolah.",
+        dialogueSpeakerText = "这次考试成绩进步了",
+        dialogueSpeakerPinyin = "Zhècì kǎoshì chéngjì jìnbù le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下午:Xiàwǔ", "放学:fàngxué", "准时:zhǔnshí", "四点半:sìdiǎnbàn"),
+        correctAnswer = "下午,四点半,准时,放学",
+        audioToSpeak = "下午四点半准时放学。"
+    ),
+    Exercise(
+        id = "u40_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次考试成绩进步了",
+        targetPinyin = "Zhècì kǎoshì chéngjì jìnbù le",
+        targetTranslation = "Nilai ujian kali ini mengalami kemajuan.",
+        sentenceWithBlank = "____ 考试 成绩 进步 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "了:le", "进步:jìnbù", "考试:kǎoshì"),
+        correctAnswer = "这次,了",
+        audioToSpeak = "这次考试成绩进步了。"
+    ),
+    Exercise(
+        id = "u40_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下午四点半准时放学",
+        targetPinyin = "Xiàwǔ sìdiǎnbàn zhǔnshí fàngxué",
+        targetTranslation = "Sore pukul setengah lima tepat pulang sekolah.",
+        sentenceWithBlank = "____ 四点半 准时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下午:Xiàwǔ", "放学:fàngxué", "准时:zhǔnshí", "四点半:sìdiǎnbàn"),
+        correctAnswer = "下午,放学",
+        audioToSpeak = "下午四点半准时放学。"
+    ),
+    Exercise(
         id = "u40_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

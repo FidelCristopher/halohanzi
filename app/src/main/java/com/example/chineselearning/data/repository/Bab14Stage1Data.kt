@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u14_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢喝咖啡",
+        targetPinyin = "Wǒ xǐhuan hē kāfēi",
+        targetTranslation = "Saya suka minum kopi.",
+        dialogueSpeakerText = "我爱我的家人",
+        dialogueSpeakerPinyin = "Wǒ ài wǒ de jiārén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "喝:hē", "咖啡:kāfēi", "我:Wǒ"),
+        correctAnswer = "我,喜欢,喝,咖啡",
+        audioToSpeak = "我喜欢喝咖啡。"
+    ),
+    Exercise(
+        id = "u14_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我爱我的家人",
+        targetPinyin = "Wǒ ài wǒ de jiārén",
+        targetTranslation = "Saya menyayangi keluarga saya.",
+        dialogueSpeakerText = "我喜欢喝咖啡",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan hē kāfēi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("家人:jiārén", "我:wǒ", "爱:ài", "的:de", "我:Wǒ"),
+        correctAnswer = "我,爱,我,的,家人",
+        audioToSpeak = "我爱我的家人。"
+    ),
+    Exercise(
+        id = "u14_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢喝咖啡",
+        targetPinyin = "Wǒ xǐhuan hē kāfēi",
+        targetTranslation = "Saya suka minum kopi.",
+        sentenceWithBlank = "____ 喜欢 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "咖啡:kāfēi", "喜欢:xǐhuan", "喝:hē"),
+        correctAnswer = "我,咖啡",
+        audioToSpeak = "我喜欢喝咖啡。"
+    ),
+    Exercise(
+        id = "u14_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我爱我的家人",
+        targetPinyin = "Wǒ ài wǒ de jiārén",
+        targetTranslation = "Saya menyayangi keluarga saya.",
+        sentenceWithBlank = "____ 爱 我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:wǒ", "家人:jiārén", "爱:ài", "的:de"),
+        correctAnswer = "我,家人",
+        audioToSpeak = "我爱我的家人。"
+    ),
+    Exercise(
         id = "u14_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

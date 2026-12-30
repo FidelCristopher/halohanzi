@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u143_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个房间空间很大。",
+        targetPinyin = "Zhège fángjiān kōngjiān hěn dà.",
+        targetTranslation = "Ruang kamar ini sangat besar.",
+        dialogueSpeakerText = "飞机在空中飞。",
+        dialogueSpeakerPinyin = "Fēijī zài kōngzhōng fēi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大。:dà.", "空间:kōngjiān", "房间:fángjiān", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,房间,空间,很,大。",
+        audioToSpeak = "这个房间空间很大。"
+    ),
+    Exercise(
+        id = "u143_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机在空中飞。",
+        targetPinyin = "Fēijī zài kōngzhōng fēi.",
+        targetTranslation = "Pesawat terbang di udara.",
+        dialogueSpeakerText = "这个房间空间很大。",
+        dialogueSpeakerPinyin = "Zhège fángjiān kōngjiān hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("飞。:fēi.", "空中:kōngzhōng", "在:zài", "飞机:Fēijī"),
+        correctAnswer = "飞机,在,空中,飞。",
+        audioToSpeak = "飞机在空中飞。"
+    ),
+    Exercise(
+        id = "u143_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个房间空间很大。",
+        targetPinyin = "Zhège fángjiān kōngjiān hěn dà.",
+        targetTranslation = "Ruang kamar ini sangat besar.",
+        sentenceWithBlank = "____ 房间 空间 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "大。:dà.", "空间:kōngjiān", "房间:fángjiān"),
+        correctAnswer = "这个,大。",
+        audioToSpeak = "这个房间空间很大。"
+    ),
+    Exercise(
+        id = "u143_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机在空中飞。",
+        targetPinyin = "Fēijī zài kōngzhōng fēi.",
+        targetTranslation = "Pesawat terbang di udara.",
+        sentenceWithBlank = "____ 在 空中 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "飞。:fēi.", "空中:kōngzhōng", "在:zài"),
+        correctAnswer = "飞机,飞。",
+        audioToSpeak = "飞机在空中飞。"
+    ),
+    Exercise(
         id = "u143_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

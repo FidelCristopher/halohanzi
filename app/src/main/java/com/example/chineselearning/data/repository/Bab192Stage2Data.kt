@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u192_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "掌握沟通技巧对工作很有帮助",
+        targetPinyin = "Zhǎngwò gōutōng jìqiǎo duì gōngzuò hěn yǒu bāngzhù",
+        targetTranslation = "Menguasai teknik komunikasi sangat membantu pekerjaan.",
+        dialogueSpeakerText = "老工匠传承了传统的雕刻技艺",
+        dialogueSpeakerPinyin = "Lǎo gōngjiàng chuánchéng le chuántǒng de diāokè jìyì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对:duì", "工作:gōngzuò", "技巧:jìqiǎo", "很:hěn", "有:yǒu", "帮助:bāngzhù", "沟通:gōutōng", "掌握:Zhǎngwò"),
+        correctAnswer = "掌握,沟通,技巧,对,工作,很,有,帮助",
+        audioToSpeak = "掌握沟通技巧对工作很有帮助"
+    ),
+    Exercise(
+        id = "u192_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老工匠传承了传统的雕刻技艺",
+        targetPinyin = "Lǎo gōngjiàng chuánchéng le chuántǒng de diāokè jìyì",
+        targetTranslation = "Pengrajin tua itu mewariskan keahlian ukir tradisional.",
+        dialogueSpeakerText = "掌握沟通技巧对工作很有帮助",
+        dialogueSpeakerPinyin = "Zhǎngwò gōutōng jìqiǎo duì gōngzuò hěn yǒu bāngzhù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("传统:chuántǒng", "技艺:jìyì", "了:le", "工匠:gōngjiàng", "雕刻:diāokè", "老:Lǎo", "的:de", "传承:chuánchéng"),
+        correctAnswer = "老,工匠,传承,了,传统,的,雕刻,技艺",
+        audioToSpeak = "老工匠传承了传统的雕刻技艺"
+    ),
+    Exercise(
+        id = "u192_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "掌握沟通技巧对工作很有帮助",
+        targetPinyin = "Zhǎngwò gōutōng jìqiǎo duì gōngzuò hěn yǒu bāngzhù",
+        targetTranslation = "Menguasai teknik komunikasi sangat membantu pekerjaan.",
+        sentenceWithBlank = "____ 沟通 技巧 对 工作 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("掌握:Zhǎngwò", "帮助:bāngzhù", "对:duì", "工作:gōngzuò"),
+        correctAnswer = "掌握,帮助",
+        audioToSpeak = "掌握沟通技巧对工作很有帮助"
+    ),
+    Exercise(
+        id = "u192_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老工匠传承了传统的雕刻技艺",
+        targetPinyin = "Lǎo gōngjiàng chuánchéng le chuántǒng de diāokè jìyì",
+        targetTranslation = "Pengrajin tua itu mewariskan keahlian ukir tradisional.",
+        sentenceWithBlank = "____ 工匠 传承 了 传统 的 雕刻 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老:Lǎo", "技艺:jìyì", "传统:chuántǒng", "了:le"),
+        correctAnswer = "老,技艺",
+        audioToSpeak = "老工匠传承了传统的雕刻技艺"
+    ),
+    Exercise(
         id = "u192_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

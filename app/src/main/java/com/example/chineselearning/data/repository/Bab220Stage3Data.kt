@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u220_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师善于引导学生自己发现答案",
+        targetPinyin = "Lǎoshī shànyú yǐndǎo xuésheng zìjǐ fāxiàn dá’àn",
+        targetTranslation = "Guru pandai membimbing murid menemukan jawaban sendiri.",
+        dialogueSpeakerText = "这部纪录片播出后引发了广泛讨论",
+        dialogueSpeakerPinyin = "Zhèbù jìlùpiàn bōchū hòu yǐnfā le guǎngfàn tǎolùn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学生:xuésheng", "发现:fāxiàn", "答案:dá’àn", "自己:zìjǐ", "善于:shànyú", "引导:yǐndǎo", "老师:Lǎoshī"),
+        correctAnswer = "老师,善于,引导,学生,自己,发现,答案",
+        audioToSpeak = "老师善于引导学生自己发现答案"
+    ),
+    Exercise(
+        id = "u220_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部纪录片播出后引发了广泛讨论",
+        targetPinyin = "Zhèbù jìlùpiàn bōchū hòu yǐnfā le guǎngfàn tǎolùn",
+        targetTranslation = "Setelah tayang dokumenter ini memicu diskusi luas.",
+        dialogueSpeakerText = "老师善于引导学生自己发现答案",
+        dialogueSpeakerPinyin = "Lǎoshī shànyú yǐndǎo xuésheng zìjǐ fāxiàn dá’àn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这部:Zhèbù", "讨论:tǎolùn", "了:le", "播出:bōchū", "后:hòu", "纪录片:jìlùpiàn", "广泛:guǎngfàn", "引发:yǐnfā"),
+        correctAnswer = "这部,纪录片,播出,后,引发,了,广泛,讨论",
+        audioToSpeak = "这部纪录片播出后引发了广泛讨论"
+    ),
+    Exercise(
+        id = "u220_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师善于引导学生自己发现答案",
+        targetPinyin = "Lǎoshī shànyú yǐndǎo xuésheng zìjǐ fāxiàn dá’àn",
+        targetTranslation = "Guru pandai membimbing murid menemukan jawaban sendiri.",
+        sentenceWithBlank = "____ 善于 引导 学生 自己 发现 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "答案:dá’àn", "学生:xuésheng", "发现:fāxiàn"),
+        correctAnswer = "老师,答案",
+        audioToSpeak = "老师善于引导学生自己发现答案"
+    ),
+    Exercise(
+        id = "u220_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部纪录片播出后引发了广泛讨论",
+        targetPinyin = "Zhèbù jìlùpiàn bōchū hòu yǐnfā le guǎngfàn tǎolùn",
+        targetTranslation = "Setelah tayang dokumenter ini memicu diskusi luas.",
+        sentenceWithBlank = "____ 纪录片 播出 后 引发 了 广泛 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "讨论:tǎolùn", "了:le", "播出:bōchū"),
+        correctAnswer = "这部,讨论",
+        audioToSpeak = "这部纪录片播出后引发了广泛讨论"
+    ),
+    Exercise(
         id = "u220_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u187_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "运动员展现了顽强的拼搏精神",
+        targetPinyin = "Yùndòngyuán zhǎnxiàn le wánqiáng de pīnbó jīngshén",
+        targetTranslation = "Atlet itu menunjukkan semangat juang yang gigih.",
+        dialogueSpeakerText = "坚持锻炼让他身体很强壮",
+        dialogueSpeakerPinyin = "Jiānchí duànliàn ràng tā shēntǐ hěn qiángzhuàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("展现:zhǎnxiàn", "精神:jīngshén", "顽强:wánqiáng", "了:le", "拼搏:pīnbó", "运动员:Yùndòngyuán", "的:de"),
+        correctAnswer = "运动员,展现,了,顽强,的,拼搏,精神",
+        audioToSpeak = "运动员展现了顽强的拼搏精神"
+    ),
+    Exercise(
+        id = "u187_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坚持锻炼让他身体很强壮",
+        targetPinyin = "Jiānchí duànliàn ràng tā shēntǐ hěn qiángzhuàng",
+        targetTranslation = "Rutin berolahraga membuat tubuhnya sangat kuat.",
+        dialogueSpeakerText = "运动员展现了顽强的拼搏精神",
+        dialogueSpeakerPinyin = "Yùndòngyuán zhǎnxiàn le wánqiáng de pīnbó jīngshén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("身体:shēntǐ", "锻炼:duànliàn", "让:ràng", "强壮:qiángzhuàng", "坚持:Jiānchí", "他:tā", "很:hěn"),
+        correctAnswer = "坚持,锻炼,让,他,身体,很,强壮",
+        audioToSpeak = "坚持锻炼让他身体很强壮"
+    ),
+    Exercise(
+        id = "u187_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "运动员展现了顽强的拼搏精神",
+        targetPinyin = "Yùndòngyuán zhǎnxiàn le wánqiáng de pīnbó jīngshén",
+        targetTranslation = "Atlet itu menunjukkan semangat juang yang gigih.",
+        sentenceWithBlank = "____ 展现 了 顽强 的 拼搏 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("运动员:Yùndòngyuán", "精神:jīngshén", "展现:zhǎnxiàn", "顽强:wánqiáng"),
+        correctAnswer = "运动员,精神",
+        audioToSpeak = "运动员展现了顽强的拼搏精神"
+    ),
+    Exercise(
+        id = "u187_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坚持锻炼让他身体很强壮",
+        targetPinyin = "Jiānchí duànliàn ràng tā shēntǐ hěn qiángzhuàng",
+        targetTranslation = "Rutin berolahraga membuat tubuhnya sangat kuat.",
+        sentenceWithBlank = "____ 锻炼 让 他 身体 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坚持:Jiānchí", "强壮:qiángzhuàng", "身体:shēntǐ", "锻炼:duànliàn"),
+        correctAnswer = "坚持,强壮",
+        audioToSpeak = "坚持锻炼让他身体很强壮"
+    ),
+    Exercise(
         id = "u187_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

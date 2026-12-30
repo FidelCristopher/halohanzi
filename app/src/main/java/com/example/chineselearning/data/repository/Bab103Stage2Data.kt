@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u103_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "东西好，不过有点贵。",
+        targetPinyin = "Dōngxi hǎo, búguò yǒudiǎn guì.",
+        targetTranslation = "Barangnya bagus, namun agak mahal.",
+        dialogueSpeakerText = "他很忙，却很开心。",
+        dialogueSpeakerPinyin = "Tāhěn máng, què hěn kāixīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有点:yǒudiǎn", "东西:Dōngxi", "贵。:guì.", "不过:búguò", "好，:hǎo,"),
+        correctAnswer = "东西,好，,不过,有点,贵。",
+        audioToSpeak = "东西好，不过有点贵。"
+    ),
+    Exercise(
+        id = "u103_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很忙，却很开心。",
+        targetPinyin = "Tāhěn máng, què hěn kāixīn.",
+        targetTranslation = "Dia sangat sibuk, namun sangat gembira.",
+        dialogueSpeakerText = "东西好，不过有点贵。",
+        dialogueSpeakerPinyin = "Dōngxi hǎo, búguò yǒudiǎn guì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "却:què", "开心。:kāixīn.", "忙，:máng,", "他很:Tāhěn"),
+        correctAnswer = "他很,忙，,却,很,开心。",
+        audioToSpeak = "他很忙，却很开心。"
+    ),
+    Exercise(
+        id = "u103_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "东西好，不过有点贵。",
+        targetPinyin = "Dōngxi hǎo, búguò yǒudiǎn guì.",
+        targetTranslation = "Barangnya bagus, namun agak mahal.",
+        sentenceWithBlank = "____ 好， 不过 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("东西:Dōngxi", "贵。:guì.", "有点:yǒudiǎn", "不过:búguò"),
+        correctAnswer = "东西,贵。",
+        audioToSpeak = "东西好，不过有点贵。"
+    ),
+    Exercise(
+        id = "u103_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很忙，却很开心。",
+        targetPinyin = "Tāhěn máng, què hěn kāixīn.",
+        targetTranslation = "Dia sangat sibuk, namun sangat gembira.",
+        sentenceWithBlank = "____ 忙， 却 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他很:Tāhěn", "开心。:kāixīn.", "很:hěn", "却:què"),
+        correctAnswer = "他很,开心。",
+        audioToSpeak = "他很忙，却很开心。"
+    ),
+    Exercise(
         id = "u103_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

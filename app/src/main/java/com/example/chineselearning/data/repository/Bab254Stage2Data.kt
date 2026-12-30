@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab254Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u254_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这款新咖啡定价亲民很受学生欢迎",
+        targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
+        targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+        dialogueSpeakerText = "我习惯睡前给空调设置定时关机",
+        dialogueSpeakerPinyin = "Wǒ xíguàn shuìqián gěi kōngtiáo shèzhì dìngshí guānjī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("欢迎:huānyíng", "学生:xuésheng", "这款:Zhèkuǎn", "亲民:qīnmín", "很受:hěnshòu", "咖啡:kāfēi", "新:xīn", "定价:dìngjià"),
+        correctAnswer = "这款,新,咖啡,定价,亲民,很受,学生,欢迎",
+        audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我习惯睡前给空调设置定时关机",
+        targetPinyin = "Wǒ xíguàn shuìqián gěi kōngtiáo shèzhì dìngshí guānjī",
+        targetTranslation = "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
+        dialogueSpeakerText = "这款新咖啡定价亲民很受学生欢迎",
+        dialogueSpeakerPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("睡前:shuìqián", "空调:kōngtiáo", "定时:dìngshí", "设置:shèzhì", "我:Wǒ", "给:gěi", "关机:guānjī", "习惯:xíguàn"),
+        correctAnswer = "我,习惯,睡前,给,空调,设置,定时,关机",
+        audioToSpeak = "我习惯睡前给空调设置定时关机。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这款新咖啡定价亲民很受学生欢迎",
+        targetPinyin = "Zhèkuǎn xīn kāfēi dìngjià qīnmín hěnshòu xuésheng huānyíng",
+        targetTranslation = "Harga kopi baru ini terjangkau sehingga sangat disukai mahasiswa.",
+        sentenceWithBlank = "____ 新 咖啡 定价 亲民 很受 学生 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这款:Zhèkuǎn", "欢迎:huānyíng", "学生:xuésheng", "亲民:qīnmín"),
+        correctAnswer = "这款,欢迎",
+        audioToSpeak = "这款新咖啡定价亲民很受学生欢迎。"
+    ),
+    Exercise(
+        id = "u254_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我习惯睡前给空调设置定时关机",
+        targetPinyin = "Wǒ xíguàn shuìqián gěi kōngtiáo shèzhì dìngshí guānjī",
+        targetTranslation = "Saya terbiasa menyetel timer mati otomatis pada AC sebelum tidur.",
+        sentenceWithBlank = "____ 习惯 睡前 给 空调 设置 定时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "关机:guānjī", "睡前:shuìqián", "空调:kōngtiáo"),
+        correctAnswer = "我,关机",
+        audioToSpeak = "我习惯睡前给空调设置定时关机。"
+    ),
+    Exercise(
         id = "u254_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

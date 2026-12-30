@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab236Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u236_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座新体育场的规模十分宏大",
+        targetPinyin = "Zhèzuò xīn tǐyùchǎng de guīmó shífēn hóngdà",
+        targetTranslation = "Skala stadion baru ini sangat megah.",
+        dialogueSpeakerText = "烤蛋糕前要把奶油涂均匀",
+        dialogueSpeakerPinyin = "Kǎo dàngāo qián yàobǎ nǎiyóu tú jūnyún",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("十分:shífēn", "宏大:hóngdà", "的:de", "新:xīn", "体育场:tǐyùchǎng", "规模:guīmó", "这座:Zhèzuò"),
+        correctAnswer = "这座,新,体育场,的,规模,十分,宏大",
+        audioToSpeak = "这座新体育场的规模十分宏大。"
+    ),
+    Exercise(
+        id = "u236_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "烤蛋糕前要把奶油涂均匀",
+        targetPinyin = "Kǎo dàngāo qián yàobǎ nǎiyóu tú jūnyún",
+        targetTranslation = "Sebelum memanggang kue, krim harus dioleskan secara merata.",
+        dialogueSpeakerText = "这座新体育场的规模十分宏大",
+        dialogueSpeakerPinyin = "Zhèzuò xīn tǐyùchǎng de guīmó shífēn hóngdà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("均匀:jūnyún", "烤:Kǎo", "奶油:nǎiyóu", "涂:tú", "要把:yàobǎ", "前:qián", "蛋糕:dàngāo"),
+        correctAnswer = "烤,蛋糕,前,要把,奶油,涂,均匀",
+        audioToSpeak = "烤蛋糕前要把奶油涂均匀。"
+    ),
+    Exercise(
+        id = "u236_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座新体育场的规模十分宏大",
+        targetPinyin = "Zhèzuò xīn tǐyùchǎng de guīmó shífēn hóngdà",
+        targetTranslation = "Skala stadion baru ini sangat megah.",
+        sentenceWithBlank = "____ 新 体育场 的 规模 十分 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "宏大:hóngdà", "十分:shífēn", "的:de"),
+        correctAnswer = "这座,宏大",
+        audioToSpeak = "这座新体育场的规模十分宏大。"
+    ),
+    Exercise(
+        id = "u236_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "烤蛋糕前要把奶油涂均匀",
+        targetPinyin = "Kǎo dàngāo qián yàobǎ nǎiyóu tú jūnyún",
+        targetTranslation = "Sebelum memanggang kue, krim harus dioleskan secara merata.",
+        sentenceWithBlank = "____ 蛋糕 前 要把 奶油 涂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("烤:Kǎo", "均匀:jūnyún", "奶油:nǎiyóu", "涂:tú"),
+        correctAnswer = "烤,均匀",
+        audioToSpeak = "烤蛋糕前要把奶油涂均匀。"
+    ),
+    Exercise(
         id = "u236_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

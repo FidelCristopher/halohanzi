@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab198Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u198_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大雨也无法阻挡大家前进的脚步",
+        targetPinyin = "Dàyǔ yě wúfǎ zǔdǎng dàjiā qiánjìn de jiǎobù",
+        targetTranslation = "Hujan deras pun tidak bisa menghalangi langkah maju semua orang.",
+        dialogueSpeakerText = "小狗把骨头埋在了院子的土里",
+        dialogueSpeakerPinyin = "Xiǎogǒu bǎ gǔtou mái zài le yuànzi de tǔ lǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("脚步:jiǎobù", "的:de", "前进:qiánjìn", "无法:wúfǎ", "也:yě", "大雨:Dàyǔ", "阻挡:zǔdǎng", "大家:dàjiā"),
+        correctAnswer = "大雨,也,无法,阻挡,大家,前进,的,脚步",
+        audioToSpeak = "大雨也无法阻挡大家前进的脚步"
+    ),
+    Exercise(
+        id = "u198_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗把骨头埋在了院子的土里",
+        targetPinyin = "Xiǎogǒu bǎ gǔtou mái zài le yuànzi de tǔ lǐ",
+        targetTranslation = "Anak anjing mengubur tulang di tanah halaman.",
+        dialogueSpeakerText = "大雨也无法阻挡大家前进的脚步",
+        dialogueSpeakerPinyin = "Dàyǔ yě wúfǎ zǔdǎng dàjiā qiánjìn de jiǎobù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("院子:yuànzi", "了:le", "的:de", "在:zài", "小狗:Xiǎogǒu", "里:lǐ", "埋:mái", "土:tǔ", "骨头:gǔtou", "把:bǎ"),
+        correctAnswer = "小狗,把,骨头,埋,在,了,院子,的,土,里",
+        audioToSpeak = "小狗把骨头埋在了院子的土里"
+    ),
+    Exercise(
+        id = "u198_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大雨也无法阻挡大家前进的脚步",
+        targetPinyin = "Dàyǔ yě wúfǎ zǔdǎng dàjiā qiánjìn de jiǎobù",
+        targetTranslation = "Hujan deras pun tidak bisa menghalangi langkah maju semua orang.",
+        sentenceWithBlank = "____ 也 无法 阻挡 大家 前进 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大雨:Dàyǔ", "脚步:jiǎobù", "的:de", "前进:qiánjìn"),
+        correctAnswer = "大雨,脚步",
+        audioToSpeak = "大雨也无法阻挡大家前进的脚步"
+    ),
+    Exercise(
+        id = "u198_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗把骨头埋在了院子的土里",
+        targetPinyin = "Xiǎogǒu bǎ gǔtou mái zài le yuànzi de tǔ lǐ",
+        targetTranslation = "Anak anjing mengubur tulang di tanah halaman.",
+        sentenceWithBlank = "____ 把 骨头 埋 在 了 院子 的 土 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "里:lǐ", "院子:yuànzi", "了:le"),
+        correctAnswer = "小狗,里",
+        audioToSpeak = "小狗把骨头埋在了院子的土里"
+    ),
+    Exercise(
         id = "u198_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

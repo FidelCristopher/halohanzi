@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u191_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看到红叶我就联想到了秋天",
+        targetPinyin = "Kàndào hóngyè wǒ jiù liánxiǎng dào le qiūtiān",
+        targetTranslation = "Melihat daun merah saya langsung teringat musim gugur.",
+        dialogueSpeakerText = "不要总是吸收负面情绪",
+        dialogueSpeakerPinyin = "Búyào zǒngshì xīshōu fùmiàn qíngxù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就:jiù", "我:wǒ", "了:le", "联想:liánxiǎng", "秋天:qiūtiān", "看到:Kàndào", "红叶:hóngyè", "到:dào"),
+        correctAnswer = "看到,红叶,我,就,联想,到,了,秋天",
+        audioToSpeak = "看到红叶我就联想到了秋天"
+    ),
+    Exercise(
+        id = "u191_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要总是吸收负面情绪",
+        targetPinyin = "Búyào zǒngshì xīshōu fùmiàn qíngxù",
+        targetTranslation = "Jangan selalu menyerap emosi negatif.",
+        dialogueSpeakerText = "看到红叶我就联想到了秋天",
+        dialogueSpeakerPinyin = "Kàndào hóngyè wǒ jiù liánxiǎng dào le qiūtiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吸收:xīshōu", "总是:zǒngshì", "情绪:qíngxù", "负面:fùmiàn", "不要:Búyào"),
+        correctAnswer = "不要,总是,吸收,负面,情绪",
+        audioToSpeak = "不要总是吸收负面情绪"
+    ),
+    Exercise(
+        id = "u191_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看到红叶我就联想到了秋天",
+        targetPinyin = "Kàndào hóngyè wǒ jiù liánxiǎng dào le qiūtiān",
+        targetTranslation = "Melihat daun merah saya langsung teringat musim gugur.",
+        sentenceWithBlank = "____ 红叶 我 就 联想 到 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看到:Kàndào", "秋天:qiūtiān", "就:jiù", "我:wǒ"),
+        correctAnswer = "看到,秋天",
+        audioToSpeak = "看到红叶我就联想到了秋天"
+    ),
+    Exercise(
+        id = "u191_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要总是吸收负面情绪",
+        targetPinyin = "Búyào zǒngshì xīshōu fùmiàn qíngxù",
+        targetTranslation = "Jangan selalu menyerap emosi negatif.",
+        sentenceWithBlank = "____ 总是 吸收 负面 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "情绪:qíngxù", "吸收:xīshōu", "总是:zǒngshì"),
+        correctAnswer = "不要,情绪",
+        audioToSpeak = "不要总是吸收负面情绪"
+    ),
+    Exercise(
         id = "u191_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

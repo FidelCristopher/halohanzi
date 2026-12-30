@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u21_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨停了太阳出来了",
+        targetPinyin = "Yǔtíng le tàiyáng chūlái le",
+        targetTranslation = "Hujan berhenti, matahari sudah keluar.",
+        dialogueSpeakerText = "周末我想出去散步",
+        dialogueSpeakerPinyin = "Zhōumò wǒ xiǎng chūqù sànbù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "太阳:tàiyáng", "了:le", "出来:chūlái", "雨停:Yǔtíng"),
+        correctAnswer = "雨停,了,太阳,出来,了",
+        audioToSpeak = "雨停了太阳出来了。"
+    ),
+    Exercise(
+        id = "u21_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我想出去散步",
+        targetPinyin = "Zhōumò wǒ xiǎng chūqù sànbù",
+        targetTranslation = "Akhir pekan saya ingin keluar jalan santai.",
+        dialogueSpeakerText = "雨停了太阳出来了",
+        dialogueSpeakerPinyin = "Yǔtíng le tàiyáng chūlái le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("想:xiǎng", "散步:sànbù", "出去:chūqù", "我:wǒ", "周末:Zhōumò"),
+        correctAnswer = "周末,我,想,出去,散步",
+        audioToSpeak = "周末我想出去散步。"
+    ),
+    Exercise(
+        id = "u21_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨停了太阳出来了",
+        targetPinyin = "Yǔtíng le tàiyáng chūlái le",
+        targetTranslation = "Hujan berhenti, matahari sudah keluar.",
+        sentenceWithBlank = "____ 了 太阳 出来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨停:Yǔtíng", "了:le", "太阳:tàiyáng", "出来:chūlái"),
+        correctAnswer = "雨停,了",
+        audioToSpeak = "雨停了太阳出来了。"
+    ),
+    Exercise(
+        id = "u21_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我想出去散步",
+        targetPinyin = "Zhōumò wǒ xiǎng chūqù sànbù",
+        targetTranslation = "Akhir pekan saya ingin keluar jalan santai.",
+        sentenceWithBlank = "____ 我 想 出去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "散步:sànbù", "想:xiǎng", "出去:chūqù"),
+        correctAnswer = "周末,散步",
+        audioToSpeak = "周末我想出去散步。"
+    ),
+    Exercise(
         id = "u21_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

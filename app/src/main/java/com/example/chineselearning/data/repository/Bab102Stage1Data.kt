@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u102_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我跑了三公里。",
+        targetPinyin = "Wǒ pǎo le sān gōnglǐ.",
+        targetTranslation = "Aku berlari tiga kilometer.",
+        dialogueSpeakerText = "这袋米五千克。",
+        dialogueSpeakerPinyin = "Zhè dài mǐ wǔ qiānkè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "三:sān", "公里。:gōnglǐ.", "跑:pǎo", "我:Wǒ"),
+        correctAnswer = "我,跑,了,三,公里。",
+        audioToSpeak = "我跑了三公里。"
+    ),
+    Exercise(
+        id = "u102_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这袋米五千克。",
+        targetPinyin = "Zhè dài mǐ wǔ qiānkè.",
+        targetTranslation = "Sekarung beras ini lima kilogram.",
+        dialogueSpeakerText = "我跑了三公里。",
+        dialogueSpeakerPinyin = "Wǒ pǎo le sān gōnglǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("袋:dài", "米:mǐ", "五:wǔ", "这:Zhè", "千克。:qiānkè."),
+        correctAnswer = "这,袋,米,五,千克。",
+        audioToSpeak = "这袋米五千克。"
+    ),
+    Exercise(
+        id = "u102_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我跑了三公里。",
+        targetPinyin = "Wǒ pǎo le sān gōnglǐ.",
+        targetTranslation = "Aku berlari tiga kilometer.",
+        sentenceWithBlank = "____ 跑 了 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "公里。:gōnglǐ.", "了:le", "三:sān"),
+        correctAnswer = "我,公里。",
+        audioToSpeak = "我跑了三公里。"
+    ),
+    Exercise(
+        id = "u102_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这袋米五千克。",
+        targetPinyin = "Zhè dài mǐ wǔ qiānkè.",
+        targetTranslation = "Sekarung beras ini lima kilogram.",
+        sentenceWithBlank = "____ 袋 米 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "千克。:qiānkè.", "袋:dài", "米:mǐ"),
+        correctAnswer = "这,千克。",
+        audioToSpeak = "这袋米五千克。"
+    ),
+    Exercise(
         id = "u102_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab81Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u81_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去取行李。",
+        targetPinyin = "Wǒ qù qǔ xíngli.",
+        targetTranslation = "Saya pergi mengambil bagasi.",
+        dialogueSpeakerText = "树叶落了一地。",
+        dialogueSpeakerPinyin = "Shùyè luò le yídì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("取:qǔ", "我:Wǒ", "行李。:xíngli.", "去:qù"),
+        correctAnswer = "我,去,取,行李。",
+        audioToSpeak = "我去取行李。"
+    ),
+    Exercise(
+        id = "u81_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "树叶落了一地。",
+        targetPinyin = "Shùyè luò le yídì.",
+        targetTranslation = "Daun-daun berguguran memenuhi tanah.",
+        dialogueSpeakerText = "我去取行李。",
+        dialogueSpeakerPinyin = "Wǒ qù qǔ xíngli.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("落:luò", "一地。:yídì.", "树叶:Shùyè", "了:le"),
+        correctAnswer = "树叶,落,了,一地。",
+        audioToSpeak = "树叶落了一地。"
+    ),
+    Exercise(
+        id = "u81_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去取行李。",
+        targetPinyin = "Wǒ qù qǔ xíngli.",
+        targetTranslation = "Saya pergi mengambil bagasi.",
+        sentenceWithBlank = "____ 去 取 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "行李。:xíngli.", "取:qǔ", "去:qù"),
+        correctAnswer = "我,行李。",
+        audioToSpeak = "我去取行李。"
+    ),
+    Exercise(
+        id = "u81_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "树叶落了一地。",
+        targetPinyin = "Shùyè luò le yídì.",
+        targetTranslation = "Daun-daun berguguran memenuhi tanah.",
+        sentenceWithBlank = "____ 落 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("树叶:Shùyè", "一地。:yídì.", "落:luò", "了:le"),
+        correctAnswer = "树叶,一地。",
+        audioToSpeak = "树叶落了一地。"
+    ),
+    Exercise(
         id = "u81_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab208Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u208_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "感冒期间戴口罩可以避免传染给别人",
+        targetPinyin = "Gǎnmào qījiān dài kǒuzhào kěyǐ bìmiǎn chuánrǎn gěi biérén",
+        targetTranslation = "Memakai masker saat flu bisa mencegah menulari orang lain.",
+        dialogueSpeakerText = "接种疫苗是预防传染病的有效手段",
+        dialogueSpeakerPinyin = "Jiēzhòng yìmiáo shì yùfáng chuánrǎnbìng de yǒuxiào shǒuduàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("戴:dài", "给:gěi", "感冒:Gǎnmào", "别人:biérén", "传染:chuánrǎn", "避免:bìmiǎn", "期间:qījiān", "可以:kěyǐ", "口罩:kǒuzhào"),
+        correctAnswer = "感冒,期间,戴,口罩,可以,避免,传染,给,别人",
+        audioToSpeak = "感冒期间戴口罩可以避免传染给别人"
+    ),
+    Exercise(
+        id = "u208_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "接种疫苗是预防传染病的有效手段",
+        targetPinyin = "Jiēzhòng yìmiáo shì yùfáng chuánrǎnbìng de yǒuxiào shǒuduàn",
+        targetTranslation = "Vaksinasi adalah cara efektif mencegah penyakit menular.",
+        dialogueSpeakerText = "感冒期间戴口罩可以避免传染给别人",
+        dialogueSpeakerPinyin = "Gǎnmào qījiān dài kǒuzhào kěyǐ bìmiǎn chuánrǎn gěi biérén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("接种:Jiēzhòng", "有效:yǒuxiào", "手段:shǒuduàn", "是:shì", "传染病:chuánrǎnbìng", "的:de", "预防:yùfáng", "疫苗:yìmiáo"),
+        correctAnswer = "接种,疫苗,是,预防,传染病,的,有效,手段",
+        audioToSpeak = "接种疫苗是预防传染病的有效手段"
+    ),
+    Exercise(
+        id = "u208_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "感冒期间戴口罩可以避免传染给别人",
+        targetPinyin = "Gǎnmào qījiān dài kǒuzhào kěyǐ bìmiǎn chuánrǎn gěi biérén",
+        targetTranslation = "Memakai masker saat flu bisa mencegah menulari orang lain.",
+        sentenceWithBlank = "____ 期间 戴 口罩 可以 避免 传染 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("感冒:Gǎnmào", "别人:biérén", "戴:dài", "给:gěi"),
+        correctAnswer = "感冒,别人",
+        audioToSpeak = "感冒期间戴口罩可以避免传染给别人"
+    ),
+    Exercise(
+        id = "u208_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "接种疫苗是预防传染病的有效手段",
+        targetPinyin = "Jiēzhòng yìmiáo shì yùfáng chuánrǎnbìng de yǒuxiào shǒuduàn",
+        targetTranslation = "Vaksinasi adalah cara efektif mencegah penyakit menular.",
+        sentenceWithBlank = "____ 疫苗 是 预防 传染病 的 有效 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("接种:Jiēzhòng", "手段:shǒuduàn", "有效:yǒuxiào", "是:shì"),
+        correctAnswer = "接种,手段",
+        audioToSpeak = "接种疫苗是预防传染病的有效手段"
+    ),
+    Exercise(
         id = "u208_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

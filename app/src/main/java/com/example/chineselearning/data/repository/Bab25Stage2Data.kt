@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u25_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上我去公园跑步",
+        targetPinyin = "Zǎoshang wǒ qù gōngyuán pǎobù",
+        targetTranslation = "Pagi hari saya pergi joging di taman.",
+        dialogueSpeakerText = "弟弟喜欢踢足球",
+        dialogueSpeakerPinyin = "Dìdi xǐhuan tī zúqiú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早上:Zǎoshang", "公园:gōngyuán", "去:qù", "我:wǒ", "跑步:pǎobù"),
+        correctAnswer = "早上,我,去,公园,跑步",
+        audioToSpeak = "早上我去公园跑步。"
+    ),
+    Exercise(
+        id = "u25_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟喜欢踢足球",
+        targetPinyin = "Dìdi xǐhuan tī zúqiú",
+        targetTranslation = "Adik suka bermain sepak bola.",
+        dialogueSpeakerText = "早上我去公园跑步",
+        dialogueSpeakerPinyin = "Zǎoshang wǒ qù gōngyuán pǎobù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("踢:tī", "足球:zúqiú", "弟弟:Dìdi", "喜欢:xǐhuan"),
+        correctAnswer = "弟弟,喜欢,踢,足球",
+        audioToSpeak = "弟弟喜欢踢足球。"
+    ),
+    Exercise(
+        id = "u25_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上我去公园跑步",
+        targetPinyin = "Zǎoshang wǒ qù gōngyuán pǎobù",
+        targetTranslation = "Pagi hari saya pergi joging di taman.",
+        sentenceWithBlank = "____ 我 去 公园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "跑步:pǎobù", "公园:gōngyuán", "去:qù"),
+        correctAnswer = "早上,跑步",
+        audioToSpeak = "早上我去公园跑步。"
+    ),
+    Exercise(
+        id = "u25_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟喜欢踢足球",
+        targetPinyin = "Dìdi xǐhuan tī zúqiú",
+        targetTranslation = "Adik suka bermain sepak bola.",
+        sentenceWithBlank = "____ 喜欢 踢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "足球:zúqiú", "踢:tī", "喜欢:xǐhuan"),
+        correctAnswer = "弟弟,足球",
+        audioToSpeak = "弟弟喜欢踢足球。"
+    ),
+    Exercise(
         id = "u25_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

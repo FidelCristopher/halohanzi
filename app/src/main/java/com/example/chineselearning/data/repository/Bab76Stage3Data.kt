@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab76Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u76_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我收到一条短信。",
+        targetPinyin = "Wǒ shōudào yìtiáo duǎnxìn.",
+        targetTranslation = "Saya menerima sebuah pesan singkat.",
+        dialogueSpeakerText = "这是好消息！",
+        dialogueSpeakerPinyin = "Zhè shì hǎo xiāoxi!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一条:yìtiáo", "我:Wǒ", "收到:shōudào", "短信。:duǎnxìn."),
+        correctAnswer = "我,收到,一条,短信。",
+        audioToSpeak = "我收到一条短信。"
+    ),
+    Exercise(
+        id = "u76_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是好消息！",
+        targetPinyin = "Zhè shì hǎo xiāoxi!",
+        targetTranslation = "Ini berita bagus!",
+        dialogueSpeakerText = "我收到一条短信。",
+        dialogueSpeakerPinyin = "Wǒ shōudào yìtiáo duǎnxìn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("消息！:xiāoxi!", "好:hǎo", "是:shì", "这:Zhè"),
+        correctAnswer = "这,是,好,消息！",
+        audioToSpeak = "这是好消息！"
+    ),
+    Exercise(
+        id = "u76_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我收到一条短信。",
+        targetPinyin = "Wǒ shōudào yìtiáo duǎnxìn.",
+        targetTranslation = "Saya menerima sebuah pesan singkat.",
+        sentenceWithBlank = "____ 收到 一条 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "短信。:duǎnxìn.", "一条:yìtiáo", "收到:shōudào"),
+        correctAnswer = "我,短信。",
+        audioToSpeak = "我收到一条短信。"
+    ),
+    Exercise(
+        id = "u76_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是好消息！",
+        targetPinyin = "Zhè shì hǎo xiāoxi!",
+        targetTranslation = "Ini berita bagus!",
+        sentenceWithBlank = "____ 是 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "消息！:xiāoxi!", "好:hǎo", "是:shì"),
+        correctAnswer = "这,消息！",
+        audioToSpeak = "这是好消息！"
+    ),
+    Exercise(
         id = "u76_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

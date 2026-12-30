@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u79_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "汉语基础很重要。",
+        targetPinyin = "Hànyǔ jīchǔ hěn zhòngyào.",
+        targetTranslation = "Dasar bahasa Mandarin sangat penting.",
+        dialogueSpeakerText = "工作基本上完成了。",
+        dialogueSpeakerPinyin = "Gōngzuò jīběnshàng wánchéng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("重要。:zhòngyào.", "汉语:Hànyǔ", "基础:jīchǔ", "很:hěn"),
+        correctAnswer = "汉语,基础,很,重要。",
+        audioToSpeak = "汉语基础很重要。"
+    ),
+    Exercise(
+        id = "u79_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工作基本上完成了。",
+        targetPinyin = "Gōngzuò jīběnshàng wánchéng le.",
+        targetTranslation = "Pekerjaan pada dasarnya sudah selesai.",
+        dialogueSpeakerText = "汉语基础很重要。",
+        dialogueSpeakerPinyin = "Hànyǔ jīchǔ hěn zhòngyào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("完成:wánchéng", "了。:le.", "工作:Gōngzuò", "基本上:jīběnshàng"),
+        correctAnswer = "工作,基本上,完成,了。",
+        audioToSpeak = "工作基本上完成了。"
+    ),
+    Exercise(
+        id = "u79_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "汉语基础很重要。",
+        targetPinyin = "Hànyǔ jīchǔ hěn zhòngyào.",
+        targetTranslation = "Dasar bahasa Mandarin sangat penting.",
+        sentenceWithBlank = "____ 基础 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("汉语:Hànyǔ", "重要。:zhòngyào.", "基础:jīchǔ", "很:hěn"),
+        correctAnswer = "汉语,重要。",
+        audioToSpeak = "汉语基础很重要。"
+    ),
+    Exercise(
+        id = "u79_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工作基本上完成了。",
+        targetPinyin = "Gōngzuò jīběnshàng wánchéng le.",
+        targetTranslation = "Pekerjaan pada dasarnya sudah selesai.",
+        sentenceWithBlank = "____ 基本上 完成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工作:Gōngzuò", "了。:le.", "完成:wánchéng", "基本上:jīběnshàng"),
+        correctAnswer = "工作,了。",
+        audioToSpeak = "工作基本上完成了。"
+    ),
+    Exercise(
         id = "u79_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

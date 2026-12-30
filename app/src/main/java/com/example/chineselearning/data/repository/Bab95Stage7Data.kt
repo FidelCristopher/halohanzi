@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u95_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们大约八点见。",
+        targetPinyin = "Wǒmen dàyuē bā diǎn jiàn.",
+        targetTranslation = "Kita bertemu kira-kira pukul delapan.",
+        dialogueSpeakerText = "我听了很感动。",
+        dialogueSpeakerPinyin = "Wǒ tīng le hěn gǎndòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("点:diǎn", "我们:Wǒmen", "大约:dàyuē", "见。:jiàn.", "八:bā"),
+        correctAnswer = "我们,大约,八,点,见。",
+        audioToSpeak = "我们大约八点见。"
+    ),
+    Exercise(
+        id = "u95_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我听了很感动。",
+        targetPinyin = "Wǒ tīng le hěn gǎndòng.",
+        targetTranslation = "Saya sangat terharu mendengarnya.",
+        dialogueSpeakerText = "我们大约八点见。",
+        dialogueSpeakerPinyin = "Wǒmen dàyuē bā diǎn jiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("听:tīng", "我:Wǒ", "很:hěn", "感动。:gǎndòng.", "了:le"),
+        correctAnswer = "我,听,了,很,感动。",
+        audioToSpeak = "我听了很感动。"
+    ),
+    Exercise(
+        id = "u95_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们大约八点见。",
+        targetPinyin = "Wǒmen dàyuē bā diǎn jiàn.",
+        targetTranslation = "Kita bertemu kira-kira pukul delapan.",
+        sentenceWithBlank = "____ 大约 八 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "见。:jiàn.", "点:diǎn", "大约:dàyuē"),
+        correctAnswer = "我们,见。",
+        audioToSpeak = "我们大约八点见。"
+    ),
+    Exercise(
+        id = "u95_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我听了很感动。",
+        targetPinyin = "Wǒ tīng le hěn gǎndòng.",
+        targetTranslation = "Saya sangat terharu mendengarnya.",
+        sentenceWithBlank = "____ 听 了 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "感动。:gǎndòng.", "听:tīng", "很:hěn"),
+        correctAnswer = "我,感动。",
+        audioToSpeak = "我听了很感动。"
+    ),
+    Exercise(
         id = "u95_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

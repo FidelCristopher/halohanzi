@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u23_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天我去机场送你",
+        targetPinyin = "Míngtiān wǒqù jīchǎng sòng nǐ",
+        targetTranslation = "Besok saya mengantarmu ke bandara.",
+        dialogueSpeakerText = "请拿好随身行李",
+        dialogueSpeakerPinyin = "Qǐng ná hǎo suíshēn xíngli",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("送:sòng", "机场:jīchǎng", "你:nǐ", "明天:Míngtiān", "我去:wǒqù"),
+        correctAnswer = "明天,我去,机场,送,你",
+        audioToSpeak = "明天我去机场送你。"
+    ),
+    Exercise(
+        id = "u23_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请拿好随身行李",
+        targetPinyin = "Qǐng ná hǎo suíshēn xíngli",
+        targetTranslation = "Harap pegang baik-baik barang bawaan Anda.",
+        dialogueSpeakerText = "明天我去机场送你",
+        dialogueSpeakerPinyin = "Míngtiān wǒqù jīchǎng sòng nǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "随身:suíshēn", "好:hǎo", "行李:xíngli", "拿:ná"),
+        correctAnswer = "请,拿,好,随身,行李",
+        audioToSpeak = "请拿好随身行李。"
+    ),
+    Exercise(
+        id = "u23_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天我去机场送你",
+        targetPinyin = "Míngtiān wǒqù jīchǎng sòng nǐ",
+        targetTranslation = "Besok saya mengantarmu ke bandara.",
+        sentenceWithBlank = "____ 我去 机场 送 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "你:nǐ", "送:sòng", "机场:jīchǎng"),
+        correctAnswer = "明天,你",
+        audioToSpeak = "明天我去机场送你。"
+    ),
+    Exercise(
+        id = "u23_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请拿好随身行李",
+        targetPinyin = "Qǐng ná hǎo suíshēn xíngli",
+        targetTranslation = "Harap pegang baik-baik barang bawaan Anda.",
+        sentenceWithBlank = "____ 拿 好 随身 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "行李:xíngli", "随身:suíshēn", "好:hǎo"),
+        correctAnswer = "请,行李",
+        audioToSpeak = "请拿好随身行李。"
+    ),
+    Exercise(
         id = "u23_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

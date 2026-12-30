@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab249Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u249_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我把老师写的重点句子抄在笔记本上",
+        targetPinyin = "Wǒbǎ lǎoshī xiěde zhòngdiǎn jùzi chāozài bǐjìběn shàng",
+        targetTranslation = "Saya menyalin kalimat penting dari guru ke buku catatan.",
+        dialogueSpeakerText = "明天早上我乘高铁去上海出差",
+        dialogueSpeakerPinyin = "Míngtiān zǎoshang wǒ chéng gāotiě qù Shànghǎi chūchāi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("笔记本:bǐjìběn", "重点:zhòngdiǎn", "句子:jùzi", "我把:Wǒbǎ", "上:shàng", "抄在:chāozài", "写的:xiěde", "老师:lǎoshī"),
+        correctAnswer = "我把,老师,写的,重点,句子,抄在,笔记本,上",
+        audioToSpeak = "我把老师写的重点句子抄在笔记本上。"
+    ),
+    Exercise(
+        id = "u249_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明天早上我乘高铁去上海出差",
+        targetPinyin = "Míngtiān zǎoshang wǒ chéng gāotiě qù Shànghǎi chūchāi",
+        targetTranslation = "Besok pagi saya naik kereta cepat ke Shanghai untuk dinas.",
+        dialogueSpeakerText = "我把老师写的重点句子抄在笔记本上",
+        dialogueSpeakerPinyin = "Wǒbǎ lǎoshī xiěde zhòngdiǎn jùzi chāozài bǐjìběn shàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "乘:chéng", "明天:Míngtiān", "我:wǒ", "上海:Shànghǎi", "出差:chūchāi", "早上:zǎoshang", "高铁:gāotiě"),
+        correctAnswer = "明天,早上,我,乘,高铁,去,上海,出差",
+        audioToSpeak = "明天早上我乘高铁去上海出差。"
+    ),
+    Exercise(
+        id = "u249_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我把老师写的重点句子抄在笔记本上",
+        targetPinyin = "Wǒbǎ lǎoshī xiěde zhòngdiǎn jùzi chāozài bǐjìběn shàng",
+        targetTranslation = "Saya menyalin kalimat penting dari guru ke buku catatan.",
+        sentenceWithBlank = "____ 老师 写的 重点 句子 抄在 笔记本 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我把:Wǒbǎ", "上:shàng", "笔记本:bǐjìběn", "重点:zhòngdiǎn"),
+        correctAnswer = "我把,上",
+        audioToSpeak = "我把老师写的重点句子抄在笔记本上。"
+    ),
+    Exercise(
+        id = "u249_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明天早上我乘高铁去上海出差",
+        targetPinyin = "Míngtiān zǎoshang wǒ chéng gāotiě qù Shànghǎi chūchāi",
+        targetTranslation = "Besok pagi saya naik kereta cepat ke Shanghai untuk dinas.",
+        sentenceWithBlank = "____ 早上 我 乘 高铁 去 上海 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明天:Míngtiān", "出差:chūchāi", "去:qù", "乘:chéng"),
+        correctAnswer = "明天,出差",
+        audioToSpeak = "明天早上我乘高铁去上海出差。"
+    ),
+    Exercise(
         id = "u249_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

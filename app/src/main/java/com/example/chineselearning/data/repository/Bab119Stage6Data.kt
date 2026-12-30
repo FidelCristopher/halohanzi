@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab119Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u119_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里餐饮很方便。",
+        targetPinyin = "Zhèlǐ cānyǐn hěn fāngbiàn.",
+        targetTranslation = "Kuliner di sini sangat praktis.",
+        dialogueSpeakerText = "这种水果可以食用。",
+        dialogueSpeakerPinyin = "Zhèzhǒng shuǐguǒ kěyǐ shíyòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:Zhèlǐ", "餐饮:cānyǐn", "很:hěn", "方便。:fāngbiàn."),
+        correctAnswer = "这里,餐饮,很,方便。",
+        audioToSpeak = "这里餐饮很方便。"
+    ),
+    Exercise(
+        id = "u119_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种水果可以食用。",
+        targetPinyin = "Zhèzhǒng shuǐguǒ kěyǐ shíyòng.",
+        targetTranslation = "Buah jenis ini dapat dimakan.",
+        dialogueSpeakerText = "这里餐饮很方便。",
+        dialogueSpeakerPinyin = "Zhèlǐ cānyǐn hěn fāngbiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这种:Zhèzhǒng", "可以:kěyǐ", "食用。:shíyòng.", "水果:shuǐguǒ"),
+        correctAnswer = "这种,水果,可以,食用。",
+        audioToSpeak = "这种水果可以食用。"
+    ),
+    Exercise(
+        id = "u119_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里餐饮很方便。",
+        targetPinyin = "Zhèlǐ cānyǐn hěn fāngbiàn.",
+        targetTranslation = "Kuliner di sini sangat praktis.",
+        sentenceWithBlank = "____ 餐饮 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "方便。:fāngbiàn.", "餐饮:cānyǐn", "很:hěn"),
+        correctAnswer = "这里,方便。",
+        audioToSpeak = "这里餐饮很方便。"
+    ),
+    Exercise(
+        id = "u119_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种水果可以食用。",
+        targetPinyin = "Zhèzhǒng shuǐguǒ kěyǐ shíyòng.",
+        targetTranslation = "Buah jenis ini dapat dimakan.",
+        sentenceWithBlank = "____ 水果 可以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这种:Zhèzhǒng", "食用。:shíyòng.", "可以:kěyǐ", "水果:shuǐguǒ"),
+        correctAnswer = "这种,食用。",
+        audioToSpeak = "这种水果可以食用。"
+    ),
+    Exercise(
         id = "u119_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

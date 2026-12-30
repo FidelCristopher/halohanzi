@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab40Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u40_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们班级气氛很好",
+        targetPinyin = "Wǒmen bānjí qìfēn hěn hǎo",
+        targetTranslation = "Suasana kelas kami sangat baik.",
+        dialogueSpeakerText = "妹妹今年上初中了",
+        dialogueSpeakerPinyin = "Mèimei jīnnián shàng chūzhōng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("气氛:qìfēn", "班级:bānjí", "很:hěn", "我们:Wǒmen", "好:hǎo"),
+        correctAnswer = "我们,班级,气氛,很,好",
+        audioToSpeak = "我们班级气氛很好。"
+    ),
+    Exercise(
+        id = "u40_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹今年上初中了",
+        targetPinyin = "Mèimei jīnnián shàng chūzhōng le",
+        targetTranslation = "Adik perempuan tahun ini masuk SMP.",
+        dialogueSpeakerText = "我们班级气氛很好",
+        dialogueSpeakerPinyin = "Wǒmen bānjí qìfēn hěn hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "妹妹:Mèimei", "上:shàng", "初中:chūzhōng", "今年:jīnnián"),
+        correctAnswer = "妹妹,今年,上,初中,了",
+        audioToSpeak = "妹妹今年上初中了。"
+    ),
+    Exercise(
+        id = "u40_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们班级气氛很好",
+        targetPinyin = "Wǒmen bānjí qìfēn hěn hǎo",
+        targetTranslation = "Suasana kelas kami sangat baik.",
+        sentenceWithBlank = "____ 班级 气氛 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "好:hǎo", "气氛:qìfēn", "班级:bānjí"),
+        correctAnswer = "我们,好",
+        audioToSpeak = "我们班级气氛很好。"
+    ),
+    Exercise(
+        id = "u40_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹今年上初中了",
+        targetPinyin = "Mèimei jīnnián shàng chūzhōng le",
+        targetTranslation = "Adik perempuan tahun ini masuk SMP.",
+        sentenceWithBlank = "____ 今年 上 初中 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "了:le", "上:shàng", "初中:chūzhōng"),
+        correctAnswer = "妹妹,了",
+        audioToSpeak = "妹妹今年上初中了。"
+    ),
+    Exercise(
         id = "u40_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u7_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请喝一杯茶",
+        targetPinyin = "Qǐng hē yì bēi chá",
+        targetTranslation = "Silakan minum secangkir teh.",
+        dialogueSpeakerText = "这个杯子很漂亮",
+        dialogueSpeakerPinyin = "Zhè gè bēizi hěn piàoliang",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yì", "请:Qǐng", "茶:chá", "喝:hē", "杯:bēi"),
+        correctAnswer = "请,喝,一,杯,茶",
+        audioToSpeak = "请喝一杯茶。"
+    ),
+    Exercise(
+        id = "u7_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个杯子很漂亮",
+        targetPinyin = "Zhè gè bēizi hěn piàoliang",
+        targetTranslation = "Gelas ini sangat cantik.",
+        dialogueSpeakerText = "请喝一杯茶",
+        dialogueSpeakerPinyin = "Qǐng hē yì bēi chá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("杯子:bēizi", "这:Zhè", "很:hěn", "漂亮:piàoliang", "个:gè"),
+        correctAnswer = "这,个,杯子,很,漂亮",
+        audioToSpeak = "这个杯子很漂亮。"
+    ),
+    Exercise(
+        id = "u7_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请喝一杯茶",
+        targetPinyin = "Qǐng hē yì bēi chá",
+        targetTranslation = "Silakan minum secangkir teh.",
+        sentenceWithBlank = "____ 喝 一 杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "茶:chá", "一:yì", "喝:hē"),
+        correctAnswer = "请,茶",
+        audioToSpeak = "请喝一杯茶。"
+    ),
+    Exercise(
+        id = "u7_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个杯子很漂亮",
+        targetPinyin = "Zhè gè bēizi hěn piàoliang",
+        targetTranslation = "Gelas ini sangat cantik.",
+        sentenceWithBlank = "____ 个 杯子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "漂亮:piàoliang", "杯子:bēizi", "很:hěn"),
+        correctAnswer = "这,漂亮",
+        audioToSpeak = "这个杯子很漂亮。"
+    ),
+    Exercise(
         id = "u7_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

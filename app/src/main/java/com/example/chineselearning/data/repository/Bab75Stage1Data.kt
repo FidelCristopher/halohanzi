@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u75_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经济发展很快。",
+        targetPinyin = "Jīngjì fāzhǎn hěn kuài.",
+        targetTranslation = "Ekonomi berkembang sangat cepat.",
+        dialogueSpeakerText = "他的收入增长了。",
+        dialogueSpeakerPinyin = "Tāde shōurù zēngzhǎng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("快。:kuài.", "很:hěn", "经济:Jīngjì", "发展:fāzhǎn"),
+        correctAnswer = "经济,发展,很,快。",
+        audioToSpeak = "经济发展很快。"
+    ),
+    Exercise(
+        id = "u75_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的收入增长了。",
+        targetPinyin = "Tāde shōurù zēngzhǎng le.",
+        targetTranslation = "Pendapatannya meningkat.",
+        dialogueSpeakerText = "经济发展很快。",
+        dialogueSpeakerPinyin = "Jīngjì fāzhǎn hěn kuài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("增长:zēngzhǎng", "他的:Tāde", "了。:le.", "收入:shōurù"),
+        correctAnswer = "他的,收入,增长,了。",
+        audioToSpeak = "他的收入增长了。"
+    ),
+    Exercise(
+        id = "u75_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经济发展很快。",
+        targetPinyin = "Jīngjì fāzhǎn hěn kuài.",
+        targetTranslation = "Ekonomi berkembang sangat cepat.",
+        sentenceWithBlank = "____ 发展 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经济:Jīngjì", "快。:kuài.", "很:hěn", "发展:fāzhǎn"),
+        correctAnswer = "经济,快。",
+        audioToSpeak = "经济发展很快。"
+    ),
+    Exercise(
+        id = "u75_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的收入增长了。",
+        targetPinyin = "Tāde shōurù zēngzhǎng le.",
+        targetTranslation = "Pendapatannya meningkat.",
+        sentenceWithBlank = "____ 收入 增长 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "了。:le.", "增长:zēngzhǎng", "收入:shōurù"),
+        correctAnswer = "他的,了。",
+        audioToSpeak = "他的收入增长了。"
+    ),
+    Exercise(
         id = "u75_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

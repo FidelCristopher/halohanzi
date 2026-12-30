@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u122_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些货物明天到达。",
+        targetPinyin = "Zhèxiē huòwù míngtiān dàodá.",
+        targetTranslation = "Barang dagangan ini tiba besok.",
+        dialogueSpeakerText = "请拿好自己的物品。",
+        dialogueSpeakerPinyin = "Qǐng náhǎo zìjǐde wùpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明天:míngtiān", "到达。:dàodá.", "货物:huòwù", "这些:Zhèxiē"),
+        correctAnswer = "这些,货物,明天,到达。",
+        audioToSpeak = "这些货物明天到达。"
+    ),
+    Exercise(
+        id = "u122_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请拿好自己的物品。",
+        targetPinyin = "Qǐng náhǎo zìjǐde wùpǐn.",
+        targetTranslation = "Harap bawa baik-baik barang milik sendiri.",
+        dialogueSpeakerText = "这些货物明天到达。",
+        dialogueSpeakerPinyin = "Zhèxiē huòwù míngtiān dàodá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("请:Qǐng", "拿好:náhǎo", "自己的:zìjǐde", "物品。:wùpǐn."),
+        correctAnswer = "请,拿好,自己的,物品。",
+        audioToSpeak = "请拿好自己的物品。"
+    ),
+    Exercise(
+        id = "u122_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些货物明天到达。",
+        targetPinyin = "Zhèxiē huòwù míngtiān dàodá.",
+        targetTranslation = "Barang dagangan ini tiba besok.",
+        sentenceWithBlank = "____ 货物 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "到达。:dàodá.", "明天:míngtiān", "货物:huòwù"),
+        correctAnswer = "这些,到达。",
+        audioToSpeak = "这些货物明天到达。"
+    ),
+    Exercise(
+        id = "u122_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请拿好自己的物品。",
+        targetPinyin = "Qǐng náhǎo zìjǐde wùpǐn.",
+        targetTranslation = "Harap bawa baik-baik barang milik sendiri.",
+        sentenceWithBlank = "____ 拿好 自己的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "物品。:wùpǐn.", "拿好:náhǎo", "自己的:zìjǐde"),
+        correctAnswer = "请,物品。",
+        audioToSpeak = "请拿好自己的物品。"
+    ),
+    Exercise(
         id = "u122_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

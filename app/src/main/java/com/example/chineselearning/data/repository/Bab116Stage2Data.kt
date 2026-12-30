@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u116_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请写你的住址。",
+        targetPinyin = "Qǐng xiě nǐde zhùzhǐ.",
+        targetTranslation = "Tolong tulis alamat tempat tinggalmu.",
+        dialogueSpeakerText = "这里租金不贵。",
+        dialogueSpeakerPinyin = "Zhèlǐ zūjīn bù guì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "住址。:zhùzhǐ.", "写:xiě", "你的:nǐde"),
+        correctAnswer = "请,写,你的,住址。",
+        audioToSpeak = "请写你的住址。"
+    ),
+    Exercise(
+        id = "u116_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里租金不贵。",
+        targetPinyin = "Zhèlǐ zūjīn bù guì.",
+        targetTranslation = "Uang sewa di sini tidak mahal.",
+        dialogueSpeakerText = "请写你的住址。",
+        dialogueSpeakerPinyin = "Qǐng xiě nǐde zhùzhǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不:bù", "这里:Zhèlǐ", "租金:zūjīn", "贵。:guì."),
+        correctAnswer = "这里,租金,不,贵。",
+        audioToSpeak = "这里租金不贵。"
+    ),
+    Exercise(
+        id = "u116_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请写你的住址。",
+        targetPinyin = "Qǐng xiě nǐde zhùzhǐ.",
+        targetTranslation = "Tolong tulis alamat tempat tinggalmu.",
+        sentenceWithBlank = "____ 写 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "住址。:zhùzhǐ.", "写:xiě", "你的:nǐde"),
+        correctAnswer = "请,住址。",
+        audioToSpeak = "请写你的住址。"
+    ),
+    Exercise(
+        id = "u116_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里租金不贵。",
+        targetPinyin = "Zhèlǐ zūjīn bù guì.",
+        targetTranslation = "Uang sewa di sini tidak mahal.",
+        sentenceWithBlank = "____ 租金 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "贵。:guì.", "不:bù", "租金:zūjīn"),
+        correctAnswer = "这里,贵。",
+        audioToSpeak = "这里租金不贵。"
+    ),
+    Exercise(
         id = "u116_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

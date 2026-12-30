@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u23_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我非常喜欢旅游",
+        targetPinyin = "Wǒ fēicháng xǐhuan lǚyóu",
+        targetTranslation = "Saya sangat suka berwisata.",
+        dialogueSpeakerText = "他有很多外国朋友",
+        dialogueSpeakerPinyin = "Tā yǒu hěnduō wàiguó péngyou",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "喜欢:xǐhuan", "非常:fēicháng", "旅游:lǚyóu"),
+        correctAnswer = "我,非常,喜欢,旅游",
+        audioToSpeak = "我非常喜欢旅游。"
+    ),
+    Exercise(
+        id = "u23_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他有很多外国朋友",
+        targetPinyin = "Tā yǒu hěnduō wàiguó péngyou",
+        targetTranslation = "Dia punya banyak teman luar negeri.",
+        dialogueSpeakerText = "我非常喜欢旅游",
+        dialogueSpeakerPinyin = "Wǒ fēicháng xǐhuan lǚyóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("外国:wàiguó", "有:yǒu", "朋友:péngyou", "很多:hěnduō", "他:Tā"),
+        correctAnswer = "他,有,很多,外国,朋友",
+        audioToSpeak = "他有很多外国朋友。"
+    ),
+    Exercise(
+        id = "u23_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我非常喜欢旅游",
+        targetPinyin = "Wǒ fēicháng xǐhuan lǚyóu",
+        targetTranslation = "Saya sangat suka berwisata.",
+        sentenceWithBlank = "____ 非常 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "旅游:lǚyóu", "喜欢:xǐhuan", "非常:fēicháng"),
+        correctAnswer = "我,旅游",
+        audioToSpeak = "我非常喜欢旅游。"
+    ),
+    Exercise(
+        id = "u23_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他有很多外国朋友",
+        targetPinyin = "Tā yǒu hěnduō wàiguó péngyou",
+        targetTranslation = "Dia punya banyak teman luar negeri.",
+        sentenceWithBlank = "____ 有 很多 外国 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "朋友:péngyou", "外国:wàiguó", "有:yǒu"),
+        correctAnswer = "他,朋友",
+        audioToSpeak = "他有很多外国朋友。"
+    ),
+    Exercise(
         id = "u23_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

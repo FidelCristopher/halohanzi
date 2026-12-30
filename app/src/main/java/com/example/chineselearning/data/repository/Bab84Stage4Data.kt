@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u84_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园入口在那里。",
+        targetPinyin = "Gōngyuán rùkǒu zài nàlǐ.",
+        targetTranslation = "Pintu masuk taman ada di sana.",
+        dialogueSpeakerText = "请从这里入内。",
+        dialogueSpeakerPinyin = "Qǐng cóng zhèlǐ rù nèi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公园:Gōngyuán", "入口:rùkǒu", "在:zài", "那里。:nàlǐ."),
+        correctAnswer = "公园,入口,在,那里。",
+        audioToSpeak = "公园入口在那里。"
+    ),
+    Exercise(
+        id = "u84_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请从这里入内。",
+        targetPinyin = "Qǐng cóng zhèlǐ rù nèi.",
+        targetTranslation = "Silakan masuk ke dalam dari sini.",
+        dialogueSpeakerText = "公园入口在那里。",
+        dialogueSpeakerPinyin = "Gōngyuán rùkǒu zài nàlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("入:rù", "内。:nèi.", "从:cóng", "这里:zhèlǐ", "请:Qǐng"),
+        correctAnswer = "请,从,这里,入,内。",
+        audioToSpeak = "请从这里入内。"
+    ),
+    Exercise(
+        id = "u84_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园入口在那里。",
+        targetPinyin = "Gōngyuán rùkǒu zài nàlǐ.",
+        targetTranslation = "Pintu masuk taman ada di sana.",
+        sentenceWithBlank = "____ 入口 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "那里。:nàlǐ.", "入口:rùkǒu", "在:zài"),
+        correctAnswer = "公园,那里。",
+        audioToSpeak = "公园入口在那里。"
+    ),
+    Exercise(
+        id = "u84_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请从这里入内。",
+        targetPinyin = "Qǐng cóng zhèlǐ rù nèi.",
+        targetTranslation = "Silakan masuk ke dalam dari sini.",
+        sentenceWithBlank = "____ 从 这里 入 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "内。:nèi.", "入:rù", "从:cóng"),
+        correctAnswer = "请,内。",
+        audioToSpeak = "请从这里入内。"
+    ),
+    Exercise(
         id = "u84_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab35Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u35_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "出门记得关窗户",
+        targetPinyin = "Chūmén jìde guān chuānghu",
+        targetTranslation = "Keluar rumah ingat tutup jendela.",
+        dialogueSpeakerText = "我去图书馆借书",
+        dialogueSpeakerPinyin = "Wǒ qù túshūguǎn jiè shū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("窗户:chuānghu", "记得:jìde", "出门:Chūmén", "关:guān"),
+        correctAnswer = "出门,记得,关,窗户",
+        audioToSpeak = "出门记得关窗户。"
+    ),
+    Exercise(
+        id = "u35_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去图书馆借书",
+        targetPinyin = "Wǒ qù túshūguǎn jiè shū",
+        targetTranslation = "Saya ke perpustakaan meminjam buku.",
+        dialogueSpeakerText = "出门记得关窗户",
+        dialogueSpeakerPinyin = "Chūmén jìde guān chuānghu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "去:qù", "书:shū", "借:jiè", "图书馆:túshūguǎn"),
+        correctAnswer = "我,去,图书馆,借,书",
+        audioToSpeak = "我去图书馆借书。"
+    ),
+    Exercise(
+        id = "u35_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "出门记得关窗户",
+        targetPinyin = "Chūmén jìde guān chuānghu",
+        targetTranslation = "Keluar rumah ingat tutup jendela.",
+        sentenceWithBlank = "____ 记得 关 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("出门:Chūmén", "窗户:chuānghu", "记得:jìde", "关:guān"),
+        correctAnswer = "出门,窗户",
+        audioToSpeak = "出门记得关窗户。"
+    ),
+    Exercise(
+        id = "u35_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去图书馆借书",
+        targetPinyin = "Wǒ qù túshūguǎn jiè shū",
+        targetTranslation = "Saya ke perpustakaan meminjam buku.",
+        sentenceWithBlank = "____ 去 图书馆 借 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "书:shū", "去:qù", "借:jiè"),
+        correctAnswer = "我,书",
+        audioToSpeak = "我去图书馆借书。"
+    ),
+    Exercise(
         id = "u35_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

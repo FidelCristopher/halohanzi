@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u121_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请本人来拿东西。",
+        targetPinyin = "Qǐng běnrén lái ná dōngxi.",
+        targetTranslation = "Harap yang bersangkutan sendiri datang mengambil barang.",
+        dialogueSpeakerText = "这是我的个人看法。",
+        dialogueSpeakerPinyin = "Zhè shì wǒde gèrén kànfǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "拿:ná", "请:Qǐng", "东西。:dōngxi.", "本人:běnrén"),
+        correctAnswer = "请,本人,来,拿,东西。",
+        audioToSpeak = "请本人来拿东西。"
+    ),
+    Exercise(
+        id = "u121_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我的个人看法。",
+        targetPinyin = "Zhè shì wǒde gèrén kànfǎ.",
+        targetTranslation = "Ini adalah pendapat pribadi saya.",
+        dialogueSpeakerText = "请本人来拿东西。",
+        dialogueSpeakerPinyin = "Qǐng běnrén lái ná dōngxi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "是:shì", "我的:wǒde", "看法。:kànfǎ.", "个人:gèrén"),
+        correctAnswer = "这,是,我的,个人,看法。",
+        audioToSpeak = "这是我的个人看法。"
+    ),
+    Exercise(
+        id = "u121_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请本人来拿东西。",
+        targetPinyin = "Qǐng běnrén lái ná dōngxi.",
+        targetTranslation = "Harap yang bersangkutan sendiri datang mengambil barang.",
+        sentenceWithBlank = "____ 本人 来 拿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "东西。:dōngxi.", "来:lái", "拿:ná"),
+        correctAnswer = "请,东西。",
+        audioToSpeak = "请本人来拿东西。"
+    ),
+    Exercise(
+        id = "u121_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我的个人看法。",
+        targetPinyin = "Zhè shì wǒde gèrén kànfǎ.",
+        targetTranslation = "Ini adalah pendapat pribadi saya.",
+        sentenceWithBlank = "____ 是 我的 个人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "看法。:kànfǎ.", "是:shì", "我的:wǒde"),
+        correctAnswer = "这,看法。",
+        audioToSpeak = "这是我的个人看法。"
+    ),
+    Exercise(
         id = "u121_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

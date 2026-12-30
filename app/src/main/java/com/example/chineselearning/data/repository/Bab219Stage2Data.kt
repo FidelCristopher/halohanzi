@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u219_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老旧的设备已经逐步被新技术淘汰",
+        targetPinyin = "Lǎojiù de shèbèi yǐjīng zhúbù bèi xīn jìshù táotài",
+        targetTranslation = "Peralatan usang bertahap tersingkir oleh teknologi baru.",
+        dialogueSpeakerText = "我们公司实行弹性上下班时间制度",
+        dialogueSpeakerPinyin = "Wǒmen gōngsī shíxíng tánxìng shàngxiàbān shíjiān zhìdù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("淘汰:táotài", "被:bèi", "新:xīn", "的:de", "老旧:Lǎojiù", "技术:jìshù", "逐步:zhúbù", "设备:shèbèi", "已经:yǐjīng"),
+        correctAnswer = "老旧,的,设备,已经,逐步,被,新,技术,淘汰",
+        audioToSpeak = "老旧的设备已经逐步被新技术淘汰"
+    ),
+    Exercise(
+        id = "u219_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们公司实行弹性上下班时间制度",
+        targetPinyin = "Wǒmen gōngsī shíxíng tánxìng shàngxiàbān shíjiān zhìdù",
+        targetTranslation = "Perusahaan kami menerapkan sistem jam kerja fleksibel.",
+        dialogueSpeakerText = "老旧的设备已经逐步被新技术淘汰",
+        dialogueSpeakerPinyin = "Lǎojiù de shèbèi yǐjīng zhúbù bèi xīn jìshù táotài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("实行:shíxíng", "弹性:tánxìng", "公司:gōngsī", "我们:Wǒmen", "制度:zhìdù", "时间:shíjiān", "上下班:shàngxiàbān"),
+        correctAnswer = "我们,公司,实行,弹性,上下班,时间,制度",
+        audioToSpeak = "我们公司实行弹性上下班时间制度"
+    ),
+    Exercise(
+        id = "u219_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老旧的设备已经逐步被新技术淘汰",
+        targetPinyin = "Lǎojiù de shèbèi yǐjīng zhúbù bèi xīn jìshù táotài",
+        targetTranslation = "Peralatan usang bertahap tersingkir oleh teknologi baru.",
+        sentenceWithBlank = "____ 的 设备 已经 逐步 被 新 技术 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老旧:Lǎojiù", "淘汰:táotài", "被:bèi", "新:xīn"),
+        correctAnswer = "老旧,淘汰",
+        audioToSpeak = "老旧的设备已经逐步被新技术淘汰"
+    ),
+    Exercise(
+        id = "u219_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们公司实行弹性上下班时间制度",
+        targetPinyin = "Wǒmen gōngsī shíxíng tánxìng shàngxiàbān shíjiān zhìdù",
+        targetTranslation = "Perusahaan kami menerapkan sistem jam kerja fleksibel.",
+        sentenceWithBlank = "____ 公司 实行 弹性 上下班 时间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "制度:zhìdù", "实行:shíxíng", "弹性:tánxìng"),
+        correctAnswer = "我们,制度",
+        audioToSpeak = "我们公司实行弹性上下班时间制度"
+    ),
+    Exercise(
         id = "u219_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

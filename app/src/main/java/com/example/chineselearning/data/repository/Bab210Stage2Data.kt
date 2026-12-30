@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u210_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "医院的医疗器械每次使用前都要消毒",
+        targetPinyin = "Yīyuàn de yīliáo qìxiè měi cì shǐyòng qián dōu yào xiāodú",
+        targetTranslation = "Alat medis rumah sakit harus disterilkan sebelum setiap pemakaian.",
+        dialogueSpeakerText = "野外颜色鲜艳的蘑菇往往有毒",
+        dialogueSpeakerPinyin = "Yěwài yánsè xiānyàn de mógu wǎngwǎng yǒu dú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("医疗:yīliáo", "消毒:xiāodú", "次:cì", "要:yào", "前:qián", "器械:qìxiè", "使用:shǐyòng", "的:de", "医院:Yīyuàn", "都:dōu", "每:měi"),
+        correctAnswer = "医院,的,医疗,器械,每,次,使用,前,都,要,消毒",
+        audioToSpeak = "医院的医疗器械每次使用前都要消毒"
+    ),
+    Exercise(
+        id = "u210_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "野外颜色鲜艳的蘑菇往往有毒",
+        targetPinyin = "Yěwài yánsè xiānyàn de mógu wǎngwǎng yǒu dú",
+        targetTranslation = "Jamur liar berwarna mencolok sering kali beracun.",
+        dialogueSpeakerText = "医院的医疗器械每次使用前都要消毒",
+        dialogueSpeakerPinyin = "Yīyuàn de yīliáo qìxiè měi cì shǐyòng qián dōu yào xiāodú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "毒:dú", "鲜艳:xiānyàn", "野外:Yěwài", "往往:wǎngwǎng", "蘑菇:mógu", "颜色:yánsè", "有:yǒu"),
+        correctAnswer = "野外,颜色,鲜艳,的,蘑菇,往往,有,毒",
+        audioToSpeak = "野外颜色鲜艳的蘑菇往往有毒"
+    ),
+    Exercise(
+        id = "u210_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "医院的医疗器械每次使用前都要消毒",
+        targetPinyin = "Yīyuàn de yīliáo qìxiè měi cì shǐyòng qián dōu yào xiāodú",
+        targetTranslation = "Alat medis rumah sakit harus disterilkan sebelum setiap pemakaian.",
+        sentenceWithBlank = "____ 的 医疗 器械 每 次 使用 前 都 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("医院:Yīyuàn", "消毒:xiāodú", "医疗:yīliáo", "次:cì"),
+        correctAnswer = "医院,消毒",
+        audioToSpeak = "医院的医疗器械每次使用前都要消毒"
+    ),
+    Exercise(
+        id = "u210_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "野外颜色鲜艳的蘑菇往往有毒",
+        targetPinyin = "Yěwài yánsè xiānyàn de mógu wǎngwǎng yǒu dú",
+        targetTranslation = "Jamur liar berwarna mencolok sering kali beracun.",
+        sentenceWithBlank = "____ 颜色 鲜艳 的 蘑菇 往往 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("野外:Yěwài", "毒:dú", "的:de", "鲜艳:xiānyàn"),
+        correctAnswer = "野外,毒",
+        audioToSpeak = "野外颜色鲜艳的蘑菇往往有毒"
+    ),
+    Exercise(
         id = "u210_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

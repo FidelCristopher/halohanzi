@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab207Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u207_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只母猫刚生了三只小猫",
+        targetPinyin = "Zhè zhī mǔ māo gāng shēng le sān zhī xiǎomāo",
+        targetTranslation = "Kucing betina ini baru melahirkan tiga anak kucing.",
+        dialogueSpeakerText = "桌上摆着一盘洗好的草莓",
+        dialogueSpeakerPinyin = "Zhuō shàng bǎi zhe yì pán xǐhǎo de cǎoméi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("母:mǔ", "只:zhī", "了:le", "刚:gāng", "生:shēng", "猫:māo", "只:zhī", "小猫:xiǎomāo", "三:sān", "这:Zhè"),
+        correctAnswer = "这,只,母,猫,刚,生,了,三,只,小猫",
+        audioToSpeak = "这只母猫刚生了三只小猫"
+    ),
+    Exercise(
+        id = "u207_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "桌上摆着一盘洗好的草莓",
+        targetPinyin = "Zhuō shàng bǎi zhe yì pán xǐhǎo de cǎoméi",
+        targetTranslation = "Di atas meja tersaji sepiring stroberi yang sudah dicuci.",
+        dialogueSpeakerText = "这只母猫刚生了三只小猫",
+        dialogueSpeakerPinyin = "Zhè zhī mǔ māo gāng shēng le sān zhī xiǎomāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("着:zhe", "桌:Zhuō", "洗好:xǐhǎo", "上:shàng", "一:yì", "盘:pán", "摆:bǎi", "的:de", "草莓:cǎoméi"),
+        correctAnswer = "桌,上,摆,着,一,盘,洗好,的,草莓",
+        audioToSpeak = "桌上摆着一盘洗好的草莓"
+    ),
+    Exercise(
+        id = "u207_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只母猫刚生了三只小猫",
+        targetPinyin = "Zhè zhī mǔ māo gāng shēng le sān zhī xiǎomāo",
+        targetTranslation = "Kucing betina ini baru melahirkan tiga anak kucing.",
+        sentenceWithBlank = "____ 只 母 猫 刚 生 了 三 只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "小猫:xiǎomāo", "母:mǔ", "只:zhī"),
+        correctAnswer = "这,小猫",
+        audioToSpeak = "这只母猫刚生了三只小猫"
+    ),
+    Exercise(
+        id = "u207_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "桌上摆着一盘洗好的草莓",
+        targetPinyin = "Zhuō shàng bǎi zhe yì pán xǐhǎo de cǎoméi",
+        targetTranslation = "Di atas meja tersaji sepiring stroberi yang sudah dicuci.",
+        sentenceWithBlank = "____ 上 摆 着 一 盘 洗好 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("桌:Zhuō", "草莓:cǎoméi", "着:zhe", "洗好:xǐhǎo"),
+        correctAnswer = "桌,草莓",
+        audioToSpeak = "桌上摆着一盘洗好的草莓"
+    ),
+    Exercise(
         id = "u207_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

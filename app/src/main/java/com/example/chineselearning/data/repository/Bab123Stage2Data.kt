@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u123_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "读书给我很多乐趣。",
+        targetPinyin = "Dúshū gěi wǒ hěnduō lèqù.",
+        targetTranslation = "Membaca buku memberi saya banyak kesenangan.",
+        dialogueSpeakerText = "弟弟有很多玩具。",
+        dialogueSpeakerPinyin = "Dìdi yǒu hěnduō wánjù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("读书:Dúshū", "乐趣。:lèqù.", "我:wǒ", "给:gěi", "很多:hěnduō"),
+        correctAnswer = "读书,给,我,很多,乐趣。",
+        audioToSpeak = "读书给我很多乐趣。"
+    ),
+    Exercise(
+        id = "u123_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟有很多玩具。",
+        targetPinyin = "Dìdi yǒu hěnduō wánjù.",
+        targetTranslation = "Adik laki-laki punya banyak mainan.",
+        dialogueSpeakerText = "读书给我很多乐趣。",
+        dialogueSpeakerPinyin = "Dúshū gěi wǒ hěnduō lèqù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("弟弟:Dìdi", "玩具。:wánjù.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "弟弟,有,很多,玩具。",
+        audioToSpeak = "弟弟有很多玩具。"
+    ),
+    Exercise(
+        id = "u123_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "读书给我很多乐趣。",
+        targetPinyin = "Dúshū gěi wǒ hěnduō lèqù.",
+        targetTranslation = "Membaca buku memberi saya banyak kesenangan.",
+        sentenceWithBlank = "____ 给 我 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("读书:Dúshū", "乐趣。:lèqù.", "我:wǒ", "给:gěi"),
+        correctAnswer = "读书,乐趣。",
+        audioToSpeak = "读书给我很多乐趣。"
+    ),
+    Exercise(
+        id = "u123_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟有很多玩具。",
+        targetPinyin = "Dìdi yǒu hěnduō wánjù.",
+        targetTranslation = "Adik laki-laki punya banyak mainan.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "玩具。:wánjù.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "弟弟,玩具。",
+        audioToSpeak = "弟弟有很多玩具。"
+    ),
+    Exercise(
         id = "u123_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

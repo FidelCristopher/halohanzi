@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u246_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "国庆节是全国放假的法定节假日",
+        targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
+        targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
+        dialogueSpeakerText = "每个公民都应该遵守交通法规",
+        dialogueSpeakerPinyin = "Měigè gōngmín dōu yīnggāi zūnshǒu jiāotōng fǎguī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("法定:fǎdìng", "全国:quánguó", "国庆节:Guóqìngjié", "放假:fàngjià", "是:shì", "的:de", "节假日:jiéjiàrì"),
+        correctAnswer = "国庆节,是,全国,放假,的,法定,节假日",
+        audioToSpeak = "国庆节是全国放假的法定节假日。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个公民都应该遵守交通法规",
+        targetPinyin = "Měigè gōngmín dōu yīnggāi zūnshǒu jiāotōng fǎguī",
+        targetTranslation = "Setiap warga negara harus mematuhi peraturan lalu lintas.",
+        dialogueSpeakerText = "国庆节是全国放假的法定节假日",
+        dialogueSpeakerPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("遵守:zūnshǒu", "法规:fǎguī", "每个:Měigè", "都:dōu", "公民:gōngmín", "应该:yīnggāi", "交通:jiāotōng"),
+        correctAnswer = "每个,公民,都,应该,遵守,交通,法规",
+        audioToSpeak = "每个公民都应该遵守交通法规。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "国庆节是全国放假的法定节假日",
+        targetPinyin = "Guóqìngjié shì quánguó fàngjià de fǎdìng jiéjiàrì",
+        targetTranslation = "Hari Nasional adalah hari libur resmi nasional.",
+        sentenceWithBlank = "____ 是 全国 放假 的 法定 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("国庆节:Guóqìngjié", "节假日:jiéjiàrì", "法定:fǎdìng", "全国:quánguó"),
+        correctAnswer = "国庆节,节假日",
+        audioToSpeak = "国庆节是全国放假的法定节假日。"
+    ),
+    Exercise(
+        id = "u246_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个公民都应该遵守交通法规",
+        targetPinyin = "Měigè gōngmín dōu yīnggāi zūnshǒu jiāotōng fǎguī",
+        targetTranslation = "Setiap warga negara harus mematuhi peraturan lalu lintas.",
+        sentenceWithBlank = "____ 公民 都 应该 遵守 交通 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měigè", "法规:fǎguī", "遵守:zūnshǒu", "都:dōu"),
+        correctAnswer = "每个,法规",
+        audioToSpeak = "每个公民都应该遵守交通法规。"
+    ),
+    Exercise(
         id = "u246_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab6Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u6_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请坐这把椅子",
+        targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
+        targetTranslation = "Silakan duduk di kursi ini.",
+        dialogueSpeakerText = "弟弟今年五岁",
+        dialogueSpeakerPinyin = "Dìdi jīnnián wǔ suì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:zhè", "坐:zuò", "椅子:yǐzi", "请:Qǐng", "把:bǎ"),
+        correctAnswer = "请,坐,这,把,椅子",
+        audioToSpeak = "请坐这把椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟今年五岁",
+        targetPinyin = "Dìdi jīnnián wǔ suì",
+        targetTranslation = "Adik tahun ini lima tahun.",
+        dialogueSpeakerText = "请坐这把椅子",
+        dialogueSpeakerPinyin = "Qǐng zuò zhè bǎ yǐzi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("弟弟:Dìdi", "岁:suì", "五:wǔ", "今年:jīnnián"),
+        correctAnswer = "弟弟,今年,五,岁",
+        audioToSpeak = "弟弟今年五岁。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请坐这把椅子",
+        targetPinyin = "Qǐng zuò zhè bǎ yǐzi",
+        targetTranslation = "Silakan duduk di kursi ini.",
+        sentenceWithBlank = "____ 坐 这 把 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "椅子:yǐzi", "这:zhè", "坐:zuò"),
+        correctAnswer = "请,椅子",
+        audioToSpeak = "请坐这把椅子。"
+    ),
+    Exercise(
+        id = "u6_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟今年五岁",
+        targetPinyin = "Dìdi jīnnián wǔ suì",
+        targetTranslation = "Adik tahun ini lima tahun.",
+        sentenceWithBlank = "____ 今年 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "岁:suì", "五:wǔ", "今年:jīnnián"),
+        correctAnswer = "弟弟,岁",
+        audioToSpeak = "弟弟今年五岁。"
+    ),
+    Exercise(
         id = "u6_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

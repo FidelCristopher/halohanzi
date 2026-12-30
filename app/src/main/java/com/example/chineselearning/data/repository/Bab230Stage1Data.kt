@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab230Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u230_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座古城保留了许多百年历史的建筑物",
+        targetPinyin = "Zhèzuò gǔchéng bǎoliú le xǔduō bǎinián lìshǐ de jiànzhùwù",
+        targetTranslation = "Kota tua ini melestarikan banyak bangunan bersejarah ratusan tahun.",
+        dialogueSpeakerText = "跨海大桥是连接两座城市的重要桥梁",
+        dialogueSpeakerPinyin = "Kuàhǎi dàqiáo shì liánjiē liǎng zuò chéngshì de zhòngyào qiáoliáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("历史:lìshǐ", "的:de", "这座:Zhèzuò", "建筑物:jiànzhùwù", "保留:bǎoliú", "许多:xǔduō", "百年:bǎinián", "了:le", "古城:gǔchéng"),
+        correctAnswer = "这座,古城,保留,了,许多,百年,历史,的,建筑物",
+        audioToSpeak = "这座古城保留了许多百年历史的建筑物"
+    ),
+    Exercise(
+        id = "u230_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "跨海大桥是连接两座城市的重要桥梁",
+        targetPinyin = "Kuàhǎi dàqiáo shì liánjiē liǎng zuò chéngshì de zhòngyào qiáoliáng",
+        targetTranslation = "Jembatan lintas laut adalah jembatan penting penghubung dua kota.",
+        dialogueSpeakerText = "这座古城保留了许多百年历史的建筑物",
+        dialogueSpeakerPinyin = "Zhèzuò gǔchéng bǎoliú le xǔduō bǎinián lìshǐ de jiànzhùwù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("桥梁:qiáoliáng", "的:de", "城市:chéngshì", "两:liǎng", "连接:liánjiē", "大桥:dàqiáo", "跨海:Kuàhǎi", "是:shì", "座:zuò", "重要:zhòngyào"),
+        correctAnswer = "跨海,大桥,是,连接,两,座,城市,的,重要,桥梁",
+        audioToSpeak = "跨海大桥是连接两座城市的重要桥梁"
+    ),
+    Exercise(
+        id = "u230_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座古城保留了许多百年历史的建筑物",
+        targetPinyin = "Zhèzuò gǔchéng bǎoliú le xǔduō bǎinián lìshǐ de jiànzhùwù",
+        targetTranslation = "Kota tua ini melestarikan banyak bangunan bersejarah ratusan tahun.",
+        sentenceWithBlank = "____ 古城 保留 了 许多 百年 历史 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "建筑物:jiànzhùwù", "历史:lìshǐ", "的:de"),
+        correctAnswer = "这座,建筑物",
+        audioToSpeak = "这座古城保留了许多百年历史的建筑物"
+    ),
+    Exercise(
+        id = "u230_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "跨海大桥是连接两座城市的重要桥梁",
+        targetPinyin = "Kuàhǎi dàqiáo shì liánjiē liǎng zuò chéngshì de zhòngyào qiáoliáng",
+        targetTranslation = "Jembatan lintas laut adalah jembatan penting penghubung dua kota.",
+        sentenceWithBlank = "____ 大桥 是 连接 两 座 城市 的 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("跨海:Kuàhǎi", "桥梁:qiáoliáng", "的:de", "城市:chéngshì"),
+        correctAnswer = "跨海,桥梁",
+        audioToSpeak = "跨海大桥是连接两座城市的重要桥梁"
+    ),
+    Exercise(
         id = "u230_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

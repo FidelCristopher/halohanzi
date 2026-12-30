@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u140_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "门口有几级台阶。",
+        targetPinyin = "Ménkǒu yǒu jǐjí táijiē.",
+        targetTranslation = "Di depan pintu ada beberapa anak tangga.",
+        dialogueSpeakerText = "车在车库里。",
+        dialogueSpeakerPinyin = "Chē zài chēkù lǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("几级:jǐjí", "台阶。:táijiē.", "有:yǒu", "门口:Ménkǒu"),
+        correctAnswer = "门口,有,几级,台阶。",
+        audioToSpeak = "门口有几级台阶。"
+    ),
+    Exercise(
+        id = "u140_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "车在车库里。",
+        targetPinyin = "Chē zài chēkù lǐ.",
+        targetTranslation = "Mobil ada di dalam garasi.",
+        dialogueSpeakerText = "门口有几级台阶。",
+        dialogueSpeakerPinyin = "Ménkǒu yǒu jǐjí táijiē.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("车库:chēkù", "在:zài", "里。:lǐ.", "车:Chē"),
+        correctAnswer = "车,在,车库,里。",
+        audioToSpeak = "车在车库里。"
+    ),
+    Exercise(
+        id = "u140_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "门口有几级台阶。",
+        targetPinyin = "Ménkǒu yǒu jǐjí táijiē.",
+        targetTranslation = "Di depan pintu ada beberapa anak tangga.",
+        sentenceWithBlank = "____ 有 几级 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("门口:Ménkǒu", "台阶。:táijiē.", "几级:jǐjí", "有:yǒu"),
+        correctAnswer = "门口,台阶。",
+        audioToSpeak = "门口有几级台阶。"
+    ),
+    Exercise(
+        id = "u140_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "车在车库里。",
+        targetPinyin = "Chē zài chēkù lǐ.",
+        targetTranslation = "Mobil ada di dalam garasi.",
+        sentenceWithBlank = "____ 在 车库 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("车:Chē", "里。:lǐ.", "车库:chēkù", "在:zài"),
+        correctAnswer = "车,里。",
+        audioToSpeak = "车在车库里。"
+    ),
+    Exercise(
         id = "u140_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

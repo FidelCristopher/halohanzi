@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u256_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "团队齐心协力打造出了一款爆款应用",
+        targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
+        targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+        dialogueSpeakerText = "人工智能是近年最热门的大学专业",
+        dialogueSpeakerPinyin = "Réngōngzhìnéng shì jìnnián zuì rèmén de dàxué zhuānyè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("出了:chūle", "一款:yìkuǎn", "爆款:bàokuǎn", "应用:yìngyòng", "团队:Tuánduì", "打造:dǎzào", "齐心协力:qíxīnxiélì"),
+        correctAnswer = "团队,齐心协力,打造,出了,一款,爆款,应用",
+        audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人工智能是近年最热门的大学专业",
+        targetPinyin = "Réngōngzhìnéng shì jìnnián zuì rèmén de dàxué zhuānyè",
+        targetTranslation = "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
+        dialogueSpeakerText = "团队齐心协力打造出了一款爆款应用",
+        dialogueSpeakerPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "热门:rèmén", "近年:jìnnián", "的:de", "大学:dàxué", "专业:zhuānyè", "最:zuì", "人工智能:Réngōngzhìnéng"),
+        correctAnswer = "人工智能,是,近年,最,热门,的,大学,专业",
+        audioToSpeak = "人工智能是近年最热门的大学专业。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "团队齐心协力打造出了一款爆款应用",
+        targetPinyin = "Tuánduì qíxīnxiélì dǎzào chūle yìkuǎn bàokuǎn yìngyòng",
+        targetTranslation = "Tim bekerja kompak membangun sebuah aplikasi yang sangat populer.",
+        sentenceWithBlank = "____ 齐心协力 打造 出了 一款 爆款 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("团队:Tuánduì", "应用:yìngyòng", "出了:chūle", "一款:yìkuǎn"),
+        correctAnswer = "团队,应用",
+        audioToSpeak = "团队齐心协力打造出了一款爆款应用。"
+    ),
+    Exercise(
+        id = "u256_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人工智能是近年最热门的大学专业",
+        targetPinyin = "Réngōngzhìnéng shì jìnnián zuì rèmén de dàxué zhuānyè",
+        targetTranslation = "Kecerdasan buatan adalah jurusan kuliah paling populer belakangan ini.",
+        sentenceWithBlank = "____ 是 近年 最 热门 的 大学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人工智能:Réngōngzhìnéng", "专业:zhuānyè", "是:shì", "热门:rèmén"),
+        correctAnswer = "人工智能,专业",
+        audioToSpeak = "人工智能是近年最热门的大学专业。"
+    ),
+    Exercise(
         id = "u256_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

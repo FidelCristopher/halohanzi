@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u63_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的口语很好。",
+        targetPinyin = "Tā de kǒuyǔ hěn hǎo.",
+        targetTranslation = "Bahasa lisannya sangat bagus.",
+        dialogueSpeakerText = "我喜欢阅读报纸。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan yuèdú bàozhǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "的:de", "很:hěn", "她:Tā", "口语:kǒuyǔ"),
+        correctAnswer = "她,的,口语,很,好。",
+        audioToSpeak = "她的口语很好。"
+    ),
+    Exercise(
+        id = "u63_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢阅读报纸。",
+        targetPinyin = "Wǒ xǐhuan yuèdú bàozhǐ.",
+        targetTranslation = "Saya suka membaca koran.",
+        dialogueSpeakerText = "她的口语很好。",
+        dialogueSpeakerPinyin = "Tā de kǒuyǔ hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "报纸。:bàozhǐ.", "阅读:yuèdú", "喜欢:xǐhuan"),
+        correctAnswer = "我,喜欢,阅读,报纸。",
+        audioToSpeak = "我喜欢阅读报纸。"
+    ),
+    Exercise(
+        id = "u63_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的口语很好。",
+        targetPinyin = "Tā de kǒuyǔ hěn hǎo.",
+        targetTranslation = "Bahasa lisannya sangat bagus.",
+        sentenceWithBlank = "____ 的 口语 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好。:hǎo.", "的:de", "很:hěn"),
+        correctAnswer = "她,好。",
+        audioToSpeak = "她的口语很好。"
+    ),
+    Exercise(
+        id = "u63_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢阅读报纸。",
+        targetPinyin = "Wǒ xǐhuan yuèdú bàozhǐ.",
+        targetTranslation = "Saya suka membaca koran.",
+        sentenceWithBlank = "____ 喜欢 阅读 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "报纸。:bàozhǐ.", "阅读:yuèdú", "喜欢:xǐhuan"),
+        correctAnswer = "我,报纸。",
+        audioToSpeak = "我喜欢阅读报纸。"
+    ),
+    Exercise(
         id = "u63_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

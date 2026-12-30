@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u123_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请加快你的脚步。",
+        targetPinyin = "Qǐng jiākuài nǐde jiǎobù.",
+        targetTranslation = "Tolong percepat langkah kakimu.",
+        dialogueSpeakerText = "他总是积极向上。",
+        dialogueSpeakerPinyin = "Tā zǒngshì jījí xiàngshàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("脚步。:jiǎobù.", "加快:jiākuài", "请:Qǐng", "你的:nǐde"),
+        correctAnswer = "请,加快,你的,脚步。",
+        audioToSpeak = "请加快你的脚步。"
+    ),
+    Exercise(
+        id = "u123_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他总是积极向上。",
+        targetPinyin = "Tā zǒngshì jījí xiàngshàng.",
+        targetTranslation = "Dia selalu positif dan bersemangat maju.",
+        dialogueSpeakerText = "请加快你的脚步。",
+        dialogueSpeakerPinyin = "Qǐng jiākuài nǐde jiǎobù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("向上。:xiàngshàng.", "他:Tā", "积极:jījí", "总是:zǒngshì"),
+        correctAnswer = "他,总是,积极,向上。",
+        audioToSpeak = "他总是积极向上。"
+    ),
+    Exercise(
+        id = "u123_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请加快你的脚步。",
+        targetPinyin = "Qǐng jiākuài nǐde jiǎobù.",
+        targetTranslation = "Tolong percepat langkah kakimu.",
+        sentenceWithBlank = "____ 加快 你的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "脚步。:jiǎobù.", "加快:jiākuài", "你的:nǐde"),
+        correctAnswer = "请,脚步。",
+        audioToSpeak = "请加快你的脚步。"
+    ),
+    Exercise(
+        id = "u123_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他总是积极向上。",
+        targetPinyin = "Tā zǒngshì jījí xiàngshàng.",
+        targetTranslation = "Dia selalu positif dan bersemangat maju.",
+        sentenceWithBlank = "____ 总是 积极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "向上。:xiàngshàng.", "积极:jījí", "总是:zǒngshì"),
+        correctAnswer = "他,向上。",
+        audioToSpeak = "他总是积极向上。"
+    ),
+    Exercise(
         id = "u123_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

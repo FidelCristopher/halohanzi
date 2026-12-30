@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u172_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我去医院挂号。",
+        targetPinyin = "Wǒ qù yīyuàn guàhào.",
+        targetTranslation = "Saya pergi ke rumah sakit untuk mendaftar.",
+        dialogueSpeakerText = "这里有将近百人。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu jiāngjìn bǎirén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("挂号。:guàhào.", "我:Wǒ", "医院:yīyuàn", "去:qù"),
+        correctAnswer = "我,去,医院,挂号。",
+        audioToSpeak = "我去医院挂号。"
+    ),
+    Exercise(
+        id = "u172_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有将近百人。",
+        targetPinyin = "Zhèlǐ yǒu jiāngjìn bǎirén.",
+        targetTranslation = "Di sini ada hampir seratus orang.",
+        dialogueSpeakerText = "我去医院挂号。",
+        dialogueSpeakerPinyin = "Wǒ qù yīyuàn guàhào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:Zhèlǐ", "百人。:bǎirén.", "将近:jiāngjìn", "有:yǒu"),
+        correctAnswer = "这里,有,将近,百人。",
+        audioToSpeak = "这里有将近百人。"
+    ),
+    Exercise(
+        id = "u172_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我去医院挂号。",
+        targetPinyin = "Wǒ qù yīyuàn guàhào.",
+        targetTranslation = "Saya pergi ke rumah sakit untuk mendaftar.",
+        sentenceWithBlank = "____ 去 医院 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "挂号。:guàhào.", "医院:yīyuàn", "去:qù"),
+        correctAnswer = "我,挂号。",
+        audioToSpeak = "我去医院挂号。"
+    ),
+    Exercise(
+        id = "u172_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有将近百人。",
+        targetPinyin = "Zhèlǐ yǒu jiāngjìn bǎirén.",
+        targetTranslation = "Di sini ada hampir seratus orang.",
+        sentenceWithBlank = "____ 有 将近 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "百人。:bǎirén.", "将近:jiāngjìn", "有:yǒu"),
+        correctAnswer = "这里,百人。",
+        audioToSpeak = "这里有将近百人。"
+    ),
+    Exercise(
         id = "u172_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

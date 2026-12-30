@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab213Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u213_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大雨过后天边出现了一道美丽的彩虹",
+        targetPinyin = "Dàyǔ guòhòu tiānbiān chūxiàn le yí dào měilì de cǎihóng",
+        targetTranslation = "Setelah hujan deras muncul pelangi indah di cakrawala.",
+        dialogueSpeakerText = "骑车上这个陡坡真费力",
+        dialogueSpeakerPinyin = "Qíchē shàng zhè gè dǒu pō zhēn fèilì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "过后:guòhòu", "大雨:Dàyǔ", "的:de", "一:yí", "彩虹:cǎihóng", "道:dào", "天边:tiānbiān", "美丽:měilì", "出现:chūxiàn"),
+        correctAnswer = "大雨,过后,天边,出现,了,一,道,美丽,的,彩虹",
+        audioToSpeak = "大雨过后天边出现了一道美丽的彩虹"
+    ),
+    Exercise(
+        id = "u213_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "骑车上这个陡坡真费力",
+        targetPinyin = "Qíchē shàng zhè gè dǒu pō zhēn fèilì",
+        targetTranslation = "Bersepeda menaiki tanjakan curam ini sungguh melelahkan.",
+        dialogueSpeakerText = "大雨过后天边出现了一道美丽的彩虹",
+        dialogueSpeakerPinyin = "Dàyǔ guòhòu tiānbiān chūxiàn le yí dào měilì de cǎihóng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坡:pō", "骑车:Qíchē", "个:gè", "上:shàng", "真:zhēn", "这:zhè", "费力:fèilì", "陡:dǒu"),
+        correctAnswer = "骑车,上,这,个,陡,坡,真,费力",
+        audioToSpeak = "骑车上这个陡坡真费力"
+    ),
+    Exercise(
+        id = "u213_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大雨过后天边出现了一道美丽的彩虹",
+        targetPinyin = "Dàyǔ guòhòu tiānbiān chūxiàn le yí dào měilì de cǎihóng",
+        targetTranslation = "Setelah hujan deras muncul pelangi indah di cakrawala.",
+        sentenceWithBlank = "____ 过后 天边 出现 了 一 道 美丽 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大雨:Dàyǔ", "彩虹:cǎihóng", "了:le", "过后:guòhòu"),
+        correctAnswer = "大雨,彩虹",
+        audioToSpeak = "大雨过后天边出现了一道美丽的彩虹"
+    ),
+    Exercise(
+        id = "u213_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "骑车上这个陡坡真费力",
+        targetPinyin = "Qíchē shàng zhè gè dǒu pō zhēn fèilì",
+        targetTranslation = "Bersepeda menaiki tanjakan curam ini sungguh melelahkan.",
+        sentenceWithBlank = "____ 上 这 个 陡 坡 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("骑车:Qíchē", "费力:fèilì", "坡:pō", "个:gè"),
+        correctAnswer = "骑车,费力",
+        audioToSpeak = "骑车上这个陡坡真费力"
+    ),
+    Exercise(
         id = "u213_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

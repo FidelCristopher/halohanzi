@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab29Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u29_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你喝茶还是咖啡",
+        targetPinyin = "Nǐ hē chá háishi kāfēi",
+        targetTranslation = "Kamu minum teh atau kopi?",
+        dialogueSpeakerText = "这双鞋贵但很舒服",
+        dialogueSpeakerPinyin = "Zhèshuāng xiéguì dàn hěn shūfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("茶:chá", "咖啡:kāfēi", "喝:hē", "还是:háishi", "你:Nǐ"),
+        correctAnswer = "你,喝,茶,还是,咖啡",
+        audioToSpeak = "你喝茶还是咖啡。"
+    ),
+    Exercise(
+        id = "u29_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这双鞋贵但很舒服",
+        targetPinyin = "Zhèshuāng xiéguì dàn hěn shūfu",
+        targetTranslation = "Sepatu ini mahal tapi sangat nyaman.",
+        dialogueSpeakerText = "你喝茶还是咖啡",
+        dialogueSpeakerPinyin = "Nǐ hē chá háishi kāfēi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "舒服:shūfu", "但:dàn", "这双:Zhèshuāng", "鞋贵:xiéguì"),
+        correctAnswer = "这双,鞋贵,但,很,舒服",
+        audioToSpeak = "这双鞋贵但很舒服。"
+    ),
+    Exercise(
+        id = "u29_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你喝茶还是咖啡",
+        targetPinyin = "Nǐ hē chá háishi kāfēi",
+        targetTranslation = "Kamu minum teh atau kopi?",
+        sentenceWithBlank = "____ 喝 茶 还是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "咖啡:kāfēi", "茶:chá", "喝:hē"),
+        correctAnswer = "你,咖啡",
+        audioToSpeak = "你喝茶还是咖啡。"
+    ),
+    Exercise(
+        id = "u29_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这双鞋贵但很舒服",
+        targetPinyin = "Zhèshuāng xiéguì dàn hěn shūfu",
+        targetTranslation = "Sepatu ini mahal tapi sangat nyaman.",
+        sentenceWithBlank = "____ 鞋贵 但 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这双:Zhèshuāng", "舒服:shūfu", "很:hěn", "但:dàn"),
+        correctAnswer = "这双,舒服",
+        audioToSpeak = "这双鞋贵但很舒服。"
+    ),
+    Exercise(
         id = "u29_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab265Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u265_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "长时间低头看手机很容易伤害颈椎",
+        targetPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
+        targetTranslation = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+        dialogueSpeakerText = "坐长途大巴如果容易晕车可以坐前排",
+        dialogueSpeakerPinyin = "Zuòchángtú dàbā rúguǒ róngyì yùnchē kěyǐ zuò qiánpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("颈椎:jǐngzhuī", "手机:shǒujī", "很:hěn", "看:kàn", "长时间:Chángshíjiān", "低头:dītóu", "伤害:shānghài", "容易:róngyì"),
+        correctAnswer = "长时间,低头,看,手机,很,容易,伤害,颈椎",
+        audioToSpeak = "长时间低头看手机很容易伤害颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐长途大巴如果容易晕车可以坐前排",
+        targetPinyin = "Zuòchángtú dàbā rúguǒ róngyì yùnchē kěyǐ zuò qiánpái",
+        targetTranslation = "Jika mudah mabuk darat saat naik bus jarak jauh, duduklah di depan.",
+        dialogueSpeakerText = "长时间低头看手机很容易伤害颈椎",
+        dialogueSpeakerPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坐:zuò", "可以:kěyǐ", "前排:qiánpái", "坐长途:Zuòchángtú", "大巴:dàbā", "容易:róngyì", "如果:rúguǒ", "晕车:yùnchē"),
+        correctAnswer = "坐长途,大巴,如果,容易,晕车,可以,坐,前排",
+        audioToSpeak = "坐长途大巴如果容易晕车可以坐前排。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "长时间低头看手机很容易伤害颈椎",
+        targetPinyin = "Chángshíjiān dītóu kàn shǒujī hěn róngyì shānghài jǐngzhuī",
+        targetTranslation = "Menunduk menatap ponsel terlalu lama mudah mencederai tulang leher.",
+        sentenceWithBlank = "____ 低头 看 手机 很 容易 伤害 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("长时间:Chángshíjiān", "颈椎:jǐngzhuī", "手机:shǒujī", "很:hěn"),
+        correctAnswer = "长时间,颈椎",
+        audioToSpeak = "长时间低头看手机很容易伤害颈椎。"
+    ),
+    Exercise(
+        id = "u265_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐长途大巴如果容易晕车可以坐前排",
+        targetPinyin = "Zuòchángtú dàbā rúguǒ róngyì yùnchē kěyǐ zuò qiánpái",
+        targetTranslation = "Jika mudah mabuk darat saat naik bus jarak jauh, duduklah di depan.",
+        sentenceWithBlank = "____ 大巴 如果 容易 晕车 可以 坐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐长途:Zuòchángtú", "前排:qiánpái", "坐:zuò", "可以:kěyǐ"),
+        correctAnswer = "坐长途,前排",
+        audioToSpeak = "坐长途大巴如果容易晕车可以坐前排。"
+    ),
+    Exercise(
         id = "u265_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

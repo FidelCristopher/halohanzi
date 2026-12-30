@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab171Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u171_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个屏幕很大。",
+        targetPinyin = "Zhège píngmù hěn dà.",
+        targetTranslation = "Layar ini sangat besar.",
+        dialogueSpeakerText = "我买了新键盘。",
+        dialogueSpeakerPinyin = "Wǒ mǎi le xīnjiànpán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大。:dà.", "这个:Zhège", "很:hěn", "屏幕:píngmù"),
+        correctAnswer = "这个,屏幕,很,大。",
+        audioToSpeak = "这个屏幕很大。"
+    ),
+    Exercise(
+        id = "u171_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了新键盘。",
+        targetPinyin = "Wǒ mǎi le xīnjiànpán.",
+        targetTranslation = "Saya membeli keyboard baru.",
+        dialogueSpeakerText = "这个屏幕很大。",
+        dialogueSpeakerPinyin = "Zhège píngmù hěn dà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "我:Wǒ", "买:mǎi", "新键盘。:xīnjiànpán."),
+        correctAnswer = "我,买,了,新键盘。",
+        audioToSpeak = "我买了新键盘。"
+    ),
+    Exercise(
+        id = "u171_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个屏幕很大。",
+        targetPinyin = "Zhège píngmù hěn dà.",
+        targetTranslation = "Layar ini sangat besar.",
+        sentenceWithBlank = "____ 屏幕 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "大。:dà.", "很:hěn", "屏幕:píngmù"),
+        correctAnswer = "这个,大。",
+        audioToSpeak = "这个屏幕很大。"
+    ),
+    Exercise(
+        id = "u171_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了新键盘。",
+        targetPinyin = "Wǒ mǎi le xīnjiànpán.",
+        targetTranslation = "Saya membeli keyboard baru.",
+        sentenceWithBlank = "____ 买 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "新键盘。:xīnjiànpán.", "了:le", "买:mǎi"),
+        correctAnswer = "我,新键盘。",
+        audioToSpeak = "我买了新键盘。"
+    ),
+    Exercise(
         id = "u171_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

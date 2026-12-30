@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u160_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里出售火车票。",
+        targetPinyin = "Zhèlǐ chūshòu huǒchēpiào.",
+        targetTranslation = "Di sini menjual tiket kereta api.",
+        dialogueSpeakerText = "今年销量很高。",
+        dialogueSpeakerPinyin = "Jīnnián xiāoliàng hěn gāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("火车票。:huǒchēpiào.", "出售:chūshòu", "这里:Zhèlǐ"),
+        correctAnswer = "这里,出售,火车票。",
+        audioToSpeak = "这里出售火车票。"
+    ),
+    Exercise(
+        id = "u160_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年销量很高。",
+        targetPinyin = "Jīnnián xiāoliàng hěn gāo.",
+        targetTranslation = "Volume penjualan tahun ini sangat tinggi.",
+        dialogueSpeakerText = "这里出售火车票。",
+        dialogueSpeakerPinyin = "Zhèlǐ chūshòu huǒchēpiào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("高。:gāo.", "今年:Jīnnián", "很:hěn", "销量:xiāoliàng"),
+        correctAnswer = "今年,销量,很,高。",
+        audioToSpeak = "今年销量很高。"
+    ),
+    Exercise(
+        id = "u160_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里出售火车票。",
+        targetPinyin = "Zhèlǐ chūshòu huǒchēpiào.",
+        targetTranslation = "Di sini menjual tiket kereta api.",
+        sentenceWithBlank = "____ 出售 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "火车票。:huǒchēpiào.", "出售:chūshòu", "高。:gāo."),
+        correctAnswer = "这里,火车票。",
+        audioToSpeak = "这里出售火车票。"
+    ),
+    Exercise(
+        id = "u160_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年销量很高。",
+        targetPinyin = "Jīnnián xiāoliàng hěn gāo.",
+        targetTranslation = "Volume penjualan tahun ini sangat tinggi.",
+        sentenceWithBlank = "____ 销量 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "高。:gāo.", "很:hěn", "销量:xiāoliàng"),
+        correctAnswer = "今年,高。",
+        audioToSpeak = "今年销量很高。"
+    ),
+    Exercise(
         id = "u160_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u63_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请打开这个网页。",
+        targetPinyin = "Qǐng dǎkāi zhège wǎngyè.",
+        targetTranslation = "Tolong buka halaman web ini.",
+        dialogueSpeakerText = "我收到他的回信。",
+        dialogueSpeakerPinyin = "Wǒ shōudào tā de huíxìn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "打开:dǎkāi", "网页。:wǎngyè.", "请:Qǐng"),
+        correctAnswer = "请,打开,这个,网页。",
+        audioToSpeak = "请打开这个网页。"
+    ),
+    Exercise(
+        id = "u63_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我收到他的回信。",
+        targetPinyin = "Wǒ shōudào tā de huíxìn.",
+        targetTranslation = "Saya menerima surat balasannya.",
+        dialogueSpeakerText = "请打开这个网页。",
+        dialogueSpeakerPinyin = "Qǐng dǎkāi zhège wǎngyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "收到:shōudào", "回信。:huíxìn.", "他:tā", "我:Wǒ"),
+        correctAnswer = "我,收到,他,的,回信。",
+        audioToSpeak = "我收到他的回信。"
+    ),
+    Exercise(
+        id = "u63_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请打开这个网页。",
+        targetPinyin = "Qǐng dǎkāi zhège wǎngyè.",
+        targetTranslation = "Tolong buka halaman web ini.",
+        sentenceWithBlank = "____ 打开 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "网页。:wǎngyè.", "这个:zhège", "打开:dǎkāi"),
+        correctAnswer = "请,网页。",
+        audioToSpeak = "请打开这个网页。"
+    ),
+    Exercise(
+        id = "u63_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我收到他的回信。",
+        targetPinyin = "Wǒ shōudào tā de huíxìn.",
+        targetTranslation = "Saya menerima surat balasannya.",
+        sentenceWithBlank = "____ 收到 他 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "回信。:huíxìn.", "的:de", "收到:shōudào"),
+        correctAnswer = "我,回信。",
+        audioToSpeak = "我收到他的回信。"
+    ),
+    Exercise(
         id = "u63_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

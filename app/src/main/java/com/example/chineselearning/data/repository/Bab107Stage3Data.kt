@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u107_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她非常乐观。",
+        targetPinyin = "Tā fēicháng lèguān.",
+        targetTranslation = "Dia sangat optimis.",
+        dialogueSpeakerText = "这看法很客观。",
+        dialogueSpeakerPinyin = "Zhè kànfǎ hěn kèguān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("乐观。:lèguān.", "非常:fēicháng", "她:Tā"),
+        correctAnswer = "她,非常,乐观。",
+        audioToSpeak = "她非常乐观。"
+    ),
+    Exercise(
+        id = "u107_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这看法很客观。",
+        targetPinyin = "Zhè kànfǎ hěn kèguān.",
+        targetTranslation = "Pandangan ini sangat objektif.",
+        dialogueSpeakerText = "她非常乐观。",
+        dialogueSpeakerPinyin = "Tā fēicháng lèguān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "很:hěn", "看法:kànfǎ", "客观。:kèguān."),
+        correctAnswer = "这,看法,很,客观。",
+        audioToSpeak = "这看法很客观。"
+    ),
+    Exercise(
+        id = "u107_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她非常乐观。",
+        targetPinyin = "Tā fēicháng lèguān.",
+        targetTranslation = "Dia sangat optimis.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "乐观。:lèguān.", "非常:fēicháng", "这:Zhè"),
+        correctAnswer = "她,乐观。",
+        audioToSpeak = "她非常乐观。"
+    ),
+    Exercise(
+        id = "u107_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这看法很客观。",
+        targetPinyin = "Zhè kànfǎ hěn kèguān.",
+        targetTranslation = "Pandangan ini sangat objektif.",
+        sentenceWithBlank = "____ 看法 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "客观。:kèguān.", "很:hěn", "看法:kànfǎ"),
+        correctAnswer = "这,客观。",
+        audioToSpeak = "这看法很客观。"
+    ),
+    Exercise(
         id = "u107_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

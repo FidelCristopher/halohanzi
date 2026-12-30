@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab104Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u104_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这就是我要的。",
+        targetPinyin = "Zhè jiùshì wǒ yào de.",
+        targetTranslation = "Inilah persis yang aku inginkan.",
+        dialogueSpeakerText = "这里的风景很自然。",
+        dialogueSpeakerPinyin = "Zhèlǐde fēngjǐng hěn zìrán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的。:de.", "要:yào", "我:wǒ", "这:Zhè", "就是:jiùshì"),
+        correctAnswer = "这,就是,我,要,的。",
+        audioToSpeak = "这就是我要的。"
+    ),
+    Exercise(
+        id = "u104_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里的风景很自然。",
+        targetPinyin = "Zhèlǐde fēngjǐng hěn zìrán.",
+        targetTranslation = "Pemandangan di sini sangat alami.",
+        dialogueSpeakerText = "这就是我要的。",
+        dialogueSpeakerPinyin = "Zhè jiùshì wǒ yào de.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("风景:fēngjǐng", "很:hěn", "自然。:zìrán.", "这里的:Zhèlǐde"),
+        correctAnswer = "这里的,风景,很,自然。",
+        audioToSpeak = "这里的风景很自然。"
+    ),
+    Exercise(
+        id = "u104_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这就是我要的。",
+        targetPinyin = "Zhè jiùshì wǒ yào de.",
+        targetTranslation = "Inilah persis yang aku inginkan.",
+        sentenceWithBlank = "____ 就是 我 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "的。:de.", "要:yào", "我:wǒ"),
+        correctAnswer = "这,的。",
+        audioToSpeak = "这就是我要的。"
+    ),
+    Exercise(
+        id = "u104_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里的风景很自然。",
+        targetPinyin = "Zhèlǐde fēngjǐng hěn zìrán.",
+        targetTranslation = "Pemandangan di sini sangat alami.",
+        sentenceWithBlank = "____ 风景 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里的:Zhèlǐde", "自然。:zìrán.", "风景:fēngjǐng", "很:hěn"),
+        correctAnswer = "这里的,自然。",
+        audioToSpeak = "这里的风景很自然。"
+    ),
+    Exercise(
         id = "u104_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

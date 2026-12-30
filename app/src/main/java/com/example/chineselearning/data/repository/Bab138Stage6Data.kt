@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u138_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很满足。",
+        targetPinyin = "Tā hěn mǎnzú.",
+        targetTranslation = "Dia sangat puas.",
+        dialogueSpeakerText = "我们捐了书。",
+        dialogueSpeakerPinyin = "Wǒmen juān le shū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她:Tā", "满足。:mǎnzú.", "很:hěn"),
+        correctAnswer = "她,很,满足。",
+        audioToSpeak = "她很满足。"
+    ),
+    Exercise(
+        id = "u138_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们捐了书。",
+        targetPinyin = "Wǒmen juān le shū.",
+        targetTranslation = "Kami menyumbangkan buku.",
+        dialogueSpeakerText = "她很满足。",
+        dialogueSpeakerPinyin = "Tā hěn mǎnzú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "书。:shū.", "捐:juān", "我们:Wǒmen"),
+        correctAnswer = "我们,捐,了,书。",
+        audioToSpeak = "我们捐了书。"
+    ),
+    Exercise(
+        id = "u138_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很满足。",
+        targetPinyin = "Tā hěn mǎnzú.",
+        targetTranslation = "Dia sangat puas.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "满足。:mǎnzú.", "很:hěn", "了:le"),
+        correctAnswer = "她,满足。",
+        audioToSpeak = "她很满足。"
+    ),
+    Exercise(
+        id = "u138_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们捐了书。",
+        targetPinyin = "Wǒmen juān le shū.",
+        targetTranslation = "Kami menyumbangkan buku.",
+        sentenceWithBlank = "____ 捐 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "书。:shū.", "了:le", "捐:juān"),
+        correctAnswer = "我们,书。",
+        audioToSpeak = "我们捐了书。"
+    ),
+    Exercise(
         id = "u138_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

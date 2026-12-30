@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab82Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u82_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里交通很方便。",
+        targetPinyin = "Zhèlǐ jiāotōng hěn fāngbiàn.",
+        targetTranslation = "Lalu lintas di sini sangat praktis.",
+        dialogueSpeakerText = "早上路上经常堵车。",
+        dialogueSpeakerPinyin = "Zǎoshang lùshang jīngcháng dǔchē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:Zhèlǐ", "交通:jiāotōng", "很:hěn", "方便。:fāngbiàn."),
+        correctAnswer = "这里,交通,很,方便。",
+        audioToSpeak = "这里交通很方便。"
+    ),
+    Exercise(
+        id = "u82_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上路上经常堵车。",
+        targetPinyin = "Zǎoshang lùshang jīngcháng dǔchē.",
+        targetTranslation = "Pagi hari di jalan sering macet.",
+        dialogueSpeakerText = "这里交通很方便。",
+        dialogueSpeakerPinyin = "Zhèlǐ jiāotōng hěn fāngbiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早上:Zǎoshang", "经常:jīngcháng", "堵车。:dǔchē.", "路上:lùshang"),
+        correctAnswer = "早上,路上,经常,堵车。",
+        audioToSpeak = "早上路上经常堵车。"
+    ),
+    Exercise(
+        id = "u82_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里交通很方便。",
+        targetPinyin = "Zhèlǐ jiāotōng hěn fāngbiàn.",
+        targetTranslation = "Lalu lintas di sini sangat praktis.",
+        sentenceWithBlank = "____ 交通 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "方便。:fāngbiàn.", "交通:jiāotōng", "很:hěn"),
+        correctAnswer = "这里,方便。",
+        audioToSpeak = "这里交通很方便。"
+    ),
+    Exercise(
+        id = "u82_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上路上经常堵车。",
+        targetPinyin = "Zǎoshang lùshang jīngcháng dǔchē.",
+        targetTranslation = "Pagi hari di jalan sering macet.",
+        sentenceWithBlank = "____ 路上 经常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "堵车。:dǔchē.", "经常:jīngcháng", "路上:lùshang"),
+        correctAnswer = "早上,堵车。",
+        audioToSpeak = "早上路上经常堵车。"
+    ),
+    Exercise(
         id = "u82_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

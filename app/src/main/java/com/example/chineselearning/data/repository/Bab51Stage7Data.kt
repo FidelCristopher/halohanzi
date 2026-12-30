@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u51_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天公园里来了好多人",
+        targetPinyin = "Jīntiān gōngyuán lǐláile hǎoduō rén",
+        targetTranslation = "Hari ini banyak sekali orang datang ke taman.",
+        dialogueSpeakerText = "工作以外我喜欢摄影",
+        dialogueSpeakerPinyin = "Gōngzuò yǐwài wǒ xǐhuan shèyǐng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好多:hǎoduō", "人:rén", "里来了:lǐláile", "今天:Jīntiān", "公园:gōngyuán"),
+        correctAnswer = "今天,公园,里来了,好多,人",
+        audioToSpeak = "今天公园里来了好多人。"
+    ),
+    Exercise(
+        id = "u51_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工作以外我喜欢摄影",
+        targetPinyin = "Gōngzuò yǐwài wǒ xǐhuan shèyǐng",
+        targetTranslation = "Di luar pekerjaan saya suka fotografi.",
+        dialogueSpeakerText = "今天公园里来了好多人",
+        dialogueSpeakerPinyin = "Jīntiān gōngyuán lǐláile hǎoduō rén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("工作:Gōngzuò", "我:wǒ", "喜欢:xǐhuan", "以外:yǐwài", "摄影:shèyǐng"),
+        correctAnswer = "工作,以外,我,喜欢,摄影",
+        audioToSpeak = "工作以外我喜欢摄影。"
+    ),
+    Exercise(
+        id = "u51_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天公园里来了好多人",
+        targetPinyin = "Jīntiān gōngyuán lǐláile hǎoduō rén",
+        targetTranslation = "Hari ini banyak sekali orang datang ke taman.",
+        sentenceWithBlank = "____ 公园 里来了 好多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "人:rén", "好多:hǎoduō", "里来了:lǐláile"),
+        correctAnswer = "今天,人",
+        audioToSpeak = "今天公园里来了好多人。"
+    ),
+    Exercise(
+        id = "u51_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工作以外我喜欢摄影",
+        targetPinyin = "Gōngzuò yǐwài wǒ xǐhuan shèyǐng",
+        targetTranslation = "Di luar pekerjaan saya suka fotografi.",
+        sentenceWithBlank = "____ 以外 我 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工作:Gōngzuò", "摄影:shèyǐng", "我:wǒ", "喜欢:xǐhuan"),
+        correctAnswer = "工作,摄影",
+        audioToSpeak = "工作以外我喜欢摄影。"
+    ),
+    Exercise(
         id = "u51_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

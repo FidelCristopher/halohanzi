@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab132Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u132_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条路很直。",
+        targetPinyin = "Zhètiáo lù hěn zhí.",
+        targetTranslation = "Jalan ini sangat lurus.",
+        dialogueSpeakerText = "他工作特别拼。",
+        dialogueSpeakerPinyin = "Tā gōngzuò tèbié pīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("直。:zhí.", "路:lù", "很:hěn", "这条:Zhètiáo"),
+        correctAnswer = "这条,路,很,直。",
+        audioToSpeak = "这条路很直。"
+    ),
+    Exercise(
+        id = "u132_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他工作特别拼。",
+        targetPinyin = "Tā gōngzuò tèbié pīn.",
+        targetTranslation = "Dia bekerja sangat keras.",
+        dialogueSpeakerText = "这条路很直。",
+        dialogueSpeakerPinyin = "Zhètiáo lù hěn zhí.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("工作:gōngzuò", "特别:tèbié", "拼。:pīn.", "他:Tā"),
+        correctAnswer = "他,工作,特别,拼。",
+        audioToSpeak = "他工作特别拼。"
+    ),
+    Exercise(
+        id = "u132_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条路很直。",
+        targetPinyin = "Zhètiáo lù hěn zhí.",
+        targetTranslation = "Jalan ini sangat lurus.",
+        sentenceWithBlank = "____ 路 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "直。:zhí.", "路:lù", "很:hěn"),
+        correctAnswer = "这条,直。",
+        audioToSpeak = "这条路很直。"
+    ),
+    Exercise(
+        id = "u132_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他工作特别拼。",
+        targetPinyin = "Tā gōngzuò tèbié pīn.",
+        targetTranslation = "Dia bekerja sangat keras.",
+        sentenceWithBlank = "____ 工作 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "拼。:pīn.", "工作:gōngzuò", "特别:tèbié"),
+        correctAnswer = "他,拼。",
+        audioToSpeak = "他工作特别拼。"
+    ),
+    Exercise(
         id = "u132_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

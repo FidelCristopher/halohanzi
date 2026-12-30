@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab45Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u45_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "护士细心照顾每位病人",
+        targetPinyin = "Hùshi xìxīn zhàogù měiwèi bìngrén",
+        targetTranslation = "Perawat merawat setiap pasien dengan teliti.",
+        dialogueSpeakerText = "爷爷康复后明天就能出院",
+        dialogueSpeakerPinyin = "Yéye kāngfùhòu míngtiān jiùnéng chūyuàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("病人:bìngrén", "细心:xìxīn", "每位:měiwèi", "护士:Hùshi", "照顾:zhàogù"),
+        correctAnswer = "护士,细心,照顾,每位,病人",
+        audioToSpeak = "护士细心照顾每位病人。"
+    ),
+    Exercise(
+        id = "u45_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷康复后明天就能出院",
+        targetPinyin = "Yéye kāngfùhòu míngtiān jiùnéng chūyuàn",
+        targetTranslation = "Setelah pulih kakek besok sudah bisa keluar rumah sakit.",
+        dialogueSpeakerText = "护士细心照顾每位病人",
+        dialogueSpeakerPinyin = "Hùshi xìxīn zhàogù měiwèi bìngrén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爷爷:Yéye", "出院:chūyuàn", "明天:míngtiān", "康复后:kāngfùhòu", "就能:jiùnéng"),
+        correctAnswer = "爷爷,康复后,明天,就能,出院",
+        audioToSpeak = "爷爷康复后明天就能出院。"
+    ),
+    Exercise(
+        id = "u45_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "护士细心照顾每位病人",
+        targetPinyin = "Hùshi xìxīn zhàogù měiwèi bìngrén",
+        targetTranslation = "Perawat merawat setiap pasien dengan teliti.",
+        sentenceWithBlank = "____ 细心 照顾 每位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("护士:Hùshi", "病人:bìngrén", "细心:xìxīn", "每位:měiwèi"),
+        correctAnswer = "护士,病人",
+        audioToSpeak = "护士细心照顾每位病人。"
+    ),
+    Exercise(
+        id = "u45_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷康复后明天就能出院",
+        targetPinyin = "Yéye kāngfùhòu míngtiān jiùnéng chūyuàn",
+        targetTranslation = "Setelah pulih kakek besok sudah bisa keluar rumah sakit.",
+        sentenceWithBlank = "____ 康复后 明天 就能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "出院:chūyuàn", "明天:míngtiān", "康复后:kāngfùhòu"),
+        correctAnswer = "爷爷,出院",
+        audioToSpeak = "爷爷康复后明天就能出院。"
+    ),
+    Exercise(
         id = "u45_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

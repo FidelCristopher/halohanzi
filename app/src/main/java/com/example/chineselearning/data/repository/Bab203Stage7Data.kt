@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab203Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u203_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在许多地方用天然气代替了烧煤",
+        targetPinyin = "Xiànzài xǔduō dìfang yòng tiānránqì dàitì le shāo méi",
+        targetTranslation = "Sekarang banyak daerah memakai gas alam menggantikan batu bara.",
+        dialogueSpeakerText = "小猫一下钻进了纸箱里",
+        dialogueSpeakerPinyin = "Xiǎomāo yíxià zuān jìn le zhǐxiāng lǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("代替:dàitì", "用:yòng", "许多:xǔduō", "地方:dìfang", "了:le", "煤:méi", "现在:Xiànzài", "烧:shāo", "天然气:tiānránqì"),
+        correctAnswer = "现在,许多,地方,用,天然气,代替,了,烧,煤",
+        audioToSpeak = "现在许多地方用天然气代替了烧煤"
+    ),
+    Exercise(
+        id = "u203_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小猫一下钻进了纸箱里",
+        targetPinyin = "Xiǎomāo yíxià zuān jìn le zhǐxiāng lǐ",
+        targetTranslation = "Anak kucing langsung menyelinap masuk ke dalam kardus.",
+        dialogueSpeakerText = "现在许多地方用天然气代替了烧煤",
+        dialogueSpeakerPinyin = "Xiànzài xǔduō dìfang yòng tiānránqì dàitì le shāo méi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小猫:Xiǎomāo", "纸箱:zhǐxiāng", "了:le", "里:lǐ", "钻:zuān", "进:jìn", "一下:yíxià"),
+        correctAnswer = "小猫,一下,钻,进,了,纸箱,里",
+        audioToSpeak = "小猫一下钻进了纸箱里"
+    ),
+    Exercise(
+        id = "u203_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在许多地方用天然气代替了烧煤",
+        targetPinyin = "Xiànzài xǔduō dìfang yòng tiānránqì dàitì le shāo méi",
+        targetTranslation = "Sekarang banyak daerah memakai gas alam menggantikan batu bara.",
+        sentenceWithBlank = "____ 许多 地方 用 天然气 代替 了 烧 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "煤:méi", "代替:dàitì", "用:yòng"),
+        correctAnswer = "现在,煤",
+        audioToSpeak = "现在许多地方用天然气代替了烧煤"
+    ),
+    Exercise(
+        id = "u203_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小猫一下钻进了纸箱里",
+        targetPinyin = "Xiǎomāo yíxià zuān jìn le zhǐxiāng lǐ",
+        targetTranslation = "Anak kucing langsung menyelinap masuk ke dalam kardus.",
+        sentenceWithBlank = "____ 一下 钻 进 了 纸箱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小猫:Xiǎomāo", "里:lǐ", "纸箱:zhǐxiāng", "了:le"),
+        correctAnswer = "小猫,里",
+        audioToSpeak = "小猫一下钻进了纸箱里"
+    ),
+    Exercise(
         id = "u203_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

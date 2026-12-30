@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab156Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u156_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他决定辞职了。",
+        targetPinyin = "Tā juédìng cízhí le.",
+        targetTranslation = "Dia memutuskan mengundurkan diri.",
+        dialogueSpeakerText = "爸爸明年退休。",
+        dialogueSpeakerPinyin = "Bàba míngnián tuìxiū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "辞职:cízhí", "了。:le.", "决定:juédìng"),
+        correctAnswer = "他,决定,辞职,了。",
+        audioToSpeak = "他决定辞职了。"
+    ),
+    Exercise(
+        id = "u156_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸明年退休。",
+        targetPinyin = "Bàba míngnián tuìxiū.",
+        targetTranslation = "Ayah pensiun tahun depan.",
+        dialogueSpeakerText = "他决定辞职了。",
+        dialogueSpeakerPinyin = "Tā juédìng cízhí le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("退休。:tuìxiū.", "明年:míngnián", "爸爸:Bàba"),
+        correctAnswer = "爸爸,明年,退休。",
+        audioToSpeak = "爸爸明年退休。"
+    ),
+    Exercise(
+        id = "u156_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他决定辞职了。",
+        targetPinyin = "Tā juédìng cízhí le.",
+        targetTranslation = "Dia memutuskan mengundurkan diri.",
+        sentenceWithBlank = "____ 决定 辞职 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "辞职:cízhí", "决定:juédìng"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他决定辞职了。"
+    ),
+    Exercise(
+        id = "u156_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸明年退休。",
+        targetPinyin = "Bàba míngnián tuìxiū.",
+        targetTranslation = "Ayah pensiun tahun depan.",
+        sentenceWithBlank = "____ 明年 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "退休。:tuìxiū.", "明年:míngnián", "他:Tā"),
+        correctAnswer = "爸爸,退休。",
+        audioToSpeak = "爸爸明年退休。"
+    ),
+    Exercise(
         id = "u156_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

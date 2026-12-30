@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u54_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "明早要赶飞机我得早起",
+        targetPinyin = "Míngzǎo yàogǎn fēijī wǒděi zǎoqǐ",
+        targetTranslation = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi.",
+        dialogueSpeakerText = "从这里走过去大概十分钟",
+        dialogueSpeakerPinyin = "Cóngzhèlǐ zǒuguòqù dàgài shí fēnzhōng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早起:zǎoqǐ", "我得:wǒděi", "飞机:fēijī", "明早:Míngzǎo", "要赶:yàogǎn"),
+        correctAnswer = "明早,要赶,飞机,我得,早起",
+        audioToSpeak = "明早要赶飞机我得早起。"
+    ),
+    Exercise(
+        id = "u54_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "从这里走过去大概十分钟",
+        targetPinyin = "Cóngzhèlǐ zǒuguòqù dàgài shí fēnzhōng",
+        targetTranslation = "Jalan kaki dari sini ke sana kira-kira sepuluh menit.",
+        dialogueSpeakerText = "明早要赶飞机我得早起",
+        dialogueSpeakerPinyin = "Míngzǎo yàogǎn fēijī wǒděi zǎoqǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走过去:zǒuguòqù", "十:shí", "大概:dàgài", "从这里:Cóngzhèlǐ", "分钟:fēnzhōng"),
+        correctAnswer = "从这里,走过去,大概,十,分钟",
+        audioToSpeak = "从这里走过去大概十分钟。"
+    ),
+    Exercise(
+        id = "u54_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "明早要赶飞机我得早起",
+        targetPinyin = "Míngzǎo yàogǎn fēijī wǒděi zǎoqǐ",
+        targetTranslation = "Besok pagi harus mengejar pesawat, saya mesti bangun pagi.",
+        sentenceWithBlank = "____ 要赶 飞机 我得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("明早:Míngzǎo", "早起:zǎoqǐ", "我得:wǒděi", "飞机:fēijī"),
+        correctAnswer = "明早,早起",
+        audioToSpeak = "明早要赶飞机我得早起。"
+    ),
+    Exercise(
+        id = "u54_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "从这里走过去大概十分钟",
+        targetPinyin = "Cóngzhèlǐ zǒuguòqù dàgài shí fēnzhōng",
+        targetTranslation = "Jalan kaki dari sini ke sana kira-kira sepuluh menit.",
+        sentenceWithBlank = "____ 走过去 大概 十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("从这里:Cóngzhèlǐ", "分钟:fēnzhōng", "走过去:zǒuguòqù", "十:shí"),
+        correctAnswer = "从这里,分钟",
+        audioToSpeak = "从这里走过去大概十分钟。"
+    ),
+    Exercise(
         id = "u54_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

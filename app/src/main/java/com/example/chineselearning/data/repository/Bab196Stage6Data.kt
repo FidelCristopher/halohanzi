@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab196Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u196_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座城市成功承办了国际运动会",
+        targetPinyin = "Zhè zuò chéngshì chénggōng chéngbàn le guójì yùndònghuì",
+        targetTranslation = "Kota ini sukses menyelenggarakan pesta olahraga internasional.",
+        dialogueSpeakerText = "任何粗心都可能付出沉重的代价",
+        dialogueSpeakerPinyin = "Rènhé cūxīn dōu kěnéng fùchū chénzhòng de dàijià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("座:zuò", "运动会:yùndònghuì", "国际:guójì", "了:le", "承办:chéngbàn", "城市:chéngshì", "成功:chénggōng", "这:Zhè"),
+        correctAnswer = "这,座,城市,成功,承办,了,国际,运动会",
+        audioToSpeak = "这座城市成功承办了国际运动会"
+    ),
+    Exercise(
+        id = "u196_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "任何粗心都可能付出沉重的代价",
+        targetPinyin = "Rènhé cūxīn dōu kěnéng fùchū chénzhòng de dàijià",
+        targetTranslation = "Kecerobohan apa pun bisa berujung pengorbanan berat.",
+        dialogueSpeakerText = "这座城市成功承办了国际运动会",
+        dialogueSpeakerPinyin = "Zhè zuò chéngshì chénggōng chéngbàn le guójì yùndònghuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("付出:fùchū", "都:dōu", "的:de", "沉重:chénzhòng", "粗心:cūxīn", "可能:kěnéng", "代价:dàijià", "任何:Rènhé"),
+        correctAnswer = "任何,粗心,都,可能,付出,沉重,的,代价",
+        audioToSpeak = "任何粗心都可能付出沉重的代价"
+    ),
+    Exercise(
+        id = "u196_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座城市成功承办了国际运动会",
+        targetPinyin = "Zhè zuò chéngshì chénggōng chéngbàn le guójì yùndònghuì",
+        targetTranslation = "Kota ini sukses menyelenggarakan pesta olahraga internasional.",
+        sentenceWithBlank = "____ 座 城市 成功 承办 了 国际 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "运动会:yùndònghuì", "座:zuò", "国际:guójì"),
+        correctAnswer = "这,运动会",
+        audioToSpeak = "这座城市成功承办了国际运动会"
+    ),
+    Exercise(
+        id = "u196_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "任何粗心都可能付出沉重的代价",
+        targetPinyin = "Rènhé cūxīn dōu kěnéng fùchū chénzhòng de dàijià",
+        targetTranslation = "Kecerobohan apa pun bisa berujung pengorbanan berat.",
+        sentenceWithBlank = "____ 粗心 都 可能 付出 沉重 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("任何:Rènhé", "代价:dàijià", "付出:fùchū", "都:dōu"),
+        correctAnswer = "任何,代价",
+        audioToSpeak = "任何粗心都可能付出沉重的代价"
+    ),
+    Exercise(
         id = "u196_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u155_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我掌握了这个方法。",
+        targetPinyin = "Wǒ zhǎngwò le zhège fāngfǎ.",
+        targetTranslation = "Saya sudah menguasai metode ini.",
+        dialogueSpeakerText = "下周有员工培训。",
+        dialogueSpeakerPinyin = "Xiàzhōu yǒu yuángōng péixùn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "掌握:zhǎngwò", "我:Wǒ", "这个:zhège", "方法。:fāngfǎ."),
+        correctAnswer = "我,掌握,了,这个,方法。",
+        audioToSpeak = "我掌握了这个方法。"
+    ),
+    Exercise(
+        id = "u155_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下周有员工培训。",
+        targetPinyin = "Xiàzhōu yǒu yuángōng péixùn.",
+        targetTranslation = "Minggu depan ada pelatihan karyawan.",
+        dialogueSpeakerText = "我掌握了这个方法。",
+        dialogueSpeakerPinyin = "Wǒ zhǎngwò le zhège fāngfǎ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("员工:yuángōng", "下周:Xiàzhōu", "培训。:péixùn.", "有:yǒu"),
+        correctAnswer = "下周,有,员工,培训。",
+        audioToSpeak = "下周有员工培训。"
+    ),
+    Exercise(
+        id = "u155_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我掌握了这个方法。",
+        targetPinyin = "Wǒ zhǎngwò le zhège fāngfǎ.",
+        targetTranslation = "Saya sudah menguasai metode ini.",
+        sentenceWithBlank = "____ 掌握 了 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "方法。:fāngfǎ.", "了:le", "掌握:zhǎngwò"),
+        correctAnswer = "我,方法。",
+        audioToSpeak = "我掌握了这个方法。"
+    ),
+    Exercise(
+        id = "u155_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下周有员工培训。",
+        targetPinyin = "Xiàzhōu yǒu yuángōng péixùn.",
+        targetTranslation = "Minggu depan ada pelatihan karyawan.",
+        sentenceWithBlank = "____ 有 员工 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下周:Xiàzhōu", "培训。:péixùn.", "员工:yuángōng", "有:yǒu"),
+        correctAnswer = "下周,培训。",
+        audioToSpeak = "下周有员工培训。"
+    ),
+    Exercise(
         id = "u155_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

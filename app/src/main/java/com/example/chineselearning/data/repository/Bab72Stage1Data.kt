@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u72_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个价钱很便宜。",
+        targetPinyin = "Zhège jiàqián hěn piányi.",
+        targetTranslation = "Harga ini sangat murah.",
+        dialogueSpeakerText = "妈妈给我零花钱。",
+        dialogueSpeakerPinyin = "Māma gěi wǒ línghuāqián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("价钱:jiàqián", "便宜。:piányi.", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,价钱,很,便宜。",
+        audioToSpeak = "这个价钱很便宜。"
+    ),
+    Exercise(
+        id = "u72_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈给我零花钱。",
+        targetPinyin = "Māma gěi wǒ línghuāqián.",
+        targetTranslation = "Ibu memberi saya uang saku.",
+        dialogueSpeakerText = "这个价钱很便宜。",
+        dialogueSpeakerPinyin = "Zhège jiàqián hěn piányi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("妈妈:Māma", "零花钱。:línghuāqián.", "我:wǒ", "给:gěi"),
+        correctAnswer = "妈妈,给,我,零花钱。",
+        audioToSpeak = "妈妈给我零花钱。"
+    ),
+    Exercise(
+        id = "u72_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个价钱很便宜。",
+        targetPinyin = "Zhège jiàqián hěn piányi.",
+        targetTranslation = "Harga ini sangat murah.",
+        sentenceWithBlank = "____ 价钱 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "便宜。:piányi.", "价钱:jiàqián", "很:hěn"),
+        correctAnswer = "这个,便宜。",
+        audioToSpeak = "这个价钱很便宜。"
+    ),
+    Exercise(
+        id = "u72_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈给我零花钱。",
+        targetPinyin = "Māma gěi wǒ línghuāqián.",
+        targetTranslation = "Ibu memberi saya uang saku.",
+        sentenceWithBlank = "____ 给 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "零花钱。:línghuāqián.", "我:wǒ", "给:gěi"),
+        correctAnswer = "妈妈,零花钱。",
+        audioToSpeak = "妈妈给我零花钱。"
+    ),
+    Exercise(
         id = "u72_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

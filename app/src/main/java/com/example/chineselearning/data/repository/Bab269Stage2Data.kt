@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u269_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听到录取消息全家人顿时欢呼起来",
+        targetPinyin = "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái",
+        targetTranslation = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.",
+        dialogueSpeakerText = "摄影师抓拍了烟花绽放的精彩瞬间",
+        dialogueSpeakerPinyin = "Shèyǐngshī zhuāpāi le yānhuā zhànfàng de jīngcǎi shùnjiān",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("录取:lùqǔ", "全家人:quánjiārén", "欢呼:huānhū", "顿时:dùnshí", "听到:Tīngdào", "起来:qǐlái", "消息:xiāoxi"),
+        correctAnswer = "听到,录取,消息,全家人,顿时,欢呼,起来",
+        audioToSpeak = "听到录取消息全家人顿时欢呼起来。"
+    ),
+    Exercise(
+        id = "u269_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "摄影师抓拍了烟花绽放的精彩瞬间",
+        targetPinyin = "Shèyǐngshī zhuāpāi le yānhuā zhànfàng de jīngcǎi shùnjiān",
+        targetTranslation = "Fotografer menangkap momen indah saat kembang api mekar.",
+        dialogueSpeakerText = "听到录取消息全家人顿时欢呼起来",
+        dialogueSpeakerPinyin = "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("抓拍:zhuāpāi", "烟花:yānhuā", "的:de", "精彩:jīngcǎi", "瞬间:shùnjiān", "了:le", "绽放:zhànfàng", "摄影师:Shèyǐngshī"),
+        correctAnswer = "摄影师,抓拍,了,烟花,绽放,的,精彩,瞬间",
+        audioToSpeak = "摄影师抓拍了烟花绽放的精彩瞬间。"
+    ),
+    Exercise(
+        id = "u269_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听到录取消息全家人顿时欢呼起来",
+        targetPinyin = "Tīngdào lùqǔ xiāoxi quánjiārén dùnshí huānhū qǐlái",
+        targetTranslation = "Mendengar kabar diterima, sekeluarga seketika bersorak gembira.",
+        sentenceWithBlank = "____ 录取 消息 全家人 顿时 欢呼 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听到:Tīngdào", "起来:qǐlái", "录取:lùqǔ", "全家人:quánjiārén"),
+        correctAnswer = "听到,起来",
+        audioToSpeak = "听到录取消息全家人顿时欢呼起来。"
+    ),
+    Exercise(
+        id = "u269_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "摄影师抓拍了烟花绽放的精彩瞬间",
+        targetPinyin = "Shèyǐngshī zhuāpāi le yānhuā zhànfàng de jīngcǎi shùnjiān",
+        targetTranslation = "Fotografer menangkap momen indah saat kembang api mekar.",
+        sentenceWithBlank = "____ 抓拍 了 烟花 绽放 的 精彩 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("摄影师:Shèyǐngshī", "瞬间:shùnjiān", "抓拍:zhuāpāi", "烟花:yānhuā"),
+        correctAnswer = "摄影师,瞬间",
+        audioToSpeak = "摄影师抓拍了烟花绽放的精彩瞬间。"
+    ),
+    Exercise(
         id = "u269_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

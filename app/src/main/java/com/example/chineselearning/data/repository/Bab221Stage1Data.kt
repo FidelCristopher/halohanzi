@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u221_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保护湿地生态让更多候鸟回来了",
+        targetPinyin = "Bǎohù shīdì shēngtài ràng gèng duō hòuniǎo huílái le",
+        targetTranslation = "Melindungi ekosistem lahan basah membuat lebih banyak burung migran kembali.",
+        dialogueSpeakerText = "骑自行车上班是非常健康的低碳出行",
+        dialogueSpeakerPinyin = "Qí zìxíngchē shàngbān shì fēicháng jiànkāng de dītàn chūxíng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "让:ràng", "湿地:shīdì", "生态:shēngtài", "更:gèng", "多:duō", "保护:Bǎohù", "回来:huílái", "候鸟:hòuniǎo"),
+        correctAnswer = "保护,湿地,生态,让,更,多,候鸟,回来,了",
+        audioToSpeak = "保护湿地生态让更多候鸟回来了"
+    ),
+    Exercise(
+        id = "u221_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "骑自行车上班是非常健康的低碳出行",
+        targetPinyin = "Qí zìxíngchē shàngbān shì fēicháng jiànkāng de dītàn chūxíng",
+        targetTranslation = "Bersepeda ke kantor adalah perjalanan rendah karbon yang sangat sehat.",
+        dialogueSpeakerText = "保护湿地生态让更多候鸟回来了",
+        dialogueSpeakerPinyin = "Bǎohù shīdì shēngtài ràng gèng duō hòuniǎo huílái le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "低碳:dītàn", "自行车:zìxíngchē", "出行:chūxíng", "健康:jiànkāng", "骑:Qí", "是:shì", "的:de", "上班:shàngbān"),
+        correctAnswer = "骑,自行车,上班,是,非常,健康,的,低碳,出行",
+        audioToSpeak = "骑自行车上班是非常健康的低碳出行"
+    ),
+    Exercise(
+        id = "u221_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保护湿地生态让更多候鸟回来了",
+        targetPinyin = "Bǎohù shīdì shēngtài ràng gèng duō hòuniǎo huílái le",
+        targetTranslation = "Melindungi ekosistem lahan basah membuat lebih banyak burung migran kembali.",
+        sentenceWithBlank = "____ 湿地 生态 让 更 多 候鸟 回来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保护:Bǎohù", "了:le", "让:ràng", "湿地:shīdì"),
+        correctAnswer = "保护,了",
+        audioToSpeak = "保护湿地生态让更多候鸟回来了"
+    ),
+    Exercise(
+        id = "u221_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "骑自行车上班是非常健康的低碳出行",
+        targetPinyin = "Qí zìxíngchē shàngbān shì fēicháng jiànkāng de dītàn chūxíng",
+        targetTranslation = "Bersepeda ke kantor adalah perjalanan rendah karbon yang sangat sehat.",
+        sentenceWithBlank = "____ 自行车 上班 是 非常 健康 的 低碳 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("骑:Qí", "出行:chūxíng", "非常:fēicháng", "低碳:dītàn"),
+        correctAnswer = "骑,出行",
+        audioToSpeak = "骑自行车上班是非常健康的低碳出行"
+    ),
+    Exercise(
         id = "u221_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

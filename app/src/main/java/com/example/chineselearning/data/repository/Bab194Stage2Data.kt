@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u194_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "登山时要时刻照顾好同伴",
+        targetPinyin = "Dēngshān shí yào shíkè zhàogu hǎo tóngbàn",
+        targetTranslation = "Saat mendaki gunung harus selalu menjaga rekan.",
+        dialogueSpeakerText = "这部电影的故事非常贴近生活",
+        dialogueSpeakerPinyin = "Zhè bù diànyǐng de gùshi fēicháng tiējìn shēnghuó",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "时刻:shíkè", "好:hǎo", "照顾:zhàogu", "时:shí", "同伴:tóngbàn", "登山:Dēngshān"),
+        correctAnswer = "登山,时,要,时刻,照顾,好,同伴",
+        audioToSpeak = "登山时要时刻照顾好同伴"
+    ),
+    Exercise(
+        id = "u194_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部电影的故事非常贴近生活",
+        targetPinyin = "Zhè bù diànyǐng de gùshi fēicháng tiējìn shēnghuó",
+        targetTranslation = "Cerita film ini sangat dekat dengan kehidupan nyata.",
+        dialogueSpeakerText = "登山时要时刻照顾好同伴",
+        dialogueSpeakerPinyin = "Dēngshān shí yào shíkè zhàogu hǎo tóngbàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("故事:gùshi", "非常:fēicháng", "这:Zhè", "部:bù", "电影:diànyǐng", "的:de", "生活:shēnghuó", "贴近:tiējìn"),
+        correctAnswer = "这,部,电影,的,故事,非常,贴近,生活",
+        audioToSpeak = "这部电影的故事非常贴近生活"
+    ),
+    Exercise(
+        id = "u194_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "登山时要时刻照顾好同伴",
+        targetPinyin = "Dēngshān shí yào shíkè zhàogu hǎo tóngbàn",
+        targetTranslation = "Saat mendaki gunung harus selalu menjaga rekan.",
+        sentenceWithBlank = "____ 时 要 时刻 照顾 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("登山:Dēngshān", "同伴:tóngbàn", "要:yào", "时刻:shíkè"),
+        correctAnswer = "登山,同伴",
+        audioToSpeak = "登山时要时刻照顾好同伴"
+    ),
+    Exercise(
+        id = "u194_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部电影的故事非常贴近生活",
+        targetPinyin = "Zhè bù diànyǐng de gùshi fēicháng tiējìn shēnghuó",
+        targetTranslation = "Cerita film ini sangat dekat dengan kehidupan nyata.",
+        sentenceWithBlank = "____ 部 电影 的 故事 非常 贴近 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "生活:shēnghuó", "故事:gùshi", "非常:fēicháng"),
+        correctAnswer = "这,生活",
+        audioToSpeak = "这部电影的故事非常贴近生活"
+    ),
+    Exercise(
         id = "u194_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

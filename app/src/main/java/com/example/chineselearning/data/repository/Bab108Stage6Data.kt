@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab108Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u108_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我拿剪刀。",
+        targetPinyin = "Qǐng bāng wǒ ná jiǎndāo.",
+        targetTranslation = "Tolong ambilkan aku gunting.",
+        dialogueSpeakerText = "水洒在桌上了。",
+        dialogueSpeakerPinyin = "Shuǐ sǎ zài zhuōshàng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("帮:bāng", "我:wǒ", "剪刀。:jiǎndāo.", "拿:ná", "请:Qǐng"),
+        correctAnswer = "请,帮,我,拿,剪刀。",
+        audioToSpeak = "请帮我拿剪刀。"
+    ),
+    Exercise(
+        id = "u108_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水洒在桌上了。",
+        targetPinyin = "Shuǐ sǎ zài zhuōshàng le.",
+        targetTranslation = "Air tumpah di atas meja.",
+        dialogueSpeakerText = "请帮我拿剪刀。",
+        dialogueSpeakerPinyin = "Qǐng bāng wǒ ná jiǎndāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "了。:le.", "洒:sǎ", "水:Shuǐ", "桌上:zhuōshàng"),
+        correctAnswer = "水,洒,在,桌上,了。",
+        audioToSpeak = "水洒在桌上了。"
+    ),
+    Exercise(
+        id = "u108_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我拿剪刀。",
+        targetPinyin = "Qǐng bāng wǒ ná jiǎndāo.",
+        targetTranslation = "Tolong ambilkan aku gunting.",
+        sentenceWithBlank = "____ 帮 我 拿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "剪刀。:jiǎndāo.", "帮:bāng", "我:wǒ"),
+        correctAnswer = "请,剪刀。",
+        audioToSpeak = "请帮我拿剪刀。"
+    ),
+    Exercise(
+        id = "u108_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水洒在桌上了。",
+        targetPinyin = "Shuǐ sǎ zài zhuōshàng le.",
+        targetTranslation = "Air tumpah di atas meja.",
+        sentenceWithBlank = "____ 洒 在 桌上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "了。:le.", "在:zài", "洒:sǎ"),
+        correctAnswer = "水,了。",
+        audioToSpeak = "水洒在桌上了。"
+    ),
+    Exercise(
         id = "u108_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u139_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有一只宠物。",
+        targetPinyin = "Wǒ yǒu yīzhī chǒngwù.",
+        targetTranslation = "Saya punya seekor hewan peliharaan.",
+        dialogueSpeakerText = "草里有蛇。",
+        dialogueSpeakerPinyin = "Cǎo lǐ yǒu shé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "宠物。:chǒngwù.", "我:Wǒ", "一只:yīzhī"),
+        correctAnswer = "我,有,一只,宠物。",
+        audioToSpeak = "我有一只宠物。"
+    ),
+    Exercise(
+        id = "u139_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "草里有蛇。",
+        targetPinyin = "Cǎo lǐ yǒu shé.",
+        targetTranslation = "Di dalam rumput ada ular.",
+        dialogueSpeakerText = "我有一只宠物。",
+        dialogueSpeakerPinyin = "Wǒ yǒu yīzhī chǒngwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "草:Cǎo", "蛇。:shé.", "有:yǒu"),
+        correctAnswer = "草,里,有,蛇。",
+        audioToSpeak = "草里有蛇。"
+    ),
+    Exercise(
+        id = "u139_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有一只宠物。",
+        targetPinyin = "Wǒ yǒu yīzhī chǒngwù.",
+        targetTranslation = "Saya punya seekor hewan peliharaan.",
+        sentenceWithBlank = "____ 有 一只 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "宠物。:chǒngwù.", "有:yǒu", "一只:yīzhī"),
+        correctAnswer = "我,宠物。",
+        audioToSpeak = "我有一只宠物。"
+    ),
+    Exercise(
+        id = "u139_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "草里有蛇。",
+        targetPinyin = "Cǎo lǐ yǒu shé.",
+        targetTranslation = "Di dalam rumput ada ular.",
+        sentenceWithBlank = "____ 里 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("草:Cǎo", "蛇。:shé.", "里:lǐ", "有:yǒu"),
+        correctAnswer = "草,蛇。",
+        audioToSpeak = "草里有蛇。"
+    ),
+    Exercise(
         id = "u139_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

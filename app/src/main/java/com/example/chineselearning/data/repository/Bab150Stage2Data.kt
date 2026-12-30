@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u150_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个设计很实用。",
+        targetPinyin = "Zhège shèjì hěn shíyòng.",
+        targetTranslation = "Desain ini sangat praktis.",
+        dialogueSpeakerText = "我下定了决心。",
+        dialogueSpeakerPinyin = "Wǒ xiàdìng le juéxīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("实用。:shíyòng.", "设计:shèjì", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,设计,很,实用。",
+        audioToSpeak = "这个设计很实用。"
+    ),
+    Exercise(
+        id = "u150_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我下定了决心。",
+        targetPinyin = "Wǒ xiàdìng le juéxīn.",
+        targetTranslation = "Saya sudah membulatkan tekad.",
+        dialogueSpeakerText = "这个设计很实用。",
+        dialogueSpeakerPinyin = "Zhège shèjì hěn shíyòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("决心。:juéxīn.", "下定:xiàdìng", "了:le", "我:Wǒ"),
+        correctAnswer = "我,下定,了,决心。",
+        audioToSpeak = "我下定了决心。"
+    ),
+    Exercise(
+        id = "u150_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个设计很实用。",
+        targetPinyin = "Zhège shèjì hěn shíyòng.",
+        targetTranslation = "Desain ini sangat praktis.",
+        sentenceWithBlank = "____ 设计 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "实用。:shíyòng.", "设计:shèjì", "很:hěn"),
+        correctAnswer = "这个,实用。",
+        audioToSpeak = "这个设计很实用。"
+    ),
+    Exercise(
+        id = "u150_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我下定了决心。",
+        targetPinyin = "Wǒ xiàdìng le juéxīn.",
+        targetTranslation = "Saya sudah membulatkan tekad.",
+        sentenceWithBlank = "____ 下定 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "决心。:juéxīn.", "下定:xiàdìng", "了:le"),
+        correctAnswer = "我,决心。",
+        audioToSpeak = "我下定了决心。"
+    ),
+    Exercise(
         id = "u150_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

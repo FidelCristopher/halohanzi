@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u233_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "校园里新盖了一栋教学楼",
+        targetPinyin = "Xiàoyuán lǐ xīn gài le yí dòng jiàoxuélóu",
+        targetTranslation = "Di dalam kampus baru dibangun satu gedung perkuliahan.",
+        dialogueSpeakerText = "经过一番努力他终于成功了",
+        dialogueSpeakerPinyin = "Jīngguò yì fān nǔlì tā zhōngyú chénggōng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("里:lǐ", "校园:Xiàoyuán", "了:le", "教学楼:jiàoxuélóu", "栋:dòng", "一:yí", "新:xīn", "盖:gài"),
+        correctAnswer = "校园,里,新,盖,了,一,栋,教学楼",
+        audioToSpeak = "校园里新盖了一栋教学楼。"
+    ),
+    Exercise(
+        id = "u233_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经过一番努力他终于成功了",
+        targetPinyin = "Jīngguò yì fān nǔlì tā zhōngyú chénggōng le",
+        targetTranslation = "Setelah melalui satu babak usaha keras, dia akhirnya berhasil.",
+        dialogueSpeakerText = "校园里新盖了一栋教学楼",
+        dialogueSpeakerPinyin = "Xiàoyuán lǐ xīn gài le yí dòng jiàoxuélóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("终于:zhōngyú", "他:tā", "经过:Jīngguò", "一:yì", "成功:chénggōng", "番:fān", "了:le", "努力:nǔlì"),
+        correctAnswer = "经过,一,番,努力,他,终于,成功,了",
+        audioToSpeak = "经过一番努力他终于成功了。"
+    ),
+    Exercise(
+        id = "u233_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "校园里新盖了一栋教学楼",
+        targetPinyin = "Xiàoyuán lǐ xīn gài le yí dòng jiàoxuélóu",
+        targetTranslation = "Di dalam kampus baru dibangun satu gedung perkuliahan.",
+        sentenceWithBlank = "____ 里 新 盖 了 一 栋 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("校园:Xiàoyuán", "教学楼:jiàoxuélóu", "里:lǐ", "了:le"),
+        correctAnswer = "校园,教学楼",
+        audioToSpeak = "校园里新盖了一栋教学楼。"
+    ),
+    Exercise(
+        id = "u233_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经过一番努力他终于成功了",
+        targetPinyin = "Jīngguò yì fān nǔlì tā zhōngyú chénggōng le",
+        targetTranslation = "Setelah melalui satu babak usaha keras, dia akhirnya berhasil.",
+        sentenceWithBlank = "____ 一 番 努力 他 终于 成功 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经过:Jīngguò", "了:le", "终于:zhōngyú", "他:tā"),
+        correctAnswer = "经过,了",
+        audioToSpeak = "经过一番努力他终于成功了。"
+    ),
+    Exercise(
         id = "u233_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

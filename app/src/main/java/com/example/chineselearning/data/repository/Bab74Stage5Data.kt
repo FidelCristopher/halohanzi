@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab74Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u74_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个箱子很轻。",
+        targetPinyin = "Zhège xiāngzi hěn qīng.",
+        targetTranslation = "Koper ini sangat ringan.",
+        dialogueSpeakerText = "我肚子有点难受。",
+        dialogueSpeakerPinyin = "Wǒ dùzi yǒudiǎn nánshòu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "轻。:qīng.", "箱子:xiāngzi", "这个:Zhège"),
+        correctAnswer = "这个,箱子,很,轻。",
+        audioToSpeak = "这个箱子很轻。"
+    ),
+    Exercise(
+        id = "u74_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我肚子有点难受。",
+        targetPinyin = "Wǒ dùzi yǒudiǎn nánshòu.",
+        targetTranslation = "Perut saya agak tidak nyaman.",
+        dialogueSpeakerText = "这个箱子很轻。",
+        dialogueSpeakerPinyin = "Zhège xiāngzi hěn qīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有点:yǒudiǎn", "肚子:dùzi", "我:Wǒ", "难受。:nánshòu."),
+        correctAnswer = "我,肚子,有点,难受。",
+        audioToSpeak = "我肚子有点难受。"
+    ),
+    Exercise(
+        id = "u74_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个箱子很轻。",
+        targetPinyin = "Zhège xiāngzi hěn qīng.",
+        targetTranslation = "Koper ini sangat ringan.",
+        sentenceWithBlank = "____ 箱子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "轻。:qīng.", "很:hěn", "箱子:xiāngzi"),
+        correctAnswer = "这个,轻。",
+        audioToSpeak = "这个箱子很轻。"
+    ),
+    Exercise(
+        id = "u74_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我肚子有点难受。",
+        targetPinyin = "Wǒ dùzi yǒudiǎn nánshòu.",
+        targetTranslation = "Perut saya agak tidak nyaman.",
+        sentenceWithBlank = "____ 肚子 有点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "难受。:nánshòu.", "有点:yǒudiǎn", "肚子:dùzi"),
+        correctAnswer = "我,难受。",
+        audioToSpeak = "我肚子有点难受。"
+    ),
+    Exercise(
         id = "u74_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

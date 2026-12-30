@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab192Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u192_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冰箱里的苹果放太久烂了",
+        targetPinyin = "Bīngxiāng lǐ de píngguǒ fàng tài jiǔ làn le",
+        targetTranslation = "Apel di kulkas disimpan terlalu lama jadi busuk.",
+        dialogueSpeakerText = "小时候我喜欢在公园捉蝴蝶",
+        dialogueSpeakerPinyin = "Xiǎoshíhou wǒ xǐhuan zài gōngyuán zhuō húdié",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("烂:làn", "了:le", "里:lǐ", "久:jiǔ", "冰箱:Bīngxiāng", "放:fàng", "苹果:píngguǒ", "太:tài", "的:de"),
+        correctAnswer = "冰箱,里,的,苹果,放,太,久,烂,了",
+        audioToSpeak = "冰箱里的苹果放太久烂了"
+    ),
+    Exercise(
+        id = "u192_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小时候我喜欢在公园捉蝴蝶",
+        targetPinyin = "Xiǎoshíhou wǒ xǐhuan zài gōngyuán zhuō húdié",
+        targetTranslation = "Waktu kecil saya suka menangkap kupu-kupu di taman.",
+        dialogueSpeakerText = "冰箱里的苹果放太久烂了",
+        dialogueSpeakerPinyin = "Bīngxiāng lǐ de píngguǒ fàng tài jiǔ làn le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小时候:Xiǎoshíhou", "我:wǒ", "捉:zhuō", "公园:gōngyuán", "在:zài", "喜欢:xǐhuan", "蝴蝶:húdié"),
+        correctAnswer = "小时候,我,喜欢,在,公园,捉,蝴蝶",
+        audioToSpeak = "小时候我喜欢在公园捉蝴蝶"
+    ),
+    Exercise(
+        id = "u192_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冰箱里的苹果放太久烂了",
+        targetPinyin = "Bīngxiāng lǐ de píngguǒ fàng tài jiǔ làn le",
+        targetTranslation = "Apel di kulkas disimpan terlalu lama jadi busuk.",
+        sentenceWithBlank = "____ 里 的 苹果 放 太 久 烂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冰箱:Bīngxiāng", "了:le", "烂:làn", "里:lǐ"),
+        correctAnswer = "冰箱,了",
+        audioToSpeak = "冰箱里的苹果放太久烂了"
+    ),
+    Exercise(
+        id = "u192_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小时候我喜欢在公园捉蝴蝶",
+        targetPinyin = "Xiǎoshíhou wǒ xǐhuan zài gōngyuán zhuō húdié",
+        targetTranslation = "Waktu kecil saya suka menangkap kupu-kupu di taman.",
+        sentenceWithBlank = "____ 我 喜欢 在 公园 捉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小时候:Xiǎoshíhou", "蝴蝶:húdié", "我:wǒ", "捉:zhuō"),
+        correctAnswer = "小时候,蝴蝶",
+        audioToSpeak = "小时候我喜欢在公园捉蝴蝶"
+    ),
+    Exercise(
         id = "u192_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

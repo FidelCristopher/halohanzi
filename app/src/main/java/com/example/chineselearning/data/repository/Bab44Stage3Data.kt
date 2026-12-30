@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab44Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u44_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这支笔三块五毛",
+        targetPinyin = "Zhèzhī bǐsān kuài wǔ máo",
+        targetTranslation = "Pena ini harganya tiga yuan lima mao.",
+        dialogueSpeakerText = "这种水果特别甜",
+        dialogueSpeakerPinyin = "Zhè zhǒng shuǐguǒ tèbié tián",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("五:wǔ", "块:kuài", "笔三:bǐsān", "毛:máo", "这支:Zhèzhī"),
+        correctAnswer = "这支,笔三,块,五,毛",
+        audioToSpeak = "这支笔三块五毛。"
+    ),
+    Exercise(
+        id = "u44_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这种水果特别甜",
+        targetPinyin = "Zhè zhǒng shuǐguǒ tèbié tián",
+        targetTranslation = "Buah jenis ini sangat manis.",
+        dialogueSpeakerText = "这支笔三块五毛",
+        dialogueSpeakerPinyin = "Zhèzhī bǐsān kuài wǔ máo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("水果:shuǐguǒ", "种:zhǒng", "特别:tèbié", "甜:tián", "这:Zhè"),
+        correctAnswer = "这,种,水果,特别,甜",
+        audioToSpeak = "这种水果特别甜。"
+    ),
+    Exercise(
+        id = "u44_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这支笔三块五毛",
+        targetPinyin = "Zhèzhī bǐsān kuài wǔ máo",
+        targetTranslation = "Pena ini harganya tiga yuan lima mao.",
+        sentenceWithBlank = "____ 笔三 块 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这支:Zhèzhī", "毛:máo", "五:wǔ", "块:kuài"),
+        correctAnswer = "这支,毛",
+        audioToSpeak = "这支笔三块五毛。"
+    ),
+    Exercise(
+        id = "u44_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这种水果特别甜",
+        targetPinyin = "Zhè zhǒng shuǐguǒ tèbié tián",
+        targetTranslation = "Buah jenis ini sangat manis.",
+        sentenceWithBlank = "____ 种 水果 特别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "甜:tián", "水果:shuǐguǒ", "种:zhǒng"),
+        correctAnswer = "这,甜",
+        audioToSpeak = "这种水果特别甜。"
+    ),
+    Exercise(
         id = "u44_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

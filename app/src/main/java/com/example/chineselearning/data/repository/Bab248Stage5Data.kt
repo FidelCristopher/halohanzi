@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u248_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这套新公寓的面积大约九十平方米",
+        targetPinyin = "Zhètào xīn gōngyù de miànjī dàyuē jiǔshí píngfāngmǐ",
+        targetTranslation = "Luas apartemen baru ini sekitar sembilan puluh meter persegi.",
+        dialogueSpeakerText = "在野外可以通过太阳辨别方位",
+        dialogueSpeakerPinyin = "Zài yěwài kěyǐ tōngguò tàiyáng biànbié fāngwèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("面积:miànjī", "平方米:píngfāngmǐ", "新:xīn", "九十:jiǔshí", "公寓:gōngyù", "这套:Zhètào", "的:de", "大约:dàyuē"),
+        correctAnswer = "这套,新,公寓,的,面积,大约,九十,平方米",
+        audioToSpeak = "这套新公寓的面积大约九十平方米。"
+    ),
+    Exercise(
+        id = "u248_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "在野外可以通过太阳辨别方位",
+        targetPinyin = "Zài yěwài kěyǐ tōngguò tàiyáng biànbié fāngwèi",
+        targetTranslation = "Di alam terbuka kita bisa mengenali arah melalui matahari.",
+        dialogueSpeakerText = "这套新公寓的面积大约九十平方米",
+        dialogueSpeakerPinyin = "Zhètào xīn gōngyù de miànjī dàyuē jiǔshí píngfāngmǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("野外:yěwài", "通过:tōngguò", "太阳:tàiyáng", "方位:fāngwèi", "可以:kěyǐ", "辨别:biànbié", "在:Zài"),
+        correctAnswer = "在,野外,可以,通过,太阳,辨别,方位",
+        audioToSpeak = "在野外可以通过太阳辨别方位。"
+    ),
+    Exercise(
+        id = "u248_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这套新公寓的面积大约九十平方米",
+        targetPinyin = "Zhètào xīn gōngyù de miànjī dàyuē jiǔshí píngfāngmǐ",
+        targetTranslation = "Luas apartemen baru ini sekitar sembilan puluh meter persegi.",
+        sentenceWithBlank = "____ 新 公寓 的 面积 大约 九十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这套:Zhètào", "平方米:píngfāngmǐ", "面积:miànjī", "新:xīn"),
+        correctAnswer = "这套,平方米",
+        audioToSpeak = "这套新公寓的面积大约九十平方米。"
+    ),
+    Exercise(
+        id = "u248_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "在野外可以通过太阳辨别方位",
+        targetPinyin = "Zài yěwài kěyǐ tōngguò tàiyáng biànbié fāngwèi",
+        targetTranslation = "Di alam terbuka kita bisa mengenali arah melalui matahari.",
+        sentenceWithBlank = "____ 野外 可以 通过 太阳 辨别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("在:Zài", "方位:fāngwèi", "野外:yěwài", "通过:tōngguò"),
+        correctAnswer = "在,方位",
+        audioToSpeak = "在野外可以通过太阳辨别方位。"
+    ),
+    Exercise(
         id = "u248_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u5_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他正在看书呢",
+        targetPinyin = "Tā zhèngzài kàn shū ne",
+        targetTranslation = "Dia sedang membaca buku.",
+        dialogueSpeakerText = "请稍微等一下",
+        dialogueSpeakerPinyin = "Qǐng shāowēi děng yíxià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正在:zhèngzài", "书:shū", "他:Tā", "呢:ne", "看:kàn"),
+        correctAnswer = "他,正在,看,书,呢",
+        audioToSpeak = "他正在看书呢。"
+    ),
+    Exercise(
+        id = "u5_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请稍微等一下",
+        targetPinyin = "Qǐng shāowēi děng yíxià",
+        targetTranslation = "Tolong tunggu sebentar.",
+        dialogueSpeakerText = "他正在看书呢",
+        dialogueSpeakerPinyin = "Tā zhèngzài kàn shū ne",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("稍微:shāowēi", "等:děng", "请:Qǐng", "一下:yíxià"),
+        correctAnswer = "请,稍微,等,一下",
+        audioToSpeak = "请稍微等一下。"
+    ),
+    Exercise(
+        id = "u5_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他正在看书呢",
+        targetPinyin = "Tā zhèngzài kàn shū ne",
+        targetTranslation = "Dia sedang membaca buku.",
+        sentenceWithBlank = "____ 正在 看 书 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "呢:ne", "正在:zhèngzài", "书:shū"),
+        correctAnswer = "他,呢",
+        audioToSpeak = "他正在看书呢。"
+    ),
+    Exercise(
+        id = "u5_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请稍微等一下",
+        targetPinyin = "Qǐng shāowēi děng yíxià",
+        targetTranslation = "Tolong tunggu sebentar.",
+        sentenceWithBlank = "____ 稍微 等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一下:yíxià", "稍微:shāowēi", "等:děng"),
+        correctAnswer = "请,一下",
+        audioToSpeak = "请稍微等一下。"
+    ),
+    Exercise(
         id = "u5_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

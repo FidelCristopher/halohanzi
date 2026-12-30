@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u97_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我坐公共汽车。",
+        targetPinyin = "Wǒ zuò gōnggòng qìchē.",
+        targetTranslation = "Aku naik bus umum.",
+        dialogueSpeakerText = "周围很安静。",
+        dialogueSpeakerPinyin = "Zhōuwéi hěn ānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "坐:zuò", "公共:gōnggòng", "汽车。:qìchē."),
+        correctAnswer = "我,坐,公共,汽车。",
+        audioToSpeak = "我坐公共汽车。"
+    ),
+    Exercise(
+        id = "u97_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周围很安静。",
+        targetPinyin = "Zhōuwéi hěn ānjìng.",
+        targetTranslation = "Lingkungan sekitar sangat tenang.",
+        dialogueSpeakerText = "我坐公共汽车。",
+        dialogueSpeakerPinyin = "Wǒ zuò gōnggòng qìchē.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("周围:Zhōuwéi", "很:hěn", "安静。:ānjìng."),
+        correctAnswer = "周围,很,安静。",
+        audioToSpeak = "周围很安静。"
+    ),
+    Exercise(
+        id = "u97_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我坐公共汽车。",
+        targetPinyin = "Wǒ zuò gōnggòng qìchē.",
+        targetTranslation = "Aku naik bus umum.",
+        sentenceWithBlank = "____ 坐 公共 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "汽车。:qìchē.", "坐:zuò", "公共:gōnggòng"),
+        correctAnswer = "我,汽车。",
+        audioToSpeak = "我坐公共汽车。"
+    ),
+    Exercise(
+        id = "u97_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周围很安静。",
+        targetPinyin = "Zhōuwéi hěn ānjìng.",
+        targetTranslation = "Lingkungan sekitar sangat tenang.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周围:Zhōuwéi", "安静。:ānjìng.", "很:hěn", "我:Wǒ"),
+        correctAnswer = "周围,安静。",
+        audioToSpeak = "周围很安静。"
+    ),
+    Exercise(
         id = "u97_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

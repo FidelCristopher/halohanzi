@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u170_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在看直播。",
+        targetPinyin = "Wǒ zài kàn zhíbō.",
+        targetTranslation = "Saya sedang menonton siaran langsung.",
+        dialogueSpeakerText = "天气预报说下雨。",
+        dialogueSpeakerPinyin = "Tiānqì yùbào shuō xiàyǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "直播。:zhíbō.", "看:kàn", "在:zài"),
+        correctAnswer = "我,在,看,直播。",
+        audioToSpeak = "我在看直播。"
+    ),
+    Exercise(
+        id = "u170_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气预报说下雨。",
+        targetPinyin = "Tiānqì yùbào shuō xiàyǔ.",
+        targetTranslation = "Prakiraan cuaca mengatakan akan hujan.",
+        dialogueSpeakerText = "我在看直播。",
+        dialogueSpeakerPinyin = "Wǒ zài kàn zhíbō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("天气:Tiānqì", "下雨。:xiàyǔ.", "说:shuō", "预报:yùbào"),
+        correctAnswer = "天气,预报,说,下雨。",
+        audioToSpeak = "天气预报说下雨。"
+    ),
+    Exercise(
+        id = "u170_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在看直播。",
+        targetPinyin = "Wǒ zài kàn zhíbō.",
+        targetTranslation = "Saya sedang menonton siaran langsung.",
+        sentenceWithBlank = "____ 在 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "直播。:zhíbō.", "看:kàn", "在:zài"),
+        correctAnswer = "我,直播。",
+        audioToSpeak = "我在看直播。"
+    ),
+    Exercise(
+        id = "u170_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气预报说下雨。",
+        targetPinyin = "Tiānqì yùbào shuō xiàyǔ.",
+        targetTranslation = "Prakiraan cuaca mengatakan akan hujan.",
+        sentenceWithBlank = "____ 预报 说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "下雨。:xiàyǔ.", "说:shuō", "预报:yùbào"),
+        correctAnswer = "天气,下雨。",
+        audioToSpeak = "天气预报说下雨。"
+    ),
+    Exercise(
         id = "u170_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

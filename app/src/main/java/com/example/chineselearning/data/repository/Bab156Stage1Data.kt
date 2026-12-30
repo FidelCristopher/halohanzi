@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab156Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u156_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我写了简历。",
+        targetPinyin = "Wǒ xiěle jiǎnlì.",
+        targetTranslation = "Saya sudah menulis CV.",
+        dialogueSpeakerText = "公司聘请新老师。",
+        dialogueSpeakerPinyin = "Gōngsī pìnqǐng xīn lǎoshī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("简历。:jiǎnlì.", "我:Wǒ", "写了:xiěle"),
+        correctAnswer = "我,写了,简历。",
+        audioToSpeak = "我写了简历。"
+    ),
+    Exercise(
+        id = "u156_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司聘请新老师。",
+        targetPinyin = "Gōngsī pìnqǐng xīn lǎoshī.",
+        targetTranslation = "Perusahaan merekrut guru baru.",
+        dialogueSpeakerText = "我写了简历。",
+        dialogueSpeakerPinyin = "Wǒ xiěle jiǎnlì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老师。:lǎoshī.", "聘请:pìnqǐng", "公司:Gōngsī", "新:xīn"),
+        correctAnswer = "公司,聘请,新,老师。",
+        audioToSpeak = "公司聘请新老师。"
+    ),
+    Exercise(
+        id = "u156_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我写了简历。",
+        targetPinyin = "Wǒ xiěle jiǎnlì.",
+        targetTranslation = "Saya sudah menulis CV.",
+        sentenceWithBlank = "____ 写了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "简历。:jiǎnlì.", "写了:xiěle", "老师。:lǎoshī."),
+        correctAnswer = "我,简历。",
+        audioToSpeak = "我写了简历。"
+    ),
+    Exercise(
+        id = "u156_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司聘请新老师。",
+        targetPinyin = "Gōngsī pìnqǐng xīn lǎoshī.",
+        targetTranslation = "Perusahaan merekrut guru baru.",
+        sentenceWithBlank = "____ 聘请 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "老师。:lǎoshī.", "聘请:pìnqǐng", "新:xīn"),
+        correctAnswer = "公司,老师。",
+        audioToSpeak = "公司聘请新老师。"
+    ),
+    Exercise(
         id = "u156_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

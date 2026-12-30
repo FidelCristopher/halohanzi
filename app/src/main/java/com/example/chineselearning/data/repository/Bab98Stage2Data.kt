@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u98_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个问题很复杂。",
+        targetPinyin = "Zhège wèntí hěn fùzá.",
+        targetTranslation = "Masalah ini sangat rumit.",
+        dialogueSpeakerText = "真麻烦你了。",
+        dialogueSpeakerPinyin = "Zhēn máfan nǐ le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "很:hěn", "复杂。:fùzá.", "问题:wèntí"),
+        correctAnswer = "这个,问题,很,复杂。",
+        audioToSpeak = "这个问题很复杂。"
+    ),
+    Exercise(
+        id = "u98_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真麻烦你了。",
+        targetPinyin = "Zhēn máfan nǐ le.",
+        targetTranslation = "Sungguh merepotkanmu.",
+        dialogueSpeakerText = "这个问题很复杂。",
+        dialogueSpeakerPinyin = "Zhège wèntí hěn fùzá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:nǐ", "麻烦:máfan", "了。:le.", "真:Zhēn"),
+        correctAnswer = "真,麻烦,你,了。",
+        audioToSpeak = "真麻烦你了。"
+    ),
+    Exercise(
+        id = "u98_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个问题很复杂。",
+        targetPinyin = "Zhège wèntí hěn fùzá.",
+        targetTranslation = "Masalah ini sangat rumit.",
+        sentenceWithBlank = "____ 问题 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "复杂。:fùzá.", "很:hěn", "问题:wèntí"),
+        correctAnswer = "这个,复杂。",
+        audioToSpeak = "这个问题很复杂。"
+    ),
+    Exercise(
+        id = "u98_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真麻烦你了。",
+        targetPinyin = "Zhēn máfan nǐ le.",
+        targetTranslation = "Sungguh merepotkanmu.",
+        sentenceWithBlank = "____ 麻烦 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真:Zhēn", "了。:le.", "你:nǐ", "麻烦:máfan"),
+        correctAnswer = "真,了。",
+        audioToSpeak = "真麻烦你了。"
+    ),
+    Exercise(
         id = "u98_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

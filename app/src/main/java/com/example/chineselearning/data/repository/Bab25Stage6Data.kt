@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u25_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐非常喜欢跳舞",
+        targetPinyin = "Jiějie fēicháng xǐhuan tiàowǔ",
+        targetTranslation = "Kakak perempuan sangat suka menari.",
+        dialogueSpeakerText = "天亮了快起来吧",
+        dialogueSpeakerPinyin = "Tiānliàng le kuài qǐlái ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "跳舞:tiàowǔ", "姐姐:Jiějie", "非常:fēicháng"),
+        correctAnswer = "姐姐,非常,喜欢,跳舞",
+        audioToSpeak = "姐姐非常喜欢跳舞。"
+    ),
+    Exercise(
+        id = "u25_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天亮了快起来吧",
+        targetPinyin = "Tiānliàng le kuài qǐlái ba",
+        targetTranslation = "Hari sudah terang, cepat bangun ya.",
+        dialogueSpeakerText = "姐姐非常喜欢跳舞",
+        dialogueSpeakerPinyin = "Jiějie fēicháng xǐhuan tiàowǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吧:ba", "起来:qǐlái", "天亮:Tiānliàng", "了:le", "快:kuài"),
+        correctAnswer = "天亮,了,快,起来,吧",
+        audioToSpeak = "天亮了快起来吧。"
+    ),
+    Exercise(
+        id = "u25_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐非常喜欢跳舞",
+        targetPinyin = "Jiějie fēicháng xǐhuan tiàowǔ",
+        targetTranslation = "Kakak perempuan sangat suka menari.",
+        sentenceWithBlank = "____ 非常 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "跳舞:tiàowǔ", "喜欢:xǐhuan", "非常:fēicháng"),
+        correctAnswer = "姐姐,跳舞",
+        audioToSpeak = "姐姐非常喜欢跳舞。"
+    ),
+    Exercise(
+        id = "u25_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天亮了快起来吧",
+        targetPinyin = "Tiānliàng le kuài qǐlái ba",
+        targetTranslation = "Hari sudah terang, cepat bangun ya.",
+        sentenceWithBlank = "____ 了 快 起来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天亮:Tiānliàng", "吧:ba", "起来:qǐlái", "了:le"),
+        correctAnswer = "天亮,吧",
+        audioToSpeak = "天亮了快起来吧。"
+    ),
+    Exercise(
         id = "u25_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

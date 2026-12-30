@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u107_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请插上电。",
+        targetPinyin = "Qǐng chā shàng diàn.",
+        targetTranslation = "Tolong colokkan listriknya.",
+        dialogueSpeakerText = "我已经登录了。",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng dēnglù le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "电。:diàn.", "插:chā", "上:shàng"),
+        correctAnswer = "请,插,上,电。",
+        audioToSpeak = "请插上电。"
+    ),
+    Exercise(
+        id = "u107_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经登录了。",
+        targetPinyin = "Wǒ yǐjīng dēnglù le.",
+        targetTranslation = "Aku sudah login.",
+        dialogueSpeakerText = "请插上电。",
+        dialogueSpeakerPinyin = "Qǐng chā shàng diàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "我:Wǒ", "已经:yǐjīng", "登录:dēnglù"),
+        correctAnswer = "我,已经,登录,了。",
+        audioToSpeak = "我已经登录了。"
+    ),
+    Exercise(
+        id = "u107_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请插上电。",
+        targetPinyin = "Qǐng chā shàng diàn.",
+        targetTranslation = "Tolong colokkan listriknya.",
+        sentenceWithBlank = "____ 插 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "电。:diàn.", "插:chā", "上:shàng"),
+        correctAnswer = "请,电。",
+        audioToSpeak = "请插上电。"
+    ),
+    Exercise(
+        id = "u107_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经登录了。",
+        targetPinyin = "Wǒ yǐjīng dēnglù le.",
+        targetTranslation = "Aku sudah login.",
+        sentenceWithBlank = "____ 已经 登录 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "已经:yǐjīng", "登录:dēnglù"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我已经登录了。"
+    ),
+    Exercise(
         id = "u107_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

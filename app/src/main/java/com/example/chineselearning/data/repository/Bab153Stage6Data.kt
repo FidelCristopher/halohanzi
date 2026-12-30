@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u153_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我删除了旧照片。",
+        targetPinyin = "Wǒ shānchú le jiù zhàopiàn.",
+        targetTranslation = "Saya sudah menghapus foto lama.",
+        dialogueSpeakerText = "今天难得放假。",
+        dialogueSpeakerPinyin = "Jīntiān nándé fàngjià.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("删除:shānchú", "我:Wǒ", "旧:jiù", "照片。:zhàopiàn.", "了:le"),
+        correctAnswer = "我,删除,了,旧,照片。",
+        audioToSpeak = "我删除了旧照片。"
+    ),
+    Exercise(
+        id = "u153_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天难得放假。",
+        targetPinyin = "Jīntiān nándé fàngjià.",
+        targetTranslation = "Hari ini langka sekali bisa libur.",
+        dialogueSpeakerText = "我删除了旧照片。",
+        dialogueSpeakerPinyin = "Wǒ shānchú le jiù zhàopiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("放假。:fàngjià.", "难得:nándé", "今天:Jīntiān"),
+        correctAnswer = "今天,难得,放假。",
+        audioToSpeak = "今天难得放假。"
+    ),
+    Exercise(
+        id = "u153_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我删除了旧照片。",
+        targetPinyin = "Wǒ shānchú le jiù zhàopiàn.",
+        targetTranslation = "Saya sudah menghapus foto lama.",
+        sentenceWithBlank = "____ 删除 了 旧 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "照片。:zhàopiàn.", "删除:shānchú", "旧:jiù"),
+        correctAnswer = "我,照片。",
+        audioToSpeak = "我删除了旧照片。"
+    ),
+    Exercise(
+        id = "u153_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天难得放假。",
+        targetPinyin = "Jīntiān nándé fàngjià.",
+        targetTranslation = "Hari ini langka sekali bisa libur.",
+        sentenceWithBlank = "____ 难得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "放假。:fàngjià.", "难得:nándé", "删除:shānchú"),
+        correctAnswer = "今天,放假。",
+        audioToSpeak = "今天难得放假。"
+    ),
+    Exercise(
         id = "u153_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

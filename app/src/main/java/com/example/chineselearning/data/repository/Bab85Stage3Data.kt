@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u85_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北京是中国的首都。",
+        targetPinyin = "Běijīng shì Zhōngguó de shǒudū.",
+        targetTranslation = "Beijing adalah ibu kota Tiongkok.",
+        dialogueSpeakerText = "你是哪个省的？",
+        dialogueSpeakerPinyin = "Nǐ shì nǎge shěng de?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("首都。:shǒudū.", "是:shì", "中国:Zhōngguó", "北京:Běijīng", "的:de"),
+        correctAnswer = "北京,是,中国,的,首都。",
+        audioToSpeak = "北京是中国的首都。"
+    ),
+    Exercise(
+        id = "u85_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你是哪个省的？",
+        targetPinyin = "Nǐ shì nǎge shěng de?",
+        targetTranslation = "Kamu berasal dari provinsi mana?",
+        dialogueSpeakerText = "北京是中国的首都。",
+        dialogueSpeakerPinyin = "Běijīng shì Zhōngguó de shǒudū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的？:de?", "哪个:nǎge", "省:shěng", "是:shì", "你:Nǐ"),
+        correctAnswer = "你,是,哪个,省,的？",
+        audioToSpeak = "你是哪个省的？"
+    ),
+    Exercise(
+        id = "u85_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北京是中国的首都。",
+        targetPinyin = "Běijīng shì Zhōngguó de shǒudū.",
+        targetTranslation = "Beijing adalah ibu kota Tiongkok.",
+        sentenceWithBlank = "____ 是 中国 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北京:Běijīng", "首都。:shǒudū.", "是:shì", "中国:Zhōngguó"),
+        correctAnswer = "北京,首都。",
+        audioToSpeak = "北京是中国的首都。"
+    ),
+    Exercise(
+        id = "u85_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你是哪个省的？",
+        targetPinyin = "Nǐ shì nǎge shěng de?",
+        targetTranslation = "Kamu berasal dari provinsi mana?",
+        sentenceWithBlank = "____ 是 哪个 省 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "的？:de?", "哪个:nǎge", "省:shěng"),
+        correctAnswer = "你,的？",
+        audioToSpeak = "你是哪个省的？"
+    ),
+    Exercise(
         id = "u85_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

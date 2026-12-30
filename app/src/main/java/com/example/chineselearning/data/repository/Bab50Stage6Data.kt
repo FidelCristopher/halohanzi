@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u50_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我刚到办公室坐下",
+        targetPinyin = "Wǒ gāng dào bàngōngshì zuòxià",
+        targetTranslation = "Saya baru saja sampai kantor dan duduk.",
+        dialogueSpeakerText = "请稍等我马上就到",
+        dialogueSpeakerPinyin = "Qǐng shāoděng wǒ mǎshàng jiùdào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("刚:gāng", "到:dào", "办公室:bàngōngshì", "坐下:zuòxià", "我:Wǒ"),
+        correctAnswer = "我,刚,到,办公室,坐下",
+        audioToSpeak = "我刚到办公室坐下。"
+    ),
+    Exercise(
+        id = "u50_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请稍等我马上就到",
+        targetPinyin = "Qǐng shāoděng wǒ mǎshàng jiùdào",
+        targetTranslation = "Tolong tunggu sebentar, saya segera tiba.",
+        dialogueSpeakerText = "我刚到办公室坐下",
+        dialogueSpeakerPinyin = "Wǒ gāng dào bàngōngshì zuòxià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("稍等:shāoděng", "请:Qǐng", "就到:jiùdào", "我:wǒ", "马上:mǎshàng"),
+        correctAnswer = "请,稍等,我,马上,就到",
+        audioToSpeak = "请稍等我马上就到。"
+    ),
+    Exercise(
+        id = "u50_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我刚到办公室坐下",
+        targetPinyin = "Wǒ gāng dào bàngōngshì zuòxià",
+        targetTranslation = "Saya baru saja sampai kantor dan duduk.",
+        sentenceWithBlank = "____ 刚 到 办公室 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "坐下:zuòxià", "刚:gāng", "到:dào"),
+        correctAnswer = "我,坐下",
+        audioToSpeak = "我刚到办公室坐下。"
+    ),
+    Exercise(
+        id = "u50_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请稍等我马上就到",
+        targetPinyin = "Qǐng shāoděng wǒ mǎshàng jiùdào",
+        targetTranslation = "Tolong tunggu sebentar, saya segera tiba.",
+        sentenceWithBlank = "____ 稍等 我 马上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "就到:jiùdào", "稍等:shāoděng", "我:wǒ"),
+        correctAnswer = "请,就到",
+        audioToSpeak = "请稍等我马上就到。"
+    ),
+    Exercise(
         id = "u50_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

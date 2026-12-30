@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u53_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "如果明早下雨就坐地铁",
+        targetPinyin = "Rúguǒ míngzǎo xiàyǔ jiùzuò dìtiě",
+        targetTranslation = "Jika besok pagi hujan naik MRT saja.",
+        dialogueSpeakerText = "别紧张我只是随便问问",
+        dialogueSpeakerPinyin = "Biéjǐnzhāng wǒ zhǐshì suíbiàn wènwen",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("就坐:jiùzuò", "明早:míngzǎo", "如果:Rúguǒ", "地铁:dìtiě", "下雨:xiàyǔ"),
+        correctAnswer = "如果,明早,下雨,就坐,地铁",
+        audioToSpeak = "如果明早下雨就坐地铁。"
+    ),
+    Exercise(
+        id = "u53_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别紧张我只是随便问问",
+        targetPinyin = "Biéjǐnzhāng wǒ zhǐshì suíbiàn wènwen",
+        targetTranslation = "Jangan tegang, saya hanya sekadar bertanya.",
+        dialogueSpeakerText = "如果明早下雨就坐地铁",
+        dialogueSpeakerPinyin = "Rúguǒ míngzǎo xiàyǔ jiùzuò dìtiě",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别紧张:Biéjǐnzhāng", "只是:zhǐshì", "我:wǒ", "随便:suíbiàn", "问问:wènwen"),
+        correctAnswer = "别紧张,我,只是,随便,问问",
+        audioToSpeak = "别紧张我只是随便问问。"
+    ),
+    Exercise(
+        id = "u53_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "如果明早下雨就坐地铁",
+        targetPinyin = "Rúguǒ míngzǎo xiàyǔ jiùzuò dìtiě",
+        targetTranslation = "Jika besok pagi hujan naik MRT saja.",
+        sentenceWithBlank = "____ 明早 下雨 就坐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("如果:Rúguǒ", "地铁:dìtiě", "就坐:jiùzuò", "明早:míngzǎo"),
+        correctAnswer = "如果,地铁",
+        audioToSpeak = "如果明早下雨就坐地铁。"
+    ),
+    Exercise(
+        id = "u53_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别紧张我只是随便问问",
+        targetPinyin = "Biéjǐnzhāng wǒ zhǐshì suíbiàn wènwen",
+        targetTranslation = "Jangan tegang, saya hanya sekadar bertanya.",
+        sentenceWithBlank = "____ 我 只是 随便 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别紧张:Biéjǐnzhāng", "问问:wènwen", "只是:zhǐshì", "我:wǒ"),
+        correctAnswer = "别紧张,问问",
+        audioToSpeak = "别紧张我只是随便问问。"
+    ),
+    Exercise(
         id = "u53_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

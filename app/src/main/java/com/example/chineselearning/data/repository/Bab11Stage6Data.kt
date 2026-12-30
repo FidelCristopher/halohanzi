@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u11_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请跟我一起读",
+        targetPinyin = "Qǐng gēn wǒ yìqǐ dú",
+        targetTranslation = "Silakan baca bersama saya.",
+        dialogueSpeakerText = "她很喜欢读书",
+        dialogueSpeakerPinyin = "Tā hěn xǐhuan dúshū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("读:dú", "一起:yìqǐ", "请:Qǐng", "我:wǒ", "跟:gēn"),
+        correctAnswer = "请,跟,我,一起,读",
+        audioToSpeak = "请跟我一起读。"
+    ),
+    Exercise(
+        id = "u11_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很喜欢读书",
+        targetPinyin = "Tā hěn xǐhuan dúshū",
+        targetTranslation = "Dia sangat suka membaca buku.",
+        dialogueSpeakerText = "请跟我一起读",
+        dialogueSpeakerPinyin = "Qǐng gēn wǒ yìqǐ dú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "很:hěn", "读书:dúshū", "她:Tā"),
+        correctAnswer = "她,很,喜欢,读书",
+        audioToSpeak = "她很喜欢读书。"
+    ),
+    Exercise(
+        id = "u11_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请跟我一起读",
+        targetPinyin = "Qǐng gēn wǒ yìqǐ dú",
+        targetTranslation = "Silakan baca bersama saya.",
+        sentenceWithBlank = "____ 跟 我 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "读:dú", "一起:yìqǐ", "我:wǒ"),
+        correctAnswer = "请,读",
+        audioToSpeak = "请跟我一起读。"
+    ),
+    Exercise(
+        id = "u11_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很喜欢读书",
+        targetPinyin = "Tā hěn xǐhuan dúshū",
+        targetTranslation = "Dia sangat suka membaca buku.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "读书:dúshū", "喜欢:xǐhuan", "很:hěn"),
+        correctAnswer = "她,读书",
+        audioToSpeak = "她很喜欢读书。"
+    ),
+    Exercise(
         id = "u11_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

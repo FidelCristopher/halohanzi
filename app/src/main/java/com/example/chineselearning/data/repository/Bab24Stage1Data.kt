@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u24_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妹妹今年上高中",
+        targetPinyin = "Mèimei jīnnián shàng gāozhōng",
+        targetTranslation = "Adik perempuan tahun ini masuk SMA.",
+        dialogueSpeakerText = "我们班有二十人",
+        dialogueSpeakerPinyin = "Wǒmen bān yǒu èrshí rén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妹妹:Mèimei", "今年:jīnnián", "上:shàng", "高中:gāozhōng"),
+        correctAnswer = "妹妹,今年,上,高中",
+        audioToSpeak = "妹妹今年上高中。"
+    ),
+    Exercise(
+        id = "u24_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们班有二十人",
+        targetPinyin = "Wǒmen bān yǒu èrshí rén",
+        targetTranslation = "Kelas kami ada dua puluh orang.",
+        dialogueSpeakerText = "妹妹今年上高中",
+        dialogueSpeakerPinyin = "Mèimei jīnnián shàng gāozhōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "人:rén", "有:yǒu", "二十:èrshí", "班:bān"),
+        correctAnswer = "我们,班,有,二十,人",
+        audioToSpeak = "我们班有二十人。"
+    ),
+    Exercise(
+        id = "u24_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妹妹今年上高中",
+        targetPinyin = "Mèimei jīnnián shàng gāozhōng",
+        targetTranslation = "Adik perempuan tahun ini masuk SMA.",
+        sentenceWithBlank = "____ 今年 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妹妹:Mèimei", "高中:gāozhōng", "今年:jīnnián", "上:shàng"),
+        correctAnswer = "妹妹,高中",
+        audioToSpeak = "妹妹今年上高中。"
+    ),
+    Exercise(
+        id = "u24_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们班有二十人",
+        targetPinyin = "Wǒmen bān yǒu èrshí rén",
+        targetTranslation = "Kelas kami ada dua puluh orang.",
+        sentenceWithBlank = "____ 班 有 二十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "人:rén", "有:yǒu", "二十:èrshí"),
+        correctAnswer = "我们,人",
+        audioToSpeak = "我们班有二十人。"
+    ),
+    Exercise(
         id = "u24_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

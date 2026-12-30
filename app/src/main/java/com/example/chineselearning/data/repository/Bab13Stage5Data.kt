@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab13Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u13_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "北京冬天会下雪",
+        targetPinyin = "Běijīng dōngtiān huì xiàxuě",
+        targetTranslation = "Di Beijing musim dingin turun salju.",
+        dialogueSpeakerText = "今天风真凉快",
+        dialogueSpeakerPinyin = "Jīntiān fēng zhēn liángkuai",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("北京:Běijīng", "冬天:dōngtiān", "下雪:xiàxuě", "会:huì"),
+        correctAnswer = "北京,冬天,会,下雪",
+        audioToSpeak = "北京冬天会下雪。"
+    ),
+    Exercise(
+        id = "u13_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天风真凉快",
+        targetPinyin = "Jīntiān fēng zhēn liángkuai",
+        targetTranslation = "Angin hari ini benar-benar sejuk.",
+        dialogueSpeakerText = "北京冬天会下雪",
+        dialogueSpeakerPinyin = "Běijīng dōngtiān huì xiàxuě",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "今天:Jīntiān", "凉快:liángkuai", "风:fēng"),
+        correctAnswer = "今天,风,真,凉快",
+        audioToSpeak = "今天风真凉快。"
+    ),
+    Exercise(
+        id = "u13_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "北京冬天会下雪",
+        targetPinyin = "Běijīng dōngtiān huì xiàxuě",
+        targetTranslation = "Di Beijing musim dingin turun salju.",
+        sentenceWithBlank = "____ 冬天 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("北京:Běijīng", "下雪:xiàxuě", "冬天:dōngtiān", "会:huì"),
+        correctAnswer = "北京,下雪",
+        audioToSpeak = "北京冬天会下雪。"
+    ),
+    Exercise(
+        id = "u13_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天风真凉快",
+        targetPinyin = "Jīntiān fēng zhēn liángkuai",
+        targetTranslation = "Angin hari ini benar-benar sejuk.",
+        sentenceWithBlank = "____ 风 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "凉快:liángkuai", "真:zhēn", "风:fēng"),
+        correctAnswer = "今天,凉快",
+        audioToSpeak = "今天风真凉快。"
+    ),
+    Exercise(
         id = "u13_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

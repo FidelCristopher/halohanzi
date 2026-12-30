@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab13Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u13_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气很舒服",
+        targetPinyin = "Jīntiān tiānqì hěn shūfu",
+        targetTranslation = "Cuaca hari ini sangat nyaman.",
+        dialogueSpeakerText = "今天天很蓝",
+        dialogueSpeakerPinyin = "Jīntiān tiān hěn lán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("天气:tiānqì", "今天:Jīntiān", "很:hěn", "舒服:shūfu"),
+        correctAnswer = "今天,天气,很,舒服",
+        audioToSpeak = "今天天气很舒服。"
+    ),
+    Exercise(
+        id = "u13_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天很蓝",
+        targetPinyin = "Jīntiān tiān hěn lán",
+        targetTranslation = "Langit hari ini sangat biru.",
+        dialogueSpeakerText = "今天天气很舒服",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì hěn shūfu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "今天:Jīntiān", "蓝:lán", "天:tiān"),
+        correctAnswer = "今天,天,很,蓝",
+        audioToSpeak = "今天天很蓝。"
+    ),
+    Exercise(
+        id = "u13_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气很舒服",
+        targetPinyin = "Jīntiān tiānqì hěn shūfu",
+        targetTranslation = "Cuaca hari ini sangat nyaman.",
+        sentenceWithBlank = "____ 天气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "舒服:shūfu", "天气:tiānqì", "很:hěn"),
+        correctAnswer = "今天,舒服",
+        audioToSpeak = "今天天气很舒服。"
+    ),
+    Exercise(
+        id = "u13_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天很蓝",
+        targetPinyin = "Jīntiān tiān hěn lán",
+        targetTranslation = "Langit hari ini sangat biru.",
+        sentenceWithBlank = "____ 天 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "蓝:lán", "很:hěn", "天:tiān"),
+        correctAnswer = "今天,蓝",
+        audioToSpeak = "今天天很蓝。"
+    ),
+    Exercise(
         id = "u13_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

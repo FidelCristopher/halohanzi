@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab245Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u245_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "面对突发情况大家要保持冷静",
+        targetPinyin = "Miànduì tūfā qíngkuàng dàjiā yào bǎochí lěngjìng",
+        targetTranslation = "Menghadapi situasi mendadak, semua orang harus tetap tenang.",
+        dialogueSpeakerText = "演出结束时剧场里爆发出热烈掌声",
+        dialogueSpeakerPinyin = "Yǎnchū jiéshù shí jùchǎnglǐ bàofā chū rèliè zhǎngshēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("情况:qíngkuàng", "突发:tūfā", "大家:dàjiā", "要:yào", "面对:Miànduì", "保持:bǎochí", "冷静:lěngjìng"),
+        correctAnswer = "面对,突发,情况,大家,要,保持,冷静",
+        audioToSpeak = "面对突发情况大家要保持冷静。"
+    ),
+    Exercise(
+        id = "u245_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "演出结束时剧场里爆发出热烈掌声",
+        targetPinyin = "Yǎnchū jiéshù shí jùchǎnglǐ bàofā chū rèliè zhǎngshēng",
+        targetTranslation = "Saat pertunjukan usai, tepuk tangan meriah pecah di dalam teater.",
+        dialogueSpeakerText = "面对突发情况大家要保持冷静",
+        dialogueSpeakerPinyin = "Miànduì tūfā qíngkuàng dàjiā yào bǎochí lěngjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("演出:Yǎnchū", "掌声:zhǎngshēng", "结束:jiéshù", "剧场里:jùchǎnglǐ", "爆发:bàofā", "出:chū", "时:shí", "热烈:rèliè"),
+        correctAnswer = "演出,结束,时,剧场里,爆发,出,热烈,掌声",
+        audioToSpeak = "演出结束时剧场里爆发出热烈掌声。"
+    ),
+    Exercise(
+        id = "u245_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "面对突发情况大家要保持冷静",
+        targetPinyin = "Miànduì tūfā qíngkuàng dàjiā yào bǎochí lěngjìng",
+        targetTranslation = "Menghadapi situasi mendadak, semua orang harus tetap tenang.",
+        sentenceWithBlank = "____ 突发 情况 大家 要 保持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("面对:Miànduì", "冷静:lěngjìng", "情况:qíngkuàng", "突发:tūfā"),
+        correctAnswer = "面对,冷静",
+        audioToSpeak = "面对突发情况大家要保持冷静。"
+    ),
+    Exercise(
+        id = "u245_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "演出结束时剧场里爆发出热烈掌声",
+        targetPinyin = "Yǎnchū jiéshù shí jùchǎnglǐ bàofā chū rèliè zhǎngshēng",
+        targetTranslation = "Saat pertunjukan usai, tepuk tangan meriah pecah di dalam teater.",
+        sentenceWithBlank = "____ 结束 时 剧场里 爆发 出 热烈 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("演出:Yǎnchū", "掌声:zhǎngshēng", "结束:jiéshù", "剧场里:jùchǎnglǐ"),
+        correctAnswer = "演出,掌声",
+        audioToSpeak = "演出结束时剧场里爆发出热烈掌声。"
+    ),
+    Exercise(
         id = "u245_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

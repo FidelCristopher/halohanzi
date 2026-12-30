@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab37Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u37_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末去商业街逛逛",
+        targetPinyin = "Zhōumò qù shāngyè jiē guàngguang",
+        targetTranslation = "Akhir pekan jalan-jalan ke jalan pertokoan.",
+        dialogueSpeakerText = "过马路要看红绿灯",
+        dialogueSpeakerPinyin = "Guò mǎlù yào kàn hónglǜdēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "逛逛:guàngguang", "周末:Zhōumò", "街:jiē", "商业:shāngyè"),
+        correctAnswer = "周末,去,商业,街,逛逛",
+        audioToSpeak = "周末去商业街逛逛。"
+    ),
+    Exercise(
+        id = "u37_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "过马路要看红绿灯",
+        targetPinyin = "Guò mǎlù yào kàn hónglǜdēng",
+        targetTranslation = "Menyeberang jalan raya harus lihat lampu lalu lintas.",
+        dialogueSpeakerText = "周末去商业街逛逛",
+        dialogueSpeakerPinyin = "Zhōumò qù shāngyè jiē guàngguang",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "马路:mǎlù", "过:Guò", "看:kàn", "红绿灯:hónglǜdēng"),
+        correctAnswer = "过,马路,要,看,红绿灯",
+        audioToSpeak = "过马路要看红绿灯。"
+    ),
+    Exercise(
+        id = "u37_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末去商业街逛逛",
+        targetPinyin = "Zhōumò qù shāngyè jiē guàngguang",
+        targetTranslation = "Akhir pekan jalan-jalan ke jalan pertokoan.",
+        sentenceWithBlank = "____ 去 商业 街 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "逛逛:guàngguang", "去:qù", "街:jiē"),
+        correctAnswer = "周末,逛逛",
+        audioToSpeak = "周末去商业街逛逛。"
+    ),
+    Exercise(
+        id = "u37_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "过马路要看红绿灯",
+        targetPinyin = "Guò mǎlù yào kàn hónglǜdēng",
+        targetTranslation = "Menyeberang jalan raya harus lihat lampu lalu lintas.",
+        sentenceWithBlank = "____ 马路 要 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("过:Guò", "红绿灯:hónglǜdēng", "要:yào", "马路:mǎlù"),
+        correctAnswer = "过,红绿灯",
+        audioToSpeak = "过马路要看红绿灯。"
+    ),
+    Exercise(
         id = "u37_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u248_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "摇篮里的小婴儿睡得真香甜",
+        targetPinyin = "Yáolán lǐ de xiǎo yīng'ér shuìde zhēn xiāngtián",
+        targetTranslation = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak.",
+        dialogueSpeakerText = "远处海面上驶来一艘白色邮轮",
+        dialogueSpeakerPinyin = "Yuǎnchù hǎimiàn shàng shǐlái yì sōu báisè yóulún",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "香甜:xiāngtián", "真:zhēn", "婴儿:yīng'ér", "里:lǐ", "睡得:shuìde", "摇篮:Yáolán", "小:xiǎo"),
+        correctAnswer = "摇篮,里,的,小,婴儿,睡得,真,香甜",
+        audioToSpeak = "摇篮里的小婴儿睡得真香甜。"
+    ),
+    Exercise(
+        id = "u248_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "远处海面上驶来一艘白色邮轮",
+        targetPinyin = "Yuǎnchù hǎimiàn shàng shǐlái yì sōu báisè yóulún",
+        targetTranslation = "Di permukaan laut yang jauh melaju sebuah kapal pesiar putih.",
+        dialogueSpeakerText = "摇篮里的小婴儿睡得真香甜",
+        dialogueSpeakerPinyin = "Yáolán lǐ de xiǎo yīng'ér shuìde zhēn xiāngtián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("海面:hǎimiàn", "远处:Yuǎnchù", "邮轮:yóulún", "上:shàng", "驶来:shǐlái", "一:yì", "艘:sōu", "白色:báisè"),
+        correctAnswer = "远处,海面,上,驶来,一,艘,白色,邮轮",
+        audioToSpeak = "远处海面上驶来一艘白色邮轮。"
+    ),
+    Exercise(
+        id = "u248_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "摇篮里的小婴儿睡得真香甜",
+        targetPinyin = "Yáolán lǐ de xiǎo yīng'ér shuìde zhēn xiāngtián",
+        targetTranslation = "Bayi kecil di dalam buaian tidur dengan sangat nyenyak.",
+        sentenceWithBlank = "____ 里 的 小 婴儿 睡得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("摇篮:Yáolán", "香甜:xiāngtián", "的:de", "真:zhēn"),
+        correctAnswer = "摇篮,香甜",
+        audioToSpeak = "摇篮里的小婴儿睡得真香甜。"
+    ),
+    Exercise(
+        id = "u248_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "远处海面上驶来一艘白色邮轮",
+        targetPinyin = "Yuǎnchù hǎimiàn shàng shǐlái yì sōu báisè yóulún",
+        targetTranslation = "Di permukaan laut yang jauh melaju sebuah kapal pesiar putih.",
+        sentenceWithBlank = "____ 海面 上 驶来 一 艘 白色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("远处:Yuǎnchù", "邮轮:yóulún", "海面:hǎimiàn", "上:shàng"),
+        correctAnswer = "远处,邮轮",
+        audioToSpeak = "远处海面上驶来一艘白色邮轮。"
+    ),
+    Exercise(
         id = "u248_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab123Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u123_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢穿休闲衣服。",
+        targetPinyin = "Wǒ xǐhuan chuān xiūxián yīfu.",
+        targetTranslation = "Saya suka memakai pakaian santai.",
+        dialogueSpeakerText = "你明天闲着吗？",
+        dialogueSpeakerPinyin = "Nǐ míngtiān xián zhe ma?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("衣服。:yīfu.", "休闲:xiūxián", "穿:chuān", "喜欢:xǐhuan", "我:Wǒ"),
+        correctAnswer = "我,喜欢,穿,休闲,衣服。",
+        audioToSpeak = "我喜欢穿休闲衣服。"
+    ),
+    Exercise(
+        id = "u123_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你明天闲着吗？",
+        targetPinyin = "Nǐ míngtiān xián zhe ma?",
+        targetTranslation = "Apakah kamu senggang besok?",
+        dialogueSpeakerText = "我喜欢穿休闲衣服。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan chuān xiūxián yīfu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("闲:xián", "你:Nǐ", "吗？:ma?", "明天:míngtiān", "着:zhe"),
+        correctAnswer = "你,明天,闲,着,吗？",
+        audioToSpeak = "你明天闲着吗？"
+    ),
+    Exercise(
+        id = "u123_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢穿休闲衣服。",
+        targetPinyin = "Wǒ xǐhuan chuān xiūxián yīfu.",
+        targetTranslation = "Saya suka memakai pakaian santai.",
+        sentenceWithBlank = "____ 喜欢 穿 休闲 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "衣服。:yīfu.", "休闲:xiūxián", "穿:chuān"),
+        correctAnswer = "我,衣服。",
+        audioToSpeak = "我喜欢穿休闲衣服。"
+    ),
+    Exercise(
+        id = "u123_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你明天闲着吗？",
+        targetPinyin = "Nǐ míngtiān xián zhe ma?",
+        targetTranslation = "Apakah kamu senggang besok?",
+        sentenceWithBlank = "____ 明天 闲 着 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "吗？:ma?", "闲:xián", "明天:míngtiān"),
+        correctAnswer = "你,吗？",
+        audioToSpeak = "你明天闲着吗？"
+    ),
+    Exercise(
         id = "u123_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

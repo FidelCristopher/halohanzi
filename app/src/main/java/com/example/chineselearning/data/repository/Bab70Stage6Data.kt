@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab70Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u70_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事很感人。",
+        targetPinyin = "Zhège gùshi hěn gǎnrén.",
+        targetTranslation = "Cerita ini sangat menyentuh hati.",
+        dialogueSpeakerText = "这本书值得看。",
+        dialogueSpeakerPinyin = "Zhèběn shū zhídé kàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "故事:gùshi", "很:hěn", "感人。:gǎnrén."),
+        correctAnswer = "这个,故事,很,感人。",
+        audioToSpeak = "这个故事很感人。"
+    ),
+    Exercise(
+        id = "u70_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书值得看。",
+        targetPinyin = "Zhèběn shū zhídé kàn.",
+        targetTranslation = "Buku ini layak dibaca.",
+        dialogueSpeakerText = "这个故事很感人。",
+        dialogueSpeakerPinyin = "Zhège gùshi hěn gǎnrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("书:shū", "看。:kàn.", "值得:zhídé", "这本:Zhèběn"),
+        correctAnswer = "这本,书,值得,看。",
+        audioToSpeak = "这本书值得看。"
+    ),
+    Exercise(
+        id = "u70_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事很感人。",
+        targetPinyin = "Zhège gùshi hěn gǎnrén.",
+        targetTranslation = "Cerita ini sangat menyentuh hati.",
+        sentenceWithBlank = "____ 故事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "感人。:gǎnrén.", "故事:gùshi", "很:hěn"),
+        correctAnswer = "这个,感人。",
+        audioToSpeak = "这个故事很感人。"
+    ),
+    Exercise(
+        id = "u70_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书值得看。",
+        targetPinyin = "Zhèběn shū zhídé kàn.",
+        targetTranslation = "Buku ini layak dibaca.",
+        sentenceWithBlank = "____ 书 值得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "看。:kàn.", "书:shū", "值得:zhídé"),
+        correctAnswer = "这本,看。",
+        audioToSpeak = "这本书值得看。"
+    ),
+    Exercise(
         id = "u70_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

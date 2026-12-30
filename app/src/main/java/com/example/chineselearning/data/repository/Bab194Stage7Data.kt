@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u194_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我用胶带把纸箱封好",
+        targetPinyin = "Qǐng bāng wǒ yòng jiāodài bǎ zhǐxiāng fēng hǎo",
+        targetTranslation = "Tolong bantu saya merekatkan kardus dengan lakban.",
+        dialogueSpeakerText = "猫天生就会捉老鼠",
+        dialogueSpeakerPinyin = "Māo tiānshēng jiù huì zhuō lǎoshǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("用:yòng", "纸箱:zhǐxiāng", "我:wǒ", "好:hǎo", "请:Qǐng", "把:bǎ", "帮:bāng", "封:fēng", "胶带:jiāodài"),
+        correctAnswer = "请,帮,我,用,胶带,把,纸箱,封,好",
+        audioToSpeak = "请帮我用胶带把纸箱封好"
+    ),
+    Exercise(
+        id = "u194_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "猫天生就会捉老鼠",
+        targetPinyin = "Māo tiānshēng jiù huì zhuō lǎoshǔ",
+        targetTranslation = "Kucing secara alami pandai menangkap tikus.",
+        dialogueSpeakerText = "请帮我用胶带把纸箱封好",
+        dialogueSpeakerPinyin = "Qǐng bāng wǒ yòng jiāodài bǎ zhǐxiāng fēng hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "天生:tiānshēng", "老鼠:lǎoshǔ", "猫:Māo", "就:jiù", "捉:zhuō"),
+        correctAnswer = "猫,天生,就,会,捉,老鼠",
+        audioToSpeak = "猫天生就会捉老鼠"
+    ),
+    Exercise(
+        id = "u194_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我用胶带把纸箱封好",
+        targetPinyin = "Qǐng bāng wǒ yòng jiāodài bǎ zhǐxiāng fēng hǎo",
+        targetTranslation = "Tolong bantu saya merekatkan kardus dengan lakban.",
+        sentenceWithBlank = "____ 帮 我 用 胶带 把 纸箱 封 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "好:hǎo", "用:yòng", "纸箱:zhǐxiāng"),
+        correctAnswer = "请,好",
+        audioToSpeak = "请帮我用胶带把纸箱封好"
+    ),
+    Exercise(
+        id = "u194_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "猫天生就会捉老鼠",
+        targetPinyin = "Māo tiānshēng jiù huì zhuō lǎoshǔ",
+        targetTranslation = "Kucing secara alami pandai menangkap tikus.",
+        sentenceWithBlank = "____ 天生 就 会 捉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("猫:Māo", "老鼠:lǎoshǔ", "会:huì", "天生:tiānshēng"),
+        correctAnswer = "猫,老鼠",
+        audioToSpeak = "猫天生就会捉老鼠"
+    ),
+    Exercise(
         id = "u194_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

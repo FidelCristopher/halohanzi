@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab1Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u1_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你是哪国人",
+        targetPinyin = "Nǐ shì nǎguó rén",
+        targetTranslation = "Kamu orang negara mana?",
+        dialogueSpeakerText = "我很喜欢中国",
+        dialogueSpeakerPinyin = "Wǒ hěn xǐhuan Zhōngguó",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "人:rén", "是:shì", "哪国:nǎguó"),
+        correctAnswer = "你,是,哪国,人",
+        audioToSpeak = "你是哪国人。"
+    ),
+    Exercise(
+        id = "u1_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很喜欢中国",
+        targetPinyin = "Wǒ hěn xǐhuan Zhōngguó",
+        targetTranslation = "Saya sangat suka Tiongkok.",
+        dialogueSpeakerText = "你是哪国人",
+        dialogueSpeakerPinyin = "Nǐ shì nǎguó rén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中国:Zhōngguó", "很:hěn", "我:Wǒ", "喜欢:xǐhuan"),
+        correctAnswer = "我,很,喜欢,中国",
+        audioToSpeak = "我很喜欢中国。"
+    ),
+    Exercise(
+        id = "u1_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你是哪国人",
+        targetPinyin = "Nǐ shì nǎguó rén",
+        targetTranslation = "Kamu orang negara mana?",
+        sentenceWithBlank = "____ 是 哪国 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "人:rén", "是:shì", "哪国:nǎguó"),
+        correctAnswer = "你,人",
+        audioToSpeak = "你是哪国人。"
+    ),
+    Exercise(
+        id = "u1_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很喜欢中国",
+        targetPinyin = "Wǒ hěn xǐhuan Zhōngguó",
+        targetTranslation = "Saya sangat suka Tiongkok.",
+        sentenceWithBlank = "____ 很 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "中国:Zhōngguó", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "我,中国",
+        audioToSpeak = "我很喜欢中国。"
+    ),
+    Exercise(
         id = "u1_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

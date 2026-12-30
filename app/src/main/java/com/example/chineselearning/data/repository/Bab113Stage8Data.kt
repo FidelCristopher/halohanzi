@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u113_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这间房朝南。",
+        targetPinyin = "Zhè jiān fáng cháo nán.",
+        targetTranslation = "Kamar ini menghadap selatan.",
+        dialogueSpeakerText = "太热了，扇一下风。",
+        dialogueSpeakerPinyin = "Tàirè le, shān yīxià fēng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "房:fáng", "间:jiān", "南。:nán.", "朝:cháo"),
+        correctAnswer = "这,间,房,朝,南。",
+        audioToSpeak = "这间房朝南。"
+    ),
+    Exercise(
+        id = "u113_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太热了，扇一下风。",
+        targetPinyin = "Tàirè le, shān yīxià fēng.",
+        targetTranslation = "Terlalu panas, kipasi sebentar.",
+        dialogueSpeakerText = "这间房朝南。",
+        dialogueSpeakerPinyin = "Zhè jiān fáng cháo nán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("扇:shān", "一下:yīxià", "了，:le,", "太热:Tàirè", "风。:fēng."),
+        correctAnswer = "太热,了，,扇,一下,风。",
+        audioToSpeak = "太热了，扇一下风。"
+    ),
+    Exercise(
+        id = "u113_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这间房朝南。",
+        targetPinyin = "Zhè jiān fáng cháo nán.",
+        targetTranslation = "Kamar ini menghadap selatan.",
+        sentenceWithBlank = "____ 间 房 朝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "南。:nán.", "房:fáng", "间:jiān"),
+        correctAnswer = "这,南。",
+        audioToSpeak = "这间房朝南。"
+    ),
+    Exercise(
+        id = "u113_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太热了，扇一下风。",
+        targetPinyin = "Tàirè le, shān yīxià fēng.",
+        targetTranslation = "Terlalu panas, kipasi sebentar.",
+        sentenceWithBlank = "____ 了， 扇 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太热:Tàirè", "风。:fēng.", "扇:shān", "一下:yīxià"),
+        correctAnswer = "太热,风。",
+        audioToSpeak = "太热了，扇一下风。"
+    ),
+    Exercise(
         id = "u113_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

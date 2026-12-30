@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab33Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u33_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了一双新鞋",
+        targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
+        targetTranslation = "Saya membeli sepasang sepatu baru.",
+        dialogueSpeakerText = "请帮我换个大号",
+        dialogueSpeakerPinyin = "Qǐngbāng wǒ huàn gè dàhào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yì", "买了:mǎile", "双:shuāng", "新鞋:xīnxié", "我:Wǒ"),
+        correctAnswer = "我,买了,一,双,新鞋",
+        audioToSpeak = "我买了一双新鞋。"
+    ),
+    Exercise(
+        id = "u33_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我换个大号",
+        targetPinyin = "Qǐngbāng wǒ huàn gè dàhào",
+        targetTranslation = "Tolong tukarkan saya dengan ukuran lebih besar.",
+        dialogueSpeakerText = "我买了一双新鞋",
+        dialogueSpeakerPinyin = "Wǒ mǎile yì shuāng xīnxié",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("个:gè", "请帮:Qǐngbāng", "换:huàn", "大号:dàhào", "我:wǒ"),
+        correctAnswer = "请帮,我,换,个,大号",
+        audioToSpeak = "请帮我换个大号。"
+    ),
+    Exercise(
+        id = "u33_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了一双新鞋",
+        targetPinyin = "Wǒ mǎile yì shuāng xīnxié",
+        targetTranslation = "Saya membeli sepasang sepatu baru.",
+        sentenceWithBlank = "____ 买了 一 双 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "新鞋:xīnxié", "一:yì", "买了:mǎile"),
+        correctAnswer = "我,新鞋",
+        audioToSpeak = "我买了一双新鞋。"
+    ),
+    Exercise(
+        id = "u33_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我换个大号",
+        targetPinyin = "Qǐngbāng wǒ huàn gè dàhào",
+        targetTranslation = "Tolong tukarkan saya dengan ukuran lebih besar.",
+        sentenceWithBlank = "____ 我 换 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请帮:Qǐngbāng", "大号:dàhào", "个:gè", "换:huàn"),
+        correctAnswer = "请帮,大号",
+        audioToSpeak = "请帮我换个大号。"
+    ),
+    Exercise(
         id = "u33_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

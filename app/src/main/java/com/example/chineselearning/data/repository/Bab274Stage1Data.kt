@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab274Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u274_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "团队配合对比赛获胜至关重要",
+        targetPinyin = "Tuánduì pèihé duì bǐsài huòshèng zhìguānzhòngyào",
+        targetTranslation = "Kekompakan tim sangat krusial bagi kemenangan pertandingan.",
+        dialogueSpeakerText = "众所周知坚持运动对身体益处多多",
+        dialogueSpeakerPinyin = "Zhòngsuǒzhōuzhī jiānchí yùndòng duì shēntǐ yìchù duōduō",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("比赛:bǐsài", "对:duì", "获胜:huòshèng", "配合:pèihé", "团队:Tuánduì", "至关重要:zhìguānzhòngyào"),
+        correctAnswer = "团队,配合,对,比赛,获胜,至关重要",
+        audioToSpeak = "团队配合对比赛获胜至关重要。"
+    ),
+    Exercise(
+        id = "u274_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "众所周知坚持运动对身体益处多多",
+        targetPinyin = "Zhòngsuǒzhōuzhī jiānchí yùndòng duì shēntǐ yìchù duōduō",
+        targetTranslation = "Sebagaimana diketahui umum, rutin olahraga banyak manfaatnya bagi tubuh.",
+        dialogueSpeakerText = "团队配合对比赛获胜至关重要",
+        dialogueSpeakerPinyin = "Tuánduì pèihé duì bǐsài huòshèng zhìguānzhòngyào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("多多:duōduō", "对:duì", "身体:shēntǐ", "运动:yùndòng", "坚持:jiānchí", "益处:yìchù", "众所周知:Zhòngsuǒzhōuzhī"),
+        correctAnswer = "众所周知,坚持,运动,对,身体,益处,多多",
+        audioToSpeak = "众所周知坚持运动对身体益处多多。"
+    ),
+    Exercise(
+        id = "u274_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "团队配合对比赛获胜至关重要",
+        targetPinyin = "Tuánduì pèihé duì bǐsài huòshèng zhìguānzhòngyào",
+        targetTranslation = "Kekompakan tim sangat krusial bagi kemenangan pertandingan.",
+        sentenceWithBlank = "____ 配合 对 比赛 获胜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("团队:Tuánduì", "至关重要:zhìguānzhòngyào", "比赛:bǐsài", "对:duì"),
+        correctAnswer = "团队,至关重要",
+        audioToSpeak = "团队配合对比赛获胜至关重要。"
+    ),
+    Exercise(
+        id = "u274_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "众所周知坚持运动对身体益处多多",
+        targetPinyin = "Zhòngsuǒzhōuzhī jiānchí yùndòng duì shēntǐ yìchù duōduō",
+        targetTranslation = "Sebagaimana diketahui umum, rutin olahraga banyak manfaatnya bagi tubuh.",
+        sentenceWithBlank = "____ 坚持 运动 对 身体 益处 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("众所周知:Zhòngsuǒzhōuzhī", "多多:duōduō", "对:duì", "身体:shēntǐ"),
+        correctAnswer = "众所周知,多多",
+        audioToSpeak = "众所周知坚持运动对身体益处多多。"
+    ),
+    Exercise(
         id = "u274_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u235_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈带发烧的宝宝去医院挂儿科",
+        targetPinyin = "Māma dài fāshāode bǎobao qù yīyuàn guà érkē",
+        targetTranslation = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak.",
+        dialogueSpeakerText = "感冒咳嗽一般需要去看内科",
+        dialogueSpeakerPinyin = "Gǎnmào késou yìbān xūyào qù kàn nèikē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:Māma", "发烧的:fāshāode", "去:qù", "宝宝:bǎobao", "挂:guà", "儿科:érkē", "带:dài", "医院:yīyuàn"),
+        correctAnswer = "妈妈,带,发烧的,宝宝,去,医院,挂,儿科",
+        audioToSpeak = "妈妈带发烧的宝宝去医院挂儿科。"
+    ),
+    Exercise(
+        id = "u235_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "感冒咳嗽一般需要去看内科",
+        targetPinyin = "Gǎnmào késou yìbān xūyào qù kàn nèikē",
+        targetTranslation = "Flu dan batuk biasanya perlu diperiksa ke poli penyakit dalam.",
+        dialogueSpeakerText = "妈妈带发烧的宝宝去医院挂儿科",
+        dialogueSpeakerPinyin = "Māma dài fāshāode bǎobao qù yīyuàn guà érkē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("内科:nèikē", "去:qù", "需要:xūyào", "咳嗽:késou", "一般:yìbān", "感冒:Gǎnmào", "看:kàn"),
+        correctAnswer = "感冒,咳嗽,一般,需要,去,看,内科",
+        audioToSpeak = "感冒咳嗽一般需要去看内科。"
+    ),
+    Exercise(
+        id = "u235_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈带发烧的宝宝去医院挂儿科",
+        targetPinyin = "Māma dài fāshāode bǎobao qù yīyuàn guà érkē",
+        targetTranslation = "Ibu membawa bayi yang demam ke rumah sakit mendaftar di poli anak.",
+        sentenceWithBlank = "____ 带 发烧的 宝宝 去 医院 挂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "儿科:érkē", "发烧的:fāshāode", "去:qù"),
+        correctAnswer = "妈妈,儿科",
+        audioToSpeak = "妈妈带发烧的宝宝去医院挂儿科。"
+    ),
+    Exercise(
+        id = "u235_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "感冒咳嗽一般需要去看内科",
+        targetPinyin = "Gǎnmào késou yìbān xūyào qù kàn nèikē",
+        targetTranslation = "Flu dan batuk biasanya perlu diperiksa ke poli penyakit dalam.",
+        sentenceWithBlank = "____ 咳嗽 一般 需要 去 看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("感冒:Gǎnmào", "内科:nèikē", "去:qù", "需要:xūyào"),
+        correctAnswer = "感冒,内科",
+        audioToSpeak = "感冒咳嗽一般需要去看内科。"
+    ),
+    Exercise(
         id = "u235_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

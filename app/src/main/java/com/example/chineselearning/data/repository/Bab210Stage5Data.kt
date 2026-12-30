@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u210_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经预定了明天晚上六点的餐厅",
+        targetPinyin = "Wǒ yǐjīng yùdìng le míngtiān wǎnshang liù diǎn de cāntīng",
+        targetTranslation = "Saya sudah memesan restoran untuk besok pukul enam sore.",
+        dialogueSpeakerText = "比赛的结果完全出乎大家的预料",
+        dialogueSpeakerPinyin = "Bǐsài de jiéguǒ wánquán chūhū dàjiā de yùliào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("预定:yùdìng", "了:le", "晚上:wǎnshang", "我:Wǒ", "已经:yǐjīng", "点:diǎn", "餐厅:cāntīng", "的:de", "明天:míngtiān", "六:liù"),
+        correctAnswer = "我,已经,预定,了,明天,晚上,六,点,的,餐厅",
+        audioToSpeak = "我已经预定了明天晚上六点的餐厅"
+    ),
+    Exercise(
+        id = "u210_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛的结果完全出乎大家的预料",
+        targetPinyin = "Bǐsài de jiéguǒ wánquán chūhū dàjiā de yùliào",
+        targetTranslation = "Hasil pertandingan benar-benar di luar dugaan semua orang.",
+        dialogueSpeakerText = "我已经预定了明天晚上六点的餐厅",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng yùdìng le míngtiān wǎnshang liù diǎn de cāntīng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("预料:yùliào", "的:de", "结果:jiéguǒ", "的:de", "出乎:chūhū", "完全:wánquán", "比赛:Bǐsài", "大家:dàjiā"),
+        correctAnswer = "比赛,的,结果,完全,出乎,大家,的,预料",
+        audioToSpeak = "比赛的结果完全出乎大家的预料"
+    ),
+    Exercise(
+        id = "u210_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经预定了明天晚上六点的餐厅",
+        targetPinyin = "Wǒ yǐjīng yùdìng le míngtiān wǎnshang liù diǎn de cāntīng",
+        targetTranslation = "Saya sudah memesan restoran untuk besok pukul enam sore.",
+        sentenceWithBlank = "____ 已经 预定 了 明天 晚上 六 点 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "餐厅:cāntīng", "预定:yùdìng", "了:le"),
+        correctAnswer = "我,餐厅",
+        audioToSpeak = "我已经预定了明天晚上六点的餐厅"
+    ),
+    Exercise(
+        id = "u210_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛的结果完全出乎大家的预料",
+        targetPinyin = "Bǐsài de jiéguǒ wánquán chūhū dàjiā de yùliào",
+        targetTranslation = "Hasil pertandingan benar-benar di luar dugaan semua orang.",
+        sentenceWithBlank = "____ 的 结果 完全 出乎 大家 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "预料:yùliào", "的:de", "结果:jiéguǒ"),
+        correctAnswer = "比赛,预料",
+        audioToSpeak = "比赛的结果完全出乎大家的预料"
+    ),
+    Exercise(
         id = "u210_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

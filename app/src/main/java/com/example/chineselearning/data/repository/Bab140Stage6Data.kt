@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab140Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u140_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她独自去旅游。",
+        targetPinyin = "Tā dúzì qù lǚyóu.",
+        targetTranslation = "Dia pergi berwisata sendirian.",
+        dialogueSpeakerText = "门会自动打开。",
+        dialogueSpeakerPinyin = "Mén huì zìdòng dǎkāi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("旅游。:lǚyóu.", "独自:dúzì", "她:Tā", "去:qù"),
+        correctAnswer = "她,独自,去,旅游。",
+        audioToSpeak = "她独自去旅游。"
+    ),
+    Exercise(
+        id = "u140_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "门会自动打开。",
+        targetPinyin = "Mén huì zìdòng dǎkāi.",
+        targetTranslation = "Pintu akan terbuka secara otomatis.",
+        dialogueSpeakerText = "她独自去旅游。",
+        dialogueSpeakerPinyin = "Tā dúzì qù lǚyóu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("打开。:dǎkāi.", "门:Mén", "会:huì", "自动:zìdòng"),
+        correctAnswer = "门,会,自动,打开。",
+        audioToSpeak = "门会自动打开。"
+    ),
+    Exercise(
+        id = "u140_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她独自去旅游。",
+        targetPinyin = "Tā dúzì qù lǚyóu.",
+        targetTranslation = "Dia pergi berwisata sendirian.",
+        sentenceWithBlank = "____ 独自 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "旅游。:lǚyóu.", "独自:dúzì", "去:qù"),
+        correctAnswer = "她,旅游。",
+        audioToSpeak = "她独自去旅游。"
+    ),
+    Exercise(
+        id = "u140_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "门会自动打开。",
+        targetPinyin = "Mén huì zìdòng dǎkāi.",
+        targetTranslation = "Pintu akan terbuka secara otomatis.",
+        sentenceWithBlank = "____ 会 自动 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("门:Mén", "打开。:dǎkāi.", "会:huì", "自动:zìdòng"),
+        correctAnswer = "门,打开。",
+        audioToSpeak = "门会自动打开。"
+    ),
+    Exercise(
         id = "u140_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

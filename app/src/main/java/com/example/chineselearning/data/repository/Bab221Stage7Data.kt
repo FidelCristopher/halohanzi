@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab221Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u221_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末我们计划骑车环湖游览一圈",
+        targetPinyin = "Zhōumò wǒmen jìhuà qíchē huán hú yóulǎn yì quān",
+        targetTranslation = "Akhir pekan kami berencana bersepeda mengelilingi danau satu putaran.",
+        dialogueSpeakerText = "姐姐今天戴的这对珍珠耳环真好看",
+        dialogueSpeakerPinyin = "Jiějie jīntiān dài de zhè duì zhēnzhū ěrhuán zhēn hǎokàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一:yì", "骑车:qíchē", "游览:yóulǎn", "周末:Zhōumò", "计划:jìhuà", "圈:quān", "环:huán", "湖:hú", "我们:wǒmen"),
+        correctAnswer = "周末,我们,计划,骑车,环,湖,游览,一,圈",
+        audioToSpeak = "周末我们计划骑车环湖游览一圈"
+    ),
+    Exercise(
+        id = "u221_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐今天戴的这对珍珠耳环真好看",
+        targetPinyin = "Jiějie jīntiān dài de zhè duì zhēnzhū ěrhuán zhēn hǎokàn",
+        targetTranslation = "Sepasang anting mutiara yang dipakai kakak hari ini sangat cantik.",
+        dialogueSpeakerText = "周末我们计划骑车环湖游览一圈",
+        dialogueSpeakerPinyin = "Zhōumò wǒmen jìhuà qíchē huán hú yóulǎn yì quān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("戴:dài", "的:de", "耳环:ěrhuán", "这:zhè", "今天:jīntiān", "珍珠:zhēnzhū", "好看:hǎokàn", "真:zhēn", "姐姐:Jiějie", "对:duì"),
+        correctAnswer = "姐姐,今天,戴,的,这,对,珍珠,耳环,真,好看",
+        audioToSpeak = "姐姐今天戴的这对珍珠耳环真好看"
+    ),
+    Exercise(
+        id = "u221_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末我们计划骑车环湖游览一圈",
+        targetPinyin = "Zhōumò wǒmen jìhuà qíchē huán hú yóulǎn yì quān",
+        targetTranslation = "Akhir pekan kami berencana bersepeda mengelilingi danau satu putaran.",
+        sentenceWithBlank = "____ 我们 计划 骑车 环 湖 游览 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "圈:quān", "一:yì", "骑车:qíchē"),
+        correctAnswer = "周末,圈",
+        audioToSpeak = "周末我们计划骑车环湖游览一圈"
+    ),
+    Exercise(
+        id = "u221_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐今天戴的这对珍珠耳环真好看",
+        targetPinyin = "Jiějie jīntiān dài de zhè duì zhēnzhū ěrhuán zhēn hǎokàn",
+        targetTranslation = "Sepasang anting mutiara yang dipakai kakak hari ini sangat cantik.",
+        sentenceWithBlank = "____ 今天 戴 的 这 对 珍珠 耳环 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "好看:hǎokàn", "戴:dài", "的:de"),
+        correctAnswer = "姐姐,好看",
+        audioToSpeak = "姐姐今天戴的这对珍珠耳环真好看"
+    ),
+    Exercise(
         id = "u221_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u134_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请代我问好。",
+        targetPinyin = "Qǐng dài wǒ wènhǎo.",
+        targetTranslation = "Tolong sampaikan salam saya.",
+        dialogueSpeakerText = "这是八十年代的歌。",
+        dialogueSpeakerPinyin = "Zhèshì bāshí niándài de gē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("问好。:wènhǎo.", "我:wǒ", "代:dài", "请:Qǐng"),
+        correctAnswer = "请,代,我,问好。",
+        audioToSpeak = "请代我问好。"
+    ),
+    Exercise(
+        id = "u134_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是八十年代的歌。",
+        targetPinyin = "Zhèshì bāshí niándài de gē.",
+        targetTranslation = "Ini lagu era tahun delapan puluhan.",
+        dialogueSpeakerText = "请代我问好。",
+        dialogueSpeakerPinyin = "Qǐng dài wǒ wènhǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("年代:niándài", "八十:bāshí", "歌。:gē.", "的:de", "这是:Zhèshì"),
+        correctAnswer = "这是,八十,年代,的,歌。",
+        audioToSpeak = "这是八十年代的歌。"
+    ),
+    Exercise(
+        id = "u134_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请代我问好。",
+        targetPinyin = "Qǐng dài wǒ wènhǎo.",
+        targetTranslation = "Tolong sampaikan salam saya.",
+        sentenceWithBlank = "____ 代 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "问好。:wènhǎo.", "我:wǒ", "代:dài"),
+        correctAnswer = "请,问好。",
+        audioToSpeak = "请代我问好。"
+    ),
+    Exercise(
+        id = "u134_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是八十年代的歌。",
+        targetPinyin = "Zhèshì bāshí niándài de gē.",
+        targetTranslation = "Ini lagu era tahun delapan puluhan.",
+        sentenceWithBlank = "____ 八十 年代 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "歌。:gē.", "年代:niándài", "八十:bāshí"),
+        correctAnswer = "这是,歌。",
+        audioToSpeak = "这是八十年代的歌。"
+    ),
+    Exercise(
         id = "u134_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u190_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请把这份合同发传真给客户",
+        targetPinyin = "Qǐng bǎ zhè fèn hétong fā chuánzhēn gěi kèhù",
+        targetTranslation = "Tolong kirimkan kontrak ini lewat faks ke klien.",
+        dialogueSpeakerText = "请在备注栏里填写电话号码",
+        dialogueSpeakerPinyin = "Qǐng zài bèizhù lán lǐ tiánxiě diànhuà hàomǎ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("客户:kèhù", "份:fèn", "这:zhè", "发:fā", "请:Qǐng", "传真:chuánzhēn", "给:gěi", "把:bǎ", "合同:hétong"),
+        correctAnswer = "请,把,这,份,合同,发,传真,给,客户",
+        audioToSpeak = "请把这份合同发传真给客户"
+    ),
+    Exercise(
+        id = "u190_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请在备注栏里填写电话号码",
+        targetPinyin = "Qǐng zài bèizhù lán lǐ tiánxiě diànhuà hàomǎ",
+        targetTranslation = "Tolong isi nomor telepon di kolom catatan.",
+        dialogueSpeakerText = "请把这份合同发传真给客户",
+        dialogueSpeakerPinyin = "Qǐng bǎ zhè fèn hétong fā chuánzhēn gěi kèhù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "号码:hàomǎ", "填写:tiánxiě", "备注:bèizhù", "电话:diànhuà", "栏:lán", "请:Qǐng", "在:zài"),
+        correctAnswer = "请,在,备注,栏,里,填写,电话,号码",
+        audioToSpeak = "请在备注栏里填写电话号码"
+    ),
+    Exercise(
+        id = "u190_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请把这份合同发传真给客户",
+        targetPinyin = "Qǐng bǎ zhè fèn hétong fā chuánzhēn gěi kèhù",
+        targetTranslation = "Tolong kirimkan kontrak ini lewat faks ke klien.",
+        sentenceWithBlank = "____ 把 这 份 合同 发 传真 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "客户:kèhù", "份:fèn", "这:zhè"),
+        correctAnswer = "请,客户",
+        audioToSpeak = "请把这份合同发传真给客户"
+    ),
+    Exercise(
+        id = "u190_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请在备注栏里填写电话号码",
+        targetPinyin = "Qǐng zài bèizhù lán lǐ tiánxiě diànhuà hàomǎ",
+        targetTranslation = "Tolong isi nomor telepon di kolom catatan.",
+        sentenceWithBlank = "____ 在 备注 栏 里 填写 电话 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "号码:hàomǎ", "里:lǐ", "填写:tiánxiě"),
+        correctAnswer = "请,号码",
+        audioToSpeak = "请在备注栏里填写电话号码"
+    ),
+    Exercise(
         id = "u190_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

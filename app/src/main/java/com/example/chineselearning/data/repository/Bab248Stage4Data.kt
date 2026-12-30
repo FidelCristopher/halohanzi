@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u248_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "升旗仪式上大家齐声高唱国歌",
+        targetPinyin = "Shēngqí yíshì shàng dàjiā qíshēng gāochàng guógē",
+        targetTranslation = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan.",
+        dialogueSpeakerText = "无论走到哪里我们都热爱自己的祖国",
+        dialogueSpeakerPinyin = "Wúlùn zǒudào nǎlǐ wǒmendōu rè'ài zìjǐ de zǔguó",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("升旗:Shēngqí", "国歌:guógē", "大家:dàjiā", "上:shàng", "仪式:yíshì", "齐声:qíshēng", "高唱:gāochàng"),
+        correctAnswer = "升旗,仪式,上,大家,齐声,高唱,国歌",
+        audioToSpeak = "升旗仪式上大家齐声高唱国歌。"
+    ),
+    Exercise(
+        id = "u248_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "无论走到哪里我们都热爱自己的祖国",
+        targetPinyin = "Wúlùn zǒudào nǎlǐ wǒmendōu rè'ài zìjǐ de zǔguó",
+        targetTranslation = "Ke mana pun melangkah, kita selalu mencintai tanah air sendiri.",
+        dialogueSpeakerText = "升旗仪式上大家齐声高唱国歌",
+        dialogueSpeakerPinyin = "Shēngqí yíshì shàng dàjiā qíshēng gāochàng guógē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走到:zǒudào", "无论:Wúlùn", "自己:zìjǐ", "祖国:zǔguó", "我们都:wǒmendōu", "的:de", "哪里:nǎlǐ", "热爱:rè'ài"),
+        correctAnswer = "无论,走到,哪里,我们都,热爱,自己,的,祖国",
+        audioToSpeak = "无论走到哪里我们都热爱自己的祖国。"
+    ),
+    Exercise(
+        id = "u248_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "升旗仪式上大家齐声高唱国歌",
+        targetPinyin = "Shēngqí yíshì shàng dàjiā qíshēng gāochàng guógē",
+        targetTranslation = "Pada upacara bendera, semua orang serentak menyanyikan lagu kebangsaan.",
+        sentenceWithBlank = "____ 仪式 上 大家 齐声 高唱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("升旗:Shēngqí", "国歌:guógē", "大家:dàjiā", "上:shàng"),
+        correctAnswer = "升旗,国歌",
+        audioToSpeak = "升旗仪式上大家齐声高唱国歌。"
+    ),
+    Exercise(
+        id = "u248_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "无论走到哪里我们都热爱自己的祖国",
+        targetPinyin = "Wúlùn zǒudào nǎlǐ wǒmendōu rè'ài zìjǐ de zǔguó",
+        targetTranslation = "Ke mana pun melangkah, kita selalu mencintai tanah air sendiri.",
+        sentenceWithBlank = "____ 走到 哪里 我们都 热爱 自己 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("无论:Wúlùn", "祖国:zǔguó", "走到:zǒudào", "自己:zìjǐ"),
+        correctAnswer = "无论,祖国",
+        audioToSpeak = "无论走到哪里我们都热爱自己的祖国。"
+    ),
+    Exercise(
         id = "u248_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

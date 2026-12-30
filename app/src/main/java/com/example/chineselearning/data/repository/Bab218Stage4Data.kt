@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab218Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u218_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我把这篇实用的菜谱收藏到手机里了",
+        targetPinyin = "Wǒ bǎ zhè piān shíyòng de càipǔ shōucáng dào shǒujī lǐ le",
+        targetTranslation = "Saya menyimpan resep praktis ini di ponsel.",
+        dialogueSpeakerText = "合作社每年秋天都会上门收购新鲜苹果",
+        dialogueSpeakerPinyin = "Hézuòshè měinián qiūtiān dōu huì shàngmén shōugòu xīnxiān píngguǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "这:zhè", "里:lǐ", "实用:shíyòng", "把:bǎ", "我:Wǒ", "收藏:shōucáng", "菜谱:càipǔ", "到:dào", "手机:shǒujī", "篇:piān", "了:le"),
+        correctAnswer = "我,把,这,篇,实用,的,菜谱,收藏,到,手机,里,了",
+        audioToSpeak = "我把这篇实用的菜谱收藏到手机里了"
+    ),
+    Exercise(
+        id = "u218_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "合作社每年秋天都会上门收购新鲜苹果",
+        targetPinyin = "Hézuòshè měinián qiūtiān dōu huì shàngmén shōugòu xīnxiān píngguǒ",
+        targetTranslation = "Koperasi setiap musim gugur datang membeli apel segar langsung.",
+        dialogueSpeakerText = "我把这篇实用的菜谱收藏到手机里了",
+        dialogueSpeakerPinyin = "Wǒ bǎ zhè piān shíyòng de càipǔ shōucáng dào shǒujī lǐ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "合作社:Hézuòshè", "秋天:qiūtiān", "新鲜:xīnxiān", "上门:shàngmén", "收购:shōugòu", "苹果:píngguǒ", "都:dōu", "每年:měinián"),
+        correctAnswer = "合作社,每年,秋天,都,会,上门,收购,新鲜,苹果",
+        audioToSpeak = "合作社每年秋天都会上门收购新鲜苹果"
+    ),
+    Exercise(
+        id = "u218_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我把这篇实用的菜谱收藏到手机里了",
+        targetPinyin = "Wǒ bǎ zhè piān shíyòng de càipǔ shōucáng dào shǒujī lǐ le",
+        targetTranslation = "Saya menyimpan resep praktis ini di ponsel.",
+        sentenceWithBlank = "____ 把 这 篇 实用 的 菜谱 收藏 到 手机 里 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "的:de", "这:zhè"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我把这篇实用的菜谱收藏到手机里了"
+    ),
+    Exercise(
+        id = "u218_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "合作社每年秋天都会上门收购新鲜苹果",
+        targetPinyin = "Hézuòshè měinián qiūtiān dōu huì shàngmén shōugòu xīnxiān píngguǒ",
+        targetTranslation = "Koperasi setiap musim gugur datang membeli apel segar langsung.",
+        sentenceWithBlank = "____ 每年 秋天 都 会 上门 收购 新鲜 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("合作社:Hézuòshè", "苹果:píngguǒ", "会:huì", "秋天:qiūtiān"),
+        correctAnswer = "合作社,苹果",
+        audioToSpeak = "合作社每年秋天都会上门收购新鲜苹果"
+    ),
+    Exercise(
         id = "u218_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u67_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我有新计划。",
+        targetPinyin = "Wǒ yǒu xīn jìhuà.",
+        targetTranslation = "Saya punya rencana baru.",
+        dialogueSpeakerText = "请看这个时间表。",
+        dialogueSpeakerPinyin = "Qǐng kàn zhège shíjiānbiǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:xīn", "有:yǒu", "我:Wǒ", "计划。:jìhuà."),
+        correctAnswer = "我,有,新,计划。",
+        audioToSpeak = "我有新计划。"
+    ),
+    Exercise(
+        id = "u67_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请看这个时间表。",
+        targetPinyin = "Qǐng kàn zhège shíjiānbiǎo.",
+        targetTranslation = "Silakan lihat jadwal ini.",
+        dialogueSpeakerText = "我有新计划。",
+        dialogueSpeakerPinyin = "Wǒ yǒu xīn jìhuà.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看:kàn", "时间表。:shíjiānbiǎo.", "这个:zhège", "请:Qǐng"),
+        correctAnswer = "请,看,这个,时间表。",
+        audioToSpeak = "请看这个时间表。"
+    ),
+    Exercise(
+        id = "u67_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我有新计划。",
+        targetPinyin = "Wǒ yǒu xīn jìhuà.",
+        targetTranslation = "Saya punya rencana baru.",
+        sentenceWithBlank = "____ 有 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "计划。:jìhuà.", "新:xīn", "有:yǒu"),
+        correctAnswer = "我,计划。",
+        audioToSpeak = "我有新计划。"
+    ),
+    Exercise(
+        id = "u67_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请看这个时间表。",
+        targetPinyin = "Qǐng kàn zhège shíjiānbiǎo.",
+        targetTranslation = "Silakan lihat jadwal ini.",
+        sentenceWithBlank = "____ 看 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "时间表。:shíjiānbiǎo.", "看:kàn", "这个:zhège"),
+        correctAnswer = "请,时间表。",
+        audioToSpeak = "请看这个时间表。"
+    ),
+    Exercise(
         id = "u67_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

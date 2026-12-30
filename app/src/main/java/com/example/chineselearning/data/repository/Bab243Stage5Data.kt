@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab243Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u243_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要嘲笑别人的失误要多鼓励",
+        targetPinyin = "Búyào cháoxiào biérén de shīwù yào duō gǔlì",
+        targetTranslation = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat.",
+        dialogueSpeakerText = "行人纷纷跑进屋檐下躲避大雨",
+        dialogueSpeakerPinyin = "Xíngrén fēnfēn pǎojìn wūyán xià duǒbì dàyǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("鼓励:gǔlì", "的:de", "嘲笑:cháoxiào", "不要:Búyào", "多:duō", "失误:shīwù", "要:yào", "别人:biérén"),
+        correctAnswer = "不要,嘲笑,别人,的,失误,要,多,鼓励",
+        audioToSpeak = "不要嘲笑别人的失误要多鼓励。"
+    ),
+    Exercise(
+        id = "u243_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "行人纷纷跑进屋檐下躲避大雨",
+        targetPinyin = "Xíngrén fēnfēn pǎojìn wūyán xià duǒbì dàyǔ",
+        targetTranslation = "Pejalan kaki bergegas masuk ke bawah atap untuk menghindari hujan deras.",
+        dialogueSpeakerText = "不要嘲笑别人的失误要多鼓励",
+        dialogueSpeakerPinyin = "Búyào cháoxiào biérén de shīwù yào duō gǔlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大雨:dàyǔ", "躲避:duǒbì", "跑进:pǎojìn", "行人:Xíngrén", "纷纷:fēnfēn", "屋檐:wūyán", "下:xià"),
+        correctAnswer = "行人,纷纷,跑进,屋檐,下,躲避,大雨",
+        audioToSpeak = "行人纷纷跑进屋檐下躲避大雨。"
+    ),
+    Exercise(
+        id = "u243_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要嘲笑别人的失误要多鼓励",
+        targetPinyin = "Búyào cháoxiào biérén de shīwù yào duō gǔlì",
+        targetTranslation = "Jangan mengejek kesalahan orang lain, berilah lebih banyak semangat.",
+        sentenceWithBlank = "____ 嘲笑 别人 的 失误 要 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Búyào", "鼓励:gǔlì", "的:de", "嘲笑:cháoxiào"),
+        correctAnswer = "不要,鼓励",
+        audioToSpeak = "不要嘲笑别人的失误要多鼓励。"
+    ),
+    Exercise(
+        id = "u243_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "行人纷纷跑进屋檐下躲避大雨",
+        targetPinyin = "Xíngrén fēnfēn pǎojìn wūyán xià duǒbì dàyǔ",
+        targetTranslation = "Pejalan kaki bergegas masuk ke bawah atap untuk menghindari hujan deras.",
+        sentenceWithBlank = "____ 纷纷 跑进 屋檐 下 躲避 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("行人:Xíngrén", "大雨:dàyǔ", "躲避:duǒbì", "跑进:pǎojìn"),
+        correctAnswer = "行人,大雨",
+        audioToSpeak = "行人纷纷跑进屋檐下躲避大雨。"
+    ),
+    Exercise(
         id = "u243_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

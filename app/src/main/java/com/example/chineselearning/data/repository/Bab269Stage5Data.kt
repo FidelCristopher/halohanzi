@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab269Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u269_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请点击屏幕右下角的按钮确认提交",
+        targetPinyin = "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo",
+        targetTranslation = "Silakan klik tombol di pojok kanan bawah layar untuk mengirim.",
+        dialogueSpeakerText = "生日派对上大家点燃了蛋糕上的蜡烛",
+        dialogueSpeakerPinyin = "Shēngrì pàiduìshàng dàjiā diǎnrán le dàngāo shàngde làzhú",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("确认:quèrèn", "提交:tíjiāo", "点击:diǎnjī", "屏幕:píngmù", "请:Qǐng", "的:de", "按钮:ànniǔ", "右下角:yòuxiàjiǎo"),
+        correctAnswer = "请,点击,屏幕,右下角,的,按钮,确认,提交",
+        audioToSpeak = "请点击屏幕右下角的按钮确认提交。"
+    ),
+    Exercise(
+        id = "u269_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "生日派对上大家点燃了蛋糕上的蜡烛",
+        targetPinyin = "Shēngrì pàiduìshàng dàjiā diǎnrán le dàngāo shàngde làzhú",
+        targetTranslation = "Di pesta ulang tahun semua menyalakan lilin di atas kue.",
+        dialogueSpeakerText = "请点击屏幕右下角的按钮确认提交",
+        dialogueSpeakerPinyin = "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("蛋糕:dàngāo", "大家:dàjiā", "派对上:pàiduìshàng", "点燃:diǎnrán", "生日:Shēngrì", "了:le", "上的:shàngde", "蜡烛:làzhú"),
+        correctAnswer = "生日,派对上,大家,点燃,了,蛋糕,上的,蜡烛",
+        audioToSpeak = "生日派对上大家点燃了蛋糕上的蜡烛。"
+    ),
+    Exercise(
+        id = "u269_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请点击屏幕右下角的按钮确认提交",
+        targetPinyin = "Qǐng diǎnjī píngmù yòuxiàjiǎo de ànniǔ quèrèn tíjiāo",
+        targetTranslation = "Silakan klik tombol di pojok kanan bawah layar untuk mengirim.",
+        sentenceWithBlank = "____ 点击 屏幕 右下角 的 按钮 确认 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "提交:tíjiāo", "确认:quèrèn", "点击:diǎnjī"),
+        correctAnswer = "请,提交",
+        audioToSpeak = "请点击屏幕右下角的按钮确认提交。"
+    ),
+    Exercise(
+        id = "u269_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "生日派对上大家点燃了蛋糕上的蜡烛",
+        targetPinyin = "Shēngrì pàiduìshàng dàjiā diǎnrán le dàngāo shàngde làzhú",
+        targetTranslation = "Di pesta ulang tahun semua menyalakan lilin di atas kue.",
+        sentenceWithBlank = "____ 派对上 大家 点燃 了 蛋糕 上的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("生日:Shēngrì", "蜡烛:làzhú", "蛋糕:dàngāo", "大家:dàjiā"),
+        correctAnswer = "生日,蜡烛",
+        audioToSpeak = "生日派对上大家点燃了蛋糕上的蜡烛。"
+    ),
+    Exercise(
         id = "u269_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

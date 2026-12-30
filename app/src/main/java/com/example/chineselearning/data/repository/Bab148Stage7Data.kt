@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab148Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u148_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里要修建新桥。",
+        targetPinyin = "Zhèlǐ yào xiūjiàn xīn qiáo.",
+        targetTranslation = "Di sini akan dibangun jembatan baru.",
+        dialogueSpeakerText = "情况真糟。",
+        dialogueSpeakerPinyin = "Qíngkuàng zhēn zāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("桥。:qiáo.", "要:yào", "这里:Zhèlǐ", "新:xīn", "修建:xiūjiàn"),
+        correctAnswer = "这里,要,修建,新,桥。",
+        audioToSpeak = "这里要修建新桥。"
+    ),
+    Exercise(
+        id = "u148_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "情况真糟。",
+        targetPinyin = "Qíngkuàng zhēn zāo.",
+        targetTranslation = "Situasinya sungguh buruk.",
+        dialogueSpeakerText = "这里要修建新桥。",
+        dialogueSpeakerPinyin = "Zhèlǐ yào xiūjiàn xīn qiáo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "糟。:zāo.", "情况:Qíngkuàng"),
+        correctAnswer = "情况,真,糟。",
+        audioToSpeak = "情况真糟。"
+    ),
+    Exercise(
+        id = "u148_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里要修建新桥。",
+        targetPinyin = "Zhèlǐ yào xiūjiàn xīn qiáo.",
+        targetTranslation = "Di sini akan dibangun jembatan baru.",
+        sentenceWithBlank = "____ 要 修建 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "桥。:qiáo.", "要:yào", "新:xīn"),
+        correctAnswer = "这里,桥。",
+        audioToSpeak = "这里要修建新桥。"
+    ),
+    Exercise(
+        id = "u148_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "情况真糟。",
+        targetPinyin = "Qíngkuàng zhēn zāo.",
+        targetTranslation = "Situasinya sungguh buruk.",
+        sentenceWithBlank = "____ 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("情况:Qíngkuàng", "糟。:zāo.", "真:zhēn", "桥。:qiáo."),
+        correctAnswer = "情况,糟。",
+        audioToSpeak = "情况真糟。"
+    ),
+    Exercise(
         id = "u148_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

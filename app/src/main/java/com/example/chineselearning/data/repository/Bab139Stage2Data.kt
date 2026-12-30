@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab139Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u139_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "蝴蝶真漂亮。",
+        targetPinyin = "Húdié zhēn piàoliang.",
+        targetTranslation = "Kupu-kupu sungguh cantik.",
+        dialogueSpeakerText = "树叶上有虫子。",
+        dialogueSpeakerPinyin = "Shùyè shàng yǒu chóngzi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("漂亮。:piàoliang.", "蝴蝶:Húdié", "真:zhēn"),
+        correctAnswer = "蝴蝶,真,漂亮。",
+        audioToSpeak = "蝴蝶真漂亮。"
+    ),
+    Exercise(
+        id = "u139_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "树叶上有虫子。",
+        targetPinyin = "Shùyè shàng yǒu chóngzi.",
+        targetTranslation = "Di atas daun ada ulat.",
+        dialogueSpeakerText = "蝴蝶真漂亮。",
+        dialogueSpeakerPinyin = "Húdié zhēn piàoliang.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "上:shàng", "树叶:Shùyè", "虫子。:chóngzi."),
+        correctAnswer = "树叶,上,有,虫子。",
+        audioToSpeak = "树叶上有虫子。"
+    ),
+    Exercise(
+        id = "u139_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "蝴蝶真漂亮。",
+        targetPinyin = "Húdié zhēn piàoliang.",
+        targetTranslation = "Kupu-kupu sungguh cantik.",
+        sentenceWithBlank = "____ 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("蝴蝶:Húdié", "漂亮。:piàoliang.", "真:zhēn", "有:yǒu"),
+        correctAnswer = "蝴蝶,漂亮。",
+        audioToSpeak = "蝴蝶真漂亮。"
+    ),
+    Exercise(
+        id = "u139_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "树叶上有虫子。",
+        targetPinyin = "Shùyè shàng yǒu chóngzi.",
+        targetTranslation = "Di atas daun ada ulat.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("树叶:Shùyè", "虫子。:chóngzi.", "有:yǒu", "上:shàng"),
+        correctAnswer = "树叶,虫子。",
+        audioToSpeak = "树叶上有虫子。"
+    ),
+    Exercise(
         id = "u139_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

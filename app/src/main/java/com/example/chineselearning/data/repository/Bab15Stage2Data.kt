@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u15_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喂请问您是哪位",
+        targetPinyin = "Wèi qǐngwèn nín shì nǎwèi",
+        targetTranslation = "Halo, permisi ini dengan siapa?",
+        dialogueSpeakerText = "他说话很温柔",
+        dialogueSpeakerPinyin = "Tā shuōhuà hěn wēnróu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("哪位:nǎwèi", "请问:qǐngwèn", "是:shì", "您:nín", "喂:Wèi"),
+        correctAnswer = "喂,请问,您,是,哪位",
+        audioToSpeak = "喂请问您是哪位。"
+    ),
+    Exercise(
+        id = "u15_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他说话很温柔",
+        targetPinyin = "Tā shuōhuà hěn wēnróu",
+        targetTranslation = "Cara bicaranya sangat lembut.",
+        dialogueSpeakerText = "喂请问您是哪位",
+        dialogueSpeakerPinyin = "Wèi qǐngwèn nín shì nǎwèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "温柔:wēnróu", "很:hěn", "说话:shuōhuà"),
+        correctAnswer = "他,说话,很,温柔",
+        audioToSpeak = "他说话很温柔。"
+    ),
+    Exercise(
+        id = "u15_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喂请问您是哪位",
+        targetPinyin = "Wèi qǐngwèn nín shì nǎwèi",
+        targetTranslation = "Halo, permisi ini dengan siapa?",
+        sentenceWithBlank = "____ 请问 您 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喂:Wèi", "哪位:nǎwèi", "请问:qǐngwèn", "是:shì"),
+        correctAnswer = "喂,哪位",
+        audioToSpeak = "喂请问您是哪位。"
+    ),
+    Exercise(
+        id = "u15_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他说话很温柔",
+        targetPinyin = "Tā shuōhuà hěn wēnróu",
+        targetTranslation = "Cara bicaranya sangat lembut.",
+        sentenceWithBlank = "____ 说话 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "温柔:wēnróu", "很:hěn", "说话:shuōhuà"),
+        correctAnswer = "他,温柔",
+        audioToSpeak = "他说话很温柔。"
+    ),
+    Exercise(
         id = "u15_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

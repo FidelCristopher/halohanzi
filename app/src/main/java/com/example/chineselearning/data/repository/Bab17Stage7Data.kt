@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u17_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我是一名学生",
+        targetPinyin = "Wǒ shì yì míng xuéshēng",
+        targetTranslation = "Saya adalah seorang pelajar.",
+        dialogueSpeakerText = "这是我自己做的",
+        dialogueSpeakerPinyin = "Zhèshì wǒ zìjǐ zuò de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学生:xuéshēng", "名:míng", "是:shì", "我:Wǒ", "一:yì"),
+        correctAnswer = "我,是,一,名,学生",
+        audioToSpeak = "我是一名学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我自己做的",
+        targetPinyin = "Zhèshì wǒ zìjǐ zuò de",
+        targetTranslation = "Ini saya buat sendiri.",
+        dialogueSpeakerText = "我是一名学生",
+        dialogueSpeakerPinyin = "Wǒ shì yì míng xuéshēng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("自己:zìjǐ", "做:zuò", "这是:Zhèshì", "我:wǒ", "的:de"),
+        correctAnswer = "这是,我,自己,做,的",
+        audioToSpeak = "这是我自己做的。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我是一名学生",
+        targetPinyin = "Wǒ shì yì míng xuéshēng",
+        targetTranslation = "Saya adalah seorang pelajar.",
+        sentenceWithBlank = "____ 是 一 名 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "学生:xuéshēng", "名:míng", "是:shì"),
+        correctAnswer = "我,学生",
+        audioToSpeak = "我是一名学生。"
+    ),
+    Exercise(
+        id = "u17_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我自己做的",
+        targetPinyin = "Zhèshì wǒ zìjǐ zuò de",
+        targetTranslation = "Ini saya buat sendiri.",
+        sentenceWithBlank = "____ 我 自己 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "的:de", "自己:zìjǐ", "做:zuò"),
+        correctAnswer = "这是,的",
+        audioToSpeak = "这是我自己做的。"
+    ),
+    Exercise(
         id = "u17_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

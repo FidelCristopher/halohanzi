@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab13Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u13_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面开始下雨了",
+        targetPinyin = "Wàimiàn kāishǐ xiàyǔ le",
+        targetTranslation = "Di luar mulai turun hujan.",
+        dialogueSpeakerText = "山上的雪很白",
+        dialogueSpeakerPinyin = "Shānshàng de xuě hěn bái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("外面:Wàimiàn", "开始:kāishǐ", "下雨:xiàyǔ", "了:le"),
+        correctAnswer = "外面,开始,下雨,了",
+        audioToSpeak = "外面开始下雨了。"
+    ),
+    Exercise(
+        id = "u13_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "山上的雪很白",
+        targetPinyin = "Shānshàng de xuě hěn bái",
+        targetTranslation = "Salju di gunung sangat putih.",
+        dialogueSpeakerText = "外面开始下雨了",
+        dialogueSpeakerPinyin = "Wàimiàn kāishǐ xiàyǔ le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("白:bái", "的:de", "很:hěn", "雪:xuě", "山上:Shānshàng"),
+        correctAnswer = "山上,的,雪,很,白",
+        audioToSpeak = "山上的雪很白。"
+    ),
+    Exercise(
+        id = "u13_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面开始下雨了",
+        targetPinyin = "Wàimiàn kāishǐ xiàyǔ le",
+        targetTranslation = "Di luar mulai turun hujan.",
+        sentenceWithBlank = "____ 开始 下雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "了:le", "开始:kāishǐ", "下雨:xiàyǔ"),
+        correctAnswer = "外面,了",
+        audioToSpeak = "外面开始下雨了。"
+    ),
+    Exercise(
+        id = "u13_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "山上的雪很白",
+        targetPinyin = "Shānshàng de xuě hěn bái",
+        targetTranslation = "Salju di gunung sangat putih.",
+        sentenceWithBlank = "____ 的 雪 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("山上:Shānshàng", "白:bái", "的:de", "很:hěn"),
+        correctAnswer = "山上,白",
+        audioToSpeak = "山上的雪很白。"
+    ),
+    Exercise(
         id = "u13_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

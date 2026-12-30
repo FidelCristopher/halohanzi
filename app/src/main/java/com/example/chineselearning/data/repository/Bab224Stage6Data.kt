@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u224_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "面对困难绝不能后退要迎难而上",
+        targetPinyin = "Miànduì kùnnan jué bùnéng hòutuì yào yíngnán’érshàng",
+        targetTranslation = "Menghadapi kesulitan tak boleh mundur, harus berani maju.",
+        dialogueSpeakerText = "咖啡和茶相比我更喜欢后者",
+        dialogueSpeakerPinyin = "Kāfēi hé chá xiāngbǐ wǒ gèng xǐhuan hòuzhě",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("后退:hòutuì", "要:yào", "绝:jué", "迎难而上:yíngnán’érshàng", "面对:Miànduì", "困难:kùnnan", "不能:bùnéng"),
+        correctAnswer = "面对,困难,绝,不能,后退,要,迎难而上",
+        audioToSpeak = "面对困难绝不能后退要迎难而上"
+    ),
+    Exercise(
+        id = "u224_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "咖啡和茶相比我更喜欢后者",
+        targetPinyin = "Kāfēi hé chá xiāngbǐ wǒ gèng xǐhuan hòuzhě",
+        targetTranslation = "Dibanding kopi dan teh saya lebih suka yang kedua.",
+        dialogueSpeakerText = "面对困难绝不能后退要迎难而上",
+        dialogueSpeakerPinyin = "Miànduì kùnnan jué bùnéng hòutuì yào yíngnán’érshàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("和:hé", "我:wǒ", "相比:xiāngbǐ", "咖啡:Kāfēi", "茶:chá", "喜欢:xǐhuan", "更:gèng", "后者:hòuzhě"),
+        correctAnswer = "咖啡,和,茶,相比,我,更,喜欢,后者",
+        audioToSpeak = "咖啡和茶相比我更喜欢后者"
+    ),
+    Exercise(
+        id = "u224_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "面对困难绝不能后退要迎难而上",
+        targetPinyin = "Miànduì kùnnan jué bùnéng hòutuì yào yíngnán’érshàng",
+        targetTranslation = "Menghadapi kesulitan tak boleh mundur, harus berani maju.",
+        sentenceWithBlank = "____ 困难 绝 不能 后退 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("面对:Miànduì", "迎难而上:yíngnán’érshàng", "后退:hòutuì", "要:yào"),
+        correctAnswer = "面对,迎难而上",
+        audioToSpeak = "面对困难绝不能后退要迎难而上"
+    ),
+    Exercise(
+        id = "u224_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "咖啡和茶相比我更喜欢后者",
+        targetPinyin = "Kāfēi hé chá xiāngbǐ wǒ gèng xǐhuan hòuzhě",
+        targetTranslation = "Dibanding kopi dan teh saya lebih suka yang kedua.",
+        sentenceWithBlank = "____ 和 茶 相比 我 更 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("咖啡:Kāfēi", "后者:hòuzhě", "和:hé", "我:wǒ"),
+        correctAnswer = "咖啡,后者",
+        audioToSpeak = "咖啡和茶相比我更喜欢后者"
+    ),
+    Exercise(
         id = "u224_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

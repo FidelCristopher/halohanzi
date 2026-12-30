@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u55_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请先坐下喝口热茶吧",
+        targetPinyin = "Qǐngxiān zuòxià hēkǒu rèchá ba",
+        targetTranslation = "Silakan duduk dulu minum seteguk teh hangat.",
+        dialogueSpeakerText = "雨停了太阳又出来了",
+        dialogueSpeakerPinyin = "Yǔtíngle tàiyáng yòu chūlái le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请先:Qǐngxiān", "坐下:zuòxià", "热茶:rèchá", "吧:ba", "喝口:hēkǒu"),
+        correctAnswer = "请先,坐下,喝口,热茶,吧",
+        audioToSpeak = "请先坐下喝口热茶吧。"
+    ),
+    Exercise(
+        id = "u55_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "雨停了太阳又出来了",
+        targetPinyin = "Yǔtíngle tàiyáng yòu chūlái le",
+        targetTranslation = "Hujan reda, matahari muncul lagi.",
+        dialogueSpeakerText = "请先坐下喝口热茶吧",
+        dialogueSpeakerPinyin = "Qǐngxiān zuòxià hēkǒu rèchá ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("雨停了:Yǔtíngle", "又:yòu", "了:le", "太阳:tàiyáng", "出来:chūlái"),
+        correctAnswer = "雨停了,太阳,又,出来,了",
+        audioToSpeak = "雨停了太阳又出来了。"
+    ),
+    Exercise(
+        id = "u55_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请先坐下喝口热茶吧",
+        targetPinyin = "Qǐngxiān zuòxià hēkǒu rèchá ba",
+        targetTranslation = "Silakan duduk dulu minum seteguk teh hangat.",
+        sentenceWithBlank = "____ 坐下 喝口 热茶 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请先:Qǐngxiān", "吧:ba", "坐下:zuòxià", "热茶:rèchá"),
+        correctAnswer = "请先,吧",
+        audioToSpeak = "请先坐下喝口热茶吧。"
+    ),
+    Exercise(
+        id = "u55_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "雨停了太阳又出来了",
+        targetPinyin = "Yǔtíngle tàiyáng yòu chūlái le",
+        targetTranslation = "Hujan reda, matahari muncul lagi.",
+        sentenceWithBlank = "____ 太阳 又 出来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("雨停了:Yǔtíngle", "了:le", "又:yòu", "太阳:tàiyáng"),
+        correctAnswer = "雨停了,了",
+        audioToSpeak = "雨停了太阳又出来了。"
+    ),
+    Exercise(
         id = "u55_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

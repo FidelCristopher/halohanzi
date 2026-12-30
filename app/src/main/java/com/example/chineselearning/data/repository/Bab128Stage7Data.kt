@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u128_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们参加集体活动。",
+        targetPinyin = "Wǒmen cānjiā jítǐ huódòng.",
+        targetTranslation = "Kami mengikuti kegiatan bersama.",
+        dialogueSpeakerText = "我舍不得离开家。",
+        dialogueSpeakerPinyin = "Wǒ shěbude líkāi jiā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("集体:jítǐ", "活动。:huódòng.", "我们:Wǒmen", "参加:cānjiā"),
+        correctAnswer = "我们,参加,集体,活动。",
+        audioToSpeak = "我们参加集体活动。"
+    ),
+    Exercise(
+        id = "u128_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我舍不得离开家。",
+        targetPinyin = "Wǒ shěbude líkāi jiā.",
+        targetTranslation = "Saya berat hati meninggalkan rumah.",
+        dialogueSpeakerText = "我们参加集体活动。",
+        dialogueSpeakerPinyin = "Wǒmen cānjiā jítǐ huódòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("舍不得:shěbude", "我:Wǒ", "家。:jiā.", "离开:líkāi"),
+        correctAnswer = "我,舍不得,离开,家。",
+        audioToSpeak = "我舍不得离开家。"
+    ),
+    Exercise(
+        id = "u128_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们参加集体活动。",
+        targetPinyin = "Wǒmen cānjiā jítǐ huódòng.",
+        targetTranslation = "Kami mengikuti kegiatan bersama.",
+        sentenceWithBlank = "____ 参加 集体 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "活动。:huódòng.", "集体:jítǐ", "参加:cānjiā"),
+        correctAnswer = "我们,活动。",
+        audioToSpeak = "我们参加集体活动。"
+    ),
+    Exercise(
+        id = "u128_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我舍不得离开家。",
+        targetPinyin = "Wǒ shěbude líkāi jiā.",
+        targetTranslation = "Saya berat hati meninggalkan rumah.",
+        sentenceWithBlank = "____ 舍不得 离开 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "家。:jiā.", "舍不得:shěbude", "离开:líkāi"),
+        correctAnswer = "我,家。",
+        audioToSpeak = "我舍不得离开家。"
+    ),
+    Exercise(
         id = "u128_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

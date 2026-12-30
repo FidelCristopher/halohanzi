@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab142Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u142_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要节省用水。",
+        targetPinyin = "Wǒmen yào jiéshěng yòngshuǐ.",
+        targetTranslation = "Kita harus menghemat pemakaian air.",
+        dialogueSpeakerText = "纸张可以回收。",
+        dialogueSpeakerPinyin = "Zhǐzhāng kěyǐ huíshōu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "我们:Wǒmen", "节省:jiéshěng", "用水。:yòngshuǐ."),
+        correctAnswer = "我们,要,节省,用水。",
+        audioToSpeak = "我们要节省用水。"
+    ),
+    Exercise(
+        id = "u142_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "纸张可以回收。",
+        targetPinyin = "Zhǐzhāng kěyǐ huíshōu.",
+        targetTranslation = "Kertas bisa didaur ulang.",
+        dialogueSpeakerText = "我们要节省用水。",
+        dialogueSpeakerPinyin = "Wǒmen yào jiéshěng yòngshuǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("回收。:huíshōu.", "可以:kěyǐ", "纸张:Zhǐzhāng"),
+        correctAnswer = "纸张,可以,回收。",
+        audioToSpeak = "纸张可以回收。"
+    ),
+    Exercise(
+        id = "u142_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要节省用水。",
+        targetPinyin = "Wǒmen yào jiéshěng yòngshuǐ.",
+        targetTranslation = "Kita harus menghemat pemakaian air.",
+        sentenceWithBlank = "____ 要 节省 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "用水。:yòngshuǐ.", "要:yào", "节省:jiéshěng"),
+        correctAnswer = "我们,用水。",
+        audioToSpeak = "我们要节省用水。"
+    ),
+    Exercise(
+        id = "u142_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "纸张可以回收。",
+        targetPinyin = "Zhǐzhāng kěyǐ huíshōu.",
+        targetTranslation = "Kertas bisa didaur ulang.",
+        sentenceWithBlank = "____ 可以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("纸张:Zhǐzhāng", "回收。:huíshōu.", "可以:kěyǐ", "要:yào"),
+        correctAnswer = "纸张,回收。",
+        audioToSpeak = "纸张可以回收。"
+    ),
+    Exercise(
         id = "u142_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab211Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u211_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这场趣味运动会让大家笑声不断",
+        targetPinyin = "Zhè chǎng qùwèi yùndònghuì ràng dàjiā xiàoshēng búduàn",
+        targetTranslation = "Pekan olahraga seru ini membuat semua tertawa terus.",
+        dialogueSpeakerText = "给房间添一盆绿植就不会显得单调",
+        dialogueSpeakerPinyin = "Gěi fángjiān tiān yì pén lǜzhí jiù búhuì xiǎnde dāndiào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("运动会:yùndònghuì", "趣味:qùwèi", "笑声:xiàoshēng", "场:chǎng", "这:Zhè", "不断:búduàn", "大家:dàjiā", "让:ràng"),
+        correctAnswer = "这,场,趣味,运动会,让,大家,笑声,不断",
+        audioToSpeak = "这场趣味运动会让大家笑声不断"
+    ),
+    Exercise(
+        id = "u211_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "给房间添一盆绿植就不会显得单调",
+        targetPinyin = "Gěi fángjiān tiān yì pén lǜzhí jiù búhuì xiǎnde dāndiào",
+        targetTranslation = "Tambahkan pot tanaman hijau agar kamar tidak terlihat monoton.",
+        dialogueSpeakerText = "这场趣味运动会让大家笑声不断",
+        dialogueSpeakerPinyin = "Zhè chǎng qùwèi yùndònghuì ràng dàjiā xiàoshēng búduàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("显得:xiǎnde", "不会:búhuì", "盆:pén", "添:tiān", "绿植:lǜzhí", "就:jiù", "一:yì", "单调:dāndiào", "给:Gěi", "房间:fángjiān"),
+        correctAnswer = "给,房间,添,一,盆,绿植,就,不会,显得,单调",
+        audioToSpeak = "给房间添一盆绿植就不会显得单调"
+    ),
+    Exercise(
+        id = "u211_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这场趣味运动会让大家笑声不断",
+        targetPinyin = "Zhè chǎng qùwèi yùndònghuì ràng dàjiā xiàoshēng búduàn",
+        targetTranslation = "Pekan olahraga seru ini membuat semua tertawa terus.",
+        sentenceWithBlank = "____ 场 趣味 运动会 让 大家 笑声 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "不断:búduàn", "运动会:yùndònghuì", "趣味:qùwèi"),
+        correctAnswer = "这,不断",
+        audioToSpeak = "这场趣味运动会让大家笑声不断"
+    ),
+    Exercise(
+        id = "u211_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "给房间添一盆绿植就不会显得单调",
+        targetPinyin = "Gěi fángjiān tiān yì pén lǜzhí jiù búhuì xiǎnde dāndiào",
+        targetTranslation = "Tambahkan pot tanaman hijau agar kamar tidak terlihat monoton.",
+        sentenceWithBlank = "____ 房间 添 一 盆 绿植 就 不会 显得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("给:Gěi", "单调:dāndiào", "显得:xiǎnde", "不会:búhuì"),
+        correctAnswer = "给,单调",
+        audioToSpeak = "给房间添一盆绿植就不会显得单调"
+    ),
+    Exercise(
         id = "u211_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

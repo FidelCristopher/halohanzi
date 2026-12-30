@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab144Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u144_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天上有一颗星。",
+        targetPinyin = "Tiānshàng yǒu yīkē xīng.",
+        targetTranslation = "Di langit ada sebutir bintang.",
+        dialogueSpeakerText = "这个学习平台很好。",
+        dialogueSpeakerPinyin = "Zhège xuéxí píngtái hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "星。:xīng.", "一颗:yīkē", "天上:Tiānshàng"),
+        correctAnswer = "天上,有,一颗,星。",
+        audioToSpeak = "天上有一颗星。"
+    ),
+    Exercise(
+        id = "u144_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个学习平台很好。",
+        targetPinyin = "Zhège xuéxí píngtái hěn hǎo.",
+        targetTranslation = "Platform belajar ini sangat bagus.",
+        dialogueSpeakerText = "天上有一颗星。",
+        dialogueSpeakerPinyin = "Tiānshàng yǒu yīkē xīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好。:hǎo.", "很:hěn", "学习:xuéxí", "这个:Zhège", "平台:píngtái"),
+        correctAnswer = "这个,学习,平台,很,好。",
+        audioToSpeak = "这个学习平台很好。"
+    ),
+    Exercise(
+        id = "u144_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天上有一颗星。",
+        targetPinyin = "Tiānshàng yǒu yīkē xīng.",
+        targetTranslation = "Di langit ada sebutir bintang.",
+        sentenceWithBlank = "____ 有 一颗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天上:Tiānshàng", "星。:xīng.", "有:yǒu", "一颗:yīkē"),
+        correctAnswer = "天上,星。",
+        audioToSpeak = "天上有一颗星。"
+    ),
+    Exercise(
+        id = "u144_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个学习平台很好。",
+        targetPinyin = "Zhège xuéxí píngtái hěn hǎo.",
+        targetTranslation = "Platform belajar ini sangat bagus.",
+        sentenceWithBlank = "____ 学习 平台 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好。:hǎo.", "很:hěn", "学习:xuéxí"),
+        correctAnswer = "这个,好。",
+        audioToSpeak = "这个学习平台很好。"
+    ),
+    Exercise(
         id = "u144_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

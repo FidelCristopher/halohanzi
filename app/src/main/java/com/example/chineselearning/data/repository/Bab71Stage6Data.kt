@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab71Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u71_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这太费时间。",
+        targetPinyin = "Zhè tài fèi shíjiān.",
+        targetTranslation = "Ini terlalu menghabiskan waktu.",
+        dialogueSpeakerText = "只放少量盐。",
+        dialogueSpeakerPinyin = "Zhǐ fàng shǎoliàng yán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时间。:shíjiān.", "费:fèi", "这:Zhè", "太:tài"),
+        correctAnswer = "这,太,费,时间。",
+        audioToSpeak = "这太费时间。"
+    ),
+    Exercise(
+        id = "u71_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只放少量盐。",
+        targetPinyin = "Zhǐ fàng shǎoliàng yán.",
+        targetTranslation = "Masukkan sedikit garam saja.",
+        dialogueSpeakerText = "这太费时间。",
+        dialogueSpeakerPinyin = "Zhè tài fèi shíjiān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("少量:shǎoliàng", "盐。:yán.", "只:Zhǐ", "放:fàng"),
+        correctAnswer = "只,放,少量,盐。",
+        audioToSpeak = "只放少量盐。"
+    ),
+    Exercise(
+        id = "u71_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这太费时间。",
+        targetPinyin = "Zhè tài fèi shíjiān.",
+        targetTranslation = "Ini terlalu menghabiskan waktu.",
+        sentenceWithBlank = "____ 太 费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "时间。:shíjiān.", "费:fèi", "太:tài"),
+        correctAnswer = "这,时间。",
+        audioToSpeak = "这太费时间。"
+    ),
+    Exercise(
+        id = "u71_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只放少量盐。",
+        targetPinyin = "Zhǐ fàng shǎoliàng yán.",
+        targetTranslation = "Masukkan sedikit garam saja.",
+        sentenceWithBlank = "____ 放 少量 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只:Zhǐ", "盐。:yán.", "少量:shǎoliàng", "放:fàng"),
+        correctAnswer = "只,盐。",
+        audioToSpeak = "只放少量盐。"
+    ),
+    Exercise(
         id = "u71_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

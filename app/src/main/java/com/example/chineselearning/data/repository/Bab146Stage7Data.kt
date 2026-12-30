@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab146Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u146_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别挡我的路。",
+        targetPinyin = "Bié dǎng wǒ de lù.",
+        targetTranslation = "Jangan halangi jalan saya.",
+        dialogueSpeakerText = "他喝醉了。",
+        dialogueSpeakerPinyin = "Tā hē zuì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:Bié", "的:de", "我:wǒ", "路。:lù.", "挡:dǎng"),
+        correctAnswer = "别,挡,我,的,路。",
+        audioToSpeak = "别挡我的路。"
+    ),
+    Exercise(
+        id = "u146_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他喝醉了。",
+        targetPinyin = "Tā hē zuì le.",
+        targetTranslation = "Dia sudah mabuk.",
+        dialogueSpeakerText = "别挡我的路。",
+        dialogueSpeakerPinyin = "Bié dǎng wǒ de lù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "他:Tā", "醉:zuì", "喝:hē"),
+        correctAnswer = "他,喝,醉,了。",
+        audioToSpeak = "他喝醉了。"
+    ),
+    Exercise(
+        id = "u146_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别挡我的路。",
+        targetPinyin = "Bié dǎng wǒ de lù.",
+        targetTranslation = "Jangan halangi jalan saya.",
+        sentenceWithBlank = "____ 挡 我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "路。:lù.", "的:de", "我:wǒ"),
+        correctAnswer = "别,路。",
+        audioToSpeak = "别挡我的路。"
+    ),
+    Exercise(
+        id = "u146_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他喝醉了。",
+        targetPinyin = "Tā hē zuì le.",
+        targetTranslation = "Dia sudah mabuk.",
+        sentenceWithBlank = "____ 喝 醉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "醉:zuì", "喝:hē"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他喝醉了。"
+    ),
+    Exercise(
         id = "u146_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

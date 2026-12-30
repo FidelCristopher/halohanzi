@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab2Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u2_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老板买单谢谢您",
+        targetPinyin = "Lǎobǎn mǎidān xièxie nín",
+        targetTranslation = "Bos, minta bonnya, terima kasih.",
+        dialogueSpeakerText = "这是我手机",
+        dialogueSpeakerPinyin = "Zhè shì wǒ shǒujī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("谢谢:xièxie", "老板:Lǎobǎn", "您:nín", "买单:mǎidān"),
+        correctAnswer = "老板,买单,谢谢,您",
+        audioToSpeak = "老板买单谢谢您。"
+    ),
+    Exercise(
+        id = "u2_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是我手机",
+        targetPinyin = "Zhè shì wǒ shǒujī",
+        targetTranslation = "Ini adalah ponsel saya.",
+        dialogueSpeakerText = "老板买单谢谢您",
+        dialogueSpeakerPinyin = "Lǎobǎn mǎidān xièxie nín",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "手机:shǒujī", "我:wǒ", "是:shì"),
+        correctAnswer = "这,是,我,手机",
+        audioToSpeak = "这是我手机。"
+    ),
+    Exercise(
+        id = "u2_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老板买单谢谢您",
+        targetPinyin = "Lǎobǎn mǎidān xièxie nín",
+        targetTranslation = "Bos, minta bonnya, terima kasih.",
+        sentenceWithBlank = "____ 买单 谢谢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老板:Lǎobǎn", "您:nín", "谢谢:xièxie", "买单:mǎidān"),
+        correctAnswer = "老板,您",
+        audioToSpeak = "老板买单谢谢您。"
+    ),
+    Exercise(
+        id = "u2_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是我手机",
+        targetPinyin = "Zhè shì wǒ shǒujī",
+        targetTranslation = "Ini adalah ponsel saya.",
+        sentenceWithBlank = "____ 是 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "手机:shǒujī", "我:wǒ", "是:shì"),
+        correctAnswer = "这,手机",
+        audioToSpeak = "这是我手机。"
+    ),
+    Exercise(
         id = "u2_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u194_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我委托朋友帮我照看几天猫",
+        targetPinyin = "Wǒ wěituō péngyou bāng wǒ zhàokàn jǐtiān māo",
+        targetTranslation = "Saya menitipkan kucing pada teman beberapa hari.",
+        dialogueSpeakerText = "坐飞机不允许携带危险品",
+        dialogueSpeakerPinyin = "Zuò fēijī bù yǔnxǔ xiédài wēixiǎnpǐn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "几天:jǐtiān", "猫:māo", "帮:bāng", "委托:wěituō", "我:Wǒ", "朋友:péngyou", "照看:zhàokàn"),
+        correctAnswer = "我,委托,朋友,帮,我,照看,几天,猫",
+        audioToSpeak = "我委托朋友帮我照看几天猫"
+    ),
+    Exercise(
+        id = "u194_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐飞机不允许携带危险品",
+        targetPinyin = "Zuò fēijī bù yǔnxǔ xiédài wēixiǎnpǐn",
+        targetTranslation = "Naik pesawat tidak diizinkan membawa barang berbahaya.",
+        dialogueSpeakerText = "我委托朋友帮我照看几天猫",
+        dialogueSpeakerPinyin = "Wǒ wěituō péngyou bāng wǒ zhàokàn jǐtiān māo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("危险品:wēixiǎnpǐn", "坐:Zuò", "飞机:fēijī", "不:bù", "携带:xiédài", "允许:yǔnxǔ"),
+        correctAnswer = "坐,飞机,不,允许,携带,危险品",
+        audioToSpeak = "坐飞机不允许携带危险品"
+    ),
+    Exercise(
+        id = "u194_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我委托朋友帮我照看几天猫",
+        targetPinyin = "Wǒ wěituō péngyou bāng wǒ zhàokàn jǐtiān māo",
+        targetTranslation = "Saya menitipkan kucing pada teman beberapa hari.",
+        sentenceWithBlank = "____ 委托 朋友 帮 我 照看 几天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:wǒ", "猫:māo", "几天:jǐtiān", "帮:bāng"),
+        correctAnswer = "我,猫",
+        audioToSpeak = "我委托朋友帮我照看几天猫"
+    ),
+    Exercise(
+        id = "u194_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐飞机不允许携带危险品",
+        targetPinyin = "Zuò fēijī bù yǔnxǔ xiédài wēixiǎnpǐn",
+        targetTranslation = "Naik pesawat tidak diizinkan membawa barang berbahaya.",
+        sentenceWithBlank = "____ 飞机 不 允许 携带 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐:Zuò", "危险品:wēixiǎnpǐn", "飞机:fēijī", "不:bù"),
+        correctAnswer = "坐,危险品",
+        audioToSpeak = "坐飞机不允许携带危险品"
+    ),
+    Exercise(
         id = "u194_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

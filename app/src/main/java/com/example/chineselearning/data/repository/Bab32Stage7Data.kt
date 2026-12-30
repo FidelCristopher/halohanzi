@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab32Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u32_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "孩子长得真快",
+        targetPinyin = "Háizi zhǎng de zhēn kuài",
+        targetTranslation = "Anak-anak tumbuhnya cepat sekali.",
+        dialogueSpeakerText = "你长得很像妈妈",
+        dialogueSpeakerPinyin = "Nǐ zhǎngde hěn xiàng māma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("真:zhēn", "得:de", "长:zhǎng", "孩子:Háizi", "快:kuài"),
+        correctAnswer = "孩子,长,得,真,快",
+        audioToSpeak = "孩子长得真快。"
+    ),
+    Exercise(
+        id = "u32_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你长得很像妈妈",
+        targetPinyin = "Nǐ zhǎngde hěn xiàng māma",
+        targetTranslation = "Wajahmu sangat mirip dengan ibu.",
+        dialogueSpeakerText = "孩子长得真快",
+        dialogueSpeakerPinyin = "Háizi zhǎng de zhēn kuài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "妈妈:māma", "你:Nǐ", "像:xiàng", "长得:zhǎngde"),
+        correctAnswer = "你,长得,很,像,妈妈",
+        audioToSpeak = "你长得很像妈妈。"
+    ),
+    Exercise(
+        id = "u32_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "孩子长得真快",
+        targetPinyin = "Háizi zhǎng de zhēn kuài",
+        targetTranslation = "Anak-anak tumbuhnya cepat sekali.",
+        sentenceWithBlank = "____ 长 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("孩子:Háizi", "快:kuài", "真:zhēn", "得:de"),
+        correctAnswer = "孩子,快",
+        audioToSpeak = "孩子长得真快。"
+    ),
+    Exercise(
+        id = "u32_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你长得很像妈妈",
+        targetPinyin = "Nǐ zhǎngde hěn xiàng māma",
+        targetTranslation = "Wajahmu sangat mirip dengan ibu.",
+        sentenceWithBlank = "____ 长得 很 像 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "妈妈:māma", "很:hěn", "像:xiàng"),
+        correctAnswer = "你,妈妈",
+        audioToSpeak = "你长得很像妈妈。"
+    ),
+    Exercise(
         id = "u32_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u226_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "找了半天钥匙总算在沙发缝里找到了",
+        targetPinyin = "Zhǎo le bàntiān yàoshi zǒngsuàn zài shāfā fèng lǐ zhǎodào le",
+        targetTranslation = "Mencari lama akhirnya kunci ketemu di sela sofa.",
+        dialogueSpeakerText = "爷爷虽然上了岁数但身体依然很硬朗",
+        dialogueSpeakerPinyin = "Yéye suīrán shàng le suìshu dàn shēntǐ yīrán hěn yìnglang",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("沙发:shāfā", "了:le", "总算:zǒngsuàn", "找到:zhǎodào", "钥匙:yàoshi", "里:lǐ", "缝:fèng", "了:le", "在:zài", "半天:bàntiān", "找:Zhǎo"),
+        correctAnswer = "找,了,半天,钥匙,总算,在,沙发,缝,里,找到,了",
+        audioToSpeak = "找了半天钥匙总算在沙发缝里找到了"
+    ),
+    Exercise(
+        id = "u226_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷虽然上了岁数但身体依然很硬朗",
+        targetPinyin = "Yéye suīrán shàng le suìshu dàn shēntǐ yīrán hěn yìnglang",
+        targetTranslation = "Kakek meski sudah lanjut usia tapi badannya tetap bugar.",
+        dialogueSpeakerText = "找了半天钥匙总算在沙发缝里找到了",
+        dialogueSpeakerPinyin = "Zhǎo le bàntiān yàoshi zǒngsuàn zài shāfā fèng lǐ zhǎodào le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("身体:shēntǐ", "虽然:suīrán", "硬朗:yìnglang", "很:hěn", "爷爷:Yéye", "了:le", "岁数:suìshu", "但:dàn", "依然:yīrán", "上:shàng"),
+        correctAnswer = "爷爷,虽然,上,了,岁数,但,身体,依然,很,硬朗",
+        audioToSpeak = "爷爷虽然上了岁数但身体依然很硬朗"
+    ),
+    Exercise(
+        id = "u226_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "找了半天钥匙总算在沙发缝里找到了",
+        targetPinyin = "Zhǎo le bàntiān yàoshi zǒngsuàn zài shāfā fèng lǐ zhǎodào le",
+        targetTranslation = "Mencari lama akhirnya kunci ketemu di sela sofa.",
+        sentenceWithBlank = "____ 了 半天 钥匙 总算 在 沙发 缝 里 找到 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("找:Zhǎo", "了:le", "沙发:shāfā", "总算:zǒngsuàn"),
+        correctAnswer = "找,了",
+        audioToSpeak = "找了半天钥匙总算在沙发缝里找到了"
+    ),
+    Exercise(
+        id = "u226_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷虽然上了岁数但身体依然很硬朗",
+        targetPinyin = "Yéye suīrán shàng le suìshu dàn shēntǐ yīrán hěn yìnglang",
+        targetTranslation = "Kakek meski sudah lanjut usia tapi badannya tetap bugar.",
+        sentenceWithBlank = "____ 虽然 上 了 岁数 但 身体 依然 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "硬朗:yìnglang", "身体:shēntǐ", "虽然:suīrán"),
+        correctAnswer = "爷爷,硬朗",
+        audioToSpeak = "爷爷虽然上了岁数但身体依然很硬朗"
+    ),
+    Exercise(
         id = "u226_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

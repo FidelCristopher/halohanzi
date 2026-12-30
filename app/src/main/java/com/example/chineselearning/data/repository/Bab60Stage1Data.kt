@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u60_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们谈一谈。",
+        targetPinyin = "Wǒmen tán yì tán.",
+        targetTranslation = "Mari kita berbincang sebentar.",
+        dialogueSpeakerText = "大家一起讨论吧。",
+        dialogueSpeakerPinyin = "Dàjiā yìqǐ tǎolùn ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("谈。:tán.", "谈:tán", "一:yì", "我们:Wǒmen"),
+        correctAnswer = "我们,谈,一,谈。",
+        audioToSpeak = "我们谈一谈。"
+    ),
+    Exercise(
+        id = "u60_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家一起讨论吧。",
+        targetPinyin = "Dàjiā yìqǐ tǎolùn ba.",
+        targetTranslation = "Mari semuanya berdiskusi bersama.",
+        dialogueSpeakerText = "我们谈一谈。",
+        dialogueSpeakerPinyin = "Wǒmen tán yì tán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("讨论:tǎolùn", "一起:yìqǐ", "吧。:ba.", "大家:Dàjiā"),
+        correctAnswer = "大家,一起,讨论,吧。",
+        audioToSpeak = "大家一起讨论吧。"
+    ),
+    Exercise(
+        id = "u60_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们谈一谈。",
+        targetPinyin = "Wǒmen tán yì tán.",
+        targetTranslation = "Mari kita berbincang sebentar.",
+        sentenceWithBlank = "____ 谈 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "谈。:tán.", "谈:tán", "一:yì"),
+        correctAnswer = "我们,谈。",
+        audioToSpeak = "我们谈一谈。"
+    ),
+    Exercise(
+        id = "u60_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家一起讨论吧。",
+        targetPinyin = "Dàjiā yìqǐ tǎolùn ba.",
+        targetTranslation = "Mari semuanya berdiskusi bersama.",
+        sentenceWithBlank = "____ 一起 讨论 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "吧。:ba.", "讨论:tǎolùn", "一起:yìqǐ"),
+        correctAnswer = "大家,吧。",
+        audioToSpeak = "大家一起讨论吧。"
+    ),
+    Exercise(
         id = "u60_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

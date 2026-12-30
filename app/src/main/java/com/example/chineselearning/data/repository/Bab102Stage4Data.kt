@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u102_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请来两份面条。",
+        targetPinyin = "Qǐng lái liǎng fèn miàntiáo.",
+        targetTranslation = "Tolong pesan dua porsi mi.",
+        dialogueSpeakerText = "我吃了两片面包。",
+        dialogueSpeakerPinyin = "Wǒ chīle liǎng piàn miànbāo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "来:lái", "面条。:miàntiáo.", "份:fèn", "两:liǎng"),
+        correctAnswer = "请,来,两,份,面条。",
+        audioToSpeak = "请来两份面条。"
+    ),
+    Exercise(
+        id = "u102_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我吃了两片面包。",
+        targetPinyin = "Wǒ chīle liǎng piàn miànbāo.",
+        targetTranslation = "Aku makan dua iris roti.",
+        dialogueSpeakerText = "请来两份面条。",
+        dialogueSpeakerPinyin = "Qǐng lái liǎng fèn miàntiáo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃了:chīle", "两:liǎng", "面包。:miànbāo.", "片:piàn", "我:Wǒ"),
+        correctAnswer = "我,吃了,两,片,面包。",
+        audioToSpeak = "我吃了两片面包。"
+    ),
+    Exercise(
+        id = "u102_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请来两份面条。",
+        targetPinyin = "Qǐng lái liǎng fèn miàntiáo.",
+        targetTranslation = "Tolong pesan dua porsi mi.",
+        sentenceWithBlank = "____ 来 两 份 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "面条。:miàntiáo.", "来:lái", "份:fèn"),
+        correctAnswer = "请,面条。",
+        audioToSpeak = "请来两份面条。"
+    ),
+    Exercise(
+        id = "u102_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我吃了两片面包。",
+        targetPinyin = "Wǒ chīle liǎng piàn miànbāo.",
+        targetTranslation = "Aku makan dua iris roti.",
+        sentenceWithBlank = "____ 吃了 两 片 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "面包。:miànbāo.", "吃了:chīle", "两:liǎng"),
+        correctAnswer = "我,面包。",
+        audioToSpeak = "我吃了两片面包。"
+    ),
+    Exercise(
         id = "u102_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

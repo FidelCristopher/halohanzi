@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab76Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u76_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈喜欢网购。",
+        targetPinyin = "Māma xǐhuan wǎnggòu.",
+        targetTranslation = "Ibu suka belanja daring.",
+        dialogueSpeakerText = "我们今天线上上课。",
+        dialogueSpeakerPinyin = "Wǒmen jīntiān xiànshàng shàngkè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:Māma", "网购。:wǎnggòu.", "喜欢:xǐhuan"),
+        correctAnswer = "妈妈,喜欢,网购。",
+        audioToSpeak = "妈妈喜欢网购。"
+    ),
+    Exercise(
+        id = "u76_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们今天线上上课。",
+        targetPinyin = "Wǒmen jīntiān xiànshàng shàngkè.",
+        targetTranslation = "Hari ini kita belajar secara daring.",
+        dialogueSpeakerText = "妈妈喜欢网购。",
+        dialogueSpeakerPinyin = "Māma xǐhuan wǎnggòu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:jīntiān", "我们:Wǒmen", "上课。:shàngkè.", "线上:xiànshàng"),
+        correctAnswer = "我们,今天,线上,上课。",
+        audioToSpeak = "我们今天线上上课。"
+    ),
+    Exercise(
+        id = "u76_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈喜欢网购。",
+        targetPinyin = "Māma xǐhuan wǎnggòu.",
+        targetTranslation = "Ibu suka belanja daring.",
+        sentenceWithBlank = "____ 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "网购。:wǎnggòu.", "喜欢:xǐhuan", "今天:jīntiān"),
+        correctAnswer = "妈妈,网购。",
+        audioToSpeak = "妈妈喜欢网购。"
+    ),
+    Exercise(
+        id = "u76_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们今天线上上课。",
+        targetPinyin = "Wǒmen jīntiān xiànshàng shàngkè.",
+        targetTranslation = "Hari ini kita belajar secara daring.",
+        sentenceWithBlank = "____ 今天 线上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "上课。:shàngkè.", "今天:jīntiān", "线上:xiànshàng"),
+        correctAnswer = "我们,上课。",
+        audioToSpeak = "我们今天线上上课。"
+    ),
+    Exercise(
         id = "u76_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

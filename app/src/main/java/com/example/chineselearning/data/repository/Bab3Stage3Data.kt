@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab3Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u3_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买五个",
+        targetPinyin = "Wǒ mǎi wǔ gè",
+        targetTranslation = "Saya beli lima buah.",
+        dialogueSpeakerText = "他是一个好人",
+        dialogueSpeakerPinyin = "Tā shì yí gè hǎorén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "买:mǎi", "五:wǔ", "个:gè"),
+        correctAnswer = "我,买,五,个",
+        audioToSpeak = "我买五个。"
+    ),
+    Exercise(
+        id = "u3_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是一个好人",
+        targetPinyin = "Tā shì yí gè hǎorén",
+        targetTranslation = "Dia adalah orang yang baik.",
+        dialogueSpeakerText = "我买五个",
+        dialogueSpeakerPinyin = "Wǒ mǎi wǔ gè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("个:gè", "他:Tā", "是:shì", "好人:hǎorén", "一:yí"),
+        correctAnswer = "他,是,一,个,好人",
+        audioToSpeak = "他是一个好人。"
+    ),
+    Exercise(
+        id = "u3_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买五个",
+        targetPinyin = "Wǒ mǎi wǔ gè",
+        targetTranslation = "Saya beli lima buah.",
+        sentenceWithBlank = "____ 买 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "个:gè", "买:mǎi", "五:wǔ"),
+        correctAnswer = "我,个",
+        audioToSpeak = "我买五个。"
+    ),
+    Exercise(
+        id = "u3_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是一个好人",
+        targetPinyin = "Tā shì yí gè hǎorén",
+        targetTranslation = "Dia adalah orang yang baik.",
+        sentenceWithBlank = "____ 是 一 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "好人:hǎorén", "个:gè", "是:shì"),
+        correctAnswer = "他,好人",
+        audioToSpeak = "他是一个好人。"
+    ),
+    Exercise(
         id = "u3_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

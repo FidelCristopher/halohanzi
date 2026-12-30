@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u134_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请买一张成人票。",
+        targetPinyin = "Qǐng mǎi yìzhāng chéngrén piào.",
+        targetTranslation = "Tolong beli satu tiket dewasa.",
+        dialogueSpeakerText = "爷爷年纪已经大了。",
+        dialogueSpeakerPinyin = "Yéye niánjì yǐjīng dàle.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("买:mǎi", "请:Qǐng", "票。:piào.", "一张:yìzhāng", "成人:chéngrén"),
+        correctAnswer = "请,买,一张,成人,票。",
+        audioToSpeak = "请买一张成人票。"
+    ),
+    Exercise(
+        id = "u134_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷年纪已经大了。",
+        targetPinyin = "Yéye niánjì yǐjīng dàle.",
+        targetTranslation = "Usia kakek sudah tua.",
+        dialogueSpeakerText = "请买一张成人票。",
+        dialogueSpeakerPinyin = "Qǐng mǎi yìzhāng chéngrén piào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("年纪:niánjì", "大了。:dàle.", "已经:yǐjīng", "爷爷:Yéye"),
+        correctAnswer = "爷爷,年纪,已经,大了。",
+        audioToSpeak = "爷爷年纪已经大了。"
+    ),
+    Exercise(
+        id = "u134_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请买一张成人票。",
+        targetPinyin = "Qǐng mǎi yìzhāng chéngrén piào.",
+        targetTranslation = "Tolong beli satu tiket dewasa.",
+        sentenceWithBlank = "____ 买 一张 成人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "票。:piào.", "买:mǎi", "一张:yìzhāng"),
+        correctAnswer = "请,票。",
+        audioToSpeak = "请买一张成人票。"
+    ),
+    Exercise(
+        id = "u134_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷年纪已经大了。",
+        targetPinyin = "Yéye niánjì yǐjīng dàle.",
+        targetTranslation = "Usia kakek sudah tua.",
+        sentenceWithBlank = "____ 年纪 已经 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "大了。:dàle.", "年纪:niánjì", "已经:yǐjīng"),
+        correctAnswer = "爷爷,大了。",
+        audioToSpeak = "爷爷年纪已经大了。"
+    ),
+    Exercise(
         id = "u134_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

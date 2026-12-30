@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u85_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我住在东部。",
+        targetPinyin = "Wǒ zhù zài dōngbù.",
+        targetTranslation = "Saya tinggal di bagian timur.",
+        dialogueSpeakerText = "西部有很多高山。",
+        dialogueSpeakerPinyin = "Xībù yǒu hěnduō gāoshān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("东部。:dōngbù.", "我:Wǒ", "在:zài", "住:zhù"),
+        correctAnswer = "我,住,在,东部。",
+        audioToSpeak = "我住在东部。"
+    ),
+    Exercise(
+        id = "u85_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "西部有很多高山。",
+        targetPinyin = "Xībù yǒu hěnduō gāoshān.",
+        targetTranslation = "Di bagian barat ada banyak gunung tinggi.",
+        dialogueSpeakerText = "我住在东部。",
+        dialogueSpeakerPinyin = "Wǒ zhù zài dōngbù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "很多:hěnduō", "西部:Xībù", "高山。:gāoshān."),
+        correctAnswer = "西部,有,很多,高山。",
+        audioToSpeak = "西部有很多高山。"
+    ),
+    Exercise(
+        id = "u85_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我住在东部。",
+        targetPinyin = "Wǒ zhù zài dōngbù.",
+        targetTranslation = "Saya tinggal di bagian timur.",
+        sentenceWithBlank = "____ 住 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "东部。:dōngbù.", "在:zài", "住:zhù"),
+        correctAnswer = "我,东部。",
+        audioToSpeak = "我住在东部。"
+    ),
+    Exercise(
+        id = "u85_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "西部有很多高山。",
+        targetPinyin = "Xībù yǒu hěnduō gāoshān.",
+        targetTranslation = "Di bagian barat ada banyak gunung tinggi.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("西部:Xībù", "高山。:gāoshān.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "西部,高山。",
+        audioToSpeak = "西部有很多高山。"
+    ),
+    Exercise(
         id = "u85_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

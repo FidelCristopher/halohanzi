@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u53_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的中文越说越好",
+        targetPinyin = "Nǐde Zhōngwén yuèshuō yuè hǎo",
+        targetTranslation = "Bahasa Mandarinmu makin lama makin lancar.",
+        dialogueSpeakerText = "这家店菜好吃而且便宜",
+        dialogueSpeakerPinyin = "Zhèjiā diàncài hǎochī érqiě piányi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("中文:Zhōngwén", "越:yuè", "好:hǎo", "越说:yuèshuō", "你的:Nǐde"),
+        correctAnswer = "你的,中文,越说,越,好",
+        audioToSpeak = "你的中文越说越好。"
+    ),
+    Exercise(
+        id = "u53_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店菜好吃而且便宜",
+        targetPinyin = "Zhèjiā diàncài hǎochī érqiě piányi",
+        targetTranslation = "Masakan kedai ini enak sekaligus murah.",
+        dialogueSpeakerText = "你的中文越说越好",
+        dialogueSpeakerPinyin = "Nǐde Zhōngwén yuèshuō yuè hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("便宜:piányi", "店菜:diàncài", "这家:Zhèjiā", "好吃:hǎochī", "而且:érqiě"),
+        correctAnswer = "这家,店菜,好吃,而且,便宜",
+        audioToSpeak = "这家店菜好吃而且便宜。"
+    ),
+    Exercise(
+        id = "u53_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的中文越说越好",
+        targetPinyin = "Nǐde Zhōngwén yuèshuō yuè hǎo",
+        targetTranslation = "Bahasa Mandarinmu makin lama makin lancar.",
+        sentenceWithBlank = "____ 中文 越说 越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "好:hǎo", "中文:Zhōngwén", "越:yuè"),
+        correctAnswer = "你的,好",
+        audioToSpeak = "你的中文越说越好。"
+    ),
+    Exercise(
+        id = "u53_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店菜好吃而且便宜",
+        targetPinyin = "Zhèjiā diàncài hǎochī érqiě piányi",
+        targetTranslation = "Masakan kedai ini enak sekaligus murah.",
+        sentenceWithBlank = "____ 店菜 好吃 而且 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "便宜:piányi", "店菜:diàncài", "好吃:hǎochī"),
+        correctAnswer = "这家,便宜",
+        audioToSpeak = "这家店菜好吃而且便宜。"
+    ),
+    Exercise(
         id = "u53_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

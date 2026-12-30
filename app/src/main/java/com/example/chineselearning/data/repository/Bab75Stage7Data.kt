@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u75_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "三天内完成。",
+        targetPinyin = "Sān tiān nèi wánchéng.",
+        targetTranslation = "Selesai dalam tiga hari.",
+        dialogueSpeakerText = "至少等半小时。",
+        dialogueSpeakerPinyin = "Zhìshǎo děng bàn xiǎoshí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("完成。:wánchéng.", "三:Sān", "天:tiān", "内:nèi"),
+        correctAnswer = "三,天,内,完成。",
+        audioToSpeak = "三天内完成。"
+    ),
+    Exercise(
+        id = "u75_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "至少等半小时。",
+        targetPinyin = "Zhìshǎo děng bàn xiǎoshí.",
+        targetTranslation = "Setidaknya tunggu setengah jam.",
+        dialogueSpeakerText = "三天内完成。",
+        dialogueSpeakerPinyin = "Sān tiān nèi wánchéng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("小时。:xiǎoshí.", "半:bàn", "至少:Zhìshǎo", "等:děng"),
+        correctAnswer = "至少,等,半,小时。",
+        audioToSpeak = "至少等半小时。"
+    ),
+    Exercise(
+        id = "u75_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "三天内完成。",
+        targetPinyin = "Sān tiān nèi wánchéng.",
+        targetTranslation = "Selesai dalam tiga hari.",
+        sentenceWithBlank = "____ 天 内 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("三:Sān", "完成。:wánchéng.", "天:tiān", "内:nèi"),
+        correctAnswer = "三,完成。",
+        audioToSpeak = "三天内完成。"
+    ),
+    Exercise(
+        id = "u75_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "至少等半小时。",
+        targetPinyin = "Zhìshǎo děng bàn xiǎoshí.",
+        targetTranslation = "Setidaknya tunggu setengah jam.",
+        sentenceWithBlank = "____ 等 半 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("至少:Zhìshǎo", "小时。:xiǎoshí.", "半:bàn", "等:děng"),
+        correctAnswer = "至少,小时。",
+        audioToSpeak = "至少等半小时。"
+    ),
+    Exercise(
         id = "u75_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u138_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别经常熬夜。",
+        targetPinyin = "Bié jīngcháng áoyè.",
+        targetTranslation = "Jangan sering begadang.",
+        dialogueSpeakerText = "这个游戏很刺激。",
+        dialogueSpeakerPinyin = "Zhège yóuxì hěn cìjī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("熬夜。:áoyè.", "经常:jīngcháng", "别:Bié"),
+        correctAnswer = "别,经常,熬夜。",
+        audioToSpeak = "别经常熬夜。"
+    ),
+    Exercise(
+        id = "u138_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个游戏很刺激。",
+        targetPinyin = "Zhège yóuxì hěn cìjī.",
+        targetTranslation = "Permainan ini sangat seru.",
+        dialogueSpeakerText = "别经常熬夜。",
+        dialogueSpeakerPinyin = "Bié jīngcháng áoyè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:Zhège", "很:hěn", "游戏:yóuxì", "刺激。:cìjī."),
+        correctAnswer = "这个,游戏,很,刺激。",
+        audioToSpeak = "这个游戏很刺激。"
+    ),
+    Exercise(
+        id = "u138_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别经常熬夜。",
+        targetPinyin = "Bié jīngcháng áoyè.",
+        targetTranslation = "Jangan sering begadang.",
+        sentenceWithBlank = "____ 经常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "熬夜。:áoyè.", "经常:jīngcháng", "这个:Zhège"),
+        correctAnswer = "别,熬夜。",
+        audioToSpeak = "别经常熬夜。"
+    ),
+    Exercise(
+        id = "u138_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个游戏很刺激。",
+        targetPinyin = "Zhège yóuxì hěn cìjī.",
+        targetTranslation = "Permainan ini sangat seru.",
+        sentenceWithBlank = "____ 游戏 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "刺激。:cìjī.", "很:hěn", "游戏:yóuxì"),
+        correctAnswer = "这个,刺激。",
+        audioToSpeak = "这个游戏很刺激。"
+    ),
+    Exercise(
         id = "u138_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

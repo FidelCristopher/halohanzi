@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab197Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u197_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老百姓最关心的就是衣食住行",
+        targetPinyin = "Lǎobǎixìng zuì guānxīn de jiùshì yīshízhùxíng",
+        targetTranslation = "Yang paling diperhatikan warga adalah kebutuhan pokok sehari-hari.",
+        dialogueSpeakerText = "这家店的家居用品风格很简约",
+        dialogueSpeakerPinyin = "Zhè jiā diàn de jiājū yòngpǐn fēnggé hěn jiǎnyuē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("最:zuì", "的:de", "关心:guānxīn", "就是:jiùshì", "衣食住行:yīshízhùxíng", "老百姓:Lǎobǎixìng"),
+        correctAnswer = "老百姓,最,关心,的,就是,衣食住行",
+        audioToSpeak = "老百姓最关心的就是衣食住行"
+    ),
+    Exercise(
+        id = "u197_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店的家居用品风格很简约",
+        targetPinyin = "Zhè jiā diàn de jiājū yòngpǐn fēnggé hěn jiǎnyuē",
+        targetTranslation = "Perlengkapan rumah toko ini bergaya sangat minimalis.",
+        dialogueSpeakerText = "老百姓最关心的就是衣食住行",
+        dialogueSpeakerPinyin = "Lǎobǎixìng zuì guānxīn de jiùshì yīshízhùxíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "的:de", "家居:jiājū", "风格:fēnggé", "简约:jiǎnyuē", "家:jiā", "用品:yòngpǐn", "很:hěn", "店:diàn"),
+        correctAnswer = "这,家,店,的,家居,用品,风格,很,简约",
+        audioToSpeak = "这家店的家居用品风格很简约"
+    ),
+    Exercise(
+        id = "u197_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老百姓最关心的就是衣食住行",
+        targetPinyin = "Lǎobǎixìng zuì guānxīn de jiùshì yīshízhùxíng",
+        targetTranslation = "Yang paling diperhatikan warga adalah kebutuhan pokok sehari-hari.",
+        sentenceWithBlank = "____ 最 关心 的 就是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老百姓:Lǎobǎixìng", "衣食住行:yīshízhùxíng", "最:zuì", "的:de"),
+        correctAnswer = "老百姓,衣食住行",
+        audioToSpeak = "老百姓最关心的就是衣食住行"
+    ),
+    Exercise(
+        id = "u197_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店的家居用品风格很简约",
+        targetPinyin = "Zhè jiā diàn de jiājū yòngpǐn fēnggé hěn jiǎnyuē",
+        targetTranslation = "Perlengkapan rumah toko ini bergaya sangat minimalis.",
+        sentenceWithBlank = "____ 家 店 的 家居 用品 风格 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "简约:jiǎnyuē", "的:de", "家居:jiājū"),
+        correctAnswer = "这,简约",
+        audioToSpeak = "这家店的家居用品风格很简约"
+    ),
+    Exercise(
         id = "u197_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

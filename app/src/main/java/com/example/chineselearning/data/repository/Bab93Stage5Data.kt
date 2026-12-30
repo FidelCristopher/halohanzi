@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u93_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我对自己有信心。",
+        targetPinyin = "Wǒ duì zìjǐ yǒu xìnxīn.",
+        targetTranslation = "Saya percaya diri pada diri sendiri.",
+        dialogueSpeakerText = "首先我们要准备好。",
+        dialogueSpeakerPinyin = "Shǒuxiān wǒmen yào zhǔnbèi hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "对:duì", "我:Wǒ", "信心。:xìnxīn.", "自己:zìjǐ"),
+        correctAnswer = "我,对,自己,有,信心。",
+        audioToSpeak = "我对自己有信心。"
+    ),
+    Exercise(
+        id = "u93_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "首先我们要准备好。",
+        targetPinyin = "Shǒuxiān wǒmen yào zhǔnbèi hǎo.",
+        targetTranslation = "Pertama-tama kita harus bersiap dengan baik.",
+        dialogueSpeakerText = "我对自己有信心。",
+        dialogueSpeakerPinyin = "Wǒ duì zìjǐ yǒu xìnxīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好。:hǎo.", "要:yào", "准备:zhǔnbèi", "我们:wǒmen", "首先:Shǒuxiān"),
+        correctAnswer = "首先,我们,要,准备,好。",
+        audioToSpeak = "首先我们要准备好。"
+    ),
+    Exercise(
+        id = "u93_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我对自己有信心。",
+        targetPinyin = "Wǒ duì zìjǐ yǒu xìnxīn.",
+        targetTranslation = "Saya percaya diri pada diri sendiri.",
+        sentenceWithBlank = "____ 对 自己 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "信心。:xìnxīn.", "有:yǒu", "对:duì"),
+        correctAnswer = "我,信心。",
+        audioToSpeak = "我对自己有信心。"
+    ),
+    Exercise(
+        id = "u93_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "首先我们要准备好。",
+        targetPinyin = "Shǒuxiān wǒmen yào zhǔnbèi hǎo.",
+        targetTranslation = "Pertama-tama kita harus bersiap dengan baik.",
+        sentenceWithBlank = "____ 我们 要 准备 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("首先:Shǒuxiān", "好。:hǎo.", "要:yào", "准备:zhǔnbèi"),
+        correctAnswer = "首先,好。",
+        audioToSpeak = "首先我们要准备好。"
+    ),
+    Exercise(
         id = "u93_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

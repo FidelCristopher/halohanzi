@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab61Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u61_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "李教授很有名。",
+        targetPinyin = "Lǐ jiàoshòu hěn yǒumíng.",
+        targetTranslation = "Profesor Li sangat terkenal.",
+        dialogueSpeakerText = "课堂里很安静。",
+        dialogueSpeakerPinyin = "Kètáng lǐ hěn ānjìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有名。:yǒumíng.", "李:Lǐ", "很:hěn", "教授:jiàoshòu"),
+        correctAnswer = "李,教授,很,有名。",
+        audioToSpeak = "李教授很有名。"
+    ),
+    Exercise(
+        id = "u61_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "课堂里很安静。",
+        targetPinyin = "Kètáng lǐ hěn ānjìng.",
+        targetTranslation = "Di dalam ruang kelas sangat tenang.",
+        dialogueSpeakerText = "李教授很有名。",
+        dialogueSpeakerPinyin = "Lǐ jiàoshòu hěn yǒumíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "里:lǐ", "课堂:Kètáng", "安静。:ānjìng."),
+        correctAnswer = "课堂,里,很,安静。",
+        audioToSpeak = "课堂里很安静。"
+    ),
+    Exercise(
+        id = "u61_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "李教授很有名。",
+        targetPinyin = "Lǐ jiàoshòu hěn yǒumíng.",
+        targetTranslation = "Profesor Li sangat terkenal.",
+        sentenceWithBlank = "____ 教授 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("李:Lǐ", "有名。:yǒumíng.", "很:hěn", "教授:jiàoshòu"),
+        correctAnswer = "李,有名。",
+        audioToSpeak = "李教授很有名。"
+    ),
+    Exercise(
+        id = "u61_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "课堂里很安静。",
+        targetPinyin = "Kètáng lǐ hěn ānjìng.",
+        targetTranslation = "Di dalam ruang kelas sangat tenang.",
+        sentenceWithBlank = "____ 里 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("课堂:Kètáng", "安静。:ānjìng.", "很:hěn", "里:lǐ"),
+        correctAnswer = "课堂,安静。",
+        audioToSpeak = "课堂里很安静。"
+    ),
+    Exercise(
         id = "u61_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

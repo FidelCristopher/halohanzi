@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u16_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太晚了不要熬夜",
+        targetPinyin = "Tài wǎn le búyào áoyè",
+        targetTranslation = "Sudah larut, jangan begadang.",
+        dialogueSpeakerText = "你说得很对",
+        dialogueSpeakerPinyin = "Nǐ shuō de hěn duì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("太:Tài", "了:le", "不要:búyào", "晚:wǎn", "熬夜:áoyè"),
+        correctAnswer = "太,晚,了,不要,熬夜",
+        audioToSpeak = "太晚了不要熬夜。"
+    ),
+    Exercise(
+        id = "u16_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你说得很对",
+        targetPinyin = "Nǐ shuō de hěn duì",
+        targetTranslation = "Yang kamu katakan sangat benar.",
+        dialogueSpeakerText = "太晚了不要熬夜",
+        dialogueSpeakerPinyin = "Tài wǎn le búyào áoyè",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:Nǐ", "很:hěn", "得:de", "对:duì", "说:shuō"),
+        correctAnswer = "你,说,得,很,对",
+        audioToSpeak = "你说得很对。"
+    ),
+    Exercise(
+        id = "u16_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太晚了不要熬夜",
+        targetPinyin = "Tài wǎn le búyào áoyè",
+        targetTranslation = "Sudah larut, jangan begadang.",
+        sentenceWithBlank = "____ 晚 了 不要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太:Tài", "熬夜:áoyè", "了:le", "不要:búyào"),
+        correctAnswer = "太,熬夜",
+        audioToSpeak = "太晚了不要熬夜。"
+    ),
+    Exercise(
+        id = "u16_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你说得很对",
+        targetPinyin = "Nǐ shuō de hěn duì",
+        targetTranslation = "Yang kamu katakan sangat benar.",
+        sentenceWithBlank = "____ 说 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "对:duì", "很:hěn", "得:de"),
+        correctAnswer = "你,对",
+        audioToSpeak = "你说得很对。"
+    ),
+    Exercise(
         id = "u16_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

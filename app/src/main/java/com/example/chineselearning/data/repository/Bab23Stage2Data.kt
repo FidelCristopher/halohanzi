@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab23Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u23_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐明年出国留学",
+        targetPinyin = "Jiějie míngtiān chūguó liúxué",
+        targetTranslation = "Kakak tahun depan kuliah ke luar negeri.",
+        dialogueSpeakerText = "我们去机场接爸爸",
+        dialogueSpeakerPinyin = "Wǒmen qù jīchǎng jiē bàba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明年:míngtiān", "姐姐:Jiějie", "留学:liúxué", "出国:chūguó"),
+        correctAnswer = "姐姐,明年,出国,留学",
+        audioToSpeak = "姐姐明年出国留学。"
+    ),
+    Exercise(
+        id = "u23_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去机场接爸爸",
+        targetPinyin = "Wǒmen qù jīchǎng jiē bàba",
+        targetTranslation = "Kami pergi ke bandara menjemput ayah.",
+        dialogueSpeakerText = "姐姐明年出国留学",
+        dialogueSpeakerPinyin = "Jiějie míngtiān chūguó liúxué",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "机场:jīchǎng", "去:qù", "接:jiē", "爸爸:bàba"),
+        correctAnswer = "我们,去,机场,接,爸爸",
+        audioToSpeak = "我们去机场接爸爸。"
+    ),
+    Exercise(
+        id = "u23_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐明年出国留学",
+        targetPinyin = "Jiějie míngtiān chūguó liúxué",
+        targetTranslation = "Kakak tahun depan kuliah ke luar negeri.",
+        sentenceWithBlank = "____ 明年 出国 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "留学:liúxué", "明年:míngtiān", "出国:chūguó"),
+        correctAnswer = "姐姐,留学",
+        audioToSpeak = "姐姐明年出国留学。"
+    ),
+    Exercise(
+        id = "u23_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去机场接爸爸",
+        targetPinyin = "Wǒmen qù jīchǎng jiē bàba",
+        targetTranslation = "Kami pergi ke bandara menjemput ayah.",
+        sentenceWithBlank = "____ 去 机场 接 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "爸爸:bàba", "机场:jīchǎng", "去:qù"),
+        correctAnswer = "我们,爸爸",
+        audioToSpeak = "我们去机场接爸爸。"
+    ),
+    Exercise(
         id = "u23_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

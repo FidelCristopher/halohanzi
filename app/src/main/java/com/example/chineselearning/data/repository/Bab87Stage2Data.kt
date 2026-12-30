@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab87Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u87_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐喜欢打排球。",
+        targetPinyin = "Jiějie xǐhuan dǎ páiqiú.",
+        targetTranslation = "Kakak perempuan suka bermain bola voli.",
+        dialogueSpeakerText = "周末有什么活动？",
+        dialogueSpeakerPinyin = "Zhōumò yǒu shénme huódòng?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "排球。:páiqiú.", "打:dǎ", "姐姐:Jiějie"),
+        correctAnswer = "姐姐,喜欢,打,排球。",
+        audioToSpeak = "姐姐喜欢打排球。"
+    ),
+    Exercise(
+        id = "u87_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末有什么活动？",
+        targetPinyin = "Zhōumò yǒu shénme huódòng?",
+        targetTranslation = "Akhir pekan ada aktivitas apa?",
+        dialogueSpeakerText = "姐姐喜欢打排球。",
+        dialogueSpeakerPinyin = "Jiějie xǐhuan dǎ páiqiú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "什么:shénme", "周末:Zhōumò", "活动？:huódòng?"),
+        correctAnswer = "周末,有,什么,活动？",
+        audioToSpeak = "周末有什么活动？"
+    ),
+    Exercise(
+        id = "u87_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐喜欢打排球。",
+        targetPinyin = "Jiějie xǐhuan dǎ páiqiú.",
+        targetTranslation = "Kakak perempuan suka bermain bola voli.",
+        sentenceWithBlank = "____ 喜欢 打 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "排球。:páiqiú.", "喜欢:xǐhuan", "打:dǎ"),
+        correctAnswer = "姐姐,排球。",
+        audioToSpeak = "姐姐喜欢打排球。"
+    ),
+    Exercise(
+        id = "u87_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末有什么活动？",
+        targetPinyin = "Zhōumò yǒu shénme huódòng?",
+        targetTranslation = "Akhir pekan ada aktivitas apa?",
+        sentenceWithBlank = "____ 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "活动？:huódòng?", "有:yǒu", "什么:shénme"),
+        correctAnswer = "周末,活动？",
+        audioToSpeak = "周末有什么活动？"
+    ),
+    Exercise(
         id = "u87_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

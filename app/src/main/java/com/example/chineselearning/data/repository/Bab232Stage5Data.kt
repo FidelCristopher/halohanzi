@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u232_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "白雪覆盖了整个小村庄",
+        targetPinyin = "Báixuě fùgài le zhěnggè xiǎo cūnzhuāng",
+        targetTranslation = "Salju putih menutupi seluruh desa kecil itu.",
+        dialogueSpeakerText = "快考试了他加倍努力复习",
+        dialogueSpeakerPinyin = "Kuài kǎoshì le tā jiābèi nǔlì fùxí",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "整个:zhěnggè", "小:xiǎo", "村庄:cūnzhuāng", "白雪:Báixuě", "覆盖:fùgài"),
+        correctAnswer = "白雪,覆盖,了,整个,小,村庄",
+        audioToSpeak = "白雪覆盖了整个小村庄。"
+    ),
+    Exercise(
+        id = "u232_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快考试了他加倍努力复习",
+        targetPinyin = "Kuài kǎoshì le tā jiābèi nǔlì fùxí",
+        targetTranslation = "Ujian sudah dekat, dia belajar lebih giat berlipat ganda.",
+        dialogueSpeakerText = "白雪覆盖了整个小村庄",
+        dialogueSpeakerPinyin = "Báixuě fùgài le zhěnggè xiǎo cūnzhuāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "复习:fùxí", "加倍:jiābèi", "他:tā", "努力:nǔlì", "快:Kuài", "考试:kǎoshì"),
+        correctAnswer = "快,考试,了,他,加倍,努力,复习",
+        audioToSpeak = "快考试了他加倍努力复习。"
+    ),
+    Exercise(
+        id = "u232_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "白雪覆盖了整个小村庄",
+        targetPinyin = "Báixuě fùgài le zhěnggè xiǎo cūnzhuāng",
+        targetTranslation = "Salju putih menutupi seluruh desa kecil itu.",
+        sentenceWithBlank = "____ 覆盖 了 整个 小 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("白雪:Báixuě", "村庄:cūnzhuāng", "了:le", "整个:zhěnggè"),
+        correctAnswer = "白雪,村庄",
+        audioToSpeak = "白雪覆盖了整个小村庄。"
+    ),
+    Exercise(
+        id = "u232_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快考试了他加倍努力复习",
+        targetPinyin = "Kuài kǎoshì le tā jiābèi nǔlì fùxí",
+        targetTranslation = "Ujian sudah dekat, dia belajar lebih giat berlipat ganda.",
+        sentenceWithBlank = "____ 考试 了 他 加倍 努力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "复习:fùxí", "了:le", "加倍:jiābèi"),
+        correctAnswer = "快,复习",
+        audioToSpeak = "快考试了他加倍努力复习。"
+    ),
+    Exercise(
         id = "u232_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

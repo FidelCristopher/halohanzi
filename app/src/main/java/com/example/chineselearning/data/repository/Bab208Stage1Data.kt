@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab208Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u208_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "勤洗手可以有效减少病毒传播",
+        targetPinyin = "Qín xǐshǒu kěyǐ yǒuxiào jiǎnshǎo bìngdú chuánbō",
+        targetTranslation = "Rajin mencuci tangan efektif mengurangi penyebaran virus.",
+        dialogueSpeakerText = "生肉和熟食要分开切防止细菌交叉",
+        dialogueSpeakerPinyin = "Shēng ròu hé shúshí yào fēnkāi qiē fángzhǐ xìjūn jiāochā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("病毒:bìngdú", "传播:chuánbō", "有效:yǒuxiào", "勤:Qín", "洗手:xǐshǒu", "可以:kěyǐ", "减少:jiǎnshǎo"),
+        correctAnswer = "勤,洗手,可以,有效,减少,病毒,传播",
+        audioToSpeak = "勤洗手可以有效减少病毒传播"
+    ),
+    Exercise(
+        id = "u208_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "生肉和熟食要分开切防止细菌交叉",
+        targetPinyin = "Shēng ròu hé shúshí yào fēnkāi qiē fángzhǐ xìjūn jiāochā",
+        targetTranslation = "Daging mentah dan makanan matang harus dipotong terpisah cegah bakteri.",
+        dialogueSpeakerText = "勤洗手可以有效减少病毒传播",
+        dialogueSpeakerPinyin = "Qín xǐshǒu kěyǐ yǒuxiào jiǎnshǎo bìngdú chuánbō",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("肉:ròu", "分开:fēnkāi", "交叉:jiāochā", "和:hé", "防止:fángzhǐ", "要:yào", "生:Shēng", "细菌:xìjūn", "切:qiē", "熟食:shúshí"),
+        correctAnswer = "生,肉,和,熟食,要,分开,切,防止,细菌,交叉",
+        audioToSpeak = "生肉和熟食要分开切防止细菌交叉"
+    ),
+    Exercise(
+        id = "u208_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "勤洗手可以有效减少病毒传播",
+        targetPinyin = "Qín xǐshǒu kěyǐ yǒuxiào jiǎnshǎo bìngdú chuánbō",
+        targetTranslation = "Rajin mencuci tangan efektif mengurangi penyebaran virus.",
+        sentenceWithBlank = "____ 洗手 可以 有效 减少 病毒 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("勤:Qín", "传播:chuánbō", "病毒:bìngdú", "有效:yǒuxiào"),
+        correctAnswer = "勤,传播",
+        audioToSpeak = "勤洗手可以有效减少病毒传播"
+    ),
+    Exercise(
+        id = "u208_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "生肉和熟食要分开切防止细菌交叉",
+        targetPinyin = "Shēng ròu hé shúshí yào fēnkāi qiē fángzhǐ xìjūn jiāochā",
+        targetTranslation = "Daging mentah dan makanan matang harus dipotong terpisah cegah bakteri.",
+        sentenceWithBlank = "____ 肉 和 熟食 要 分开 切 防止 细菌 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("生:Shēng", "交叉:jiāochā", "肉:ròu", "分开:fēnkāi"),
+        correctAnswer = "生,交叉",
+        audioToSpeak = "生肉和熟食要分开切防止细菌交叉"
+    ),
+    Exercise(
         id = "u208_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

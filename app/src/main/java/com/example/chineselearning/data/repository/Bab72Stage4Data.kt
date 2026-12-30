@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u72_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请进入会议室。",
+        targetPinyin = "Qǐng jìnrù huìyìshì.",
+        targetTranslation = "Silakan masuk ke ruang rapat.",
+        dialogueSpeakerText = "比赛正在进行。",
+        dialogueSpeakerPinyin = "Bǐsài zhèngzài jìnxíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "会议室。:huìyìshì.", "进入:jìnrù"),
+        correctAnswer = "请,进入,会议室。",
+        audioToSpeak = "请进入会议室。"
+    ),
+    Exercise(
+        id = "u72_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛正在进行。",
+        targetPinyin = "Bǐsài zhèngzài jìnxíng.",
+        targetTranslation = "Pertandingan sedang berlangsung.",
+        dialogueSpeakerText = "请进入会议室。",
+        dialogueSpeakerPinyin = "Qǐng jìnrù huìyìshì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "进行。:jìnxíng.", "比赛:Bǐsài"),
+        correctAnswer = "比赛,正在,进行。",
+        audioToSpeak = "比赛正在进行。"
+    ),
+    Exercise(
+        id = "u72_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请进入会议室。",
+        targetPinyin = "Qǐng jìnrù huìyìshì.",
+        targetTranslation = "Silakan masuk ke ruang rapat.",
+        sentenceWithBlank = "____ 进入 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "会议室。:huìyìshì.", "进入:jìnrù", "正在:zhèngzài"),
+        correctAnswer = "请,会议室。",
+        audioToSpeak = "请进入会议室。"
+    ),
+    Exercise(
+        id = "u72_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛正在进行。",
+        targetPinyin = "Bǐsài zhèngzài jìnxíng.",
+        targetTranslation = "Pertandingan sedang berlangsung.",
+        sentenceWithBlank = "____ 正在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "进行。:jìnxíng.", "正在:zhèngzài", "请:Qǐng"),
+        correctAnswer = "比赛,进行。",
+        audioToSpeak = "比赛正在进行。"
+    ),
+    Exercise(
         id = "u72_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

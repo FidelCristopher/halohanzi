@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab151Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u151_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请先登记信息。",
+        targetPinyin = "Qǐng xiān dēngjì xìnxī.",
+        targetTranslation = "Tolong daftarkan informasi dulu.",
+        dialogueSpeakerText = "我注册了新账号。",
+        dialogueSpeakerPinyin = "Wǒ zhùcè le xīn zhànghào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("先:xiān", "请:Qǐng", "信息。:xìnxī.", "登记:dēngjì"),
+        correctAnswer = "请,先,登记,信息。",
+        audioToSpeak = "请先登记信息。"
+    ),
+    Exercise(
+        id = "u151_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我注册了新账号。",
+        targetPinyin = "Wǒ zhùcè le xīn zhànghào.",
+        targetTranslation = "Saya sudah mendaftar akun baru.",
+        dialogueSpeakerText = "请先登记信息。",
+        dialogueSpeakerPinyin = "Qǐng xiān dēngjì xìnxī.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "注册:zhùcè", "账号。:zhànghào.", "我:Wǒ", "了:le"),
+        correctAnswer = "我,注册,了,新,账号。",
+        audioToSpeak = "我注册了新账号。"
+    ),
+    Exercise(
+        id = "u151_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请先登记信息。",
+        targetPinyin = "Qǐng xiān dēngjì xìnxī.",
+        targetTranslation = "Tolong daftarkan informasi dulu.",
+        sentenceWithBlank = "____ 先 登记 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "信息。:xìnxī.", "先:xiān", "登记:dēngjì"),
+        correctAnswer = "请,信息。",
+        audioToSpeak = "请先登记信息。"
+    ),
+    Exercise(
+        id = "u151_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我注册了新账号。",
+        targetPinyin = "Wǒ zhùcè le xīn zhànghào.",
+        targetTranslation = "Saya sudah mendaftar akun baru.",
+        sentenceWithBlank = "____ 注册 了 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "账号。:zhànghào.", "新:xīn", "注册:zhùcè"),
+        correctAnswer = "我,账号。",
+        audioToSpeak = "我注册了新账号。"
+    ),
+    Exercise(
         id = "u151_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

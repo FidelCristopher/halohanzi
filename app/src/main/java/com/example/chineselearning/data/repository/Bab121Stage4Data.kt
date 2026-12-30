@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab121Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u121_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个城市人口很多。",
+        targetPinyin = "Zhège chéngshì rénkǒu hěn duō.",
+        targetTranslation = "Populasi kota ini sangat banyak.",
+        dialogueSpeakerText = "路上行人非常多。",
+        dialogueSpeakerPinyin = "Lùshàng xíngrén fēicháng duō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "这个:Zhège", "城市:chéngshì", "人口:rénkǒu", "多。:duō."),
+        correctAnswer = "这个,城市,人口,很,多。",
+        audioToSpeak = "这个城市人口很多。"
+    ),
+    Exercise(
+        id = "u121_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "路上行人非常多。",
+        targetPinyin = "Lùshàng xíngrén fēicháng duō.",
+        targetTranslation = "Pejalan kaki di jalan sangat banyak.",
+        dialogueSpeakerText = "这个城市人口很多。",
+        dialogueSpeakerPinyin = "Zhège chéngshì rénkǒu hěn duō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("非常:fēicháng", "多。:duō.", "行人:xíngrén", "路上:Lùshàng"),
+        correctAnswer = "路上,行人,非常,多。",
+        audioToSpeak = "路上行人非常多。"
+    ),
+    Exercise(
+        id = "u121_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个城市人口很多。",
+        targetPinyin = "Zhège chéngshì rénkǒu hěn duō.",
+        targetTranslation = "Populasi kota ini sangat banyak.",
+        sentenceWithBlank = "____ 城市 人口 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "多。:duō.", "很:hěn", "城市:chéngshì"),
+        correctAnswer = "这个,多。",
+        audioToSpeak = "这个城市人口很多。"
+    ),
+    Exercise(
+        id = "u121_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "路上行人非常多。",
+        targetPinyin = "Lùshàng xíngrén fēicháng duō.",
+        targetTranslation = "Pejalan kaki di jalan sangat banyak.",
+        sentenceWithBlank = "____ 行人 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("路上:Lùshàng", "多。:duō.", "非常:fēicháng", "行人:xíngrén"),
+        correctAnswer = "路上,多。",
+        audioToSpeak = "路上行人非常多。"
+    ),
+    Exercise(
         id = "u121_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

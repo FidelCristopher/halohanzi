@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u270_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "咖啡馆安静的角落很适合看书和写字",
+        targetPinyin = "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì",
+        targetTranslation = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.",
+        dialogueSpeakerText = "规律运动和乐观心态能有效延缓衰老",
+        dialogueSpeakerPinyin = "Guīlǜ yùndònghé lèguān xīntài néng yǒuxiào yánhuǎn shuāilǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "和:hé", "看书:kànshū", "安静的:ānjìngde", "角落:jiǎoluò", "适合:shìhé", "咖啡馆:Kāfēiguǎn", "写字:xiězì"),
+        correctAnswer = "咖啡馆,安静的,角落,很,适合,看书,和,写字",
+        audioToSpeak = "咖啡馆安静的角落很适合看书和写字。"
+    ),
+    Exercise(
+        id = "u270_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "规律运动和乐观心态能有效延缓衰老",
+        targetPinyin = "Guīlǜ yùndònghé lèguān xīntài néng yǒuxiào yánhuǎn shuāilǎo",
+        targetTranslation = "Olahraga teratur dan pikiran optimis efektif memperlambat penuaan.",
+        dialogueSpeakerText = "咖啡馆安静的角落很适合看书和写字",
+        dialogueSpeakerPinyin = "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("规律:Guīlǜ", "乐观:lèguān", "运动和:yùndònghé", "心态:xīntài", "延缓:yánhuǎn", "能:néng", "有效:yǒuxiào", "衰老:shuāilǎo"),
+        correctAnswer = "规律,运动和,乐观,心态,能,有效,延缓,衰老",
+        audioToSpeak = "规律运动和乐观心态能有效延缓衰老。"
+    ),
+    Exercise(
+        id = "u270_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "咖啡馆安静的角落很适合看书和写字",
+        targetPinyin = "Kāfēiguǎn ānjìngde jiǎoluò hěn shìhé kànshū hé xiězì",
+        targetTranslation = "Sudut kafe yang tenang sangat cocok untuk membaca dan menulis.",
+        sentenceWithBlank = "____ 安静的 角落 很 适合 看书 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("咖啡馆:Kāfēiguǎn", "写字:xiězì", "很:hěn", "和:hé"),
+        correctAnswer = "咖啡馆,写字",
+        audioToSpeak = "咖啡馆安静的角落很适合看书和写字。"
+    ),
+    Exercise(
+        id = "u270_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "规律运动和乐观心态能有效延缓衰老",
+        targetPinyin = "Guīlǜ yùndònghé lèguān xīntài néng yǒuxiào yánhuǎn shuāilǎo",
+        targetTranslation = "Olahraga teratur dan pikiran optimis efektif memperlambat penuaan.",
+        sentenceWithBlank = "____ 运动和 乐观 心态 能 有效 延缓 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("规律:Guīlǜ", "衰老:shuāilǎo", "乐观:lèguān", "运动和:yùndònghé"),
+        correctAnswer = "规律,衰老",
+        audioToSpeak = "规律运动和乐观心态能有效延缓衰老。"
+    ),
+    Exercise(
         id = "u270_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

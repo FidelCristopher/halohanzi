@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab73Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u73_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个广告很有趣。",
+        targetPinyin = "Zhège guǎnggào hěn yǒuqù.",
+        targetTranslation = "Iklan ini sangat menarik.",
+        dialogueSpeakerText = "市场竞争很激烈。",
+        dialogueSpeakerPinyin = "Shìchǎng jìngzhēng hěn jīliè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("广告:guǎnggào", "这个:Zhège", "有趣。:yǒuqù.", "很:hěn"),
+        correctAnswer = "这个,广告,很,有趣。",
+        audioToSpeak = "这个广告很有趣。"
+    ),
+    Exercise(
+        id = "u73_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "市场竞争很激烈。",
+        targetPinyin = "Shìchǎng jìngzhēng hěn jīliè.",
+        targetTranslation = "Persaingan pasar sangat ketat.",
+        dialogueSpeakerText = "这个广告很有趣。",
+        dialogueSpeakerPinyin = "Zhège guǎnggào hěn yǒuqù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("竞争:jìngzhēng", "市场:Shìchǎng", "很:hěn", "激烈。:jīliè."),
+        correctAnswer = "市场,竞争,很,激烈。",
+        audioToSpeak = "市场竞争很激烈。"
+    ),
+    Exercise(
+        id = "u73_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个广告很有趣。",
+        targetPinyin = "Zhège guǎnggào hěn yǒuqù.",
+        targetTranslation = "Iklan ini sangat menarik.",
+        sentenceWithBlank = "____ 广告 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "有趣。:yǒuqù.", "广告:guǎnggào", "很:hěn"),
+        correctAnswer = "这个,有趣。",
+        audioToSpeak = "这个广告很有趣。"
+    ),
+    Exercise(
+        id = "u73_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "市场竞争很激烈。",
+        targetPinyin = "Shìchǎng jìngzhēng hěn jīliè.",
+        targetTranslation = "Persaingan pasar sangat ketat.",
+        sentenceWithBlank = "____ 竞争 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("市场:Shìchǎng", "激烈。:jīliè.", "竞争:jìngzhēng", "很:hěn"),
+        correctAnswer = "市场,激烈。",
+        audioToSpeak = "市场竞争很激烈。"
+    ),
+    Exercise(
         id = "u73_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

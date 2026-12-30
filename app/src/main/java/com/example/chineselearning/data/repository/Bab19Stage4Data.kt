@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u19_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请来一杯奶茶",
+        targetPinyin = "Qǐng lái yì bēi nǎichá",
+        targetTranslation = "Tolong satu gelas teh susu.",
+        dialogueSpeakerText = "早上喝杯热咖啡",
+        dialogueSpeakerPinyin = "Zǎoshang hē bēi rè kāfēi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("来:lái", "奶茶:nǎichá", "请:Qǐng", "一:yì", "杯:bēi"),
+        correctAnswer = "请,来,一,杯,奶茶",
+        audioToSpeak = "请来一杯奶茶。"
+    ),
+    Exercise(
+        id = "u19_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早上喝杯热咖啡",
+        targetPinyin = "Zǎoshang hē bēi rè kāfēi",
+        targetTranslation = "Pagi hari minum secangkir kopi panas.",
+        dialogueSpeakerText = "请来一杯奶茶",
+        dialogueSpeakerPinyin = "Qǐng lái yì bēi nǎichá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("热:rè", "喝:hē", "咖啡:kāfēi", "杯:bēi", "早上:Zǎoshang"),
+        correctAnswer = "早上,喝,杯,热,咖啡",
+        audioToSpeak = "早上喝杯热咖啡。"
+    ),
+    Exercise(
+        id = "u19_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请来一杯奶茶",
+        targetPinyin = "Qǐng lái yì bēi nǎichá",
+        targetTranslation = "Tolong satu gelas teh susu.",
+        sentenceWithBlank = "____ 来 一 杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "奶茶:nǎichá", "来:lái", "一:yì"),
+        correctAnswer = "请,奶茶",
+        audioToSpeak = "请来一杯奶茶。"
+    ),
+    Exercise(
+        id = "u19_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早上喝杯热咖啡",
+        targetPinyin = "Zǎoshang hē bēi rè kāfēi",
+        targetTranslation = "Pagi hari minum secangkir kopi panas.",
+        sentenceWithBlank = "____ 喝 杯 热 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早上:Zǎoshang", "咖啡:kāfēi", "热:rè", "喝:hē"),
+        correctAnswer = "早上,咖啡",
+        audioToSpeak = "早上喝杯热咖啡。"
+    ),
+    Exercise(
         id = "u19_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab96Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u96_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他学法律。",
+        targetPinyin = "Tā xué fǎlǜ.",
+        targetTranslation = "Dia belajar ilmu hukum.",
+        dialogueSpeakerText = "这个很正式。",
+        dialogueSpeakerPinyin = "Zhège hěn zhèngshì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("学:xué", "他:Tā", "法律。:fǎlǜ."),
+        correctAnswer = "他,学,法律。",
+        audioToSpeak = "他学法律。"
+    ),
+    Exercise(
+        id = "u96_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个很正式。",
+        targetPinyin = "Zhège hěn zhèngshì.",
+        targetTranslation = "Ini sangat resmi.",
+        dialogueSpeakerText = "他学法律。",
+        dialogueSpeakerPinyin = "Tā xué fǎlǜ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "正式。:zhèngshì.", "这个:Zhège"),
+        correctAnswer = "这个,很,正式。",
+        audioToSpeak = "这个很正式。"
+    ),
+    Exercise(
+        id = "u96_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他学法律。",
+        targetPinyin = "Tā xué fǎlǜ.",
+        targetTranslation = "Dia belajar ilmu hukum.",
+        sentenceWithBlank = "____ 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "法律。:fǎlǜ.", "学:xué", "很:hěn"),
+        correctAnswer = "他,法律。",
+        audioToSpeak = "他学法律。"
+    ),
+    Exercise(
+        id = "u96_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个很正式。",
+        targetPinyin = "Zhège hěn zhèngshì.",
+        targetTranslation = "Ini sangat resmi.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "正式。:zhèngshì.", "很:hěn", "学:xué"),
+        correctAnswer = "这个,正式。",
+        audioToSpeak = "这个很正式。"
+    ),
+    Exercise(
         id = "u96_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

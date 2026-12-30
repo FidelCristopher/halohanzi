@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab190Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u190_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "诚实守信是基本的社会道德",
+        targetPinyin = "Chéngshí shǒuxìn shì jīběn de shèhuì dàodé",
+        targetTranslation = "Jujur dan menepati janji adalah moral sosial dasar.",
+        dialogueSpeakerText = "老师把一生都奉献给了教育",
+        dialogueSpeakerPinyin = "Lǎoshī bǎ yìshēng dōu fèngxiàn gěi le jiàoyù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("诚实:Chéngshí", "基本:jīběn", "道德:dàodé", "社会:shèhuì", "的:de", "是:shì", "守信:shǒuxìn"),
+        correctAnswer = "诚实,守信,是,基本,的,社会,道德",
+        audioToSpeak = "诚实守信是基本的社会道德"
+    ),
+    Exercise(
+        id = "u190_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师把一生都奉献给了教育",
+        targetPinyin = "Lǎoshī bǎ yìshēng dōu fèngxiàn gěi le jiàoyù",
+        targetTranslation = "Guru itu mengabdikan seluruh hidupnya untuk pendidikan.",
+        dialogueSpeakerText = "诚实守信是基本的社会道德",
+        dialogueSpeakerPinyin = "Chéngshí shǒuxìn shì jīběn de shèhuì dàodé",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("把:bǎ", "都:dōu", "老师:Lǎoshī", "教育:jiàoyù", "奉献:fèngxiàn", "一生:yìshēng", "了:le", "给:gěi"),
+        correctAnswer = "老师,把,一生,都,奉献,给,了,教育",
+        audioToSpeak = "老师把一生都奉献给了教育"
+    ),
+    Exercise(
+        id = "u190_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "诚实守信是基本的社会道德",
+        targetPinyin = "Chéngshí shǒuxìn shì jīběn de shèhuì dàodé",
+        targetTranslation = "Jujur dan menepati janji adalah moral sosial dasar.",
+        sentenceWithBlank = "____ 守信 是 基本 的 社会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("诚实:Chéngshí", "道德:dàodé", "基本:jīběn", "社会:shèhuì"),
+        correctAnswer = "诚实,道德",
+        audioToSpeak = "诚实守信是基本的社会道德"
+    ),
+    Exercise(
+        id = "u190_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师把一生都奉献给了教育",
+        targetPinyin = "Lǎoshī bǎ yìshēng dōu fèngxiàn gěi le jiàoyù",
+        targetTranslation = "Guru itu mengabdikan seluruh hidupnya untuk pendidikan.",
+        sentenceWithBlank = "____ 把 一生 都 奉献 给 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "教育:jiàoyù", "把:bǎ", "都:dōu"),
+        correctAnswer = "老师,教育",
+        audioToSpeak = "老师把一生都奉献给了教育"
+    ),
+    Exercise(
         id = "u190_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

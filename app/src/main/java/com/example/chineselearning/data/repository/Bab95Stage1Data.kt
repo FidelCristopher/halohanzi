@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u95_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要保护动物。",
+        targetPinyin = "Wǒmen yào bǎohù dòngwù.",
+        targetTranslation = "Kita harus melindungi hewan.",
+        dialogueSpeakerText = "大家要节约用水。",
+        dialogueSpeakerPinyin = "Dàjiā yào jiéyuē yòng shuǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "动物。:dòngwù.", "保护:bǎohù", "要:yào"),
+        correctAnswer = "我们,要,保护,动物。",
+        audioToSpeak = "我们要保护动物。"
+    ),
+    Exercise(
+        id = "u95_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家要节约用水。",
+        targetPinyin = "Dàjiā yào jiéyuē yòng shuǐ.",
+        targetTranslation = "Semua orang harus menghemat penggunaan air.",
+        dialogueSpeakerText = "我们要保护动物。",
+        dialogueSpeakerPinyin = "Wǒmen yào bǎohù dòngwù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "大家:Dàjiā", "节约:jiéyuē", "水。:shuǐ.", "用:yòng"),
+        correctAnswer = "大家,要,节约,用,水。",
+        audioToSpeak = "大家要节约用水。"
+    ),
+    Exercise(
+        id = "u95_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要保护动物。",
+        targetPinyin = "Wǒmen yào bǎohù dòngwù.",
+        targetTranslation = "Kita harus melindungi hewan.",
+        sentenceWithBlank = "____ 要 保护 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "动物。:dòngwù.", "保护:bǎohù", "要:yào"),
+        correctAnswer = "我们,动物。",
+        audioToSpeak = "我们要保护动物。"
+    ),
+    Exercise(
+        id = "u95_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家要节约用水。",
+        targetPinyin = "Dàjiā yào jiéyuē yòng shuǐ.",
+        targetTranslation = "Semua orang harus menghemat penggunaan air.",
+        sentenceWithBlank = "____ 要 节约 用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "水。:shuǐ.", "要:yào", "节约:jiéyuē"),
+        correctAnswer = "大家,水。",
+        audioToSpeak = "大家要节约用水。"
+    ),
+    Exercise(
         id = "u95_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

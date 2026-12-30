@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab85Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u85_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "农村非常安静。",
+        targetPinyin = "Nóngcūn fēicháng ānjìng.",
+        targetTranslation = "Pedesaan sangat tenang.",
+        dialogueSpeakerText = "请看这张图。",
+        dialogueSpeakerPinyin = "Qǐng kàn zhèzhāng tú.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("农村:Nóngcūn", "安静。:ānjìng.", "非常:fēicháng"),
+        correctAnswer = "农村,非常,安静。",
+        audioToSpeak = "农村非常安静。"
+    ),
+    Exercise(
+        id = "u85_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请看这张图。",
+        targetPinyin = "Qǐng kàn zhèzhāng tú.",
+        targetTranslation = "Silakan lihat gambar ini.",
+        dialogueSpeakerText = "农村非常安静。",
+        dialogueSpeakerPinyin = "Nóngcūn fēicháng ānjìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("看:kàn", "图。:tú.", "请:Qǐng", "这张:zhèzhāng"),
+        correctAnswer = "请,看,这张,图。",
+        audioToSpeak = "请看这张图。"
+    ),
+    Exercise(
+        id = "u85_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "农村非常安静。",
+        targetPinyin = "Nóngcūn fēicháng ānjìng.",
+        targetTranslation = "Pedesaan sangat tenang.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("农村:Nóngcūn", "安静。:ānjìng.", "非常:fēicháng", "看:kàn"),
+        correctAnswer = "农村,安静。",
+        audioToSpeak = "农村非常安静。"
+    ),
+    Exercise(
+        id = "u85_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请看这张图。",
+        targetPinyin = "Qǐng kàn zhèzhāng tú.",
+        targetTranslation = "Silakan lihat gambar ini.",
+        sentenceWithBlank = "____ 看 这张 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "图。:tú.", "看:kàn", "这张:zhèzhāng"),
+        correctAnswer = "请,图。",
+        audioToSpeak = "请看这张图。"
+    ),
+    Exercise(
         id = "u85_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

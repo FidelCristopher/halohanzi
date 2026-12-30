@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab20Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u20_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们住在五楼",
+        targetPinyin = "Wǒmen zhù zài wǔ lóu",
+        targetTranslation = "Kami tinggal di lantai lima.",
+        dialogueSpeakerText = "这间教室很亮堂",
+        dialogueSpeakerPinyin = "Zhè jiān jiàoshì hěn liàngtang",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "五:wǔ", "我们:Wǒmen", "住:zhù", "楼:lóu"),
+        correctAnswer = "我们,住,在,五,楼",
+        audioToSpeak = "我们住在五楼。"
+    ),
+    Exercise(
+        id = "u20_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这间教室很亮堂",
+        targetPinyin = "Zhè jiān jiàoshì hěn liàngtang",
+        targetTranslation = "Ruang kelas ini sangat terang.",
+        dialogueSpeakerText = "我们住在五楼",
+        dialogueSpeakerPinyin = "Wǒmen zhù zài wǔ lóu",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "这:Zhè", "间:jiān", "亮堂:liàngtang", "教室:jiàoshì"),
+        correctAnswer = "这,间,教室,很,亮堂",
+        audioToSpeak = "这间教室很亮堂。"
+    ),
+    Exercise(
+        id = "u20_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们住在五楼",
+        targetPinyin = "Wǒmen zhù zài wǔ lóu",
+        targetTranslation = "Kami tinggal di lantai lima.",
+        sentenceWithBlank = "____ 住 在 五 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "楼:lóu", "在:zài", "五:wǔ"),
+        correctAnswer = "我们,楼",
+        audioToSpeak = "我们住在五楼。"
+    ),
+    Exercise(
+        id = "u20_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这间教室很亮堂",
+        targetPinyin = "Zhè jiān jiàoshì hěn liàngtang",
+        targetTranslation = "Ruang kelas ini sangat terang.",
+        sentenceWithBlank = "____ 间 教室 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "亮堂:liàngtang", "很:hěn", "间:jiān"),
+        correctAnswer = "这,亮堂",
+        audioToSpeak = "这间教室很亮堂。"
+    ),
+    Exercise(
         id = "u20_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

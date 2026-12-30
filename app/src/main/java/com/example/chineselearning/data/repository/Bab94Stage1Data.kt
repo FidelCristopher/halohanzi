@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u94_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天气温很高。",
+        targetPinyin = "Jīntiān qìwēn hěn gāo.",
+        targetTranslation = "Suhu udara hari ini sangat tinggi.",
+        dialogueSpeakerText = "水的温度刚刚好。",
+        dialogueSpeakerPinyin = "Shuǐ de wēndù gānggāng hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "今天:Jīntiān", "气温:qìwēn", "高。:gāo."),
+        correctAnswer = "今天,气温,很,高。",
+        audioToSpeak = "今天气温很高。"
+    ),
+    Exercise(
+        id = "u94_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水的温度刚刚好。",
+        targetPinyin = "Shuǐ de wēndù gānggāng hǎo.",
+        targetTranslation = "Suhu airnya pas sekali.",
+        dialogueSpeakerText = "今天气温很高。",
+        dialogueSpeakerPinyin = "Jīntiān qìwēn hěn gāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好。:hǎo.", "刚刚:gānggāng", "水:Shuǐ", "温度:wēndù", "的:de"),
+        correctAnswer = "水,的,温度,刚刚,好。",
+        audioToSpeak = "水的温度刚刚好。"
+    ),
+    Exercise(
+        id = "u94_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天气温很高。",
+        targetPinyin = "Jīntiān qìwēn hěn gāo.",
+        targetTranslation = "Suhu udara hari ini sangat tinggi.",
+        sentenceWithBlank = "____ 气温 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "高。:gāo.", "很:hěn", "气温:qìwēn"),
+        correctAnswer = "今天,高。",
+        audioToSpeak = "今天气温很高。"
+    ),
+    Exercise(
+        id = "u94_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水的温度刚刚好。",
+        targetPinyin = "Shuǐ de wēndù gānggāng hǎo.",
+        targetTranslation = "Suhu airnya pas sekali.",
+        sentenceWithBlank = "____ 的 温度 刚刚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "好。:hǎo.", "刚刚:gānggāng", "温度:wēndù"),
+        correctAnswer = "水,好。",
+        audioToSpeak = "水的温度刚刚好。"
+    ),
+    Exercise(
         id = "u94_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

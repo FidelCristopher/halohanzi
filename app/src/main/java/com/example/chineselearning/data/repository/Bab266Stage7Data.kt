@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab266Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u266_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "过年时家里桌上摆满了坚果和糖果",
+        targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
+        targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+        dialogueSpeakerText = "周末妈妈在厨房炸了香脆的鸡排",
+        dialogueSpeakerPinyin = "Zhōumò māma zài chúfáng zhà le xiāngcuìde jīpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("家里:jiālǐ", "过年:Guònián", "摆满了:bǎimǎnle", "坚果:jiānguǒ", "时:shí", "和:hé", "桌上:zhuōshàng", "糖果:tángguǒ"),
+        correctAnswer = "过年,时,家里,桌上,摆满了,坚果,和,糖果",
+        audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末妈妈在厨房炸了香脆的鸡排",
+        targetPinyin = "Zhōumò māma zài chúfáng zhà le xiāngcuìde jīpái",
+        targetTranslation = "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
+        dialogueSpeakerText = "过年时家里桌上摆满了坚果和糖果",
+        dialogueSpeakerPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "周末:Zhōumò", "在:zài", "鸡排:jīpái", "炸:zhà", "妈妈:māma", "厨房:chúfáng", "香脆的:xiāngcuìde"),
+        correctAnswer = "周末,妈妈,在,厨房,炸,了,香脆的,鸡排",
+        audioToSpeak = "周末妈妈在厨房炸了香脆的鸡排。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "过年时家里桌上摆满了坚果和糖果",
+        targetPinyin = "Guònián shí jiālǐ zhuōshàng bǎimǎnle jiānguǒ hé tángguǒ",
+        targetTranslation = "Saat tahun baru, meja rumah penuh kacang-kacangan dan permen.",
+        sentenceWithBlank = "____ 时 家里 桌上 摆满了 坚果 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("过年:Guònián", "糖果:tángguǒ", "家里:jiālǐ", "摆满了:bǎimǎnle"),
+        correctAnswer = "过年,糖果",
+        audioToSpeak = "过年时家里桌上摆满了坚果和糖果。"
+    ),
+    Exercise(
+        id = "u266_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末妈妈在厨房炸了香脆的鸡排",
+        targetPinyin = "Zhōumò māma zài chúfáng zhà le xiāngcuìde jīpái",
+        targetTranslation = "Akhir pekan Ibu menggoreng ayam renyah di dapur.",
+        sentenceWithBlank = "____ 妈妈 在 厨房 炸 了 香脆的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "鸡排:jīpái", "了:le", "在:zài"),
+        correctAnswer = "周末,鸡排",
+        audioToSpeak = "周末妈妈在厨房炸了香脆的鸡排。"
+    ),
+    Exercise(
         id = "u266_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

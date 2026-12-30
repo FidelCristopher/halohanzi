@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u94_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "衣服已经干了。",
+        targetPinyin = "Yīfu yǐjīng gān le.",
+        targetTranslation = "Pakaiannya sudah kering.",
+        dialogueSpeakerText = "杯子里是空的。",
+        dialogueSpeakerPinyin = "Bēizi lǐ shì kōng de.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "衣服:Yīfu", "已经:yǐjīng", "干:gān"),
+        correctAnswer = "衣服,已经,干,了。",
+        audioToSpeak = "衣服已经干了。"
+    ),
+    Exercise(
+        id = "u94_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "杯子里是空的。",
+        targetPinyin = "Bēizi lǐ shì kōng de.",
+        targetTranslation = "Di dalam gelas itu kosong.",
+        dialogueSpeakerText = "衣服已经干了。",
+        dialogueSpeakerPinyin = "Yīfu yǐjīng gān le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("空:kōng", "里:lǐ", "是:shì", "杯子:Bēizi", "的。:de."),
+        correctAnswer = "杯子,里,是,空,的。",
+        audioToSpeak = "杯子里是空的。"
+    ),
+    Exercise(
+        id = "u94_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "衣服已经干了。",
+        targetPinyin = "Yīfu yǐjīng gān le.",
+        targetTranslation = "Pakaiannya sudah kering.",
+        sentenceWithBlank = "____ 已经 干 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("衣服:Yīfu", "了。:le.", "已经:yǐjīng", "干:gān"),
+        correctAnswer = "衣服,了。",
+        audioToSpeak = "衣服已经干了。"
+    ),
+    Exercise(
+        id = "u94_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "杯子里是空的。",
+        targetPinyin = "Bēizi lǐ shì kōng de.",
+        targetTranslation = "Di dalam gelas itu kosong.",
+        sentenceWithBlank = "____ 里 是 空 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("杯子:Bēizi", "的。:de.", "空:kōng", "里:lǐ"),
+        correctAnswer = "杯子,的。",
+        audioToSpeak = "杯子里是空的。"
+    ),
+    Exercise(
         id = "u94_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

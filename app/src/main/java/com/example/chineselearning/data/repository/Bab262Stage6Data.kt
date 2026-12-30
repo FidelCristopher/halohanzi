@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab262Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u262_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟现在在外地上大学念书",
+        targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
+        targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
+        dialogueSpeakerText = "虽然创业初期很艰难但我们坚持下来了",
+        dialogueSpeakerPinyin = "Suīrán chuàngyè chūqīhěn jiānnán dàn wǒmen jiānchí xiàláile",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "上:shàng", "大学:dàxué", "弟弟:Dìdi", "念书:niànshū", "现在:xiànzài", "外地:wàidì"),
+        correctAnswer = "弟弟,现在,在,外地,上,大学,念书",
+        audioToSpeak = "弟弟现在在外地上大学念书。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然创业初期很艰难但我们坚持下来了",
+        targetPinyin = "Suīrán chuàngyè chūqīhěn jiānnán dàn wǒmen jiānchí xiàláile",
+        targetTranslation = "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
+        dialogueSpeakerText = "弟弟现在在外地上大学念书",
+        dialogueSpeakerPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("下来了:xiàláile", "艰难:jiānnán", "初期很:chūqīhěn", "坚持:jiānchí", "创业:chuàngyè", "虽然:Suīrán", "但:dàn", "我们:wǒmen"),
+        correctAnswer = "虽然,创业,初期很,艰难,但,我们,坚持,下来了",
+        audioToSpeak = "虽然创业初期很艰难但我们坚持下来了。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟现在在外地上大学念书",
+        targetPinyin = "Dìdi xiànzài zài wàidì shàng dàxué niànshū",
+        targetTranslation = "Adik laki-laki sekarang sedang kuliah di luar kota.",
+        sentenceWithBlank = "____ 现在 在 外地 上 大学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "念书:niànshū", "在:zài", "上:shàng"),
+        correctAnswer = "弟弟,念书",
+        audioToSpeak = "弟弟现在在外地上大学念书。"
+    ),
+    Exercise(
+        id = "u262_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然创业初期很艰难但我们坚持下来了",
+        targetPinyin = "Suīrán chuàngyè chūqīhěn jiānnán dàn wǒmen jiānchí xiàláile",
+        targetTranslation = "Meski awal merintis usaha sangat berat, kami berhasil bertahan.",
+        sentenceWithBlank = "____ 创业 初期很 艰难 但 我们 坚持 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "下来了:xiàláile", "艰难:jiānnán", "初期很:chūqīhěn"),
+        correctAnswer = "虽然,下来了",
+        audioToSpeak = "虽然创业初期很艰难但我们坚持下来了。"
+    ),
+    Exercise(
         id = "u262_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

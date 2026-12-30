@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u141_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有很多用户。",
+        targetPinyin = "Zhèlǐ yǒu hěnduō yònghù.",
+        targetTranslation = "Di sini ada banyak pengguna.",
+        dialogueSpeakerText = "你可以免费试用。",
+        dialogueSpeakerPinyin = "Nǐ kěyǐ miǎnfèi shìyòng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("用户。:yònghù.", "这里:Zhèlǐ", "很多:hěnduō", "有:yǒu"),
+        correctAnswer = "这里,有,很多,用户。",
+        audioToSpeak = "这里有很多用户。"
+    ),
+    Exercise(
+        id = "u141_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你可以免费试用。",
+        targetPinyin = "Nǐ kěyǐ miǎnfèi shìyòng.",
+        targetTranslation = "Kamu bisa mencobanya secara gratis.",
+        dialogueSpeakerText = "这里有很多用户。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu hěnduō yònghù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("免费:miǎnfèi", "可以:kěyǐ", "你:Nǐ", "试用。:shìyòng."),
+        correctAnswer = "你,可以,免费,试用。",
+        audioToSpeak = "你可以免费试用。"
+    ),
+    Exercise(
+        id = "u141_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有很多用户。",
+        targetPinyin = "Zhèlǐ yǒu hěnduō yònghù.",
+        targetTranslation = "Di sini ada banyak pengguna.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "用户。:yònghù.", "很多:hěnduō", "有:yǒu"),
+        correctAnswer = "这里,用户。",
+        audioToSpeak = "这里有很多用户。"
+    ),
+    Exercise(
+        id = "u141_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你可以免费试用。",
+        targetPinyin = "Nǐ kěyǐ miǎnfèi shìyòng.",
+        targetTranslation = "Kamu bisa mencobanya secara gratis.",
+        sentenceWithBlank = "____ 可以 免费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "试用。:shìyòng.", "免费:miǎnfèi", "可以:kěyǐ"),
+        correctAnswer = "你,试用。",
+        audioToSpeak = "你可以免费试用。"
+    ),
+    Exercise(
         id = "u141_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

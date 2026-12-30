@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u153_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "男女比例很均衡。",
+        targetPinyin = "Nánnǚ bǐlì hěn jūnhéng.",
+        targetTranslation = "Proporsi pria dan wanita sangat seimbang.",
+        dialogueSpeakerText = "我们平均分配任务。",
+        dialogueSpeakerPinyin = "Wǒmen píngjūn fēnpèi rènwu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("均衡。:jūnhéng.", "男女:Nánnǚ", "很:hěn", "比例:bǐlì"),
+        correctAnswer = "男女,比例,很,均衡。",
+        audioToSpeak = "男女比例很均衡。"
+    ),
+    Exercise(
+        id = "u153_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们平均分配任务。",
+        targetPinyin = "Wǒmen píngjūn fēnpèi rènwu.",
+        targetTranslation = "Kami membagi tugas secara rata.",
+        dialogueSpeakerText = "男女比例很均衡。",
+        dialogueSpeakerPinyin = "Nánnǚ bǐlì hěn jūnhéng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("分配:fēnpèi", "平均:píngjūn", "任务。:rènwu.", "我们:Wǒmen"),
+        correctAnswer = "我们,平均,分配,任务。",
+        audioToSpeak = "我们平均分配任务。"
+    ),
+    Exercise(
+        id = "u153_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "男女比例很均衡。",
+        targetPinyin = "Nánnǚ bǐlì hěn jūnhéng.",
+        targetTranslation = "Proporsi pria dan wanita sangat seimbang.",
+        sentenceWithBlank = "____ 比例 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("男女:Nánnǚ", "均衡。:jūnhéng.", "很:hěn", "比例:bǐlì"),
+        correctAnswer = "男女,均衡。",
+        audioToSpeak = "男女比例很均衡。"
+    ),
+    Exercise(
+        id = "u153_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们平均分配任务。",
+        targetPinyin = "Wǒmen píngjūn fēnpèi rènwu.",
+        targetTranslation = "Kami membagi tugas secara rata.",
+        sentenceWithBlank = "____ 平均 分配 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "任务。:rènwu.", "分配:fēnpèi", "平均:píngjūn"),
+        correctAnswer = "我们,任务。",
+        audioToSpeak = "我们平均分配任务。"
+    ),
+    Exercise(
         id = "u153_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

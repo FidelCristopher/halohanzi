@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u101_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他竟然忘了！",
+        targetPinyin = "Tā jìngrán wàng le!",
+        targetTranslation = "Dia ternyata lupa!",
+        dialogueSpeakerText = "这件事明天再说吧。",
+        dialogueSpeakerPinyin = "Zhèjiànshì míngtiān zàishuō ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("竟然:jìngrán", "了！:le!", "他:Tā", "忘:wàng"),
+        correctAnswer = "他,竟然,忘,了！",
+        audioToSpeak = "他竟然忘了！"
+    ),
+    Exercise(
+        id = "u101_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事明天再说吧。",
+        targetPinyin = "Zhèjiànshì míngtiān zàishuō ba.",
+        targetTranslation = "Urusan ini dibahas besok saja.",
+        dialogueSpeakerText = "他竟然忘了！",
+        dialogueSpeakerPinyin = "Tā jìngrán wàng le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("再说:zàishuō", "吧。:ba.", "这件事:Zhèjiànshì", "明天:míngtiān"),
+        correctAnswer = "这件事,明天,再说,吧。",
+        audioToSpeak = "这件事明天再说吧。"
+    ),
+    Exercise(
+        id = "u101_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他竟然忘了！",
+        targetPinyin = "Tā jìngrán wàng le!",
+        targetTranslation = "Dia ternyata lupa!",
+        sentenceWithBlank = "____ 竟然 忘 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了！:le!", "竟然:jìngrán", "忘:wàng"),
+        correctAnswer = "他,了！",
+        audioToSpeak = "他竟然忘了！"
+    ),
+    Exercise(
+        id = "u101_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事明天再说吧。",
+        targetPinyin = "Zhèjiànshì míngtiān zàishuō ba.",
+        targetTranslation = "Urusan ini dibahas besok saja.",
+        sentenceWithBlank = "____ 明天 再说 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件事:Zhèjiànshì", "吧。:ba.", "再说:zàishuō", "明天:míngtiān"),
+        correctAnswer = "这件事,吧。",
+        audioToSpeak = "这件事明天再说吧。"
+    ),
+    Exercise(
         id = "u101_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

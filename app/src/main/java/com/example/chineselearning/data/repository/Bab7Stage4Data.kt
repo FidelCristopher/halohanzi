@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab7Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u7_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸很会做饭",
+        targetPinyin = "Bàba hěn huì zuòfàn",
+        targetTranslation = "Ayah sangat pandai memasak.",
+        dialogueSpeakerText = "早饭吃两个包子",
+        dialogueSpeakerPinyin = "Zǎofàn chī liǎng gè bāozi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "会:huì", "爸爸:Bàba", "做饭:zuòfàn"),
+        correctAnswer = "爸爸,很,会,做饭",
+        audioToSpeak = "爸爸很会做饭。"
+    ),
+    Exercise(
+        id = "u7_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早饭吃两个包子",
+        targetPinyin = "Zǎofàn chī liǎng gè bāozi",
+        targetTranslation = "Sarapan makan dua buah bakpao.",
+        dialogueSpeakerText = "爸爸很会做饭",
+        dialogueSpeakerPinyin = "Bàba hěn huì zuòfàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早饭:Zǎofàn", "吃:chī", "包子:bāozi", "两:liǎng", "个:gè"),
+        correctAnswer = "早饭,吃,两,个,包子",
+        audioToSpeak = "早饭吃两个包子。"
+    ),
+    Exercise(
+        id = "u7_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸很会做饭",
+        targetPinyin = "Bàba hěn huì zuòfàn",
+        targetTranslation = "Ayah sangat pandai memasak.",
+        sentenceWithBlank = "____ 很 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "做饭:zuòfàn", "很:hěn", "会:huì"),
+        correctAnswer = "爸爸,做饭",
+        audioToSpeak = "爸爸很会做饭。"
+    ),
+    Exercise(
+        id = "u7_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早饭吃两个包子",
+        targetPinyin = "Zǎofàn chī liǎng gè bāozi",
+        targetTranslation = "Sarapan makan dua buah bakpao.",
+        sentenceWithBlank = "____ 吃 两 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早饭:Zǎofàn", "包子:bāozi", "吃:chī", "两:liǎng"),
+        correctAnswer = "早饭,包子",
+        audioToSpeak = "早饭吃两个包子。"
+    ),
+    Exercise(
         id = "u7_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

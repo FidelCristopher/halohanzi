@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab267Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u267_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎大家积极提出使用体验和反馈",
+        targetPinyin = "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì",
+        targetTranslation = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.",
+        dialogueSpeakerText = "学完新单词及时复习能巩固记忆",
+        dialogueSpeakerPinyin = "Xuéwán xīn dāncí jíshí fùxí néng gǒnggù jìyì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("和:hé", "使用:shǐyòng", "体验:tǐyàn", "欢迎:Huānyíng", "提出:tíchū", "反馈:fǎnkuì", "积极:jījí", "大家:dàjiā"),
+        correctAnswer = "欢迎,大家,积极,提出,使用,体验,和,反馈",
+        audioToSpeak = "欢迎大家积极提出使用体验和反馈。"
+    ),
+    Exercise(
+        id = "u267_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学完新单词及时复习能巩固记忆",
+        targetPinyin = "Xuéwán xīn dāncí jíshí fùxí néng gǒnggù jìyì",
+        targetTranslation = "Segera mengulang setelah belajar kosakata baru dapat memantapkan ingatan.",
+        dialogueSpeakerText = "欢迎大家积极提出使用体验和反馈",
+        dialogueSpeakerPinyin = "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("单词:dāncí", "记忆:jìyì", "巩固:gǒnggù", "及时:jíshí", "学完:Xuéwán", "新:xīn", "复习:fùxí", "能:néng"),
+        correctAnswer = "学完,新,单词,及时,复习,能,巩固,记忆",
+        audioToSpeak = "学完新单词及时复习能巩固记忆。"
+    ),
+    Exercise(
+        id = "u267_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎大家积极提出使用体验和反馈",
+        targetPinyin = "Huānyíng dàjiā jījí tíchū shǐyòng tǐyàn hé fǎnkuì",
+        targetTranslation = "Kami menyambut masukan dan umpan balik pengalaman penggunaan dari semua.",
+        sentenceWithBlank = "____ 大家 积极 提出 使用 体验 和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "反馈:fǎnkuì", "和:hé", "使用:shǐyòng"),
+        correctAnswer = "欢迎,反馈",
+        audioToSpeak = "欢迎大家积极提出使用体验和反馈。"
+    ),
+    Exercise(
+        id = "u267_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学完新单词及时复习能巩固记忆",
+        targetPinyin = "Xuéwán xīn dāncí jíshí fùxí néng gǒnggù jìyì",
+        targetTranslation = "Segera mengulang setelah belajar kosakata baru dapat memantapkan ingatan.",
+        sentenceWithBlank = "____ 新 单词 及时 复习 能 巩固 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学完:Xuéwán", "记忆:jìyì", "单词:dāncí", "巩固:gǒnggù"),
+        correctAnswer = "学完,记忆",
+        audioToSpeak = "学完新单词及时复习能巩固记忆。"
+    ),
+    Exercise(
         id = "u267_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab93Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u93_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们经常一起交流。",
+        targetPinyin = "Wǒmen jīngcháng yìqǐ jiāoliú.",
+        targetTranslation = "Kami sering berkomunikasi bersama.",
+        dialogueSpeakerText = "中国有很多民族。",
+        dialogueSpeakerPinyin = "Zhōngguó yǒu hěnduō mínzú.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "交流。:jiāoliú.", "一起:yìqǐ", "经常:jīngcháng"),
+        correctAnswer = "我们,经常,一起,交流。",
+        audioToSpeak = "我们经常一起交流。"
+    ),
+    Exercise(
+        id = "u93_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "中国有很多民族。",
+        targetPinyin = "Zhōngguó yǒu hěnduō mínzú.",
+        targetTranslation = "Tiongkok memiliki banyak suku bangsa.",
+        dialogueSpeakerText = "我们经常一起交流。",
+        dialogueSpeakerPinyin = "Wǒmen jīngcháng yìqǐ jiāoliú.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中国:Zhōngguó", "很多:hěnduō", "有:yǒu", "民族。:mínzú."),
+        correctAnswer = "中国,有,很多,民族。",
+        audioToSpeak = "中国有很多民族。"
+    ),
+    Exercise(
+        id = "u93_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们经常一起交流。",
+        targetPinyin = "Wǒmen jīngcháng yìqǐ jiāoliú.",
+        targetTranslation = "Kami sering berkomunikasi bersama.",
+        sentenceWithBlank = "____ 经常 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "交流。:jiāoliú.", "一起:yìqǐ", "经常:jīngcháng"),
+        correctAnswer = "我们,交流。",
+        audioToSpeak = "我们经常一起交流。"
+    ),
+    Exercise(
+        id = "u93_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "中国有很多民族。",
+        targetPinyin = "Zhōngguó yǒu hěnduō mínzú.",
+        targetTranslation = "Tiongkok memiliki banyak suku bangsa.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("中国:Zhōngguó", "民族。:mínzú.", "很多:hěnduō", "有:yǒu"),
+        correctAnswer = "中国,民族。",
+        audioToSpeak = "中国有很多民族。"
+    ),
+    Exercise(
         id = "u93_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

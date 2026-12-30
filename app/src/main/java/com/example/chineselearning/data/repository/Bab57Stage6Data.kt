@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u57_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小姑娘很害羞。",
+        targetPinyin = "Xiǎo gūniang hěn hàixiū.",
+        targetTranslation = "Gadis kecil itu sangat pemalu.",
+        dialogueSpeakerText = "目前一切很好。",
+        dialogueSpeakerPinyin = "Mùqián yíqiè hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("姑娘:gūniang", "害羞。:hàixiū.", "小:Xiǎo", "很:hěn"),
+        correctAnswer = "小,姑娘,很,害羞。",
+        audioToSpeak = "小姑娘很害羞。"
+    ),
+    Exercise(
+        id = "u57_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "目前一切很好。",
+        targetPinyin = "Mùqián yíqiè hěn hǎo.",
+        targetTranslation = "Saat ini semuanya sangat baik.",
+        dialogueSpeakerText = "小姑娘很害羞。",
+        dialogueSpeakerPinyin = "Xiǎo gūniang hěn hàixiū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "目前:Mùqián", "好。:hǎo.", "一切:yíqiè"),
+        correctAnswer = "目前,一切,很,好。",
+        audioToSpeak = "目前一切很好。"
+    ),
+    Exercise(
+        id = "u57_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小姑娘很害羞。",
+        targetPinyin = "Xiǎo gūniang hěn hàixiū.",
+        targetTranslation = "Gadis kecil itu sangat pemalu.",
+        sentenceWithBlank = "____ 姑娘 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小:Xiǎo", "害羞。:hàixiū.", "姑娘:gūniang", "很:hěn"),
+        correctAnswer = "小,害羞。",
+        audioToSpeak = "小姑娘很害羞。"
+    ),
+    Exercise(
+        id = "u57_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "目前一切很好。",
+        targetPinyin = "Mùqián yíqiè hěn hǎo.",
+        targetTranslation = "Saat ini semuanya sangat baik.",
+        sentenceWithBlank = "____ 一切 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("目前:Mùqián", "好。:hǎo.", "很:hěn", "一切:yíqiè"),
+        correctAnswer = "目前,好。",
+        audioToSpeak = "目前一切很好。"
+    ),
+    Exercise(
         id = "u57_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

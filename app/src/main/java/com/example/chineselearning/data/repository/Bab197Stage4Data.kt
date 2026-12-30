@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab197Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u197_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "日前这项新政策已经正式实施",
+        targetPinyin = "Rìqián zhè xiàng xīn zhèngcè yǐjīng zhèngshì shīshī",
+        targetTranslation = "Beberapa hari lalu kebijakan baru ini resmi berlaku.",
+        dialogueSpeakerText = "工程人员日夜赶工终于修好了桥梁",
+        dialogueSpeakerPinyin = "Gōngchéng rényuán rìyè gǎngōng zhōngyú xiūhǎo le qiáoliáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:xīn", "这:zhè", "项:xiàng", "政策:zhèngcè", "正式:zhèngshì", "日前:Rìqián", "实施:shīshī", "已经:yǐjīng"),
+        correctAnswer = "日前,这,项,新,政策,已经,正式,实施",
+        audioToSpeak = "日前这项新政策已经正式实施"
+    ),
+    Exercise(
+        id = "u197_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工程人员日夜赶工终于修好了桥梁",
+        targetPinyin = "Gōngchéng rényuán rìyè gǎngōng zhōngyú xiūhǎo le qiáoliáng",
+        targetTranslation = "Teknisi bekerja siang malam akhirnya memperbaiki jembatan.",
+        dialogueSpeakerText = "日前这项新政策已经正式实施",
+        dialogueSpeakerPinyin = "Rìqián zhè xiàng xīn zhèngcè yǐjīng zhèngshì shīshī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("修好:xiūhǎo", "桥梁:qiáoliáng", "终于:zhōngyú", "日夜:rìyè", "了:le", "赶工:gǎngōng", "人员:rényuán", "工程:Gōngchéng"),
+        correctAnswer = "工程,人员,日夜,赶工,终于,修好,了,桥梁",
+        audioToSpeak = "工程人员日夜赶工终于修好了桥梁"
+    ),
+    Exercise(
+        id = "u197_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "日前这项新政策已经正式实施",
+        targetPinyin = "Rìqián zhè xiàng xīn zhèngcè yǐjīng zhèngshì shīshī",
+        targetTranslation = "Beberapa hari lalu kebijakan baru ini resmi berlaku.",
+        sentenceWithBlank = "____ 这 项 新 政策 已经 正式 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("日前:Rìqián", "实施:shīshī", "新:xīn", "这:zhè"),
+        correctAnswer = "日前,实施",
+        audioToSpeak = "日前这项新政策已经正式实施"
+    ),
+    Exercise(
+        id = "u197_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工程人员日夜赶工终于修好了桥梁",
+        targetPinyin = "Gōngchéng rényuán rìyè gǎngōng zhōngyú xiūhǎo le qiáoliáng",
+        targetTranslation = "Teknisi bekerja siang malam akhirnya memperbaiki jembatan.",
+        sentenceWithBlank = "____ 人员 日夜 赶工 终于 修好 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工程:Gōngchéng", "桥梁:qiáoliáng", "修好:xiūhǎo", "终于:zhōngyú"),
+        correctAnswer = "工程,桥梁",
+        audioToSpeak = "工程人员日夜赶工终于修好了桥梁"
+    ),
+    Exercise(
         id = "u197_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

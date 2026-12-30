@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u111_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天是妇女节。",
+        targetPinyin = "Jīntiān shì fùnǚ jié.",
+        targetTranslation = "Hari ini adalah Hari Perempuan.",
+        dialogueSpeakerText = "她是女子游泳队员。",
+        dialogueSpeakerPinyin = "Tā shì nǚzǐ yóuyǒng duìyuán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "节。:jié.", "妇女:fùnǚ", "是:shì"),
+        correctAnswer = "今天,是,妇女,节。",
+        audioToSpeak = "今天是妇女节。"
+    ),
+    Exercise(
+        id = "u111_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是女子游泳队员。",
+        targetPinyin = "Tā shì nǚzǐ yóuyǒng duìyuán.",
+        targetTranslation = "Dia adalah anggota tim renang putri.",
+        dialogueSpeakerText = "今天是妇女节。",
+        dialogueSpeakerPinyin = "Jīntiān shì fùnǚ jié.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("女子:nǚzǐ", "队员。:duìyuán.", "是:shì", "游泳:yóuyǒng", "她:Tā"),
+        correctAnswer = "她,是,女子,游泳,队员。",
+        audioToSpeak = "她是女子游泳队员。"
+    ),
+    Exercise(
+        id = "u111_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天是妇女节。",
+        targetPinyin = "Jīntiān shì fùnǚ jié.",
+        targetTranslation = "Hari ini adalah Hari Perempuan.",
+        sentenceWithBlank = "____ 是 妇女 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "节。:jié.", "妇女:fùnǚ", "是:shì"),
+        correctAnswer = "今天,节。",
+        audioToSpeak = "今天是妇女节。"
+    ),
+    Exercise(
+        id = "u111_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是女子游泳队员。",
+        targetPinyin = "Tā shì nǚzǐ yóuyǒng duìyuán.",
+        targetTranslation = "Dia adalah anggota tim renang putri.",
+        sentenceWithBlank = "____ 是 女子 游泳 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "队员。:duìyuán.", "女子:nǚzǐ", "是:shì"),
+        correctAnswer = "她,队员。",
+        audioToSpeak = "她是女子游泳队员。"
+    ),
+    Exercise(
         id = "u111_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

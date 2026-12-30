@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab34Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u34_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请再来一碗汤",
+        targetPinyin = "Qǐngzài lái yì wǎn tāng",
+        targetTranslation = "Tolong tambah semangkuk sup lagi.",
+        dialogueSpeakerText = "喝汤用勺子更方便",
+        dialogueSpeakerPinyin = "Hētāng yòng sháozi gèng fāngbiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("汤:tāng", "来:lái", "请再:Qǐngzài", "一:yì", "碗:wǎn"),
+        correctAnswer = "请再,来,一,碗,汤",
+        audioToSpeak = "请再来一碗汤。"
+    ),
+    Exercise(
+        id = "u34_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "喝汤用勺子更方便",
+        targetPinyin = "Hētāng yòng sháozi gèng fāngbiàn",
+        targetTranslation = "Minum sup memakai sendok lebih praktis.",
+        dialogueSpeakerText = "请再来一碗汤",
+        dialogueSpeakerPinyin = "Qǐngzài lái yì wǎn tāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喝汤:Hētāng", "勺子:sháozi", "方便:fāngbiàn", "更:gèng", "用:yòng"),
+        correctAnswer = "喝汤,用,勺子,更,方便",
+        audioToSpeak = "喝汤用勺子更方便。"
+    ),
+    Exercise(
+        id = "u34_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请再来一碗汤",
+        targetPinyin = "Qǐngzài lái yì wǎn tāng",
+        targetTranslation = "Tolong tambah semangkuk sup lagi.",
+        sentenceWithBlank = "____ 来 一 碗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请再:Qǐngzài", "汤:tāng", "来:lái", "一:yì"),
+        correctAnswer = "请再,汤",
+        audioToSpeak = "请再来一碗汤。"
+    ),
+    Exercise(
+        id = "u34_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "喝汤用勺子更方便",
+        targetPinyin = "Hētāng yòng sháozi gèng fāngbiàn",
+        targetTranslation = "Minum sup memakai sendok lebih praktis.",
+        sentenceWithBlank = "____ 用 勺子 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("喝汤:Hētāng", "方便:fāngbiàn", "勺子:sháozi", "更:gèng"),
+        correctAnswer = "喝汤,方便",
+        audioToSpeak = "喝汤用勺子更方便。"
+    ),
+    Exercise(
         id = "u34_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab53Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u53_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末有空的话一起吃饭吧",
+        targetPinyin = "Zhōumò yǒukòng dehuà yìqǐ chīfànba",
+        targetTranslation = "Jika akhir pekan senggang, makan bareng yuk.",
+        dialogueSpeakerText = "我想去可是今天太忙了",
+        dialogueSpeakerPinyin = "Wǒxiǎngqù kěshì jīntiān tàimáng le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的话:dehuà", "吃饭吧:chīfànba", "有空:yǒukòng", "一起:yìqǐ", "周末:Zhōumò"),
+        correctAnswer = "周末,有空,的话,一起,吃饭吧",
+        audioToSpeak = "周末有空的话一起吃饭吧。"
+    ),
+    Exercise(
+        id = "u53_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想去可是今天太忙了",
+        targetPinyin = "Wǒxiǎngqù kěshì jīntiān tàimáng le",
+        targetTranslation = "Saya ingin pergi tetapi hari ini terlalu sibuk.",
+        dialogueSpeakerText = "周末有空的话一起吃饭吧",
+        dialogueSpeakerPinyin = "Zhōumò yǒukòng dehuà yìqǐ chīfànba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可是:kěshì", "太忙:tàimáng", "了:le", "我想去:Wǒxiǎngqù", "今天:jīntiān"),
+        correctAnswer = "我想去,可是,今天,太忙,了",
+        audioToSpeak = "我想去可是今天太忙了。"
+    ),
+    Exercise(
+        id = "u53_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末有空的话一起吃饭吧",
+        targetPinyin = "Zhōumò yǒukòng dehuà yìqǐ chīfànba",
+        targetTranslation = "Jika akhir pekan senggang, makan bareng yuk.",
+        sentenceWithBlank = "____ 有空 的话 一起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "吃饭吧:chīfànba", "的话:dehuà", "有空:yǒukòng"),
+        correctAnswer = "周末,吃饭吧",
+        audioToSpeak = "周末有空的话一起吃饭吧。"
+    ),
+    Exercise(
+        id = "u53_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想去可是今天太忙了",
+        targetPinyin = "Wǒxiǎngqù kěshì jīntiān tàimáng le",
+        targetTranslation = "Saya ingin pergi tetapi hari ini terlalu sibuk.",
+        sentenceWithBlank = "____ 可是 今天 太忙 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我想去:Wǒxiǎngqù", "了:le", "可是:kěshì", "太忙:tàimáng"),
+        correctAnswer = "我想去,了",
+        audioToSpeak = "我想去可是今天太忙了。"
+    ),
+    Exercise(
         id = "u53_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

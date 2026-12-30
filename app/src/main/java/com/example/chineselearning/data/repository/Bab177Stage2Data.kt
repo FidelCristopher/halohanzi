@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab177Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u177_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最近菜价上涨了。",
+        targetPinyin = "Zuìjìn càijià shàngzhǎng le.",
+        targetTranslation = "Belakangan ini harga sayur naik.",
+        dialogueSpeakerText = "太阳慢慢升起来。",
+        dialogueSpeakerPinyin = "Tàiyáng mànmàn shēng qǐlái.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("菜价:càijià", "了。:le.", "上涨:shàngzhǎng", "最近:Zuìjìn"),
+        correctAnswer = "最近,菜价,上涨,了。",
+        audioToSpeak = "最近菜价上涨了。"
+    ),
+    Exercise(
+        id = "u177_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "太阳慢慢升起来。",
+        targetPinyin = "Tàiyáng mànmàn shēng qǐlái.",
+        targetTranslation = "Matahari perlahan terbit.",
+        dialogueSpeakerText = "最近菜价上涨了。",
+        dialogueSpeakerPinyin = "Zuìjìn càijià shàngzhǎng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("起来。:qǐlái.", "升:shēng", "太阳:Tàiyáng", "慢慢:mànmàn"),
+        correctAnswer = "太阳,慢慢,升,起来。",
+        audioToSpeak = "太阳慢慢升起来。"
+    ),
+    Exercise(
+        id = "u177_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最近菜价上涨了。",
+        targetPinyin = "Zuìjìn càijià shàngzhǎng le.",
+        targetTranslation = "Belakangan ini harga sayur naik.",
+        sentenceWithBlank = "____ 菜价 上涨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最近:Zuìjìn", "了。:le.", "菜价:càijià", "上涨:shàngzhǎng"),
+        correctAnswer = "最近,了。",
+        audioToSpeak = "最近菜价上涨了。"
+    ),
+    Exercise(
+        id = "u177_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "太阳慢慢升起来。",
+        targetPinyin = "Tàiyáng mànmàn shēng qǐlái.",
+        targetTranslation = "Matahari perlahan terbit.",
+        sentenceWithBlank = "____ 慢慢 升 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("太阳:Tàiyáng", "起来。:qǐlái.", "升:shēng", "慢慢:mànmàn"),
+        correctAnswer = "太阳,起来。",
+        audioToSpeak = "太阳慢慢升起来。"
+    ),
+    Exercise(
         id = "u177_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

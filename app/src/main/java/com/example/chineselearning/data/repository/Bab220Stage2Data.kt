@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u220_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这颗新卫星已经顺利进入预定轨道",
+        targetPinyin = "Zhè kē xīn wèixīng yǐjīng shùnlì jìnrù yùdìng guǐdào",
+        targetTranslation = "Satelit baru ini sudah sukses memasuki orbit yang direncanakan.",
+        dialogueSpeakerText = "物业人员正在检修小区的供水管道",
+        dialogueSpeakerPinyin = "Wùyè rényuán zhèngzài jiǎnxiū xiǎoqū de gōngshuǐ guǎndào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("颗:kē", "卫星:wèixīng", "这:Zhè", "进入:jìnrù", "已经:yǐjīng", "预定:yùdìng", "新:xīn", "轨道:guǐdào", "顺利:shùnlì"),
+        correctAnswer = "这,颗,新,卫星,已经,顺利,进入,预定,轨道",
+        audioToSpeak = "这颗新卫星已经顺利进入预定轨道"
+    ),
+    Exercise(
+        id = "u220_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "物业人员正在检修小区的供水管道",
+        targetPinyin = "Wùyè rényuán zhèngzài jiǎnxiū xiǎoqū de gōngshuǐ guǎndào",
+        targetTranslation = "Petugas pengelola sedang memeriksa pipa air kompleks.",
+        dialogueSpeakerText = "这颗新卫星已经顺利进入预定轨道",
+        dialogueSpeakerPinyin = "Zhè kē xīn wèixīng yǐjīng shùnlì jìnrù yùdìng guǐdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("物业:Wùyè", "小区:xiǎoqū", "的:de", "检修:jiǎnxiū", "人员:rényuán", "管道:guǎndào", "供水:gōngshuǐ", "正在:zhèngzài"),
+        correctAnswer = "物业,人员,正在,检修,小区,的,供水,管道",
+        audioToSpeak = "物业人员正在检修小区的供水管道"
+    ),
+    Exercise(
+        id = "u220_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这颗新卫星已经顺利进入预定轨道",
+        targetPinyin = "Zhè kē xīn wèixīng yǐjīng shùnlì jìnrù yùdìng guǐdào",
+        targetTranslation = "Satelit baru ini sudah sukses memasuki orbit yang direncanakan.",
+        sentenceWithBlank = "____ 颗 新 卫星 已经 顺利 进入 预定 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "轨道:guǐdào", "颗:kē", "卫星:wèixīng"),
+        correctAnswer = "这,轨道",
+        audioToSpeak = "这颗新卫星已经顺利进入预定轨道"
+    ),
+    Exercise(
+        id = "u220_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "物业人员正在检修小区的供水管道",
+        targetPinyin = "Wùyè rényuán zhèngzài jiǎnxiū xiǎoqū de gōngshuǐ guǎndào",
+        targetTranslation = "Petugas pengelola sedang memeriksa pipa air kompleks.",
+        sentenceWithBlank = "____ 人员 正在 检修 小区 的 供水 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("物业:Wùyè", "管道:guǎndào", "小区:xiǎoqū", "的:de"),
+        correctAnswer = "物业,管道",
+        audioToSpeak = "物业人员正在检修小区的供水管道"
+    ),
+    Exercise(
         id = "u220_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

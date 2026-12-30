@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab181Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u181_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气很难预测。",
+        targetPinyin = "Tiānqì hěn nán yùcè.",
+        targetTranslation = "Cuaca sangat sulit diprediksi.",
+        dialogueSpeakerText = "我们预计五点到。",
+        dialogueSpeakerPinyin = "Wǒmen yùjì wǔdiǎn dào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("难:nán", "很:hěn", "预测。:yùcè.", "天气:Tiānqì"),
+        correctAnswer = "天气,很,难,预测。",
+        audioToSpeak = "天气很难预测。"
+    ),
+    Exercise(
+        id = "u181_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们预计五点到。",
+        targetPinyin = "Wǒmen yùjì wǔdiǎn dào.",
+        targetTranslation = "Kami diperkirakan tiba pukul lima.",
+        dialogueSpeakerText = "天气很难预测。",
+        dialogueSpeakerPinyin = "Tiānqì hěn nán yùcè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("五点:wǔdiǎn", "预计:yùjì", "到。:dào.", "我们:Wǒmen"),
+        correctAnswer = "我们,预计,五点,到。",
+        audioToSpeak = "我们预计五点到。"
+    ),
+    Exercise(
+        id = "u181_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气很难预测。",
+        targetPinyin = "Tiānqì hěn nán yùcè.",
+        targetTranslation = "Cuaca sangat sulit diprediksi.",
+        sentenceWithBlank = "____ 很 难 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "预测。:yùcè.", "难:nán", "很:hěn"),
+        correctAnswer = "天气,预测。",
+        audioToSpeak = "天气很难预测。"
+    ),
+    Exercise(
+        id = "u181_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们预计五点到。",
+        targetPinyin = "Wǒmen yùjì wǔdiǎn dào.",
+        targetTranslation = "Kami diperkirakan tiba pukul lima.",
+        sentenceWithBlank = "____ 预计 五点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "到。:dào.", "五点:wǔdiǎn", "预计:yùjì"),
+        correctAnswer = "我们,到。",
+        audioToSpeak = "我们预计五点到。"
+    ),
+    Exercise(
         id = "u181_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

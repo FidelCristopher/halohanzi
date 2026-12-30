@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab66Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u66_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝贺你成功！",
+        targetPinyin = "Zhùhè nǐ chénggōng!",
+        targetTranslation = "Selamat atas keberhasilanmu!",
+        dialogueSpeakerText = "这里价格很低。",
+        dialogueSpeakerPinyin = "Zhèlǐ jiàgé hěn dī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "成功！:chénggōng!", "祝贺:Zhùhè"),
+        correctAnswer = "祝贺,你,成功！",
+        audioToSpeak = "祝贺你成功！"
+    ),
+    Exercise(
+        id = "u66_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里价格很低。",
+        targetPinyin = "Zhèlǐ jiàgé hěn dī.",
+        targetTranslation = "Harga di sini sangat rendah.",
+        dialogueSpeakerText = "祝贺你成功！",
+        dialogueSpeakerPinyin = "Zhùhè nǐ chénggōng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("价格:jiàgé", "低。:dī.", "这里:Zhèlǐ", "很:hěn"),
+        correctAnswer = "这里,价格,很,低。",
+        audioToSpeak = "这里价格很低。"
+    ),
+    Exercise(
+        id = "u66_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝贺你成功！",
+        targetPinyin = "Zhùhè nǐ chénggōng!",
+        targetTranslation = "Selamat atas keberhasilanmu!",
+        sentenceWithBlank = "____ 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝贺:Zhùhè", "成功！:chénggōng!", "你:nǐ", "价格:jiàgé"),
+        correctAnswer = "祝贺,成功！",
+        audioToSpeak = "祝贺你成功！"
+    ),
+    Exercise(
+        id = "u66_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里价格很低。",
+        targetPinyin = "Zhèlǐ jiàgé hěn dī.",
+        targetTranslation = "Harga di sini sangat rendah.",
+        sentenceWithBlank = "____ 价格 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "低。:dī.", "价格:jiàgé", "很:hěn"),
+        correctAnswer = "这里,低。",
+        audioToSpeak = "这里价格很低。"
+    ),
+    Exercise(
         id = "u66_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

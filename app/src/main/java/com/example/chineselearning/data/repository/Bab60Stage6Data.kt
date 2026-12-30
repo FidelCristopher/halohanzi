@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab60Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u60_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师表扬了我。",
+        targetPinyin = "Lǎoshī biǎoyáng le wǒ.",
+        targetTranslation = "Guru memuji saya.",
+        dialogueSpeakerText = "他已经答应了。",
+        dialogueSpeakerPinyin = "Tā yǐjīng dāying le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("表扬:biǎoyáng", "我。:wǒ.", "老师:Lǎoshī", "了:le"),
+        correctAnswer = "老师,表扬,了,我。",
+        audioToSpeak = "老师表扬了我。"
+    ),
+    Exercise(
+        id = "u60_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他已经答应了。",
+        targetPinyin = "Tā yǐjīng dāying le.",
+        targetTranslation = "Dia sudah menyetujuinya.",
+        dialogueSpeakerText = "老师表扬了我。",
+        dialogueSpeakerPinyin = "Lǎoshī biǎoyáng le wǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("答应:dāying", "他:Tā", "了。:le.", "已经:yǐjīng"),
+        correctAnswer = "他,已经,答应,了。",
+        audioToSpeak = "他已经答应了。"
+    ),
+    Exercise(
+        id = "u60_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师表扬了我。",
+        targetPinyin = "Lǎoshī biǎoyáng le wǒ.",
+        targetTranslation = "Guru memuji saya.",
+        sentenceWithBlank = "____ 表扬 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "我。:wǒ.", "表扬:biǎoyáng", "了:le"),
+        correctAnswer = "老师,我。",
+        audioToSpeak = "老师表扬了我。"
+    ),
+    Exercise(
+        id = "u60_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他已经答应了。",
+        targetPinyin = "Tā yǐjīng dāying le.",
+        targetTranslation = "Dia sudah menyetujuinya.",
+        sentenceWithBlank = "____ 已经 答应 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "了。:le.", "答应:dāying", "已经:yǐjīng"),
+        correctAnswer = "他,了。",
+        audioToSpeak = "他已经答应了。"
+    ),
+    Exercise(
         id = "u60_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

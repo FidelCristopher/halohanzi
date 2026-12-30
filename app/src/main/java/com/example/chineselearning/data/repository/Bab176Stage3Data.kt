@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab176Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u176_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在是新时代。",
+        targetPinyin = "Xiànzài shì xīn shídài.",
+        targetTranslation = "Sekarang adalah zaman baru.",
+        dialogueSpeakerText = "他长期住在北京。",
+        dialogueSpeakerPinyin = "Tā chángqī zhù zài Běijīng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "时代。:shídài.", "现在:Xiànzài", "新:xīn"),
+        correctAnswer = "现在,是,新,时代。",
+        audioToSpeak = "现在是新时代。"
+    ),
+    Exercise(
+        id = "u176_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他长期住在北京。",
+        targetPinyin = "Tā chángqī zhù zài Běijīng.",
+        targetTranslation = "Ia tinggal di Beijing dalam jangka panjang.",
+        dialogueSpeakerText = "现在是新时代。",
+        dialogueSpeakerPinyin = "Xiànzài shì xīn shídài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("北京。:Běijīng.", "住:zhù", "在:zài", "长期:chángqī", "他:Tā"),
+        correctAnswer = "他,长期,住,在,北京。",
+        audioToSpeak = "他长期住在北京。"
+    ),
+    Exercise(
+        id = "u176_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在是新时代。",
+        targetPinyin = "Xiànzài shì xīn shídài.",
+        targetTranslation = "Sekarang adalah zaman baru.",
+        sentenceWithBlank = "____ 是 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "时代。:shídài.", "是:shì", "新:xīn"),
+        correctAnswer = "现在,时代。",
+        audioToSpeak = "现在是新时代。"
+    ),
+    Exercise(
+        id = "u176_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他长期住在北京。",
+        targetPinyin = "Tā chángqī zhù zài Běijīng.",
+        targetTranslation = "Ia tinggal di Beijing dalam jangka panjang.",
+        sentenceWithBlank = "____ 长期 住 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "北京。:Běijīng.", "住:zhù", "在:zài"),
+        correctAnswer = "他,北京。",
+        audioToSpeak = "他长期住在北京。"
+    ),
+    Exercise(
         id = "u176_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

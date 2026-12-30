@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u75_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎加入我们！",
+        targetPinyin = "Huānyíng jiārù wǒmen!",
+        targetTranslation = "Selamat bergabung dengan kami!",
+        dialogueSpeakerText = "这是国际航班。",
+        dialogueSpeakerPinyin = "Zhèshì guójì hángbān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("欢迎:Huānyíng", "加入:jiārù", "我们！:wǒmen!"),
+        correctAnswer = "欢迎,加入,我们！",
+        audioToSpeak = "欢迎加入我们！"
+    ),
+    Exercise(
+        id = "u75_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是国际航班。",
+        targetPinyin = "Zhèshì guójì hángbān.",
+        targetTranslation = "Ini adalah penerbangan internasional.",
+        dialogueSpeakerText = "欢迎加入我们！",
+        dialogueSpeakerPinyin = "Huānyíng jiārù wǒmen!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("航班。:hángbān.", "国际:guójì", "这是:Zhèshì"),
+        correctAnswer = "这是,国际,航班。",
+        audioToSpeak = "这是国际航班。"
+    ),
+    Exercise(
+        id = "u75_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎加入我们！",
+        targetPinyin = "Huānyíng jiārù wǒmen!",
+        targetTranslation = "Selamat bergabung dengan kami!",
+        sentenceWithBlank = "____ 加入 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "我们！:wǒmen!", "加入:jiārù", "航班。:hángbān."),
+        correctAnswer = "欢迎,我们！",
+        audioToSpeak = "欢迎加入我们！"
+    ),
+    Exercise(
+        id = "u75_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是国际航班。",
+        targetPinyin = "Zhèshì guójì hángbān.",
+        targetTranslation = "Ini adalah penerbangan internasional.",
+        sentenceWithBlank = "____ 国际 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这是:Zhèshì", "航班。:hángbān.", "国际:guójì", "欢迎:Huānyíng"),
+        correctAnswer = "这是,航班。",
+        audioToSpeak = "这是国际航班。"
+    ),
+    Exercise(
         id = "u75_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

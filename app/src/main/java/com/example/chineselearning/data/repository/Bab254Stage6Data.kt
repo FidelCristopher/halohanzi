@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab254Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u254_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我这里有一张多余的电影票你去吗",
+        targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
+        targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+        dialogueSpeakerText = "前面路口向右拐弯就是邮局了",
+        dialogueSpeakerPinyin = "Qiánmiàn lùkǒu xiàngyòu guǎiwān jiùshì yóujú le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你去吗:nǐqùma", "我:Wǒ", "多余:duōyú", "的:de", "有:yǒu", "这里:zhèlǐ", "一张:yìzhāng", "电影票:diànyǐngpiào"),
+        correctAnswer = "我,这里,有,一张,多余,的,电影票,你去吗",
+        audioToSpeak = "我这里有一张多余的电影票你去吗。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面路口向右拐弯就是邮局了",
+        targetPinyin = "Qiánmiàn lùkǒu xiàngyòu guǎiwān jiùshì yóujú le",
+        targetTranslation = "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
+        dialogueSpeakerText = "我这里有一张多余的电影票你去吗",
+        dialogueSpeakerPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("邮局:yóujú", "拐弯:guǎiwān", "了:le", "向右:xiàngyòu", "路口:lùkǒu", "前面:Qiánmiàn", "就是:jiùshì"),
+        correctAnswer = "前面,路口,向右,拐弯,就是,邮局,了",
+        audioToSpeak = "前面路口向右拐弯就是邮局了。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我这里有一张多余的电影票你去吗",
+        targetPinyin = "Wǒ zhèlǐ yǒu yìzhāng duōyú de diànyǐngpiào nǐqùma",
+        targetTranslation = "Saya punya satu tiket bioskop lebih, kamu mau ikut?",
+        sentenceWithBlank = "____ 这里 有 一张 多余 的 电影票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "你去吗:nǐqùma", "多余:duōyú", "的:de"),
+        correctAnswer = "我,你去吗",
+        audioToSpeak = "我这里有一张多余的电影票你去吗。"
+    ),
+    Exercise(
+        id = "u254_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面路口向右拐弯就是邮局了",
+        targetPinyin = "Qiánmiàn lùkǒu xiàngyòu guǎiwān jiùshì yóujú le",
+        targetTranslation = "Di persimpangan depan belok kanan, langsung sampai kantor pos.",
+        sentenceWithBlank = "____ 路口 向右 拐弯 就是 邮局 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "了:le", "邮局:yóujú", "拐弯:guǎiwān"),
+        correctAnswer = "前面,了",
+        audioToSpeak = "前面路口向右拐弯就是邮局了。"
+    ),
+    Exercise(
         id = "u254_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

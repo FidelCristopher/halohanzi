@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab179Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u179_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天天气较热。",
+        targetPinyin = "Jīntiān tiānqì jiào rè.",
+        targetTranslation = "Cuaca hari ini cukup panas.",
+        dialogueSpeakerText = "其余的人都来了。",
+        dialogueSpeakerPinyin = "Qíyú de rén dōu láile.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("较:jiào", "热。:rè.", "今天:Jīntiān", "天气:tiānqì"),
+        correctAnswer = "今天,天气,较,热。",
+        audioToSpeak = "今天天气较热。"
+    ),
+    Exercise(
+        id = "u179_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "其余的人都来了。",
+        targetPinyin = "Qíyú de rén dōu láile.",
+        targetTranslation = "Orang-orang lainnya semuanya sudah datang.",
+        dialogueSpeakerText = "今天天气较热。",
+        dialogueSpeakerPinyin = "Jīntiān tiānqì jiào rè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人:rén", "都:dōu", "来了。:láile.", "其余:Qíyú", "的:de"),
+        correctAnswer = "其余,的,人,都,来了。",
+        audioToSpeak = "其余的人都来了。"
+    ),
+    Exercise(
+        id = "u179_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天天气较热。",
+        targetPinyin = "Jīntiān tiānqì jiào rè.",
+        targetTranslation = "Cuaca hari ini cukup panas.",
+        sentenceWithBlank = "____ 天气 较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "热。:rè.", "较:jiào", "天气:tiānqì"),
+        correctAnswer = "今天,热。",
+        audioToSpeak = "今天天气较热。"
+    ),
+    Exercise(
+        id = "u179_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "其余的人都来了。",
+        targetPinyin = "Qíyú de rén dōu láile.",
+        targetTranslation = "Orang-orang lainnya semuanya sudah datang.",
+        sentenceWithBlank = "____ 的 人 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("其余:Qíyú", "来了。:láile.", "人:rén", "都:dōu"),
+        correctAnswer = "其余,来了。",
+        audioToSpeak = "其余的人都来了。"
+    ),
+    Exercise(
         id = "u179_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

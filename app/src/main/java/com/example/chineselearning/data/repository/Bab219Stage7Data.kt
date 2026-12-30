@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u219_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园草坪请爱护千万不要随便踩",
+        targetPinyin = "Gōngyuán cǎopíng qǐng àihù qiānwàn búyào suíbiàn cǎi",
+        targetTranslation = "Harap jaga rumput taman, jangan diinjak sembarangan.",
+        dialogueSpeakerText = "吃饺子时蘸一点醋味道更香",
+        dialogueSpeakerPinyin = "Chī jiǎozi shí zhàn yìdiǎn cù wèidào gèng xiāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("随便:suíbiàn", "不要:búyào", "草坪:cǎopíng", "千万:qiānwàn", "公园:Gōngyuán", "请:qǐng", "爱护:àihù", "踩:cǎi"),
+        correctAnswer = "公园,草坪,请,爱护,千万,不要,随便,踩",
+        audioToSpeak = "公园草坪请爱护千万不要随便踩"
+    ),
+    Exercise(
+        id = "u219_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吃饺子时蘸一点醋味道更香",
+        targetPinyin = "Chī jiǎozi shí zhàn yìdiǎn cù wèidào gèng xiāng",
+        targetTranslation = "Makan pangsit dicocol sedikit cuka rasanya lebih nikmat.",
+        dialogueSpeakerText = "公园草坪请爱护千万不要随便踩",
+        dialogueSpeakerPinyin = "Gōngyuán cǎopíng qǐng àihù qiānwàn búyào suíbiàn cǎi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("更:gèng", "蘸:zhàn", "醋:cù", "一点:yìdiǎn", "香:xiāng", "饺子:jiǎozi", "吃:Chī", "味道:wèidào", "时:shí"),
+        correctAnswer = "吃,饺子,时,蘸,一点,醋,味道,更,香",
+        audioToSpeak = "吃饺子时蘸一点醋味道更香"
+    ),
+    Exercise(
+        id = "u219_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园草坪请爱护千万不要随便踩",
+        targetPinyin = "Gōngyuán cǎopíng qǐng àihù qiānwàn búyào suíbiàn cǎi",
+        targetTranslation = "Harap jaga rumput taman, jangan diinjak sembarangan.",
+        sentenceWithBlank = "____ 草坪 请 爱护 千万 不要 随便 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "踩:cǎi", "随便:suíbiàn", "不要:búyào"),
+        correctAnswer = "公园,踩",
+        audioToSpeak = "公园草坪请爱护千万不要随便踩"
+    ),
+    Exercise(
+        id = "u219_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吃饺子时蘸一点醋味道更香",
+        targetPinyin = "Chī jiǎozi shí zhàn yìdiǎn cù wèidào gèng xiāng",
+        targetTranslation = "Makan pangsit dicocol sedikit cuka rasanya lebih nikmat.",
+        sentenceWithBlank = "____ 饺子 时 蘸 一点 醋 味道 更 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吃:Chī", "香:xiāng", "更:gèng", "蘸:zhàn"),
+        correctAnswer = "吃,香",
+        audioToSpeak = "吃饺子时蘸一点醋味道更香"
+    ),
+    Exercise(
         id = "u219_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

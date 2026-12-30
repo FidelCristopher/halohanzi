@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab135Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u135_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他精力非常充沛。",
+        targetPinyin = "Tā jīnglì fēicháng chōngpèi.",
+        targetTranslation = "Energinya sangat melimpah.",
+        dialogueSpeakerText = "爬山很消耗体力。",
+        dialogueSpeakerPinyin = "Páshān hěn xiāohào tǐlì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "非常:fēicháng", "精力:jīnglì", "充沛。:chōngpèi."),
+        correctAnswer = "他,精力,非常,充沛。",
+        audioToSpeak = "他精力非常充沛。"
+    ),
+    Exercise(
+        id = "u135_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爬山很消耗体力。",
+        targetPinyin = "Páshān hěn xiāohào tǐlì.",
+        targetTranslation = "Mendaki gunung sangat menguras tenaga fisik.",
+        dialogueSpeakerText = "他精力非常充沛。",
+        dialogueSpeakerPinyin = "Tā jīnglì fēicháng chōngpèi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("爬山:Páshān", "消耗:xiāohào", "体力。:tǐlì.", "很:hěn"),
+        correctAnswer = "爬山,很,消耗,体力。",
+        audioToSpeak = "爬山很消耗体力。"
+    ),
+    Exercise(
+        id = "u135_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他精力非常充沛。",
+        targetPinyin = "Tā jīnglì fēicháng chōngpèi.",
+        targetTranslation = "Energinya sangat melimpah.",
+        sentenceWithBlank = "____ 精力 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "充沛。:chōngpèi.", "非常:fēicháng", "精力:jīnglì"),
+        correctAnswer = "他,充沛。",
+        audioToSpeak = "他精力非常充沛。"
+    ),
+    Exercise(
+        id = "u135_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爬山很消耗体力。",
+        targetPinyin = "Páshān hěn xiāohào tǐlì.",
+        targetTranslation = "Mendaki gunung sangat menguras tenaga fisik.",
+        sentenceWithBlank = "____ 很 消耗 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爬山:Páshān", "体力。:tǐlì.", "消耗:xiāohào", "很:hěn"),
+        correctAnswer = "爬山,体力。",
+        audioToSpeak = "爬山很消耗体力。"
+    ),
+    Exercise(
         id = "u135_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

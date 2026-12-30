@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u15_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我知道那个地方",
+        targetPinyin = "Wǒ zhīdào nàge dìfang",
+        targetTranslation = "Saya tahu tempat itu.",
+        dialogueSpeakerText = "我觉得很好听",
+        dialogueSpeakerPinyin = "Wǒ juéde hěn hǎotīng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地方:dìfang", "我:Wǒ", "知道:zhīdào", "那个:nàge"),
+        correctAnswer = "我,知道,那个,地方",
+        audioToSpeak = "我知道那个地方。"
+    ),
+    Exercise(
+        id = "u15_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我觉得很好听",
+        targetPinyin = "Wǒ juéde hěn hǎotīng",
+        targetTranslation = "Saya rasa sangat enak didengar.",
+        dialogueSpeakerText = "我知道那个地方",
+        dialogueSpeakerPinyin = "Wǒ zhīdào nàge dìfang",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好听:hǎotīng", "我:Wǒ", "很:hěn", "觉得:juéde"),
+        correctAnswer = "我,觉得,很,好听",
+        audioToSpeak = "我觉得很好听。"
+    ),
+    Exercise(
+        id = "u15_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我知道那个地方",
+        targetPinyin = "Wǒ zhīdào nàge dìfang",
+        targetTranslation = "Saya tahu tempat itu.",
+        sentenceWithBlank = "____ 知道 那个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "地方:dìfang", "知道:zhīdào", "那个:nàge"),
+        correctAnswer = "我,地方",
+        audioToSpeak = "我知道那个地方。"
+    ),
+    Exercise(
+        id = "u15_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我觉得很好听",
+        targetPinyin = "Wǒ juéde hěn hǎotīng",
+        targetTranslation = "Saya rasa sangat enak didengar.",
+        sentenceWithBlank = "____ 觉得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "好听:hǎotīng", "很:hěn", "觉得:juéde"),
+        correctAnswer = "我,好听",
+        audioToSpeak = "我觉得很好听。"
+    ),
+    Exercise(
         id = "u15_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

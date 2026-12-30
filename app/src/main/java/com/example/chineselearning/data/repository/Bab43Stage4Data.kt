@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab43Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u43_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "飞机起飞前请关机",
+        targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
+        targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
+        dialogueSpeakerText = "请留一下你的手机号码",
+        dialogueSpeakerPinyin = "Qǐngliú yíxià nǐde shǒujī hàomǎ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("飞机:Fēijī", "请:qǐng", "起飞:qǐfēi", "关机:guānjī", "前:qián"),
+        correctAnswer = "飞机,起飞,前,请,关机",
+        audioToSpeak = "飞机起飞前请关机。"
+    ),
+    Exercise(
+        id = "u43_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请留一下你的手机号码",
+        targetPinyin = "Qǐngliú yíxià nǐde shǒujī hàomǎ",
+        targetTranslation = "Tolong tinggalkan nomor ponsel kamu ya.",
+        dialogueSpeakerText = "飞机起飞前请关机",
+        dialogueSpeakerPinyin = "Fēijī qǐfēi qián qǐng guānjī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("号码:hàomǎ", "你的:nǐde", "手机:shǒujī", "请留:Qǐngliú", "一下:yíxià"),
+        correctAnswer = "请留,一下,你的,手机,号码",
+        audioToSpeak = "请留一下你的手机号码。"
+    ),
+    Exercise(
+        id = "u43_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "飞机起飞前请关机",
+        targetPinyin = "Fēijī qǐfēi qián qǐng guānjī",
+        targetTranslation = "Sebelum pesawat lepas landas harap matikan ponsel.",
+        sentenceWithBlank = "____ 起飞 前 请 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("飞机:Fēijī", "关机:guānjī", "请:qǐng", "起飞:qǐfēi"),
+        correctAnswer = "飞机,关机",
+        audioToSpeak = "飞机起飞前请关机。"
+    ),
+    Exercise(
+        id = "u43_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请留一下你的手机号码",
+        targetPinyin = "Qǐngliú yíxià nǐde shǒujī hàomǎ",
+        targetTranslation = "Tolong tinggalkan nomor ponsel kamu ya.",
+        sentenceWithBlank = "____ 一下 你的 手机 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请留:Qǐngliú", "号码:hàomǎ", "你的:nǐde", "手机:shǒujī"),
+        correctAnswer = "请留,号码",
+        audioToSpeak = "请留一下你的手机号码。"
+    ),
+    Exercise(
         id = "u43_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

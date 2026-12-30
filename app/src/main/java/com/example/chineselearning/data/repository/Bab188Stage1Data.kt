@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u188_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "父母总是担忧孩子的安全",
+        targetPinyin = "Fùmǔ zǒngshì dānyōu háizi de ānquán",
+        targetTranslation = "Orang tua selalu mengkhawatirkan keselamatan anak.",
+        dialogueSpeakerText = "考试前不要过于焦虑",
+        dialogueSpeakerPinyin = "Kǎoshì qián búyào guòyú jiāolǜ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("总是:zǒngshì", "安全:ānquán", "担忧:dānyōu", "父母:Fùmǔ", "孩子:háizi", "的:de"),
+        correctAnswer = "父母,总是,担忧,孩子,的,安全",
+        audioToSpeak = "父母总是担忧孩子的安全"
+    ),
+    Exercise(
+        id = "u188_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "考试前不要过于焦虑",
+        targetPinyin = "Kǎoshì qián búyào guòyú jiāolǜ",
+        targetTranslation = "Sebelum ujian jangan terlalu cemas.",
+        dialogueSpeakerText = "父母总是担忧孩子的安全",
+        dialogueSpeakerPinyin = "Fùmǔ zǒngshì dānyōu háizi de ānquán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要:búyào", "焦虑:jiāolǜ", "前:qián", "考试:Kǎoshì", "过于:guòyú"),
+        correctAnswer = "考试,前,不要,过于,焦虑",
+        audioToSpeak = "考试前不要过于焦虑"
+    ),
+    Exercise(
+        id = "u188_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "父母总是担忧孩子的安全",
+        targetPinyin = "Fùmǔ zǒngshì dānyōu háizi de ānquán",
+        targetTranslation = "Orang tua selalu mengkhawatirkan keselamatan anak.",
+        sentenceWithBlank = "____ 总是 担忧 孩子 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("父母:Fùmǔ", "安全:ānquán", "总是:zǒngshì", "担忧:dānyōu"),
+        correctAnswer = "父母,安全",
+        audioToSpeak = "父母总是担忧孩子的安全"
+    ),
+    Exercise(
+        id = "u188_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "考试前不要过于焦虑",
+        targetPinyin = "Kǎoshì qián búyào guòyú jiāolǜ",
+        targetTranslation = "Sebelum ujian jangan terlalu cemas.",
+        sentenceWithBlank = "____ 前 不要 过于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("考试:Kǎoshì", "焦虑:jiāolǜ", "不要:búyào", "前:qián"),
+        correctAnswer = "考试,焦虑",
+        audioToSpeak = "考试前不要过于焦虑"
+    ),
+    Exercise(
         id = "u188_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

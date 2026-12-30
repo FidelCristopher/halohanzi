@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab253Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u253_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "办理出境手续时请提前准备好护照",
+        targetPinyin = "Bànlǐ chūjìng shǒuxù shí qǐng tíqián zhǔnbèihǎo hùzhào",
+        targetTranslation = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal.",
+        dialogueSpeakerText = "外国游客入境时需要填写入境卡",
+        dialogueSpeakerPinyin = "Wàiguó yóukè rùjìng shí xūyào tiánxiě rùjìngkǎ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "出境:chūjìng", "请:qǐng", "办理:Bànlǐ", "护照:hùzhào", "提前:tíqián", "手续:shǒuxù", "准备好:zhǔnbèihǎo"),
+        correctAnswer = "办理,出境,手续,时,请,提前,准备好,护照",
+        audioToSpeak = "办理出境手续时请提前准备好护照。"
+    ),
+    Exercise(
+        id = "u253_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外国游客入境时需要填写入境卡",
+        targetPinyin = "Wàiguó yóukè rùjìng shí xūyào tiánxiě rùjìngkǎ",
+        targetTranslation = "Wisatawan asing perlu mengisi kartu kedatangan saat masuk negeri.",
+        dialogueSpeakerText = "办理出境手续时请提前准备好护照",
+        dialogueSpeakerPinyin = "Bànlǐ chūjìng shǒuxù shí qǐng tíqián zhǔnbèihǎo hùzhào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("时:shí", "入境卡:rùjìngkǎ", "外国:Wàiguó", "游客:yóukè", "入境:rùjìng", "需要:xūyào", "填写:tiánxiě"),
+        correctAnswer = "外国,游客,入境,时,需要,填写,入境卡",
+        audioToSpeak = "外国游客入境时需要填写入境卡。"
+    ),
+    Exercise(
+        id = "u253_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "办理出境手续时请提前准备好护照",
+        targetPinyin = "Bànlǐ chūjìng shǒuxù shí qǐng tíqián zhǔnbèihǎo hùzhào",
+        targetTranslation = "Saat mengurus prosedur imigrasi keluar, siapkan paspor lebih awal.",
+        sentenceWithBlank = "____ 出境 手续 时 请 提前 准备好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("办理:Bànlǐ", "护照:hùzhào", "时:shí", "出境:chūjìng"),
+        correctAnswer = "办理,护照",
+        audioToSpeak = "办理出境手续时请提前准备好护照。"
+    ),
+    Exercise(
+        id = "u253_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外国游客入境时需要填写入境卡",
+        targetPinyin = "Wàiguó yóukè rùjìng shí xūyào tiánxiě rùjìngkǎ",
+        targetTranslation = "Wisatawan asing perlu mengisi kartu kedatangan saat masuk negeri.",
+        sentenceWithBlank = "____ 游客 入境 时 需要 填写 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外国:Wàiguó", "入境卡:rùjìngkǎ", "时:shí", "游客:yóukè"),
+        correctAnswer = "外国,入境卡",
+        audioToSpeak = "外国游客入境时需要填写入境卡。"
+    ),
+    Exercise(
         id = "u253_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

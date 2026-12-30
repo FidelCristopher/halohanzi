@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u258_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这幅画细腻地描绘了江南水乡的秋景",
+        targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
+        targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+        dialogueSpeakerText = "演员用心塑造了一个令人难忘的角色",
+        dialogueSpeakerPinyin = "Yǎnyuán yòngxīn sùzàole yígè lìngrén nánwàng de juésè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "江南:Jiāngnán", "秋景:qiūjǐng", "描绘:miáohuì", "了:le", "细腻地:xìnìde", "这幅画:Zhèfúhuà", "水乡:shuǐxiāng"),
+        correctAnswer = "这幅画,细腻地,描绘,了,江南,水乡,的,秋景",
+        audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "演员用心塑造了一个令人难忘的角色",
+        targetPinyin = "Yǎnyuán yòngxīn sùzàole yígè lìngrén nánwàng de juésè",
+        targetTranslation = "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
+        dialogueSpeakerText = "这幅画细腻地描绘了江南水乡的秋景",
+        dialogueSpeakerPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("用心:yòngxīn", "难忘:nánwàng", "演员:Yǎnyuán", "令人:lìngrén", "塑造了:sùzàole", "一个:yígè", "的:de", "角色:juésè"),
+        correctAnswer = "演员,用心,塑造了,一个,令人,难忘,的,角色",
+        audioToSpeak = "演员用心塑造了一个令人难忘的角色。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这幅画细腻地描绘了江南水乡的秋景",
+        targetPinyin = "Zhèfúhuà xìnìde miáohuì le Jiāngnán shuǐxiāng de qiūjǐng",
+        targetTranslation = "Lukisan ini menggambarkan pemandangan musim gugur desa air Jiangnan dengan halus.",
+        sentenceWithBlank = "____ 细腻地 描绘 了 江南 水乡 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这幅画:Zhèfúhuà", "秋景:qiūjǐng", "的:de", "江南:Jiāngnán"),
+        correctAnswer = "这幅画,秋景",
+        audioToSpeak = "这幅画细腻地描绘了江南水乡的秋景。"
+    ),
+    Exercise(
+        id = "u258_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "演员用心塑造了一个令人难忘的角色",
+        targetPinyin = "Yǎnyuán yòngxīn sùzàole yígè lìngrén nánwàng de juésè",
+        targetTranslation = "Aktor membentuk karakter yang tak terlupakan dengan sepenuh hati.",
+        sentenceWithBlank = "____ 用心 塑造了 一个 令人 难忘 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("演员:Yǎnyuán", "角色:juésè", "用心:yòngxīn", "难忘:nánwàng"),
+        correctAnswer = "演员,角色",
+        audioToSpeak = "演员用心塑造了一个令人难忘的角色。"
+    ),
+    Exercise(
         id = "u258_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

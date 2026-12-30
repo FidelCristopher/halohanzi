@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab219Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u219_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然工作繁忙但他每周坚持锻炼三次",
+        targetPinyin = "Suīrán gōngzuò fánmáng dàn tā měizhōu jiānchí duànliàn sān cì",
+        targetTranslation = "Meski pekerjaan sibuk dia tetap rutin olahraga tiga kali seminggu.",
+        dialogueSpeakerText = "近年来两国之间的文化交流非常频繁",
+        dialogueSpeakerPinyin = "Jìn nián lái liǎng guó zhījiān de wénhuà jiāoliú fēicháng pínfán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:tā", "三:sān", "坚持:jiānchí", "虽然:Suīrán", "工作:gōngzuò", "繁忙:fánmáng", "每周:měizhōu", "但:dàn", "锻炼:duànliàn", "次:cì"),
+        correctAnswer = "虽然,工作,繁忙,但,他,每周,坚持,锻炼,三,次",
+        audioToSpeak = "虽然工作繁忙但他每周坚持锻炼三次"
+    ),
+    Exercise(
+        id = "u219_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "近年来两国之间的文化交流非常频繁",
+        targetPinyin = "Jìn nián lái liǎng guó zhījiān de wénhuà jiāoliú fēicháng pínfán",
+        targetTranslation = "Beberapa tahun ini pertukaran budaya kedua negara sangat intens.",
+        dialogueSpeakerText = "虽然工作繁忙但他每周坚持锻炼三次",
+        dialogueSpeakerPinyin = "Suīrán gōngzuò fánmáng dàn tā měizhōu jiānchí duànliàn sān cì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("文化:wénhuà", "频繁:pínfán", "的:de", "国:guó", "之间:zhījiān", "近:Jìn", "年:nián", "交流:jiāoliú", "两:liǎng", "来:lái", "非常:fēicháng"),
+        correctAnswer = "近,年,来,两,国,之间,的,文化,交流,非常,频繁",
+        audioToSpeak = "近年来两国之间的文化交流非常频繁"
+    ),
+    Exercise(
+        id = "u219_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然工作繁忙但他每周坚持锻炼三次",
+        targetPinyin = "Suīrán gōngzuò fánmáng dàn tā měizhōu jiānchí duànliàn sān cì",
+        targetTranslation = "Meski pekerjaan sibuk dia tetap rutin olahraga tiga kali seminggu.",
+        sentenceWithBlank = "____ 工作 繁忙 但 他 每周 坚持 锻炼 三 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "次:cì", "他:tā", "三:sān"),
+        correctAnswer = "虽然,次",
+        audioToSpeak = "虽然工作繁忙但他每周坚持锻炼三次"
+    ),
+    Exercise(
+        id = "u219_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "近年来两国之间的文化交流非常频繁",
+        targetPinyin = "Jìn nián lái liǎng guó zhījiān de wénhuà jiāoliú fēicháng pínfán",
+        targetTranslation = "Beberapa tahun ini pertukaran budaya kedua negara sangat intens.",
+        sentenceWithBlank = "____ 年 来 两 国 之间 的 文化 交流 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("近:Jìn", "频繁:pínfán", "文化:wénhuà", "的:de"),
+        correctAnswer = "近,频繁",
+        audioToSpeak = "近年来两国之间的文化交流非常频繁"
+    ),
+    Exercise(
         id = "u219_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

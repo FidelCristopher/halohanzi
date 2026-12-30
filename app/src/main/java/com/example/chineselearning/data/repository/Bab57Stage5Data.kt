@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u57_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很熟悉这里。",
+        targetPinyin = "Wǒ hěn shúxi zhèlǐ.",
+        targetTranslation = "Saya sangat mengenal tempat ini.",
+        dialogueSpeakerText = "他的印象很好。",
+        dialogueSpeakerPinyin = "Tā de yìnxiàng hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("熟悉:shúxi", "我:Wǒ", "很:hěn", "这里。:zhèlǐ."),
+        correctAnswer = "我,很,熟悉,这里。",
+        audioToSpeak = "我很熟悉这里。"
+    ),
+    Exercise(
+        id = "u57_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的印象很好。",
+        targetPinyin = "Tā de yìnxiàng hěn hǎo.",
+        targetTranslation = "Kesannya sangat baik.",
+        dialogueSpeakerText = "我很熟悉这里。",
+        dialogueSpeakerPinyin = "Wǒ hěn shúxi zhèlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好。:hǎo.", "他:Tā", "印象:yìnxiàng", "的:de", "很:hěn"),
+        correctAnswer = "他,的,印象,很,好。",
+        audioToSpeak = "他的印象很好。"
+    ),
+    Exercise(
+        id = "u57_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很熟悉这里。",
+        targetPinyin = "Wǒ hěn shúxi zhèlǐ.",
+        targetTranslation = "Saya sangat mengenal tempat ini.",
+        sentenceWithBlank = "____ 很 熟悉 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "这里。:zhèlǐ.", "熟悉:shúxi", "很:hěn"),
+        correctAnswer = "我,这里。",
+        audioToSpeak = "我很熟悉这里。"
+    ),
+    Exercise(
+        id = "u57_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的印象很好。",
+        targetPinyin = "Tā de yìnxiàng hěn hǎo.",
+        targetTranslation = "Kesannya sangat baik.",
+        sentenceWithBlank = "____ 的 印象 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "好。:hǎo.", "印象:yìnxiàng", "的:de"),
+        correctAnswer = "他,好。",
+        audioToSpeak = "他的印象很好。"
+    ),
+    Exercise(
         id = "u57_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

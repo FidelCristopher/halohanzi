@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u79_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他写得很详细。",
+        targetPinyin = "Tā xiě de hěn xiángxì.",
+        targetTranslation = "Dia menulis dengan sangat rinci.",
+        dialogueSpeakerText = "我反对这个计划。",
+        dialogueSpeakerPinyin = "Wǒ fǎnduì zhège jìhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "详细。:xiángxì.", "得:de", "写:xiě", "很:hěn"),
+        correctAnswer = "他,写,得,很,详细。",
+        audioToSpeak = "他写得很详细。"
+    ),
+    Exercise(
+        id = "u79_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我反对这个计划。",
+        targetPinyin = "Wǒ fǎnduì zhège jìhuà.",
+        targetTranslation = "Saya menentang rencana ini.",
+        dialogueSpeakerText = "他写得很详细。",
+        dialogueSpeakerPinyin = "Tā xiě de hěn xiángxì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这个:zhège", "计划。:jìhuà.", "我:Wǒ", "反对:fǎnduì"),
+        correctAnswer = "我,反对,这个,计划。",
+        audioToSpeak = "我反对这个计划。"
+    ),
+    Exercise(
+        id = "u79_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他写得很详细。",
+        targetPinyin = "Tā xiě de hěn xiángxì.",
+        targetTranslation = "Dia menulis dengan sangat rinci.",
+        sentenceWithBlank = "____ 写 得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "详细。:xiángxì.", "得:de", "写:xiě"),
+        correctAnswer = "他,详细。",
+        audioToSpeak = "他写得很详细。"
+    ),
+    Exercise(
+        id = "u79_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我反对这个计划。",
+        targetPinyin = "Wǒ fǎnduì zhège jìhuà.",
+        targetTranslation = "Saya menentang rencana ini.",
+        sentenceWithBlank = "____ 反对 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "计划。:jìhuà.", "这个:zhège", "反对:fǎnduì"),
+        correctAnswer = "我,计划。",
+        audioToSpeak = "我反对这个计划。"
+    ),
+    Exercise(
         id = "u79_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

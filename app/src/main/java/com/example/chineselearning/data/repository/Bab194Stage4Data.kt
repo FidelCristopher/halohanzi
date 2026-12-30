@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab194Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u194_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "接到陌生电话要小心骗子",
+        targetPinyin = "Jiēdào mòshēng diànhuà yào xiǎoxīn piànzi",
+        targetTranslation = "Menerima telepon asing harus waspada penipu.",
+        dialogueSpeakerText = "朋友之间不应该互相欺骗",
+        dialogueSpeakerPinyin = "Péngyou zhījiān bù yīnggāi hùxiāng qīpiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "骗子:piànzi", "小心:xiǎoxīn", "陌生:mòshēng", "电话:diànhuà", "接到:Jiēdào"),
+        correctAnswer = "接到,陌生,电话,要,小心,骗子",
+        audioToSpeak = "接到陌生电话要小心骗子"
+    ),
+    Exercise(
+        id = "u194_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "朋友之间不应该互相欺骗",
+        targetPinyin = "Péngyou zhījiān bù yīnggāi hùxiāng qīpiàn",
+        targetTranslation = "Antarteman tidak seharusnya saling menipu.",
+        dialogueSpeakerText = "接到陌生电话要小心骗子",
+        dialogueSpeakerPinyin = "Jiēdào mòshēng diànhuà yào xiǎoxīn piànzi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不:bù", "互相:hùxiāng", "朋友:Péngyou", "应该:yīnggāi", "欺骗:qīpiàn", "之间:zhījiān"),
+        correctAnswer = "朋友,之间,不,应该,互相,欺骗",
+        audioToSpeak = "朋友之间不应该互相欺骗"
+    ),
+    Exercise(
+        id = "u194_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "接到陌生电话要小心骗子",
+        targetPinyin = "Jiēdào mòshēng diànhuà yào xiǎoxīn piànzi",
+        targetTranslation = "Menerima telepon asing harus waspada penipu.",
+        sentenceWithBlank = "____ 陌生 电话 要 小心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("接到:Jiēdào", "骗子:piànzi", "要:yào", "小心:xiǎoxīn"),
+        correctAnswer = "接到,骗子",
+        audioToSpeak = "接到陌生电话要小心骗子"
+    ),
+    Exercise(
+        id = "u194_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "朋友之间不应该互相欺骗",
+        targetPinyin = "Péngyou zhījiān bù yīnggāi hùxiāng qīpiàn",
+        targetTranslation = "Antarteman tidak seharusnya saling menipu.",
+        sentenceWithBlank = "____ 之间 不 应该 互相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("朋友:Péngyou", "欺骗:qīpiàn", "不:bù", "互相:hùxiāng"),
+        correctAnswer = "朋友,欺骗",
+        audioToSpeak = "朋友之间不应该互相欺骗"
+    ),
+    Exercise(
         id = "u194_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

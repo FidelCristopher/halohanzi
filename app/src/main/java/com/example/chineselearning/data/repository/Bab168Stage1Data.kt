@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u168_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这样做是合法的。",
+        targetPinyin = "Zhèyàng zuò shì héfǎde.",
+        targetTranslation = "Melakukan hal ini adalah sah.",
+        dialogueSpeakerText = "那样做会违法。",
+        dialogueSpeakerPinyin = "Nàyàng zuò huì wéifǎ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("合法的。:héfǎde.", "这样:Zhèyàng", "做:zuò", "是:shì"),
+        correctAnswer = "这样,做,是,合法的。",
+        audioToSpeak = "这样做是合法的。"
+    ),
+    Exercise(
+        id = "u168_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那样做会违法。",
+        targetPinyin = "Nàyàng zuò huì wéifǎ.",
+        targetTranslation = "Melakukan hal itu akan melanggar hukum.",
+        dialogueSpeakerText = "这样做是合法的。",
+        dialogueSpeakerPinyin = "Zhèyàng zuò shì héfǎde.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("做:zuò", "那样:Nàyàng", "违法。:wéifǎ.", "会:huì"),
+        correctAnswer = "那样,做,会,违法。",
+        audioToSpeak = "那样做会违法。"
+    ),
+    Exercise(
+        id = "u168_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这样做是合法的。",
+        targetPinyin = "Zhèyàng zuò shì héfǎde.",
+        targetTranslation = "Melakukan hal ini adalah sah.",
+        sentenceWithBlank = "____ 做 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这样:Zhèyàng", "合法的。:héfǎde.", "做:zuò", "是:shì"),
+        correctAnswer = "这样,合法的。",
+        audioToSpeak = "这样做是合法的。"
+    ),
+    Exercise(
+        id = "u168_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那样做会违法。",
+        targetPinyin = "Nàyàng zuò huì wéifǎ.",
+        targetTranslation = "Melakukan hal itu akan melanggar hukum.",
+        sentenceWithBlank = "____ 做 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那样:Nàyàng", "违法。:wéifǎ.", "做:zuò", "会:huì"),
+        correctAnswer = "那样,违法。",
+        audioToSpeak = "那样做会违法。"
+    ),
+    Exercise(
         id = "u168_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

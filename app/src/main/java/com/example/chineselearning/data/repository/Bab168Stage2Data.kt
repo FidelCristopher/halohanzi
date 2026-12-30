@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u168_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快打电话报警！",
+        targetPinyin = "Kuài dǎ diànhuà bàojǐng!",
+        targetTranslation = "Cepat telepon untuk melapor ke polisi!",
+        dialogueSpeakerText = "前面有一个派出所。",
+        dialogueSpeakerPinyin = "Qiánmiàn yǒu yígè pàichūsuǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电话:diànhuà", "快:Kuài", "报警！:bàojǐng!", "打:dǎ"),
+        correctAnswer = "快,打,电话,报警！",
+        audioToSpeak = "快打电话报警！"
+    ),
+    Exercise(
+        id = "u168_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前面有一个派出所。",
+        targetPinyin = "Qiánmiàn yǒu yígè pàichūsuǒ.",
+        targetTranslation = "Di depan ada sebuah kantor polisi.",
+        dialogueSpeakerText = "快打电话报警！",
+        dialogueSpeakerPinyin = "Kuài dǎ diànhuà bàojǐng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "一个:yígè", "前面:Qiánmiàn", "派出所。:pàichūsuǒ."),
+        correctAnswer = "前面,有,一个,派出所。",
+        audioToSpeak = "前面有一个派出所。"
+    ),
+    Exercise(
+        id = "u168_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快打电话报警！",
+        targetPinyin = "Kuài dǎ diànhuà bàojǐng!",
+        targetTranslation = "Cepat telepon untuk melapor ke polisi!",
+        sentenceWithBlank = "____ 打 电话 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "报警！:bàojǐng!", "电话:diànhuà", "打:dǎ"),
+        correctAnswer = "快,报警！",
+        audioToSpeak = "快打电话报警！"
+    ),
+    Exercise(
+        id = "u168_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前面有一个派出所。",
+        targetPinyin = "Qiánmiàn yǒu yígè pàichūsuǒ.",
+        targetTranslation = "Di depan ada sebuah kantor polisi.",
+        sentenceWithBlank = "____ 有 一个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前面:Qiánmiàn", "派出所。:pàichūsuǒ.", "有:yǒu", "一个:yígè"),
+        correctAnswer = "前面,派出所。",
+        audioToSpeak = "前面有一个派出所。"
+    ),
+    Exercise(
         id = "u168_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

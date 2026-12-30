@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab172Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u172_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们要多沟通。",
+        targetPinyin = "Wǒmen yào duō gōutōng.",
+        targetTranslation = "Kita harus banyak berkomunikasi.",
+        dialogueSpeakerText = "双方都同意了。",
+        dialogueSpeakerPinyin = "Shuāngfāng dōu tóngyì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("要:yào", "多:duō", "沟通。:gōutōng.", "我们:Wǒmen"),
+        correctAnswer = "我们,要,多,沟通。",
+        audioToSpeak = "我们要多沟通。"
+    ),
+    Exercise(
+        id = "u172_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "双方都同意了。",
+        targetPinyin = "Shuāngfāng dōu tóngyì le.",
+        targetTranslation = "Kedua belah pihak sudah setuju.",
+        dialogueSpeakerText = "我们要多沟通。",
+        dialogueSpeakerPinyin = "Wǒmen yào duō gōutōng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("同意:tóngyì", "了。:le.", "双方:Shuāngfāng", "都:dōu"),
+        correctAnswer = "双方,都,同意,了。",
+        audioToSpeak = "双方都同意了。"
+    ),
+    Exercise(
+        id = "u172_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们要多沟通。",
+        targetPinyin = "Wǒmen yào duō gōutōng.",
+        targetTranslation = "Kita harus banyak berkomunikasi.",
+        sentenceWithBlank = "____ 要 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "沟通。:gōutōng.", "要:yào", "多:duō"),
+        correctAnswer = "我们,沟通。",
+        audioToSpeak = "我们要多沟通。"
+    ),
+    Exercise(
+        id = "u172_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "双方都同意了。",
+        targetPinyin = "Shuāngfāng dōu tóngyì le.",
+        targetTranslation = "Kedua belah pihak sudah setuju.",
+        sentenceWithBlank = "____ 都 同意 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("双方:Shuāngfāng", "了。:le.", "同意:tóngyì", "都:dōu"),
+        correctAnswer = "双方,了。",
+        audioToSpeak = "双方都同意了。"
+    ),
+    Exercise(
         id = "u172_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

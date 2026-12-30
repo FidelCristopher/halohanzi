@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u100_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个箱子很重。",
+        targetPinyin = "Zhège xiāngzi hěn zhòng.",
+        targetTranslation = "Koper ini sangat berat.",
+        dialogueSpeakerText = "你的手表很准。",
+        dialogueSpeakerPinyin = "Nǐde shǒubiǎo hěn zhǔn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhège", "箱子:xiāngzi", "重。:zhòng.", "很:hěn"),
+        correctAnswer = "这个,箱子,很,重。",
+        audioToSpeak = "这个箱子很重。"
+    ),
+    Exercise(
+        id = "u100_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你的手表很准。",
+        targetPinyin = "Nǐde shǒubiǎo hěn zhǔn.",
+        targetTranslation = "Jam tanganmu sangat akurat.",
+        dialogueSpeakerText = "这个箱子很重。",
+        dialogueSpeakerPinyin = "Zhège xiāngzi hěn zhòng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("准。:zhǔn.", "很:hěn", "手表:shǒubiǎo", "你的:Nǐde"),
+        correctAnswer = "你的,手表,很,准。",
+        audioToSpeak = "你的手表很准。"
+    ),
+    Exercise(
+        id = "u100_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个箱子很重。",
+        targetPinyin = "Zhège xiāngzi hěn zhòng.",
+        targetTranslation = "Koper ini sangat berat.",
+        sentenceWithBlank = "____ 箱子 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "重。:zhòng.", "箱子:xiāngzi", "很:hěn"),
+        correctAnswer = "这个,重。",
+        audioToSpeak = "这个箱子很重。"
+    ),
+    Exercise(
+        id = "u100_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你的手表很准。",
+        targetPinyin = "Nǐde shǒubiǎo hěn zhǔn.",
+        targetTranslation = "Jam tanganmu sangat akurat.",
+        sentenceWithBlank = "____ 手表 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你的:Nǐde", "准。:zhǔn.", "很:hěn", "手表:shǒubiǎo"),
+        correctAnswer = "你的,准。",
+        audioToSpeak = "你的手表很准。"
+    ),
+    Exercise(
         id = "u100_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

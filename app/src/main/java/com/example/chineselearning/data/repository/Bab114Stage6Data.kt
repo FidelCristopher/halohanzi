@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u114_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师奖励了我。",
+        targetPinyin = "Lǎoshī jiǎnglì le wǒ.",
+        targetTranslation = "Guru memberiku penghargaan.",
+        dialogueSpeakerText = "他正在打鼓。",
+        dialogueSpeakerPinyin = "Tā zhèngzài dǎ gǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "老师:Lǎoshī", "奖励:jiǎnglì", "我。:wǒ."),
+        correctAnswer = "老师,奖励,了,我。",
+        audioToSpeak = "老师奖励了我。"
+    ),
+    Exercise(
+        id = "u114_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他正在打鼓。",
+        targetPinyin = "Tā zhèngzài dǎ gǔ.",
+        targetTranslation = "Dia sedang menabuh genderang.",
+        dialogueSpeakerText = "老师奖励了我。",
+        dialogueSpeakerPinyin = "Lǎoshī jiǎnglì le wǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("鼓。:gǔ.", "他:Tā", "打:dǎ", "正在:zhèngzài"),
+        correctAnswer = "他,正在,打,鼓。",
+        audioToSpeak = "他正在打鼓。"
+    ),
+    Exercise(
+        id = "u114_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师奖励了我。",
+        targetPinyin = "Lǎoshī jiǎnglì le wǒ.",
+        targetTranslation = "Guru memberiku penghargaan.",
+        sentenceWithBlank = "____ 奖励 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "我。:wǒ.", "了:le", "奖励:jiǎnglì"),
+        correctAnswer = "老师,我。",
+        audioToSpeak = "老师奖励了我。"
+    ),
+    Exercise(
+        id = "u114_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他正在打鼓。",
+        targetPinyin = "Tā zhèngzài dǎ gǔ.",
+        targetTranslation = "Dia sedang menabuh genderang.",
+        sentenceWithBlank = "____ 正在 打 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "鼓。:gǔ.", "打:dǎ", "正在:zhèngzài"),
+        correctAnswer = "他,鼓。",
+        audioToSpeak = "他正在打鼓。"
+    ),
+    Exercise(
         id = "u114_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

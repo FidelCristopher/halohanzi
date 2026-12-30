@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u11_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们学校很漂亮",
+        targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
+        targetTranslation = "Sekolah kami sangat indah.",
+        dialogueSpeakerText = "弟弟正在上小学",
+        dialogueSpeakerPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "学校:xuéxiào", "漂亮:piàoliang", "我们:Wǒmen"),
+        correctAnswer = "我们,学校,很,漂亮",
+        audioToSpeak = "我们学校很漂亮。"
+    ),
+    Exercise(
+        id = "u11_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "弟弟正在上小学",
+        targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
+        dialogueSpeakerText = "我们学校很漂亮",
+        dialogueSpeakerPinyin = "Wǒmen xuéxiào hěn piàoliang",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("弟弟:Dìdi", "正在:zhèngzài", "小学:xiǎoxué", "上:shàng"),
+        correctAnswer = "弟弟,正在,上,小学",
+        audioToSpeak = "弟弟正在上小学。"
+    ),
+    Exercise(
+        id = "u11_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们学校很漂亮",
+        targetPinyin = "Wǒmen xuéxiào hěn piàoliang",
+        targetTranslation = "Sekolah kami sangat indah.",
+        sentenceWithBlank = "____ 学校 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "漂亮:piàoliang", "很:hěn", "学校:xuéxiào"),
+        correctAnswer = "我们,漂亮",
+        audioToSpeak = "我们学校很漂亮。"
+    ),
+    Exercise(
+        id = "u11_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "弟弟正在上小学",
+        targetPinyin = "Dìdi zhèngzài shàng xiǎoxué",
+        targetTranslation = "Adik laki-laki sedang bersekolah di SD.",
+        sentenceWithBlank = "____ 正在 上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("弟弟:Dìdi", "小学:xiǎoxué", "正在:zhèngzài", "上:shàng"),
+        correctAnswer = "弟弟,小学",
+        audioToSpeak = "弟弟正在上小学。"
+    ),
+    Exercise(
         id = "u11_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

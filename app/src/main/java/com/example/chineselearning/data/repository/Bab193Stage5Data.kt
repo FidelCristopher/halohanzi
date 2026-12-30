@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab193Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u193_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "网购在消费中占的比重越来越大",
+        targetPinyin = "Wǎnggòu zài xiāofèi zhōng zhàn de bǐzhòng yuèláiyuè dà",
+        targetTranslation = "Porsi belanja daring dalam konsumsi semakin besar.",
+        dialogueSpeakerText = "各地过春节的习俗各不相同",
+        dialogueSpeakerPinyin = "Gèdì guò Chūnjié de xísú gè bù xiāngtóng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "消费:xiāofèi", "占:zhàn", "中:zhōng", "越来越:yuèláiyuè", "网购:Wǎnggòu", "在:zài", "比重:bǐzhòng", "大:dà"),
+        correctAnswer = "网购,在,消费,中,占,的,比重,越来越,大",
+        audioToSpeak = "网购在消费中占的比重越来越大"
+    ),
+    Exercise(
+        id = "u193_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "各地过春节的习俗各不相同",
+        targetPinyin = "Gèdì guò Chūnjié de xísú gè bù xiāngtóng",
+        targetTranslation = "Adat merayakan Imlek di berbagai daerah berbeda-beda.",
+        dialogueSpeakerText = "网购在消费中占的比重越来越大",
+        dialogueSpeakerPinyin = "Wǎnggòu zài xiāofèi zhōng zhàn de bǐzhòng yuèláiyuè dà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("习俗:xísú", "各地:Gèdì", "春节:Chūnjié", "不:bù", "过:guò", "的:de", "相同:xiāngtóng", "各:gè"),
+        correctAnswer = "各地,过,春节,的,习俗,各,不,相同",
+        audioToSpeak = "各地过春节的习俗各不相同"
+    ),
+    Exercise(
+        id = "u193_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "网购在消费中占的比重越来越大",
+        targetPinyin = "Wǎnggòu zài xiāofèi zhōng zhàn de bǐzhòng yuèláiyuè dà",
+        targetTranslation = "Porsi belanja daring dalam konsumsi semakin besar.",
+        sentenceWithBlank = "____ 在 消费 中 占 的 比重 越来越 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("网购:Wǎnggòu", "大:dà", "的:de", "消费:xiāofèi"),
+        correctAnswer = "网购,大",
+        audioToSpeak = "网购在消费中占的比重越来越大"
+    ),
+    Exercise(
+        id = "u193_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "各地过春节的习俗各不相同",
+        targetPinyin = "Gèdì guò Chūnjié de xísú gè bù xiāngtóng",
+        targetTranslation = "Adat merayakan Imlek di berbagai daerah berbeda-beda.",
+        sentenceWithBlank = "____ 过 春节 的 习俗 各 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("各地:Gèdì", "相同:xiāngtóng", "习俗:xísú", "春节:Chūnjié"),
+        correctAnswer = "各地,相同",
+        audioToSpeak = "各地过春节的习俗各不相同"
+    ),
+    Exercise(
         id = "u193_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

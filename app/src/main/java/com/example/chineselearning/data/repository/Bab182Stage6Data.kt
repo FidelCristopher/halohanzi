@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u182_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司派他去北京。",
+        targetPinyin = "Gōngsī pài tā qù Běijīng.",
+        targetTranslation = "Perusahaan mengutusnya pergi ke Beijing.",
+        dialogueSpeakerText = "我喜欢这类书。",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan zhè lèi shū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "北京。:Běijīng.", "他:tā", "派:pài", "公司:Gōngsī"),
+        correctAnswer = "公司,派,他,去,北京。",
+        audioToSpeak = "公司派他去北京。"
+    ),
+    Exercise(
+        id = "u182_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢这类书。",
+        targetPinyin = "Wǒ xǐhuan zhè lèi shū.",
+        targetTranslation = "Saya suka buku jenis ini.",
+        dialogueSpeakerText = "公司派他去北京。",
+        dialogueSpeakerPinyin = "Gōngsī pài tā qù Běijīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喜欢:xǐhuan", "我:Wǒ", "书。:shū.", "类:lèi", "这:zhè"),
+        correctAnswer = "我,喜欢,这,类,书。",
+        audioToSpeak = "我喜欢这类书。"
+    ),
+    Exercise(
+        id = "u182_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司派他去北京。",
+        targetPinyin = "Gōngsī pài tā qù Běijīng.",
+        targetTranslation = "Perusahaan mengutusnya pergi ke Beijing.",
+        sentenceWithBlank = "____ 派 他 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "北京。:Běijīng.", "去:qù", "他:tā"),
+        correctAnswer = "公司,北京。",
+        audioToSpeak = "公司派他去北京。"
+    ),
+    Exercise(
+        id = "u182_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢这类书。",
+        targetPinyin = "Wǒ xǐhuan zhè lèi shū.",
+        targetTranslation = "Saya suka buku jenis ini.",
+        sentenceWithBlank = "____ 喜欢 这 类 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "书。:shū.", "喜欢:xǐhuan", "类:lèi"),
+        correctAnswer = "我,书。",
+        audioToSpeak = "我喜欢这类书。"
+    ),
+    Exercise(
         id = "u182_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

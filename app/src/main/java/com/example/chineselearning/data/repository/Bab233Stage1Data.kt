@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u233_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工人正在用尺子测量房间宽度",
+        targetPinyin = "Gōngrén zhèngzài yòng chǐzi cèliáng fángjiān kuāndù",
+        targetTranslation = "Pekerja sedang mengukur lebar ruangan dengan penggaris.",
+        dialogueSpeakerText = "这台仪器可以精确检测水质",
+        dialogueSpeakerPinyin = "Zhè tái yíqì kěyǐ jīngquè jiǎncè shuǐzhì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("尺子:chǐzi", "测量:cèliáng", "用:yòng", "工人:Gōngrén", "房间:fángjiān", "宽度:kuāndù", "正在:zhèngzài"),
+        correctAnswer = "工人,正在,用,尺子,测量,房间,宽度",
+        audioToSpeak = "工人正在用尺子测量房间宽度。"
+    ),
+    Exercise(
+        id = "u233_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这台仪器可以精确检测水质",
+        targetPinyin = "Zhè tái yíqì kěyǐ jīngquè jiǎncè shuǐzhì",
+        targetTranslation = "Alat ini dapat menguji kualitas air secara akurat.",
+        dialogueSpeakerText = "工人正在用尺子测量房间宽度",
+        dialogueSpeakerPinyin = "Gōngrén zhèngzài yòng chǐzi cèliáng fángjiān kuāndù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("精确:jīngquè", "仪器:yíqì", "可以:kěyǐ", "检测:jiǎncè", "台:tái", "水质:shuǐzhì", "这:Zhè"),
+        correctAnswer = "这,台,仪器,可以,精确,检测,水质",
+        audioToSpeak = "这台仪器可以精确检测水质。"
+    ),
+    Exercise(
+        id = "u233_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工人正在用尺子测量房间宽度",
+        targetPinyin = "Gōngrén zhèngzài yòng chǐzi cèliáng fángjiān kuāndù",
+        targetTranslation = "Pekerja sedang mengukur lebar ruangan dengan penggaris.",
+        sentenceWithBlank = "____ 正在 用 尺子 测量 房间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工人:Gōngrén", "宽度:kuāndù", "尺子:chǐzi", "测量:cèliáng"),
+        correctAnswer = "工人,宽度",
+        audioToSpeak = "工人正在用尺子测量房间宽度。"
+    ),
+    Exercise(
+        id = "u233_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这台仪器可以精确检测水质",
+        targetPinyin = "Zhè tái yíqì kěyǐ jīngquè jiǎncè shuǐzhì",
+        targetTranslation = "Alat ini dapat menguji kualitas air secara akurat.",
+        sentenceWithBlank = "____ 台 仪器 可以 精确 检测 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "水质:shuǐzhì", "精确:jīngquè", "仪器:yíqì"),
+        correctAnswer = "这,水质",
+        audioToSpeak = "这台仪器可以精确检测水质。"
+    ),
+    Exercise(
         id = "u233_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

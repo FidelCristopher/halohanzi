@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab138Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u138_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水果种类很多。",
+        targetPinyin = "Shuǐguǒ zhǒnglèi hěn duō.",
+        targetTranslation = "Jenis buah sangat banyak.",
+        dialogueSpeakerText = "我根本不知道。",
+        dialogueSpeakerPinyin = "Wǒ gēnběn bù zhīdào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("种类:zhǒnglèi", "很:hěn", "水果:Shuǐguǒ", "多。:duō."),
+        correctAnswer = "水果,种类,很,多。",
+        audioToSpeak = "水果种类很多。"
+    ),
+    Exercise(
+        id = "u138_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我根本不知道。",
+        targetPinyin = "Wǒ gēnběn bù zhīdào.",
+        targetTranslation = "Saya sama sekali tidak tahu.",
+        dialogueSpeakerText = "水果种类很多。",
+        dialogueSpeakerPinyin = "Shuǐguǒ zhǒnglèi hěn duō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "知道。:zhīdào.", "根本:gēnběn", "不:bù"),
+        correctAnswer = "我,根本,不,知道。",
+        audioToSpeak = "我根本不知道。"
+    ),
+    Exercise(
+        id = "u138_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水果种类很多。",
+        targetPinyin = "Shuǐguǒ zhǒnglèi hěn duō.",
+        targetTranslation = "Jenis buah sangat banyak.",
+        sentenceWithBlank = "____ 种类 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水果:Shuǐguǒ", "多。:duō.", "种类:zhǒnglèi", "很:hěn"),
+        correctAnswer = "水果,多。",
+        audioToSpeak = "水果种类很多。"
+    ),
+    Exercise(
+        id = "u138_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我根本不知道。",
+        targetPinyin = "Wǒ gēnběn bù zhīdào.",
+        targetTranslation = "Saya sama sekali tidak tahu.",
+        sentenceWithBlank = "____ 根本 不 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "知道。:zhīdào.", "根本:gēnběn", "不:bù"),
+        correctAnswer = "我,知道。",
+        audioToSpeak = "我根本不知道。"
+    ),
+    Exercise(
         id = "u138_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

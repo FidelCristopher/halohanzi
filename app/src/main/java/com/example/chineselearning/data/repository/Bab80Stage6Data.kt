@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u80_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天都复习功课。",
+        targetPinyin = "Wǒ měitiān dōu fùxí gōngkè.",
+        targetTranslation = "Saya mengulang pelajaran setiap hari.",
+        dialogueSpeakerText = "学习需要慢慢积累。",
+        dialogueSpeakerPinyin = "Xuéxí xūyào mànmàn jīlěi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("功课。:gōngkè.", "我:Wǒ", "每天:měitiān", "复习:fùxí", "都:dōu"),
+        correctAnswer = "我,每天,都,复习,功课。",
+        audioToSpeak = "我每天都复习功课。"
+    ),
+    Exercise(
+        id = "u80_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "学习需要慢慢积累。",
+        targetPinyin = "Xuéxí xūyào mànmàn jīlěi.",
+        targetTranslation = "Belajar membutuhkan akumulasi secara perlahan.",
+        dialogueSpeakerText = "我每天都复习功课。",
+        dialogueSpeakerPinyin = "Wǒ měitiān dōu fùxí gōngkè.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("慢慢:mànmàn", "积累。:jīlěi.", "需要:xūyào", "学习:Xuéxí"),
+        correctAnswer = "学习,需要,慢慢,积累。",
+        audioToSpeak = "学习需要慢慢积累。"
+    ),
+    Exercise(
+        id = "u80_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天都复习功课。",
+        targetPinyin = "Wǒ měitiān dōu fùxí gōngkè.",
+        targetTranslation = "Saya mengulang pelajaran setiap hari.",
+        sentenceWithBlank = "____ 每天 都 复习 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "功课。:gōngkè.", "每天:měitiān", "复习:fùxí"),
+        correctAnswer = "我,功课。",
+        audioToSpeak = "我每天都复习功课。"
+    ),
+    Exercise(
+        id = "u80_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "学习需要慢慢积累。",
+        targetPinyin = "Xuéxí xūyào mànmàn jīlěi.",
+        targetTranslation = "Belajar membutuhkan akumulasi secara perlahan.",
+        sentenceWithBlank = "____ 需要 慢慢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("学习:Xuéxí", "积累。:jīlěi.", "慢慢:mànmàn", "需要:xūyào"),
+        correctAnswer = "学习,积累。",
+        audioToSpeak = "学习需要慢慢积累。"
+    ),
+    Exercise(
         id = "u80_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

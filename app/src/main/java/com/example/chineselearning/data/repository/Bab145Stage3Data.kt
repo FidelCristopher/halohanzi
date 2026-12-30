@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u145_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "红苹果很甜。",
+        targetPinyin = "Hóng píngguǒ hěn tián.",
+        targetTranslation = "Apel merah sangat manis.",
+        dialogueSpeakerText = "妈妈买了黄瓜。",
+        dialogueSpeakerPinyin = "Māma mǎi le huángguā.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("甜。:tián.", "很:hěn", "红:Hóng", "苹果:píngguǒ"),
+        correctAnswer = "红,苹果,很,甜。",
+        audioToSpeak = "红苹果很甜。"
+    ),
+    Exercise(
+        id = "u145_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈买了黄瓜。",
+        targetPinyin = "Māma mǎi le huángguā.",
+        targetTranslation = "Ibu membeli timun.",
+        dialogueSpeakerText = "红苹果很甜。",
+        dialogueSpeakerPinyin = "Hóng píngguǒ hěn tián.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("买:mǎi", "妈妈:Māma", "了:le", "黄瓜。:huángguā."),
+        correctAnswer = "妈妈,买,了,黄瓜。",
+        audioToSpeak = "妈妈买了黄瓜。"
+    ),
+    Exercise(
+        id = "u145_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "红苹果很甜。",
+        targetPinyin = "Hóng píngguǒ hěn tián.",
+        targetTranslation = "Apel merah sangat manis.",
+        sentenceWithBlank = "____ 苹果 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("红:Hóng", "甜。:tián.", "很:hěn", "苹果:píngguǒ"),
+        correctAnswer = "红,甜。",
+        audioToSpeak = "红苹果很甜。"
+    ),
+    Exercise(
+        id = "u145_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈买了黄瓜。",
+        targetPinyin = "Māma mǎi le huángguā.",
+        targetTranslation = "Ibu membeli timun.",
+        sentenceWithBlank = "____ 买 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "黄瓜。:huángguā.", "买:mǎi", "了:le"),
+        correctAnswer = "妈妈,黄瓜。",
+        audioToSpeak = "妈妈买了黄瓜。"
+    ),
+    Exercise(
         id = "u145_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab195Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u195_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小猫舒服地睡在我怀里",
+        targetPinyin = "Xiǎomāo shūfu de shuì zài wǒ huái lǐ",
+        targetTranslation = "Anak kucing tidur nyaman di pelukanku.",
+        dialogueSpeakerText = "姐姐怀孕了全家人都很高兴",
+        dialogueSpeakerPinyin = "Jiějie huáiyùn le quánjiā rén dōu hěn gāoxìng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "睡:shuì", "在:zài", "怀:huái", "舒服:shūfu", "小猫:Xiǎomāo", "地:de", "里:lǐ"),
+        correctAnswer = "小猫,舒服,地,睡,在,我,怀,里",
+        audioToSpeak = "小猫舒服地睡在我怀里"
+    ),
+    Exercise(
+        id = "u195_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐怀孕了全家人都很高兴",
+        targetPinyin = "Jiějie huáiyùn le quánjiā rén dōu hěn gāoxìng",
+        targetTranslation = "Kakak perempuan hamil, seluruh keluarga sangat senang.",
+        dialogueSpeakerText = "小猫舒服地睡在我怀里",
+        dialogueSpeakerPinyin = "Xiǎomāo shūfu de shuì zài wǒ huái lǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "高兴:gāoxìng", "全家:quánjiā", "都:dōu", "怀孕:huáiyùn", "姐姐:Jiějie", "很:hěn", "人:rén"),
+        correctAnswer = "姐姐,怀孕,了,全家,人,都,很,高兴",
+        audioToSpeak = "姐姐怀孕了全家人都很高兴"
+    ),
+    Exercise(
+        id = "u195_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小猫舒服地睡在我怀里",
+        targetPinyin = "Xiǎomāo shūfu de shuì zài wǒ huái lǐ",
+        targetTranslation = "Anak kucing tidur nyaman di pelukanku.",
+        sentenceWithBlank = "____ 舒服 地 睡 在 我 怀 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小猫:Xiǎomāo", "里:lǐ", "我:wǒ", "睡:shuì"),
+        correctAnswer = "小猫,里",
+        audioToSpeak = "小猫舒服地睡在我怀里"
+    ),
+    Exercise(
+        id = "u195_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐怀孕了全家人都很高兴",
+        targetPinyin = "Jiějie huáiyùn le quánjiā rén dōu hěn gāoxìng",
+        targetTranslation = "Kakak perempuan hamil, seluruh keluarga sangat senang.",
+        sentenceWithBlank = "____ 怀孕 了 全家 人 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "高兴:gāoxìng", "了:le", "全家:quánjiā"),
+        correctAnswer = "姐姐,高兴",
+        audioToSpeak = "姐姐怀孕了全家人都很高兴"
+    ),
+    Exercise(
         id = "u195_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab21Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u21_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请进别客气",
+        targetPinyin = "Qǐng jìn bié kèqi",
+        targetTranslation = "Silakan masuk, jangan sungkan.",
+        dialogueSpeakerText = "外面冷快进来吧",
+        dialogueSpeakerPinyin = "Wàimiàn lěng kuài jìnlái ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("别:bié", "客气:kèqi", "请:Qǐng", "进:jìn"),
+        correctAnswer = "请,进,别,客气",
+        audioToSpeak = "请进别客气。"
+    ),
+    Exercise(
+        id = "u21_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面冷快进来吧",
+        targetPinyin = "Wàimiàn lěng kuài jìnlái ba",
+        targetTranslation = "Di luar dingin, cepat masuk ke sini.",
+        dialogueSpeakerText = "请进别客气",
+        dialogueSpeakerPinyin = "Qǐng jìn bié kèqi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("快:kuài", "进来:jìnlái", "外面:Wàimiàn", "吧:ba", "冷:lěng"),
+        correctAnswer = "外面,冷,快,进来,吧",
+        audioToSpeak = "外面冷快进来吧。"
+    ),
+    Exercise(
+        id = "u21_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请进别客气",
+        targetPinyin = "Qǐng jìn bié kèqi",
+        targetTranslation = "Silakan masuk, jangan sungkan.",
+        sentenceWithBlank = "____ 进 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "客气:kèqi", "别:bié", "进:jìn"),
+        correctAnswer = "请,客气",
+        audioToSpeak = "请进别客气。"
+    ),
+    Exercise(
+        id = "u21_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面冷快进来吧",
+        targetPinyin = "Wàimiàn lěng kuài jìnlái ba",
+        targetTranslation = "Di luar dingin, cepat masuk ke sini.",
+        sentenceWithBlank = "____ 冷 快 进来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "吧:ba", "快:kuài", "进来:jìnlái"),
+        correctAnswer = "外面,吧",
+        audioToSpeak = "外面冷快进来吧。"
+    ),
+    Exercise(
         id = "u21_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

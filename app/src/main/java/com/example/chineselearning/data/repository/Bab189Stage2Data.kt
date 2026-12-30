@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab189Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u189_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们应该尊重别人的隐私",
+        targetPinyin = "Wǒmen yīnggāi zūnzhòng biérén de yǐnsī",
+        targetTranslation = "Kita harus menghormati privasi orang lain.",
+        dialogueSpeakerText = "大家都是自愿报名当志愿者的",
+        dialogueSpeakerPinyin = "Dàjiā dōu shì zìyuàn bàomíng dāng zhìyuànzhě de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("隐私:yǐnsī", "尊重:zūnzhòng", "应该:yīnggāi", "的:de", "我们:Wǒmen", "别人:biérén"),
+        correctAnswer = "我们,应该,尊重,别人,的,隐私",
+        audioToSpeak = "我们应该尊重别人的隐私"
+    ),
+    Exercise(
+        id = "u189_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都是自愿报名当志愿者的",
+        targetPinyin = "Dàjiā dōu shì zìyuàn bàomíng dāng zhìyuànzhě de",
+        targetTranslation = "Semua orang mendaftar menjadi relawan secara sukarela.",
+        dialogueSpeakerText = "我们应该尊重别人的隐私",
+        dialogueSpeakerPinyin = "Wǒmen yīnggāi zūnzhòng biérén de yǐnsī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "自愿:zìyuàn", "的:de", "当:dāng", "是:shì", "志愿者:zhìyuànzhě", "报名:bàomíng", "大家:Dàjiā"),
+        correctAnswer = "大家,都,是,自愿,报名,当,志愿者,的",
+        audioToSpeak = "大家都是自愿报名当志愿者的"
+    ),
+    Exercise(
+        id = "u189_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们应该尊重别人的隐私",
+        targetPinyin = "Wǒmen yīnggāi zūnzhòng biérén de yǐnsī",
+        targetTranslation = "Kita harus menghormati privasi orang lain.",
+        sentenceWithBlank = "____ 应该 尊重 别人 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "隐私:yǐnsī", "尊重:zūnzhòng", "应该:yīnggāi"),
+        correctAnswer = "我们,隐私",
+        audioToSpeak = "我们应该尊重别人的隐私"
+    ),
+    Exercise(
+        id = "u189_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都是自愿报名当志愿者的",
+        targetPinyin = "Dàjiā dōu shì zìyuàn bàomíng dāng zhìyuànzhě de",
+        targetTranslation = "Semua orang mendaftar menjadi relawan secara sukarela.",
+        sentenceWithBlank = "____ 都 是 自愿 报名 当 志愿者 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "的:de", "都:dōu", "自愿:zìyuàn"),
+        correctAnswer = "大家,的",
+        audioToSpeak = "大家都是自愿报名当志愿者的"
+    ),
+    Exercise(
         id = "u189_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

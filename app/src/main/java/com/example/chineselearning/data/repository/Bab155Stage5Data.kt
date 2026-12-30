@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab155Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u155_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "要提高自身能力。",
+        targetPinyin = "Yào tígāo zìshēn nénglì.",
+        targetTranslation = "Harus meningkatkan kemampuan diri sendiri.",
+        dialogueSpeakerText = "他紧紧握住我。",
+        dialogueSpeakerPinyin = "Tā jǐnjǐn wò zhù wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("自身:zìshēn", "提高:tígāo", "能力。:nénglì.", "要:Yào"),
+        correctAnswer = "要,提高,自身,能力。",
+        audioToSpeak = "要提高自身能力。"
+    ),
+    Exercise(
+        id = "u155_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他紧紧握住我。",
+        targetPinyin = "Tā jǐnjǐn wò zhù wǒ.",
+        targetTranslation = "Dia menggenggam saya dengan erat.",
+        dialogueSpeakerText = "要提高自身能力。",
+        dialogueSpeakerPinyin = "Yào tígāo zìshēn nénglì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("紧紧:jǐnjǐn", "我。:wǒ.", "他:Tā", "握:wò", "住:zhù"),
+        correctAnswer = "他,紧紧,握,住,我。",
+        audioToSpeak = "他紧紧握住我。"
+    ),
+    Exercise(
+        id = "u155_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "要提高自身能力。",
+        targetPinyin = "Yào tígāo zìshēn nénglì.",
+        targetTranslation = "Harus meningkatkan kemampuan diri sendiri.",
+        sentenceWithBlank = "____ 提高 自身 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("要:Yào", "能力。:nénglì.", "自身:zìshēn", "提高:tígāo"),
+        correctAnswer = "要,能力。",
+        audioToSpeak = "要提高自身能力。"
+    ),
+    Exercise(
+        id = "u155_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他紧紧握住我。",
+        targetPinyin = "Tā jǐnjǐn wò zhù wǒ.",
+        targetTranslation = "Dia menggenggam saya dengan erat.",
+        sentenceWithBlank = "____ 紧紧 握 住 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "我。:wǒ.", "紧紧:jǐnjǐn", "握:wò"),
+        correctAnswer = "他,我。",
+        audioToSpeak = "他紧紧握住我。"
+    ),
+    Exercise(
         id = "u155_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

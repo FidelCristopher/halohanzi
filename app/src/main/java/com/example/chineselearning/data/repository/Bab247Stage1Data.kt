@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u247_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师在课上分析了一个经典案例",
+        targetPinyin = "Lǎoshī zài kèshàng fēnxī le yígè jīngdiǎn ànlì",
+        targetTranslation = "Guru menganalisis sebuah studi kasus klasik di kelas.",
+        dialogueSpeakerText = "手机上随时可以查询快递物流信息",
+        dialogueSpeakerPinyin = "Shǒujī shàng suíshí kěyǐ cháxún kuàidì wùliú xìnxī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "一个:yígè", "老师:Lǎoshī", "经典:jīngdiǎn", "在:zài", "分析:fēnxī", "课上:kèshàng", "案例:ànlì"),
+        correctAnswer = "老师,在,课上,分析,了,一个,经典,案例",
+        audioToSpeak = "老师在课上分析了一个经典案例。"
+    ),
+    Exercise(
+        id = "u247_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "手机上随时可以查询快递物流信息",
+        targetPinyin = "Shǒujī shàng suíshí kěyǐ cháxún kuàidì wùliú xìnxī",
+        targetTranslation = "Di ponsel kita bisa mengecek info pengiriman paket kapan saja.",
+        dialogueSpeakerText = "老师在课上分析了一个经典案例",
+        dialogueSpeakerPinyin = "Lǎoshī zài kèshàng fēnxī le yígè jīngdiǎn ànlì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("可以:kěyǐ", "物流:wùliú", "信息:xìnxī", "查询:cháxún", "快递:kuàidì", "随时:suíshí", "上:shàng", "手机:Shǒujī"),
+        correctAnswer = "手机,上,随时,可以,查询,快递,物流,信息",
+        audioToSpeak = "手机上随时可以查询快递物流信息。"
+    ),
+    Exercise(
+        id = "u247_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师在课上分析了一个经典案例",
+        targetPinyin = "Lǎoshī zài kèshàng fēnxī le yígè jīngdiǎn ànlì",
+        targetTranslation = "Guru menganalisis sebuah studi kasus klasik di kelas.",
+        sentenceWithBlank = "____ 在 课上 分析 了 一个 经典 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老师:Lǎoshī", "案例:ànlì", "了:le", "一个:yígè"),
+        correctAnswer = "老师,案例",
+        audioToSpeak = "老师在课上分析了一个经典案例。"
+    ),
+    Exercise(
+        id = "u247_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "手机上随时可以查询快递物流信息",
+        targetPinyin = "Shǒujī shàng suíshí kěyǐ cháxún kuàidì wùliú xìnxī",
+        targetTranslation = "Di ponsel kita bisa mengecek info pengiriman paket kapan saja.",
+        sentenceWithBlank = "____ 上 随时 可以 查询 快递 物流 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("手机:Shǒujī", "信息:xìnxī", "可以:kěyǐ", "物流:wùliú"),
+        correctAnswer = "手机,信息",
+        audioToSpeak = "手机上随时可以查询快递物流信息。"
+    ),
+    Exercise(
         id = "u247_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u239_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家老字号面馆在当地很出名",
+        targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
+        targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+        dialogueSpeakerText = "她是一位非常杰出的建筑设计师",
+        dialogueSpeakerPinyin = "Tā shì yíwèi fēicháng jiéchū de jiànzhù shèjìshī",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这家:Zhèjiā", "出名:chūmíng", "面馆:miànguǎn", "很:hěn", "在:zài", "老字号:lǎozìhào", "当地:dāngdì"),
+        correctAnswer = "这家,老字号,面馆,在,当地,很,出名",
+        audioToSpeak = "这家老字号面馆在当地很出名。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是一位非常杰出的建筑设计师",
+        targetPinyin = "Tā shì yíwèi fēicháng jiéchū de jiànzhù shèjìshī",
+        targetTranslation = "Dia adalah seorang arsitek yang sangat unggul.",
+        dialogueSpeakerText = "这家老字号面馆在当地很出名",
+        dialogueSpeakerPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("杰出:jiéchū", "她:Tā", "的:de", "设计师:shèjìshī", "非常:fēicháng", "一位:yíwèi", "是:shì", "建筑:jiànzhù"),
+        correctAnswer = "她,是,一位,非常,杰出,的,建筑,设计师",
+        audioToSpeak = "她是一位非常杰出的建筑设计师。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家老字号面馆在当地很出名",
+        targetPinyin = "Zhèjiā lǎozìhào miànguǎn zài dāngdì hěn chūmíng",
+        targetTranslation = "Kedai mi legendaris ini sangat terkenal di daerah setempat.",
+        sentenceWithBlank = "____ 老字号 面馆 在 当地 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "出名:chūmíng", "面馆:miànguǎn", "很:hěn"),
+        correctAnswer = "这家,出名",
+        audioToSpeak = "这家老字号面馆在当地很出名。"
+    ),
+    Exercise(
+        id = "u239_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是一位非常杰出的建筑设计师",
+        targetPinyin = "Tā shì yíwèi fēicháng jiéchū de jiànzhù shèjìshī",
+        targetTranslation = "Dia adalah seorang arsitek yang sangat unggul.",
+        sentenceWithBlank = "____ 是 一位 非常 杰出 的 建筑 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "设计师:shèjìshī", "杰出:jiéchū", "的:de"),
+        correctAnswer = "她,设计师",
+        audioToSpeak = "她是一位非常杰出的建筑设计师。"
+    ),
+    Exercise(
         id = "u239_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

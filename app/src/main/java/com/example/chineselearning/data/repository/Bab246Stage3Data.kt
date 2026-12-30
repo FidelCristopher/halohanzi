@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u246_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "加油站附近严禁吸烟和使用明火",
+        targetPinyin = "Jiāyóuzhàn fùjìn yánjìn xīyān hé shǐyòng mínghuǒ",
+        targetTranslation = "Di sekitar SPBU dilarang keras merokok dan menyalakan api.",
+        dialogueSpeakerText = "虽然教练要求很严但大家进步很快",
+        dialogueSpeakerPinyin = "Suīrán jiàoliàn yāoqiú hěnyán dàn dàjiā jìnbù hěnkuài",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("使用:shǐyòng", "明火:mínghuǒ", "附近:fùjìn", "严禁:yánjìn", "加油站:Jiāyóuzhàn", "和:hé", "吸烟:xīyān"),
+        correctAnswer = "加油站,附近,严禁,吸烟,和,使用,明火",
+        audioToSpeak = "加油站附近严禁吸烟和使用明火。"
+    ),
+    Exercise(
+        id = "u246_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "虽然教练要求很严但大家进步很快",
+        targetPinyin = "Suīrán jiàoliàn yāoqiú hěnyán dàn dàjiā jìnbù hěnkuài",
+        targetTranslation = "Meski pelatih menuntut sangat ketat, semua orang berkembang cepat.",
+        dialogueSpeakerText = "加油站附近严禁吸烟和使用明火",
+        dialogueSpeakerPinyin = "Jiāyóuzhàn fùjìn yánjìn xīyān hé shǐyòng mínghuǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很严:hěnyán", "要求:yāoqiú", "很快:hěnkuài", "进步:jìnbù", "但:dàn", "大家:dàjiā", "虽然:Suīrán", "教练:jiàoliàn"),
+        correctAnswer = "虽然,教练,要求,很严,但,大家,进步,很快",
+        audioToSpeak = "虽然教练要求很严但大家进步很快。"
+    ),
+    Exercise(
+        id = "u246_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "加油站附近严禁吸烟和使用明火",
+        targetPinyin = "Jiāyóuzhàn fùjìn yánjìn xīyān hé shǐyòng mínghuǒ",
+        targetTranslation = "Di sekitar SPBU dilarang keras merokok dan menyalakan api.",
+        sentenceWithBlank = "____ 附近 严禁 吸烟 和 使用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("加油站:Jiāyóuzhàn", "明火:mínghuǒ", "使用:shǐyòng", "附近:fùjìn"),
+        correctAnswer = "加油站,明火",
+        audioToSpeak = "加油站附近严禁吸烟和使用明火。"
+    ),
+    Exercise(
+        id = "u246_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "虽然教练要求很严但大家进步很快",
+        targetPinyin = "Suīrán jiàoliàn yāoqiú hěnyán dàn dàjiā jìnbù hěnkuài",
+        targetTranslation = "Meski pelatih menuntut sangat ketat, semua orang berkembang cepat.",
+        sentenceWithBlank = "____ 教练 要求 很严 但 大家 进步 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("虽然:Suīrán", "很快:hěnkuài", "很严:hěnyán", "要求:yāoqiú"),
+        correctAnswer = "虽然,很快",
+        audioToSpeak = "虽然教练要求很严但大家进步很快。"
+    ),
+    Exercise(
         id = "u246_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

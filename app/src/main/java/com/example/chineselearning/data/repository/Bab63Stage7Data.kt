@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab63Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u63_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很爱我父母。",
+        targetPinyin = "Wǒ hěn ài wǒ fùmǔ.",
+        targetTranslation = "Saya sangat menyayangi orang tua saya.",
+        dialogueSpeakerText = "我买一两茶。",
+        dialogueSpeakerPinyin = "Wǒ mǎi yì liǎng chá.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("父母。:fùmǔ.", "我:wǒ", "我:Wǒ", "爱:ài", "很:hěn"),
+        correctAnswer = "我,很,爱,我,父母。",
+        audioToSpeak = "我很爱我父母。"
+    ),
+    Exercise(
+        id = "u63_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买一两茶。",
+        targetPinyin = "Wǒ mǎi yì liǎng chá.",
+        targetTranslation = "Saya membeli 50 gram teh.",
+        dialogueSpeakerText = "我很爱我父母。",
+        dialogueSpeakerPinyin = "Wǒ hěn ài wǒ fùmǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("两:liǎng", "一:yì", "买:mǎi", "我:Wǒ", "茶。:chá."),
+        correctAnswer = "我,买,一,两,茶。",
+        audioToSpeak = "我买一两茶。"
+    ),
+    Exercise(
+        id = "u63_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很爱我父母。",
+        targetPinyin = "Wǒ hěn ài wǒ fùmǔ.",
+        targetTranslation = "Saya sangat menyayangi orang tua saya.",
+        sentenceWithBlank = "____ 很 爱 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:wǒ", "父母。:fùmǔ.", "爱:ài", "很:hěn"),
+        correctAnswer = "我,父母。",
+        audioToSpeak = "我很爱我父母。"
+    ),
+    Exercise(
+        id = "u63_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买一两茶。",
+        targetPinyin = "Wǒ mǎi yì liǎng chá.",
+        targetTranslation = "Saya membeli 50 gram teh.",
+        sentenceWithBlank = "____ 买 一 两 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "茶。:chá.", "两:liǎng", "一:yì"),
+        correctAnswer = "我,茶。",
+        audioToSpeak = "我买一两茶。"
+    ),
+    Exercise(
         id = "u63_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

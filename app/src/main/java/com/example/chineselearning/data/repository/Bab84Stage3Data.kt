@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab84Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u84_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请打开窗户吧。",
+        targetPinyin = "Qǐng dǎkāi chuānghu ba.",
+        targetTranslation = "Tolong buka jendelanya ya.",
+        dialogueSpeakerText = "地铁出口在前面。",
+        dialogueSpeakerPinyin = "Dìtiě chūkǒu zài qiánmiàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("窗户:chuānghu", "请:Qǐng", "打开:dǎkāi", "吧。:ba."),
+        correctAnswer = "请,打开,窗户,吧。",
+        audioToSpeak = "请打开窗户吧。"
+    ),
+    Exercise(
+        id = "u84_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "地铁出口在前面。",
+        targetPinyin = "Dìtiě chūkǒu zài qiánmiàn.",
+        targetTranslation = "Pintu keluar kereta bawah tanah ada di depan.",
+        dialogueSpeakerText = "请打开窗户吧。",
+        dialogueSpeakerPinyin = "Qǐng dǎkāi chuānghu ba.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("在:zài", "地铁:Dìtiě", "前面。:qiánmiàn.", "出口:chūkǒu"),
+        correctAnswer = "地铁,出口,在,前面。",
+        audioToSpeak = "地铁出口在前面。"
+    ),
+    Exercise(
+        id = "u84_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请打开窗户吧。",
+        targetPinyin = "Qǐng dǎkāi chuānghu ba.",
+        targetTranslation = "Tolong buka jendelanya ya.",
+        sentenceWithBlank = "____ 打开 窗户 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "吧。:ba.", "窗户:chuānghu", "打开:dǎkāi"),
+        correctAnswer = "请,吧。",
+        audioToSpeak = "请打开窗户吧。"
+    ),
+    Exercise(
+        id = "u84_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "地铁出口在前面。",
+        targetPinyin = "Dìtiě chūkǒu zài qiánmiàn.",
+        targetTranslation = "Pintu keluar kereta bawah tanah ada di depan.",
+        sentenceWithBlank = "____ 出口 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("地铁:Dìtiě", "前面。:qiánmiàn.", "在:zài", "出口:chūkǒu"),
+        correctAnswer = "地铁,前面。",
+        audioToSpeak = "地铁出口在前面。"
+    ),
+    Exercise(
         id = "u84_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

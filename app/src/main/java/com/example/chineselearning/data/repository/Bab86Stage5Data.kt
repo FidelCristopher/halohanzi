@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab86Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u86_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的心很善良。",
+        targetPinyin = "Tā de xīn hěn shànliáng.",
+        targetTranslation = "Hatinya sangat baik.",
+        dialogueSpeakerText = "他内心很高兴。",
+        dialogueSpeakerPinyin = "Tā nèixīn hěn gāoxìng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("善良。:shànliáng.", "的:de", "她:Tā", "很:hěn", "心:xīn"),
+        correctAnswer = "她,的,心,很,善良。",
+        audioToSpeak = "她的心很善良。"
+    ),
+    Exercise(
+        id = "u86_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他内心很高兴。",
+        targetPinyin = "Tā nèixīn hěn gāoxìng.",
+        targetTranslation = "Di dalam hatinya dia sangat senang.",
+        dialogueSpeakerText = "她的心很善良。",
+        dialogueSpeakerPinyin = "Tā de xīn hěn shànliáng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("内心:nèixīn", "很:hěn", "他:Tā", "高兴。:gāoxìng."),
+        correctAnswer = "他,内心,很,高兴。",
+        audioToSpeak = "他内心很高兴。"
+    ),
+    Exercise(
+        id = "u86_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的心很善良。",
+        targetPinyin = "Tā de xīn hěn shànliáng.",
+        targetTranslation = "Hatinya sangat baik.",
+        sentenceWithBlank = "____ 的 心 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "善良。:shànliáng.", "的:de", "很:hěn"),
+        correctAnswer = "她,善良。",
+        audioToSpeak = "她的心很善良。"
+    ),
+    Exercise(
+        id = "u86_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他内心很高兴。",
+        targetPinyin = "Tā nèixīn hěn gāoxìng.",
+        targetTranslation = "Di dalam hatinya dia sangat senang.",
+        sentenceWithBlank = "____ 内心 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "高兴。:gāoxìng.", "内心:nèixīn", "很:hěn"),
+        correctAnswer = "他,高兴。",
+        audioToSpeak = "他内心很高兴。"
+    ),
+    Exercise(
         id = "u86_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

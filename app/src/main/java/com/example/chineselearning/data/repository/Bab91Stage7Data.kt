@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab91Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u91_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请按照时间来。",
+        targetPinyin = "Qǐng ànzhào shíjiān lái.",
+        targetTranslation = "Silakan datang sesuai waktu.",
+        dialogueSpeakerText = "作为学生要学习。",
+        dialogueSpeakerPinyin = "Zuòwéi xuésheng yào xuéxí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请:Qǐng", "时间:shíjiān", "来。:lái.", "按照:ànzhào"),
+        correctAnswer = "请,按照,时间,来。",
+        audioToSpeak = "请按照时间来。"
+    ),
+    Exercise(
+        id = "u91_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "作为学生要学习。",
+        targetPinyin = "Zuòwéi xuésheng yào xuéxí.",
+        targetTranslation = "Sebagai pelajar harus belajar.",
+        dialogueSpeakerText = "请按照时间来。",
+        dialogueSpeakerPinyin = "Qǐng ànzhào shíjiān lái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学生:xuésheng", "要:yào", "作为:Zuòwéi", "学习。:xuéxí."),
+        correctAnswer = "作为,学生,要,学习。",
+        audioToSpeak = "作为学生要学习。"
+    ),
+    Exercise(
+        id = "u91_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请按照时间来。",
+        targetPinyin = "Qǐng ànzhào shíjiān lái.",
+        targetTranslation = "Silakan datang sesuai waktu.",
+        sentenceWithBlank = "____ 按照 时间 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "来。:lái.", "时间:shíjiān", "按照:ànzhào"),
+        correctAnswer = "请,来。",
+        audioToSpeak = "请按照时间来。"
+    ),
+    Exercise(
+        id = "u91_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "作为学生要学习。",
+        targetPinyin = "Zuòwéi xuésheng yào xuéxí.",
+        targetTranslation = "Sebagai pelajar harus belajar.",
+        sentenceWithBlank = "____ 学生 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("作为:Zuòwéi", "学习。:xuéxí.", "学生:xuésheng", "要:yào"),
+        correctAnswer = "作为,学习。",
+        audioToSpeak = "作为学生要学习。"
+    ),
+    Exercise(
         id = "u91_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

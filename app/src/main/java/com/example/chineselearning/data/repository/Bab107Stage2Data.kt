@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u107_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天很温暖。",
+        targetPinyin = "Chūntiān hěn wēnnuǎn.",
+        targetTranslation = "Musim semi sangat hangat.",
+        dialogueSpeakerText = "他是热心人。",
+        dialogueSpeakerPinyin = "Tā shì rèxīn rén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("春天:Chūntiān", "温暖。:wēnnuǎn.", "很:hěn"),
+        correctAnswer = "春天,很,温暖。",
+        audioToSpeak = "春天很温暖。"
+    ),
+    Exercise(
+        id = "u107_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是热心人。",
+        targetPinyin = "Tā shì rèxīn rén.",
+        targetTranslation = "Dia orang yang suka menolong.",
+        dialogueSpeakerText = "春天很温暖。",
+        dialogueSpeakerPinyin = "Chūntiān hěn wēnnuǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人。:rén.", "他:Tā", "是:shì", "热心:rèxīn"),
+        correctAnswer = "他,是,热心,人。",
+        audioToSpeak = "他是热心人。"
+    ),
+    Exercise(
+        id = "u107_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天很温暖。",
+        targetPinyin = "Chūntiān hěn wēnnuǎn.",
+        targetTranslation = "Musim semi sangat hangat.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "温暖。:wēnnuǎn.", "很:hěn", "人。:rén."),
+        correctAnswer = "春天,温暖。",
+        audioToSpeak = "春天很温暖。"
+    ),
+    Exercise(
+        id = "u107_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是热心人。",
+        targetPinyin = "Tā shì rèxīn rén.",
+        targetTranslation = "Dia orang yang suka menolong.",
+        sentenceWithBlank = "____ 是 热心 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "人。:rén.", "是:shì", "热心:rèxīn"),
+        correctAnswer = "他,人。",
+        audioToSpeak = "他是热心人。"
+    ),
+    Exercise(
         id = "u107_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

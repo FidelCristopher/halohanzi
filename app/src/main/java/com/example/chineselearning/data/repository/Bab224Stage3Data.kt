@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab224Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u224_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "专业救援队第一时间赶到了事故现场",
+        targetPinyin = "Zhuānyè jiùyuán duì dìyī shíjiān gǎndào le shìgù xiànchǎng",
+        targetTranslation = "Tim penyelamat profesional tiba di lokasi kejadian pada kesempatan pertama.",
+        dialogueSpeakerText = "全国各地迅速展开了抢险救灾行动",
+        dialogueSpeakerPinyin = "Quánguó gèdì xùnsù zhǎnkāi le qiǎngxiǎn jiùzāi xíngdòng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("赶到:gǎndào", "第一:dìyī", "专业:Zhuānyè", "现场:xiànchǎng", "事故:shìgù", "了:le", "时间:shíjiān", "队:duì", "救援:jiùyuán"),
+        correctAnswer = "专业,救援,队,第一,时间,赶到,了,事故,现场",
+        audioToSpeak = "专业救援队第一时间赶到了事故现场"
+    ),
+    Exercise(
+        id = "u224_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "全国各地迅速展开了抢险救灾行动",
+        targetPinyin = "Quánguó gèdì xùnsù zhǎnkāi le qiǎngxiǎn jiùzāi xíngdòng",
+        targetTranslation = "Seluruh negeri segera menggelar aksi tanggap darurat bencana.",
+        dialogueSpeakerText = "专业救援队第一时间赶到了事故现场",
+        dialogueSpeakerPinyin = "Zhuānyè jiùyuán duì dìyī shíjiān gǎndào le shìgù xiànchǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("迅速:xùnsù", "抢险:qiǎngxiǎn", "行动:xíngdòng", "展开:zhǎnkāi", "各地:gèdì", "救灾:jiùzāi", "了:le", "全国:Quánguó"),
+        correctAnswer = "全国,各地,迅速,展开,了,抢险,救灾,行动",
+        audioToSpeak = "全国各地迅速展开了抢险救灾行动"
+    ),
+    Exercise(
+        id = "u224_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "专业救援队第一时间赶到了事故现场",
+        targetPinyin = "Zhuānyè jiùyuán duì dìyī shíjiān gǎndào le shìgù xiànchǎng",
+        targetTranslation = "Tim penyelamat profesional tiba di lokasi kejadian pada kesempatan pertama.",
+        sentenceWithBlank = "____ 救援 队 第一 时间 赶到 了 事故 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("专业:Zhuānyè", "现场:xiànchǎng", "赶到:gǎndào", "第一:dìyī"),
+        correctAnswer = "专业,现场",
+        audioToSpeak = "专业救援队第一时间赶到了事故现场"
+    ),
+    Exercise(
+        id = "u224_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "全国各地迅速展开了抢险救灾行动",
+        targetPinyin = "Quánguó gèdì xùnsù zhǎnkāi le qiǎngxiǎn jiùzāi xíngdòng",
+        targetTranslation = "Seluruh negeri segera menggelar aksi tanggap darurat bencana.",
+        sentenceWithBlank = "____ 各地 迅速 展开 了 抢险 救灾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("全国:Quánguó", "行动:xíngdòng", "迅速:xùnsù", "抢险:qiǎngxiǎn"),
+        correctAnswer = "全国,行动",
+        audioToSpeak = "全国各地迅速展开了抢险救灾行动"
+    ),
+    Exercise(
         id = "u224_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

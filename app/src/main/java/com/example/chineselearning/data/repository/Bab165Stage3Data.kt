@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab165Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u165_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他学习非常勤奋。",
+        targetPinyin = "Tā xuéxí fēicháng qínfèn.",
+        targetTranslation = "Dia belajar dengan sangat tekun.",
+        dialogueSpeakerText = "我已经尽力了。",
+        dialogueSpeakerPinyin = "Wǒ yǐjīng jìnlì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("勤奋。:qínfèn.", "他:Tā", "非常:fēicháng", "学习:xuéxí"),
+        correctAnswer = "他,学习,非常,勤奋。",
+        audioToSpeak = "他学习非常勤奋。"
+    ),
+    Exercise(
+        id = "u165_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我已经尽力了。",
+        targetPinyin = "Wǒ yǐjīng jìnlì le.",
+        targetTranslation = "Saya sudah berusaha sebaik mungkin.",
+        dialogueSpeakerText = "他学习非常勤奋。",
+        dialogueSpeakerPinyin = "Tā xuéxí fēicháng qínfèn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("已经:yǐjīng", "尽力:jìnlì", "我:Wǒ", "了。:le."),
+        correctAnswer = "我,已经,尽力,了。",
+        audioToSpeak = "我已经尽力了。"
+    ),
+    Exercise(
+        id = "u165_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他学习非常勤奋。",
+        targetPinyin = "Tā xuéxí fēicháng qínfèn.",
+        targetTranslation = "Dia belajar dengan sangat tekun.",
+        sentenceWithBlank = "____ 学习 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "勤奋。:qínfèn.", "非常:fēicháng", "学习:xuéxí"),
+        correctAnswer = "他,勤奋。",
+        audioToSpeak = "他学习非常勤奋。"
+    ),
+    Exercise(
+        id = "u165_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我已经尽力了。",
+        targetPinyin = "Wǒ yǐjīng jìnlì le.",
+        targetTranslation = "Saya sudah berusaha sebaik mungkin.",
+        sentenceWithBlank = "____ 已经 尽力 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了。:le.", "已经:yǐjīng", "尽力:jìnlì"),
+        correctAnswer = "我,了。",
+        audioToSpeak = "我已经尽力了。"
+    ),
+    Exercise(
         id = "u165_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

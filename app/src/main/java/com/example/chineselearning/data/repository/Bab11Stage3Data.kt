@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab11Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u11_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天学习中文",
+        targetPinyin = "Wǒ měitiān xuéxí Zhōngwén",
+        targetTranslation = "Saya setiap hari belajar bahasa Mandarin.",
+        dialogueSpeakerText = "上午有两节课",
+        dialogueSpeakerPinyin = "Shàngwǔ yǒu liǎng jié kè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "每天:měitiān", "学习:xuéxí", "中文:Zhōngwén"),
+        correctAnswer = "我,每天,学习,中文",
+        audioToSpeak = "我每天学习中文。"
+    ),
+    Exercise(
+        id = "u11_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "上午有两节课",
+        targetPinyin = "Shàngwǔ yǒu liǎng jié kè",
+        targetTranslation = "Pagi ini ada dua jam pelajaran.",
+        dialogueSpeakerText = "我每天学习中文",
+        dialogueSpeakerPinyin = "Wǒ měitiān xuéxí Zhōngwén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "上午:Shàngwǔ", "两:liǎng", "课:kè", "节:jié"),
+        correctAnswer = "上午,有,两,节,课",
+        audioToSpeak = "上午有两节课。"
+    ),
+    Exercise(
+        id = "u11_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天学习中文",
+        targetPinyin = "Wǒ měitiān xuéxí Zhōngwén",
+        targetTranslation = "Saya setiap hari belajar bahasa Mandarin.",
+        sentenceWithBlank = "____ 每天 学习 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "中文:Zhōngwén", "每天:měitiān", "学习:xuéxí"),
+        correctAnswer = "我,中文",
+        audioToSpeak = "我每天学习中文。"
+    ),
+    Exercise(
+        id = "u11_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "上午有两节课",
+        targetPinyin = "Shàngwǔ yǒu liǎng jié kè",
+        targetTranslation = "Pagi ini ada dua jam pelajaran.",
+        sentenceWithBlank = "____ 有 两 节 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("上午:Shàngwǔ", "课:kè", "有:yǒu", "两:liǎng"),
+        correctAnswer = "上午,课",
+        audioToSpeak = "上午有两节课。"
+    ),
+    Exercise(
         id = "u11_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

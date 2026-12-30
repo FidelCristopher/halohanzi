@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab111Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u111_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他很爱老婆。",
+        targetPinyin = "Tā hěn ài lǎopo.",
+        targetTranslation = "Dia sangat mencintai istrinya.",
+        dialogueSpeakerText = "亲爱的妈妈，谢谢你！",
+        dialogueSpeakerPinyin = "Qīn’ài de māma, xièxie nǐ!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("爱:ài", "老婆。:lǎopo.", "他:Tā", "很:hěn"),
+        correctAnswer = "他,很,爱,老婆。",
+        audioToSpeak = "他很爱老婆。"
+    ),
+    Exercise(
+        id = "u111_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "亲爱的妈妈，谢谢你！",
+        targetPinyin = "Qīn’ài de māma, xièxie nǐ!",
+        targetTranslation = "Ibu tersayang, terima kasih!",
+        dialogueSpeakerText = "他很爱老婆。",
+        dialogueSpeakerPinyin = "Tā hěn ài lǎopo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你！:nǐ!", "妈妈，:māma,", "谢谢:xièxie", "的:de", "亲爱:Qīn’ài"),
+        correctAnswer = "亲爱,的,妈妈，,谢谢,你！",
+        audioToSpeak = "亲爱的妈妈，谢谢你！"
+    ),
+    Exercise(
+        id = "u111_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他很爱老婆。",
+        targetPinyin = "Tā hěn ài lǎopo.",
+        targetTranslation = "Dia sangat mencintai istrinya.",
+        sentenceWithBlank = "____ 很 爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "老婆。:lǎopo.", "爱:ài", "很:hěn"),
+        correctAnswer = "他,老婆。",
+        audioToSpeak = "他很爱老婆。"
+    ),
+    Exercise(
+        id = "u111_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "亲爱的妈妈，谢谢你！",
+        targetPinyin = "Qīn’ài de māma, xièxie nǐ!",
+        targetTranslation = "Ibu tersayang, terima kasih!",
+        sentenceWithBlank = "____ 的 妈妈， 谢谢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("亲爱:Qīn’ài", "你！:nǐ!", "妈妈，:māma,", "谢谢:xièxie"),
+        correctAnswer = "亲爱,你！",
+        audioToSpeak = "亲爱的妈妈，谢谢你！"
+    ),
+    Exercise(
         id = "u111_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

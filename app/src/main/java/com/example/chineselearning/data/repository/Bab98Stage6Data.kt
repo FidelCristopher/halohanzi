@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u98_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "早晨空气很好。",
+        targetPinyin = "Zǎochen kōngqì hěn hǎo.",
+        targetTranslation = "Udara pagi hari sangat segar.",
+        dialogueSpeakerText = "我们去吃午餐吧。",
+        dialogueSpeakerPinyin = "Wǒmen qù chī wǔcān ba.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("空气:kōngqì", "很:hěn", "好。:hǎo.", "早晨:Zǎochen"),
+        correctAnswer = "早晨,空气,很,好。",
+        audioToSpeak = "早晨空气很好。"
+    ),
+    Exercise(
+        id = "u98_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们去吃午餐吧。",
+        targetPinyin = "Wǒmen qù chī wǔcān ba.",
+        targetTranslation = "Ayo kita pergi makan siang.",
+        dialogueSpeakerText = "早晨空气很好。",
+        dialogueSpeakerPinyin = "Zǎochen kōngqì hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("吃:chī", "去:qù", "我们:Wǒmen", "午餐:wǔcān", "吧。:ba."),
+        correctAnswer = "我们,去,吃,午餐,吧。",
+        audioToSpeak = "我们去吃午餐吧。"
+    ),
+    Exercise(
+        id = "u98_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "早晨空气很好。",
+        targetPinyin = "Zǎochen kōngqì hěn hǎo.",
+        targetTranslation = "Udara pagi hari sangat segar.",
+        sentenceWithBlank = "____ 空气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("早晨:Zǎochen", "好。:hǎo.", "空气:kōngqì", "很:hěn"),
+        correctAnswer = "早晨,好。",
+        audioToSpeak = "早晨空气很好。"
+    ),
+    Exercise(
+        id = "u98_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们去吃午餐吧。",
+        targetPinyin = "Wǒmen qù chī wǔcān ba.",
+        targetTranslation = "Ayo kita pergi makan siang.",
+        sentenceWithBlank = "____ 去 吃 午餐 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "吧。:ba.", "吃:chī", "去:qù"),
+        correctAnswer = "我们,吧。",
+        audioToSpeak = "我们去吃午餐吧。"
+    ),
+    Exercise(
         id = "u98_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

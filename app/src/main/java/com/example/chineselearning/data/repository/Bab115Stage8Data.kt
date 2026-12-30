@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab115Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u115_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我用叉子吃面。",
+        targetPinyin = "Wǒ yòng chāzi chī miàn.",
+        targetTranslation = "Aku makan mi pakai garpu.",
+        dialogueSpeakerText = "上课铃响了。",
+        dialogueSpeakerPinyin = "Shàngkè líng xiǎng le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("面。:miàn.", "我:Wǒ", "叉子:chāzi", "吃:chī", "用:yòng"),
+        correctAnswer = "我,用,叉子,吃,面。",
+        audioToSpeak = "我用叉子吃面。"
+    ),
+    Exercise(
+        id = "u115_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "上课铃响了。",
+        targetPinyin = "Shàngkè líng xiǎng le.",
+        targetTranslation = "Bel masuk kelas sudah berbunyi.",
+        dialogueSpeakerText = "我用叉子吃面。",
+        dialogueSpeakerPinyin = "Wǒ yòng chāzi chī miàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了。:le.", "铃:líng", "响:xiǎng", "上课:Shàngkè"),
+        correctAnswer = "上课,铃,响,了。",
+        audioToSpeak = "上课铃响了。"
+    ),
+    Exercise(
+        id = "u115_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我用叉子吃面。",
+        targetPinyin = "Wǒ yòng chāzi chī miàn.",
+        targetTranslation = "Aku makan mi pakai garpu.",
+        sentenceWithBlank = "____ 用 叉子 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "面。:miàn.", "叉子:chāzi", "吃:chī"),
+        correctAnswer = "我,面。",
+        audioToSpeak = "我用叉子吃面。"
+    ),
+    Exercise(
+        id = "u115_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "上课铃响了。",
+        targetPinyin = "Shàngkè líng xiǎng le.",
+        targetTranslation = "Bel masuk kelas sudah berbunyi.",
+        sentenceWithBlank = "____ 铃 响 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("上课:Shàngkè", "了。:le.", "铃:líng", "响:xiǎng"),
+        correctAnswer = "上课,了。",
+        audioToSpeak = "上课铃响了。"
+    ),
+    Exercise(
         id = "u115_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u141_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请喝一杯开水。",
+        targetPinyin = "Qǐng hē yībēi kāishuǐ.",
+        targetTranslation = "Silakan minum segelas air matang.",
+        dialogueSpeakerText = "租房需要交押金。",
+        dialogueSpeakerPinyin = "Zūfáng xūyào jiāo yājīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喝:hē", "请:Qǐng", "开水。:kāishuǐ.", "一杯:yībēi"),
+        correctAnswer = "请,喝,一杯,开水。",
+        audioToSpeak = "请喝一杯开水。"
+    ),
+    Exercise(
+        id = "u141_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "租房需要交押金。",
+        targetPinyin = "Zūfáng xūyào jiāo yājīn.",
+        targetTranslation = "Menyewa rumah perlu membayar uang jaminan.",
+        dialogueSpeakerText = "请喝一杯开水。",
+        dialogueSpeakerPinyin = "Qǐng hē yībēi kāishuǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("押金。:yājīn.", "租房:Zūfáng", "交:jiāo", "需要:xūyào"),
+        correctAnswer = "租房,需要,交,押金。",
+        audioToSpeak = "租房需要交押金。"
+    ),
+    Exercise(
+        id = "u141_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请喝一杯开水。",
+        targetPinyin = "Qǐng hē yībēi kāishuǐ.",
+        targetTranslation = "Silakan minum segelas air matang.",
+        sentenceWithBlank = "____ 喝 一杯 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "开水。:kāishuǐ.", "喝:hē", "一杯:yībēi"),
+        correctAnswer = "请,开水。",
+        audioToSpeak = "请喝一杯开水。"
+    ),
+    Exercise(
+        id = "u141_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "租房需要交押金。",
+        targetPinyin = "Zūfáng xūyào jiāo yājīn.",
+        targetTranslation = "Menyewa rumah perlu membayar uang jaminan.",
+        sentenceWithBlank = "____ 需要 交 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("租房:Zūfáng", "押金。:yājīn.", "交:jiāo", "需要:xūyào"),
+        correctAnswer = "租房,押金。",
+        audioToSpeak = "租房需要交押金。"
+    ),
+    Exercise(
         id = "u141_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u112_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很注重健康。",
+        targetPinyin = "Tā hěn zhùzhòng jiànkāng.",
+        targetTranslation = "Dia sangat mementingkan kesehatan.",
+        dialogueSpeakerText = "这家公司待遇好。",
+        dialogueSpeakerPinyin = "Zhè jiā gōngsī dàiyù hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她:Tā", "健康。:jiànkāng.", "注重:zhùzhòng", "很:hěn"),
+        correctAnswer = "她,很,注重,健康。",
+        audioToSpeak = "她很注重健康。"
+    ),
+    Exercise(
+        id = "u112_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家公司待遇好。",
+        targetPinyin = "Zhè jiā gōngsī dàiyù hǎo.",
+        targetTranslation = "Gaji di perusahaan ini bagus.",
+        dialogueSpeakerText = "她很注重健康。",
+        dialogueSpeakerPinyin = "Tā hěn zhùzhòng jiànkāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("公司:gōngsī", "这:Zhè", "家:jiā", "待遇:dàiyù", "好。:hǎo."),
+        correctAnswer = "这,家,公司,待遇,好。",
+        audioToSpeak = "这家公司待遇好。"
+    ),
+    Exercise(
+        id = "u112_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很注重健康。",
+        targetPinyin = "Tā hěn zhùzhòng jiànkāng.",
+        targetTranslation = "Dia sangat mementingkan kesehatan.",
+        sentenceWithBlank = "____ 很 注重 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "健康。:jiànkāng.", "注重:zhùzhòng", "很:hěn"),
+        correctAnswer = "她,健康。",
+        audioToSpeak = "她很注重健康。"
+    ),
+    Exercise(
+        id = "u112_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家公司待遇好。",
+        targetPinyin = "Zhè jiā gōngsī dàiyù hǎo.",
+        targetTranslation = "Gaji di perusahaan ini bagus.",
+        sentenceWithBlank = "____ 家 公司 待遇 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "好。:hǎo.", "公司:gōngsī", "家:jiā"),
+        correctAnswer = "这,好。",
+        audioToSpeak = "这家公司待遇好。"
+    ),
+    Exercise(
         id = "u112_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

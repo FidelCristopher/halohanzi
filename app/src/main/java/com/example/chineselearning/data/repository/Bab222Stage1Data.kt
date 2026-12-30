@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab222Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u222_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开发清洁能源是全球共同的趋势",
+        targetPinyin = "Kāifā qīngjié néngyuán shì quánqiú gòngtóng de qūshì",
+        targetTranslation = "Mengembangkan energi bersih adalah tren bersama dunia.",
+        dialogueSpeakerText = "现在路上的新能源汽车越来越多了",
+        dialogueSpeakerPinyin = "Xiànzài lù shàng de xīnnéngyuán qìchē yuèláiyuè duō le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("全球:quánqiú", "开发:Kāifā", "共同:gòngtóng", "能源:néngyuán", "是:shì", "的:de", "趋势:qūshì", "清洁:qīngjié"),
+        correctAnswer = "开发,清洁,能源,是,全球,共同,的,趋势",
+        audioToSpeak = "开发清洁能源是全球共同的趋势"
+    ),
+    Exercise(
+        id = "u222_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在路上的新能源汽车越来越多了",
+        targetPinyin = "Xiànzài lù shàng de xīnnéngyuán qìchē yuèláiyuè duō le",
+        targetTranslation = "Sekarang mobil energi baru di jalan semakin banyak.",
+        dialogueSpeakerText = "开发清洁能源是全球共同的趋势",
+        dialogueSpeakerPinyin = "Kāifā qīngjié néngyuán shì quánqiú gòngtóng de qūshì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("路:lù", "的:de", "多:duō", "汽车:qìchē", "上:shàng", "了:le", "现在:Xiànzài", "新能源:xīnnéngyuán", "越来越:yuèláiyuè"),
+        correctAnswer = "现在,路,上,的,新能源,汽车,越来越,多,了",
+        audioToSpeak = "现在路上的新能源汽车越来越多了"
+    ),
+    Exercise(
+        id = "u222_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开发清洁能源是全球共同的趋势",
+        targetPinyin = "Kāifā qīngjié néngyuán shì quánqiú gòngtóng de qūshì",
+        targetTranslation = "Mengembangkan energi bersih adalah tren bersama dunia.",
+        sentenceWithBlank = "____ 清洁 能源 是 全球 共同 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开发:Kāifā", "趋势:qūshì", "全球:quánqiú", "共同:gòngtóng"),
+        correctAnswer = "开发,趋势",
+        audioToSpeak = "开发清洁能源是全球共同的趋势"
+    ),
+    Exercise(
+        id = "u222_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在路上的新能源汽车越来越多了",
+        targetPinyin = "Xiànzài lù shàng de xīnnéngyuán qìchē yuèláiyuè duō le",
+        targetTranslation = "Sekarang mobil energi baru di jalan semakin banyak.",
+        sentenceWithBlank = "____ 路 上 的 新能源 汽车 越来越 多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "了:le", "路:lù", "的:de"),
+        correctAnswer = "现在,了",
+        audioToSpeak = "现在路上的新能源汽车越来越多了"
+    ),
+    Exercise(
         id = "u222_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

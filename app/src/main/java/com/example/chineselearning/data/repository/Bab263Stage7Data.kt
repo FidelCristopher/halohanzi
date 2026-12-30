@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab263Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u263_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每天清晨公园里有老人练习太极剑",
+        targetPinyin = "Měitiān qīngchén gōngyuán lǐyǒu lǎorén liànxí tàijí jiàn",
+        targetTranslation = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi.",
+        dialogueSpeakerText = "这场及时雨让田里的庄稼长势更好",
+        dialogueSpeakerPinyin = "Zhèchǎng jíshíyǔ ràng tiánlǐ de zhuāngjia zhǎngshì gènghǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("太极:tàijí", "剑:jiàn", "里有:lǐyǒu", "老人:lǎorén", "公园:gōngyuán", "练习:liànxí", "清晨:qīngchén", "每天:Měitiān"),
+        correctAnswer = "每天,清晨,公园,里有,老人,练习,太极,剑",
+        audioToSpeak = "每天清晨公园里有老人练习太极剑。"
+    ),
+    Exercise(
+        id = "u263_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这场及时雨让田里的庄稼长势更好",
+        targetPinyin = "Zhèchǎng jíshíyǔ ràng tiánlǐ de zhuāngjia zhǎngshì gènghǎo",
+        targetTranslation = "Hujan yang turun tepat waktu ini membuat tanaman ladang tumbuh subur.",
+        dialogueSpeakerText = "每天清晨公园里有老人练习太极剑",
+        dialogueSpeakerPinyin = "Měitiān qīngchén gōngyuán lǐyǒu lǎorén liànxí tàijí jiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("长势:zhǎngshì", "田里:tiánlǐ", "这场:Zhèchǎng", "的:de", "及时雨:jíshíyǔ", "让:ràng", "庄稼:zhuāngjia", "更好:gènghǎo"),
+        correctAnswer = "这场,及时雨,让,田里,的,庄稼,长势,更好",
+        audioToSpeak = "这场及时雨让田里的庄稼长势更好。"
+    ),
+    Exercise(
+        id = "u263_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每天清晨公园里有老人练习太极剑",
+        targetPinyin = "Měitiān qīngchén gōngyuán lǐyǒu lǎorén liànxí tàijí jiàn",
+        targetTranslation = "Setiap pagi di taman ada lansia yang berlatih pedang tai chi.",
+        sentenceWithBlank = "____ 清晨 公园 里有 老人 练习 太极 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每天:Měitiān", "剑:jiàn", "太极:tàijí", "里有:lǐyǒu"),
+        correctAnswer = "每天,剑",
+        audioToSpeak = "每天清晨公园里有老人练习太极剑。"
+    ),
+    Exercise(
+        id = "u263_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这场及时雨让田里的庄稼长势更好",
+        targetPinyin = "Zhèchǎng jíshíyǔ ràng tiánlǐ de zhuāngjia zhǎngshì gènghǎo",
+        targetTranslation = "Hujan yang turun tepat waktu ini membuat tanaman ladang tumbuh subur.",
+        sentenceWithBlank = "____ 及时雨 让 田里 的 庄稼 长势 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这场:Zhèchǎng", "更好:gènghǎo", "长势:zhǎngshì", "田里:tiánlǐ"),
+        correctAnswer = "这场,更好",
+        audioToSpeak = "这场及时雨让田里的庄稼长势更好。"
+    ),
+    Exercise(
         id = "u263_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

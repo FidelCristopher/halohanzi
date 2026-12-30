@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab232Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u232_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部新手机的电池容量很大",
+        targetPinyin = "Zhèbù xīn shǒujī de diànchí róngliàng hěn dà",
+        targetTranslation = "Kapasitas baterai ponsel baru ini sangat besar.",
+        dialogueSpeakerText = "品牌推出了一系列环保产品",
+        dialogueSpeakerPinyin = "Pǐnpái tuīchū le yí xìliè huánbǎo chǎnpǐn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "容量:róngliàng", "电池:diànchí", "手机:shǒujī", "大:dà", "很:hěn", "这部:Zhèbù", "新:xīn"),
+        correctAnswer = "这部,新,手机,的,电池,容量,很,大",
+        audioToSpeak = "这部新手机的电池容量很大。"
+    ),
+    Exercise(
+        id = "u232_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "品牌推出了一系列环保产品",
+        targetPinyin = "Pǐnpái tuīchū le yí xìliè huánbǎo chǎnpǐn",
+        targetTranslation = "Merek tersebut meluncurkan satu seri produk ramah lingkungan.",
+        dialogueSpeakerText = "这部新手机的电池容量很大",
+        dialogueSpeakerPinyin = "Zhèbù xīn shǒujī de diànchí róngliàng hěn dà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("产品:chǎnpǐn", "了:le", "推出:tuīchū", "一:yí", "品牌:Pǐnpái", "系列:xìliè", "环保:huánbǎo"),
+        correctAnswer = "品牌,推出,了,一,系列,环保,产品",
+        audioToSpeak = "品牌推出了一系列环保产品。"
+    ),
+    Exercise(
+        id = "u232_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部新手机的电池容量很大",
+        targetPinyin = "Zhèbù xīn shǒujī de diànchí róngliàng hěn dà",
+        targetTranslation = "Kapasitas baterai ponsel baru ini sangat besar.",
+        sentenceWithBlank = "____ 新 手机 的 电池 容量 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "大:dà", "的:de", "容量:róngliàng"),
+        correctAnswer = "这部,大",
+        audioToSpeak = "这部新手机的电池容量很大。"
+    ),
+    Exercise(
+        id = "u232_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "品牌推出了一系列环保产品",
+        targetPinyin = "Pǐnpái tuīchū le yí xìliè huánbǎo chǎnpǐn",
+        targetTranslation = "Merek tersebut meluncurkan satu seri produk ramah lingkungan.",
+        sentenceWithBlank = "____ 推出 了 一 系列 环保 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("品牌:Pǐnpái", "产品:chǎnpǐn", "了:le", "推出:tuīchū"),
+        correctAnswer = "品牌,产品",
+        audioToSpeak = "品牌推出了一系列环保产品。"
+    ),
+    Exercise(
         id = "u232_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

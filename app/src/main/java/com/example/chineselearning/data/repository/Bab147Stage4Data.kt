@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u147_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "文章结构很清楚。",
+        targetPinyin = "Wénzhāng jiégòu hěn qīngchu.",
+        targetTranslation = "Struktur artikelnya sangat jelas.",
+        dialogueSpeakerText = "请做好记录。",
+        dialogueSpeakerPinyin = "Qǐng zuòhǎo jìlù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "结构:jiégòu", "文章:Wénzhāng", "清楚。:qīngchu."),
+        correctAnswer = "文章,结构,很,清楚。",
+        audioToSpeak = "文章结构很清楚。"
+    ),
+    Exercise(
+        id = "u147_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请做好记录。",
+        targetPinyin = "Qǐng zuòhǎo jìlù.",
+        targetTranslation = "Tolong buat catatan dengan baik.",
+        dialogueSpeakerText = "文章结构很清楚。",
+        dialogueSpeakerPinyin = "Wénzhāng jiégòu hěn qīngchu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("做好:zuòhǎo", "请:Qǐng", "记录。:jìlù."),
+        correctAnswer = "请,做好,记录。",
+        audioToSpeak = "请做好记录。"
+    ),
+    Exercise(
+        id = "u147_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "文章结构很清楚。",
+        targetPinyin = "Wénzhāng jiégòu hěn qīngchu.",
+        targetTranslation = "Struktur artikelnya sangat jelas.",
+        sentenceWithBlank = "____ 结构 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("文章:Wénzhāng", "清楚。:qīngchu.", "很:hěn", "结构:jiégòu"),
+        correctAnswer = "文章,清楚。",
+        audioToSpeak = "文章结构很清楚。"
+    ),
+    Exercise(
+        id = "u147_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请做好记录。",
+        targetPinyin = "Qǐng zuòhǎo jìlù.",
+        targetTranslation = "Tolong buat catatan dengan baik.",
+        sentenceWithBlank = "____ 做好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "记录。:jìlù.", "做好:zuòhǎo", "很:hěn"),
+        correctAnswer = "请,记录。",
+        audioToSpeak = "请做好记录。"
+    ),
+    Exercise(
         id = "u147_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

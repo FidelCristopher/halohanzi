@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u261_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "毕业多年我依然十分怀念大学时光",
+        targetPinyin = "Bìyè duōnián wǒ yīrán shífēn huáiniàn dàxué shíguāng",
+        targetTranslation = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah.",
+        dialogueSpeakerText = "每到中秋节游子格外思念远方的家人",
+        dialogueSpeakerPinyin = "Měidào Zhōngqiūjié yóuzǐ géwài sīniàn yuǎnfāngde jiārén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("十分:shífēn", "时光:shíguāng", "毕业:Bìyè", "多年:duōnián", "我:wǒ", "大学:dàxué", "怀念:huáiniàn", "依然:yīrán"),
+        correctAnswer = "毕业,多年,我,依然,十分,怀念,大学,时光",
+        audioToSpeak = "毕业多年我依然十分怀念大学时光。"
+    ),
+    Exercise(
+        id = "u261_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每到中秋节游子格外思念远方的家人",
+        targetPinyin = "Měidào Zhōngqiūjié yóuzǐ géwài sīniàn yuǎnfāngde jiārén",
+        targetTranslation = "Setiap Festival Pertengahan Musim Gugur, perantau sangat merindukan keluarga.",
+        dialogueSpeakerText = "毕业多年我依然十分怀念大学时光",
+        dialogueSpeakerPinyin = "Bìyè duōnián wǒ yīrán shífēn huáiniàn dàxué shíguāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("中秋节:Zhōngqiūjié", "家人:jiārén", "每到:Měidào", "游子:yóuzǐ", "格外:géwài", "远方的:yuǎnfāngde", "思念:sīniàn"),
+        correctAnswer = "每到,中秋节,游子,格外,思念,远方的,家人",
+        audioToSpeak = "每到中秋节游子格外思念远方的家人。"
+    ),
+    Exercise(
+        id = "u261_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "毕业多年我依然十分怀念大学时光",
+        targetPinyin = "Bìyè duōnián wǒ yīrán shífēn huáiniàn dàxué shíguāng",
+        targetTranslation = "Bertahun-tahun setelah lulus, saya masih sangat mengenang masa kuliah.",
+        sentenceWithBlank = "____ 多年 我 依然 十分 怀念 大学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("毕业:Bìyè", "时光:shíguāng", "十分:shífēn", "多年:duōnián"),
+        correctAnswer = "毕业,时光",
+        audioToSpeak = "毕业多年我依然十分怀念大学时光。"
+    ),
+    Exercise(
+        id = "u261_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每到中秋节游子格外思念远方的家人",
+        targetPinyin = "Měidào Zhōngqiūjié yóuzǐ géwài sīniàn yuǎnfāngde jiārén",
+        targetTranslation = "Setiap Festival Pertengahan Musim Gugur, perantau sangat merindukan keluarga.",
+        sentenceWithBlank = "____ 中秋节 游子 格外 思念 远方的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每到:Měidào", "家人:jiārén", "中秋节:Zhōngqiūjié", "游子:yóuzǐ"),
+        correctAnswer = "每到,家人",
+        audioToSpeak = "每到中秋节游子格外思念远方的家人。"
+    ),
+    Exercise(
         id = "u261_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

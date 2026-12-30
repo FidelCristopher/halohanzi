@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab80Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u80_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爸爸在工厂上班。",
+        targetPinyin = "Bàba zài gōngchǎng shàngbān.",
+        targetTranslation = "Ayah bekerja di pabrik.",
+        dialogueSpeakerText = "那座桥很长。",
+        dialogueSpeakerPinyin = "Nà zuò qiáo hěn cháng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("在:zài", "工厂:gōngchǎng", "爸爸:Bàba", "上班。:shàngbān."),
+        correctAnswer = "爸爸,在,工厂,上班。",
+        audioToSpeak = "爸爸在工厂上班。"
+    ),
+    Exercise(
+        id = "u80_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那座桥很长。",
+        targetPinyin = "Nà zuò qiáo hěn cháng.",
+        targetTranslation = "Jembatan itu sangat panjang.",
+        dialogueSpeakerText = "爸爸在工厂上班。",
+        dialogueSpeakerPinyin = "Bàba zài gōngchǎng shàngbān.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("那:Nà", "长。:cháng.", "桥:qiáo", "座:zuò", "很:hěn"),
+        correctAnswer = "那,座,桥,很,长。",
+        audioToSpeak = "那座桥很长。"
+    ),
+    Exercise(
+        id = "u80_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爸爸在工厂上班。",
+        targetPinyin = "Bàba zài gōngchǎng shàngbān.",
+        targetTranslation = "Ayah bekerja di pabrik.",
+        sentenceWithBlank = "____ 在 工厂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爸爸:Bàba", "上班。:shàngbān.", "在:zài", "工厂:gōngchǎng"),
+        correctAnswer = "爸爸,上班。",
+        audioToSpeak = "爸爸在工厂上班。"
+    ),
+    Exercise(
+        id = "u80_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那座桥很长。",
+        targetPinyin = "Nà zuò qiáo hěn cháng.",
+        targetTranslation = "Jembatan itu sangat panjang.",
+        sentenceWithBlank = "____ 座 桥 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那:Nà", "长。:cháng.", "桥:qiáo", "座:zuò"),
+        correctAnswer = "那,长。",
+        audioToSpeak = "那座桥很长。"
+    ),
+    Exercise(
         id = "u80_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

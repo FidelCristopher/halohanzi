@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u205_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这份荣誉属于团队里的每一位成员",
+        targetPinyin = "Zhè fèn róngyù shǔyú tuánduì lǐ de měi yí wèi chéngyuán",
+        targetTranslation = "Kehormatan ini milik setiap anggota di dalam tim.",
+        dialogueSpeakerText = "这家老字号面馆在当地很有名气",
+        dialogueSpeakerPinyin = "Zhè jiā lǎozìhào miànguǎn zài dāngdì hěn yǒu míngqi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("团队:tuánduì", "位:wèi", "这:Zhè", "份:fèn", "一:yí", "荣誉:róngyù", "成员:chéngyuán", "属于:shǔyú", "每:měi", "里:lǐ", "的:de"),
+        correctAnswer = "这,份,荣誉,属于,团队,里,的,每,一,位,成员",
+        audioToSpeak = "这份荣誉属于团队里的每一位成员"
+    ),
+    Exercise(
+        id = "u205_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家老字号面馆在当地很有名气",
+        targetPinyin = "Zhè jiā lǎozìhào miànguǎn zài dāngdì hěn yǒu míngqi",
+        targetTranslation = "Kedai mie legendaris ini sangat terkenal di daerah ini.",
+        dialogueSpeakerText = "这份荣誉属于团队里的每一位成员",
+        dialogueSpeakerPinyin = "Zhè fèn róngyù shǔyú tuánduì lǐ de měi yí wèi chéngyuán",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("当地:dāngdì", "老字号:lǎozìhào", "名气:míngqi", "家:jiā", "面馆:miànguǎn", "有:yǒu", "很:hěn", "这:Zhè", "在:zài"),
+        correctAnswer = "这,家,老字号,面馆,在,当地,很,有,名气",
+        audioToSpeak = "这家老字号面馆在当地很有名气"
+    ),
+    Exercise(
+        id = "u205_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这份荣誉属于团队里的每一位成员",
+        targetPinyin = "Zhè fèn róngyù shǔyú tuánduì lǐ de měi yí wèi chéngyuán",
+        targetTranslation = "Kehormatan ini milik setiap anggota di dalam tim.",
+        sentenceWithBlank = "____ 份 荣誉 属于 团队 里 的 每 一 位 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "成员:chéngyuán", "团队:tuánduì", "位:wèi"),
+        correctAnswer = "这,成员",
+        audioToSpeak = "这份荣誉属于团队里的每一位成员"
+    ),
+    Exercise(
+        id = "u205_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家老字号面馆在当地很有名气",
+        targetPinyin = "Zhè jiā lǎozìhào miànguǎn zài dāngdì hěn yǒu míngqi",
+        targetTranslation = "Kedai mie legendaris ini sangat terkenal di daerah ini.",
+        sentenceWithBlank = "____ 家 老字号 面馆 在 当地 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "名气:míngqi", "当地:dāngdì", "老字号:lǎozìhào"),
+        correctAnswer = "这,名气",
+        audioToSpeak = "这家老字号面馆在当地很有名气"
+    ),
+    Exercise(
         id = "u205_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

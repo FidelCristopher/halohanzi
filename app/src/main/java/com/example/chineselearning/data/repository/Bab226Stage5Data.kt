@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab226Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u226_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "价格最贵的产品未必最适合你",
+        targetPinyin = "Jiàgé zuì guì de chǎnpǐn wèibì zuì shìhé nǐ",
+        targetTranslation = "Produk termahal belum tentu paling cocok untukmu.",
+        dialogueSpeakerText = "既然外面下大雨那就算了改天再去吧",
+        dialogueSpeakerPinyin = "Jìrán wàimiàn xià dàyǔ nàjiù suànle gǎitiān zài qù ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("最:zuì", "你:nǐ", "的:de", "最:zuì", "未必:wèibì", "产品:chǎnpǐn", "价格:Jiàgé", "适合:shìhé", "贵:guì"),
+        correctAnswer = "价格,最,贵,的,产品,未必,最,适合,你",
+        audioToSpeak = "价格最贵的产品未必最适合你"
+    ),
+    Exercise(
+        id = "u226_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "既然外面下大雨那就算了改天再去吧",
+        targetPinyin = "Jìrán wàimiàn xià dàyǔ nàjiù suànle gǎitiān zài qù ba",
+        targetTranslation = "Karena di luar hujan deras ya sudahlah, pergi lain hari saja.",
+        dialogueSpeakerText = "价格最贵的产品未必最适合你",
+        dialogueSpeakerPinyin = "Jiàgé zuì guì de chǎnpǐn wèibì zuì shìhé nǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("外面:wàimiàn", "改天:gǎitiān", "下:xià", "吧:ba", "再:zài", "去:qù", "算了:suànle", "大雨:dàyǔ", "既然:Jìrán", "那就:nàjiù"),
+        correctAnswer = "既然,外面,下,大雨,那就,算了,改天,再,去,吧",
+        audioToSpeak = "既然外面下大雨那就算了改天再去吧"
+    ),
+    Exercise(
+        id = "u226_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "价格最贵的产品未必最适合你",
+        targetPinyin = "Jiàgé zuì guì de chǎnpǐn wèibì zuì shìhé nǐ",
+        targetTranslation = "Produk termahal belum tentu paling cocok untukmu.",
+        sentenceWithBlank = "____ 最 贵 的 产品 未必 最 适合 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("价格:Jiàgé", "你:nǐ", "最:zuì", "的:de"),
+        correctAnswer = "价格,你",
+        audioToSpeak = "价格最贵的产品未必最适合你"
+    ),
+    Exercise(
+        id = "u226_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "既然外面下大雨那就算了改天再去吧",
+        targetPinyin = "Jìrán wàimiàn xià dàyǔ nàjiù suànle gǎitiān zài qù ba",
+        targetTranslation = "Karena di luar hujan deras ya sudahlah, pergi lain hari saja.",
+        sentenceWithBlank = "____ 外面 下 大雨 那就 算了 改天 再 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("既然:Jìrán", "吧:ba", "外面:wàimiàn", "改天:gǎitiān"),
+        correctAnswer = "既然,吧",
+        audioToSpeak = "既然外面下大雨那就算了改天再去吧"
+    ),
+    Exercise(
         id = "u226_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

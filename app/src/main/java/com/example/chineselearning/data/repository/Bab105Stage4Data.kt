@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab105Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u105_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他甚至忘了吃饭。",
+        targetPinyin = "Tā shènzhì wàng le chīfàn.",
+        targetTranslation = "Dia bahkan lupa makan.",
+        dialogueSpeakerText = "下雨了，因此我们没去。",
+        dialogueSpeakerPinyin = "Xiàyǔle, yīncǐ wǒmen méi qù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("吃饭。:chīfàn.", "忘:wàng", "了:le", "甚至:shènzhì", "他:Tā"),
+        correctAnswer = "他,甚至,忘,了,吃饭。",
+        audioToSpeak = "他甚至忘了吃饭。"
+    ),
+    Exercise(
+        id = "u105_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下雨了，因此我们没去。",
+        targetPinyin = "Xiàyǔle, yīncǐ wǒmen méi qù.",
+        targetTranslation = "Hujan turun, oleh karena itu kami tidak pergi.",
+        dialogueSpeakerText = "他甚至忘了吃饭。",
+        dialogueSpeakerPinyin = "Tā shènzhì wàng le chīfàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("因此:yīncǐ", "没:méi", "我们:wǒmen", "下雨了，:Xiàyǔle,", "去。:qù."),
+        correctAnswer = "下雨了，,因此,我们,没,去。",
+        audioToSpeak = "下雨了，因此我们没去。"
+    ),
+    Exercise(
+        id = "u105_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他甚至忘了吃饭。",
+        targetPinyin = "Tā shènzhì wàng le chīfàn.",
+        targetTranslation = "Dia bahkan lupa makan.",
+        sentenceWithBlank = "____ 甚至 忘 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "吃饭。:chīfàn.", "忘:wàng", "了:le"),
+        correctAnswer = "他,吃饭。",
+        audioToSpeak = "他甚至忘了吃饭。"
+    ),
+    Exercise(
+        id = "u105_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下雨了，因此我们没去。",
+        targetPinyin = "Xiàyǔle, yīncǐ wǒmen méi qù.",
+        targetTranslation = "Hujan turun, oleh karena itu kami tidak pergi.",
+        sentenceWithBlank = "____ 因此 我们 没 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下雨了，:Xiàyǔle,", "去。:qù.", "因此:yīncǐ", "没:méi"),
+        correctAnswer = "下雨了，,去。",
+        audioToSpeak = "下雨了，因此我们没去。"
+    ),
+    Exercise(
         id = "u105_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

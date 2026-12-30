@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab220Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u220_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小区后面的空地改建成了篮球场",
+        targetPinyin = "Xiǎoqū hòumiàn de kòngdì gǎijiàn chéng le lánqiúchǎng",
+        targetTranslation = "Lahan kosong di belakang kompleks diubah jadi lapangan basket.",
+        dialogueSpeakerText = "只要有空闲时间我就喜欢看几页书",
+        dialogueSpeakerPinyin = "Zhǐyào yǒu kòngxián shíjiān wǒ jiù xǐhuan kàn jǐ yè shū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("成:chéng", "篮球场:lánqiúchǎng", "的:de", "后面:hòumiàn", "改建:gǎijiàn", "了:le", "小区:Xiǎoqū", "空地:kòngdì"),
+        correctAnswer = "小区,后面,的,空地,改建,成,了,篮球场",
+        audioToSpeak = "小区后面的空地改建成了篮球场"
+    ),
+    Exercise(
+        id = "u220_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要有空闲时间我就喜欢看几页书",
+        targetPinyin = "Zhǐyào yǒu kòngxián shíjiān wǒ jiù xǐhuan kàn jǐ yè shū",
+        targetTranslation = "Asal ada waktu luang saya suka membaca beberapa halaman buku.",
+        dialogueSpeakerText = "小区后面的空地改建成了篮球场",
+        dialogueSpeakerPinyin = "Xiǎoqū hòumiàn de kòngdì gǎijiàn chéng le lánqiúchǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("几:jǐ", "页:yè", "看:kàn", "时间:shíjiān", "喜欢:xǐhuan", "书:shū", "空闲:kòngxián", "有:yǒu", "就:jiù", "只要:Zhǐyào", "我:wǒ"),
+        correctAnswer = "只要,有,空闲,时间,我,就,喜欢,看,几,页,书",
+        audioToSpeak = "只要有空闲时间我就喜欢看几页书"
+    ),
+    Exercise(
+        id = "u220_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小区后面的空地改建成了篮球场",
+        targetPinyin = "Xiǎoqū hòumiàn de kòngdì gǎijiàn chéng le lánqiúchǎng",
+        targetTranslation = "Lahan kosong di belakang kompleks diubah jadi lapangan basket.",
+        sentenceWithBlank = "____ 后面 的 空地 改建 成 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小区:Xiǎoqū", "篮球场:lánqiúchǎng", "成:chéng", "的:de"),
+        correctAnswer = "小区,篮球场",
+        audioToSpeak = "小区后面的空地改建成了篮球场"
+    ),
+    Exercise(
+        id = "u220_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要有空闲时间我就喜欢看几页书",
+        targetPinyin = "Zhǐyào yǒu kòngxián shíjiān wǒ jiù xǐhuan kàn jǐ yè shū",
+        targetTranslation = "Asal ada waktu luang saya suka membaca beberapa halaman buku.",
+        sentenceWithBlank = "____ 有 空闲 时间 我 就 喜欢 看 几 页 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "书:shū", "几:jǐ", "页:yè"),
+        correctAnswer = "只要,书",
+        audioToSpeak = "只要有空闲时间我就喜欢看几页书"
+    ),
+    Exercise(
         id = "u220_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

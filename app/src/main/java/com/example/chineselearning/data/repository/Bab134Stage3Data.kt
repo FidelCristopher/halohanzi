@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab134Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u134_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "项目进入新阶段。",
+        targetPinyin = "Xiàngmù jìnrù xīn jiēduàn.",
+        targetTranslation = "Proyek memasuki tahap baru.",
+        dialogueSpeakerText = "植物需要阳光生长。",
+        dialogueSpeakerPinyin = "Zhíwù xūyào yángguāng shēngzhǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("新:xīn", "进入:jìnrù", "阶段。:jiēduàn.", "项目:Xiàngmù"),
+        correctAnswer = "项目,进入,新,阶段。",
+        audioToSpeak = "项目进入新阶段。"
+    ),
+    Exercise(
+        id = "u134_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "植物需要阳光生长。",
+        targetPinyin = "Zhíwù xūyào yángguāng shēngzhǎng.",
+        targetTranslation = "Tanaman membutuhkan sinar matahari untuk tumbuh.",
+        dialogueSpeakerText = "项目进入新阶段。",
+        dialogueSpeakerPinyin = "Xiàngmù jìnrù xīn jiēduàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生长。:shēngzhǎng.", "需要:xūyào", "植物:Zhíwù", "阳光:yángguāng"),
+        correctAnswer = "植物,需要,阳光,生长。",
+        audioToSpeak = "植物需要阳光生长。"
+    ),
+    Exercise(
+        id = "u134_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "项目进入新阶段。",
+        targetPinyin = "Xiàngmù jìnrù xīn jiēduàn.",
+        targetTranslation = "Proyek memasuki tahap baru.",
+        sentenceWithBlank = "____ 进入 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("项目:Xiàngmù", "阶段。:jiēduàn.", "新:xīn", "进入:jìnrù"),
+        correctAnswer = "项目,阶段。",
+        audioToSpeak = "项目进入新阶段。"
+    ),
+    Exercise(
+        id = "u134_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "植物需要阳光生长。",
+        targetPinyin = "Zhíwù xūyào yángguāng shēngzhǎng.",
+        targetTranslation = "Tanaman membutuhkan sinar matahari untuk tumbuh.",
+        sentenceWithBlank = "____ 需要 阳光 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("植物:Zhíwù", "生长。:shēngzhǎng.", "需要:xūyào", "阳光:yángguāng"),
+        correctAnswer = "植物,生长。",
+        audioToSpeak = "植物需要阳光生长。"
+    ),
+    Exercise(
         id = "u134_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

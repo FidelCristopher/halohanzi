@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab272Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u272_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "新地铁线路建设项目下月正式启动",
+        targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
+        targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+        dialogueSpeakerText = "大学毕业后她开启了全新的职场旅程",
+        dialogueSpeakerPinyin = "Dàxué bìyè hòutā kāiqǐle quánxīn de zhíchǎng lǚchéng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("下月:xiàyuè", "项目:xiàngmù", "新:Xīn", "启动:qǐdòng", "正式:zhèngshì", "地铁:dìtiě", "建设:jiànshè", "线路:xiànlù"),
+        correctAnswer = "新,地铁,线路,建设,项目,下月,正式,启动",
+        audioToSpeak = "新地铁线路建设项目下月正式启动。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大学毕业后她开启了全新的职场旅程",
+        targetPinyin = "Dàxué bìyè hòutā kāiqǐle quánxīn de zhíchǎng lǚchéng",
+        targetTranslation = "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
+        dialogueSpeakerText = "新地铁线路建设项目下月正式启动",
+        dialogueSpeakerPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("后她:hòutā", "职场:zhíchǎng", "毕业:bìyè", "旅程:lǚchéng", "全新:quánxīn", "的:de", "开启了:kāiqǐle", "大学:Dàxué"),
+        correctAnswer = "大学,毕业,后她,开启了,全新,的,职场,旅程",
+        audioToSpeak = "大学毕业后她开启了全新的职场旅程。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "新地铁线路建设项目下月正式启动",
+        targetPinyin = "Xīn dìtiě xiànlù jiànshè xiàngmù xiàyuè zhèngshì qǐdòng",
+        targetTranslation = "Proyek pembangunan jalur MRT baru resmi dimulai bulan depan.",
+        sentenceWithBlank = "____ 地铁 线路 建设 项目 下月 正式 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("新:Xīn", "启动:qǐdòng", "下月:xiàyuè", "项目:xiàngmù"),
+        correctAnswer = "新,启动",
+        audioToSpeak = "新地铁线路建设项目下月正式启动。"
+    ),
+    Exercise(
+        id = "u272_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大学毕业后她开启了全新的职场旅程",
+        targetPinyin = "Dàxué bìyè hòutā kāiqǐle quánxīn de zhíchǎng lǚchéng",
+        targetTranslation = "Setelah lulus kuliah, dia memulai babak baru perjalanan kariernya.",
+        sentenceWithBlank = "____ 毕业 后她 开启了 全新 的 职场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大学:Dàxué", "旅程:lǚchéng", "后她:hòutā", "职场:zhíchǎng"),
+        correctAnswer = "大学,旅程",
+        audioToSpeak = "大学毕业后她开启了全新的职场旅程。"
+    ),
+    Exercise(
         id = "u272_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

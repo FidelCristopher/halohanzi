@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u112_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都称赞他。",
+        targetPinyin = "Dàjiā dōu chēngzàn tā.",
+        targetTranslation = "Semua orang memujinya.",
+        dialogueSpeakerText = "人际关系很重要。",
+        dialogueSpeakerPinyin = "Rénjì guānxi hěn zhòngyào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都:dōu", "大家:Dàjiā", "称赞:chēngzàn", "他。:tā."),
+        correctAnswer = "大家,都,称赞,他。",
+        audioToSpeak = "大家都称赞他。"
+    ),
+    Exercise(
+        id = "u112_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人际关系很重要。",
+        targetPinyin = "Rénjì guānxi hěn zhòngyào.",
+        targetTranslation = "Hubungan antarpribadi sangat penting.",
+        dialogueSpeakerText = "大家都称赞他。",
+        dialogueSpeakerPinyin = "Dàjiā dōu chēngzàn tā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("人际:Rénjì", "关系:guānxi", "很:hěn", "重要。:zhòngyào."),
+        correctAnswer = "人际,关系,很,重要。",
+        audioToSpeak = "人际关系很重要。"
+    ),
+    Exercise(
+        id = "u112_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都称赞他。",
+        targetPinyin = "Dàjiā dōu chēngzàn tā.",
+        targetTranslation = "Semua orang memujinya.",
+        sentenceWithBlank = "____ 都 称赞 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "他。:tā.", "都:dōu", "称赞:chēngzàn"),
+        correctAnswer = "大家,他。",
+        audioToSpeak = "大家都称赞他。"
+    ),
+    Exercise(
+        id = "u112_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人际关系很重要。",
+        targetPinyin = "Rénjì guānxi hěn zhòngyào.",
+        targetTranslation = "Hubungan antarpribadi sangat penting.",
+        sentenceWithBlank = "____ 关系 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人际:Rénjì", "重要。:zhòngyào.", "关系:guānxi", "很:hěn"),
+        correctAnswer = "人际,重要。",
+        audioToSpeak = "人际关系很重要。"
+    ),
+    Exercise(
         id = "u112_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

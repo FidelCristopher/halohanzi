@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab128Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u128_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我从不喝咖啡。",
+        targetPinyin = "Wǒ cóngbù hē kāfēi.",
+        targetTranslation = "Saya tidak pernah minum kopi.",
+        dialogueSpeakerText = "今天热得不得了。",
+        dialogueSpeakerPinyin = "Jīntiān rè de bùdéliǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "从不:cóngbù", "咖啡。:kāfēi.", "喝:hē"),
+        correctAnswer = "我,从不,喝,咖啡。",
+        audioToSpeak = "我从不喝咖啡。"
+    ),
+    Exercise(
+        id = "u128_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天热得不得了。",
+        targetPinyin = "Jīntiān rè de bùdéliǎo.",
+        targetTranslation = "Hari ini panasnya luar biasa.",
+        dialogueSpeakerText = "我从不喝咖啡。",
+        dialogueSpeakerPinyin = "Wǒ cóngbù hē kāfēi.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("热:rè", "得:de", "今天:Jīntiān", "不得了。:bùdéliǎo."),
+        correctAnswer = "今天,热,得,不得了。",
+        audioToSpeak = "今天热得不得了。"
+    ),
+    Exercise(
+        id = "u128_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我从不喝咖啡。",
+        targetPinyin = "Wǒ cóngbù hē kāfēi.",
+        targetTranslation = "Saya tidak pernah minum kopi.",
+        sentenceWithBlank = "____ 从不 喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "咖啡。:kāfēi.", "从不:cóngbù", "喝:hē"),
+        correctAnswer = "我,咖啡。",
+        audioToSpeak = "我从不喝咖啡。"
+    ),
+    Exercise(
+        id = "u128_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天热得不得了。",
+        targetPinyin = "Jīntiān rè de bùdéliǎo.",
+        targetTranslation = "Hari ini panasnya luar biasa.",
+        sentenceWithBlank = "____ 热 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "不得了。:bùdéliǎo.", "热:rè", "得:de"),
+        correctAnswer = "今天,不得了。",
+        audioToSpeak = "今天热得不得了。"
+    ),
+    Exercise(
         id = "u128_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab95Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u95_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "动物园里有老虎。",
+        targetPinyin = "Dòngwùyuán lǐ yǒu lǎohǔ.",
+        targetTranslation = "Di kebun binatang ada harimau.",
+        dialogueSpeakerText = "这只熊很可爱。",
+        dialogueSpeakerPinyin = "Zhè zhī xióng hěn kě'ài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("动物园:Dòngwùyuán", "里:lǐ", "有:yǒu", "老虎。:lǎohǔ."),
+        correctAnswer = "动物园,里,有,老虎。",
+        audioToSpeak = "动物园里有老虎。"
+    ),
+    Exercise(
+        id = "u95_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这只熊很可爱。",
+        targetPinyin = "Zhè zhī xióng hěn kě'ài.",
+        targetTranslation = "Beruang ini sangat lucu.",
+        dialogueSpeakerText = "动物园里有老虎。",
+        dialogueSpeakerPinyin = "Dòngwùyuán lǐ yǒu lǎohǔ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "可爱。:kě'ài.", "熊:xióng", "这:Zhè", "只:zhī"),
+        correctAnswer = "这,只,熊,很,可爱。",
+        audioToSpeak = "这只熊很可爱。"
+    ),
+    Exercise(
+        id = "u95_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "动物园里有老虎。",
+        targetPinyin = "Dòngwùyuán lǐ yǒu lǎohǔ.",
+        targetTranslation = "Di kebun binatang ada harimau.",
+        sentenceWithBlank = "____ 里 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("动物园:Dòngwùyuán", "老虎。:lǎohǔ.", "里:lǐ", "有:yǒu"),
+        correctAnswer = "动物园,老虎。",
+        audioToSpeak = "动物园里有老虎。"
+    ),
+    Exercise(
+        id = "u95_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这只熊很可爱。",
+        targetPinyin = "Zhè zhī xióng hěn kě'ài.",
+        targetTranslation = "Beruang ini sangat lucu.",
+        sentenceWithBlank = "____ 只 熊 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "可爱。:kě'ài.", "很:hěn", "熊:xióng"),
+        correctAnswer = "这,可爱。",
+        audioToSpeak = "这只熊很可爱。"
+    ),
+    Exercise(
         id = "u95_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

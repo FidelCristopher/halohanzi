@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u204_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "写作文要正确使用标点符号",
+        targetPinyin = "Xiě zuòwén yào zhèngquè shǐyòng biāodiǎn fúhào",
+        targetTranslation = "Menulis karangan harus menggunakan tanda baca dengan benar.",
+        dialogueSpeakerText = "她获得了优秀教师的光荣称号",
+        dialogueSpeakerPinyin = "Tā huòdé le yōuxiù jiàoshī de guāngróng chēnghào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("正确:zhèngquè", "作文:zuòwén", "符号:fúhào", "标点:biāodiǎn", "写:Xiě", "要:yào", "使用:shǐyòng"),
+        correctAnswer = "写,作文,要,正确,使用,标点,符号",
+        audioToSpeak = "写作文要正确使用标点符号"
+    ),
+    Exercise(
+        id = "u204_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她获得了优秀教师的光荣称号",
+        targetPinyin = "Tā huòdé le yōuxiù jiàoshī de guāngróng chēnghào",
+        targetTranslation = "Dia meraih gelar kehormatan guru teladan.",
+        dialogueSpeakerText = "写作文要正确使用标点符号",
+        dialogueSpeakerPinyin = "Xiě zuòwén yào zhèngquè shǐyòng biāodiǎn fúhào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("称号:chēnghào", "优秀:yōuxiù", "教师:jiàoshī", "她:Tā", "获得:huòdé", "的:de", "光荣:guāngróng", "了:le"),
+        correctAnswer = "她,获得,了,优秀,教师,的,光荣,称号",
+        audioToSpeak = "她获得了优秀教师的光荣称号"
+    ),
+    Exercise(
+        id = "u204_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "写作文要正确使用标点符号",
+        targetPinyin = "Xiě zuòwén yào zhèngquè shǐyòng biāodiǎn fúhào",
+        targetTranslation = "Menulis karangan harus menggunakan tanda baca dengan benar.",
+        sentenceWithBlank = "____ 作文 要 正确 使用 标点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("写:Xiě", "符号:fúhào", "正确:zhèngquè", "作文:zuòwén"),
+        correctAnswer = "写,符号",
+        audioToSpeak = "写作文要正确使用标点符号"
+    ),
+    Exercise(
+        id = "u204_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她获得了优秀教师的光荣称号",
+        targetPinyin = "Tā huòdé le yōuxiù jiàoshī de guāngróng chēnghào",
+        targetTranslation = "Dia meraih gelar kehormatan guru teladan.",
+        sentenceWithBlank = "____ 获得 了 优秀 教师 的 光荣 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "称号:chēnghào", "优秀:yōuxiù", "教师:jiàoshī"),
+        correctAnswer = "她,称号",
+        audioToSpeak = "她获得了优秀教师的光荣称号"
+    ),
+    Exercise(
         id = "u204_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

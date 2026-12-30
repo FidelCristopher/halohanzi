@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab234Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u234_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "社区号召居民一起做好垃圾分类",
+        targetPinyin = "Shèqū hàozhào jūmín yìqǐ zuòhǎo lājī fēnlèi",
+        targetTranslation = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik.",
+        dialogueSpeakerText = "他率先提出了一个环保新方案",
+        dialogueSpeakerPinyin = "Tā shuàixiān tíchū le yígè huánbǎo xīn fāng'àn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一起:yìqǐ", "居民:jūmín", "号召:hàozhào", "垃圾:lājī", "社区:Shèqū", "分类:fēnlèi", "做好:zuòhǎo"),
+        correctAnswer = "社区,号召,居民,一起,做好,垃圾,分类",
+        audioToSpeak = "社区号召居民一起做好垃圾分类。"
+    ),
+    Exercise(
+        id = "u234_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他率先提出了一个环保新方案",
+        targetPinyin = "Tā shuàixiān tíchū le yígè huánbǎo xīn fāng'àn",
+        targetTranslation = "Dia lebih dulu mengajukan rencana baru yang ramah lingkungan.",
+        dialogueSpeakerText = "社区号召居民一起做好垃圾分类",
+        dialogueSpeakerPinyin = "Shèqū hàozhào jūmín yìqǐ zuòhǎo lājī fēnlèi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("提出:tíchū", "新:xīn", "率先:shuàixiān", "环保:huánbǎo", "了:le", "一个:yígè", "他:Tā", "方案:fāng'àn"),
+        correctAnswer = "他,率先,提出,了,一个,环保,新,方案",
+        audioToSpeak = "他率先提出了一个环保新方案。"
+    ),
+    Exercise(
+        id = "u234_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "社区号召居民一起做好垃圾分类",
+        targetPinyin = "Shèqū hàozhào jūmín yìqǐ zuòhǎo lājī fēnlèi",
+        targetTranslation = "Komunitas menyerukan warga agar bersama-sama memilah sampah dengan baik.",
+        sentenceWithBlank = "____ 号召 居民 一起 做好 垃圾 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("社区:Shèqū", "分类:fēnlèi", "一起:yìqǐ", "居民:jūmín"),
+        correctAnswer = "社区,分类",
+        audioToSpeak = "社区号召居民一起做好垃圾分类。"
+    ),
+    Exercise(
+        id = "u234_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他率先提出了一个环保新方案",
+        targetPinyin = "Tā shuàixiān tíchū le yígè huánbǎo xīn fāng'àn",
+        targetTranslation = "Dia lebih dulu mengajukan rencana baru yang ramah lingkungan.",
+        sentenceWithBlank = "____ 率先 提出 了 一个 环保 新 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "方案:fāng'àn", "提出:tíchū", "新:xīn"),
+        correctAnswer = "他,方案",
+        audioToSpeak = "他率先提出了一个环保新方案。"
+    ),
+    Exercise(
         id = "u234_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

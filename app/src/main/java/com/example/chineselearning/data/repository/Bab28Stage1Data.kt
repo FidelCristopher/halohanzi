@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab28Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u28_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天比昨天凉快",
+        targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
+        targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
+        dialogueSpeakerText = "我最喜欢吃芒果",
+        dialogueSpeakerPinyin = "Wǒ zuì xǐhuan chī mángguǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:Jīntiān", "昨天:zuótiān", "凉快:liángkuai", "比:bǐ"),
+        correctAnswer = "今天,比,昨天,凉快",
+        audioToSpeak = "今天比昨天凉快。"
+    ),
+    Exercise(
+        id = "u28_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我最喜欢吃芒果",
+        targetPinyin = "Wǒ zuì xǐhuan chī mángguǒ",
+        targetTranslation = "Saya paling suka makan mangga.",
+        dialogueSpeakerText = "今天比昨天凉快",
+        dialogueSpeakerPinyin = "Jīntiān bǐ zuótiān liángkuai",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("芒果:mángguǒ", "吃:chī", "喜欢:xǐhuan", "最:zuì", "我:Wǒ"),
+        correctAnswer = "我,最,喜欢,吃,芒果",
+        audioToSpeak = "我最喜欢吃芒果。"
+    ),
+    Exercise(
+        id = "u28_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天比昨天凉快",
+        targetPinyin = "Jīntiān bǐ zuótiān liángkuai",
+        targetTranslation = "Hari ini lebih sejuk daripada kemarin.",
+        sentenceWithBlank = "____ 比 昨天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "凉快:liángkuai", "昨天:zuótiān", "比:bǐ"),
+        correctAnswer = "今天,凉快",
+        audioToSpeak = "今天比昨天凉快。"
+    ),
+    Exercise(
+        id = "u28_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我最喜欢吃芒果",
+        targetPinyin = "Wǒ zuì xǐhuan chī mángguǒ",
+        targetTranslation = "Saya paling suka makan mangga.",
+        sentenceWithBlank = "____ 最 喜欢 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "芒果:mángguǒ", "吃:chī", "喜欢:xǐhuan"),
+        correctAnswer = "我,芒果",
+        audioToSpeak = "我最喜欢吃芒果。"
+    ),
+    Exercise(
         id = "u28_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

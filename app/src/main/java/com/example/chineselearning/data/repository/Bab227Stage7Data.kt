@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab227Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u227_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大年初一我们全家去给爷爷奶奶拜年",
+        targetPinyin = "Dàniánchūyī wǒmen quánjiā qù gěi yéye nǎinai bàinián",
+        targetTranslation = "Hari pertama Imlek sekeluarga pergi bersilaturahmi ke kakek nenek.",
+        dialogueSpeakerText = "历史剧里经常出现忠心耿耿的古代大臣",
+        dialogueSpeakerPinyin = "Lìshǐ jù lǐ jīngcháng chūxiàn zhōngxīngěnggěng de gǔdài dàchén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去:qù", "我们:wǒmen", "奶奶:nǎinai", "给:gěi", "大年初一:Dàniánchūyī", "爷爷:yéye", "全家:quánjiā", "拜年:bàinián"),
+        correctAnswer = "大年初一,我们,全家,去,给,爷爷,奶奶,拜年",
+        audioToSpeak = "大年初一我们全家去给爷爷奶奶拜年"
+    ),
+    Exercise(
+        id = "u227_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "历史剧里经常出现忠心耿耿的古代大臣",
+        targetPinyin = "Lìshǐ jù lǐ jīngcháng chūxiàn zhōngxīngěnggěng de gǔdài dàchén",
+        targetTranslation = "Dalam drama sejarah sering muncul menteri kuno yang setia.",
+        dialogueSpeakerText = "大年初一我们全家去给爷爷奶奶拜年",
+        dialogueSpeakerPinyin = "Dàniánchūyī wǒmen quánjiā qù gěi yéye nǎinai bàinián",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("剧:jù", "经常:jīngcháng", "大臣:dàchén", "古代:gǔdài", "出现:chūxiàn", "里:lǐ", "忠心耿耿:zhōngxīngěnggěng", "历史:Lìshǐ", "的:de"),
+        correctAnswer = "历史,剧,里,经常,出现,忠心耿耿,的,古代,大臣",
+        audioToSpeak = "历史剧里经常出现忠心耿耿的古代大臣"
+    ),
+    Exercise(
+        id = "u227_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大年初一我们全家去给爷爷奶奶拜年",
+        targetPinyin = "Dàniánchūyī wǒmen quánjiā qù gěi yéye nǎinai bàinián",
+        targetTranslation = "Hari pertama Imlek sekeluarga pergi bersilaturahmi ke kakek nenek.",
+        sentenceWithBlank = "____ 我们 全家 去 给 爷爷 奶奶 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大年初一:Dàniánchūyī", "拜年:bàinián", "去:qù", "我们:wǒmen"),
+        correctAnswer = "大年初一,拜年",
+        audioToSpeak = "大年初一我们全家去给爷爷奶奶拜年"
+    ),
+    Exercise(
+        id = "u227_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "历史剧里经常出现忠心耿耿的古代大臣",
+        targetPinyin = "Lìshǐ jù lǐ jīngcháng chūxiàn zhōngxīngěnggěng de gǔdài dàchén",
+        targetTranslation = "Dalam drama sejarah sering muncul menteri kuno yang setia.",
+        sentenceWithBlank = "____ 剧 里 经常 出现 忠心耿耿 的 古代 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("历史:Lìshǐ", "大臣:dàchén", "剧:jù", "经常:jīngcháng"),
+        correctAnswer = "历史,大臣",
+        audioToSpeak = "历史剧里经常出现忠心耿耿的古代大臣"
+    ),
+    Exercise(
         id = "u227_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

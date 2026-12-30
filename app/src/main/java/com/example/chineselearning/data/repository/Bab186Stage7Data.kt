@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab186Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u186_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "嘿你今天怎么来得这么早",
+        targetPinyin = "Hēi nǐ jīntiān zěnme lái de zhème zǎo",
+        targetTranslation = "Hei kenapa hari ini kamu datang sepagi ini?",
+        dialogueSpeakerText = "夏天跑步穿背心比较凉快",
+        dialogueSpeakerPinyin = "Xiàtiān pǎobù chuān bèixīn bǐjiào liángkuai",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("嘿:Hēi", "怎么:zěnme", "这么:zhème", "得:de", "来:lái", "早:zǎo", "今天:jīntiān", "你:nǐ"),
+        correctAnswer = "嘿,你,今天,怎么,来,得,这么,早",
+        audioToSpeak = "嘿你今天怎么来得这么早"
+    ),
+    Exercise(
+        id = "u186_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天跑步穿背心比较凉快",
+        targetPinyin = "Xiàtiān pǎobù chuān bèixīn bǐjiào liángkuai",
+        targetTranslation = "Musim panas lari memakai kaus tanpa lengan lebih sejuk.",
+        dialogueSpeakerText = "嘿你今天怎么来得这么早",
+        dialogueSpeakerPinyin = "Hēi nǐ jīntiān zěnme lái de zhème zǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("背心:bèixīn", "跑步:pǎobù", "夏天:Xiàtiān", "比较:bǐjiào", "凉快:liángkuai", "穿:chuān"),
+        correctAnswer = "夏天,跑步,穿,背心,比较,凉快",
+        audioToSpeak = "夏天跑步穿背心比较凉快"
+    ),
+    Exercise(
+        id = "u186_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "嘿你今天怎么来得这么早",
+        targetPinyin = "Hēi nǐ jīntiān zěnme lái de zhème zǎo",
+        targetTranslation = "Hei kenapa hari ini kamu datang sepagi ini?",
+        sentenceWithBlank = "____ 你 今天 怎么 来 得 这么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("嘿:Hēi", "早:zǎo", "怎么:zěnme", "这么:zhème"),
+        correctAnswer = "嘿,早",
+        audioToSpeak = "嘿你今天怎么来得这么早"
+    ),
+    Exercise(
+        id = "u186_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天跑步穿背心比较凉快",
+        targetPinyin = "Xiàtiān pǎobù chuān bèixīn bǐjiào liángkuai",
+        targetTranslation = "Musim panas lari memakai kaus tanpa lengan lebih sejuk.",
+        sentenceWithBlank = "____ 跑步 穿 背心 比较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "凉快:liángkuai", "背心:bèixīn", "跑步:pǎobù"),
+        correctAnswer = "夏天,凉快",
+        audioToSpeak = "夏天跑步穿背心比较凉快"
+    ),
+    Exercise(
         id = "u186_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

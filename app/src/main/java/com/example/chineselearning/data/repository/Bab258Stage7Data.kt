@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab258Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u258_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我每天早上七点起床洗漱吃早饭",
+        targetPinyin = "Wǒ měitiān zǎoshang qīdiǎn qǐchuáng xǐshù chī zǎofàn",
+        targetTranslation = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan.",
+        dialogueSpeakerText = "坚持有氧运动可以有效燃烧多余脂肪",
+        dialogueSpeakerPinyin = "Jiānchí yǒuyǎng yùndòng kěyǐ yǒuxiào ránshāo duōyú zhīfáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早上:zǎoshang", "每天:měitiān", "起床:qǐchuáng", "洗漱:xǐshù", "我:Wǒ", "早饭:zǎofàn", "吃:chī", "七点:qīdiǎn"),
+        correctAnswer = "我,每天,早上,七点,起床,洗漱,吃,早饭",
+        audioToSpeak = "我每天早上七点起床洗漱吃早饭。"
+    ),
+    Exercise(
+        id = "u258_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坚持有氧运动可以有效燃烧多余脂肪",
+        targetPinyin = "Jiānchí yǒuyǎng yùndòng kěyǐ yǒuxiào ránshāo duōyú zhīfáng",
+        targetTranslation = "Rutin olahraga aerobik dapat membakar lemak berlebih secara efektif.",
+        dialogueSpeakerText = "我每天早上七点起床洗漱吃早饭",
+        dialogueSpeakerPinyin = "Wǒ měitiān zǎoshang qīdiǎn qǐchuáng xǐshù chī zǎofàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("燃烧:ránshāo", "运动:yùndòng", "可以:kěyǐ", "坚持:Jiānchí", "有氧:yǒuyǎng", "多余:duōyú", "有效:yǒuxiào", "脂肪:zhīfáng"),
+        correctAnswer = "坚持,有氧,运动,可以,有效,燃烧,多余,脂肪",
+        audioToSpeak = "坚持有氧运动可以有效燃烧多余脂肪。"
+    ),
+    Exercise(
+        id = "u258_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我每天早上七点起床洗漱吃早饭",
+        targetPinyin = "Wǒ měitiān zǎoshang qīdiǎn qǐchuáng xǐshù chī zǎofàn",
+        targetTranslation = "Saya setiap pagi pukul tujuh bangun, cuci muka gosok gigi, lalu sarapan.",
+        sentenceWithBlank = "____ 每天 早上 七点 起床 洗漱 吃 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "早饭:zǎofàn", "早上:zǎoshang", "每天:měitiān"),
+        correctAnswer = "我,早饭",
+        audioToSpeak = "我每天早上七点起床洗漱吃早饭。"
+    ),
+    Exercise(
+        id = "u258_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坚持有氧运动可以有效燃烧多余脂肪",
+        targetPinyin = "Jiānchí yǒuyǎng yùndòng kěyǐ yǒuxiào ránshāo duōyú zhīfáng",
+        targetTranslation = "Rutin olahraga aerobik dapat membakar lemak berlebih secara efektif.",
+        sentenceWithBlank = "____ 有氧 运动 可以 有效 燃烧 多余 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坚持:Jiānchí", "脂肪:zhīfáng", "燃烧:ránshāo", "运动:yùndòng"),
+        correctAnswer = "坚持,脂肪",
+        audioToSpeak = "坚持有氧运动可以有效燃烧多余脂肪。"
+    ),
+    Exercise(
         id = "u258_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

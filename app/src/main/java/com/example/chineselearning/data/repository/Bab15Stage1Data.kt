@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u15_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我给妈妈打电话",
+        targetPinyin = "Wǒ gěi māma dǎ diànhuà",
+        targetTranslation = "Saya menelepon ibu.",
+        dialogueSpeakerText = "我手机快没电了",
+        dialogueSpeakerPinyin = "Wǒ shǒujī kuài méidiàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "打:dǎ", "电话:diànhuà", "给:gěi", "妈妈:māma"),
+        correctAnswer = "我,给,妈妈,打,电话",
+        audioToSpeak = "我给妈妈打电话。"
+    ),
+    Exercise(
+        id = "u15_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我手机快没电了",
+        targetPinyin = "Wǒ shǒujī kuài méidiàn le",
+        targetTranslation = "Ponsel saya hampir habis baterai.",
+        dialogueSpeakerText = "我给妈妈打电话",
+        dialogueSpeakerPinyin = "Wǒ gěi māma dǎ diànhuà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "了:le", "手机:shǒujī", "没电:méidiàn", "快:kuài"),
+        correctAnswer = "我,手机,快,没电,了",
+        audioToSpeak = "我手机快没电了。"
+    ),
+    Exercise(
+        id = "u15_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我给妈妈打电话",
+        targetPinyin = "Wǒ gěi māma dǎ diànhuà",
+        targetTranslation = "Saya menelepon ibu.",
+        sentenceWithBlank = "____ 给 妈妈 打 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "电话:diànhuà", "打:dǎ", "给:gěi"),
+        correctAnswer = "我,电话",
+        audioToSpeak = "我给妈妈打电话。"
+    ),
+    Exercise(
+        id = "u15_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我手机快没电了",
+        targetPinyin = "Wǒ shǒujī kuài méidiàn le",
+        targetTranslation = "Ponsel saya hampir habis baterai.",
+        sentenceWithBlank = "____ 手机 快 没电 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "了:le", "手机:shǒujī", "没电:méidiàn"),
+        correctAnswer = "我,了",
+        audioToSpeak = "我手机快没电了。"
+    ),
+    Exercise(
         id = "u15_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

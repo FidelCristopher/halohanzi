@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u225_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "柔和的月光洒在安静的湖面上",
+        targetPinyin = "Róuhé de yuèguāng sǎ zài ānjìng de húmiàn shàng",
+        targetTranslation = "Cahaya bulan yang lembut menyinari permukaan danau yang tenang.",
+        dialogueSpeakerText = "夏夜草丛里的萤火虫一闪一闪地发光",
+        dialogueSpeakerPinyin = "Xiàyè cǎocóng lǐ de yínghuǒchóng yìshǎnyìshǎn de fāguāng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("上:shàng", "在:zài", "的:de", "的:de", "柔和:Róuhé", "湖面:húmiàn", "洒:sǎ", "安静:ānjìng", "月光:yuèguāng"),
+        correctAnswer = "柔和,的,月光,洒,在,安静,的,湖面,上",
+        audioToSpeak = "柔和的月光洒在安静的湖面上"
+    ),
+    Exercise(
+        id = "u225_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏夜草丛里的萤火虫一闪一闪地发光",
+        targetPinyin = "Xiàyè cǎocóng lǐ de yínghuǒchóng yìshǎnyìshǎn de fāguāng",
+        targetTranslation = "Malam musim panas kunang-kunang di rerumputan berkelip bercahaya.",
+        dialogueSpeakerText = "柔和的月光洒在安静的湖面上",
+        dialogueSpeakerPinyin = "Róuhé de yuèguāng sǎ zài ānjìng de húmiàn shàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "里:lǐ", "一闪一闪:yìshǎnyìshǎn", "地:de", "发光:fāguāng", "夏夜:Xiàyè", "萤火虫:yínghuǒchóng", "草丛:cǎocóng"),
+        correctAnswer = "夏夜,草丛,里,的,萤火虫,一闪一闪,地,发光",
+        audioToSpeak = "夏夜草丛里的萤火虫一闪一闪地发光"
+    ),
+    Exercise(
+        id = "u225_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "柔和的月光洒在安静的湖面上",
+        targetPinyin = "Róuhé de yuèguāng sǎ zài ānjìng de húmiàn shàng",
+        targetTranslation = "Cahaya bulan yang lembut menyinari permukaan danau yang tenang.",
+        sentenceWithBlank = "____ 的 月光 洒 在 安静 的 湖面 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("柔和:Róuhé", "上:shàng", "在:zài", "的:de"),
+        correctAnswer = "柔和,上",
+        audioToSpeak = "柔和的月光洒在安静的湖面上"
+    ),
+    Exercise(
+        id = "u225_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏夜草丛里的萤火虫一闪一闪地发光",
+        targetPinyin = "Xiàyè cǎocóng lǐ de yínghuǒchóng yìshǎnyìshǎn de fāguāng",
+        targetTranslation = "Malam musim panas kunang-kunang di rerumputan berkelip bercahaya.",
+        sentenceWithBlank = "____ 草丛 里 的 萤火虫 一闪一闪 地 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏夜:Xiàyè", "发光:fāguāng", "的:de", "里:lǐ"),
+        correctAnswer = "夏夜,发光",
+        audioToSpeak = "夏夜草丛里的萤火虫一闪一闪地发光"
+    ),
+    Exercise(
         id = "u225_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

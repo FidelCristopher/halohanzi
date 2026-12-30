@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u206_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "人体是由无数细小的细胞组成的",
+        targetPinyin = "Réntǐ shì yóu wúshù xìxiǎo de xìbāo zǔchéng de",
+        targetTranslation = "Tubuh manusia tersusun dari sel-sel kecil yang tak terhitung.",
+        dialogueSpeakerText = "科学证明身高很大程度受基因影响",
+        dialogueSpeakerPinyin = "Kēxué zhèngmíng shēngāo hěn dà chéngdù shòu jīyīn yǐngxiǎng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "细小:xìxiǎo", "无数:wúshù", "人体:Réntǐ", "由:yóu", "组成:zǔchéng", "的:de", "细胞:xìbāo", "的:de"),
+        correctAnswer = "人体,是,由,无数,细小,的,细胞,组成,的",
+        audioToSpeak = "人体是由无数细小的细胞组成的"
+    ),
+    Exercise(
+        id = "u206_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "科学证明身高很大程度受基因影响",
+        targetPinyin = "Kēxué zhèngmíng shēngāo hěn dà chéngdù shòu jīyīn yǐngxiǎng",
+        targetTranslation = "Sains membuktikan tinggi badan sangat dipengaruhi gen.",
+        dialogueSpeakerText = "人体是由无数细小的细胞组成的",
+        dialogueSpeakerPinyin = "Réntǐ shì yóu wúshù xìxiǎo de xìbāo zǔchéng de",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("大:dà", "身高:shēngāo", "科学:Kēxué", "程度:chéngdù", "证明:zhèngmíng", "受:shòu", "基因:jīyīn", "很:hěn", "影响:yǐngxiǎng"),
+        correctAnswer = "科学,证明,身高,很,大,程度,受,基因,影响",
+        audioToSpeak = "科学证明身高很大程度受基因影响"
+    ),
+    Exercise(
+        id = "u206_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "人体是由无数细小的细胞组成的",
+        targetPinyin = "Réntǐ shì yóu wúshù xìxiǎo de xìbāo zǔchéng de",
+        targetTranslation = "Tubuh manusia tersusun dari sel-sel kecil yang tak terhitung.",
+        sentenceWithBlank = "____ 是 由 无数 细小 的 细胞 组成 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("人体:Réntǐ", "的:de", "是:shì", "细小:xìxiǎo"),
+        correctAnswer = "人体,的",
+        audioToSpeak = "人体是由无数细小的细胞组成的"
+    ),
+    Exercise(
+        id = "u206_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "科学证明身高很大程度受基因影响",
+        targetPinyin = "Kēxué zhèngmíng shēngāo hěn dà chéngdù shòu jīyīn yǐngxiǎng",
+        targetTranslation = "Sains membuktikan tinggi badan sangat dipengaruhi gen.",
+        sentenceWithBlank = "____ 证明 身高 很 大 程度 受 基因 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("科学:Kēxué", "影响:yǐngxiǎng", "大:dà", "身高:shēngāo"),
+        correctAnswer = "科学,影响",
+        audioToSpeak = "科学证明身高很大程度受基因影响"
+    ),
+    Exercise(
         id = "u206_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

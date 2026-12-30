@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab246Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u246_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开车闯红灯会受到严厉的交通处罚",
+        targetPinyin = "Kāichē chuǎnghóngdēng huì shòudào yánlìde jiāotōng chǔfá",
+        targetTranslation = "Menerobos lampu merah saat menyetir akan mendapat sanksi lalu lintas.",
+        dialogueSpeakerText = "谁都难免犯错关键是及时改正",
+        dialogueSpeakerPinyin = "Shéidōu nánmiǎn fàn cuò guānjiàn shì jíshí gǎizhèng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("严厉的:yánlìde", "开车:Kāichē", "处罚:chǔfá", "闯红灯:chuǎnghóngdēng", "会:huì", "受到:shòudào", "交通:jiāotōng"),
+        correctAnswer = "开车,闯红灯,会,受到,严厉的,交通,处罚",
+        audioToSpeak = "开车闯红灯会受到严厉的交通处罚。"
+    ),
+    Exercise(
+        id = "u246_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谁都难免犯错关键是及时改正",
+        targetPinyin = "Shéidōu nánmiǎn fàn cuò guānjiàn shì jíshí gǎizhèng",
+        targetTranslation = "Siapa pun tak luput berbuat salah, kuncinya segera memperbaiki.",
+        dialogueSpeakerText = "开车闯红灯会受到严厉的交通处罚",
+        dialogueSpeakerPinyin = "Kāichē chuǎnghóngdēng huì shòudào yánlìde jiāotōng chǔfá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("及时:jíshí", "犯:fàn", "难免:nánmiǎn", "错:cuò", "改正:gǎizhèng", "谁都:Shéidōu", "是:shì", "关键:guānjiàn"),
+        correctAnswer = "谁都,难免,犯,错,关键,是,及时,改正",
+        audioToSpeak = "谁都难免犯错关键是及时改正。"
+    ),
+    Exercise(
+        id = "u246_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开车闯红灯会受到严厉的交通处罚",
+        targetPinyin = "Kāichē chuǎnghóngdēng huì shòudào yánlìde jiāotōng chǔfá",
+        targetTranslation = "Menerobos lampu merah saat menyetir akan mendapat sanksi lalu lintas.",
+        sentenceWithBlank = "____ 闯红灯 会 受到 严厉的 交通 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开车:Kāichē", "处罚:chǔfá", "严厉的:yánlìde", "闯红灯:chuǎnghóngdēng"),
+        correctAnswer = "开车,处罚",
+        audioToSpeak = "开车闯红灯会受到严厉的交通处罚。"
+    ),
+    Exercise(
+        id = "u246_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谁都难免犯错关键是及时改正",
+        targetPinyin = "Shéidōu nánmiǎn fàn cuò guānjiàn shì jíshí gǎizhèng",
+        targetTranslation = "Siapa pun tak luput berbuat salah, kuncinya segera memperbaiki.",
+        sentenceWithBlank = "____ 难免 犯 错 关键 是 及时 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谁都:Shéidōu", "改正:gǎizhèng", "及时:jíshí", "犯:fàn"),
+        correctAnswer = "谁都,改正",
+        audioToSpeak = "谁都难免犯错关键是及时改正。"
+    ),
+    Exercise(
         id = "u246_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

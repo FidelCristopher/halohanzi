@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab90Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u90_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家餐厅很有名。",
+        targetPinyin = "Zhè jiā cāntīng hěn yǒumíng.",
+        targetTranslation = "Restoran ini sangat terkenal.",
+        dialogueSpeakerText = "房间里灯很亮。",
+        dialogueSpeakerPinyin = "Fángjiān lǐ dēng hěn liàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "餐厅:cāntīng", "这:Zhè", "有名。:yǒumíng.", "家:jiā"),
+        correctAnswer = "这,家,餐厅,很,有名。",
+        audioToSpeak = "这家餐厅很有名。"
+    ),
+    Exercise(
+        id = "u90_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "房间里灯很亮。",
+        targetPinyin = "Fángjiān lǐ dēng hěn liàng.",
+        targetTranslation = "Lampu di dalam kamar sangat terang.",
+        dialogueSpeakerText = "这家餐厅很有名。",
+        dialogueSpeakerPinyin = "Zhè jiā cāntīng hěn yǒumíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("里:lǐ", "房间:Fángjiān", "灯:dēng", "亮。:liàng.", "很:hěn"),
+        correctAnswer = "房间,里,灯,很,亮。",
+        audioToSpeak = "房间里灯很亮。"
+    ),
+    Exercise(
+        id = "u90_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家餐厅很有名。",
+        targetPinyin = "Zhè jiā cāntīng hěn yǒumíng.",
+        targetTranslation = "Restoran ini sangat terkenal.",
+        sentenceWithBlank = "____ 家 餐厅 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "有名。:yǒumíng.", "很:hěn", "餐厅:cāntīng"),
+        correctAnswer = "这,有名。",
+        audioToSpeak = "这家餐厅很有名。"
+    ),
+    Exercise(
+        id = "u90_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "房间里灯很亮。",
+        targetPinyin = "Fángjiān lǐ dēng hěn liàng.",
+        targetTranslation = "Lampu di dalam kamar sangat terang.",
+        sentenceWithBlank = "____ 里 灯 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("房间:Fángjiān", "亮。:liàng.", "里:lǐ", "灯:dēng"),
+        correctAnswer = "房间,亮。",
+        audioToSpeak = "房间里灯很亮。"
+    ),
+    Exercise(
         id = "u90_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

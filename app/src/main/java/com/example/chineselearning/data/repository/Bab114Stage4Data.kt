@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab114Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u114_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请凭票入场。",
+        targetPinyin = "Qǐng píng piào rùchǎng.",
+        targetTranslation = "Silakan masuk dengan menunjukkan tiket.",
+        dialogueSpeakerText = "我们彼此互相依靠。",
+        dialogueSpeakerPinyin = "Wǒmen bǐcǐ hùxiāng yīkào.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("凭:píng", "入场。:rùchǎng.", "票:piào", "请:Qǐng"),
+        correctAnswer = "请,凭,票,入场。",
+        audioToSpeak = "请凭票入场。"
+    ),
+    Exercise(
+        id = "u114_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们彼此互相依靠。",
+        targetPinyin = "Wǒmen bǐcǐ hùxiāng yīkào.",
+        targetTranslation = "Kami saling bergantung satu sama lain.",
+        dialogueSpeakerText = "请凭票入场。",
+        dialogueSpeakerPinyin = "Qǐng píng piào rùchǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "依靠。:yīkào.", "彼此:bǐcǐ", "互相:hùxiāng"),
+        correctAnswer = "我们,彼此,互相,依靠。",
+        audioToSpeak = "我们彼此互相依靠。"
+    ),
+    Exercise(
+        id = "u114_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请凭票入场。",
+        targetPinyin = "Qǐng píng piào rùchǎng.",
+        targetTranslation = "Silakan masuk dengan menunjukkan tiket.",
+        sentenceWithBlank = "____ 凭 票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "入场。:rùchǎng.", "凭:píng", "票:piào"),
+        correctAnswer = "请,入场。",
+        audioToSpeak = "请凭票入场。"
+    ),
+    Exercise(
+        id = "u114_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们彼此互相依靠。",
+        targetPinyin = "Wǒmen bǐcǐ hùxiāng yīkào.",
+        targetTranslation = "Kami saling bergantung satu sama lain.",
+        sentenceWithBlank = "____ 彼此 互相 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "依靠。:yīkào.", "彼此:bǐcǐ", "互相:hùxiāng"),
+        correctAnswer = "我们,依靠。",
+        audioToSpeak = "我们彼此互相依靠。"
+    ),
+    Exercise(
         id = "u114_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u88_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这碗汤太咸了。",
+        targetPinyin = "Zhèwǎn tāng tài xián le.",
+        targetTranslation = "Sup ini terlalu asin.",
+        dialogueSpeakerText = "鱼汤非常鲜。",
+        dialogueSpeakerPinyin = "Yú tāng fēicháng xiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "这碗:Zhèwǎn", "咸:xián", "汤:tāng", "太:tài"),
+        correctAnswer = "这碗,汤,太,咸,了。",
+        audioToSpeak = "这碗汤太咸了。"
+    ),
+    Exercise(
+        id = "u88_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "鱼汤非常鲜。",
+        targetPinyin = "Yú tāng fēicháng xiān.",
+        targetTranslation = "Sup ikannya sangat gurih.",
+        dialogueSpeakerText = "这碗汤太咸了。",
+        dialogueSpeakerPinyin = "Zhèwǎn tāng tài xián le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("鱼:Yú", "汤:tāng", "鲜。:xiān.", "非常:fēicháng"),
+        correctAnswer = "鱼,汤,非常,鲜。",
+        audioToSpeak = "鱼汤非常鲜。"
+    ),
+    Exercise(
+        id = "u88_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这碗汤太咸了。",
+        targetPinyin = "Zhèwǎn tāng tài xián le.",
+        targetTranslation = "Sup ini terlalu asin.",
+        sentenceWithBlank = "____ 汤 太 咸 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这碗:Zhèwǎn", "了。:le.", "咸:xián", "汤:tāng"),
+        correctAnswer = "这碗,了。",
+        audioToSpeak = "这碗汤太咸了。"
+    ),
+    Exercise(
+        id = "u88_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "鱼汤非常鲜。",
+        targetPinyin = "Yú tāng fēicháng xiān.",
+        targetTranslation = "Sup ikannya sangat gurih.",
+        sentenceWithBlank = "____ 汤 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("鱼:Yú", "鲜。:xiān.", "汤:tāng", "非常:fēicháng"),
+        correctAnswer = "鱼,鲜。",
+        audioToSpeak = "鱼汤非常鲜。"
+    ),
+    Exercise(
         id = "u88_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab204Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u204_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "吃鱼的时候小心别被鱼刺卡到",
+        targetPinyin = "Chī yú de shíhou xiǎoxīn bié bèi yú cì kǎdào",
+        targetTranslation = "Saat makan ikan hati-hati jangan sampai tersedak duri ikan.",
+        dialogueSpeakerText = "公园中心的喷泉正在喷水",
+        dialogueSpeakerPinyin = "Gōngyuán zhōngxīn de pēnquán zhèngzài pēn shuǐ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("卡到:kǎdào", "鱼:yú", "鱼:yú", "吃:Chī", "别:bié", "的:de", "被:bèi", "小心:xiǎoxīn", "时候:shíhou", "刺:cì"),
+        correctAnswer = "吃,鱼,的,时候,小心,别,被,鱼,刺,卡到",
+        audioToSpeak = "吃鱼的时候小心别被鱼刺卡到"
+    ),
+    Exercise(
+        id = "u204_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公园中心的喷泉正在喷水",
+        targetPinyin = "Gōngyuán zhōngxīn de pēnquán zhèngzài pēn shuǐ",
+        targetTranslation = "Air mancur di tengah taman sedang menyemburkan air.",
+        dialogueSpeakerText = "吃鱼的时候小心别被鱼刺卡到",
+        dialogueSpeakerPinyin = "Chī yú de shíhou xiǎoxīn bié bèi yú cì kǎdào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("喷泉:pēnquán", "喷:pēn", "正在:zhèngzài", "公园:Gōngyuán", "水:shuǐ", "的:de", "中心:zhōngxīn"),
+        correctAnswer = "公园,中心,的,喷泉,正在,喷,水",
+        audioToSpeak = "公园中心的喷泉正在喷水"
+    ),
+    Exercise(
+        id = "u204_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "吃鱼的时候小心别被鱼刺卡到",
+        targetPinyin = "Chī yú de shíhou xiǎoxīn bié bèi yú cì kǎdào",
+        targetTranslation = "Saat makan ikan hati-hati jangan sampai tersedak duri ikan.",
+        sentenceWithBlank = "____ 鱼 的 时候 小心 别 被 鱼 刺 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("吃:Chī", "卡到:kǎdào", "鱼:yú", "别:bié"),
+        correctAnswer = "吃,卡到",
+        audioToSpeak = "吃鱼的时候小心别被鱼刺卡到"
+    ),
+    Exercise(
+        id = "u204_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公园中心的喷泉正在喷水",
+        targetPinyin = "Gōngyuán zhōngxīn de pēnquán zhèngzài pēn shuǐ",
+        targetTranslation = "Air mancur di tengah taman sedang menyemburkan air.",
+        sentenceWithBlank = "____ 中心 的 喷泉 正在 喷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公园:Gōngyuán", "水:shuǐ", "喷泉:pēnquán", "喷:pēn"),
+        correctAnswer = "公园,水",
+        audioToSpeak = "公园中心的喷泉正在喷水"
+    ),
+    Exercise(
         id = "u204_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab205Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u205_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷晚上最喜欢听传统相声",
+        targetPinyin = "Yéye wǎnshang zuì xǐhuan tīng chuántǒng xiàngsheng",
+        targetTranslation = "Kakek malam hari paling suka mendengar komedi dialog tradisional.",
+        dialogueSpeakerText = "勤劳的蜜蜂正在花丛中采蜜",
+        dialogueSpeakerPinyin = "Qínláo de mìfēng zhèngzài huācóng zhōng cǎimì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("相声:xiàngsheng", "传统:chuántǒng", "听:tīng", "喜欢:xǐhuan", "最:zuì", "爷爷:Yéye", "晚上:wǎnshang"),
+        correctAnswer = "爷爷,晚上,最,喜欢,听,传统,相声",
+        audioToSpeak = "爷爷晚上最喜欢听传统相声"
+    ),
+    Exercise(
+        id = "u205_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "勤劳的蜜蜂正在花丛中采蜜",
+        targetPinyin = "Qínláo de mìfēng zhèngzài huācóng zhōng cǎimì",
+        targetTranslation = "Lebah madu yang rajin sedang mengumpulkan nektar di taman bunga.",
+        dialogueSpeakerText = "爷爷晚上最喜欢听传统相声",
+        dialogueSpeakerPinyin = "Yéye wǎnshang zuì xǐhuan tīng chuántǒng xiàngsheng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("正在:zhèngzài", "勤劳:Qínláo", "的:de", "采蜜:cǎimì", "花丛:huācóng", "中:zhōng", "蜜蜂:mìfēng"),
+        correctAnswer = "勤劳,的,蜜蜂,正在,花丛,中,采蜜",
+        audioToSpeak = "勤劳的蜜蜂正在花丛中采蜜"
+    ),
+    Exercise(
+        id = "u205_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷晚上最喜欢听传统相声",
+        targetPinyin = "Yéye wǎnshang zuì xǐhuan tīng chuántǒng xiàngsheng",
+        targetTranslation = "Kakek malam hari paling suka mendengar komedi dialog tradisional.",
+        sentenceWithBlank = "____ 晚上 最 喜欢 听 传统 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "相声:xiàngsheng", "传统:chuántǒng", "听:tīng"),
+        correctAnswer = "爷爷,相声",
+        audioToSpeak = "爷爷晚上最喜欢听传统相声"
+    ),
+    Exercise(
+        id = "u205_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "勤劳的蜜蜂正在花丛中采蜜",
+        targetPinyin = "Qínláo de mìfēng zhèngzài huācóng zhōng cǎimì",
+        targetTranslation = "Lebah madu yang rajin sedang mengumpulkan nektar di taman bunga.",
+        sentenceWithBlank = "____ 的 蜜蜂 正在 花丛 中 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("勤劳:Qínláo", "采蜜:cǎimì", "正在:zhèngzài", "的:de"),
+        correctAnswer = "勤劳,采蜜",
+        audioToSpeak = "勤劳的蜜蜂正在花丛中采蜜"
+    ),
+    Exercise(
         id = "u205_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

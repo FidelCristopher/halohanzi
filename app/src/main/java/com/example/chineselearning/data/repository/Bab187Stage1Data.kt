@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab187Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u187_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她坚定地选择了自己的梦想",
+        targetPinyin = "Tā jiāndìng de xuǎnzé le zìjǐ de mèngxiǎng",
+        targetTranslation = "Dia dengan teguh memilih mimpinya sendiri.",
+        dialogueSpeakerText = "我们坚决反对浪费粮食",
+        dialogueSpeakerPinyin = "Wǒmen jiānjué fǎnduì làngfèi liángshi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("地:de", "梦想:mèngxiǎng", "她:Tā", "选择:xuǎnzé", "了:le", "自己:zìjǐ", "的:de", "坚定:jiāndìng"),
+        correctAnswer = "她,坚定,地,选择,了,自己,的,梦想",
+        audioToSpeak = "她坚定地选择了自己的梦想"
+    ),
+    Exercise(
+        id = "u187_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坚决反对浪费粮食",
+        targetPinyin = "Wǒmen jiānjué fǎnduì làngfèi liángshi",
+        targetTranslation = "Kami dengan tegas menentang pemborosan makanan.",
+        dialogueSpeakerText = "她坚定地选择了自己的梦想",
+        dialogueSpeakerPinyin = "Tā jiāndìng de xuǎnzé le zìjǐ de mèngxiǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坚决:jiānjué", "我们:Wǒmen", "浪费:làngfèi", "粮食:liángshi", "反对:fǎnduì"),
+        correctAnswer = "我们,坚决,反对,浪费,粮食",
+        audioToSpeak = "我们坚决反对浪费粮食"
+    ),
+    Exercise(
+        id = "u187_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她坚定地选择了自己的梦想",
+        targetPinyin = "Tā jiāndìng de xuǎnzé le zìjǐ de mèngxiǎng",
+        targetTranslation = "Dia dengan teguh memilih mimpinya sendiri.",
+        sentenceWithBlank = "____ 坚定 地 选择 了 自己 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "梦想:mèngxiǎng", "地:de", "选择:xuǎnzé"),
+        correctAnswer = "她,梦想",
+        audioToSpeak = "她坚定地选择了自己的梦想"
+    ),
+    Exercise(
+        id = "u187_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坚决反对浪费粮食",
+        targetPinyin = "Wǒmen jiānjué fǎnduì làngfèi liángshi",
+        targetTranslation = "Kami dengan tegas menentang pemborosan makanan.",
+        sentenceWithBlank = "____ 坚决 反对 浪费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "粮食:liángshi", "坚决:jiānjué", "浪费:làngfèi"),
+        correctAnswer = "我们,粮食",
+        audioToSpeak = "我们坚决反对浪费粮食"
+    ),
+    Exercise(
         id = "u187_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

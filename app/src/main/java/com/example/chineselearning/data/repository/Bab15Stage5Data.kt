@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab15Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u15_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你帮我忙",
+        targetPinyin = "Xièxie nǐ bāng wǒ máng",
+        targetTranslation = "Terima kasih sudah membantu saya.",
+        dialogueSpeakerText = "不客气这是应该的",
+        dialogueSpeakerPinyin = "Búkèqi zhè shì yīnggāi de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("谢谢:Xièxie", "你:nǐ", "我:wǒ", "忙:máng", "帮:bāng"),
+        correctAnswer = "谢谢,你,帮,我,忙",
+        audioToSpeak = "谢谢你帮我忙。"
+    ),
+    Exercise(
+        id = "u15_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不客气这是应该的",
+        targetPinyin = "Búkèqi zhè shì yīnggāi de",
+        targetTranslation = "Sama-sama, sudah semestinya.",
+        dialogueSpeakerText = "谢谢你帮我忙",
+        dialogueSpeakerPinyin = "Xièxie nǐ bāng wǒ máng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:zhè", "的:de", "不客气:Búkèqi", "应该:yīnggāi", "是:shì"),
+        correctAnswer = "不客气,这,是,应该,的",
+        audioToSpeak = "不客气这是应该的。"
+    ),
+    Exercise(
+        id = "u15_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你帮我忙",
+        targetPinyin = "Xièxie nǐ bāng wǒ máng",
+        targetTranslation = "Terima kasih sudah membantu saya.",
+        sentenceWithBlank = "____ 你 帮 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "忙:máng", "你:nǐ", "我:wǒ"),
+        correctAnswer = "谢谢,忙",
+        audioToSpeak = "谢谢你帮我忙。"
+    ),
+    Exercise(
+        id = "u15_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不客气这是应该的",
+        targetPinyin = "Búkèqi zhè shì yīnggāi de",
+        targetTranslation = "Sama-sama, sudah semestinya.",
+        sentenceWithBlank = "____ 这 是 应该 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不客气:Búkèqi", "的:de", "这:zhè", "应该:yīnggāi"),
+        correctAnswer = "不客气,的",
+        audioToSpeak = "不客气这是应该的。"
+    ),
+    Exercise(
         id = "u15_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

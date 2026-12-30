@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u214_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "姐姐出门参加婚礼前化了淡妆化妆",
+        targetPinyin = "Jiějie chūmén cānjiā hūnlǐ qián huàle dànzhuāng huàzhuāng",
+        targetTranslation = "Kakak merias wajah tipis sebelum berangkat ke pesta pernikahan.",
+        dialogueSpeakerText = "这本纪念册印刷得非常精美",
+        dialogueSpeakerPinyin = "Zhè běn jìniàncè yìnshuā de fēicháng jīngměi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("化妆:huàzhuāng", "姐姐:Jiějie", "出门:chūmén", "前:qián", "化了:huàle", "参加:cānjiā", "淡妆:dànzhuāng", "婚礼:hūnlǐ"),
+        correctAnswer = "姐姐,出门,参加,婚礼,前,化了,淡妆,化妆",
+        audioToSpeak = "姐姐出门参加婚礼前化了淡妆化妆"
+    ),
+    Exercise(
+        id = "u214_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本纪念册印刷得非常精美",
+        targetPinyin = "Zhè běn jìniàncè yìnshuā de fēicháng jīngměi",
+        targetTranslation = "Buku kenangan ini dicetak sangat indah.",
+        dialogueSpeakerText = "姐姐出门参加婚礼前化了淡妆化妆",
+        dialogueSpeakerPinyin = "Jiějie chūmén cānjiā hūnlǐ qián huàle dànzhuāng huàzhuāng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "非常:fēicháng", "精美:jīngměi", "纪念册:jìniàncè", "印刷:yìnshuā", "本:běn", "得:de"),
+        correctAnswer = "这,本,纪念册,印刷,得,非常,精美",
+        audioToSpeak = "这本纪念册印刷得非常精美"
+    ),
+    Exercise(
+        id = "u214_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "姐姐出门参加婚礼前化了淡妆化妆",
+        targetPinyin = "Jiějie chūmén cānjiā hūnlǐ qián huàle dànzhuāng huàzhuāng",
+        targetTranslation = "Kakak merias wajah tipis sebelum berangkat ke pesta pernikahan.",
+        sentenceWithBlank = "____ 出门 参加 婚礼 前 化了 淡妆 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("姐姐:Jiějie", "化妆:huàzhuāng", "出门:chūmén", "前:qián"),
+        correctAnswer = "姐姐,化妆",
+        audioToSpeak = "姐姐出门参加婚礼前化了淡妆化妆"
+    ),
+    Exercise(
+        id = "u214_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本纪念册印刷得非常精美",
+        targetPinyin = "Zhè běn jìniàncè yìnshuā de fēicháng jīngměi",
+        targetTranslation = "Buku kenangan ini dicetak sangat indah.",
+        sentenceWithBlank = "____ 本 纪念册 印刷 得 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "精美:jīngměi", "非常:fēicháng", "纪念册:jìniàncè"),
+        correctAnswer = "这,精美",
+        audioToSpeak = "这本纪念册印刷得非常精美"
+    ),
+    Exercise(
         id = "u214_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

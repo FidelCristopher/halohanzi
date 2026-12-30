@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u212_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "骑摩托车出行必须规范佩戴头盔",
+        targetPinyin = "Qí mótuōchē chūxíng bìxū guīfàn pèidài tóukuī",
+        targetTranslation = "Naik sepeda motor wajib memakai helm sesuai aturan.",
+        dialogueSpeakerText = "我们坚决反对任何形式的校园暴力",
+        dialogueSpeakerPinyin = "Wǒmen jiānjué fǎnduì rènhé xíngshì de xiàoyuán bàolì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("必须:bìxū", "规范:guīfàn", "出行:chūxíng", "摩托车:mótuōchē", "佩戴:pèidài", "骑:Qí", "头盔:tóukuī"),
+        correctAnswer = "骑,摩托车,出行,必须,规范,佩戴,头盔",
+        audioToSpeak = "骑摩托车出行必须规范佩戴头盔"
+    ),
+    Exercise(
+        id = "u212_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坚决反对任何形式的校园暴力",
+        targetPinyin = "Wǒmen jiānjué fǎnduì rènhé xíngshì de xiàoyuán bàolì",
+        targetTranslation = "Kami tegas menolak segala bentuk kekerasan di sekolah.",
+        dialogueSpeakerText = "骑摩托车出行必须规范佩戴头盔",
+        dialogueSpeakerPinyin = "Qí mótuōchē chūxíng bìxū guīfàn pèidài tóukuī",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "坚决:jiānjué", "校园:xiàoyuán", "形式:xíngshì", "我们:Wǒmen", "暴力:bàolì", "反对:fǎnduì", "任何:rènhé"),
+        correctAnswer = "我们,坚决,反对,任何,形式,的,校园,暴力",
+        audioToSpeak = "我们坚决反对任何形式的校园暴力"
+    ),
+    Exercise(
+        id = "u212_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "骑摩托车出行必须规范佩戴头盔",
+        targetPinyin = "Qí mótuōchē chūxíng bìxū guīfàn pèidài tóukuī",
+        targetTranslation = "Naik sepeda motor wajib memakai helm sesuai aturan.",
+        sentenceWithBlank = "____ 摩托车 出行 必须 规范 佩戴 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("骑:Qí", "头盔:tóukuī", "必须:bìxū", "规范:guīfàn"),
+        correctAnswer = "骑,头盔",
+        audioToSpeak = "骑摩托车出行必须规范佩戴头盔"
+    ),
+    Exercise(
+        id = "u212_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坚决反对任何形式的校园暴力",
+        targetPinyin = "Wǒmen jiānjué fǎnduì rènhé xíngshì de xiàoyuán bàolì",
+        targetTranslation = "Kami tegas menolak segala bentuk kekerasan di sekolah.",
+        sentenceWithBlank = "____ 坚决 反对 任何 形式 的 校园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "暴力:bàolì", "的:de", "坚决:jiānjué"),
+        correctAnswer = "我们,暴力",
+        audioToSpeak = "我们坚决反对任何形式的校园暴力"
+    ),
+    Exercise(
         id = "u212_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u38_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们坐船去对岸",
+        targetPinyin = "Wǒmen zuò chuán qù duìàn",
+        targetTranslation = "Kami naik perahu ke seberang.",
+        dialogueSpeakerText = "下一站是图书馆",
+        dialogueSpeakerPinyin = "Xiàyí zhàn shì túshūguǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("对岸:duìàn", "我们:Wǒmen", "去:qù", "船:chuán", "坐:zuò"),
+        correctAnswer = "我们,坐,船,去,对岸",
+        audioToSpeak = "我们坐船去对岸。"
+    ),
+    Exercise(
+        id = "u38_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下一站是图书馆",
+        targetPinyin = "Xiàyí zhàn shì túshūguǎn",
+        targetTranslation = "Halte berikutnya adalah perpustakaan.",
+        dialogueSpeakerText = "我们坐船去对岸",
+        dialogueSpeakerPinyin = "Wǒmen zuò chuán qù duìàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("站:zhàn", "图书馆:túshūguǎn", "下一:Xiàyí", "是:shì"),
+        correctAnswer = "下一,站,是,图书馆",
+        audioToSpeak = "下一站是图书馆。"
+    ),
+    Exercise(
+        id = "u38_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们坐船去对岸",
+        targetPinyin = "Wǒmen zuò chuán qù duìàn",
+        targetTranslation = "Kami naik perahu ke seberang.",
+        sentenceWithBlank = "____ 坐 船 去 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "对岸:duìàn", "去:qù", "船:chuán"),
+        correctAnswer = "我们,对岸",
+        audioToSpeak = "我们坐船去对岸。"
+    ),
+    Exercise(
+        id = "u38_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下一站是图书馆",
+        targetPinyin = "Xiàyí zhàn shì túshūguǎn",
+        targetTranslation = "Halte berikutnya adalah perpustakaan.",
+        sentenceWithBlank = "____ 站 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下一:Xiàyí", "图书馆:túshūguǎn", "站:zhàn", "是:shì"),
+        correctAnswer = "下一,图书馆",
+        audioToSpeak = "下一站是图书馆。"
+    ),
+    Exercise(
         id = "u38_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

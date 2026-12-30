@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab9Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u9_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水在杯子里",
+        targetPinyin = "Shuǐ zài bēizi lǐ",
+        targetTranslation = "Air ada di dalam gelas.",
+        dialogueSpeakerText = "外边正在下雨呢",
+        dialogueSpeakerPinyin = "Wàibian zhèngzài xiàyǔ ne",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("水:Shuǐ", "在:zài", "杯子:bēizi", "里:lǐ"),
+        correctAnswer = "水,在,杯子,里",
+        audioToSpeak = "水在杯子里。"
+    ),
+    Exercise(
+        id = "u9_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外边正在下雨呢",
+        targetPinyin = "Wàibian zhèngzài xiàyǔ ne",
+        targetTranslation = "Di luar sedang turun hujan.",
+        dialogueSpeakerText = "水在杯子里",
+        dialogueSpeakerPinyin = "Shuǐ zài bēizi lǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("呢:ne", "外边:Wàibian", "正在:zhèngzài", "下雨:xiàyǔ"),
+        correctAnswer = "外边,正在,下雨,呢",
+        audioToSpeak = "外边正在下雨呢。"
+    ),
+    Exercise(
+        id = "u9_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水在杯子里",
+        targetPinyin = "Shuǐ zài bēizi lǐ",
+        targetTranslation = "Air ada di dalam gelas.",
+        sentenceWithBlank = "____ 在 杯子 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "里:lǐ", "在:zài", "杯子:bēizi"),
+        correctAnswer = "水,里",
+        audioToSpeak = "水在杯子里。"
+    ),
+    Exercise(
+        id = "u9_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外边正在下雨呢",
+        targetPinyin = "Wàibian zhèngzài xiàyǔ ne",
+        targetTranslation = "Di luar sedang turun hujan.",
+        sentenceWithBlank = "____ 正在 下雨 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外边:Wàibian", "呢:ne", "正在:zhèngzài", "下雨:xiàyǔ"),
+        correctAnswer = "外边,呢",
+        audioToSpeak = "外边正在下雨呢。"
+    ),
+    Exercise(
         id = "u9_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

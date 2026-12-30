@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u147_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个标题很好。",
+        targetPinyin = "Zhège biāotí hěn hǎo.",
+        targetTranslation = "Judul ini sangat bagus.",
+        dialogueSpeakerText = "我们换个话题。",
+        dialogueSpeakerPinyin = "Wǒmen huàn gè huàtí.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好。:hǎo.", "标题:biāotí", "很:hěn", "这个:Zhège"),
+        correctAnswer = "这个,标题,很,好。",
+        audioToSpeak = "这个标题很好。"
+    ),
+    Exercise(
+        id = "u147_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们换个话题。",
+        targetPinyin = "Wǒmen huàn gè huàtí.",
+        targetTranslation = "Kita ganti topik saja.",
+        dialogueSpeakerText = "这个标题很好。",
+        dialogueSpeakerPinyin = "Zhège biāotí hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("换:huàn", "我们:Wǒmen", "个:gè", "话题。:huàtí."),
+        correctAnswer = "我们,换,个,话题。",
+        audioToSpeak = "我们换个话题。"
+    ),
+    Exercise(
+        id = "u147_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个标题很好。",
+        targetPinyin = "Zhège biāotí hěn hǎo.",
+        targetTranslation = "Judul ini sangat bagus.",
+        sentenceWithBlank = "____ 标题 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "好。:hǎo.", "标题:biāotí", "很:hěn"),
+        correctAnswer = "这个,好。",
+        audioToSpeak = "这个标题很好。"
+    ),
+    Exercise(
+        id = "u147_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们换个话题。",
+        targetPinyin = "Wǒmen huàn gè huàtí.",
+        targetTranslation = "Kita ganti topik saja.",
+        sentenceWithBlank = "____ 换 个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "话题。:huàtí.", "换:huàn", "个:gè"),
+        correctAnswer = "我们,话题。",
+        audioToSpeak = "我们换个话题。"
+    ),
+    Exercise(
         id = "u147_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

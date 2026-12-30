@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab171Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u171_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是手工做的。",
+        targetPinyin = "Zhè shì shǒugōng zuòde.",
+        targetTranslation = "Ini adalah buatan tangan.",
+        dialogueSpeakerText = "我想学新技能。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng xué xīnjìnéng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("做的。:zuòde.", "手工:shǒugōng", "这:Zhè", "是:shì"),
+        correctAnswer = "这,是,手工,做的。",
+        audioToSpeak = "这是手工做的。"
+    ),
+    Exercise(
+        id = "u171_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想学新技能。",
+        targetPinyin = "Wǒ xiǎng xué xīnjìnéng.",
+        targetTranslation = "Saya ingin belajar keahlian baru.",
+        dialogueSpeakerText = "这是手工做的。",
+        dialogueSpeakerPinyin = "Zhè shì shǒugōng zuòde.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("学:xué", "新技能。:xīnjìnéng.", "想:xiǎng", "我:Wǒ"),
+        correctAnswer = "我,想,学,新技能。",
+        audioToSpeak = "我想学新技能。"
+    ),
+    Exercise(
+        id = "u171_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是手工做的。",
+        targetPinyin = "Zhè shì shǒugōng zuòde.",
+        targetTranslation = "Ini adalah buatan tangan.",
+        sentenceWithBlank = "____ 是 手工 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "做的。:zuòde.", "手工:shǒugōng", "是:shì"),
+        correctAnswer = "这,做的。",
+        audioToSpeak = "这是手工做的。"
+    ),
+    Exercise(
+        id = "u171_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想学新技能。",
+        targetPinyin = "Wǒ xiǎng xué xīnjìnéng.",
+        targetTranslation = "Saya ingin belajar keahlian baru.",
+        sentenceWithBlank = "____ 想 学 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "新技能。:xīnjìnéng.", "学:xué", "想:xiǎng"),
+        correctAnswer = "我,新技能。",
+        audioToSpeak = "我想学新技能。"
+    ),
+    Exercise(
         id = "u171_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

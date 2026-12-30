@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab136Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u136_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想剪头发。",
+        targetPinyin = "Wǒ xiǎng jiǎn tóufa.",
+        targetTranslation = "Saya ingin memotong rambut.",
+        dialogueSpeakerText = "小狗咬苹果。",
+        dialogueSpeakerPinyin = "Xiǎogǒu yǎo píngguǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("剪:jiǎn", "想:xiǎng", "头发。:tóufa.", "我:Wǒ"),
+        correctAnswer = "我,想,剪,头发。",
+        audioToSpeak = "我想剪头发。"
+    ),
+    Exercise(
+        id = "u136_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小狗咬苹果。",
+        targetPinyin = "Xiǎogǒu yǎo píngguǒ.",
+        targetTranslation = "Anjing kecil menggigit apel.",
+        dialogueSpeakerText = "我想剪头发。",
+        dialogueSpeakerPinyin = "Wǒ xiǎng jiǎn tóufa.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("苹果。:píngguǒ.", "小狗:Xiǎogǒu", "咬:yǎo"),
+        correctAnswer = "小狗,咬,苹果。",
+        audioToSpeak = "小狗咬苹果。"
+    ),
+    Exercise(
+        id = "u136_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想剪头发。",
+        targetPinyin = "Wǒ xiǎng jiǎn tóufa.",
+        targetTranslation = "Saya ingin memotong rambut.",
+        sentenceWithBlank = "____ 想 剪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "头发。:tóufa.", "剪:jiǎn", "想:xiǎng"),
+        correctAnswer = "我,头发。",
+        audioToSpeak = "我想剪头发。"
+    ),
+    Exercise(
+        id = "u136_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小狗咬苹果。",
+        targetPinyin = "Xiǎogǒu yǎo píngguǒ.",
+        targetTranslation = "Anjing kecil menggigit apel.",
+        sentenceWithBlank = "____ 咬 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小狗:Xiǎogǒu", "苹果。:píngguǒ.", "咬:yǎo", "剪:jiǎn"),
+        correctAnswer = "小狗,苹果。",
+        audioToSpeak = "小狗咬苹果。"
+    ),
+    Exercise(
         id = "u136_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

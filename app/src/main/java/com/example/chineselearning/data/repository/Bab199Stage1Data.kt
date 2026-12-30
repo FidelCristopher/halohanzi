@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab199Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u199_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今晚的欢迎宴会气氛非常融洽",
+        targetPinyin = "Jīnwǎn de huānyíng yànhuì qìfēn fēicháng róngqià",
+        targetTranslation = "Suasana jamuan penyambutan malam ini sangat akrab.",
+        dialogueSpeakerText = "主人热情地招待了远道而来的客人",
+        dialogueSpeakerPinyin = "Zhǔrén rèqíng de zhāodài le yuǎndào’érlái de kèrén",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("宴会:yànhuì", "今晚:Jīnwǎn", "欢迎:huānyíng", "融洽:róngqià", "非常:fēicháng", "的:de", "气氛:qìfēn"),
+        correctAnswer = "今晚,的,欢迎,宴会,气氛,非常,融洽",
+        audioToSpeak = "今晚的欢迎宴会气氛非常融洽"
+    ),
+    Exercise(
+        id = "u199_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "主人热情地招待了远道而来的客人",
+        targetPinyin = "Zhǔrén rèqíng de zhāodài le yuǎndào’érlái de kèrén",
+        targetTranslation = "Tuan rumah menjamu tamu dari jauh dengan ramah.",
+        dialogueSpeakerText = "今晚的欢迎宴会气氛非常融洽",
+        dialogueSpeakerPinyin = "Jīnwǎn de huānyíng yànhuì qìfēn fēicháng róngqià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "客人:kèrén", "了:le", "招待:zhāodài", "热情:rèqíng", "远道而来:yuǎndào’érlái", "主人:Zhǔrén", "地:de"),
+        correctAnswer = "主人,热情,地,招待,了,远道而来,的,客人",
+        audioToSpeak = "主人热情地招待了远道而来的客人"
+    ),
+    Exercise(
+        id = "u199_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今晚的欢迎宴会气氛非常融洽",
+        targetPinyin = "Jīnwǎn de huānyíng yànhuì qìfēn fēicháng róngqià",
+        targetTranslation = "Suasana jamuan penyambutan malam ini sangat akrab.",
+        sentenceWithBlank = "____ 的 欢迎 宴会 气氛 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今晚:Jīnwǎn", "融洽:róngqià", "宴会:yànhuì", "欢迎:huānyíng"),
+        correctAnswer = "今晚,融洽",
+        audioToSpeak = "今晚的欢迎宴会气氛非常融洽"
+    ),
+    Exercise(
+        id = "u199_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "主人热情地招待了远道而来的客人",
+        targetPinyin = "Zhǔrén rèqíng de zhāodài le yuǎndào’érlái de kèrén",
+        targetTranslation = "Tuan rumah menjamu tamu dari jauh dengan ramah.",
+        sentenceWithBlank = "____ 热情 地 招待 了 远道而来 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("主人:Zhǔrén", "客人:kèrén", "的:de", "了:le"),
+        correctAnswer = "主人,客人",
+        audioToSpeak = "主人热情地招待了远道而来的客人"
+    ),
+    Exercise(
         id = "u199_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

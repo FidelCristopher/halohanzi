@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u48_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "邻居家养了只可爱小猫",
+        targetPinyin = "Línjūjiā yǎngle zhī kěài xiǎomāo",
+        targetTranslation = "Tetangga memelihara seekor kucing kecil yang lucu.",
+        dialogueSpeakerText = "春天到了桃树开花了",
+        dialogueSpeakerPinyin = "Chūntiān dàole táoshù kāihuā le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("可爱:kěài", "只:zhī", "养了:yǎngle", "小猫:xiǎomāo", "邻居家:Línjūjiā"),
+        correctAnswer = "邻居家,养了,只,可爱,小猫",
+        audioToSpeak = "邻居家养了只可爱小猫。"
+    ),
+    Exercise(
+        id = "u48_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春天到了桃树开花了",
+        targetPinyin = "Chūntiān dàole táoshù kāihuā le",
+        targetTranslation = "Musim semi tiba, pohon persik sudah berbunga.",
+        dialogueSpeakerText = "邻居家养了只可爱小猫",
+        dialogueSpeakerPinyin = "Línjūjiā yǎngle zhī kěài xiǎomāo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开花:kāihuā", "了:le", "春天:Chūntiān", "到了:dàole", "桃树:táoshù"),
+        correctAnswer = "春天,到了,桃树,开花,了",
+        audioToSpeak = "春天到了桃树开花了。"
+    ),
+    Exercise(
+        id = "u48_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "邻居家养了只可爱小猫",
+        targetPinyin = "Línjūjiā yǎngle zhī kěài xiǎomāo",
+        targetTranslation = "Tetangga memelihara seekor kucing kecil yang lucu.",
+        sentenceWithBlank = "____ 养了 只 可爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("邻居家:Línjūjiā", "小猫:xiǎomāo", "可爱:kěài", "只:zhī"),
+        correctAnswer = "邻居家,小猫",
+        audioToSpeak = "邻居家养了只可爱小猫。"
+    ),
+    Exercise(
+        id = "u48_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春天到了桃树开花了",
+        targetPinyin = "Chūntiān dàole táoshù kāihuā le",
+        targetTranslation = "Musim semi tiba, pohon persik sudah berbunga.",
+        sentenceWithBlank = "____ 到了 桃树 开花 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春天:Chūntiān", "了:le", "开花:kāihuā", "到了:dàole"),
+        correctAnswer = "春天,了",
+        audioToSpeak = "春天到了桃树开花了。"
+    ),
+    Exercise(
         id = "u48_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

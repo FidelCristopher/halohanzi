@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab215Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u215_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "许多伟大的发明都诞生于日常生活需求",
+        targetPinyin = "Xǔduō wěidà de fāmíng dōu dànshēng yú rìcháng shēnghuó xūqiú",
+        targetTranslation = "Banyak penemuan hebat lahir dari kebutuhan sehari-hari.",
+        dialogueSpeakerText = "这部热门电影是根据同名小说改编的",
+        dialogueSpeakerPinyin = "Zhèbù rèmén diànyǐng shì gēnjù tóngmíng xiǎoshuō gǎibiān de",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("诞生:dànshēng", "都:dōu", "伟大:wěidà", "许多:Xǔduō", "需求:xūqiú", "于:yú", "的:de", "发明:fāmíng", "生活:shēnghuó", "日常:rìcháng"),
+        correctAnswer = "许多,伟大,的,发明,都,诞生,于,日常,生活,需求",
+        audioToSpeak = "许多伟大的发明都诞生于日常生活需求"
+    ),
+    Exercise(
+        id = "u215_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部热门电影是根据同名小说改编的",
+        targetPinyin = "Zhèbù rèmén diànyǐng shì gēnjù tóngmíng xiǎoshuō gǎibiān de",
+        targetTranslation = "Film populer ini diadaptasi dari novel berjudul sama.",
+        dialogueSpeakerText = "许多伟大的发明都诞生于日常生活需求",
+        dialogueSpeakerPinyin = "Xǔduō wěidà de fāmíng dōu dànshēng yú rìcháng shēnghuó xūqiú",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("电影:diànyǐng", "改编:gǎibiān", "小说:xiǎoshuō", "是:shì", "热门:rèmén", "的:de", "这部:Zhèbù", "根据:gēnjù", "同名:tóngmíng"),
+        correctAnswer = "这部,热门,电影,是,根据,同名,小说,改编,的",
+        audioToSpeak = "这部热门电影是根据同名小说改编的"
+    ),
+    Exercise(
+        id = "u215_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "许多伟大的发明都诞生于日常生活需求",
+        targetPinyin = "Xǔduō wěidà de fāmíng dōu dànshēng yú rìcháng shēnghuó xūqiú",
+        targetTranslation = "Banyak penemuan hebat lahir dari kebutuhan sehari-hari.",
+        sentenceWithBlank = "____ 伟大 的 发明 都 诞生 于 日常 生活 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("许多:Xǔduō", "需求:xūqiú", "诞生:dànshēng", "都:dōu"),
+        correctAnswer = "许多,需求",
+        audioToSpeak = "许多伟大的发明都诞生于日常生活需求"
+    ),
+    Exercise(
+        id = "u215_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部热门电影是根据同名小说改编的",
+        targetPinyin = "Zhèbù rèmén diànyǐng shì gēnjù tóngmíng xiǎoshuō gǎibiān de",
+        targetTranslation = "Film populer ini diadaptasi dari novel berjudul sama.",
+        sentenceWithBlank = "____ 热门 电影 是 根据 同名 小说 改编 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部:Zhèbù", "的:de", "电影:diànyǐng", "改编:gǎibiān"),
+        correctAnswer = "这部,的",
+        audioToSpeak = "这部热门电影是根据同名小说改编的"
+    ),
+    Exercise(
         id = "u215_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

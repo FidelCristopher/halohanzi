@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab76Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u76_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "互联网很方便。",
+        targetPinyin = "Hùliánwǎng hěn fāngbiàn.",
+        targetTranslation = "Internet sangat praktis.",
+        dialogueSpeakerText = "这是什么网址？",
+        dialogueSpeakerPinyin = "Zhè shì shénme wǎngzhǐ?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "方便。:fāngbiàn.", "互联网:Hùliánwǎng"),
+        correctAnswer = "互联网,很,方便。",
+        audioToSpeak = "互联网很方便。"
+    ),
+    Exercise(
+        id = "u76_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是什么网址？",
+        targetPinyin = "Zhè shì shénme wǎngzhǐ?",
+        targetTranslation = "Ini alamat situs web apa?",
+        dialogueSpeakerText = "互联网很方便。",
+        dialogueSpeakerPinyin = "Hùliánwǎng hěn fāngbiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("网址？:wǎngzhǐ?", "是:shì", "这:Zhè", "什么:shénme"),
+        correctAnswer = "这,是,什么,网址？",
+        audioToSpeak = "这是什么网址？"
+    ),
+    Exercise(
+        id = "u76_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "互联网很方便。",
+        targetPinyin = "Hùliánwǎng hěn fāngbiàn.",
+        targetTranslation = "Internet sangat praktis.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("互联网:Hùliánwǎng", "方便。:fāngbiàn.", "很:hěn", "网址？:wǎngzhǐ?"),
+        correctAnswer = "互联网,方便。",
+        audioToSpeak = "互联网很方便。"
+    ),
+    Exercise(
+        id = "u76_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是什么网址？",
+        targetPinyin = "Zhè shì shénme wǎngzhǐ?",
+        targetTranslation = "Ini alamat situs web apa?",
+        sentenceWithBlank = "____ 是 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "网址？:wǎngzhǐ?", "是:shì", "什么:shénme"),
+        correctAnswer = "这,网址？",
+        audioToSpeak = "这是什么网址？"
+    ),
+    Exercise(
         id = "u76_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

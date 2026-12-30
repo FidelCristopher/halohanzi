@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab212Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u212_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "发票很重要请一定妥善保管",
+        targetPinyin = "Fāpiào hěn zhòngyào qǐng yídìng tuǒshàn bǎoguǎn",
+        targetTranslation = "Kuitansi sangat penting, harap simpan dengan baik.",
+        dialogueSpeakerText = "复习时要重点补强自己的薄弱环节",
+        dialogueSpeakerPinyin = "Fùxí shí yào zhòngdiǎn bǔqiáng zìjǐ de bóruò huánjié",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("重要:zhòngyào", "很:hěn", "保管:bǎoguǎn", "请:qǐng", "一定:yídìng", "发票:Fāpiào", "妥善:tuǒshàn"),
+        correctAnswer = "发票,很,重要,请,一定,妥善,保管",
+        audioToSpeak = "发票很重要请一定妥善保管"
+    ),
+    Exercise(
+        id = "u212_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "复习时要重点补强自己的薄弱环节",
+        targetPinyin = "Fùxí shí yào zhòngdiǎn bǔqiáng zìjǐ de bóruò huánjié",
+        targetTranslation = "Saat mengulas pelajaran fokus perkuat bagian yang masih lemah.",
+        dialogueSpeakerText = "发票很重要请一定妥善保管",
+        dialogueSpeakerPinyin = "Fāpiào hěn zhòngyào qǐng yídìng tuǒshàn bǎoguǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("要:yào", "自己:zìjǐ", "重点:zhòngdiǎn", "复习:Fùxí", "薄弱:bóruò", "环节:huánjié", "补强:bǔqiáng", "时:shí", "的:de"),
+        correctAnswer = "复习,时,要,重点,补强,自己,的,薄弱,环节",
+        audioToSpeak = "复习时要重点补强自己的薄弱环节"
+    ),
+    Exercise(
+        id = "u212_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "发票很重要请一定妥善保管",
+        targetPinyin = "Fāpiào hěn zhòngyào qǐng yídìng tuǒshàn bǎoguǎn",
+        targetTranslation = "Kuitansi sangat penting, harap simpan dengan baik.",
+        sentenceWithBlank = "____ 很 重要 请 一定 妥善 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("发票:Fāpiào", "保管:bǎoguǎn", "重要:zhòngyào", "很:hěn"),
+        correctAnswer = "发票,保管",
+        audioToSpeak = "发票很重要请一定妥善保管"
+    ),
+    Exercise(
+        id = "u212_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "复习时要重点补强自己的薄弱环节",
+        targetPinyin = "Fùxí shí yào zhòngdiǎn bǔqiáng zìjǐ de bóruò huánjié",
+        targetTranslation = "Saat mengulas pelajaran fokus perkuat bagian yang masih lemah.",
+        sentenceWithBlank = "____ 时 要 重点 补强 自己 的 薄弱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("复习:Fùxí", "环节:huánjié", "要:yào", "自己:zìjǐ"),
+        correctAnswer = "复习,环节",
+        audioToSpeak = "复习时要重点补强自己的薄弱环节"
+    ),
+    Exercise(
         id = "u212_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

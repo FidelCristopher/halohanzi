@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab19Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u19_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家饭馆很干净",
+        targetPinyin = "Zhè jiā fànguǎn hěn gānjìng",
+        targetTranslation = "Rumah makan ini sangat bersih.",
+        dialogueSpeakerText = "请问您想点什么",
+        dialogueSpeakerPinyin = "Qǐngwèn nín xiǎng diǎn shénme",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("饭馆:fànguǎn", "这:Zhè", "家:jiā", "很:hěn", "干净:gānjìng"),
+        correctAnswer = "这,家,饭馆,很,干净",
+        audioToSpeak = "这家饭馆很干净。"
+    ),
+    Exercise(
+        id = "u19_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请问您想点什么",
+        targetPinyin = "Qǐngwèn nín xiǎng diǎn shénme",
+        targetTranslation = "Permisi, Anda ingin memesan apa?",
+        dialogueSpeakerText = "这家饭馆很干净",
+        dialogueSpeakerPinyin = "Zhè jiā fànguǎn hěn gānjìng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("什么:shénme", "点:diǎn", "请问:Qǐngwèn", "您:nín", "想:xiǎng"),
+        correctAnswer = "请问,您,想,点,什么",
+        audioToSpeak = "请问您想点什么。"
+    ),
+    Exercise(
+        id = "u19_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家饭馆很干净",
+        targetPinyin = "Zhè jiā fànguǎn hěn gānjìng",
+        targetTranslation = "Rumah makan ini sangat bersih.",
+        sentenceWithBlank = "____ 家 饭馆 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "干净:gānjìng", "饭馆:fànguǎn", "家:jiā"),
+        correctAnswer = "这,干净",
+        audioToSpeak = "这家饭馆很干净。"
+    ),
+    Exercise(
+        id = "u19_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请问您想点什么",
+        targetPinyin = "Qǐngwèn nín xiǎng diǎn shénme",
+        targetTranslation = "Permisi, Anda ingin memesan apa?",
+        sentenceWithBlank = "____ 您 想 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请问:Qǐngwèn", "什么:shénme", "点:diǎn", "您:nín"),
+        correctAnswer = "请问,什么",
+        audioToSpeak = "请问您想点什么。"
+    ),
+    Exercise(
         id = "u19_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

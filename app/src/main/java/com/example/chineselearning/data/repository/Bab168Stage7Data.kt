@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u168_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "从前这里有条河。",
+        targetPinyin = "Cóngqián zhèlǐ yǒu tiáohé.",
+        targetTranslation = "Dahulu di sini ada sebuah sungai.",
+        dialogueSpeakerText = "这里美得仿佛画。",
+        dialogueSpeakerPinyin = "Zhèlǐ měi de fǎngfúhuà.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "条河。:tiáohé.", "从前:Cóngqián", "这里:zhèlǐ"),
+        correctAnswer = "从前,这里,有,条河。",
+        audioToSpeak = "从前这里有条河。"
+    ),
+    Exercise(
+        id = "u168_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里美得仿佛画。",
+        targetPinyin = "Zhèlǐ měi de fǎngfúhuà.",
+        targetTranslation = "Di sini indahnya seolah-olah lukisan.",
+        dialogueSpeakerText = "从前这里有条河。",
+        dialogueSpeakerPinyin = "Cóngqián zhèlǐ yǒu tiáohé.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("美:měi", "得:de", "仿佛画。:fǎngfúhuà.", "这里:Zhèlǐ"),
+        correctAnswer = "这里,美,得,仿佛画。",
+        audioToSpeak = "这里美得仿佛画。"
+    ),
+    Exercise(
+        id = "u168_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "从前这里有条河。",
+        targetPinyin = "Cóngqián zhèlǐ yǒu tiáohé.",
+        targetTranslation = "Dahulu di sini ada sebuah sungai.",
+        sentenceWithBlank = "____ 这里 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("从前:Cóngqián", "条河。:tiáohé.", "有:yǒu", "这里:zhèlǐ"),
+        correctAnswer = "从前,条河。",
+        audioToSpeak = "从前这里有条河。"
+    ),
+    Exercise(
+        id = "u168_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里美得仿佛画。",
+        targetPinyin = "Zhèlǐ měi de fǎngfúhuà.",
+        targetTranslation = "Di sini indahnya seolah-olah lukisan.",
+        sentenceWithBlank = "____ 美 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "仿佛画。:fǎngfúhuà.", "美:měi", "得:de"),
+        correctAnswer = "这里,仿佛画。",
+        audioToSpeak = "这里美得仿佛画。"
+    ),
+    Exercise(
         id = "u168_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab210Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u210_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "楼道里的消防通道严禁堆放杂物",
+        targetPinyin = "Lóudào lǐ de xiāofáng tōngdào yánjìn duīfàng záwù",
+        targetTranslation = "Jalur pemadam kebakaran di lorong dilarang ditaruh barang.",
+        dialogueSpeakerText = "消费满一百元可以免运费",
+        dialogueSpeakerPinyin = "Xiāofèi mǎn yìbǎi yuán kěyǐ miǎn yùnfèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "里:lǐ", "杂物:záwù", "通道:tōngdào", "楼道:Lóudào", "堆放:duīfàng", "严禁:yánjìn", "消防:xiāofáng"),
+        correctAnswer = "楼道,里,的,消防,通道,严禁,堆放,杂物",
+        audioToSpeak = "楼道里的消防通道严禁堆放杂物"
+    ),
+    Exercise(
+        id = "u210_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "消费满一百元可以免运费",
+        targetPinyin = "Xiāofèi mǎn yìbǎi yuán kěyǐ miǎn yùnfèi",
+        targetTranslation = "Belanja mencapai seratus yuan bebas ongkos kirim.",
+        dialogueSpeakerText = "楼道里的消防通道严禁堆放杂物",
+        dialogueSpeakerPinyin = "Lóudào lǐ de xiāofáng tōngdào yánjìn duīfàng záwù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("消费:Xiāofèi", "运费:yùnfèi", "免:miǎn", "一百:yìbǎi", "元:yuán", "可以:kěyǐ", "满:mǎn"),
+        correctAnswer = "消费,满,一百,元,可以,免,运费",
+        audioToSpeak = "消费满一百元可以免运费"
+    ),
+    Exercise(
+        id = "u210_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "楼道里的消防通道严禁堆放杂物",
+        targetPinyin = "Lóudào lǐ de xiāofáng tōngdào yánjìn duīfàng záwù",
+        targetTranslation = "Jalur pemadam kebakaran di lorong dilarang ditaruh barang.",
+        sentenceWithBlank = "____ 里 的 消防 通道 严禁 堆放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("楼道:Lóudào", "杂物:záwù", "的:de", "里:lǐ"),
+        correctAnswer = "楼道,杂物",
+        audioToSpeak = "楼道里的消防通道严禁堆放杂物"
+    ),
+    Exercise(
+        id = "u210_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "消费满一百元可以免运费",
+        targetPinyin = "Xiāofèi mǎn yìbǎi yuán kěyǐ miǎn yùnfèi",
+        targetTranslation = "Belanja mencapai seratus yuan bebas ongkos kirim.",
+        sentenceWithBlank = "____ 满 一百 元 可以 免 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("消费:Xiāofèi", "运费:yùnfèi", "免:miǎn", "一百:yìbǎi"),
+        correctAnswer = "消费,运费",
+        audioToSpeak = "消费满一百元可以免运费"
+    ),
+    Exercise(
         id = "u210_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

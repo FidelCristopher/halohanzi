@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab159Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u159_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里产好茶。",
+        targetPinyin = "Zhèlǐ chǎn hǎo chá.",
+        targetTranslation = "Di sini menghasilkan teh yang enak.",
+        dialogueSpeakerText = "工厂生产汽车。",
+        dialogueSpeakerPinyin = "Gōngchǎng shēngchǎn qìchē.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("好:hǎo", "茶。:chá.", "产:chǎn", "这里:Zhèlǐ"),
+        correctAnswer = "这里,产,好,茶。",
+        audioToSpeak = "这里产好茶。"
+    ),
+    Exercise(
+        id = "u159_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "工厂生产汽车。",
+        targetPinyin = "Gōngchǎng shēngchǎn qìchē.",
+        targetTranslation = "Pabrik memproduksi mobil.",
+        dialogueSpeakerText = "这里产好茶。",
+        dialogueSpeakerPinyin = "Zhèlǐ chǎn hǎo chá.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生产:shēngchǎn", "汽车。:qìchē.", "工厂:Gōngchǎng"),
+        correctAnswer = "工厂,生产,汽车。",
+        audioToSpeak = "工厂生产汽车。"
+    ),
+    Exercise(
+        id = "u159_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里产好茶。",
+        targetPinyin = "Zhèlǐ chǎn hǎo chá.",
+        targetTranslation = "Di sini menghasilkan teh yang enak.",
+        sentenceWithBlank = "____ 产 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "茶。:chá.", "好:hǎo", "产:chǎn"),
+        correctAnswer = "这里,茶。",
+        audioToSpeak = "这里产好茶。"
+    ),
+    Exercise(
+        id = "u159_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "工厂生产汽车。",
+        targetPinyin = "Gōngchǎng shēngchǎn qìchē.",
+        targetTranslation = "Pabrik memproduksi mobil.",
+        sentenceWithBlank = "____ 生产 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("工厂:Gōngchǎng", "汽车。:qìchē.", "生产:shēngchǎn", "好:hǎo"),
+        correctAnswer = "工厂,汽车。",
+        audioToSpeak = "工厂生产汽车。"
+    ),
+    Exercise(
         id = "u159_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

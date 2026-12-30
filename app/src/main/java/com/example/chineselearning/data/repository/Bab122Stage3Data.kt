@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab122Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u122_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里物价不算高。",
+        targetPinyin = "Zhèlǐ wùjià bú suàn gāo.",
+        targetTranslation = "Harga barang di sini tidak terlalu tinggi.",
+        dialogueSpeakerText = "今年咖啡又涨价了。",
+        dialogueSpeakerPinyin = "Jīnnián kāfēi yòu zhǎngjià le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("算:suàn", "高。:gāo.", "不:bú", "这里:Zhèlǐ", "物价:wùjià"),
+        correctAnswer = "这里,物价,不,算,高。",
+        audioToSpeak = "这里物价不算高。"
+    ),
+    Exercise(
+        id = "u122_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今年咖啡又涨价了。",
+        targetPinyin = "Jīnnián kāfēi yòu zhǎngjià le.",
+        targetTranslation = "Tahun ini kopi naik harga lagi.",
+        dialogueSpeakerText = "这里物价不算高。",
+        dialogueSpeakerPinyin = "Zhèlǐ wùjià bú suàn gāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("咖啡:kāfēi", "涨价:zhǎngjià", "今年:Jīnnián", "了。:le.", "又:yòu"),
+        correctAnswer = "今年,咖啡,又,涨价,了。",
+        audioToSpeak = "今年咖啡又涨价了。"
+    ),
+    Exercise(
+        id = "u122_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里物价不算高。",
+        targetPinyin = "Zhèlǐ wùjià bú suàn gāo.",
+        targetTranslation = "Harga barang di sini tidak terlalu tinggi.",
+        sentenceWithBlank = "____ 物价 不 算 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "高。:gāo.", "算:suàn", "不:bú"),
+        correctAnswer = "这里,高。",
+        audioToSpeak = "这里物价不算高。"
+    ),
+    Exercise(
+        id = "u122_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今年咖啡又涨价了。",
+        targetPinyin = "Jīnnián kāfēi yòu zhǎngjià le.",
+        targetTranslation = "Tahun ini kopi naik harga lagi.",
+        sentenceWithBlank = "____ 咖啡 又 涨价 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今年:Jīnnián", "了。:le.", "咖啡:kāfēi", "涨价:zhǎngjià"),
+        correctAnswer = "今年,了。",
+        audioToSpeak = "今年咖啡又涨价了。"
+    ),
+    Exercise(
         id = "u122_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

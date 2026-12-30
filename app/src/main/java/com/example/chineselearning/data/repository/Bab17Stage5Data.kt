@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab17Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u17_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她从小喜欢唱歌",
+        targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
+        targetTranslation = "Sejak kecil dia suka menyanyi.",
+        dialogueSpeakerText = "祝你生日快乐",
+        dialogueSpeakerPinyin = "Zhù nǐ shēngrì kuàilè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "她:Tā", "从小:cóngxiǎo", "唱歌:chànggē"),
+        correctAnswer = "她,从小,喜欢,唱歌",
+        audioToSpeak = "她从小喜欢唱歌。"
+    ),
+    Exercise(
+        id = "u17_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝你生日快乐",
+        targetPinyin = "Zhù nǐ shēngrì kuàilè",
+        targetTranslation = "Selamat ulang tahun untukmu.",
+        dialogueSpeakerText = "她从小喜欢唱歌",
+        dialogueSpeakerPinyin = "Tā cóngxiǎo xǐhuan chànggē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("祝:Zhù", "快乐:kuàilè", "生日:shēngrì", "你:nǐ"),
+        correctAnswer = "祝,你,生日,快乐",
+        audioToSpeak = "祝你生日快乐。"
+    ),
+    Exercise(
+        id = "u17_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她从小喜欢唱歌",
+        targetPinyin = "Tā cóngxiǎo xǐhuan chànggē",
+        targetTranslation = "Sejak kecil dia suka menyanyi.",
+        sentenceWithBlank = "____ 从小 喜欢 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "唱歌:chànggē", "喜欢:xǐhuan", "从小:cóngxiǎo"),
+        correctAnswer = "她,唱歌",
+        audioToSpeak = "她从小喜欢唱歌。"
+    ),
+    Exercise(
+        id = "u17_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝你生日快乐",
+        targetPinyin = "Zhù nǐ shēngrì kuàilè",
+        targetTranslation = "Selamat ulang tahun untukmu.",
+        sentenceWithBlank = "____ 你 生日 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝:Zhù", "快乐:kuàilè", "生日:shēngrì", "你:nǐ"),
+        correctAnswer = "祝,快乐",
+        audioToSpeak = "祝你生日快乐。"
+    ),
+    Exercise(
         id = "u17_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

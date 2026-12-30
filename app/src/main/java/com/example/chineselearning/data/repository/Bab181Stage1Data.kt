@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab181Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u181_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间已经确定了。",
+        targetPinyin = "Shíjiān yǐjīng quèdìng le.",
+        targetTranslation = "Waktunya sudah dipastikan.",
+        dialogueSpeakerText = "努力必有收获。",
+        dialogueSpeakerPinyin = "Nǔlì bì yǒu shōuhuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "已经:yǐjīng", "确定:quèdìng", "时间:Shíjiān"),
+        correctAnswer = "时间,已经,确定,了。",
+        audioToSpeak = "时间已经确定了。"
+    ),
+    Exercise(
+        id = "u181_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "努力必有收获。",
+        targetPinyin = "Nǔlì bì yǒu shōuhuò.",
+        targetTranslation = "Usaha pasti ada hasilnya.",
+        dialogueSpeakerText = "时间已经确定了。",
+        dialogueSpeakerPinyin = "Shíjiān yǐjīng quèdìng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("收获。:shōuhuò.", "必:bì", "有:yǒu", "努力:Nǔlì"),
+        correctAnswer = "努力,必,有,收获。",
+        audioToSpeak = "努力必有收获。"
+    ),
+    Exercise(
+        id = "u181_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间已经确定了。",
+        targetPinyin = "Shíjiān yǐjīng quèdìng le.",
+        targetTranslation = "Waktunya sudah dipastikan.",
+        sentenceWithBlank = "____ 已经 确定 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了。:le.", "已经:yǐjīng", "确定:quèdìng"),
+        correctAnswer = "时间,了。",
+        audioToSpeak = "时间已经确定了。"
+    ),
+    Exercise(
+        id = "u181_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "努力必有收获。",
+        targetPinyin = "Nǔlì bì yǒu shōuhuò.",
+        targetTranslation = "Usaha pasti ada hasilnya.",
+        sentenceWithBlank = "____ 必 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("努力:Nǔlì", "收获。:shōuhuò.", "必:bì", "有:yǒu"),
+        correctAnswer = "努力,收获。",
+        audioToSpeak = "努力必有收获。"
+    ),
+    Exercise(
         id = "u181_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

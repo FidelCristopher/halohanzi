@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab130Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u130_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她是坚强的女孩。",
+        targetPinyin = "Tāshì jiānqiáng de nǚhái.",
+        targetTranslation = "Dia gadis yang tegar.",
+        dialogueSpeakerText = "水是生存必需品。",
+        dialogueSpeakerPinyin = "Shuǐ shì shēngcún bìxūpǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("她是:Tāshì", "的:de", "坚强:jiānqiáng", "女孩。:nǚhái."),
+        correctAnswer = "她是,坚强,的,女孩。",
+        audioToSpeak = "她是坚强的女孩。"
+    ),
+    Exercise(
+        id = "u130_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "水是生存必需品。",
+        targetPinyin = "Shuǐ shì shēngcún bìxūpǐn.",
+        targetTranslation = "Air adalah kebutuhan pokok bertahan hidup.",
+        dialogueSpeakerText = "她是坚强的女孩。",
+        dialogueSpeakerPinyin = "Tāshì jiānqiáng de nǚhái.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("生存:shēngcún", "必需品。:bìxūpǐn.", "是:shì", "水:Shuǐ"),
+        correctAnswer = "水,是,生存,必需品。",
+        audioToSpeak = "水是生存必需品。"
+    ),
+    Exercise(
+        id = "u130_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她是坚强的女孩。",
+        targetPinyin = "Tāshì jiānqiáng de nǚhái.",
+        targetTranslation = "Dia gadis yang tegar.",
+        sentenceWithBlank = "____ 坚强 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她是:Tāshì", "女孩。:nǚhái.", "的:de", "坚强:jiānqiáng"),
+        correctAnswer = "她是,女孩。",
+        audioToSpeak = "她是坚强的女孩。"
+    ),
+    Exercise(
+        id = "u130_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "水是生存必需品。",
+        targetPinyin = "Shuǐ shì shēngcún bìxūpǐn.",
+        targetTranslation = "Air adalah kebutuhan pokok bertahan hidup.",
+        sentenceWithBlank = "____ 是 生存 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("水:Shuǐ", "必需品。:bìxūpǐn.", "生存:shēngcún", "是:shì"),
+        correctAnswer = "水,必需品。",
+        audioToSpeak = "水是生存必需品。"
+    ),
+    Exercise(
         id = "u130_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

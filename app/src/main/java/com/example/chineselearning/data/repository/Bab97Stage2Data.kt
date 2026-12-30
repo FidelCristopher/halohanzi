@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u97_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是优秀青年。",
+        targetPinyin = "Tā shì yōuxiù qīngnián.",
+        targetTranslation = "Dia adalah pemuda yang unggul.",
+        dialogueSpeakerText = "爷爷进入老年了。",
+        dialogueSpeakerPinyin = "Yéye jìnrù lǎonián le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "优秀:yōuxiù", "他:Tā", "青年。:qīngnián."),
+        correctAnswer = "他,是,优秀,青年。",
+        audioToSpeak = "他是优秀青年。"
+    ),
+    Exercise(
+        id = "u97_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "爷爷进入老年了。",
+        targetPinyin = "Yéye jìnrù lǎonián le.",
+        targetTranslation = "Kakek sudah memasuki usia lanjut.",
+        dialogueSpeakerText = "他是优秀青年。",
+        dialogueSpeakerPinyin = "Tā shì yōuxiù qīngnián.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("进入:jìnrù", "老年:lǎonián", "爷爷:Yéye", "了。:le."),
+        correctAnswer = "爷爷,进入,老年,了。",
+        audioToSpeak = "爷爷进入老年了。"
+    ),
+    Exercise(
+        id = "u97_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是优秀青年。",
+        targetPinyin = "Tā shì yōuxiù qīngnián.",
+        targetTranslation = "Dia adalah pemuda yang unggul.",
+        sentenceWithBlank = "____ 是 优秀 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "青年。:qīngnián.", "是:shì", "优秀:yōuxiù"),
+        correctAnswer = "他,青年。",
+        audioToSpeak = "他是优秀青年。"
+    ),
+    Exercise(
+        id = "u97_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "爷爷进入老年了。",
+        targetPinyin = "Yéye jìnrù lǎonián le.",
+        targetTranslation = "Kakek sudah memasuki usia lanjut.",
+        sentenceWithBlank = "____ 进入 老年 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("爷爷:Yéye", "了。:le.", "进入:jìnrù", "老年:lǎonián"),
+        correctAnswer = "爷爷,了。",
+        audioToSpeak = "爷爷进入老年了。"
+    ),
+    Exercise(
         id = "u97_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

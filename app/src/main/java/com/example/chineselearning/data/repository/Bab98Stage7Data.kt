@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u98_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我现在很困。",
+        targetPinyin = "Wǒ xiànzài hěn kùn.",
+        targetTranslation = "Aku sekarang sangat mengantuk.",
+        dialogueSpeakerText = "嗯，我知道了。",
+        dialogueSpeakerPinyin = "Ǹg, wǒ zhīdào le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "现在:xiànzài", "困。:kùn.", "很:hěn"),
+        correctAnswer = "我,现在,很,困。",
+        audioToSpeak = "我现在很困。"
+    ),
+    Exercise(
+        id = "u98_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "嗯，我知道了。",
+        targetPinyin = "Ǹg, wǒ zhīdào le.",
+        targetTranslation = "Hmm, aku sudah tahu.",
+        dialogueSpeakerText = "我现在很困。",
+        dialogueSpeakerPinyin = "Wǒ xiànzài hěn kùn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("嗯，:Ǹg,", "知道:zhīdào", "我:wǒ", "了。:le."),
+        correctAnswer = "嗯，,我,知道,了。",
+        audioToSpeak = "嗯，我知道了。"
+    ),
+    Exercise(
+        id = "u98_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我现在很困。",
+        targetPinyin = "Wǒ xiànzài hěn kùn.",
+        targetTranslation = "Aku sekarang sangat mengantuk.",
+        sentenceWithBlank = "____ 现在 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "困。:kùn.", "现在:xiànzài", "很:hěn"),
+        correctAnswer = "我,困。",
+        audioToSpeak = "我现在很困。"
+    ),
+    Exercise(
+        id = "u98_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "嗯，我知道了。",
+        targetPinyin = "Ǹg, wǒ zhīdào le.",
+        targetTranslation = "Hmm, aku sudah tahu.",
+        sentenceWithBlank = "____ 我 知道 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("嗯，:Ǹg,", "了。:le.", "知道:zhīdào", "我:wǒ"),
+        correctAnswer = "嗯，,了。",
+        audioToSpeak = "嗯，我知道了。"
+    ),
+    Exercise(
         id = "u98_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

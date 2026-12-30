@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab247Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u247_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "任何职业都值得尊重别看不起别人",
+        targetPinyin = "Rènhé zhíyè dōu zhídé zūnzhòng bié kànbuqǐ biérén",
+        targetTranslation = "Profesi apa pun layak dihormati, jangan meremehkan orang lain.",
+        dialogueSpeakerText = "谢谢你这么看得起我把重任交给我",
+        dialogueSpeakerPinyin = "Xièxie nǐ zhème kàndeqǐ wǒbǎ zhòngrèn jiāogěi wǒ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都:dōu", "值得:zhídé", "任何:Rènhé", "尊重:zūnzhòng", "职业:zhíyè", "别:bié", "别人:biérén", "看不起:kànbuqǐ"),
+        correctAnswer = "任何,职业,都,值得,尊重,别,看不起,别人",
+        audioToSpeak = "任何职业都值得尊重别看不起别人。"
+    ),
+    Exercise(
+        id = "u247_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "谢谢你这么看得起我把重任交给我",
+        targetPinyin = "Xièxie nǐ zhème kàndeqǐ wǒbǎ zhòngrèn jiāogěi wǒ",
+        targetTranslation = "Terima kasih sudah sangat menghargai saya dan mempercayakan tugas berat ini.",
+        dialogueSpeakerText = "任何职业都值得尊重别看不起别人",
+        dialogueSpeakerPinyin = "Rènhé zhíyè dōu zhídé zūnzhòng bié kànbuqǐ biérén",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("交给:jiāogěi", "看得起:kàndeqǐ", "重任:zhòngrèn", "你:nǐ", "这么:zhème", "我把:wǒbǎ", "谢谢:Xièxie", "我:wǒ"),
+        correctAnswer = "谢谢,你,这么,看得起,我把,重任,交给,我",
+        audioToSpeak = "谢谢你这么看得起我把重任交给我。"
+    ),
+    Exercise(
+        id = "u247_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "任何职业都值得尊重别看不起别人",
+        targetPinyin = "Rènhé zhíyè dōu zhídé zūnzhòng bié kànbuqǐ biérén",
+        targetTranslation = "Profesi apa pun layak dihormati, jangan meremehkan orang lain.",
+        sentenceWithBlank = "____ 职业 都 值得 尊重 别 看不起 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("任何:Rènhé", "别人:biérén", "都:dōu", "值得:zhídé"),
+        correctAnswer = "任何,别人",
+        audioToSpeak = "任何职业都值得尊重别看不起别人。"
+    ),
+    Exercise(
+        id = "u247_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "谢谢你这么看得起我把重任交给我",
+        targetPinyin = "Xièxie nǐ zhème kàndeqǐ wǒbǎ zhòngrèn jiāogěi wǒ",
+        targetTranslation = "Terima kasih sudah sangat menghargai saya dan mempercayakan tugas berat ini.",
+        sentenceWithBlank = "____ 你 这么 看得起 我把 重任 交给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("谢谢:Xièxie", "我:wǒ", "交给:jiāogěi", "看得起:kàndeqǐ"),
+        correctAnswer = "谢谢,我",
+        audioToSpeak = "谢谢你这么看得起我把重任交给我。"
+    ),
+    Exercise(
         id = "u247_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

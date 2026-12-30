@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab188Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u188_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "失败一次千万别灰心",
+        targetPinyin = "Shībài yí cì qiānwàn bié huīxīn",
+        targetTranslation = "Gagal sekali jangan sampai patah semangat.",
+        dialogueSpeakerText = "哪怕遇到困境也不要绝望",
+        dialogueSpeakerPinyin = "Nǎpà yùdào kùnjìng yě búyào juéwàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("失败:Shībài", "一:yí", "别:bié", "灰心:huīxīn", "次:cì", "千万:qiānwàn"),
+        correctAnswer = "失败,一,次,千万,别,灰心",
+        audioToSpeak = "失败一次千万别灰心"
+    ),
+    Exercise(
+        id = "u188_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "哪怕遇到困境也不要绝望",
+        targetPinyin = "Nǎpà yùdào kùnjìng yě búyào juéwàng",
+        targetTranslation = "Meskipun menghadapi kesulitan jangan pernah putus asa.",
+        dialogueSpeakerText = "失败一次千万别灰心",
+        dialogueSpeakerPinyin = "Shībài yí cì qiānwàn bié huīxīn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要:búyào", "困境:kùnjìng", "绝望:juéwàng", "也:yě", "遇到:yùdào", "哪怕:Nǎpà"),
+        correctAnswer = "哪怕,遇到,困境,也,不要,绝望",
+        audioToSpeak = "哪怕遇到困境也不要绝望"
+    ),
+    Exercise(
+        id = "u188_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "失败一次千万别灰心",
+        targetPinyin = "Shībài yí cì qiānwàn bié huīxīn",
+        targetTranslation = "Gagal sekali jangan sampai patah semangat.",
+        sentenceWithBlank = "____ 一 次 千万 别 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("失败:Shībài", "灰心:huīxīn", "一:yí", "别:bié"),
+        correctAnswer = "失败,灰心",
+        audioToSpeak = "失败一次千万别灰心"
+    ),
+    Exercise(
+        id = "u188_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "哪怕遇到困境也不要绝望",
+        targetPinyin = "Nǎpà yùdào kùnjìng yě búyào juéwàng",
+        targetTranslation = "Meskipun menghadapi kesulitan jangan pernah putus asa.",
+        sentenceWithBlank = "____ 遇到 困境 也 不要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("哪怕:Nǎpà", "绝望:juéwàng", "不要:búyào", "困境:kùnjìng"),
+        correctAnswer = "哪怕,绝望",
+        audioToSpeak = "哪怕遇到困境也不要绝望"
+    ),
+    Exercise(
         id = "u188_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

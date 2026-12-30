@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u51_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面突然下起了大雨",
+        targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
+        targetTranslation = "Di luar tiba-tiba turun hujan deras.",
+        dialogueSpeakerText = "我很愿意帮你这个忙",
+        dialogueSpeakerPinyin = "Wǒhěn yuànyì bāngnǐ zhègè máng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("外面:Wàimiàn", "下起:xiàqǐ", "了:le", "大雨:dàyǔ", "突然:tūrán"),
+        correctAnswer = "外面,突然,下起,了,大雨",
+        audioToSpeak = "外面突然下起了大雨。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我很愿意帮你这个忙",
+        targetPinyin = "Wǒhěn yuànyì bāngnǐ zhègè máng",
+        targetTranslation = "Saya sangat bersedia membantumu dalam hal ini.",
+        dialogueSpeakerText = "外面突然下起了大雨",
+        dialogueSpeakerPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("忙:máng", "愿意:yuànyì", "这个:zhègè", "我很:Wǒhěn", "帮你:bāngnǐ"),
+        correctAnswer = "我很,愿意,帮你,这个,忙",
+        audioToSpeak = "我很愿意帮你这个忙。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面突然下起了大雨",
+        targetPinyin = "Wàimiàn tūrán xiàqǐ le dàyǔ",
+        targetTranslation = "Di luar tiba-tiba turun hujan deras.",
+        sentenceWithBlank = "____ 突然 下起 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "大雨:dàyǔ", "下起:xiàqǐ", "了:le"),
+        correctAnswer = "外面,大雨",
+        audioToSpeak = "外面突然下起了大雨。"
+    ),
+    Exercise(
+        id = "u51_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我很愿意帮你这个忙",
+        targetPinyin = "Wǒhěn yuànyì bāngnǐ zhègè máng",
+        targetTranslation = "Saya sangat bersedia membantumu dalam hal ini.",
+        sentenceWithBlank = "____ 愿意 帮你 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我很:Wǒhěn", "忙:máng", "愿意:yuànyì", "这个:zhègè"),
+        correctAnswer = "我很,忙",
+        audioToSpeak = "我很愿意帮你这个忙。"
+    ),
+    Exercise(
         id = "u51_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

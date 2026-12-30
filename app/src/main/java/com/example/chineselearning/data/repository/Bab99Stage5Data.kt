@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab99Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u99_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "时间不够了。",
+        targetPinyin = "Shíjiān búgòu le.",
+        targetTranslation = "Waktunya sudah tidak cukup.",
+        dialogueSpeakerText = "快走，要来不及了！",
+        dialogueSpeakerPinyin = "Kuài zǒu, yào láibují le!",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "时间:Shíjiān", "不够:búgòu"),
+        correctAnswer = "时间,不够,了。",
+        audioToSpeak = "时间不够了。"
+    ),
+    Exercise(
+        id = "u99_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "快走，要来不及了！",
+        targetPinyin = "Kuài zǒu, yào láibují le!",
+        targetTranslation = "Cepat jalan, nanti tidak sempat!",
+        dialogueSpeakerText = "时间不够了。",
+        dialogueSpeakerPinyin = "Shíjiān búgòu le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了！:le!", "来不及:láibují", "快:Kuài", "要:yào", "走，:zǒu,"),
+        correctAnswer = "快,走，,要,来不及,了！",
+        audioToSpeak = "快走，要来不及了！"
+    ),
+    Exercise(
+        id = "u99_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "时间不够了。",
+        targetPinyin = "Shíjiān búgòu le.",
+        targetTranslation = "Waktunya sudah tidak cukup.",
+        sentenceWithBlank = "____ 不够 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("时间:Shíjiān", "了。:le.", "不够:búgòu", "了！:le!"),
+        correctAnswer = "时间,了。",
+        audioToSpeak = "时间不够了。"
+    ),
+    Exercise(
+        id = "u99_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "快走，要来不及了！",
+        targetPinyin = "Kuài zǒu, yào láibují le!",
+        targetTranslation = "Cepat jalan, nanti tidak sempat!",
+        sentenceWithBlank = "____ 走， 要 来不及 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("快:Kuài", "了！:le!", "来不及:láibují", "要:yào"),
+        correctAnswer = "快,了！",
+        audioToSpeak = "快走，要来不及了！"
+    ),
+    Exercise(
         id = "u99_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

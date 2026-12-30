@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab10Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u10_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎你来我家",
+        targetPinyin = "Huānyíng nǐ lái wǒjiā",
+        targetTranslation = "Selamat datang di rumah saya.",
+        dialogueSpeakerText = "我六点回家",
+        dialogueSpeakerPinyin = "Wǒ liù diǎn huí jiā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "我家:wǒjiā", "来:lái", "欢迎:Huānyíng"),
+        correctAnswer = "欢迎,你,来,我家",
+        audioToSpeak = "欢迎你来我家。"
+    ),
+    Exercise(
+        id = "u10_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我六点回家",
+        targetPinyin = "Wǒ liù diǎn huí jiā",
+        targetTranslation = "Saya pulang ke rumah pukul enam.",
+        dialogueSpeakerText = "欢迎你来我家",
+        dialogueSpeakerPinyin = "Huānyíng nǐ lái wǒjiā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "六:liù", "家:jiā", "点:diǎn", "回:huí"),
+        correctAnswer = "我,六,点,回,家",
+        audioToSpeak = "我六点回家。"
+    ),
+    Exercise(
+        id = "u10_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎你来我家",
+        targetPinyin = "Huānyíng nǐ lái wǒjiā",
+        targetTranslation = "Selamat datang di rumah saya.",
+        sentenceWithBlank = "____ 你 来 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "我家:wǒjiā", "你:nǐ", "来:lái"),
+        correctAnswer = "欢迎,我家",
+        audioToSpeak = "欢迎你来我家。"
+    ),
+    Exercise(
+        id = "u10_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我六点回家",
+        targetPinyin = "Wǒ liù diǎn huí jiā",
+        targetTranslation = "Saya pulang ke rumah pukul enam.",
+        sentenceWithBlank = "____ 六 点 回 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "家:jiā", "六:liù", "点:diǎn"),
+        correctAnswer = "我,家",
+        audioToSpeak = "我六点回家。"
+    ),
+    Exercise(
         id = "u10_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab150Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u150_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他发表了演讲。",
+        targetPinyin = "Tā fābiǎo le yǎnjiǎng.",
+        targetTranslation = "Dia menyampaikan pidato.",
+        dialogueSpeakerText = "官方发布了通知。",
+        dialogueSpeakerPinyin = "Guānfāng fābù le tōngzhī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "了:le", "发表:fābiǎo", "演讲。:yǎnjiǎng."),
+        correctAnswer = "他,发表,了,演讲。",
+        audioToSpeak = "他发表了演讲。"
+    ),
+    Exercise(
+        id = "u150_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "官方发布了通知。",
+        targetPinyin = "Guānfāng fābù le tōngzhī.",
+        targetTranslation = "Pihak resmi merilis pengumuman.",
+        dialogueSpeakerText = "他发表了演讲。",
+        dialogueSpeakerPinyin = "Tā fābiǎo le yǎnjiǎng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("发布:fābù", "通知。:tōngzhī.", "了:le", "官方:Guānfāng"),
+        correctAnswer = "官方,发布,了,通知。",
+        audioToSpeak = "官方发布了通知。"
+    ),
+    Exercise(
+        id = "u150_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他发表了演讲。",
+        targetPinyin = "Tā fābiǎo le yǎnjiǎng.",
+        targetTranslation = "Dia menyampaikan pidato.",
+        sentenceWithBlank = "____ 发表 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "演讲。:yǎnjiǎng.", "了:le", "发表:fābiǎo"),
+        correctAnswer = "他,演讲。",
+        audioToSpeak = "他发表了演讲。"
+    ),
+    Exercise(
+        id = "u150_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "官方发布了通知。",
+        targetPinyin = "Guānfāng fābù le tōngzhī.",
+        targetTranslation = "Pihak resmi merilis pengumuman.",
+        sentenceWithBlank = "____ 发布 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("官方:Guānfāng", "通知。:tōngzhī.", "发布:fābù", "了:le"),
+        correctAnswer = "官方,通知。",
+        audioToSpeak = "官方发布了通知。"
+    ),
+    Exercise(
         id = "u150_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

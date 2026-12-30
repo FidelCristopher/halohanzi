@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab46Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u46_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次比赛是难得的机会",
+        targetPinyin = "Zhècì bǐsàishì nándé de jīhuì",
+        targetTranslation = "Pertandingan ini adalah kesempatan yang langka.",
+        dialogueSpeakerText = "她凭借实力得到了冠军",
+        dialogueSpeakerPinyin = "Tāpíngjiè shílì dédào le guànjūn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("难得:nándé", "机会:jīhuì", "这次:Zhècì", "比赛是:bǐsàishì", "的:de"),
+        correctAnswer = "这次,比赛是,难得,的,机会",
+        audioToSpeak = "这次比赛是难得的机会。"
+    ),
+    Exercise(
+        id = "u46_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她凭借实力得到了冠军",
+        targetPinyin = "Tāpíngjiè shílì dédào le guànjūn",
+        targetTranslation = "Ia meraih gelar juara berkat kemampuannya.",
+        dialogueSpeakerText = "这次比赛是难得的机会",
+        dialogueSpeakerPinyin = "Zhècì bǐsàishì nándé de jīhuì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "冠军:guànjūn", "实力:shílì", "得到:dédào", "她凭借:Tāpíngjiè"),
+        correctAnswer = "她凭借,实力,得到,了,冠军",
+        audioToSpeak = "她凭借实力得到了冠军。"
+    ),
+    Exercise(
+        id = "u46_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次比赛是难得的机会",
+        targetPinyin = "Zhècì bǐsàishì nándé de jīhuì",
+        targetTranslation = "Pertandingan ini adalah kesempatan yang langka.",
+        sentenceWithBlank = "____ 比赛是 难得 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "机会:jīhuì", "难得:nándé", "比赛是:bǐsàishì"),
+        correctAnswer = "这次,机会",
+        audioToSpeak = "这次比赛是难得的机会。"
+    ),
+    Exercise(
+        id = "u46_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她凭借实力得到了冠军",
+        targetPinyin = "Tāpíngjiè shílì dédào le guànjūn",
+        targetTranslation = "Ia meraih gelar juara berkat kemampuannya.",
+        sentenceWithBlank = "____ 实力 得到 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她凭借:Tāpíngjiè", "冠军:guànjūn", "了:le", "实力:shílì"),
+        correctAnswer = "她凭借,冠军",
+        audioToSpeak = "她凭借实力得到了冠军。"
+    ),
+    Exercise(
         id = "u46_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

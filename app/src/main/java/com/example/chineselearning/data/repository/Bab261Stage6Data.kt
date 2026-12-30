@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u261_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "最近市区的房价趋于平稳没怎么涨",
+        targetPinyin = "Zuìjìn shìqū de fángjià qūyú píngwěn méizěnme zhǎng",
+        targetTranslation = "Belakangan harga rumah di pusat kota cenderung stabil.",
+        dialogueSpeakerText = "冬天我计划和朋友去东北滑雪度假",
+        dialogueSpeakerPinyin = "Dōngtiānwǒ jìhuà hé péngyou qù Dōngběi huáxuě dùjià",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("趋于:qūyú", "最近:Zuìjìn", "的:de", "房价:fángjià", "市区:shìqū", "平稳:píngwěn", "没怎么:méizěnme", "涨:zhǎng"),
+        correctAnswer = "最近,市区,的,房价,趋于,平稳,没怎么,涨",
+        audioToSpeak = "最近市区的房价趋于平稳没怎么涨。"
+    ),
+    Exercise(
+        id = "u261_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天我计划和朋友去东北滑雪度假",
+        targetPinyin = "Dōngtiānwǒ jìhuà hé péngyou qù Dōngběi huáxuě dùjià",
+        targetTranslation = "Musim dingin saya berencana liburan main ski ke timur laut bersama teman.",
+        dialogueSpeakerText = "最近市区的房价趋于平稳没怎么涨",
+        dialogueSpeakerPinyin = "Zuìjìn shìqū de fángjià qūyú píngwěn méizěnme zhǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("和:hé", "度假:dùjià", "东北:Dōngběi", "计划:jìhuà", "去:qù", "滑雪:huáxuě", "冬天我:Dōngtiānwǒ", "朋友:péngyou"),
+        correctAnswer = "冬天我,计划,和,朋友,去,东北,滑雪,度假",
+        audioToSpeak = "冬天我计划和朋友去东北滑雪度假。"
+    ),
+    Exercise(
+        id = "u261_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "最近市区的房价趋于平稳没怎么涨",
+        targetPinyin = "Zuìjìn shìqū de fángjià qūyú píngwěn méizěnme zhǎng",
+        targetTranslation = "Belakangan harga rumah di pusat kota cenderung stabil.",
+        sentenceWithBlank = "____ 市区 的 房价 趋于 平稳 没怎么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("最近:Zuìjìn", "涨:zhǎng", "趋于:qūyú", "的:de"),
+        correctAnswer = "最近,涨",
+        audioToSpeak = "最近市区的房价趋于平稳没怎么涨。"
+    ),
+    Exercise(
+        id = "u261_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天我计划和朋友去东北滑雪度假",
+        targetPinyin = "Dōngtiānwǒ jìhuà hé péngyou qù Dōngběi huáxuě dùjià",
+        targetTranslation = "Musim dingin saya berencana liburan main ski ke timur laut bersama teman.",
+        sentenceWithBlank = "____ 计划 和 朋友 去 东北 滑雪 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天我:Dōngtiānwǒ", "度假:dùjià", "和:hé", "东北:Dōngběi"),
+        correctAnswer = "冬天我,度假",
+        audioToSpeak = "冬天我计划和朋友去东北滑雪度假。"
+    ),
+    Exercise(
         id = "u261_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

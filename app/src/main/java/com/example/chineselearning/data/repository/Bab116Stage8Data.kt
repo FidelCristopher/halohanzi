@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab116Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u116_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他穿着黑色西装。",
+        targetPinyin = "Tā chuān zhe hēisè xīzhuāng.",
+        targetTranslation = "Dia mengenakan setelan jas hitam.",
+        dialogueSpeakerText = "夜间天气比较冷。",
+        dialogueSpeakerPinyin = "Yèjiān tiānqì bǐjiào lěng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("着:zhe", "穿:chuān", "黑色:hēisè", "他:Tā", "西装。:xīzhuāng."),
+        correctAnswer = "他,穿,着,黑色,西装。",
+        audioToSpeak = "他穿着黑色西装。"
+    ),
+    Exercise(
+        id = "u116_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夜间天气比较冷。",
+        targetPinyin = "Yèjiān tiānqì bǐjiào lěng.",
+        targetTranslation = "Cuaca pada malam hari cukup dingin.",
+        dialogueSpeakerText = "他穿着黑色西装。",
+        dialogueSpeakerPinyin = "Tā chuān zhe hēisè xīzhuāng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("夜间:Yèjiān", "天气:tiānqì", "冷。:lěng.", "比较:bǐjiào"),
+        correctAnswer = "夜间,天气,比较,冷。",
+        audioToSpeak = "夜间天气比较冷。"
+    ),
+    Exercise(
+        id = "u116_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他穿着黑色西装。",
+        targetPinyin = "Tā chuān zhe hēisè xīzhuāng.",
+        targetTranslation = "Dia mengenakan setelan jas hitam.",
+        sentenceWithBlank = "____ 穿 着 黑色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "西装。:xīzhuāng.", "着:zhe", "穿:chuān"),
+        correctAnswer = "他,西装。",
+        audioToSpeak = "他穿着黑色西装。"
+    ),
+    Exercise(
+        id = "u116_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夜间天气比较冷。",
+        targetPinyin = "Yèjiān tiānqì bǐjiào lěng.",
+        targetTranslation = "Cuaca pada malam hari cukup dingin.",
+        sentenceWithBlank = "____ 天气 比较 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夜间:Yèjiān", "冷。:lěng.", "天气:tiānqì", "比较:bǐjiào"),
+        correctAnswer = "夜间,冷。",
+        audioToSpeak = "夜间天气比较冷。"
+    ),
+    Exercise(
         id = "u116_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab171Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u171_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天气渐渐暖和了。",
+        targetPinyin = "Tiānqì jiànjiàn nuǎnhuo le.",
+        targetTranslation = "Cuaca perlahan-lahan menjadi hangat.",
+        dialogueSpeakerText = "据说明天会下雨。",
+        dialogueSpeakerPinyin = "Jùshuō míngtiān huì xiàyǔ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "渐渐:jiànjiàn", "天气:Tiānqì", "暖和:nuǎnhuo"),
+        correctAnswer = "天气,渐渐,暖和,了。",
+        audioToSpeak = "天气渐渐暖和了。"
+    ),
+    Exercise(
+        id = "u171_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "据说明天会下雨。",
+        targetPinyin = "Jùshuō míngtiān huì xiàyǔ.",
+        targetTranslation = "Kabarnya besok akan hujan.",
+        dialogueSpeakerText = "天气渐渐暖和了。",
+        dialogueSpeakerPinyin = "Tiānqì jiànjiàn nuǎnhuo le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("会:huì", "明天:míngtiān", "下雨。:xiàyǔ.", "据说:Jùshuō"),
+        correctAnswer = "据说,明天,会,下雨。",
+        audioToSpeak = "据说明天会下雨。"
+    ),
+    Exercise(
+        id = "u171_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天气渐渐暖和了。",
+        targetPinyin = "Tiānqì jiànjiàn nuǎnhuo le.",
+        targetTranslation = "Cuaca perlahan-lahan menjadi hangat.",
+        sentenceWithBlank = "____ 渐渐 暖和 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天气:Tiānqì", "了。:le.", "渐渐:jiànjiàn", "暖和:nuǎnhuo"),
+        correctAnswer = "天气,了。",
+        audioToSpeak = "天气渐渐暖和了。"
+    ),
+    Exercise(
+        id = "u171_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "据说明天会下雨。",
+        targetPinyin = "Jùshuō míngtiān huì xiàyǔ.",
+        targetTranslation = "Kabarnya besok akan hujan.",
+        sentenceWithBlank = "____ 明天 会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("据说:Jùshuō", "下雨。:xiàyǔ.", "会:huì", "明天:míngtiān"),
+        correctAnswer = "据说,下雨。",
+        audioToSpeak = "据说明天会下雨。"
+    ),
+    Exercise(
         id = "u171_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

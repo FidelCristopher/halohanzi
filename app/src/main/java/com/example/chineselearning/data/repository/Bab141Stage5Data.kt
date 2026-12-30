@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab141Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u141_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "比赛明天开幕。",
+        targetPinyin = "Bǐsài míngtiān kāimù.",
+        targetTranslation = "Pertandingan dibuka besok.",
+        dialogueSpeakerText = "开幕式很精彩。",
+        dialogueSpeakerPinyin = "Kāimùshì hěn jīngcǎi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("明天:míngtiān", "比赛:Bǐsài", "开幕。:kāimù."),
+        correctAnswer = "比赛,明天,开幕。",
+        audioToSpeak = "比赛明天开幕。"
+    ),
+    Exercise(
+        id = "u141_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "开幕式很精彩。",
+        targetPinyin = "Kāimùshì hěn jīngcǎi.",
+        targetTranslation = "Upacara pembukaannya sangat meriah.",
+        dialogueSpeakerText = "比赛明天开幕。",
+        dialogueSpeakerPinyin = "Bǐsài míngtiān kāimù.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("开幕式:Kāimùshì", "精彩。:jīngcǎi.", "很:hěn"),
+        correctAnswer = "开幕式,很,精彩。",
+        audioToSpeak = "开幕式很精彩。"
+    ),
+    Exercise(
+        id = "u141_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "比赛明天开幕。",
+        targetPinyin = "Bǐsài míngtiān kāimù.",
+        targetTranslation = "Pertandingan dibuka besok.",
+        sentenceWithBlank = "____ 明天 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("比赛:Bǐsài", "开幕。:kāimù.", "明天:míngtiān", "开幕式:Kāimùshì"),
+        correctAnswer = "比赛,开幕。",
+        audioToSpeak = "比赛明天开幕。"
+    ),
+    Exercise(
+        id = "u141_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "开幕式很精彩。",
+        targetPinyin = "Kāimùshì hěn jīngcǎi.",
+        targetTranslation = "Upacara pembukaannya sangat meriah.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("开幕式:Kāimùshì", "精彩。:jīngcǎi.", "很:hěn", "明天:míngtiān"),
+        correctAnswer = "开幕式,精彩。",
+        audioToSpeak = "开幕式很精彩。"
+    ),
+    Exercise(
         id = "u141_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u170_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的成绩很突出。",
+        targetPinyin = "Tā de chéngjì hěntūchū.",
+        targetTranslation = "Prestasinya sangat menonjol.",
+        dialogueSpeakerText = "他认识的人很广。",
+        dialogueSpeakerPinyin = "Tā rènshi derén hěnguǎng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("成绩:chéngjì", "他:Tā", "的:de", "很突出。:hěntūchū."),
+        correctAnswer = "他,的,成绩,很突出。",
+        audioToSpeak = "他的成绩很突出。"
+    ),
+    Exercise(
+        id = "u170_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他认识的人很广。",
+        targetPinyin = "Tā rènshi derén hěnguǎng.",
+        targetTranslation = "Orang yang dia kenal sangat luas.",
+        dialogueSpeakerText = "他的成绩很突出。",
+        dialogueSpeakerPinyin = "Tā de chéngjì hěntūchū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("认识:rènshi", "他:Tā", "很广。:hěnguǎng.", "的人:derén"),
+        correctAnswer = "他,认识,的人,很广。",
+        audioToSpeak = "他认识的人很广。"
+    ),
+    Exercise(
+        id = "u170_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的成绩很突出。",
+        targetPinyin = "Tā de chéngjì hěntūchū.",
+        targetTranslation = "Prestasinya sangat menonjol.",
+        sentenceWithBlank = "____ 的 成绩 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "很突出。:hěntūchū.", "成绩:chéngjì", "的:de"),
+        correctAnswer = "他,很突出。",
+        audioToSpeak = "他的成绩很突出。"
+    ),
+    Exercise(
+        id = "u170_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他认识的人很广。",
+        targetPinyin = "Tā rènshi derén hěnguǎng.",
+        targetTranslation = "Orang yang dia kenal sangat luas.",
+        sentenceWithBlank = "____ 认识 的人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "很广。:hěnguǎng.", "认识:rènshi", "的人:derén"),
+        correctAnswer = "他,很广。",
+        audioToSpeak = "他认识的人很广。"
+    ),
+    Exercise(
         id = "u170_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

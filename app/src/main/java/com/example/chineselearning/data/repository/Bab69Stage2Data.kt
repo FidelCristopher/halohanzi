@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u69_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "祝贺你获奖！",
+        targetPinyin = "Zhùhè nǐ huòjiǎng!",
+        targetTranslation = "Selamat meraih penghargaan!",
+        dialogueSpeakerText = "年底有奖金。",
+        dialogueSpeakerPinyin = "Niándǐ yǒu jiǎngjīn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "祝贺:Zhùhè", "获奖！:huòjiǎng!"),
+        correctAnswer = "祝贺,你,获奖！",
+        audioToSpeak = "祝贺你获奖！"
+    ),
+    Exercise(
+        id = "u69_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年底有奖金。",
+        targetPinyin = "Niándǐ yǒu jiǎngjīn.",
+        targetTranslation = "Akhir tahun ada bonus.",
+        dialogueSpeakerText = "祝贺你获奖！",
+        dialogueSpeakerPinyin = "Zhùhè nǐ huòjiǎng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "奖金。:jiǎngjīn.", "年底:Niándǐ"),
+        correctAnswer = "年底,有,奖金。",
+        audioToSpeak = "年底有奖金。"
+    ),
+    Exercise(
+        id = "u69_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "祝贺你获奖！",
+        targetPinyin = "Zhùhè nǐ huòjiǎng!",
+        targetTranslation = "Selamat meraih penghargaan!",
+        sentenceWithBlank = "____ 你 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("祝贺:Zhùhè", "获奖！:huòjiǎng!", "你:nǐ", "有:yǒu"),
+        correctAnswer = "祝贺,获奖！",
+        audioToSpeak = "祝贺你获奖！"
+    ),
+    Exercise(
+        id = "u69_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年底有奖金。",
+        targetPinyin = "Niándǐ yǒu jiǎngjīn.",
+        targetTranslation = "Akhir tahun ada bonus.",
+        sentenceWithBlank = "____ 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年底:Niándǐ", "奖金。:jiǎngjīn.", "有:yǒu", "你:nǐ"),
+        correctAnswer = "年底,奖金。",
+        audioToSpeak = "年底有奖金。"
+    ),
+    Exercise(
         id = "u69_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

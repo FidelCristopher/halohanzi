@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab239Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u239_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "多呼吸新鲜空气对肺很有好处",
+        targetPinyin = "Duō hūxī xīnxiān kōngqì duì fèi hěn yǒuhǎochù",
+        targetTranslation = "Banyak menghirup udara segar sangat baik bagi paru-paru.",
+        dialogueSpeakerText = "他的哥哥是一名优秀的外科医生",
+        dialogueSpeakerPinyin = "Tā de gēge shì yìmíng yōuxiùde wàikē yīshēng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("空气:kōngqì", "肺:fèi", "多:Duō", "新鲜:xīnxiān", "对:duì", "有好处:yǒuhǎochù", "呼吸:hūxī", "很:hěn"),
+        correctAnswer = "多,呼吸,新鲜,空气,对,肺,很,有好处",
+        audioToSpeak = "多呼吸新鲜空气对肺很有好处。"
+    ),
+    Exercise(
+        id = "u239_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的哥哥是一名优秀的外科医生",
+        targetPinyin = "Tā de gēge shì yìmíng yōuxiùde wàikē yīshēng",
+        targetTranslation = "Kakak laki-lakinya adalah seorang dokter bedah yang hebat.",
+        dialogueSpeakerText = "多呼吸新鲜空气对肺很有好处",
+        dialogueSpeakerPinyin = "Duō hūxī xīnxiān kōngqì duì fèi hěn yǒuhǎochù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "的:de", "哥哥:gēge", "优秀的:yōuxiùde", "医生:yīshēng", "一名:yìmíng", "外科:wàikē", "是:shì"),
+        correctAnswer = "他,的,哥哥,是,一名,优秀的,外科,医生",
+        audioToSpeak = "他的哥哥是一名优秀的外科医生。"
+    ),
+    Exercise(
+        id = "u239_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "多呼吸新鲜空气对肺很有好处",
+        targetPinyin = "Duō hūxī xīnxiān kōngqì duì fèi hěn yǒuhǎochù",
+        targetTranslation = "Banyak menghirup udara segar sangat baik bagi paru-paru.",
+        sentenceWithBlank = "____ 呼吸 新鲜 空气 对 肺 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("多:Duō", "有好处:yǒuhǎochù", "空气:kōngqì", "肺:fèi"),
+        correctAnswer = "多,有好处",
+        audioToSpeak = "多呼吸新鲜空气对肺很有好处。"
+    ),
+    Exercise(
+        id = "u239_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的哥哥是一名优秀的外科医生",
+        targetPinyin = "Tā de gēge shì yìmíng yōuxiùde wàikē yīshēng",
+        targetTranslation = "Kakak laki-lakinya adalah seorang dokter bedah yang hebat.",
+        sentenceWithBlank = "____ 的 哥哥 是 一名 优秀的 外科 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "医生:yīshēng", "的:de", "哥哥:gēge"),
+        correctAnswer = "他,医生",
+        audioToSpeak = "他的哥哥是一名优秀的外科医生。"
+    ),
+    Exercise(
         id = "u239_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab256Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u256_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他跟着师父学了五年传统木雕手艺",
+        targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
+        targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+        dialogueSpeakerText = "这座新博物馆的建筑造型非常独特",
+        dialogueSpeakerPinyin = "Zhèzuò xīn bówùguǎn de jiànzhù zàoxíng fēicháng dútè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("手艺:shǒuyì", "师父:shīfu", "跟着:gēnzhe", "木雕:mùdiāo", "传统:chuántǒng", "五年:wǔnián", "学了:xuéle", "他:Tā"),
+        correctAnswer = "他,跟着,师父,学了,五年,传统,木雕,手艺",
+        audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座新博物馆的建筑造型非常独特",
+        targetPinyin = "Zhèzuò xīn bówùguǎn de jiànzhù zàoxíng fēicháng dútè",
+        targetTranslation = "Desain bentuk arsitektur museum baru ini sangat unik.",
+        dialogueSpeakerText = "他跟着师父学了五年传统木雕手艺",
+        dialogueSpeakerPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("新:xīn", "博物馆:bówùguǎn", "造型:zàoxíng", "独特:dútè", "建筑:jiànzhù", "的:de", "这座:Zhèzuò", "非常:fēicháng"),
+        correctAnswer = "这座,新,博物馆,的,建筑,造型,非常,独特",
+        audioToSpeak = "这座新博物馆的建筑造型非常独特。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他跟着师父学了五年传统木雕手艺",
+        targetPinyin = "Tā gēnzhe shīfu xuéle wǔnián chuántǒng mùdiāo shǒuyì",
+        targetTranslation = "Dia belajar kerajinan ukir kayu tradisional lima tahun dari gurunya.",
+        sentenceWithBlank = "____ 跟着 师父 学了 五年 传统 木雕 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "手艺:shǒuyì", "师父:shīfu", "跟着:gēnzhe"),
+        correctAnswer = "他,手艺",
+        audioToSpeak = "他跟着师父学了五年传统木雕手艺。"
+    ),
+    Exercise(
+        id = "u256_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座新博物馆的建筑造型非常独特",
+        targetPinyin = "Zhèzuò xīn bówùguǎn de jiànzhù zàoxíng fēicháng dútè",
+        targetTranslation = "Desain bentuk arsitektur museum baru ini sangat unik.",
+        sentenceWithBlank = "____ 新 博物馆 的 建筑 造型 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "独特:dútè", "新:xīn", "博物馆:bówùguǎn"),
+        correctAnswer = "这座,独特",
+        audioToSpeak = "这座新博物馆的建筑造型非常独特。"
+    ),
+    Exercise(
         id = "u256_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

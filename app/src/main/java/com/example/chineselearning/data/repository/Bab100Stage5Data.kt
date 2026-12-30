@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u100_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了苹果等水果。",
+        targetPinyin = "Wǒ mǎile píngguǒ děng shuǐguǒ.",
+        targetTranslation = "Aku membeli apel dan buah-buahan lain.",
+        dialogueSpeakerText = "请找另一个人。",
+        dialogueSpeakerPinyin = "Qǐng zhǎo lìng yígèrén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("苹果:píngguǒ", "等:děng", "我:Wǒ", "买了:mǎile", "水果。:shuǐguǒ."),
+        correctAnswer = "我,买了,苹果,等,水果。",
+        audioToSpeak = "我买了苹果等水果。"
+    ),
+    Exercise(
+        id = "u100_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请找另一个人。",
+        targetPinyin = "Qǐng zhǎo lìng yígèrén.",
+        targetTranslation = "Silakan cari orang yang lain.",
+        dialogueSpeakerText = "我买了苹果等水果。",
+        dialogueSpeakerPinyin = "Wǒ mǎile píngguǒ děng shuǐguǒ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("找:zhǎo", "请:Qǐng", "另:lìng", "一个人。:yígèrén."),
+        correctAnswer = "请,找,另,一个人。",
+        audioToSpeak = "请找另一个人。"
+    ),
+    Exercise(
+        id = "u100_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了苹果等水果。",
+        targetPinyin = "Wǒ mǎile píngguǒ děng shuǐguǒ.",
+        targetTranslation = "Aku membeli apel dan buah-buahan lain.",
+        sentenceWithBlank = "____ 买了 苹果 等 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "水果。:shuǐguǒ.", "苹果:píngguǒ", "等:děng"),
+        correctAnswer = "我,水果。",
+        audioToSpeak = "我买了苹果等水果。"
+    ),
+    Exercise(
+        id = "u100_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请找另一个人。",
+        targetPinyin = "Qǐng zhǎo lìng yígèrén.",
+        targetTranslation = "Silakan cari orang yang lain.",
+        sentenceWithBlank = "____ 找 另 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "一个人。:yígèrén.", "找:zhǎo", "另:lìng"),
+        correctAnswer = "请,一个人。",
+        audioToSpeak = "请找另一个人。"
+    ),
+    Exercise(
         id = "u100_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

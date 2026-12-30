@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u113_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你喜欢什么类型？",
+        targetPinyin = "Nǐ xǐhuan shénme lèixíng?",
+        targetTranslation = "Kamu suka jenis yang mana?",
+        dialogueSpeakerText = "这本书属于我。",
+        dialogueSpeakerPinyin = "Zhè běn shū shǔyú wǒ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("什么:shénme", "喜欢:xǐhuan", "你:Nǐ", "类型？:lèixíng?"),
+        correctAnswer = "你,喜欢,什么,类型？",
+        audioToSpeak = "你喜欢什么类型？"
+    ),
+    Exercise(
+        id = "u113_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书属于我。",
+        targetPinyin = "Zhè běn shū shǔyú wǒ.",
+        targetTranslation = "Buku ini milikku.",
+        dialogueSpeakerText = "你喜欢什么类型？",
+        dialogueSpeakerPinyin = "Nǐ xǐhuan shénme lèixíng?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "书:shū", "属于:shǔyú", "本:běn", "我。:wǒ."),
+        correctAnswer = "这,本,书,属于,我。",
+        audioToSpeak = "这本书属于我。"
+    ),
+    Exercise(
+        id = "u113_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你喜欢什么类型？",
+        targetPinyin = "Nǐ xǐhuan shénme lèixíng?",
+        targetTranslation = "Kamu suka jenis yang mana?",
+        sentenceWithBlank = "____ 喜欢 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "类型？:lèixíng?", "什么:shénme", "喜欢:xǐhuan"),
+        correctAnswer = "你,类型？",
+        audioToSpeak = "你喜欢什么类型？"
+    ),
+    Exercise(
+        id = "u113_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书属于我。",
+        targetPinyin = "Zhè běn shū shǔyú wǒ.",
+        targetTranslation = "Buku ini milikku.",
+        sentenceWithBlank = "____ 本 书 属于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "我。:wǒ.", "书:shū", "属于:shǔyú"),
+        correctAnswer = "这,我。",
+        audioToSpeak = "这本书属于我。"
+    ),
+    Exercise(
         id = "u113_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u273_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每年春天成千上万的游客来杭州赏花",
+        targetPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
+        targetTranslation = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+        dialogueSpeakerText = "春节前家家户户都忙着贴春联挂灯笼",
+        dialogueSpeakerPinyin = "Chūnjiéqián jiājiāhùhù dōu mángzhe tiē chūnlián guà dēnglong",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("赏花:shǎnghuā", "游客:yóukè", "杭州:Hángzhōu", "春天:chūntiān", "每年:Měinián", "来:lái", "的:de", "成千上万:chéngqiānshàngwàn"),
+        correctAnswer = "每年,春天,成千上万,的,游客,来,杭州,赏花",
+        audioToSpeak = "每年春天成千上万的游客来杭州赏花。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "春节前家家户户都忙着贴春联挂灯笼",
+        targetPinyin = "Chūnjiéqián jiājiāhùhù dōu mángzhe tiē chūnlián guà dēnglong",
+        targetTranslation = "Menjelang Imlek setiap rumah tangga sibuk menempel sajak dan lampion.",
+        dialogueSpeakerText = "每年春天成千上万的游客来杭州赏花",
+        dialogueSpeakerPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("灯笼:dēnglong", "春联:chūnlián", "挂:guà", "都:dōu", "春节前:Chūnjiéqián", "家家户户:jiājiāhùhù", "贴:tiē", "忙着:mángzhe"),
+        correctAnswer = "春节前,家家户户,都,忙着,贴,春联,挂,灯笼",
+        audioToSpeak = "春节前家家户户都忙着贴春联挂灯笼。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每年春天成千上万的游客来杭州赏花",
+        targetPinyin = "Měinián chūntiān chéngqiānshàngwàn de yóukè lái Hángzhōu shǎnghuā",
+        targetTranslation = "Setiap musim semi beribu-ribu wisatawan datang ke Hangzhou menikmati bunga.",
+        sentenceWithBlank = "____ 春天 成千上万 的 游客 来 杭州 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每年:Měinián", "赏花:shǎnghuā", "游客:yóukè", "杭州:Hángzhōu"),
+        correctAnswer = "每年,赏花",
+        audioToSpeak = "每年春天成千上万的游客来杭州赏花。"
+    ),
+    Exercise(
+        id = "u273_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "春节前家家户户都忙着贴春联挂灯笼",
+        targetPinyin = "Chūnjiéqián jiājiāhùhù dōu mángzhe tiē chūnlián guà dēnglong",
+        targetTranslation = "Menjelang Imlek setiap rumah tangga sibuk menempel sajak dan lampion.",
+        sentenceWithBlank = "____ 家家户户 都 忙着 贴 春联 挂 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("春节前:Chūnjiéqián", "灯笼:dēnglong", "春联:chūnlián", "挂:guà"),
+        correctAnswer = "春节前,灯笼",
+        audioToSpeak = "春节前家家户户都忙着贴春联挂灯笼。"
+    ),
+    Exercise(
         id = "u273_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

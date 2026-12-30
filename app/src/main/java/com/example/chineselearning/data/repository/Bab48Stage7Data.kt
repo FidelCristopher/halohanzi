@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab48Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u48_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这些都是日常常用词",
+        targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
+        targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+        dialogueSpeakerText = "六岁以下儿童免票入园",
+        dialogueSpeakerPinyin = "Liùsuì yǐxià értóng miǎnpiào rùyuán",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都是:dōushì", "词:cí", "常用:chángyòng", "日常:rìcháng", "这些:Zhèxiē"),
+        correctAnswer = "这些,都是,日常,常用,词",
+        audioToSpeak = "这些都是日常常用词。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "六岁以下儿童免票入园",
+        targetPinyin = "Liùsuì yǐxià értóng miǎnpiào rùyuán",
+        targetTranslation = "Anak di bawah enam tahun gratis tiket masuk taman.",
+        dialogueSpeakerText = "这些都是日常常用词",
+        dialogueSpeakerPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("儿童:értóng", "六岁:Liùsuì", "入园:rùyuán", "免票:miǎnpiào", "以下:yǐxià"),
+        correctAnswer = "六岁,以下,儿童,免票,入园",
+        audioToSpeak = "六岁以下儿童免票入园。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这些都是日常常用词",
+        targetPinyin = "Zhèxiē dōushì rìcháng chángyòng cí",
+        targetTranslation = "Semua ini adalah kosakata yang lazim digunakan sehari-hari.",
+        sentenceWithBlank = "____ 都是 日常 常用 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这些:Zhèxiē", "词:cí", "都是:dōushì", "常用:chángyòng"),
+        correctAnswer = "这些,词",
+        audioToSpeak = "这些都是日常常用词。"
+    ),
+    Exercise(
+        id = "u48_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "六岁以下儿童免票入园",
+        targetPinyin = "Liùsuì yǐxià értóng miǎnpiào rùyuán",
+        targetTranslation = "Anak di bawah enam tahun gratis tiket masuk taman.",
+        sentenceWithBlank = "____ 以下 儿童 免票 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("六岁:Liùsuì", "入园:rùyuán", "儿童:értóng", "免票:miǎnpiào"),
+        correctAnswer = "六岁,入园",
+        audioToSpeak = "六岁以下儿童免票入园。"
+    ),
+    Exercise(
         id = "u48_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

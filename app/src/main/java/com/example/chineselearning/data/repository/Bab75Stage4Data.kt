@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab75Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u75_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "气温下降了。",
+        targetPinyin = "Qìwēn xiàjiàng le.",
+        targetTranslation = "Suhu udaranya turun.",
+        dialogueSpeakerText = "价格降了不少。",
+        dialogueSpeakerPinyin = "Jiàgé jiàng le bùshǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了。:le.", "气温:Qìwēn", "下降:xiàjiàng"),
+        correctAnswer = "气温,下降,了。",
+        audioToSpeak = "气温下降了。"
+    ),
+    Exercise(
+        id = "u75_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "价格降了不少。",
+        targetPinyin = "Jiàgé jiàng le bùshǎo.",
+        targetTranslation = "Harganya turun cukup banyak.",
+        dialogueSpeakerText = "气温下降了。",
+        dialogueSpeakerPinyin = "Qìwēn xiàjiàng le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "不少。:bùshǎo.", "价格:Jiàgé", "降:jiàng"),
+        correctAnswer = "价格,降,了,不少。",
+        audioToSpeak = "价格降了不少。"
+    ),
+    Exercise(
+        id = "u75_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "气温下降了。",
+        targetPinyin = "Qìwēn xiàjiàng le.",
+        targetTranslation = "Suhu udaranya turun.",
+        sentenceWithBlank = "____ 下降 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("气温:Qìwēn", "了。:le.", "下降:xiàjiàng", "了:le"),
+        correctAnswer = "气温,了。",
+        audioToSpeak = "气温下降了。"
+    ),
+    Exercise(
+        id = "u75_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "价格降了不少。",
+        targetPinyin = "Jiàgé jiàng le bùshǎo.",
+        targetTranslation = "Harganya turun cukup banyak.",
+        sentenceWithBlank = "____ 降 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("价格:Jiàgé", "不少。:bùshǎo.", "了:le", "降:jiàng"),
+        correctAnswer = "价格,不少。",
+        audioToSpeak = "价格降了不少。"
+    ),
+    Exercise(
         id = "u75_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

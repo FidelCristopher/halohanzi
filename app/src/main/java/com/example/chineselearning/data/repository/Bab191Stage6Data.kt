@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab191Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u191_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "迷路时要及时向警方求救",
+        targetPinyin = "Mílù shí yào jíshí xiàng jǐngfāng qiújiù",
+        targetTranslation = "Saat tersesat harus segera meminta tolong kepada polisi.",
+        dialogueSpeakerText = "夏天在太阳下待太久容易中暑",
+        dialogueSpeakerPinyin = "Xiàtiān zài tàiyáng xià dāi tài jiǔ róngyì zhòngshǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("时:shí", "迷路:Mílù", "警方:jǐngfāng", "求救:qiújiù", "及时:jíshí", "要:yào", "向:xiàng"),
+        correctAnswer = "迷路,时,要,及时,向,警方,求救",
+        audioToSpeak = "迷路时要及时向警方求救"
+    ),
+    Exercise(
+        id = "u191_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夏天在太阳下待太久容易中暑",
+        targetPinyin = "Xiàtiān zài tàiyáng xià dāi tài jiǔ róngyì zhòngshǔ",
+        targetTranslation = "Musim panas terlalu lama di bawah matahari mudah terkena sengatan panas.",
+        dialogueSpeakerText = "迷路时要及时向警方求救",
+        dialogueSpeakerPinyin = "Mílù shí yào jíshí xiàng jǐngfāng qiújiù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("待:dāi", "太阳:tàiyáng", "下:xià", "夏天:Xiàtiān", "在:zài", "中暑:zhòngshǔ", "容易:róngyì", "太:tài", "久:jiǔ"),
+        correctAnswer = "夏天,在,太阳,下,待,太,久,容易,中暑",
+        audioToSpeak = "夏天在太阳下待太久容易中暑"
+    ),
+    Exercise(
+        id = "u191_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "迷路时要及时向警方求救",
+        targetPinyin = "Mílù shí yào jíshí xiàng jǐngfāng qiújiù",
+        targetTranslation = "Saat tersesat harus segera meminta tolong kepada polisi.",
+        sentenceWithBlank = "____ 时 要 及时 向 警方 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("迷路:Mílù", "求救:qiújiù", "时:shí", "警方:jǐngfāng"),
+        correctAnswer = "迷路,求救",
+        audioToSpeak = "迷路时要及时向警方求救"
+    ),
+    Exercise(
+        id = "u191_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夏天在太阳下待太久容易中暑",
+        targetPinyin = "Xiàtiān zài tàiyáng xià dāi tài jiǔ róngyì zhòngshǔ",
+        targetTranslation = "Musim panas terlalu lama di bawah matahari mudah terkena sengatan panas.",
+        sentenceWithBlank = "____ 在 太阳 下 待 太 久 容易 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夏天:Xiàtiān", "中暑:zhòngshǔ", "待:dāi", "太阳:tàiyáng"),
+        correctAnswer = "夏天,中暑",
+        audioToSpeak = "夏天在太阳下待太久容易中暑"
+    ),
+    Exercise(
         id = "u191_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

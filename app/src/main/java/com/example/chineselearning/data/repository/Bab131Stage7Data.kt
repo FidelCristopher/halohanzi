@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab131Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u131_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "行李可以存放这里。",
+        targetPinyin = "Xíngli kěyǐ cúnfàng zhèlǐ.",
+        targetTranslation = "Bagasi bisa dititipkan di sini.",
+        dialogueSpeakerText = "过年收到很多压岁钱。",
+        dialogueSpeakerPinyin = "Guònián shōudào hěnduō yāsuìqián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("行李:Xíngli", "存放:cúnfàng", "可以:kěyǐ", "这里。:zhèlǐ."),
+        correctAnswer = "行李,可以,存放,这里。",
+        audioToSpeak = "行李可以存放这里。"
+    ),
+    Exercise(
+        id = "u131_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "过年收到很多压岁钱。",
+        targetPinyin = "Guònián shōudào hěnduō yāsuìqián.",
+        targetTranslation = "Saat Tahun Baru menerima banyak angpao.",
+        dialogueSpeakerText = "行李可以存放这里。",
+        dialogueSpeakerPinyin = "Xíngli kěyǐ cúnfàng zhèlǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("收到:shōudào", "很多:hěnduō", "过年:Guònián", "压岁钱。:yāsuìqián."),
+        correctAnswer = "过年,收到,很多,压岁钱。",
+        audioToSpeak = "过年收到很多压岁钱。"
+    ),
+    Exercise(
+        id = "u131_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "行李可以存放这里。",
+        targetPinyin = "Xíngli kěyǐ cúnfàng zhèlǐ.",
+        targetTranslation = "Bagasi bisa dititipkan di sini.",
+        sentenceWithBlank = "____ 可以 存放 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("行李:Xíngli", "这里。:zhèlǐ.", "存放:cúnfàng", "可以:kěyǐ"),
+        correctAnswer = "行李,这里。",
+        audioToSpeak = "行李可以存放这里。"
+    ),
+    Exercise(
+        id = "u131_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "过年收到很多压岁钱。",
+        targetPinyin = "Guònián shōudào hěnduō yāsuìqián.",
+        targetTranslation = "Saat Tahun Baru menerima banyak angpao.",
+        sentenceWithBlank = "____ 收到 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("过年:Guònián", "压岁钱。:yāsuìqián.", "收到:shōudào", "很多:hěnduō"),
+        correctAnswer = "过年,压岁钱。",
+        audioToSpeak = "过年收到很多压岁钱。"
+    ),
+    Exercise(
         id = "u131_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

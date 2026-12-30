@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab152Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u152_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "医生给我测体温。",
+        targetPinyin = "Yīshēng gěi wǒ cè tǐwēn.",
+        targetTranslation = "Dokter mengukur suhu tubuh saya.",
+        dialogueSpeakerText = "我录了一段视频。",
+        dialogueSpeakerPinyin = "Wǒ lù le yíduàn shìpín.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("体温。:tǐwēn.", "给:gěi", "我:wǒ", "医生:Yīshēng", "测:cè"),
+        correctAnswer = "医生,给,我,测,体温。",
+        audioToSpeak = "医生给我测体温。"
+    ),
+    Exercise(
+        id = "u152_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我录了一段视频。",
+        targetPinyin = "Wǒ lù le yíduàn shìpín.",
+        targetTranslation = "Saya merekam sebuah video.",
+        dialogueSpeakerText = "医生给我测体温。",
+        dialogueSpeakerPinyin = "Yīshēng gěi wǒ cè tǐwēn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "录:lù", "我:Wǒ", "一段:yíduàn", "视频。:shìpín."),
+        correctAnswer = "我,录,了,一段,视频。",
+        audioToSpeak = "我录了一段视频。"
+    ),
+    Exercise(
+        id = "u152_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "医生给我测体温。",
+        targetPinyin = "Yīshēng gěi wǒ cè tǐwēn.",
+        targetTranslation = "Dokter mengukur suhu tubuh saya.",
+        sentenceWithBlank = "____ 给 我 测 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("医生:Yīshēng", "体温。:tǐwēn.", "给:gěi", "我:wǒ"),
+        correctAnswer = "医生,体温。",
+        audioToSpeak = "医生给我测体温。"
+    ),
+    Exercise(
+        id = "u152_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我录了一段视频。",
+        targetPinyin = "Wǒ lù le yíduàn shìpín.",
+        targetTranslation = "Saya merekam sebuah video.",
+        sentenceWithBlank = "____ 录 了 一段 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "视频。:shìpín.", "了:le", "录:lù"),
+        correctAnswer = "我,视频。",
+        audioToSpeak = "我录了一段视频。"
+    ),
+    Exercise(
         id = "u152_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

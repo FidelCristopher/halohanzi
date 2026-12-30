@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab259Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u259_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "奶奶非常喜欢在电视上看传统戏曲",
+        targetPinyin = "Nǎinai fēicháng xǐhuan zài diànshì shàngkàn chuántǒng xìqǔ",
+        targetTranslation = "Nenek sangat suka menonton opera tradisional di televisi.",
+        dialogueSpeakerText = "这首轻快的钢琴乐曲听着让人心情舒畅",
+        dialogueSpeakerPinyin = "Zhèshǒu qīngkuàide gāngqín yuèqǔ tīngzhe ràngrén xīnqíng shūchàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("电视:diànshì", "上看:shàngkàn", "在:zài", "传统:chuántǒng", "戏曲:xìqǔ", "非常:fēicháng", "奶奶:Nǎinai", "喜欢:xǐhuan"),
+        correctAnswer = "奶奶,非常,喜欢,在,电视,上看,传统,戏曲",
+        audioToSpeak = "奶奶非常喜欢在电视上看传统戏曲。"
+    ),
+    Exercise(
+        id = "u259_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首轻快的钢琴乐曲听着让人心情舒畅",
+        targetPinyin = "Zhèshǒu qīngkuàide gāngqín yuèqǔ tīngzhe ràngrén xīnqíng shūchàng",
+        targetTranslation = "Alunan musik piano yang ceria ini membuat hati terasa rileks.",
+        dialogueSpeakerText = "奶奶非常喜欢在电视上看传统戏曲",
+        dialogueSpeakerPinyin = "Nǎinai fēicháng xǐhuan zài diànshì shàngkàn chuántǒng xìqǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("让人:ràngrén", "听着:tīngzhe", "心情:xīnqíng", "钢琴:gāngqín", "轻快的:qīngkuàide", "舒畅:shūchàng", "这首:Zhèshǒu", "乐曲:yuèqǔ"),
+        correctAnswer = "这首,轻快的,钢琴,乐曲,听着,让人,心情,舒畅",
+        audioToSpeak = "这首轻快的钢琴乐曲听着让人心情舒畅。"
+    ),
+    Exercise(
+        id = "u259_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "奶奶非常喜欢在电视上看传统戏曲",
+        targetPinyin = "Nǎinai fēicháng xǐhuan zài diànshì shàngkàn chuántǒng xìqǔ",
+        targetTranslation = "Nenek sangat suka menonton opera tradisional di televisi.",
+        sentenceWithBlank = "____ 非常 喜欢 在 电视 上看 传统 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("奶奶:Nǎinai", "戏曲:xìqǔ", "电视:diànshì", "上看:shàngkàn"),
+        correctAnswer = "奶奶,戏曲",
+        audioToSpeak = "奶奶非常喜欢在电视上看传统戏曲。"
+    ),
+    Exercise(
+        id = "u259_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首轻快的钢琴乐曲听着让人心情舒畅",
+        targetPinyin = "Zhèshǒu qīngkuàide gāngqín yuèqǔ tīngzhe ràngrén xīnqíng shūchàng",
+        targetTranslation = "Alunan musik piano yang ceria ini membuat hati terasa rileks.",
+        sentenceWithBlank = "____ 轻快的 钢琴 乐曲 听着 让人 心情 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这首:Zhèshǒu", "舒畅:shūchàng", "让人:ràngrén", "听着:tīngzhe"),
+        correctAnswer = "这首,舒畅",
+        audioToSpeak = "这首轻快的钢琴乐曲听着让人心情舒畅。"
+    ),
+    Exercise(
         id = "u259_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

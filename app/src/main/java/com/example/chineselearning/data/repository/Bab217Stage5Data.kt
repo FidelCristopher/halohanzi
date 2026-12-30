@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u217_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "听说放假他脸上露出了开心的笑容",
+        targetPinyin = "Tīngshuō fàngjià tā liǎnshàng lòu chū le kāixīn de xiàoróng",
+        targetTranslation = "Mendengar libur wajahnya menampakkan senyum gembira.",
+        dialogueSpeakerText = "清晨树叶上挂着晶莹的露珠",
+        dialogueSpeakerPinyin = "Qīngchén shùyè shàng guàzhe jīngyíng de lù zhū",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("脸上:liǎnshàng", "他:tā", "笑容:xiàoróng", "出:chū", "的:de", "放假:fàngjià", "听说:Tīngshuō", "了:le", "露:lòu", "开心:kāixīn"),
+        correctAnswer = "听说,放假,他,脸上,露,出,了,开心,的,笑容",
+        audioToSpeak = "听说放假他脸上露出了开心的笑容"
+    ),
+    Exercise(
+        id = "u217_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "清晨树叶上挂着晶莹的露珠",
+        targetPinyin = "Qīngchén shùyè shàng guàzhe jīngyíng de lù zhū",
+        targetTranslation = "Pagi buta di atas daun bergantung tetesan embun bening.",
+        dialogueSpeakerText = "听说放假他脸上露出了开心的笑容",
+        dialogueSpeakerPinyin = "Tīngshuō fàngjià tā liǎnshàng lòu chū le kāixīn de xiàoróng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("树叶:shùyè", "露:lù", "挂着:guàzhe", "上:shàng", "的:de", "清晨:Qīngchén", "珠:zhū", "晶莹:jīngyíng"),
+        correctAnswer = "清晨,树叶,上,挂着,晶莹,的,露,珠",
+        audioToSpeak = "清晨树叶上挂着晶莹的露珠"
+    ),
+    Exercise(
+        id = "u217_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "听说放假他脸上露出了开心的笑容",
+        targetPinyin = "Tīngshuō fàngjià tā liǎnshàng lòu chū le kāixīn de xiàoróng",
+        targetTranslation = "Mendengar libur wajahnya menampakkan senyum gembira.",
+        sentenceWithBlank = "____ 放假 他 脸上 露 出 了 开心 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("听说:Tīngshuō", "笑容:xiàoróng", "脸上:liǎnshàng", "他:tā"),
+        correctAnswer = "听说,笑容",
+        audioToSpeak = "听说放假他脸上露出了开心的笑容"
+    ),
+    Exercise(
+        id = "u217_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "清晨树叶上挂着晶莹的露珠",
+        targetPinyin = "Qīngchén shùyè shàng guàzhe jīngyíng de lù zhū",
+        targetTranslation = "Pagi buta di atas daun bergantung tetesan embun bening.",
+        sentenceWithBlank = "____ 树叶 上 挂着 晶莹 的 露 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("清晨:Qīngchén", "珠:zhū", "树叶:shùyè", "露:lù"),
+        correctAnswer = "清晨,珠",
+        audioToSpeak = "清晨树叶上挂着晶莹的露珠"
+    ),
+    Exercise(
         id = "u217_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

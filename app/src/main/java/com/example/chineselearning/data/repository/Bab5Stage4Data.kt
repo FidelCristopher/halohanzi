@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab5Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u5_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "白天我在公司上班",
+        targetPinyin = "Báitiān wǒ zài gōngsī shàngbān",
+        targetTranslation = "Siang hari saya bekerja di kantor.",
+        dialogueSpeakerText = "你几点起床",
+        dialogueSpeakerPinyin = "Nǐ jǐ diǎn qǐchuáng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("公司:gōngsī", "在:zài", "白天:Báitiān", "上班:shàngbān", "我:wǒ"),
+        correctAnswer = "白天,我,在,公司,上班",
+        audioToSpeak = "白天我在公司上班。"
+    ),
+    Exercise(
+        id = "u5_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你几点起床",
+        targetPinyin = "Nǐ jǐ diǎn qǐchuáng",
+        targetTranslation = "Kamu bangun tidur pukul berapa?",
+        dialogueSpeakerText = "白天我在公司上班",
+        dialogueSpeakerPinyin = "Báitiān wǒ zài gōngsī shàngbān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你:Nǐ", "点:diǎn", "起床:qǐchuáng", "几:jǐ"),
+        correctAnswer = "你,几,点,起床",
+        audioToSpeak = "你几点起床。"
+    ),
+    Exercise(
+        id = "u5_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "白天我在公司上班",
+        targetPinyin = "Báitiān wǒ zài gōngsī shàngbān",
+        targetTranslation = "Siang hari saya bekerja di kantor.",
+        sentenceWithBlank = "____ 我 在 公司 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("白天:Báitiān", "上班:shàngbān", "公司:gōngsī", "在:zài"),
+        correctAnswer = "白天,上班",
+        audioToSpeak = "白天我在公司上班。"
+    ),
+    Exercise(
+        id = "u5_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你几点起床",
+        targetPinyin = "Nǐ jǐ diǎn qǐchuáng",
+        targetTranslation = "Kamu bangun tidur pukul berapa?",
+        sentenceWithBlank = "____ 几 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "起床:qǐchuáng", "点:diǎn", "几:jǐ"),
+        correctAnswer = "你,起床",
+        audioToSpeak = "你几点起床。"
+    ),
+    Exercise(
         id = "u5_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

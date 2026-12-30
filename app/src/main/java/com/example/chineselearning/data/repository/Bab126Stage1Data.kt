@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab126Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u126_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大脑很重要。",
+        targetPinyin = "Dànǎo hěn zhòngyào.",
+        targetTranslation = "Otak sangat penting.",
+        dialogueSpeakerText = "他的肌肉很强壮。",
+        dialogueSpeakerPinyin = "Tāde jīròu hěn qiángzhuàng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大脑:Dànǎo", "重要。:zhòngyào.", "很:hěn"),
+        correctAnswer = "大脑,很,重要。",
+        audioToSpeak = "大脑很重要。"
+    ),
+    Exercise(
+        id = "u126_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的肌肉很强壮。",
+        targetPinyin = "Tāde jīròu hěn qiángzhuàng.",
+        targetTranslation = "Ototnya sangat kuat.",
+        dialogueSpeakerText = "大脑很重要。",
+        dialogueSpeakerPinyin = "Dànǎo hěn zhòngyào.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "肌肉:jīròu", "他的:Tāde", "强壮。:qiángzhuàng."),
+        correctAnswer = "他的,肌肉,很,强壮。",
+        audioToSpeak = "他的肌肉很强壮。"
+    ),
+    Exercise(
+        id = "u126_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大脑很重要。",
+        targetPinyin = "Dànǎo hěn zhòngyào.",
+        targetTranslation = "Otak sangat penting.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大脑:Dànǎo", "重要。:zhòngyào.", "很:hěn", "肌肉:jīròu"),
+        correctAnswer = "大脑,重要。",
+        audioToSpeak = "大脑很重要。"
+    ),
+    Exercise(
+        id = "u126_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的肌肉很强壮。",
+        targetPinyin = "Tāde jīròu hěn qiángzhuàng.",
+        targetTranslation = "Ototnya sangat kuat.",
+        sentenceWithBlank = "____ 肌肉 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "强壮。:qiángzhuàng.", "很:hěn", "肌肉:jīròu"),
+        correctAnswer = "他的,强壮。",
+        audioToSpeak = "他的肌肉很强壮。"
+    ),
+    Exercise(
         id = "u126_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

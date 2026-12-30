@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab260Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u260_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这条裤子的长短刚好不需要修改",
+        targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
+        targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
+        dialogueSpeakerText = "保持乐观心态和规律饮食有助于长寿",
+        dialogueSpeakerPinyin = "Bǎochí lèguān xīntài hé guīlǜ yǐnshí yǒuzhùyú chángshòu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这条:Zhètiáo", "不需要:bùxūyào", "修改:xiūgǎi", "的:de", "裤子:kùzi", "刚好:gānghǎo", "长短:chángduǎn"),
+        correctAnswer = "这条,裤子,的,长短,刚好,不需要,修改",
+        audioToSpeak = "这条裤子的长短刚好不需要修改。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "保持乐观心态和规律饮食有助于长寿",
+        targetPinyin = "Bǎochí lèguān xīntài hé guīlǜ yǐnshí yǒuzhùyú chángshòu",
+        targetTranslation = "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
+        dialogueSpeakerText = "这条裤子的长短刚好不需要修改",
+        dialogueSpeakerPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("和:hé", "长寿:chángshòu", "心态:xīntài", "有助于:yǒuzhùyú", "规律:guīlǜ", "保持:Bǎochí", "饮食:yǐnshí", "乐观:lèguān"),
+        correctAnswer = "保持,乐观,心态,和,规律,饮食,有助于,长寿",
+        audioToSpeak = "保持乐观心态和规律饮食有助于长寿。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这条裤子的长短刚好不需要修改",
+        targetPinyin = "Zhètiáo kùzi de chángduǎn gānghǎo bùxūyào xiūgǎi",
+        targetTranslation = "Panjang celana ini pas sekali, tidak perlu dipotong.",
+        sentenceWithBlank = "____ 裤子 的 长短 刚好 不需要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这条:Zhètiáo", "修改:xiūgǎi", "不需要:bùxūyào", "的:de"),
+        correctAnswer = "这条,修改",
+        audioToSpeak = "这条裤子的长短刚好不需要修改。"
+    ),
+    Exercise(
+        id = "u260_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "保持乐观心态和规律饮食有助于长寿",
+        targetPinyin = "Bǎochí lèguān xīntài hé guīlǜ yǐnshí yǒuzhùyú chángshòu",
+        targetTranslation = "Menjaga pikiran optimis dan makan teratur membantu panjang umur.",
+        sentenceWithBlank = "____ 乐观 心态 和 规律 饮食 有助于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("保持:Bǎochí", "长寿:chángshòu", "和:hé", "心态:xīntài"),
+        correctAnswer = "保持,长寿",
+        audioToSpeak = "保持乐观心态和规律饮食有助于长寿。"
+    ),
+    Exercise(
         id = "u260_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab206Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u206_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈喜欢去超市买新鲜的有机蔬菜",
+        targetPinyin = "Māma xǐhuan qù chāoshì mǎi xīnxiān de yǒujī shūcài",
+        targetTranslation = "Ibu suka membeli sayuran organik segar di supermarket.",
+        dialogueSpeakerText = "这盘炒花生又香又脆",
+        dialogueSpeakerPinyin = "Zhè pán chǎo huāshēng yòu xiāng yòu cuì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("妈妈:Māma", "去:qù", "超市:chāoshì", "有机:yǒujī", "的:de", "喜欢:xǐhuan", "蔬菜:shūcài", "新鲜:xīnxiān", "买:mǎi"),
+        correctAnswer = "妈妈,喜欢,去,超市,买,新鲜,的,有机,蔬菜",
+        audioToSpeak = "妈妈喜欢去超市买新鲜的有机蔬菜"
+    ),
+    Exercise(
+        id = "u206_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这盘炒花生又香又脆",
+        targetPinyin = "Zhè pán chǎo huāshēng yòu xiāng yòu cuì",
+        targetTranslation = "Sepiring kacang tanah goreng ini harum dan renyah.",
+        dialogueSpeakerText = "妈妈喜欢去超市买新鲜的有机蔬菜",
+        dialogueSpeakerPinyin = "Māma xǐhuan qù chāoshì mǎi xīnxiān de yǒujī shūcài",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这:Zhè", "香:xiāng", "花生:huāshēng", "又:yòu", "又:yòu", "炒:chǎo", "脆:cuì", "盘:pán"),
+        correctAnswer = "这,盘,炒,花生,又,香,又,脆",
+        audioToSpeak = "这盘炒花生又香又脆"
+    ),
+    Exercise(
+        id = "u206_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈喜欢去超市买新鲜的有机蔬菜",
+        targetPinyin = "Māma xǐhuan qù chāoshì mǎi xīnxiān de yǒujī shūcài",
+        targetTranslation = "Ibu suka membeli sayuran organik segar di supermarket.",
+        sentenceWithBlank = "____ 喜欢 去 超市 买 新鲜 的 有机 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "蔬菜:shūcài", "去:qù", "超市:chāoshì"),
+        correctAnswer = "妈妈,蔬菜",
+        audioToSpeak = "妈妈喜欢去超市买新鲜的有机蔬菜"
+    ),
+    Exercise(
+        id = "u206_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这盘炒花生又香又脆",
+        targetPinyin = "Zhè pán chǎo huāshēng yòu xiāng yòu cuì",
+        targetTranslation = "Sepiring kacang tanah goreng ini harum dan renyah.",
+        sentenceWithBlank = "____ 盘 炒 花生 又 香 又 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "脆:cuì", "香:xiāng", "花生:huāshēng"),
+        correctAnswer = "这,脆",
+        audioToSpeak = "这盘炒花生又香又脆"
+    ),
+    Exercise(
         id = "u206_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

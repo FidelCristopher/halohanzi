@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab100Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u100_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是普通朋友。",
+        targetPinyin = "Zhè shì pǔtōng péngyou.",
+        targetTranslation = "Ini hanya teman biasa.",
+        dialogueSpeakerText = "这里有什么特点？",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu shénme tèdiǎn?",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "普通:pǔtōng", "朋友。:péngyou.", "是:shì"),
+        correctAnswer = "这,是,普通,朋友。",
+        audioToSpeak = "这是普通朋友。"
+    ),
+    Exercise(
+        id = "u100_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有什么特点？",
+        targetPinyin = "Zhèlǐ yǒu shénme tèdiǎn?",
+        targetTranslation = "Apa ciri khas tempat ini?",
+        dialogueSpeakerText = "这是普通朋友。",
+        dialogueSpeakerPinyin = "Zhè shì pǔtōng péngyou.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:Zhèlǐ", "特点？:tèdiǎn?", "什么:shénme", "有:yǒu"),
+        correctAnswer = "这里,有,什么,特点？",
+        audioToSpeak = "这里有什么特点？"
+    ),
+    Exercise(
+        id = "u100_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是普通朋友。",
+        targetPinyin = "Zhè shì pǔtōng péngyou.",
+        targetTranslation = "Ini hanya teman biasa.",
+        sentenceWithBlank = "____ 是 普通 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "朋友。:péngyou.", "普通:pǔtōng", "是:shì"),
+        correctAnswer = "这,朋友。",
+        audioToSpeak = "这是普通朋友。"
+    ),
+    Exercise(
+        id = "u100_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有什么特点？",
+        targetPinyin = "Zhèlǐ yǒu shénme tèdiǎn?",
+        targetTranslation = "Apa ciri khas tempat ini?",
+        sentenceWithBlank = "____ 有 什么 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "特点？:tèdiǎn?", "什么:shénme", "有:yǒu"),
+        correctAnswer = "这里,特点？",
+        audioToSpeak = "这里有什么特点？"
+    ),
+    Exercise(
         id = "u100_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

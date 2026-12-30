@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab39Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u39_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请帮我们拍张照吧",
+        targetPinyin = "Qǐngbāng wǒmen pāizhāng zhào ba",
+        targetTranslation = "Tolong bantu ambilkan foto kami ya.",
+        dialogueSpeakerText = "世界各地文化各有特色",
+        dialogueSpeakerPinyin = "Shìjiè gèdì wénhuà gèyǒu tèsè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请帮:Qǐngbāng", "照:zhào", "吧:ba", "拍张:pāizhāng", "我们:wǒmen"),
+        correctAnswer = "请帮,我们,拍张,照,吧",
+        audioToSpeak = "请帮我们拍张照吧。"
+    ),
+    Exercise(
+        id = "u39_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "世界各地文化各有特色",
+        targetPinyin = "Shìjiè gèdì wénhuà gèyǒu tèsè",
+        targetTranslation = "Budaya di berbagai penjuru dunia punya keunikan masing-masing.",
+        dialogueSpeakerText = "请帮我们拍张照吧",
+        dialogueSpeakerPinyin = "Qǐngbāng wǒmen pāizhāng zhào ba",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("文化:wénhuà", "世界:Shìjiè", "各有:gèyǒu", "特色:tèsè", "各地:gèdì"),
+        correctAnswer = "世界,各地,文化,各有,特色",
+        audioToSpeak = "世界各地文化各有特色。"
+    ),
+    Exercise(
+        id = "u39_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请帮我们拍张照吧",
+        targetPinyin = "Qǐngbāng wǒmen pāizhāng zhào ba",
+        targetTranslation = "Tolong bantu ambilkan foto kami ya.",
+        sentenceWithBlank = "____ 我们 拍张 照 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请帮:Qǐngbāng", "吧:ba", "照:zhào", "拍张:pāizhāng"),
+        correctAnswer = "请帮,吧",
+        audioToSpeak = "请帮我们拍张照吧。"
+    ),
+    Exercise(
+        id = "u39_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "世界各地文化各有特色",
+        targetPinyin = "Shìjiè gèdì wénhuà gèyǒu tèsè",
+        targetTranslation = "Budaya di berbagai penjuru dunia punya keunikan masing-masing.",
+        sentenceWithBlank = "____ 各地 文化 各有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("世界:Shìjiè", "特色:tèsè", "文化:wénhuà", "各有:gèyǒu"),
+        correctAnswer = "世界,特色",
+        audioToSpeak = "世界各地文化各有特色。"
+    ),
+    Exercise(
         id = "u39_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

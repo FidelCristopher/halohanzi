@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab16Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u16_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家医院很大",
+        targetPinyin = "Zhè jiā yīyuàn hěn dà",
+        targetTranslation = "Rumah sakit ini sangat besar.",
+        dialogueSpeakerText = "他的病已经好了",
+        dialogueSpeakerPinyin = "Tāde bìng yǐjīng hǎo le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("医院:yīyuàn", "家:jiā", "大:dà", "这:Zhè", "很:hěn"),
+        correctAnswer = "这,家,医院,很,大",
+        audioToSpeak = "这家医院很大。"
+    ),
+    Exercise(
+        id = "u16_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的病已经好了",
+        targetPinyin = "Tāde bìng yǐjīng hǎo le",
+        targetTranslation = "Penyakitnya sudah sembuh.",
+        dialogueSpeakerText = "这家医院很大",
+        dialogueSpeakerPinyin = "Zhè jiā yīyuàn hěn dà",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("病:bìng", "好:hǎo", "了:le", "已经:yǐjīng", "他的:Tāde"),
+        correctAnswer = "他的,病,已经,好,了",
+        audioToSpeak = "他的病已经好了。"
+    ),
+    Exercise(
+        id = "u16_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家医院很大",
+        targetPinyin = "Zhè jiā yīyuàn hěn dà",
+        targetTranslation = "Rumah sakit ini sangat besar.",
+        sentenceWithBlank = "____ 家 医院 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "大:dà", "医院:yīyuàn", "家:jiā"),
+        correctAnswer = "这,大",
+        audioToSpeak = "这家医院很大。"
+    ),
+    Exercise(
+        id = "u16_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的病已经好了",
+        targetPinyin = "Tāde bìng yǐjīng hǎo le",
+        targetTranslation = "Penyakitnya sudah sembuh.",
+        sentenceWithBlank = "____ 病 已经 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他的:Tāde", "了:le", "病:bìng", "好:hǎo"),
+        correctAnswer = "他的,了",
+        audioToSpeak = "他的病已经好了。"
+    ),
+    Exercise(
         id = "u16_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

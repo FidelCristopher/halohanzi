@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab127Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u127_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个故事很动人。",
+        targetPinyin = "Zhègè gùshi hěn dòngrén.",
+        targetTranslation = "Cerita ini sangat menyentuh hati.",
+        dialogueSpeakerText = "年轻人是重要群体。",
+        dialogueSpeakerPinyin = "Niánqīngrén shì zhòngyào qúntǐ.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:Zhègè", "动人。:dòngrén.", "很:hěn", "故事:gùshi"),
+        correctAnswer = "这个,故事,很,动人。",
+        audioToSpeak = "这个故事很动人。"
+    ),
+    Exercise(
+        id = "u127_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "年轻人是重要群体。",
+        targetPinyin = "Niánqīngrén shì zhòngyào qúntǐ.",
+        targetTranslation = "Anak muda adalah kelompok yang penting.",
+        dialogueSpeakerText = "这个故事很动人。",
+        dialogueSpeakerPinyin = "Zhègè gùshi hěn dòngrén.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "群体。:qúntǐ.", "重要:zhòngyào", "年轻人:Niánqīngrén"),
+        correctAnswer = "年轻人,是,重要,群体。",
+        audioToSpeak = "年轻人是重要群体。"
+    ),
+    Exercise(
+        id = "u127_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个故事很动人。",
+        targetPinyin = "Zhègè gùshi hěn dòngrén.",
+        targetTranslation = "Cerita ini sangat menyentuh hati.",
+        sentenceWithBlank = "____ 故事 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhègè", "动人。:dòngrén.", "很:hěn", "故事:gùshi"),
+        correctAnswer = "这个,动人。",
+        audioToSpeak = "这个故事很动人。"
+    ),
+    Exercise(
+        id = "u127_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "年轻人是重要群体。",
+        targetPinyin = "Niánqīngrén shì zhòngyào qúntǐ.",
+        targetTranslation = "Anak muda adalah kelompok yang penting.",
+        sentenceWithBlank = "____ 是 重要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("年轻人:Niánqīngrén", "群体。:qúntǐ.", "是:shì", "重要:zhòngyào"),
+        correctAnswer = "年轻人,群体。",
+        audioToSpeak = "年轻人是重要群体。"
+    ),
+    Exercise(
         id = "u127_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

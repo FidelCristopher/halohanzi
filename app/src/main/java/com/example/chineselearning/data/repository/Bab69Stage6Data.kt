@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab69Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u69_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "赶紧出发吧！",
+        targetPinyin = "Gǎnjǐn chūfā ba!",
+        targetTranslation = "Ayo segera berangkat!",
+        dialogueSpeakerText = "别错过好机会。",
+        dialogueSpeakerPinyin = "Bié cuòguò hǎo jīhuì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("赶紧:Gǎnjǐn", "出发:chūfā", "吧！:ba!"),
+        correctAnswer = "赶紧,出发,吧！",
+        audioToSpeak = "赶紧出发吧！"
+    ),
+    Exercise(
+        id = "u69_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "别错过好机会。",
+        targetPinyin = "Bié cuòguò hǎo jīhuì.",
+        targetTranslation = "Jangan lewatkan kesempatan baik.",
+        dialogueSpeakerText = "赶紧出发吧！",
+        dialogueSpeakerPinyin = "Gǎnjǐn chūfā ba!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("机会。:jīhuì.", "错过:cuòguò", "好:hǎo", "别:Bié"),
+        correctAnswer = "别,错过,好,机会。",
+        audioToSpeak = "别错过好机会。"
+    ),
+    Exercise(
+        id = "u69_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "赶紧出发吧！",
+        targetPinyin = "Gǎnjǐn chūfā ba!",
+        targetTranslation = "Ayo segera berangkat!",
+        sentenceWithBlank = "____ 出发 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("赶紧:Gǎnjǐn", "吧！:ba!", "出发:chūfā", "机会。:jīhuì."),
+        correctAnswer = "赶紧,吧！",
+        audioToSpeak = "赶紧出发吧！"
+    ),
+    Exercise(
+        id = "u69_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "别错过好机会。",
+        targetPinyin = "Bié cuòguò hǎo jīhuì.",
+        targetTranslation = "Jangan lewatkan kesempatan baik.",
+        sentenceWithBlank = "____ 错过 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("别:Bié", "机会。:jīhuì.", "错过:cuòguò", "好:hǎo"),
+        correctAnswer = "别,机会。",
+        audioToSpeak = "别错过好机会。"
+    ),
+    Exercise(
         id = "u69_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

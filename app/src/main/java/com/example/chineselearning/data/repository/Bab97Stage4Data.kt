@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab97Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u97_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们班人数很多。",
+        targetPinyin = "Wǒmen bān rénshù hěnduō.",
+        targetTranslation = "Jumlah orang di kelas kami banyak.",
+        dialogueSpeakerText = "他们是好兄弟。",
+        dialogueSpeakerPinyin = "Tāmen shì hǎo xiōngdì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "很多。:hěnduō.", "人数:rénshù", "班:bān"),
+        correctAnswer = "我们,班,人数,很多。",
+        audioToSpeak = "我们班人数很多。"
+    ),
+    Exercise(
+        id = "u97_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他们是好兄弟。",
+        targetPinyin = "Tāmen shì hǎo xiōngdì.",
+        targetTranslation = "Mereka adalah saudara yang akrab.",
+        dialogueSpeakerText = "我们班人数很多。",
+        dialogueSpeakerPinyin = "Wǒmen bān rénshù hěnduō.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("好:hǎo", "兄弟。:xiōngdì.", "他们:Tāmen", "是:shì"),
+        correctAnswer = "他们,是,好,兄弟。",
+        audioToSpeak = "他们是好兄弟。"
+    ),
+    Exercise(
+        id = "u97_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们班人数很多。",
+        targetPinyin = "Wǒmen bān rénshù hěnduō.",
+        targetTranslation = "Jumlah orang di kelas kami banyak.",
+        sentenceWithBlank = "____ 班 人数 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "很多。:hěnduō.", "人数:rénshù", "班:bān"),
+        correctAnswer = "我们,很多。",
+        audioToSpeak = "我们班人数很多。"
+    ),
+    Exercise(
+        id = "u97_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他们是好兄弟。",
+        targetPinyin = "Tāmen shì hǎo xiōngdì.",
+        targetTranslation = "Mereka adalah saudara yang akrab.",
+        sentenceWithBlank = "____ 是 好 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他们:Tāmen", "兄弟。:xiōngdì.", "好:hǎo", "是:shì"),
+        correctAnswer = "他们,兄弟。",
+        audioToSpeak = "他们是好兄弟。"
+    ),
+    Exercise(
         id = "u97_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

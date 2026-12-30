@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab125Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u125_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她拥有幸福的家庭。",
+        targetPinyin = "Tā yōngyǒu xìngfú de jiātíng.",
+        targetTranslation = "Dia memiliki keluarga yang bahagia.",
+        dialogueSpeakerText = "这件事与我无关。",
+        dialogueSpeakerPinyin = "Zhèjiàn shì yǔ wǒ wúguān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("拥有:yōngyǒu", "的:de", "她:Tā", "家庭。:jiātíng.", "幸福:xìngfú"),
+        correctAnswer = "她,拥有,幸福,的,家庭。",
+        audioToSpeak = "她拥有幸福的家庭。"
+    ),
+    Exercise(
+        id = "u125_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事与我无关。",
+        targetPinyin = "Zhèjiàn shì yǔ wǒ wúguān.",
+        targetTranslation = "Masalah ini tidak ada hubungannya dengan saya.",
+        dialogueSpeakerText = "她拥有幸福的家庭。",
+        dialogueSpeakerPinyin = "Tā yōngyǒu xìngfú de jiātíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这件:Zhèjiàn", "事:shì", "与:yǔ", "无关。:wúguān.", "我:wǒ"),
+        correctAnswer = "这件,事,与,我,无关。",
+        audioToSpeak = "这件事与我无关。"
+    ),
+    Exercise(
+        id = "u125_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她拥有幸福的家庭。",
+        targetPinyin = "Tā yōngyǒu xìngfú de jiātíng.",
+        targetTranslation = "Dia memiliki keluarga yang bahagia.",
+        sentenceWithBlank = "____ 拥有 幸福 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "家庭。:jiātíng.", "拥有:yōngyǒu", "的:de"),
+        correctAnswer = "她,家庭。",
+        audioToSpeak = "她拥有幸福的家庭。"
+    ),
+    Exercise(
+        id = "u125_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事与我无关。",
+        targetPinyin = "Zhèjiàn shì yǔ wǒ wúguān.",
+        targetTranslation = "Masalah ini tidak ada hubungannya dengan saya.",
+        sentenceWithBlank = "____ 事 与 我 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件:Zhèjiàn", "无关。:wúguān.", "事:shì", "与:yǔ"),
+        correctAnswer = "这件,无关。",
+        audioToSpeak = "这件事与我无关。"
+    ),
+    Exercise(
         id = "u125_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

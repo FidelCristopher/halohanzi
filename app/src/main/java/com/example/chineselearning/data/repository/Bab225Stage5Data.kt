@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab225Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u225_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你挑礼物的眼光真好大家都很喜欢",
+        targetPinyin = "Nǐ tiāo lǐwù de yǎnguāng zhēn hǎo dàjiā dōu hěn xǐhuan",
+        targetTranslation = "Seleramu memilih hadiah sangat bagus, semua orang menyukainya.",
+        dialogueSpeakerText = "这部动画片的画面场景制作得十分精美",
+        dialogueSpeakerPinyin = "Zhè bù dònghuàpiàn de huàmiàn chǎngjǐng zhìzuò de shífēn jīngměi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都:dōu", "你:Nǐ", "好:hǎo", "的:de", "眼光:yǎnguāng", "大家:dàjiā", "真:zhēn", "礼物:lǐwù", "挑:tiāo", "很:hěn", "喜欢:xǐhuan"),
+        correctAnswer = "你,挑,礼物,的,眼光,真,好,大家,都,很,喜欢",
+        audioToSpeak = "你挑礼物的眼光真好大家都很喜欢"
+    ),
+    Exercise(
+        id = "u225_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部动画片的画面场景制作得十分精美",
+        targetPinyin = "Zhè bù dònghuàpiàn de huàmiàn chǎngjǐng zhìzuò de shífēn jīngměi",
+        targetTranslation = "Adegan visual film animasi ini dibuat sangat indah.",
+        dialogueSpeakerText = "你挑礼物的眼光真好大家都很喜欢",
+        dialogueSpeakerPinyin = "Nǐ tiāo lǐwù de yǎnguāng zhēn hǎo dàjiā dōu hěn xǐhuan",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("画面:huàmiàn", "部:bù", "场景:chǎngjǐng", "制作:zhìzuò", "得:de", "的:de", "动画片:dònghuàpiàn", "这:Zhè", "精美:jīngměi", "十分:shífēn"),
+        correctAnswer = "这,部,动画片,的,画面,场景,制作,得,十分,精美",
+        audioToSpeak = "这部动画片的画面场景制作得十分精美"
+    ),
+    Exercise(
+        id = "u225_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你挑礼物的眼光真好大家都很喜欢",
+        targetPinyin = "Nǐ tiāo lǐwù de yǎnguāng zhēn hǎo dàjiā dōu hěn xǐhuan",
+        targetTranslation = "Seleramu memilih hadiah sangat bagus, semua orang menyukainya.",
+        sentenceWithBlank = "____ 挑 礼物 的 眼光 真 好 大家 都 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "喜欢:xǐhuan", "都:dōu", "好:hǎo"),
+        correctAnswer = "你,喜欢",
+        audioToSpeak = "你挑礼物的眼光真好大家都很喜欢"
+    ),
+    Exercise(
+        id = "u225_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部动画片的画面场景制作得十分精美",
+        targetPinyin = "Zhè bù dònghuàpiàn de huàmiàn chǎngjǐng zhìzuò de shífēn jīngměi",
+        targetTranslation = "Adegan visual film animasi ini dibuat sangat indah.",
+        sentenceWithBlank = "____ 部 动画片 的 画面 场景 制作 得 十分 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "精美:jīngměi", "画面:huàmiàn", "部:bù"),
+        correctAnswer = "这,精美",
+        audioToSpeak = "这部动画片的画面场景制作得十分精美"
+    ),
+    Exercise(
         id = "u225_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

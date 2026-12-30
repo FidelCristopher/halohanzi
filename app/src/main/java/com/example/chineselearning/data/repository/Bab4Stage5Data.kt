@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab4Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u4_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在几点了",
+        targetPinyin = "Xiànzài jǐ diǎn le",
+        targetTranslation = "Sekarang pukul berapa?",
+        dialogueSpeakerText = "现在八点十分",
+        dialogueSpeakerPinyin = "Xiànzài bā diǎn shí fēn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("了:le", "点:diǎn", "几:jǐ", "现在:Xiànzài"),
+        correctAnswer = "现在,几,点,了",
+        audioToSpeak = "现在几点了。"
+    ),
+    Exercise(
+        id = "u4_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "现在八点十分",
+        targetPinyin = "Xiànzài bā diǎn shí fēn",
+        targetTranslation = "Sekarang pukul delapan lewat sepuluh.",
+        dialogueSpeakerText = "现在几点了",
+        dialogueSpeakerPinyin = "Xiànzài jǐ diǎn le",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("点:diǎn", "十:shí", "分:fēn", "八:bā", "现在:Xiànzài"),
+        correctAnswer = "现在,八,点,十,分",
+        audioToSpeak = "现在八点十分。"
+    ),
+    Exercise(
+        id = "u4_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在几点了",
+        targetPinyin = "Xiànzài jǐ diǎn le",
+        targetTranslation = "Sekarang pukul berapa?",
+        sentenceWithBlank = "____ 几 点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "了:le", "点:diǎn", "几:jǐ"),
+        correctAnswer = "现在,了",
+        audioToSpeak = "现在几点了。"
+    ),
+    Exercise(
+        id = "u4_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "现在八点十分",
+        targetPinyin = "Xiànzài bā diǎn shí fēn",
+        targetTranslation = "Sekarang pukul delapan lewat sepuluh.",
+        sentenceWithBlank = "____ 八 点 十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("现在:Xiànzài", "分:fēn", "点:diǎn", "十:shí"),
+        correctAnswer = "现在,分",
+        audioToSpeak = "现在八点十分。"
+    ),
+    Exercise(
         id = "u4_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab261Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u261_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "培训班的学员们都在认真练习口语",
+        targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
+        targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
+        dialogueSpeakerText = "这本实用工具书对我的工作很有用处",
+        dialogueSpeakerPinyin = "Zhèběn shíyòng gōngjùshū duìwǒ de gōngzuò hěnyǒu yòngchù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("培训班:Péixùnbān", "都:dōu", "的:de", "口语:kǒuyǔ", "学员们:xuéyuánmen", "练习:liànxí", "在:zài", "认真:rènzhēn"),
+        correctAnswer = "培训班,的,学员们,都,在,认真,练习,口语",
+        audioToSpeak = "培训班的学员们都在认真练习口语。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本实用工具书对我的工作很有用处",
+        targetPinyin = "Zhèběn shíyòng gōngjùshū duìwǒ de gōngzuò hěnyǒu yòngchù",
+        targetTranslation = "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
+        dialogueSpeakerText = "培训班的学员们都在认真练习口语",
+        dialogueSpeakerPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("实用:shíyòng", "对我:duìwǒ", "工具书:gōngjùshū", "这本:Zhèběn", "用处:yòngchù", "工作:gōngzuò", "的:de", "很有:hěnyǒu"),
+        correctAnswer = "这本,实用,工具书,对我,的,工作,很有,用处",
+        audioToSpeak = "这本实用工具书对我的工作很有用处。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "培训班的学员们都在认真练习口语",
+        targetPinyin = "Péixùnbān de xuéyuánmen dōu zài rènzhēn liànxí kǒuyǔ",
+        targetTranslation = "Para peserta kursus semuanya serius berlatih berbicara.",
+        sentenceWithBlank = "____ 的 学员们 都 在 认真 练习 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("培训班:Péixùnbān", "口语:kǒuyǔ", "都:dōu", "的:de"),
+        correctAnswer = "培训班,口语",
+        audioToSpeak = "培训班的学员们都在认真练习口语。"
+    ),
+    Exercise(
+        id = "u261_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本实用工具书对我的工作很有用处",
+        targetPinyin = "Zhèběn shíyòng gōngjùshū duìwǒ de gōngzuò hěnyǒu yòngchù",
+        targetTranslation = "Buku panduan praktis ini sangat berguna bagi pekerjaan saya.",
+        sentenceWithBlank = "____ 实用 工具书 对我 的 工作 很有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "用处:yòngchù", "实用:shíyòng", "对我:duìwǒ"),
+        correctAnswer = "这本,用处",
+        audioToSpeak = "这本实用工具书对我的工作很有用处。"
+    ),
+    Exercise(
         id = "u261_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

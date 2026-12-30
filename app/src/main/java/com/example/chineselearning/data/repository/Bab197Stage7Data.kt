@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab197Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u197_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这块手表的厚度只有八毫米",
+        targetPinyin = "Zhè kuài shǒubiǎo de hòudù zhǐyǒu bā háomǐ",
+        targetTranslation = "Ketebalan jam tangan ini hanya delapan milimeter.",
+        dialogueSpeakerText = "澳大利亚位于大洋洲面积很大",
+        dialogueSpeakerPinyin = "Àodàlìyà wèiyú Dàyángzhōu miànjī hěn dà",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("毫米:háomǐ", "手表:shǒubiǎo", "这:Zhè", "的:de", "厚度:hòudù", "块:kuài", "只有:zhǐyǒu", "八:bā"),
+        correctAnswer = "这,块,手表,的,厚度,只有,八,毫米",
+        audioToSpeak = "这块手表的厚度只有八毫米"
+    ),
+    Exercise(
+        id = "u197_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "澳大利亚位于大洋洲面积很大",
+        targetPinyin = "Àodàlìyà wèiyú Dàyángzhōu miànjī hěn dà",
+        targetTranslation = "Australia terletak di Oseania dan luasnya sangat besar.",
+        dialogueSpeakerText = "这块手表的厚度只有八毫米",
+        dialogueSpeakerPinyin = "Zhè kuài shǒubiǎo de hòudù zhǐyǒu bā háomǐ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("位于:wèiyú", "很:hěn", "澳大利亚:Àodàlìyà", "大:dà", "大洋洲:Dàyángzhōu", "面积:miànjī"),
+        correctAnswer = "澳大利亚,位于,大洋洲,面积,很,大",
+        audioToSpeak = "澳大利亚位于大洋洲面积很大"
+    ),
+    Exercise(
+        id = "u197_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这块手表的厚度只有八毫米",
+        targetPinyin = "Zhè kuài shǒubiǎo de hòudù zhǐyǒu bā háomǐ",
+        targetTranslation = "Ketebalan jam tangan ini hanya delapan milimeter.",
+        sentenceWithBlank = "____ 块 手表 的 厚度 只有 八 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "毫米:háomǐ", "手表:shǒubiǎo", "的:de"),
+        correctAnswer = "这,毫米",
+        audioToSpeak = "这块手表的厚度只有八毫米"
+    ),
+    Exercise(
+        id = "u197_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "澳大利亚位于大洋洲面积很大",
+        targetPinyin = "Àodàlìyà wèiyú Dàyángzhōu miànjī hěn dà",
+        targetTranslation = "Australia terletak di Oseania dan luasnya sangat besar.",
+        sentenceWithBlank = "____ 位于 大洋洲 面积 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("澳大利亚:Àodàlìyà", "大:dà", "位于:wèiyú", "很:hěn"),
+        correctAnswer = "澳大利亚,大",
+        audioToSpeak = "澳大利亚位于大洋洲面积很大"
+    ),
+    Exercise(
         id = "u197_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab233Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u233_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这次任务是对团队的重大考验",
+        targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
+        targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
+        dialogueSpeakerText = "他为人非常老实大家都信任他",
+        dialogueSpeakerPinyin = "Tā wéirén fēicháng lǎoshi dàjiā dōu xìnrèn tā",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("任务:rènwu", "的:de", "考验:kǎoyàn", "对:duì", "这次:Zhècì", "是:shì", "团队:tuánduì", "重大:zhòngdà"),
+        correctAnswer = "这次,任务,是,对,团队,的,重大,考验",
+        audioToSpeak = "这次任务是对团队的重大考验。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他为人非常老实大家都信任他",
+        targetPinyin = "Tā wéirén fēicháng lǎoshi dàjiā dōu xìnrèn tā",
+        targetTranslation = "Dia orangnya sangat jujur, semua orang memercayainya.",
+        dialogueSpeakerText = "这次任务是对团队的重大考验",
+        dialogueSpeakerPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("都:dōu", "非常:fēicháng", "为人:wéirén", "大家:dàjiā", "老实:lǎoshi", "他:Tā", "他:tā", "信任:xìnrèn"),
+        correctAnswer = "他,为人,非常,老实,大家,都,信任,他",
+        audioToSpeak = "他为人非常老实大家都信任他。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这次任务是对团队的重大考验",
+        targetPinyin = "Zhècì rènwu shì duì tuánduì de zhòngdà kǎoyàn",
+        targetTranslation = "Tugas kali ini adalah ujian besar bagi tim.",
+        sentenceWithBlank = "____ 任务 是 对 团队 的 重大 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这次:Zhècì", "考验:kǎoyàn", "任务:rènwu", "的:de"),
+        correctAnswer = "这次,考验",
+        audioToSpeak = "这次任务是对团队的重大考验。"
+    ),
+    Exercise(
+        id = "u233_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他为人非常老实大家都信任他",
+        targetPinyin = "Tā wéirén fēicháng lǎoshi dàjiā dōu xìnrèn tā",
+        targetTranslation = "Dia orangnya sangat jujur, semua orang memercayainya.",
+        sentenceWithBlank = "____ 为人 非常 老实 大家 都 信任 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "他:Tā", "都:dōu", "非常:fēicháng"),
+        correctAnswer = "他,他",
+        audioToSpeak = "他为人非常老实大家都信任他。"
+    ),
+    Exercise(
         id = "u233_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

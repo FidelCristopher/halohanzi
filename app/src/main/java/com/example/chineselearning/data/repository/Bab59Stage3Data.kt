@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u59_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你很勇敢！",
+        targetPinyin = "Nǐ hěn yǒnggǎn!",
+        targetTranslation = "Kamu sangat berani!",
+        dialogueSpeakerText = "我敢一个人去。",
+        dialogueSpeakerPinyin = "Wǒ gǎn yígèrén qù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("勇敢！:yǒnggǎn!", "你:Nǐ", "很:hěn"),
+        correctAnswer = "你,很,勇敢！",
+        audioToSpeak = "你很勇敢！"
+    ),
+    Exercise(
+        id = "u59_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我敢一个人去。",
+        targetPinyin = "Wǒ gǎn yígèrén qù.",
+        targetTranslation = "Saya berani pergi sendirian.",
+        dialogueSpeakerText = "你很勇敢！",
+        dialogueSpeakerPinyin = "Nǐ hěn yǒnggǎn!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "去。:qù.", "一个人:yígèrén", "敢:gǎn"),
+        correctAnswer = "我,敢,一个人,去。",
+        audioToSpeak = "我敢一个人去。"
+    ),
+    Exercise(
+        id = "u59_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你很勇敢！",
+        targetPinyin = "Nǐ hěn yǒnggǎn!",
+        targetTranslation = "Kamu sangat berani!",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "勇敢！:yǒnggǎn!", "很:hěn", "我:Wǒ"),
+        correctAnswer = "你,勇敢！",
+        audioToSpeak = "你很勇敢！"
+    ),
+    Exercise(
+        id = "u59_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我敢一个人去。",
+        targetPinyin = "Wǒ gǎn yígèrén qù.",
+        targetTranslation = "Saya berani pergi sendirian.",
+        sentenceWithBlank = "____ 敢 一个人 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "去。:qù.", "一个人:yígèrén", "敢:gǎn"),
+        correctAnswer = "我,去。",
+        audioToSpeak = "我敢一个人去。"
+    ),
+    Exercise(
         id = "u59_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

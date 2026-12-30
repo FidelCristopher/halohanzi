@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab59Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u59_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她的性格很好。",
+        targetPinyin = "Tā de xìnggé hěn hǎo.",
+        targetTranslation = "Kepribadiannya sangat baik.",
+        dialogueSpeakerText = "他的脾气很好。",
+        dialogueSpeakerPinyin = "Tā de píqi hěn hǎo.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("的:de", "性格:xìnggé", "好。:hǎo.", "她:Tā", "很:hěn"),
+        correctAnswer = "她,的,性格,很,好。",
+        audioToSpeak = "她的性格很好。"
+    ),
+    Exercise(
+        id = "u59_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的脾气很好。",
+        targetPinyin = "Tā de píqi hěn hǎo.",
+        targetTranslation = "Wataknya sangat sabar.",
+        dialogueSpeakerText = "她的性格很好。",
+        dialogueSpeakerPinyin = "Tā de xìnggé hěn hǎo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "脾气:píqi", "好。:hǎo.", "很:hěn", "他:Tā"),
+        correctAnswer = "他,的,脾气,很,好。",
+        audioToSpeak = "他的脾气很好。"
+    ),
+    Exercise(
+        id = "u59_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她的性格很好。",
+        targetPinyin = "Tā de xìnggé hěn hǎo.",
+        targetTranslation = "Kepribadiannya sangat baik.",
+        sentenceWithBlank = "____ 的 性格 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "好。:hǎo.", "的:de", "性格:xìnggé"),
+        correctAnswer = "她,好。",
+        audioToSpeak = "她的性格很好。"
+    ),
+    Exercise(
+        id = "u59_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的脾气很好。",
+        targetPinyin = "Tā de píqi hěn hǎo.",
+        targetTranslation = "Wataknya sangat sabar.",
+        sentenceWithBlank = "____ 的 脾气 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "好。:hǎo.", "的:de", "脾气:píqi"),
+        correctAnswer = "他,好。",
+        audioToSpeak = "他的脾气很好。"
+    ),
+    Exercise(
         id = "u59_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab103Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u103_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请按一下门铃。",
+        targetPinyin = "Qǐng àn yíxià ménlíng.",
+        targetTranslation = "Tolong tekan bel pintu sebentar.",
+        dialogueSpeakerText = "这事别管了。",
+        dialogueSpeakerPinyin = "Zhè shì bié guǎn le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一下:yíxià", "按:àn", "请:Qǐng", "门铃。:ménlíng."),
+        correctAnswer = "请,按,一下,门铃。",
+        audioToSpeak = "请按一下门铃。"
+    ),
+    Exercise(
+        id = "u103_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这事别管了。",
+        targetPinyin = "Zhè shì bié guǎn le.",
+        targetTranslation = "Urusan ini tidak usah diurus lagi.",
+        dialogueSpeakerText = "请按一下门铃。",
+        dialogueSpeakerPinyin = "Qǐng àn yíxià ménlíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别:bié", "管:guǎn", "事:shì", "了。:le.", "这:Zhè"),
+        correctAnswer = "这,事,别,管,了。",
+        audioToSpeak = "这事别管了。"
+    ),
+    Exercise(
+        id = "u103_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请按一下门铃。",
+        targetPinyin = "Qǐng àn yíxià ménlíng.",
+        targetTranslation = "Tolong tekan bel pintu sebentar.",
+        sentenceWithBlank = "____ 按 一下 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "门铃。:ménlíng.", "一下:yíxià", "按:àn"),
+        correctAnswer = "请,门铃。",
+        audioToSpeak = "请按一下门铃。"
+    ),
+    Exercise(
+        id = "u103_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这事别管了。",
+        targetPinyin = "Zhè shì bié guǎn le.",
+        targetTranslation = "Urusan ini tidak usah diurus lagi.",
+        sentenceWithBlank = "____ 事 别 管 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "了。:le.", "别:bié", "管:guǎn"),
+        correctAnswer = "这,了。",
+        audioToSpeak = "这事别管了。"
+    ),
+    Exercise(
         id = "u103_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab24Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u24_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "教室里非常明亮",
+        targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
+        targetTranslation = "Di dalam ruang kelas sangat terang.",
+        dialogueSpeakerText = "九月一号开学",
+        dialogueSpeakerPinyin = "Jiǔ yuè yī hào kāixué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("非常:fēicháng", "明亮:míngliàng", "教室:Jiàoshì", "里:lǐ"),
+        correctAnswer = "教室,里,非常,明亮",
+        audioToSpeak = "教室里非常明亮。"
+    ),
+    Exercise(
+        id = "u24_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "九月一号开学",
+        targetPinyin = "Jiǔ yuè yī hào kāixué",
+        targetTranslation = "Tanggal satu September masuk sekolah.",
+        dialogueSpeakerText = "教室里非常明亮",
+        dialogueSpeakerPinyin = "Jiàoshì lǐ fēicháng míngliàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("九:Jiǔ", "号:hào", "月:yuè", "一:yī", "开学:kāixué"),
+        correctAnswer = "九,月,一,号,开学",
+        audioToSpeak = "九月一号开学。"
+    ),
+    Exercise(
+        id = "u24_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "教室里非常明亮",
+        targetPinyin = "Jiàoshì lǐ fēicháng míngliàng",
+        targetTranslation = "Di dalam ruang kelas sangat terang.",
+        sentenceWithBlank = "____ 里 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("教室:Jiàoshì", "明亮:míngliàng", "非常:fēicháng", "里:lǐ"),
+        correctAnswer = "教室,明亮",
+        audioToSpeak = "教室里非常明亮。"
+    ),
+    Exercise(
+        id = "u24_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "九月一号开学",
+        targetPinyin = "Jiǔ yuè yī hào kāixué",
+        targetTranslation = "Tanggal satu September masuk sekolah.",
+        sentenceWithBlank = "____ 月 一 号 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("九:Jiǔ", "开学:kāixué", "号:hào", "月:yuè"),
+        correctAnswer = "九,开学",
+        audioToSpeak = "九月一号开学。"
+    ),
+    Exercise(
         id = "u24_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

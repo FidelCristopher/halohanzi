@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab58Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u58_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请你不要伤心。",
+        targetPinyin = "Qǐng nǐ búyào shāngxīn.",
+        targetTranslation = "Tolong jangan bersedih.",
+        dialogueSpeakerText = "他失去了工作。",
+        dialogueSpeakerPinyin = "Tā shīqù le gōngzuò.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不要:búyào", "你:nǐ", "伤心。:shāngxīn.", "请:Qǐng"),
+        correctAnswer = "请,你,不要,伤心。",
+        audioToSpeak = "请你不要伤心。"
+    ),
+    Exercise(
+        id = "u58_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他失去了工作。",
+        targetPinyin = "Tā shīqù le gōngzuò.",
+        targetTranslation = "Dia kehilangan pekerjaannya.",
+        dialogueSpeakerText = "请你不要伤心。",
+        dialogueSpeakerPinyin = "Qǐng nǐ búyào shāngxīn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("工作。:gōngzuò.", "了:le", "失去:shīqù", "他:Tā"),
+        correctAnswer = "他,失去,了,工作。",
+        audioToSpeak = "他失去了工作。"
+    ),
+    Exercise(
+        id = "u58_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请你不要伤心。",
+        targetPinyin = "Qǐng nǐ búyào shāngxīn.",
+        targetTranslation = "Tolong jangan bersedih.",
+        sentenceWithBlank = "____ 你 不要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "伤心。:shāngxīn.", "不要:búyào", "你:nǐ"),
+        correctAnswer = "请,伤心。",
+        audioToSpeak = "请你不要伤心。"
+    ),
+    Exercise(
+        id = "u58_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他失去了工作。",
+        targetPinyin = "Tā shīqù le gōngzuò.",
+        targetTranslation = "Dia kehilangan pekerjaannya.",
+        sentenceWithBlank = "____ 失去 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "工作。:gōngzuò.", "了:le", "失去:shīqù"),
+        correctAnswer = "他,工作。",
+        audioToSpeak = "他失去了工作。"
+    ),
+    Exercise(
         id = "u58_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

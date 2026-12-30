@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab107Stage8Part1Exercises = listOf(
     Exercise(
+        id = "u107_s8_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "冬天容易得流感。",
+        targetPinyin = "Dōngtiān róngyì dé liúgǎn.",
+        targetTranslation = "Musim dingin mudah terkena flu.",
+        dialogueSpeakerText = "主要内容如下。",
+        dialogueSpeakerPinyin = "Zhǔyào nèiróng rúxià.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("得:dé", "容易:róngyì", "流感。:liúgǎn.", "冬天:Dōngtiān"),
+        correctAnswer = "冬天,容易,得,流感。",
+        audioToSpeak = "冬天容易得流感。"
+    ),
+    Exercise(
+        id = "u107_s8_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "主要内容如下。",
+        targetPinyin = "Zhǔyào nèiróng rúxià.",
+        targetTranslation = "Isi utamanya adalah sebagai berikut.",
+        dialogueSpeakerText = "冬天容易得流感。",
+        dialogueSpeakerPinyin = "Dōngtiān róngyì dé liúgǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("内容:nèiróng", "如下。:rúxià.", "主要:Zhǔyào"),
+        correctAnswer = "主要,内容,如下。",
+        audioToSpeak = "主要内容如下。"
+    ),
+    Exercise(
+        id = "u107_s8_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "冬天容易得流感。",
+        targetPinyin = "Dōngtiān róngyì dé liúgǎn.",
+        targetTranslation = "Musim dingin mudah terkena flu.",
+        sentenceWithBlank = "____ 容易 得 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("冬天:Dōngtiān", "流感。:liúgǎn.", "得:dé", "容易:róngyì"),
+        correctAnswer = "冬天,流感。",
+        audioToSpeak = "冬天容易得流感。"
+    ),
+    Exercise(
+        id = "u107_s8_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "主要内容如下。",
+        targetPinyin = "Zhǔyào nèiróng rúxià.",
+        targetTranslation = "Isi utamanya adalah sebagai berikut.",
+        sentenceWithBlank = "____ 内容 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("主要:Zhǔyào", "如下。:rúxià.", "内容:nèiróng", "得:dé"),
+        correctAnswer = "主要,如下。",
+        audioToSpeak = "主要内容如下。"
+    ),
+    Exercise(
         id = "u107_s8_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

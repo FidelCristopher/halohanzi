@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab54Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u54_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我几乎每天都喝绿茶",
+        targetPinyin = "Wǒ jīhū měitiān dōuhē lǜchá",
+        targetTranslation = "Saya hampir setiap hari minum teh hijau.",
+        dialogueSpeakerText = "下雨天路滑最好慢点开车",
+        dialogueSpeakerPinyin = "Xiàyǔtiān lùhuá zuìhǎo màndiǎn kāichē",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("几乎:jīhū", "我:Wǒ", "都喝:dōuhē", "绿茶:lǜchá", "每天:měitiān"),
+        correctAnswer = "我,几乎,每天,都喝,绿茶",
+        audioToSpeak = "我几乎每天都喝绿茶。"
+    ),
+    Exercise(
+        id = "u54_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "下雨天路滑最好慢点开车",
+        targetPinyin = "Xiàyǔtiān lùhuá zuìhǎo màndiǎn kāichē",
+        targetTranslation = "Hari hujan jalan licin, sebaiknya menyetir lebih pelan.",
+        dialogueSpeakerText = "我几乎每天都喝绿茶",
+        dialogueSpeakerPinyin = "Wǒ jīhū měitiān dōuhē lǜchá",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("最好:zuìhǎo", "下雨天:Xiàyǔtiān", "慢点:màndiǎn", "路滑:lùhuá", "开车:kāichē"),
+        correctAnswer = "下雨天,路滑,最好,慢点,开车",
+        audioToSpeak = "下雨天路滑最好慢点开车。"
+    ),
+    Exercise(
+        id = "u54_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我几乎每天都喝绿茶",
+        targetPinyin = "Wǒ jīhū měitiān dōuhē lǜchá",
+        targetTranslation = "Saya hampir setiap hari minum teh hijau.",
+        sentenceWithBlank = "____ 几乎 每天 都喝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "绿茶:lǜchá", "几乎:jīhū", "都喝:dōuhē"),
+        correctAnswer = "我,绿茶",
+        audioToSpeak = "我几乎每天都喝绿茶。"
+    ),
+    Exercise(
+        id = "u54_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "下雨天路滑最好慢点开车",
+        targetPinyin = "Xiàyǔtiān lùhuá zuìhǎo màndiǎn kāichē",
+        targetTranslation = "Hari hujan jalan licin, sebaiknya menyetir lebih pelan.",
+        sentenceWithBlank = "____ 路滑 最好 慢点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("下雨天:Xiàyǔtiān", "开车:kāichē", "最好:zuìhǎo", "慢点:màndiǎn"),
+        correctAnswer = "下雨天,开车",
+        audioToSpeak = "下雨天路滑最好慢点开车。"
+    ),
+    Exercise(
         id = "u54_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

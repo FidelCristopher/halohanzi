@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab248Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u248_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "各地官员来到这里交流城市建设经验",
+        targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
+        targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+        dialogueSpeakerText = "联合国总部位于美国纽约市",
+        dialogueSpeakerPinyin = "Liánhéguó zǒngbù wèiyú Měiguó Niǔyuēshì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("城市:chéngshì", "经验:jīngyàn", "交流:jiāoliú", "建设:jiànshè", "这里:zhèlǐ", "各地:Gèdì", "来到:láidào", "官员:guānyuán"),
+        correctAnswer = "各地,官员,来到,这里,交流,城市,建设,经验",
+        audioToSpeak = "各地官员来到这里交流城市建设经验。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "联合国总部位于美国纽约市",
+        targetPinyin = "Liánhéguó zǒngbù wèiyú Měiguó Niǔyuēshì",
+        targetTranslation = "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
+        dialogueSpeakerText = "各地官员来到这里交流城市建设经验",
+        dialogueSpeakerPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("联合国:Liánhéguó", "纽约市:Niǔyuēshì", "位于:wèiyú", "总部:zǒngbù", "美国:Měiguó"),
+        correctAnswer = "联合国,总部,位于,美国,纽约市",
+        audioToSpeak = "联合国总部位于美国纽约市。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "各地官员来到这里交流城市建设经验",
+        targetPinyin = "Gèdì guānyuán láidào zhèlǐ jiāoliú chéngshì jiànshè jīngyàn",
+        targetTranslation = "Pejabat dari berbagai daerah datang berbagi pengalaman pembangunan kota.",
+        sentenceWithBlank = "____ 官员 来到 这里 交流 城市 建设 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("各地:Gèdì", "经验:jīngyàn", "城市:chéngshì", "交流:jiāoliú"),
+        correctAnswer = "各地,经验",
+        audioToSpeak = "各地官员来到这里交流城市建设经验。"
+    ),
+    Exercise(
+        id = "u248_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "联合国总部位于美国纽约市",
+        targetPinyin = "Liánhéguó zǒngbù wèiyú Měiguó Niǔyuēshì",
+        targetTranslation = "Markas besar Perserikatan Bangsa-Bangsa terletak di kota New York.",
+        sentenceWithBlank = "____ 总部 位于 美国 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("联合国:Liánhéguó", "纽约市:Niǔyuēshì", "位于:wèiyú", "总部:zǒngbù"),
+        correctAnswer = "联合国,纽约市",
+        audioToSpeak = "联合国总部位于美国纽约市。"
+    ),
+    Exercise(
         id = "u248_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

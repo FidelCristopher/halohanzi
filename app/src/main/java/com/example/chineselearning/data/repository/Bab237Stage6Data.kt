@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab237Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u237_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大学四年是我最美好的青春",
+        targetPinyin = "Dàxué sìnián shì wǒ zuì měihǎo de qīngchūn",
+        targetTranslation = "Empat tahun kuliah adalah masa muda terindah saya.",
+        dialogueSpeakerText = "这座寺庙建于公元五百年左右",
+        dialogueSpeakerPinyin = "Zhèzuò sìmiào jiànyú gōngyuán wǔbǎi nián zuǒyòu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("青春:qīngchūn", "我:wǒ", "大学:Dàxué", "最:zuì", "是:shì", "的:de", "美好:měihǎo", "四年:sìnián"),
+        correctAnswer = "大学,四年,是,我,最,美好,的,青春",
+        audioToSpeak = "大学四年是我最美好的青春。"
+    ),
+    Exercise(
+        id = "u237_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这座寺庙建于公元五百年左右",
+        targetPinyin = "Zhèzuò sìmiào jiànyú gōngyuán wǔbǎi nián zuǒyòu",
+        targetTranslation = "Kuil ini dibangun sekitar tahun lima ratus Masehi.",
+        dialogueSpeakerText = "大学四年是我最美好的青春",
+        dialogueSpeakerPinyin = "Dàxué sìnián shì wǒ zuì měihǎo de qīngchūn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("寺庙:sìmiào", "公元:gōngyuán", "五百:wǔbǎi", "这座:Zhèzuò", "建于:jiànyú", "年:nián", "左右:zuǒyòu"),
+        correctAnswer = "这座,寺庙,建于,公元,五百,年,左右",
+        audioToSpeak = "这座寺庙建于公元五百年左右。"
+    ),
+    Exercise(
+        id = "u237_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大学四年是我最美好的青春",
+        targetPinyin = "Dàxué sìnián shì wǒ zuì měihǎo de qīngchūn",
+        targetTranslation = "Empat tahun kuliah adalah masa muda terindah saya.",
+        sentenceWithBlank = "____ 四年 是 我 最 美好 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大学:Dàxué", "青春:qīngchūn", "我:wǒ", "最:zuì"),
+        correctAnswer = "大学,青春",
+        audioToSpeak = "大学四年是我最美好的青春。"
+    ),
+    Exercise(
+        id = "u237_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这座寺庙建于公元五百年左右",
+        targetPinyin = "Zhèzuò sìmiào jiànyú gōngyuán wǔbǎi nián zuǒyòu",
+        targetTranslation = "Kuil ini dibangun sekitar tahun lima ratus Masehi.",
+        sentenceWithBlank = "____ 寺庙 建于 公元 五百 年 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这座:Zhèzuò", "左右:zuǒyòu", "寺庙:sìmiào", "公元:gōngyuán"),
+        correctAnswer = "这座,左右",
+        audioToSpeak = "这座寺庙建于公元五百年左右。"
+    ),
+    Exercise(
         id = "u237_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

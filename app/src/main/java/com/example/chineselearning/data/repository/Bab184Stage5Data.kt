@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab184Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u184_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他缺乏工作经验。",
+        targetPinyin = "Tā quēfá gōngzuò jīngyàn.",
+        targetTranslation = "Ia kekurangan pengalaman kerja.",
+        dialogueSpeakerText = "我欠他十块钱。",
+        dialogueSpeakerPinyin = "Wǒ qiàn tā shí kuàiqián.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("工作:gōngzuò", "他:Tā", "缺乏:quēfá", "经验。:jīngyàn."),
+        correctAnswer = "他,缺乏,工作,经验。",
+        audioToSpeak = "他缺乏工作经验。"
+    ),
+    Exercise(
+        id = "u184_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我欠他十块钱。",
+        targetPinyin = "Wǒ qiàn tā shí kuàiqián.",
+        targetTranslation = "Saya berutang sepuluh yuan padanya.",
+        dialogueSpeakerText = "他缺乏工作经验。",
+        dialogueSpeakerPinyin = "Tā quēfá gōngzuò jīngyàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("十:shí", "他:tā", "块钱。:kuàiqián.", "欠:qiàn", "我:Wǒ"),
+        correctAnswer = "我,欠,他,十,块钱。",
+        audioToSpeak = "我欠他十块钱。"
+    ),
+    Exercise(
+        id = "u184_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他缺乏工作经验。",
+        targetPinyin = "Tā quēfá gōngzuò jīngyàn.",
+        targetTranslation = "Ia kekurangan pengalaman kerja.",
+        sentenceWithBlank = "____ 缺乏 工作 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "经验。:jīngyàn.", "工作:gōngzuò", "缺乏:quēfá"),
+        correctAnswer = "他,经验。",
+        audioToSpeak = "他缺乏工作经验。"
+    ),
+    Exercise(
+        id = "u184_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我欠他十块钱。",
+        targetPinyin = "Wǒ qiàn tā shí kuàiqián.",
+        targetTranslation = "Saya berutang sepuluh yuan padanya.",
+        sentenceWithBlank = "____ 欠 他 十 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "块钱。:kuàiqián.", "十:shí", "他:tā"),
+        correctAnswer = "我,块钱。",
+        audioToSpeak = "我欠他十块钱。"
+    ),
+    Exercise(
         id = "u184_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

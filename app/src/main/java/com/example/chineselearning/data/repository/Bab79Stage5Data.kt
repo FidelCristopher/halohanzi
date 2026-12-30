@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab79Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u79_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你做得真棒！",
+        targetPinyin = "Nǐ zuò de zhēn bàng!",
+        targetTranslation = "Kamu melakukannya dengan sangat hebat!",
+        dialogueSpeakerText = "他的中文很厉害。",
+        dialogueSpeakerPinyin = "Tā de Zhōngwén hěn lìhai.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:Nǐ", "棒！:bàng!", "真:zhēn", "做:zuò", "得:de"),
+        correctAnswer = "你,做,得,真,棒！",
+        audioToSpeak = "你做得真棒！"
+    ),
+    Exercise(
+        id = "u79_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他的中文很厉害。",
+        targetPinyin = "Tā de Zhōngwén hěn lìhai.",
+        targetTranslation = "Bahasa Mandarinnya sangat hebat.",
+        dialogueSpeakerText = "你做得真棒！",
+        dialogueSpeakerPinyin = "Nǐ zuò de zhēn bàng!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "厉害。:lìhai.", "中文:Zhōngwén", "很:hěn", "的:de"),
+        correctAnswer = "他,的,中文,很,厉害。",
+        audioToSpeak = "他的中文很厉害。"
+    ),
+    Exercise(
+        id = "u79_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你做得真棒！",
+        targetPinyin = "Nǐ zuò de zhēn bàng!",
+        targetTranslation = "Kamu melakukannya dengan sangat hebat!",
+        sentenceWithBlank = "____ 做 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "棒！:bàng!", "真:zhēn", "做:zuò"),
+        correctAnswer = "你,棒！",
+        audioToSpeak = "你做得真棒！"
+    ),
+    Exercise(
+        id = "u79_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他的中文很厉害。",
+        targetPinyin = "Tā de Zhōngwén hěn lìhai.",
+        targetTranslation = "Bahasa Mandarinnya sangat hebat.",
+        sentenceWithBlank = "____ 的 中文 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "厉害。:lìhai.", "中文:Zhōngwén", "很:hěn"),
+        correctAnswer = "他,厉害。",
+        audioToSpeak = "他的中文很厉害。"
+    ),
+    Exercise(
         id = "u79_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

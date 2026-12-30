@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab25Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u25_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "坐久了起来动一动",
+        targetPinyin = "Zuòjiǔ le qǐlái dòngyí dòng",
+        targetTranslation = "Sudah lama duduk, berdirilah bergerak sebentar.",
+        dialogueSpeakerText = "今天爬山有点儿累",
+        dialogueSpeakerPinyin = "Jīntiān páshān yǒudiǎnr lèi",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("坐久:Zuòjiǔ", "动一:dòngyí", "了:le", "动:dòng", "起来:qǐlái"),
+        correctAnswer = "坐久,了,起来,动一,动",
+        audioToSpeak = "坐久了起来动一动。"
+    ),
+    Exercise(
+        id = "u25_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天爬山有点儿累",
+        targetPinyin = "Jīntiān páshān yǒudiǎnr lèi",
+        targetTranslation = "Hari ini mendaki gunung agak lelah.",
+        dialogueSpeakerText = "坐久了起来动一动",
+        dialogueSpeakerPinyin = "Zuòjiǔ le qǐlái dòngyí dòng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有点儿:yǒudiǎnr", "爬山:páshān", "累:lèi", "今天:Jīntiān"),
+        correctAnswer = "今天,爬山,有点儿,累",
+        audioToSpeak = "今天爬山有点儿累。"
+    ),
+    Exercise(
+        id = "u25_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "坐久了起来动一动",
+        targetPinyin = "Zuòjiǔ le qǐlái dòngyí dòng",
+        targetTranslation = "Sudah lama duduk, berdirilah bergerak sebentar.",
+        sentenceWithBlank = "____ 了 起来 动一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("坐久:Zuòjiǔ", "动:dòng", "动一:dòngyí", "了:le"),
+        correctAnswer = "坐久,动",
+        audioToSpeak = "坐久了起来动一动。"
+    ),
+    Exercise(
+        id = "u25_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天爬山有点儿累",
+        targetPinyin = "Jīntiān páshān yǒudiǎnr lèi",
+        targetTranslation = "Hari ini mendaki gunung agak lelah.",
+        sentenceWithBlank = "____ 爬山 有点儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "累:lèi", "有点儿:yǒudiǎnr", "爬山:páshān"),
+        correctAnswer = "今天,累",
+        audioToSpeak = "今天爬山有点儿累。"
+    ),
+    Exercise(
         id = "u25_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

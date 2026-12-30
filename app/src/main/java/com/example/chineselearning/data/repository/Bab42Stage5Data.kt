@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u42_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "身体不舒服可以请假",
+        targetPinyin = "Shēntǐ bùshūfu kěyǐ qǐngjià",
+        targetTranslation = "Kalau kurang enak badan boleh izin cuti.",
+        dialogueSpeakerText = "这家酒店服务真周到",
+        dialogueSpeakerPinyin = "Zhèjiā jiǔdiàn fúwù zhēn zhōudào",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("请假:qǐngjià", "可以:kěyǐ", "身体:Shēntǐ", "不舒服:bùshūfu"),
+        correctAnswer = "身体,不舒服,可以,请假",
+        audioToSpeak = "身体不舒服可以请假。"
+    ),
+    Exercise(
+        id = "u42_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家酒店服务真周到",
+        targetPinyin = "Zhèjiā jiǔdiàn fúwù zhēn zhōudào",
+        targetTranslation = "Pelayanan hotel ini sungguh sangat baik.",
+        dialogueSpeakerText = "身体不舒服可以请假",
+        dialogueSpeakerPinyin = "Shēntǐ bùshūfu kěyǐ qǐngjià",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("服务:fúwù", "周到:zhōudào", "这家:Zhèjiā", "真:zhēn", "酒店:jiǔdiàn"),
+        correctAnswer = "这家,酒店,服务,真,周到",
+        audioToSpeak = "这家酒店服务真周到。"
+    ),
+    Exercise(
+        id = "u42_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "身体不舒服可以请假",
+        targetPinyin = "Shēntǐ bùshūfu kěyǐ qǐngjià",
+        targetTranslation = "Kalau kurang enak badan boleh izin cuti.",
+        sentenceWithBlank = "____ 不舒服 可以 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("身体:Shēntǐ", "请假:qǐngjià", "可以:kěyǐ", "不舒服:bùshūfu"),
+        correctAnswer = "身体,请假",
+        audioToSpeak = "身体不舒服可以请假。"
+    ),
+    Exercise(
+        id = "u42_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家酒店服务真周到",
+        targetPinyin = "Zhèjiā jiǔdiàn fúwù zhēn zhōudào",
+        targetTranslation = "Pelayanan hotel ini sungguh sangat baik.",
+        sentenceWithBlank = "____ 酒店 服务 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这家:Zhèjiā", "周到:zhōudào", "服务:fúwù", "真:zhēn"),
+        correctAnswer = "这家,周到",
+        audioToSpeak = "这家酒店服务真周到。"
+    ),
+    Exercise(
         id = "u42_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

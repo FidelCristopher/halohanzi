@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab83Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u83_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "长城非常著名。",
+        targetPinyin = "Chángchéng fēicháng zhùmíng.",
+        targetTranslation = "Tembok Besar sangat terkenal.",
+        dialogueSpeakerText = "这里有很多景点。",
+        dialogueSpeakerPinyin = "Zhèlǐ yǒu hěnduō jǐngdiǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("长城:Chángchéng", "非常:fēicháng", "著名。:zhùmíng."),
+        correctAnswer = "长城,非常,著名。",
+        audioToSpeak = "长城非常著名。"
+    ),
+    Exercise(
+        id = "u83_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里有很多景点。",
+        targetPinyin = "Zhèlǐ yǒu hěnduō jǐngdiǎn.",
+        targetTranslation = "Di sini ada banyak objek wisata.",
+        dialogueSpeakerText = "长城非常著名。",
+        dialogueSpeakerPinyin = "Chángchéng fēicháng zhùmíng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("有:yǒu", "这里:Zhèlǐ", "景点。:jǐngdiǎn.", "很多:hěnduō"),
+        correctAnswer = "这里,有,很多,景点。",
+        audioToSpeak = "这里有很多景点。"
+    ),
+    Exercise(
+        id = "u83_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "长城非常著名。",
+        targetPinyin = "Chángchéng fēicháng zhùmíng.",
+        targetTranslation = "Tembok Besar sangat terkenal.",
+        sentenceWithBlank = "____ 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("长城:Chángchéng", "著名。:zhùmíng.", "非常:fēicháng", "有:yǒu"),
+        correctAnswer = "长城,著名。",
+        audioToSpeak = "长城非常著名。"
+    ),
+    Exercise(
+        id = "u83_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里有很多景点。",
+        targetPinyin = "Zhèlǐ yǒu hěnduō jǐngdiǎn.",
+        targetTranslation = "Di sini ada banyak objek wisata.",
+        sentenceWithBlank = "____ 有 很多 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "景点。:jǐngdiǎn.", "有:yǒu", "很多:hěnduō"),
+        correctAnswer = "这里,景点。",
+        audioToSpeak = "这里有很多景点。"
+    ),
+    Exercise(
         id = "u83_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

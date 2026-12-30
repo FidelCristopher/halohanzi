@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab214Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u214_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈戴上这条珍珠项链显得很优雅",
+        targetPinyin = "Māma dài shàng zhè tiáo zhēnzhū xiàngliàn xiǎnde hěn yōuyǎ",
+        targetTranslation = "Ibu memakai kalung mutiara ini tampak sangat anggun.",
+        dialogueSpeakerText = "商场一楼有许多知名珠宝品牌",
+        dialogueSpeakerPinyin = "Shāngchǎng yīlóu yǒu xǔduō zhīmíng zhūbǎo pǐnpái",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("戴:dài", "妈妈:Māma", "条:tiáo", "珍珠:zhēnzhū", "优雅:yōuyǎ", "这:zhè", "很:hěn", "项链:xiàngliàn", "上:shàng", "显得:xiǎnde"),
+        correctAnswer = "妈妈,戴,上,这,条,珍珠,项链,显得,很,优雅",
+        audioToSpeak = "妈妈戴上这条珍珠项链显得很优雅"
+    ),
+    Exercise(
+        id = "u214_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "商场一楼有许多知名珠宝品牌",
+        targetPinyin = "Shāngchǎng yīlóu yǒu xǔduō zhīmíng zhūbǎo pǐnpái",
+        targetTranslation = "Di lantai satu mal ada banyak merek perhiasan ternama.",
+        dialogueSpeakerText = "妈妈戴上这条珍珠项链显得很优雅",
+        dialogueSpeakerPinyin = "Māma dài shàng zhè tiáo zhēnzhū xiàngliàn xiǎnde hěn yōuyǎ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("知名:zhīmíng", "商场:Shāngchǎng", "一楼:yīlóu", "许多:xǔduō", "珠宝:zhūbǎo", "有:yǒu", "品牌:pǐnpái"),
+        correctAnswer = "商场,一楼,有,许多,知名,珠宝,品牌",
+        audioToSpeak = "商场一楼有许多知名珠宝品牌"
+    ),
+    Exercise(
+        id = "u214_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈戴上这条珍珠项链显得很优雅",
+        targetPinyin = "Māma dài shàng zhè tiáo zhēnzhū xiàngliàn xiǎnde hěn yōuyǎ",
+        targetTranslation = "Ibu memakai kalung mutiara ini tampak sangat anggun.",
+        sentenceWithBlank = "____ 戴 上 这 条 珍珠 项链 显得 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "优雅:yōuyǎ", "戴:dài", "条:tiáo"),
+        correctAnswer = "妈妈,优雅",
+        audioToSpeak = "妈妈戴上这条珍珠项链显得很优雅"
+    ),
+    Exercise(
+        id = "u214_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "商场一楼有许多知名珠宝品牌",
+        targetPinyin = "Shāngchǎng yīlóu yǒu xǔduō zhīmíng zhūbǎo pǐnpái",
+        targetTranslation = "Di lantai satu mal ada banyak merek perhiasan ternama.",
+        sentenceWithBlank = "____ 一楼 有 许多 知名 珠宝 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("商场:Shāngchǎng", "品牌:pǐnpái", "知名:zhīmíng", "一楼:yīlóu"),
+        correctAnswer = "商场,品牌",
+        audioToSpeak = "商场一楼有许多知名珠宝品牌"
+    ),
+    Exercise(
         id = "u214_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab168Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u168_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我碰见了老朋友。",
+        targetPinyin = "Wǒ pèngjiàn le lǎopéngyou.",
+        targetTranslation = "Saya kebetulan bertemu teman lama.",
+        dialogueSpeakerText = "乘务员很热情。",
+        dialogueSpeakerPinyin = "Chéngwùyuán hěn rèqíng.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:Wǒ", "碰见:pèngjiàn", "老朋友。:lǎopéngyou.", "了:le"),
+        correctAnswer = "我,碰见,了,老朋友。",
+        audioToSpeak = "我碰见了老朋友。"
+    ),
+    Exercise(
+        id = "u168_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "乘务员很热情。",
+        targetPinyin = "Chéngwùyuán hěn rèqíng.",
+        targetTranslation = "Kru perjalanan itu sangat ramah.",
+        dialogueSpeakerText = "我碰见了老朋友。",
+        dialogueSpeakerPinyin = "Wǒ pèngjiàn le lǎopéngyou.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "乘务员:Chéngwùyuán", "热情。:rèqíng."),
+        correctAnswer = "乘务员,很,热情。",
+        audioToSpeak = "乘务员很热情。"
+    ),
+    Exercise(
+        id = "u168_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我碰见了老朋友。",
+        targetPinyin = "Wǒ pèngjiàn le lǎopéngyou.",
+        targetTranslation = "Saya kebetulan bertemu teman lama.",
+        sentenceWithBlank = "____ 碰见 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "老朋友。:lǎopéngyou.", "碰见:pèngjiàn", "了:le"),
+        correctAnswer = "我,老朋友。",
+        audioToSpeak = "我碰见了老朋友。"
+    ),
+    Exercise(
+        id = "u168_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "乘务员很热情。",
+        targetPinyin = "Chéngwùyuán hěn rèqíng.",
+        targetTranslation = "Kru perjalanan itu sangat ramah.",
+        sentenceWithBlank = "____ 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("乘务员:Chéngwùyuán", "热情。:rèqíng.", "很:hěn", "我:Wǒ"),
+        correctAnswer = "乘务员,热情。",
+        audioToSpeak = "乘务员很热情。"
+    ),
+    Exercise(
         id = "u168_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

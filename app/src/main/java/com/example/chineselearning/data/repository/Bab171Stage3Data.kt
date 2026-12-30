@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab171Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u171_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里网络很快。",
+        targetPinyin = "Zhèlǐ wǎngluò hěn kuài.",
+        targetTranslation = "Jaringan internet di sini sangat cepat.",
+        dialogueSpeakerText = "我下载了音乐。",
+        dialogueSpeakerPinyin = "Wǒ xiàzài le yīnyuè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很:hěn", "快。:kuài.", "这里:Zhèlǐ", "网络:wǎngluò"),
+        correctAnswer = "这里,网络,很,快。",
+        audioToSpeak = "这里网络很快。"
+    ),
+    Exercise(
+        id = "u171_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我下载了音乐。",
+        targetPinyin = "Wǒ xiàzài le yīnyuè.",
+        targetTranslation = "Saya sudah mengunduh musik.",
+        dialogueSpeakerText = "这里网络很快。",
+        dialogueSpeakerPinyin = "Zhèlǐ wǎngluò hěn kuài.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("了:le", "下载:xiàzài", "音乐。:yīnyuè.", "我:Wǒ"),
+        correctAnswer = "我,下载,了,音乐。",
+        audioToSpeak = "我下载了音乐。"
+    ),
+    Exercise(
+        id = "u171_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里网络很快。",
+        targetPinyin = "Zhèlǐ wǎngluò hěn kuài.",
+        targetTranslation = "Jaringan internet di sini sangat cepat.",
+        sentenceWithBlank = "____ 网络 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "快。:kuài.", "很:hěn", "网络:wǎngluò"),
+        correctAnswer = "这里,快。",
+        audioToSpeak = "这里网络很快。"
+    ),
+    Exercise(
+        id = "u171_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我下载了音乐。",
+        targetPinyin = "Wǒ xiàzài le yīnyuè.",
+        targetTranslation = "Saya sudah mengunduh musik.",
+        sentenceWithBlank = "____ 下载 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "音乐。:yīnyuè.", "了:le", "下载:xiàzài"),
+        correctAnswer = "我,音乐。",
+        audioToSpeak = "我下载了音乐。"
+    ),
+    Exercise(
         id = "u171_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

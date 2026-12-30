@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab27Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u27_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢上网查资料",
+        targetPinyin = "Wǒ xǐhuan shàngwǎng chá zīliào",
+        targetTranslation = "Saya suka mencari materi di internet.",
+        dialogueSpeakerText = "网上买东西很方便",
+        dialogueSpeakerPinyin = "Wǎngshang mǎi dōngxi hěn fāngbiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "资料:zīliào", "查:chá", "上网:shàngwǎng", "我:Wǒ"),
+        correctAnswer = "我,喜欢,上网,查,资料",
+        audioToSpeak = "我喜欢上网查资料。"
+    ),
+    Exercise(
+        id = "u27_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "网上买东西很方便",
+        targetPinyin = "Wǎngshang mǎi dōngxi hěn fāngbiàn",
+        targetTranslation = "Belanja online sangat praktis.",
+        dialogueSpeakerText = "我喜欢上网查资料",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan shàngwǎng chá zīliào",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("方便:fāngbiàn", "买:mǎi", "东西:dōngxi", "网上:Wǎngshang", "很:hěn"),
+        correctAnswer = "网上,买,东西,很,方便",
+        audioToSpeak = "网上买东西很方便。"
+    ),
+    Exercise(
+        id = "u27_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢上网查资料",
+        targetPinyin = "Wǒ xǐhuan shàngwǎng chá zīliào",
+        targetTranslation = "Saya suka mencari materi di internet.",
+        sentenceWithBlank = "____ 喜欢 上网 查 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "资料:zīliào", "喜欢:xǐhuan", "查:chá"),
+        correctAnswer = "我,资料",
+        audioToSpeak = "我喜欢上网查资料。"
+    ),
+    Exercise(
+        id = "u27_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "网上买东西很方便",
+        targetPinyin = "Wǎngshang mǎi dōngxi hěn fāngbiàn",
+        targetTranslation = "Belanja online sangat praktis.",
+        sentenceWithBlank = "____ 买 东西 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("网上:Wǎngshang", "方便:fāngbiàn", "买:mǎi", "东西:dōngxi"),
+        correctAnswer = "网上,方便",
+        audioToSpeak = "网上买东西很方便。"
+    ),
+    Exercise(
         id = "u27_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

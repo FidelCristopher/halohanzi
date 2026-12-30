@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab275Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u275_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "去北极亲眼看一次极光是我的梦想",
+        targetPinyin = "Qùběijí qīnyǎn kàn yícì jíguāng shìwǒ de mèngxiǎng",
+        targetTranslation = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya.",
+        dialogueSpeakerText = "南极洲终年冰雪覆盖生活着可爱的企鹅",
+        dialogueSpeakerPinyin = "Nánjízhōu zhōngnián bīngxuě fùgài shēnghuó zhe kě'àide qǐ'é",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("去北极:Qùběijí", "极光:jíguāng", "一次:yícì", "是我:shìwǒ", "看:kàn", "梦想:mèngxiǎng", "的:de", "亲眼:qīnyǎn"),
+        correctAnswer = "去北极,亲眼,看,一次,极光,是我,的,梦想",
+        audioToSpeak = "去北极亲眼看一次极光是我的梦想。"
+    ),
+    Exercise(
+        id = "u275_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "南极洲终年冰雪覆盖生活着可爱的企鹅",
+        targetPinyin = "Nánjízhōu zhōngnián bīngxuě fùgài shēnghuó zhe kě'àide qǐ'é",
+        targetTranslation = "Antartika sepanjang tahun tertutup es dan dihuni penguin yang lucu.",
+        dialogueSpeakerText = "去北极亲眼看一次极光是我的梦想",
+        dialogueSpeakerPinyin = "Qùběijí qīnyǎn kàn yícì jíguāng shìwǒ de mèngxiǎng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("覆盖:fùgài", "生活:shēnghuó", "企鹅:qǐ'é", "冰雪:bīngxuě", "可爱的:kě'àide", "南极洲:Nánjízhōu", "终年:zhōngnián", "着:zhe"),
+        correctAnswer = "南极洲,终年,冰雪,覆盖,生活,着,可爱的,企鹅",
+        audioToSpeak = "南极洲终年冰雪覆盖生活着可爱的企鹅。"
+    ),
+    Exercise(
+        id = "u275_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "去北极亲眼看一次极光是我的梦想",
+        targetPinyin = "Qùběijí qīnyǎn kàn yícì jíguāng shìwǒ de mèngxiǎng",
+        targetTranslation = "Pergi ke Kutub Utara melihat aurora langsung adalah impian saya.",
+        sentenceWithBlank = "____ 亲眼 看 一次 极光 是我 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("去北极:Qùběijí", "梦想:mèngxiǎng", "极光:jíguāng", "一次:yícì"),
+        correctAnswer = "去北极,梦想",
+        audioToSpeak = "去北极亲眼看一次极光是我的梦想。"
+    ),
+    Exercise(
+        id = "u275_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "南极洲终年冰雪覆盖生活着可爱的企鹅",
+        targetPinyin = "Nánjízhōu zhōngnián bīngxuě fùgài shēnghuó zhe kě'àide qǐ'é",
+        targetTranslation = "Antartika sepanjang tahun tertutup es dan dihuni penguin yang lucu.",
+        sentenceWithBlank = "____ 终年 冰雪 覆盖 生活 着 可爱的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("南极洲:Nánjízhōu", "企鹅:qǐ'é", "覆盖:fùgài", "生活:shēnghuó"),
+        correctAnswer = "南极洲,企鹅",
+        audioToSpeak = "南极洲终年冰雪覆盖生活着可爱的企鹅。"
+    ),
+    Exercise(
         id = "u275_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

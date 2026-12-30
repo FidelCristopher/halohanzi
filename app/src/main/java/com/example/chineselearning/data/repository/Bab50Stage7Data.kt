@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u50_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "盼望已久的假期终于到了",
+        targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
+        targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
+        dialogueSpeakerText = "这件事不用花太久",
+        dialogueSpeakerPinyin = "Zhèjiàn shì búyòng huātài jiǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("到了:dàole", "已久的:yǐjiǔde", "假期:jiàqī", "终于:zhōngyú", "盼望:Pànwàng"),
+        correctAnswer = "盼望,已久的,假期,终于,到了",
+        audioToSpeak = "盼望已久的假期终于到了。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这件事不用花太久",
+        targetPinyin = "Zhèjiàn shì búyòng huātài jiǔ",
+        targetTranslation = "Urusan ini tidak perlu makan waktu terlalu lama.",
+        dialogueSpeakerText = "盼望已久的假期终于到了",
+        dialogueSpeakerPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("久:jiǔ", "事:shì", "花太:huātài", "这件:Zhèjiàn", "不用:búyòng"),
+        correctAnswer = "这件,事,不用,花太,久",
+        audioToSpeak = "这件事不用花太久。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "盼望已久的假期终于到了",
+        targetPinyin = "Pànwàng yǐjiǔde jiàqī zhōngyú dàole",
+        targetTranslation = "Liburan yang lama dinantikan akhirnya tiba.",
+        sentenceWithBlank = "____ 已久的 假期 终于 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("盼望:Pànwàng", "到了:dàole", "已久的:yǐjiǔde", "假期:jiàqī"),
+        correctAnswer = "盼望,到了",
+        audioToSpeak = "盼望已久的假期终于到了。"
+    ),
+    Exercise(
+        id = "u50_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这件事不用花太久",
+        targetPinyin = "Zhèjiàn shì búyòng huātài jiǔ",
+        targetTranslation = "Urusan ini tidak perlu makan waktu terlalu lama.",
+        sentenceWithBlank = "____ 事 不用 花太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这件:Zhèjiàn", "久:jiǔ", "事:shì", "花太:huātài"),
+        correctAnswer = "这件,久",
+        audioToSpeak = "这件事不用花太久。"
+    ),
+    Exercise(
         id = "u50_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

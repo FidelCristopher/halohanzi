@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab273Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u273_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "您好请问我应该怎么称呼您呢",
+        targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
+        targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+        dialogueSpeakerText = "十年没见老家已经变了全新的模样",
+        dialogueSpeakerPinyin = "Shínián méijiàn lǎojiā yǐjīng biànle quánxīnde múyàng",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("应该:yīnggāi", "您:nín", "称呼:chēnghu", "请问:qǐngwèn", "您好:Nínhǎo", "我:wǒ", "怎么:zěnme", "呢:ne"),
+        correctAnswer = "您好,请问,我,应该,怎么,称呼,您,呢",
+        audioToSpeak = "您好请问我应该怎么称呼您呢。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "十年没见老家已经变了全新的模样",
+        targetPinyin = "Shínián méijiàn lǎojiā yǐjīng biànle quánxīnde múyàng",
+        targetTranslation = "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
+        dialogueSpeakerText = "您好请问我应该怎么称呼您呢",
+        dialogueSpeakerPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("老家:lǎojiā", "已经:yǐjīng", "变了:biànle", "十年:Shínián", "全新的:quánxīnde", "没见:méijiàn", "模样:múyàng"),
+        correctAnswer = "十年,没见,老家,已经,变了,全新的,模样",
+        audioToSpeak = "十年没见老家已经变了全新的模样。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "您好请问我应该怎么称呼您呢",
+        targetPinyin = "Nínhǎo qǐngwèn wǒ yīnggāi zěnme chēnghu nín ne",
+        targetTranslation = "Halo permisi, bagaimana saya sebaiknya menyapa Anda?",
+        sentenceWithBlank = "____ 请问 我 应该 怎么 称呼 您 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("您好:Nínhǎo", "呢:ne", "应该:yīnggāi", "您:nín"),
+        correctAnswer = "您好,呢",
+        audioToSpeak = "您好请问我应该怎么称呼您呢。"
+    ),
+    Exercise(
+        id = "u273_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "十年没见老家已经变了全新的模样",
+        targetPinyin = "Shínián méijiàn lǎojiā yǐjīng biànle quánxīnde múyàng",
+        targetTranslation = "Sepuluh tahun tak berjumpa, kampung halaman sudah berubah wajah baru.",
+        sentenceWithBlank = "____ 没见 老家 已经 变了 全新的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("十年:Shínián", "模样:múyàng", "老家:lǎojiā", "已经:yǐjīng"),
+        correctAnswer = "十年,模样",
+        audioToSpeak = "十年没见老家已经变了全新的模样。"
+    ),
+    Exercise(
         id = "u273_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab160Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u160_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "超市今天在促销。",
+        targetPinyin = "Chāoshì jīntiān zài cùxiāo.",
+        targetTranslation = "Supermarket hari ini sedang promo.",
+        dialogueSpeakerText = "我推荐这本书。",
+        dialogueSpeakerPinyin = "Wǒ tuījiàn zhè běn shū.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("今天:jīntiān", "超市:Chāoshì", "在:zài", "促销。:cùxiāo."),
+        correctAnswer = "超市,今天,在,促销。",
+        audioToSpeak = "超市今天在促销。"
+    ),
+    Exercise(
+        id = "u160_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我推荐这本书。",
+        targetPinyin = "Wǒ tuījiàn zhè běn shū.",
+        targetTranslation = "Saya merekomendasikan buku ini.",
+        dialogueSpeakerText = "超市今天在促销。",
+        dialogueSpeakerPinyin = "Chāoshì jīntiān zài cùxiāo.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("本:běn", "书。:shū.", "这:zhè", "推荐:tuījiàn", "我:Wǒ"),
+        correctAnswer = "我,推荐,这,本,书。",
+        audioToSpeak = "我推荐这本书。"
+    ),
+    Exercise(
+        id = "u160_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "超市今天在促销。",
+        targetPinyin = "Chāoshì jīntiān zài cùxiāo.",
+        targetTranslation = "Supermarket hari ini sedang promo.",
+        sentenceWithBlank = "____ 今天 在 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("超市:Chāoshì", "促销。:cùxiāo.", "今天:jīntiān", "在:zài"),
+        correctAnswer = "超市,促销。",
+        audioToSpeak = "超市今天在促销。"
+    ),
+    Exercise(
+        id = "u160_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我推荐这本书。",
+        targetPinyin = "Wǒ tuījiàn zhè běn shū.",
+        targetTranslation = "Saya merekomendasikan buku ini.",
+        sentenceWithBlank = "____ 推荐 这 本 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "书。:shū.", "本:běn", "这:zhè"),
+        correctAnswer = "我,书。",
+        audioToSpeak = "我推荐这本书。"
+    ),
+    Exercise(
         id = "u160_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

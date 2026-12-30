@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab264Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u264_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "老师傅毫无保留地把手艺传授给徒弟",
+        targetPinyin = "Lǎo shīfu háowúbǎoliú debǎ shǒuyì chuánshòu gěi túdì",
+        targetTranslation = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun.",
+        dialogueSpeakerText = "这位体育解说员的现场解说非常专业",
+        dialogueSpeakerPinyin = "Zhèwèi tǐyù jiěshuōyuán de xiànchǎng jiěshuō fēicháng zhuānyè",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("老:Lǎo", "给:gěi", "师傅:shīfu", "毫无保留:háowúbǎoliú", "地把:debǎ", "传授:chuánshòu", "徒弟:túdì", "手艺:shǒuyì"),
+        correctAnswer = "老,师傅,毫无保留,地把,手艺,传授,给,徒弟",
+        audioToSpeak = "老师傅毫无保留地把手艺传授给徒弟。"
+    ),
+    Exercise(
+        id = "u264_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这位体育解说员的现场解说非常专业",
+        targetPinyin = "Zhèwèi tǐyù jiěshuōyuán de xiànchǎng jiěshuō fēicháng zhuānyè",
+        targetTranslation = "Ulasan langsung komentator olahraga ini sangat profesional.",
+        dialogueSpeakerText = "老师傅毫无保留地把手艺传授给徒弟",
+        dialogueSpeakerPinyin = "Lǎo shīfu háowúbǎoliú debǎ shǒuyì chuánshòu gěi túdì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("解说:jiěshuō", "专业:zhuānyè", "现场:xiànchǎng", "非常:fēicháng", "的:de", "这位:Zhèwèi", "解说员:jiěshuōyuán", "体育:tǐyù"),
+        correctAnswer = "这位,体育,解说员,的,现场,解说,非常,专业",
+        audioToSpeak = "这位体育解说员的现场解说非常专业。"
+    ),
+    Exercise(
+        id = "u264_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "老师傅毫无保留地把手艺传授给徒弟",
+        targetPinyin = "Lǎo shīfu háowúbǎoliú debǎ shǒuyì chuánshòu gěi túdì",
+        targetTranslation = "Pengrajin senior mengajarkan keahliannya kepada murid tanpa menyembunyikan apa pun.",
+        sentenceWithBlank = "____ 师傅 毫无保留 地把 手艺 传授 给 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("老:Lǎo", "徒弟:túdì", "给:gěi", "师傅:shīfu"),
+        correctAnswer = "老,徒弟",
+        audioToSpeak = "老师傅毫无保留地把手艺传授给徒弟。"
+    ),
+    Exercise(
+        id = "u264_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这位体育解说员的现场解说非常专业",
+        targetPinyin = "Zhèwèi tǐyù jiěshuōyuán de xiànchǎng jiěshuō fēicháng zhuānyè",
+        targetTranslation = "Ulasan langsung komentator olahraga ini sangat profesional.",
+        sentenceWithBlank = "____ 体育 解说员 的 现场 解说 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这位:Zhèwèi", "专业:zhuānyè", "解说:jiěshuō", "现场:xiànchǎng"),
+        correctAnswer = "这位,专业",
+        audioToSpeak = "这位体育解说员的现场解说非常专业。"
+    ),
+    Exercise(
         id = "u264_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

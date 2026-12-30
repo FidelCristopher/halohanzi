@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab55Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u55_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个人的想法都不同",
+        targetPinyin = "Měigèrén de xiǎngfǎ dōu bùtóng",
+        targetTranslation = "Pemikiran setiap orang berbeda-beda.",
+        dialogueSpeakerText = "除了这本你还要别的吗",
+        dialogueSpeakerPinyin = "Chúle zhèběn nǐháiyào biéde ma",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("不同:bùtóng", "每个人:Měigèrén", "想法:xiǎngfǎ", "都:dōu", "的:de"),
+        correctAnswer = "每个人,的,想法,都,不同",
+        audioToSpeak = "每个人的想法都不同。"
+    ),
+    Exercise(
+        id = "u55_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "除了这本你还要别的吗",
+        targetPinyin = "Chúle zhèběn nǐháiyào biéde ma",
+        targetTranslation = "Selain buku ini apakah kamu masih mau yang lain?",
+        dialogueSpeakerText = "每个人的想法都不同",
+        dialogueSpeakerPinyin = "Měigèrén de xiǎngfǎ dōu bùtóng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("别的:biéde", "吗:ma", "这本:zhèběn", "你还要:nǐháiyào", "除了:Chúle"),
+        correctAnswer = "除了,这本,你还要,别的,吗",
+        audioToSpeak = "除了这本你还要别的吗。"
+    ),
+    Exercise(
+        id = "u55_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个人的想法都不同",
+        targetPinyin = "Měigèrén de xiǎngfǎ dōu bùtóng",
+        targetTranslation = "Pemikiran setiap orang berbeda-beda.",
+        sentenceWithBlank = "____ 的 想法 都 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个人:Měigèrén", "不同:bùtóng", "想法:xiǎngfǎ", "都:dōu"),
+        correctAnswer = "每个人,不同",
+        audioToSpeak = "每个人的想法都不同。"
+    ),
+    Exercise(
+        id = "u55_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "除了这本你还要别的吗",
+        targetPinyin = "Chúle zhèběn nǐháiyào biéde ma",
+        targetTranslation = "Selain buku ini apakah kamu masih mau yang lain?",
+        sentenceWithBlank = "____ 这本 你还要 别的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("除了:Chúle", "吗:ma", "别的:biéde", "这本:zhèběn"),
+        correctAnswer = "除了,吗",
+        audioToSpeak = "除了这本你还要别的吗。"
+    ),
+    Exercise(
         id = "u55_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

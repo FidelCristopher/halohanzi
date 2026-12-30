@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab109Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u109_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "她很有个性。",
+        targetPinyin = "Tā hěn yǒu gèxìng.",
+        targetTranslation = "Dia sangat berkepribadian.",
+        dialogueSpeakerText = "他是历史人物。",
+        dialogueSpeakerPinyin = "Tā shì lìshǐ rénwù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("有:yǒu", "个性。:gèxìng.", "她:Tā", "很:hěn"),
+        correctAnswer = "她,很,有,个性。",
+        audioToSpeak = "她很有个性。"
+    ),
+    Exercise(
+        id = "u109_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是历史人物。",
+        targetPinyin = "Tā shì lìshǐ rénwù.",
+        targetTranslation = "Dia adalah tokoh sejarah.",
+        dialogueSpeakerText = "她很有个性。",
+        dialogueSpeakerPinyin = "Tā hěn yǒu gèxìng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("是:shì", "历史:lìshǐ", "他:Tā", "人物。:rénwù."),
+        correctAnswer = "他,是,历史,人物。",
+        audioToSpeak = "他是历史人物。"
+    ),
+    Exercise(
+        id = "u109_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "她很有个性。",
+        targetPinyin = "Tā hěn yǒu gèxìng.",
+        targetTranslation = "Dia sangat berkepribadian.",
+        sentenceWithBlank = "____ 很 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("她:Tā", "个性。:gèxìng.", "有:yǒu", "很:hěn"),
+        correctAnswer = "她,个性。",
+        audioToSpeak = "她很有个性。"
+    ),
+    Exercise(
+        id = "u109_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是历史人物。",
+        targetPinyin = "Tā shì lìshǐ rénwù.",
+        targetTranslation = "Dia adalah tokoh sejarah.",
+        sentenceWithBlank = "____ 是 历史 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "人物。:rénwù.", "是:shì", "历史:lìshǐ"),
+        correctAnswer = "他,人物。",
+        audioToSpeak = "他是历史人物。"
+    ),
+    Exercise(
         id = "u109_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

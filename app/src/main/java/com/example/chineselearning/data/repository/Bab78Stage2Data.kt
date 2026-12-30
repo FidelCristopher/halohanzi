@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab78Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u78_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我买了一本杂志。",
+        targetPinyin = "Wǒ mǎi le yìběn zázhì.",
+        targetTranslation = "Saya membeli sebuah majalah.",
+        dialogueSpeakerText = "今天的观众很多。",
+        dialogueSpeakerPinyin = "Jīntiān de guānzhòng hěnduō.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("一本:yìběn", "了:le", "杂志。:zázhì.", "买:mǎi", "我:Wǒ"),
+        correctAnswer = "我,买,了,一本,杂志。",
+        audioToSpeak = "我买了一本杂志。"
+    ),
+    Exercise(
+        id = "u78_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "今天的观众很多。",
+        targetPinyin = "Jīntiān de guānzhòng hěnduō.",
+        targetTranslation = "Penonton hari ini sangat banyak.",
+        dialogueSpeakerText = "我买了一本杂志。",
+        dialogueSpeakerPinyin = "Wǒ mǎi le yìběn zázhì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很多。:hěnduō.", "今天:Jīntiān", "的:de", "观众:guānzhòng"),
+        correctAnswer = "今天,的,观众,很多。",
+        audioToSpeak = "今天的观众很多。"
+    ),
+    Exercise(
+        id = "u78_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我买了一本杂志。",
+        targetPinyin = "Wǒ mǎi le yìběn zázhì.",
+        targetTranslation = "Saya membeli sebuah majalah.",
+        sentenceWithBlank = "____ 买 了 一本 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "杂志。:zázhì.", "一本:yìběn", "了:le"),
+        correctAnswer = "我,杂志。",
+        audioToSpeak = "我买了一本杂志。"
+    ),
+    Exercise(
+        id = "u78_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "今天的观众很多。",
+        targetPinyin = "Jīntiān de guānzhòng hěnduō.",
+        targetTranslation = "Penonton hari ini sangat banyak.",
+        sentenceWithBlank = "____ 的 观众 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("今天:Jīntiān", "很多。:hěnduō.", "的:de", "观众:guānzhòng"),
+        correctAnswer = "今天,很多。",
+        audioToSpeak = "今天的观众很多。"
+    ),
+    Exercise(
         id = "u78_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

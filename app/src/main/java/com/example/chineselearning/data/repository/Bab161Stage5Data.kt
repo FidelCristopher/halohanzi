@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab161Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u161_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里交通很便利。",
+        targetPinyin = "Zhèlǐ jiāotōng hěn biànlì.",
+        targetTranslation = "Transportasi di sini sangat praktis.",
+        dialogueSpeakerText = "我预订了房间。",
+        dialogueSpeakerPinyin = "Wǒ yùdìng le fángjiān.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这里:Zhèlǐ", "便利。:biànlì.", "交通:jiāotōng", "很:hěn"),
+        correctAnswer = "这里,交通,很,便利。",
+        audioToSpeak = "这里交通很便利。"
+    ),
+    Exercise(
+        id = "u161_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我预订了房间。",
+        targetPinyin = "Wǒ yùdìng le fángjiān.",
+        targetTranslation = "Saya sudah memesan kamar.",
+        dialogueSpeakerText = "这里交通很便利。",
+        dialogueSpeakerPinyin = "Zhèlǐ jiāotōng hěn biànlì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我:Wǒ", "房间。:fángjiān.", "预订:yùdìng", "了:le"),
+        correctAnswer = "我,预订,了,房间。",
+        audioToSpeak = "我预订了房间。"
+    ),
+    Exercise(
+        id = "u161_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里交通很便利。",
+        targetPinyin = "Zhèlǐ jiāotōng hěn biànlì.",
+        targetTranslation = "Transportasi di sini sangat praktis.",
+        sentenceWithBlank = "____ 交通 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "便利。:biànlì.", "交通:jiāotōng", "很:hěn"),
+        correctAnswer = "这里,便利。",
+        audioToSpeak = "这里交通很便利。"
+    ),
+    Exercise(
+        id = "u161_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我预订了房间。",
+        targetPinyin = "Wǒ yùdìng le fángjiān.",
+        targetTranslation = "Saya sudah memesan kamar.",
+        sentenceWithBlank = "____ 预订 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "房间。:fángjiān.", "预订:yùdìng", "了:le"),
+        correctAnswer = "我,房间。",
+        audioToSpeak = "我预订了房间。"
+    ),
+    Exercise(
         id = "u161_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

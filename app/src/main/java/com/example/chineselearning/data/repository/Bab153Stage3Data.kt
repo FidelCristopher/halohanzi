@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab153Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u153_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "宝宝会数数字了。",
+        targetPinyin = "Bǎobao huì shǔ shùzì le.",
+        targetTranslation = "Bayi itu sudah bisa membilang angka.",
+        dialogueSpeakerText = "天上有无数星星。",
+        dialogueSpeakerPinyin = "Tiānshàng yǒu wúshù xīngxing.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("数:shǔ", "数字:shùzì", "了。:le.", "会:huì", "宝宝:Bǎobao"),
+        correctAnswer = "宝宝,会,数,数字,了。",
+        audioToSpeak = "宝宝会数数字了。"
+    ),
+    Exercise(
+        id = "u153_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天上有无数星星。",
+        targetPinyin = "Tiānshàng yǒu wúshù xīngxing.",
+        targetTranslation = "Di langit ada tak terhitung bintang.",
+        dialogueSpeakerText = "宝宝会数数字了。",
+        dialogueSpeakerPinyin = "Bǎobao huì shǔ shùzì le.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("天上:Tiānshàng", "无数:wúshù", "有:yǒu", "星星。:xīngxing."),
+        correctAnswer = "天上,有,无数,星星。",
+        audioToSpeak = "天上有无数星星。"
+    ),
+    Exercise(
+        id = "u153_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "宝宝会数数字了。",
+        targetPinyin = "Bǎobao huì shǔ shùzì le.",
+        targetTranslation = "Bayi itu sudah bisa membilang angka.",
+        sentenceWithBlank = "____ 会 数 数字 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("宝宝:Bǎobao", "了。:le.", "数:shǔ", "数字:shùzì"),
+        correctAnswer = "宝宝,了。",
+        audioToSpeak = "宝宝会数数字了。"
+    ),
+    Exercise(
+        id = "u153_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天上有无数星星。",
+        targetPinyin = "Tiānshàng yǒu wúshù xīngxing.",
+        targetTranslation = "Di langit ada tak terhitung bintang.",
+        sentenceWithBlank = "____ 有 无数 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天上:Tiānshàng", "星星。:xīngxing.", "无数:wúshù", "有:yǒu"),
+        correctAnswer = "天上,星星。",
+        audioToSpeak = "天上有无数星星。"
+    ),
+    Exercise(
         id = "u153_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab112Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u112_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "欢迎光临我们店！",
+        targetPinyin = "Huānyíng guānglín wǒmen diàn!",
+        targetTranslation = "Selamat datang di toko kami!",
+        dialogueSpeakerText = "他是这里的主人。",
+        dialogueSpeakerPinyin = "Tā shì zhèlǐ de zhǔrén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("光临:guānglín", "欢迎:Huānyíng", "店！:diàn!", "我们:wǒmen"),
+        correctAnswer = "欢迎,光临,我们,店！",
+        audioToSpeak = "欢迎光临我们店！"
+    ),
+    Exercise(
+        id = "u112_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他是这里的主人。",
+        targetPinyin = "Tā shì zhèlǐ de zhǔrén.",
+        targetTranslation = "Dia adalah tuan rumah di sini.",
+        dialogueSpeakerText = "欢迎光临我们店！",
+        dialogueSpeakerPinyin = "Huānyíng guānglín wǒmen diàn!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这里:zhèlǐ", "的:de", "主人。:zhǔrén.", "是:shì", "他:Tā"),
+        correctAnswer = "他,是,这里,的,主人。",
+        audioToSpeak = "他是这里的主人。"
+    ),
+    Exercise(
+        id = "u112_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "欢迎光临我们店！",
+        targetPinyin = "Huānyíng guānglín wǒmen diàn!",
+        targetTranslation = "Selamat datang di toko kami!",
+        sentenceWithBlank = "____ 光临 我们 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("欢迎:Huānyíng", "店！:diàn!", "光临:guānglín", "我们:wǒmen"),
+        correctAnswer = "欢迎,店！",
+        audioToSpeak = "欢迎光临我们店！"
+    ),
+    Exercise(
+        id = "u112_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他是这里的主人。",
+        targetPinyin = "Tā shì zhèlǐ de zhǔrén.",
+        targetTranslation = "Dia adalah tuan rumah di sini.",
+        sentenceWithBlank = "____ 是 这里 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "主人。:zhǔrén.", "这里:zhèlǐ", "的:de"),
+        correctAnswer = "他,主人。",
+        audioToSpeak = "他是这里的主人。"
+    ),
+    Exercise(
         id = "u112_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

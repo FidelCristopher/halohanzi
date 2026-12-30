@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u36_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "周末去公园散散步",
+        targetPinyin = "Zhōumò qù gōngyuán sànsanbù",
+        targetTranslation = "Akhir pekan jalan santai di taman kota.",
+        dialogueSpeakerText = "绿油油的草地真舒服",
+        dialogueSpeakerPinyin = "Lǜyóuyóu de cǎodì zhēn shūfu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("周末:Zhōumò", "散散步:sànsanbù", "去:qù", "公园:gōngyuán"),
+        correctAnswer = "周末,去,公园,散散步",
+        audioToSpeak = "周末去公园散散步。"
+    ),
+    Exercise(
+        id = "u36_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "绿油油的草地真舒服",
+        targetPinyin = "Lǜyóuyóu de cǎodì zhēn shūfu",
+        targetTranslation = "Padang rumput hijau ini sungguh nyaman.",
+        dialogueSpeakerText = "周末去公园散散步",
+        dialogueSpeakerPinyin = "Zhōumò qù gōngyuán sànsanbù",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真:zhēn", "舒服:shūfu", "的:de", "绿油油:Lǜyóuyóu", "草地:cǎodì"),
+        correctAnswer = "绿油油,的,草地,真,舒服",
+        audioToSpeak = "绿油油的草地真舒服。"
+    ),
+    Exercise(
+        id = "u36_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "周末去公园散散步",
+        targetPinyin = "Zhōumò qù gōngyuán sànsanbù",
+        targetTranslation = "Akhir pekan jalan santai di taman kota.",
+        sentenceWithBlank = "____ 去 公园 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("周末:Zhōumò", "散散步:sànsanbù", "去:qù", "公园:gōngyuán"),
+        correctAnswer = "周末,散散步",
+        audioToSpeak = "周末去公园散散步。"
+    ),
+    Exercise(
+        id = "u36_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "绿油油的草地真舒服",
+        targetPinyin = "Lǜyóuyóu de cǎodì zhēn shūfu",
+        targetTranslation = "Padang rumput hijau ini sungguh nyaman.",
+        sentenceWithBlank = "____ 的 草地 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("绿油油:Lǜyóuyóu", "舒服:shūfu", "真:zhēn", "的:de"),
+        correctAnswer = "绿油油,舒服",
+        audioToSpeak = "绿油油的草地真舒服。"
+    ),
+    Exercise(
         id = "u36_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab72Stage2Part1Exercises = listOf(
     Exercise(
+        id = "u72_s2_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请扫码付款。",
+        targetPinyin = "Qǐng sǎomǎ fùkuǎn.",
+        targetTranslation = "Silakan pindai kode QR untuk membayar.",
+        dialogueSpeakerText = "不要浪费粮食。",
+        dialogueSpeakerPinyin = "Bùyào làngfèi liángshi.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("扫码:sǎomǎ", "请:Qǐng", "付款。:fùkuǎn."),
+        correctAnswer = "请,扫码,付款。",
+        audioToSpeak = "请扫码付款。"
+    ),
+    Exercise(
+        id = "u72_s2_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "不要浪费粮食。",
+        targetPinyin = "Bùyào làngfèi liángshi.",
+        targetTranslation = "Jangan memboroskan makanan.",
+        dialogueSpeakerText = "请扫码付款。",
+        dialogueSpeakerPinyin = "Qǐng sǎomǎ fùkuǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要:Bùyào", "浪费:làngfèi", "粮食。:liángshi."),
+        correctAnswer = "不要,浪费,粮食。",
+        audioToSpeak = "不要浪费粮食。"
+    ),
+    Exercise(
+        id = "u72_s2_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请扫码付款。",
+        targetPinyin = "Qǐng sǎomǎ fùkuǎn.",
+        targetTranslation = "Silakan pindai kode QR untuk membayar.",
+        sentenceWithBlank = "____ 扫码 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "付款。:fùkuǎn.", "扫码:sǎomǎ", "不要:Bùyào"),
+        correctAnswer = "请,付款。",
+        audioToSpeak = "请扫码付款。"
+    ),
+    Exercise(
+        id = "u72_s2_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "不要浪费粮食。",
+        targetPinyin = "Bùyào làngfèi liángshi.",
+        targetTranslation = "Jangan memboroskan makanan.",
+        sentenceWithBlank = "____ 浪费 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("不要:Bùyào", "粮食。:liángshi.", "浪费:làngfèi", "扫码:sǎomǎ"),
+        correctAnswer = "不要,粮食。",
+        audioToSpeak = "不要浪费粮食。"
+    ),
+    Exercise(
         id = "u72_s2_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab250Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u250_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家就这个方案展开了激烈的争论",
+        targetPinyin = "Dàjiā jiù zhège fāng'àn zhǎnkāi le jīliède zhēnglùn",
+        targetTranslation = "Semua orang berdebat hangat mengenai rencana ini.",
+        dialogueSpeakerText = "这部新电影上映后引起了不少争议",
+        dialogueSpeakerPinyin = "Zhèbùxīn diànyǐng shàngyìng hòu yǐnqǐ le bùshǎo zhēngyì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这个:zhège", "方案:fāng'àn", "就:jiù", "展开:zhǎnkāi", "激烈的:jīliède", "了:le", "争论:zhēnglùn", "大家:Dàjiā"),
+        correctAnswer = "大家,就,这个,方案,展开,了,激烈的,争论",
+        audioToSpeak = "大家就这个方案展开了激烈的争论。"
+    ),
+    Exercise(
+        id = "u250_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这部新电影上映后引起了不少争议",
+        targetPinyin = "Zhèbùxīn diànyǐng shàngyìng hòu yǐnqǐ le bùshǎo zhēngyì",
+        targetTranslation = "Film baru ini menimbulkan cukup banyak kontroversi setelah tayang.",
+        dialogueSpeakerText = "大家就这个方案展开了激烈的争论",
+        dialogueSpeakerPinyin = "Dàjiā jiù zhège fāng'àn zhǎnkāi le jīliède zhēnglùn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("争议:zhēngyì", "电影:diànyǐng", "后:hòu", "引起:yǐnqǐ", "上映:shàngyìng", "这部新:Zhèbùxīn", "不少:bùshǎo", "了:le"),
+        correctAnswer = "这部新,电影,上映,后,引起,了,不少,争议",
+        audioToSpeak = "这部新电影上映后引起了不少争议。"
+    ),
+    Exercise(
+        id = "u250_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家就这个方案展开了激烈的争论",
+        targetPinyin = "Dàjiā jiù zhège fāng'àn zhǎnkāi le jīliède zhēnglùn",
+        targetTranslation = "Semua orang berdebat hangat mengenai rencana ini.",
+        sentenceWithBlank = "____ 就 这个 方案 展开 了 激烈的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "争论:zhēnglùn", "这个:zhège", "方案:fāng'àn"),
+        correctAnswer = "大家,争论",
+        audioToSpeak = "大家就这个方案展开了激烈的争论。"
+    ),
+    Exercise(
+        id = "u250_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这部新电影上映后引起了不少争议",
+        targetPinyin = "Zhèbùxīn diànyǐng shàngyìng hòu yǐnqǐ le bùshǎo zhēngyì",
+        targetTranslation = "Film baru ini menimbulkan cukup banyak kontroversi setelah tayang.",
+        sentenceWithBlank = "____ 电影 上映 后 引起 了 不少 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这部新:Zhèbùxīn", "争议:zhēngyì", "电影:diànyǐng", "后:hòu"),
+        correctAnswer = "这部新,争议",
+        audioToSpeak = "这部新电影上映后引起了不少争议。"
+    ),
+    Exercise(
         id = "u250_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

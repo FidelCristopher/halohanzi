@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab182Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u182_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请看一眼。",
+        targetPinyin = "Qǐng kàn yī yǎn.",
+        targetTranslation = "Tolong lihat sekilas.",
+        dialogueSpeakerText = "他感到很无奈。",
+        dialogueSpeakerPinyin = "Tā gǎndào hěn wúnài.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("眼。:yǎn.", "看:kàn", "请:Qǐng", "一:yī"),
+        correctAnswer = "请,看,一,眼。",
+        audioToSpeak = "请看一眼。"
+    ),
+    Exercise(
+        id = "u182_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他感到很无奈。",
+        targetPinyin = "Tā gǎndào hěn wúnài.",
+        targetTranslation = "Ia merasa sangat tak berdaya.",
+        dialogueSpeakerText = "请看一眼。",
+        dialogueSpeakerPinyin = "Qǐng kàn yī yǎn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("感到:gǎndào", "他:Tā", "很:hěn", "无奈。:wúnài."),
+        correctAnswer = "他,感到,很,无奈。",
+        audioToSpeak = "他感到很无奈。"
+    ),
+    Exercise(
+        id = "u182_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请看一眼。",
+        targetPinyin = "Qǐng kàn yī yǎn.",
+        targetTranslation = "Tolong lihat sekilas.",
+        sentenceWithBlank = "____ 看 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "眼。:yǎn.", "看:kàn", "一:yī"),
+        correctAnswer = "请,眼。",
+        audioToSpeak = "请看一眼。"
+    ),
+    Exercise(
+        id = "u182_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他感到很无奈。",
+        targetPinyin = "Tā gǎndào hěn wúnài.",
+        targetTranslation = "Ia merasa sangat tak berdaya.",
+        sentenceWithBlank = "____ 感到 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "无奈。:wúnài.", "感到:gǎndào", "很:hěn"),
+        correctAnswer = "他,无奈。",
+        audioToSpeak = "他感到很无奈。"
+    ),
+    Exercise(
         id = "u182_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

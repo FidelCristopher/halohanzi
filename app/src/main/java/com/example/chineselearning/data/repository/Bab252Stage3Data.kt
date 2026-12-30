@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab252Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u252_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "表姐大学毕业后考取了会计证书",
+        targetPinyin = "Biǎojiě dàxué bìyè hòu kǎoqǔ le kuàijì zhèngshū",
+        targetTranslation = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan.",
+        dialogueSpeakerText = "公司下周召开年度工作总结大会",
+        dialogueSpeakerPinyin = "Gōngsī xiàzhōu zhàokāi niándù gōngzuò zǒngjié dàhuì",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("毕业:bìyè", "证书:zhèngshū", "考取:kǎoqǔ", "了:le", "表姐:Biǎojiě", "大学:dàxué", "会计:kuàijì", "后:hòu"),
+        correctAnswer = "表姐,大学,毕业,后,考取,了,会计,证书",
+        audioToSpeak = "表姐大学毕业后考取了会计证书。"
+    ),
+    Exercise(
+        id = "u252_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "公司下周召开年度工作总结大会",
+        targetPinyin = "Gōngsī xiàzhōu zhàokāi niándù gōngzuò zǒngjié dàhuì",
+        targetTranslation = "Perusahaan minggu depan mengadakan rapat evaluasi kerja tahunan.",
+        dialogueSpeakerText = "表姐大学毕业后考取了会计证书",
+        dialogueSpeakerPinyin = "Biǎojiě dàxué bìyè hòu kǎoqǔ le kuàijì zhèngshū",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("年度:niándù", "下周:xiàzhōu", "总结:zǒngjié", "大会:dàhuì", "公司:Gōngsī", "工作:gōngzuò", "召开:zhàokāi"),
+        correctAnswer = "公司,下周,召开,年度,工作,总结,大会",
+        audioToSpeak = "公司下周召开年度工作总结大会。"
+    ),
+    Exercise(
+        id = "u252_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "表姐大学毕业后考取了会计证书",
+        targetPinyin = "Biǎojiě dàxué bìyè hòu kǎoqǔ le kuàijì zhèngshū",
+        targetTranslation = "Sepupu perempuan setelah lulus kuliah mendapat sertifikat akuntan.",
+        sentenceWithBlank = "____ 大学 毕业 后 考取 了 会计 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("表姐:Biǎojiě", "证书:zhèngshū", "毕业:bìyè", "考取:kǎoqǔ"),
+        correctAnswer = "表姐,证书",
+        audioToSpeak = "表姐大学毕业后考取了会计证书。"
+    ),
+    Exercise(
+        id = "u252_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "公司下周召开年度工作总结大会",
+        targetPinyin = "Gōngsī xiàzhōu zhàokāi niándù gōngzuò zǒngjié dàhuì",
+        targetTranslation = "Perusahaan minggu depan mengadakan rapat evaluasi kerja tahunan.",
+        sentenceWithBlank = "____ 下周 召开 年度 工作 总结 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("公司:Gōngsī", "大会:dàhuì", "年度:niándù", "下周:xiàzhōu"),
+        correctAnswer = "公司,大会",
+        audioToSpeak = "公司下周召开年度工作总结大会。"
+    ),
+    Exercise(
         id = "u252_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

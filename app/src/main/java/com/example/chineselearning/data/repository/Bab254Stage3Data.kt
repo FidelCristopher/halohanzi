@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab254Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u254_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "每个人对幸福的定义都不太一样",
+        targetPinyin = "Měigè rénduì xìngfú de dìngyì dōu bútài yíyàng",
+        targetTranslation = "Definisi kebahagiaan bagi setiap orang berbeda-beda.",
+        dialogueSpeakerText = "只要认定了目标就要坚持做下去",
+        dialogueSpeakerPinyin = "Zhǐyào rèndìng le mùbiāo jiùyào jiānchí zuò xiàqù",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("定义:dìngyì", "人对:rénduì", "都:dōu", "幸福:xìngfú", "每个:Měigè", "一样:yíyàng", "的:de", "不太:bútài"),
+        correctAnswer = "每个,人对,幸福,的,定义,都,不太,一样",
+        audioToSpeak = "每个人对幸福的定义都不太一样。"
+    ),
+    Exercise(
+        id = "u254_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "只要认定了目标就要坚持做下去",
+        targetPinyin = "Zhǐyào rèndìng le mùbiāo jiùyào jiānchí zuò xiàqù",
+        targetTranslation = "Jika sudah menetapkan tujuan, harus tekun menjalankannya.",
+        dialogueSpeakerText = "每个人对幸福的定义都不太一样",
+        dialogueSpeakerPinyin = "Měigè rénduì xìngfú de dìngyì dōu bútài yíyàng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("坚持:jiānchí", "只要:Zhǐyào", "目标:mùbiāo", "了:le", "做:zuò", "就要:jiùyào", "下去:xiàqù", "认定:rèndìng"),
+        correctAnswer = "只要,认定,了,目标,就要,坚持,做,下去",
+        audioToSpeak = "只要认定了目标就要坚持做下去。"
+    ),
+    Exercise(
+        id = "u254_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "每个人对幸福的定义都不太一样",
+        targetPinyin = "Měigè rénduì xìngfú de dìngyì dōu bútài yíyàng",
+        targetTranslation = "Definisi kebahagiaan bagi setiap orang berbeda-beda.",
+        sentenceWithBlank = "____ 人对 幸福 的 定义 都 不太 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("每个:Měigè", "一样:yíyàng", "定义:dìngyì", "人对:rénduì"),
+        correctAnswer = "每个,一样",
+        audioToSpeak = "每个人对幸福的定义都不太一样。"
+    ),
+    Exercise(
+        id = "u254_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "只要认定了目标就要坚持做下去",
+        targetPinyin = "Zhǐyào rèndìng le mùbiāo jiùyào jiānchí zuò xiàqù",
+        targetTranslation = "Jika sudah menetapkan tujuan, harus tekun menjalankannya.",
+        sentenceWithBlank = "____ 认定 了 目标 就要 坚持 做 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("只要:Zhǐyào", "下去:xiàqù", "坚持:jiānchí", "目标:mùbiāo"),
+        correctAnswer = "只要,下去",
+        audioToSpeak = "只要认定了目标就要坚持做下去。"
+    ),
+    Exercise(
         id = "u254_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

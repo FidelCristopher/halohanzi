@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab8Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u8_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我想买些水果",
+        targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
+        targetTranslation = "Saya ingin membeli sedikit buah.",
+        dialogueSpeakerText = "这家店卖什么",
+        dialogueSpeakerPinyin = "Zhè jiā diàn mài shénme",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("买:mǎi", "水果:shuǐguǒ", "想:xiǎng", "我:Wǒ", "些:xiē"),
+        correctAnswer = "我,想,买,些,水果",
+        audioToSpeak = "我想买些水果。"
+    ),
+    Exercise(
+        id = "u8_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这家店卖什么",
+        targetPinyin = "Zhè jiā diàn mài shénme",
+        targetTranslation = "Toko ini menjual apa?",
+        dialogueSpeakerText = "我想买些水果",
+        dialogueSpeakerPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("家:jiā", "店:diàn", "卖:mài", "这:Zhè", "什么:shénme"),
+        correctAnswer = "这,家,店,卖,什么",
+        audioToSpeak = "这家店卖什么。"
+    ),
+    Exercise(
+        id = "u8_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我想买些水果",
+        targetPinyin = "Wǒ xiǎng mǎi xiē shuǐguǒ",
+        targetTranslation = "Saya ingin membeli sedikit buah.",
+        sentenceWithBlank = "____ 想 买 些 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "水果:shuǐguǒ", "买:mǎi", "想:xiǎng"),
+        correctAnswer = "我,水果",
+        audioToSpeak = "我想买些水果。"
+    ),
+    Exercise(
+        id = "u8_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这家店卖什么",
+        targetPinyin = "Zhè jiā diàn mài shénme",
+        targetTranslation = "Toko ini menjual apa?",
+        sentenceWithBlank = "____ 家 店 卖 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "什么:shénme", "家:jiā", "店:diàn"),
+        correctAnswer = "这,什么",
+        audioToSpeak = "这家店卖什么。"
+    ),
+    Exercise(
         id = "u8_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab178Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u178_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这道题目很难。",
+        targetPinyin = "Zhè dào tímù hěn nán.",
+        targetTranslation = "Soal ini sangat sulit.",
+        dialogueSpeakerText = "妈妈劝我早点睡。",
+        dialogueSpeakerPinyin = "Māma quàn wǒ zǎodiǎn shuì.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("这:Zhè", "题目:tímù", "难。:nán.", "道:dào", "很:hěn"),
+        correctAnswer = "这,道,题目,很,难。",
+        audioToSpeak = "这道题目很难。"
+    ),
+    Exercise(
+        id = "u178_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "妈妈劝我早点睡。",
+        targetPinyin = "Māma quàn wǒ zǎodiǎn shuì.",
+        targetTranslation = "Ibu menasihati saya agar tidur lebih awal.",
+        dialogueSpeakerText = "这道题目很难。",
+        dialogueSpeakerPinyin = "Zhè dào tímù hěn nán.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("早点:zǎodiǎn", "劝:quàn", "睡。:shuì.", "妈妈:Māma", "我:wǒ"),
+        correctAnswer = "妈妈,劝,我,早点,睡。",
+        audioToSpeak = "妈妈劝我早点睡。"
+    ),
+    Exercise(
+        id = "u178_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这道题目很难。",
+        targetPinyin = "Zhè dào tímù hěn nán.",
+        targetTranslation = "Soal ini sangat sulit.",
+        sentenceWithBlank = "____ 道 题目 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "难。:nán.", "题目:tímù", "道:dào"),
+        correctAnswer = "这,难。",
+        audioToSpeak = "这道题目很难。"
+    ),
+    Exercise(
+        id = "u178_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "妈妈劝我早点睡。",
+        targetPinyin = "Māma quàn wǒ zǎodiǎn shuì.",
+        targetTranslation = "Ibu menasihati saya agar tidur lebih awal.",
+        sentenceWithBlank = "____ 劝 我 早点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("妈妈:Māma", "睡。:shuì.", "早点:zǎodiǎn", "劝:quàn"),
+        correctAnswer = "妈妈,睡。",
+        audioToSpeak = "妈妈劝我早点睡。"
+    ),
+    Exercise(
         id = "u178_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

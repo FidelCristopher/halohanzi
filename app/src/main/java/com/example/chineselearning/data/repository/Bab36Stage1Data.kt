@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab36Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u36_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "附近有家好吃的面馆",
+        targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
+        targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
+        dialogueSpeakerText = "我们小区绿化很好",
+        dialogueSpeakerPinyin = "Wǒmen xiǎoqū lǜhuà hěn hǎo",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("附近:Fùjìn", "面馆:miànguǎn", "有家:yǒujiā", "的:de", "好吃:hǎochī"),
+        correctAnswer = "附近,有家,好吃,的,面馆",
+        audioToSpeak = "附近有家好吃的面馆。"
+    ),
+    Exercise(
+        id = "u36_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们小区绿化很好",
+        targetPinyin = "Wǒmen xiǎoqū lǜhuà hěn hǎo",
+        targetTranslation = "Kompleks perumahan kami penghijauannya sangat bagus.",
+        dialogueSpeakerText = "附近有家好吃的面馆",
+        dialogueSpeakerPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("很:hěn", "好:hǎo", "小区:xiǎoqū", "绿化:lǜhuà", "我们:Wǒmen"),
+        correctAnswer = "我们,小区,绿化,很,好",
+        audioToSpeak = "我们小区绿化很好。"
+    ),
+    Exercise(
+        id = "u36_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "附近有家好吃的面馆",
+        targetPinyin = "Fùjìn yǒujiā hǎochī de miànguǎn",
+        targetTranslation = "Di sekitar sini ada kedai mi yang enak.",
+        sentenceWithBlank = "____ 有家 好吃 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("附近:Fùjìn", "面馆:miànguǎn", "有家:yǒujiā", "的:de"),
+        correctAnswer = "附近,面馆",
+        audioToSpeak = "附近有家好吃的面馆。"
+    ),
+    Exercise(
+        id = "u36_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们小区绿化很好",
+        targetPinyin = "Wǒmen xiǎoqū lǜhuà hěn hǎo",
+        targetTranslation = "Kompleks perumahan kami penghijauannya sangat bagus.",
+        sentenceWithBlank = "____ 小区 绿化 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "好:hǎo", "很:hěn", "小区:xiǎoqū"),
+        correctAnswer = "我们,好",
+        audioToSpeak = "我们小区绿化很好。"
+    ),
+    Exercise(
         id = "u36_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

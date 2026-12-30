@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab102Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u102_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你算得真快！",
+        targetPinyin = "Nǐ suàn de zhēn kuài!",
+        targetTranslation = "Kamu menghitung sangat cepat!",
+        dialogueSpeakerText = "我约了朋友吃饭。",
+        dialogueSpeakerPinyin = "Wǒ yuē le péngyou chīfàn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("得:de", "算:suàn", "快！:kuài!", "你:Nǐ", "真:zhēn"),
+        correctAnswer = "你,算,得,真,快！",
+        audioToSpeak = "你算得真快！"
+    ),
+    Exercise(
+        id = "u102_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我约了朋友吃饭。",
+        targetPinyin = "Wǒ yuē le péngyou chīfàn.",
+        targetTranslation = "Aku sudah janji makan dengan teman.",
+        dialogueSpeakerText = "你算得真快！",
+        dialogueSpeakerPinyin = "Nǐ suàn de zhēn kuài!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("朋友:péngyou", "约:yuē", "我:Wǒ", "吃饭。:chīfàn.", "了:le"),
+        correctAnswer = "我,约,了,朋友,吃饭。",
+        audioToSpeak = "我约了朋友吃饭。"
+    ),
+    Exercise(
+        id = "u102_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你算得真快！",
+        targetPinyin = "Nǐ suàn de zhēn kuài!",
+        targetTranslation = "Kamu menghitung sangat cepat!",
+        sentenceWithBlank = "____ 算 得 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "快！:kuài!", "得:de", "算:suàn"),
+        correctAnswer = "你,快！",
+        audioToSpeak = "你算得真快！"
+    ),
+    Exercise(
+        id = "u102_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我约了朋友吃饭。",
+        targetPinyin = "Wǒ yuē le péngyou chīfàn.",
+        targetTranslation = "Aku sudah janji makan dengan teman.",
+        sentenceWithBlank = "____ 约 了 朋友 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "吃饭。:chīfàn.", "朋友:péngyou", "约:yuē"),
+        correctAnswer = "我,吃饭。",
+        audioToSpeak = "我约了朋友吃饭。"
+    ),
+    Exercise(
         id = "u102_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

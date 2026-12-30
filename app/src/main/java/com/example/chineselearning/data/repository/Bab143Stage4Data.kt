@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab143Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u143_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这个盒子是方的。",
+        targetPinyin = "Zhège hézi shì fāng de.",
+        targetTranslation = "Kotak ini berbentuk persegi.",
+        dialogueSpeakerText = "请沿这条路走。",
+        dialogueSpeakerPinyin = "Qǐng yán zhètiáo lù zǒu.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("方:fāng", "的。:de.", "盒子:hézi", "这个:Zhège", "是:shì"),
+        correctAnswer = "这个,盒子,是,方,的。",
+        audioToSpeak = "这个盒子是方的。"
+    ),
+    Exercise(
+        id = "u143_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请沿这条路走。",
+        targetPinyin = "Qǐng yán zhètiáo lù zǒu.",
+        targetTranslation = "Silakan berjalan menyusuri jalan ini.",
+        dialogueSpeakerText = "这个盒子是方的。",
+        dialogueSpeakerPinyin = "Zhège hézi shì fāng de.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走。:zǒu.", "这条:zhètiáo", "沿:yán", "请:Qǐng", "路:lù"),
+        correctAnswer = "请,沿,这条,路,走。",
+        audioToSpeak = "请沿这条路走。"
+    ),
+    Exercise(
+        id = "u143_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这个盒子是方的。",
+        targetPinyin = "Zhège hézi shì fāng de.",
+        targetTranslation = "Kotak ini berbentuk persegi.",
+        sentenceWithBlank = "____ 盒子 是 方 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这个:Zhège", "的。:de.", "方:fāng", "盒子:hézi"),
+        correctAnswer = "这个,的。",
+        audioToSpeak = "这个盒子是方的。"
+    ),
+    Exercise(
+        id = "u143_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请沿这条路走。",
+        targetPinyin = "Qǐng yán zhètiáo lù zǒu.",
+        targetTranslation = "Silakan berjalan menyusuri jalan ini.",
+        sentenceWithBlank = "____ 沿 这条 路 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "走。:zǒu.", "这条:zhètiáo", "沿:yán"),
+        correctAnswer = "请,走。",
+        audioToSpeak = "请沿这条路走。"
+    ),
+    Exercise(
         id = "u143_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab110Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u110_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们靠自己努力。",
+        targetPinyin = "Wǒmen kào zìjǐ nǔlì.",
+        targetTranslation = "Kita mengandalkan usaha sendiri.",
+        dialogueSpeakerText = "我扶爷爷走路。",
+        dialogueSpeakerPinyin = "Wǒ fú yéye zǒulù.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "努力。:nǔlì.", "靠:kào", "自己:zìjǐ"),
+        correctAnswer = "我们,靠,自己,努力。",
+        audioToSpeak = "我们靠自己努力。"
+    ),
+    Exercise(
+        id = "u110_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我扶爷爷走路。",
+        targetPinyin = "Wǒ fú yéye zǒulù.",
+        targetTranslation = "Aku memapah kakek berjalan.",
+        dialogueSpeakerText = "我们靠自己努力。",
+        dialogueSpeakerPinyin = "Wǒmen kào zìjǐ nǔlì.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("走路。:zǒulù.", "扶:fú", "我:Wǒ", "爷爷:yéye"),
+        correctAnswer = "我,扶,爷爷,走路。",
+        audioToSpeak = "我扶爷爷走路。"
+    ),
+    Exercise(
+        id = "u110_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们靠自己努力。",
+        targetPinyin = "Wǒmen kào zìjǐ nǔlì.",
+        targetTranslation = "Kita mengandalkan usaha sendiri.",
+        sentenceWithBlank = "____ 靠 自己 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "努力。:nǔlì.", "靠:kào", "自己:zìjǐ"),
+        correctAnswer = "我们,努力。",
+        audioToSpeak = "我们靠自己努力。"
+    ),
+    Exercise(
+        id = "u110_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我扶爷爷走路。",
+        targetPinyin = "Wǒ fú yéye zǒulù.",
+        targetTranslation = "Aku memapah kakek berjalan.",
+        sentenceWithBlank = "____ 扶 爷爷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "走路。:zǒulù.", "扶:fú", "爷爷:yéye"),
+        correctAnswer = "我,走路。",
+        audioToSpeak = "我扶爷爷走路。"
+    ),
+    Exercise(
         id = "u110_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

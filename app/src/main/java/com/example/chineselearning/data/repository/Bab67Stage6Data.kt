@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab67Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u67_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请通知大家。",
+        targetPinyin = "Qǐng tōngzhī dàjiā.",
+        targetTranslation = "Tolong beritahu semua orang.",
+        dialogueSpeakerText = "经理外出开会了。",
+        dialogueSpeakerPinyin = "Jīnglǐ wàichū kāihuì le.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("大家。:dàjiā.", "请:Qǐng", "通知:tōngzhī"),
+        correctAnswer = "请,通知,大家。",
+        audioToSpeak = "请通知大家。"
+    ),
+    Exercise(
+        id = "u67_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "经理外出开会了。",
+        targetPinyin = "Jīnglǐ wàichū kāihuì le.",
+        targetTranslation = "Manajer pergi keluar untuk rapat.",
+        dialogueSpeakerText = "请通知大家。",
+        dialogueSpeakerPinyin = "Qǐng tōngzhī dàjiā.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("外出:wàichū", "了。:le.", "经理:Jīnglǐ", "开会:kāihuì"),
+        correctAnswer = "经理,外出,开会,了。",
+        audioToSpeak = "经理外出开会了。"
+    ),
+    Exercise(
+        id = "u67_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请通知大家。",
+        targetPinyin = "Qǐng tōngzhī dàjiā.",
+        targetTranslation = "Tolong beritahu semua orang.",
+        sentenceWithBlank = "____ 通知 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "大家。:dàjiā.", "通知:tōngzhī", "外出:wàichū"),
+        correctAnswer = "请,大家。",
+        audioToSpeak = "请通知大家。"
+    ),
+    Exercise(
+        id = "u67_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "经理外出开会了。",
+        targetPinyin = "Jīnglǐ wàichū kāihuì le.",
+        targetTranslation = "Manajer pergi keluar untuk rapat.",
+        sentenceWithBlank = "____ 外出 开会 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("经理:Jīnglǐ", "了。:le.", "外出:wàichū", "开会:kāihuì"),
+        correctAnswer = "经理,了。",
+        audioToSpeak = "经理外出开会了。"
+    ),
+    Exercise(
         id = "u67_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

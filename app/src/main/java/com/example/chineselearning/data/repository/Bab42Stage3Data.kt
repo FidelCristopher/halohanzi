@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab42Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u42_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家都同意这个方案",
+        targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
+        targetTranslation = "Semua orang setuju dengan rencana ini.",
+        dialogueSpeakerText = "我决定接受这份工作",
+        dialogueSpeakerPinyin = "Wǒ juédìng jiēshòu zhèfèn gōngzuò",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("都:dōu", "方案:fāngàn", "同意:tóngyì", "大家:Dàjiā", "这个:zhègè"),
+        correctAnswer = "大家,都,同意,这个,方案",
+        audioToSpeak = "大家都同意这个方案。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我决定接受这份工作",
+        targetPinyin = "Wǒ juédìng jiēshòu zhèfèn gōngzuò",
+        targetTranslation = "Saya memutuskan menerima pekerjaan ini.",
+        dialogueSpeakerText = "大家都同意这个方案",
+        dialogueSpeakerPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("接受:jiēshòu", "我:Wǒ", "工作:gōngzuò", "这份:zhèfèn", "决定:juédìng"),
+        correctAnswer = "我,决定,接受,这份,工作",
+        audioToSpeak = "我决定接受这份工作。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家都同意这个方案",
+        targetPinyin = "Dàjiā dōu tóngyì zhègè fāngàn",
+        targetTranslation = "Semua orang setuju dengan rencana ini.",
+        sentenceWithBlank = "____ 都 同意 这个 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "方案:fāngàn", "都:dōu", "同意:tóngyì"),
+        correctAnswer = "大家,方案",
+        audioToSpeak = "大家都同意这个方案。"
+    ),
+    Exercise(
+        id = "u42_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我决定接受这份工作",
+        targetPinyin = "Wǒ juédìng jiēshòu zhèfèn gōngzuò",
+        targetTranslation = "Saya memutuskan menerima pekerjaan ini.",
+        sentenceWithBlank = "____ 决定 接受 这份 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "工作:gōngzuò", "接受:jiēshòu", "这份:zhèfèn"),
+        correctAnswer = "我,工作",
+        audioToSpeak = "我决定接受这份工作。"
+    ),
+    Exercise(
         id = "u42_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

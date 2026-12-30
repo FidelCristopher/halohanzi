@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab113Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u113_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们信任彼此。",
+        targetPinyin = "Wǒmen xìnrèn bǐcǐ.",
+        targetTranslation = "Kami saling mempercayai satu sama lain.",
+        dialogueSpeakerText = "大家要遵守规则。",
+        dialogueSpeakerPinyin = "Dàjiā yào zūnshǒu guīzé.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("彼此。:bǐcǐ.", "信任:xìnrèn", "我们:Wǒmen"),
+        correctAnswer = "我们,信任,彼此。",
+        audioToSpeak = "我们信任彼此。"
+    ),
+    Exercise(
+        id = "u113_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "大家要遵守规则。",
+        targetPinyin = "Dàjiā yào zūnshǒu guīzé.",
+        targetTranslation = "Semua orang harus mematuhi aturan.",
+        dialogueSpeakerText = "我们信任彼此。",
+        dialogueSpeakerPinyin = "Wǒmen xìnrèn bǐcǐ.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("规则。:guīzé.", "大家:Dàjiā", "要:yào", "遵守:zūnshǒu"),
+        correctAnswer = "大家,要,遵守,规则。",
+        audioToSpeak = "大家要遵守规则。"
+    ),
+    Exercise(
+        id = "u113_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们信任彼此。",
+        targetPinyin = "Wǒmen xìnrèn bǐcǐ.",
+        targetTranslation = "Kami saling mempercayai satu sama lain.",
+        sentenceWithBlank = "____ 信任 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "彼此。:bǐcǐ.", "信任:xìnrèn", "规则。:guīzé."),
+        correctAnswer = "我们,彼此。",
+        audioToSpeak = "我们信任彼此。"
+    ),
+    Exercise(
+        id = "u113_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "大家要遵守规则。",
+        targetPinyin = "Dàjiā yào zūnshǒu guīzé.",
+        targetTranslation = "Semua orang harus mematuhi aturan.",
+        sentenceWithBlank = "____ 要 遵守 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("大家:Dàjiā", "规则。:guīzé.", "要:yào", "遵守:zūnshǒu"),
+        correctAnswer = "大家,规则。",
+        audioToSpeak = "大家要遵守规则。"
+    ),
+    Exercise(
         id = "u113_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

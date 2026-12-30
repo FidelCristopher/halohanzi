@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab101Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u101_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他来自北京。",
+        targetPinyin = "Tā lái zì Běijīng.",
+        targetTranslation = "Dia berasal dari Beijing.",
+        dialogueSpeakerText = "三分之一。",
+        dialogueSpeakerPinyin = "Sān fēn zhī yī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("他:Tā", "自:zì", "来:lái", "北京。:Běijīng."),
+        correctAnswer = "他,来,自,北京。",
+        audioToSpeak = "他来自北京。"
+    ),
+    Exercise(
+        id = "u101_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "三分之一。",
+        targetPinyin = "Sān fēn zhī yī.",
+        targetTranslation = "Satu per tiga.",
+        dialogueSpeakerText = "他来自北京。",
+        dialogueSpeakerPinyin = "Tā lái zì Běijīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("分:fēn", "三:Sān", "之:zhī", "一。:yī."),
+        correctAnswer = "三,分,之,一。",
+        audioToSpeak = "三分之一。"
+    ),
+    Exercise(
+        id = "u101_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他来自北京。",
+        targetPinyin = "Tā lái zì Běijīng.",
+        targetTranslation = "Dia berasal dari Beijing.",
+        sentenceWithBlank = "____ 来 自 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "北京。:Běijīng.", "自:zì", "来:lái"),
+        correctAnswer = "他,北京。",
+        audioToSpeak = "他来自北京。"
+    ),
+    Exercise(
+        id = "u101_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "三分之一。",
+        targetPinyin = "Sān fēn zhī yī.",
+        targetTranslation = "Satu per tiga.",
+        sentenceWithBlank = "____ 分 之 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("三:Sān", "一。:yī.", "分:fēn", "之:zhī"),
+        correctAnswer = "三,一。",
+        audioToSpeak = "三分之一。"
+    ),
+    Exercise(
         id = "u101_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

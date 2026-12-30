@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab50Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u50_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我在门口等了半天",
+        targetPinyin = "Wǒzài ménkǒu děng le bàntiān",
+        targetTranslation = "Saya sudah menunggu lama di depan pintu.",
+        dialogueSpeakerText = "前天刚下过一场大雨",
+        dialogueSpeakerPinyin = "Qiántiān gāngxià guòyì chǎng dàyǔ",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("等:děng", "了:le", "门口:ménkǒu", "半天:bàntiān", "我在:Wǒzài"),
+        correctAnswer = "我在,门口,等,了,半天",
+        audioToSpeak = "我在门口等了半天。"
+    ),
+    Exercise(
+        id = "u50_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "前天刚下过一场大雨",
+        targetPinyin = "Qiántiān gāngxià guòyì chǎng dàyǔ",
+        targetTranslation = "Kemarin lusa baru saja turun hujan deras.",
+        dialogueSpeakerText = "我在门口等了半天",
+        dialogueSpeakerPinyin = "Wǒzài ménkǒu děng le bàntiān",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("前天:Qiántiān", "大雨:dàyǔ", "过一:guòyì", "刚下:gāngxià", "场:chǎng"),
+        correctAnswer = "前天,刚下,过一,场,大雨",
+        audioToSpeak = "前天刚下过一场大雨。"
+    ),
+    Exercise(
+        id = "u50_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我在门口等了半天",
+        targetPinyin = "Wǒzài ménkǒu děng le bàntiān",
+        targetTranslation = "Saya sudah menunggu lama di depan pintu.",
+        sentenceWithBlank = "____ 门口 等 了 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我在:Wǒzài", "半天:bàntiān", "等:děng", "了:le"),
+        correctAnswer = "我在,半天",
+        audioToSpeak = "我在门口等了半天。"
+    ),
+    Exercise(
+        id = "u50_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "前天刚下过一场大雨",
+        targetPinyin = "Qiántiān gāngxià guòyì chǎng dàyǔ",
+        targetTranslation = "Kemarin lusa baru saja turun hujan deras.",
+        sentenceWithBlank = "____ 刚下 过一 场 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("前天:Qiántiān", "大雨:dàyǔ", "过一:guòyì", "刚下:gāngxià"),
+        correctAnswer = "前天,大雨",
+        audioToSpeak = "前天刚下过一场大雨。"
+    ),
+    Exercise(
         id = "u50_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

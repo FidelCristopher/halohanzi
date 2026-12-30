@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab270Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u270_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "小提琴家在音乐厅精彩演奏了经典名曲",
+        targetPinyin = "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ",
+        targetTranslation = "Pemain biola memainkan karya klasik dengan memukau di gedung konser.",
+        dialogueSpeakerText = "表弟目前就读于北京的一所重点大学",
+        dialogueSpeakerPinyin = "Biǎodì mùqián jiùdúyú Běijīng de yìsuǒ zhòngdiǎn dàxué",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("名曲:míngqǔ", "小提琴家:Xiǎotíqínjiā", "演奏:yǎnzòu", "音乐厅:yīnyuètīng", "了:le", "经典:jīngdiǎn", "在:zài", "精彩:jīngcǎi"),
+        correctAnswer = "小提琴家,在,音乐厅,精彩,演奏,了,经典,名曲",
+        audioToSpeak = "小提琴家在音乐厅精彩演奏了经典名曲。"
+    ),
+    Exercise(
+        id = "u270_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "表弟目前就读于北京的一所重点大学",
+        targetPinyin = "Biǎodì mùqián jiùdúyú Běijīng de yìsuǒ zhòngdiǎn dàxué",
+        targetTranslation = "Sepupu laki-laki saat ini menempuh kuliah di universitas ternama Beijing.",
+        dialogueSpeakerText = "小提琴家在音乐厅精彩演奏了经典名曲",
+        dialogueSpeakerPinyin = "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "北京:Běijīng", "一所:yìsuǒ", "就读于:jiùdúyú", "大学:dàxué", "目前:mùqián", "表弟:Biǎodì", "重点:zhòngdiǎn"),
+        correctAnswer = "表弟,目前,就读于,北京,的,一所,重点,大学",
+        audioToSpeak = "表弟目前就读于北京的一所重点大学。"
+    ),
+    Exercise(
+        id = "u270_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "小提琴家在音乐厅精彩演奏了经典名曲",
+        targetPinyin = "Xiǎotíqínjiā zài yīnyuètīng jīngcǎi yǎnzòu le jīngdiǎn míngqǔ",
+        targetTranslation = "Pemain biola memainkan karya klasik dengan memukau di gedung konser.",
+        sentenceWithBlank = "____ 在 音乐厅 精彩 演奏 了 经典 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("小提琴家:Xiǎotíqínjiā", "名曲:míngqǔ", "演奏:yǎnzòu", "音乐厅:yīnyuètīng"),
+        correctAnswer = "小提琴家,名曲",
+        audioToSpeak = "小提琴家在音乐厅精彩演奏了经典名曲。"
+    ),
+    Exercise(
+        id = "u270_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "表弟目前就读于北京的一所重点大学",
+        targetPinyin = "Biǎodì mùqián jiùdúyú Běijīng de yìsuǒ zhòngdiǎn dàxué",
+        targetTranslation = "Sepupu laki-laki saat ini menempuh kuliah di universitas ternama Beijing.",
+        sentenceWithBlank = "____ 目前 就读于 北京 的 一所 重点 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("表弟:Biǎodì", "大学:dàxué", "的:de", "北京:Běijīng"),
+        correctAnswer = "表弟,大学",
+        audioToSpeak = "表弟目前就读于北京的一所重点大学。"
+    ),
+    Exercise(
         id = "u270_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

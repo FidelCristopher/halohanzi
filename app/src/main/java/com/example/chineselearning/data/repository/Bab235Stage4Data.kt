@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab235Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u235_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "买水果时我喜欢看看产地",
+        targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
+        targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+        dialogueSpeakerText = "趁今天天气好我们去公园散步吧",
+        dialogueSpeakerPinyin = "Chèn jīntiān tiānqìhǎo wǒmen qù gōngyuán sànbù ba",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我:wǒ", "水果:shuǐguǒ", "看看:kànkan", "买:Mǎi", "时:shí", "喜欢:xǐhuan", "产地:chǎndì"),
+        correctAnswer = "买,水果,时,我,喜欢,看看,产地",
+        audioToSpeak = "买水果时我喜欢看看产地。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "趁今天天气好我们去公园散步吧",
+        targetPinyin = "Chèn jīntiān tiānqìhǎo wǒmen qù gōngyuán sànbù ba",
+        targetTranslation = "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
+        dialogueSpeakerText = "买水果时我喜欢看看产地",
+        dialogueSpeakerPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("天气好:tiānqìhǎo", "今天:jīntiān", "趁:Chèn", "公园:gōngyuán", "散步:sànbù", "去:qù", "吧:ba", "我们:wǒmen"),
+        correctAnswer = "趁,今天,天气好,我们,去,公园,散步,吧",
+        audioToSpeak = "趁今天天气好我们去公园散步吧。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "买水果时我喜欢看看产地",
+        targetPinyin = "Mǎi shuǐguǒ shí wǒ xǐhuan kànkan chǎndì",
+        targetTranslation = "Saat membeli buah, saya suka melihat daerah asal produksinya.",
+        sentenceWithBlank = "____ 水果 时 我 喜欢 看看 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("买:Mǎi", "产地:chǎndì", "我:wǒ", "水果:shuǐguǒ"),
+        correctAnswer = "买,产地",
+        audioToSpeak = "买水果时我喜欢看看产地。"
+    ),
+    Exercise(
+        id = "u235_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "趁今天天气好我们去公园散步吧",
+        targetPinyin = "Chèn jīntiān tiānqìhǎo wǒmen qù gōngyuán sànbù ba",
+        targetTranslation = "Mumpung cuaca hari ini cerah, ayo kita jalan santai di taman.",
+        sentenceWithBlank = "____ 今天 天气好 我们 去 公园 散步 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("趁:Chèn", "吧:ba", "天气好:tiānqìhǎo", "今天:jīntiān"),
+        correctAnswer = "趁,吧",
+        audioToSpeak = "趁今天天气好我们去公园散步吧。"
+    ),
+    Exercise(
         id = "u235_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

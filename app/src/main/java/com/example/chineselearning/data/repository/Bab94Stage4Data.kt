@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab94Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u94_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天上有很多白云。",
+        targetPinyin = "Tiānshang yǒu hěnduō bái yún.",
+        targetTranslation = "Di langit ada banyak awan putih.",
+        dialogueSpeakerText = "我们爱大自然。",
+        dialogueSpeakerPinyin = "Wǒmen ài dàzìrán.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("很多:hěnduō", "天上:Tiānshang", "云。:yún.", "白:bái", "有:yǒu"),
+        correctAnswer = "天上,有,很多,白,云。",
+        audioToSpeak = "天上有很多白云。"
+    ),
+    Exercise(
+        id = "u94_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们爱大自然。",
+        targetPinyin = "Wǒmen ài dàzìrán.",
+        targetTranslation = "Kami mencintai alam semesta.",
+        dialogueSpeakerText = "天上有很多白云。",
+        dialogueSpeakerPinyin = "Tiānshang yǒu hěnduō bái yún.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("我们:Wǒmen", "爱:ài", "大自然。:dàzìrán."),
+        correctAnswer = "我们,爱,大自然。",
+        audioToSpeak = "我们爱大自然。"
+    ),
+    Exercise(
+        id = "u94_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天上有很多白云。",
+        targetPinyin = "Tiānshang yǒu hěnduō bái yún.",
+        targetTranslation = "Di langit ada banyak awan putih.",
+        sentenceWithBlank = "____ 有 很多 白 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天上:Tiānshang", "云。:yún.", "很多:hěnduō", "白:bái"),
+        correctAnswer = "天上,云。",
+        audioToSpeak = "天上有很多白云。"
+    ),
+    Exercise(
+        id = "u94_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们爱大自然。",
+        targetPinyin = "Wǒmen ài dàzìrán.",
+        targetTranslation = "Kami mencintai alam semesta.",
+        sentenceWithBlank = "____ 爱 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "大自然。:dàzìrán.", "爱:ài", "很多:hěnduō"),
+        correctAnswer = "我们,大自然。",
+        audioToSpeak = "我们爱大自然。"
+    ),
+    Exercise(
         id = "u94_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

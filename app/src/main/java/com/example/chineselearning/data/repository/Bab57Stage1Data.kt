@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab57Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u57_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "各位早上好！",
+        targetPinyin = "Gèwèi zǎoshang hǎo!",
+        targetTranslation = "Selamat pagi hadirin sekalian!",
+        dialogueSpeakerText = "我们各买一个。",
+        dialogueSpeakerPinyin = "Wǒmen gè mǎi yígè.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("早上:zǎoshang", "好！:hǎo!", "各位:Gèwèi"),
+        correctAnswer = "各位,早上,好！",
+        audioToSpeak = "各位早上好！"
+    ),
+    Exercise(
+        id = "u57_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们各买一个。",
+        targetPinyin = "Wǒmen gè mǎi yígè.",
+        targetTranslation = "Kita masing-masing membeli satu.",
+        dialogueSpeakerText = "各位早上好！",
+        dialogueSpeakerPinyin = "Gèwèi zǎoshang hǎo!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("买:mǎi", "各:gè", "一个。:yígè.", "我们:Wǒmen"),
+        correctAnswer = "我们,各,买,一个。",
+        audioToSpeak = "我们各买一个。"
+    ),
+    Exercise(
+        id = "u57_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "各位早上好！",
+        targetPinyin = "Gèwèi zǎoshang hǎo!",
+        targetTranslation = "Selamat pagi hadirin sekalian!",
+        sentenceWithBlank = "____ 早上 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("各位:Gèwèi", "好！:hǎo!", "早上:zǎoshang", "买:mǎi"),
+        correctAnswer = "各位,好！",
+        audioToSpeak = "各位早上好！"
+    ),
+    Exercise(
+        id = "u57_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们各买一个。",
+        targetPinyin = "Wǒmen gè mǎi yígè.",
+        targetTranslation = "Kita masing-masing membeli satu.",
+        sentenceWithBlank = "____ 各 买 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "一个。:yígè.", "买:mǎi", "各:gè"),
+        correctAnswer = "我们,一个。",
+        audioToSpeak = "我们各买一个。"
+    ),
+    Exercise(
         id = "u57_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab14Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u14_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我喜欢听中文歌",
+        targetPinyin = "Wǒ xǐhuan tīng Zhōngwén gē",
+        targetTranslation = "Saya suka mendengarkan lagu Mandarin.",
+        dialogueSpeakerText = "这首歌很经典",
+        dialogueSpeakerPinyin = "Zhè shǒu gē hěn jīngdiǎn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("喜欢:xǐhuan", "听:tīng", "歌:gē", "中文:Zhōngwén", "我:Wǒ"),
+        correctAnswer = "我,喜欢,听,中文,歌",
+        audioToSpeak = "我喜欢听中文歌。"
+    ),
+    Exercise(
+        id = "u14_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这首歌很经典",
+        targetPinyin = "Zhè shǒu gē hěn jīngdiǎn",
+        targetTranslation = "Lagu ini sangat klasik.",
+        dialogueSpeakerText = "我喜欢听中文歌",
+        dialogueSpeakerPinyin = "Wǒ xǐhuan tīng Zhōngwén gē",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("经典:jīngdiǎn", "这:Zhè", "歌:gē", "很:hěn", "首:shǒu"),
+        correctAnswer = "这,首,歌,很,经典",
+        audioToSpeak = "这首歌很经典。"
+    ),
+    Exercise(
+        id = "u14_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我喜欢听中文歌",
+        targetPinyin = "Wǒ xǐhuan tīng Zhōngwén gē",
+        targetTranslation = "Saya suka mendengarkan lagu Mandarin.",
+        sentenceWithBlank = "____ 喜欢 听 中文 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:Wǒ", "歌:gē", "喜欢:xǐhuan", "听:tīng"),
+        correctAnswer = "我,歌",
+        audioToSpeak = "我喜欢听中文歌。"
+    ),
+    Exercise(
+        id = "u14_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这首歌很经典",
+        targetPinyin = "Zhè shǒu gē hěn jīngdiǎn",
+        targetTranslation = "Lagu ini sangat klasik.",
+        sentenceWithBlank = "____ 首 歌 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "经典:jīngdiǎn", "歌:gē", "很:hěn"),
+        correctAnswer = "这,经典",
+        audioToSpeak = "这首歌很经典。"
+    ),
+    Exercise(
         id = "u14_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

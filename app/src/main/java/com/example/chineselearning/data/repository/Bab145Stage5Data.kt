@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab145Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u145_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这是彩色照片。",
+        targetPinyin = "Zhè shì cǎisè zhàopiàn.",
+        targetTranslation = "Ini adalah foto berwarna.",
+        dialogueSpeakerText = "他非常迷足球。",
+        dialogueSpeakerPinyin = "Tā fēicháng mí zúqiú.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("是:shì", "这:Zhè", "照片。:zhàopiàn.", "彩色:cǎisè"),
+        correctAnswer = "这,是,彩色,照片。",
+        audioToSpeak = "这是彩色照片。"
+    ),
+    Exercise(
+        id = "u145_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "他非常迷足球。",
+        targetPinyin = "Tā fēicháng mí zúqiú.",
+        targetTranslation = "Dia sangat menggemari sepak bola.",
+        dialogueSpeakerText = "这是彩色照片。",
+        dialogueSpeakerPinyin = "Zhè shì cǎisè zhàopiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("他:Tā", "迷:mí", "非常:fēicháng", "足球。:zúqiú."),
+        correctAnswer = "他,非常,迷,足球。",
+        audioToSpeak = "他非常迷足球。"
+    ),
+    Exercise(
+        id = "u145_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这是彩色照片。",
+        targetPinyin = "Zhè shì cǎisè zhàopiàn.",
+        targetTranslation = "Ini adalah foto berwarna.",
+        sentenceWithBlank = "____ 是 彩色 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这:Zhè", "照片。:zhàopiàn.", "是:shì", "彩色:cǎisè"),
+        correctAnswer = "这,照片。",
+        audioToSpeak = "这是彩色照片。"
+    ),
+    Exercise(
+        id = "u145_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "他非常迷足球。",
+        targetPinyin = "Tā fēicháng mí zúqiú.",
+        targetTranslation = "Dia sangat menggemari sepak bola.",
+        sentenceWithBlank = "____ 非常 迷 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("他:Tā", "足球。:zúqiú.", "迷:mí", "非常:fēicháng"),
+        correctAnswer = "他,足球。",
+        audioToSpeak = "他非常迷足球。"
+    ),
+    Exercise(
         id = "u145_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

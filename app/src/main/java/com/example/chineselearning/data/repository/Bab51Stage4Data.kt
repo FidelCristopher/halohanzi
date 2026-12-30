@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab51Stage4Part1Exercises = listOf(
     Exercise(
+        id = "u51_s4_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我相信你一定能成功",
+        targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
+        targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
+        dialogueSpeakerText = "真奇怪钥匙怎么不见了",
+        dialogueSpeakerPinyin = "Zhēnqíguài yàoshi zěnme bújiàn le",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("能:néng", "成功:chénggōng", "一定:yídìng", "我相信:Wǒxiāngxìn", "你:nǐ"),
+        correctAnswer = "我相信,你,一定,能,成功",
+        audioToSpeak = "我相信你一定能成功。"
+    ),
+    Exercise(
+        id = "u51_s4_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "真奇怪钥匙怎么不见了",
+        targetPinyin = "Zhēnqíguài yàoshi zěnme bújiàn le",
+        targetTranslation = "Sungguh aneh, kenapa kuncinya hilang?",
+        dialogueSpeakerText = "我相信你一定能成功",
+        dialogueSpeakerPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("真奇怪:Zhēnqíguài", "钥匙:yàoshi", "不见:bújiàn", "怎么:zěnme", "了:le"),
+        correctAnswer = "真奇怪,钥匙,怎么,不见,了",
+        audioToSpeak = "真奇怪钥匙怎么不见了。"
+    ),
+    Exercise(
+        id = "u51_s4_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我相信你一定能成功",
+        targetPinyin = "Wǒxiāngxìn nǐ yídìng néng chénggōng",
+        targetTranslation = "Saya percaya kamu pasti bisa berhasil.",
+        sentenceWithBlank = "____ 你 一定 能 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我相信:Wǒxiāngxìn", "成功:chénggōng", "能:néng", "一定:yídìng"),
+        correctAnswer = "我相信,成功",
+        audioToSpeak = "我相信你一定能成功。"
+    ),
+    Exercise(
+        id = "u51_s4_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "真奇怪钥匙怎么不见了",
+        targetPinyin = "Zhēnqíguài yàoshi zěnme bújiàn le",
+        targetTranslation = "Sungguh aneh, kenapa kuncinya hilang?",
+        sentenceWithBlank = "____ 钥匙 怎么 不见 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("真奇怪:Zhēnqíguài", "了:le", "钥匙:yàoshi", "不见:bújiàn"),
+        correctAnswer = "真奇怪,了",
+        audioToSpeak = "真奇怪钥匙怎么不见了。"
+    ),
+    Exercise(
         id = "u51_s4_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab98Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u98_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那里太危险了！",
+        targetPinyin = "Nàlǐ tài wēixiǎn le!",
+        targetTranslation = "Di sana terlalu berbahaya!",
+        dialogueSpeakerText = "你不去真可惜。",
+        dialogueSpeakerPinyin = "Nǐ bú qù zhēn kěxī.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("太:tài", "危险:wēixiǎn", "了！:le!", "那里:Nàlǐ"),
+        correctAnswer = "那里,太,危险,了！",
+        audioToSpeak = "那里太危险了！"
+    ),
+    Exercise(
+        id = "u98_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你不去真可惜。",
+        targetPinyin = "Nǐ bú qù zhēn kěxī.",
+        targetTranslation = "Sungguh disayangkan kamu tidak pergi.",
+        dialogueSpeakerText = "那里太危险了！",
+        dialogueSpeakerPinyin = "Nàlǐ tài wēixiǎn le!",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("去:qù", "真:zhēn", "你:Nǐ", "不:bú", "可惜。:kěxī."),
+        correctAnswer = "你,不,去,真,可惜。",
+        audioToSpeak = "你不去真可惜。"
+    ),
+    Exercise(
+        id = "u98_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那里太危险了！",
+        targetPinyin = "Nàlǐ tài wēixiǎn le!",
+        targetTranslation = "Di sana terlalu berbahaya!",
+        sentenceWithBlank = "____ 太 危险 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那里:Nàlǐ", "了！:le!", "太:tài", "危险:wēixiǎn"),
+        correctAnswer = "那里,了！",
+        audioToSpeak = "那里太危险了！"
+    ),
+    Exercise(
+        id = "u98_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你不去真可惜。",
+        targetPinyin = "Nǐ bú qù zhēn kěxī.",
+        targetTranslation = "Sungguh disayangkan kamu tidak pergi.",
+        sentenceWithBlank = "____ 不 去 真 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "可惜。:kěxī.", "去:qù", "真:zhēn"),
+        correctAnswer = "你,可惜。",
+        audioToSpeak = "你不去真可惜。"
+    ),
+    Exercise(
         id = "u98_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

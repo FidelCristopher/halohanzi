@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab88Stage3Part1Exercises = listOf(
     Exercise(
+        id = "u88_s3_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们一起吃烤肉。",
+        targetPinyin = "Wǒmen yìqǐ chī kǎo ròu.",
+        targetTranslation = "Kami makan daging panggang bersama.",
+        dialogueSpeakerText = "这块肉还是生的。",
+        dialogueSpeakerPinyin = "Zhèkuài ròu hái shì shēngde.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("肉。:ròu.", "我们:Wǒmen", "烤:kǎo", "吃:chī", "一起:yìqǐ"),
+        correctAnswer = "我们,一起,吃,烤,肉。",
+        audioToSpeak = "我们一起吃烤肉。"
+    ),
+    Exercise(
+        id = "u88_s3_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这块肉还是生的。",
+        targetPinyin = "Zhèkuài ròu hái shì shēngde.",
+        targetTranslation = "Potongan daging ini masih mentah.",
+        dialogueSpeakerText = "我们一起吃烤肉。",
+        dialogueSpeakerPinyin = "Wǒmen yìqǐ chī kǎo ròu.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("肉:ròu", "是:shì", "还:hái", "生的。:shēngde.", "这块:Zhèkuài"),
+        correctAnswer = "这块,肉,还,是,生的。",
+        audioToSpeak = "这块肉还是生的。"
+    ),
+    Exercise(
+        id = "u88_s3_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们一起吃烤肉。",
+        targetPinyin = "Wǒmen yìqǐ chī kǎo ròu.",
+        targetTranslation = "Kami makan daging panggang bersama.",
+        sentenceWithBlank = "____ 一起 吃 烤 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "肉。:ròu.", "烤:kǎo", "吃:chī"),
+        correctAnswer = "我们,肉。",
+        audioToSpeak = "我们一起吃烤肉。"
+    ),
+    Exercise(
+        id = "u88_s3_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这块肉还是生的。",
+        targetPinyin = "Zhèkuài ròu hái shì shēngde.",
+        targetTranslation = "Potongan daging ini masih mentah.",
+        sentenceWithBlank = "____ 肉 还 是 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这块:Zhèkuài", "生的。:shēngde.", "肉:ròu", "是:shì"),
+        correctAnswer = "这块,生的。",
+        audioToSpeak = "这块肉还是生的。"
+    ),
+    Exercise(
         id = "u88_s3_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

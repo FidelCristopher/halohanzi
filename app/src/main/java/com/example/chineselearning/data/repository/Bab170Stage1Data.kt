@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab170Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u170_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "书架上有很多书。",
+        targetPinyin = "Shūjià shàng yǒu hěnduōshū.",
+        targetTranslation = "Di atas rak buku ada banyak buku.",
+        dialogueSpeakerText = "这本书刚刚出版。",
+        dialogueSpeakerPinyin = "Zhèběn shū gānggāng chūbǎn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("书架:Shūjià", "很多书。:hěnduōshū.", "上:shàng", "有:yǒu"),
+        correctAnswer = "书架,上,有,很多书。",
+        audioToSpeak = "书架上有很多书。"
+    ),
+    Exercise(
+        id = "u170_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这本书刚刚出版。",
+        targetPinyin = "Zhèběn shū gānggāng chūbǎn.",
+        targetTranslation = "Buku ini baru saja diterbitkan.",
+        dialogueSpeakerText = "书架上有很多书。",
+        dialogueSpeakerPinyin = "Shūjià shàng yǒu hěnduōshū.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("这本:Zhèběn", "书:shū", "出版。:chūbǎn.", "刚刚:gānggāng"),
+        correctAnswer = "这本,书,刚刚,出版。",
+        audioToSpeak = "这本书刚刚出版。"
+    ),
+    Exercise(
+        id = "u170_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "书架上有很多书。",
+        targetPinyin = "Shūjià shàng yǒu hěnduōshū.",
+        targetTranslation = "Di atas rak buku ada banyak buku.",
+        sentenceWithBlank = "____ 上 有 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("书架:Shūjià", "很多书。:hěnduōshū.", "上:shàng", "有:yǒu"),
+        correctAnswer = "书架,很多书。",
+        audioToSpeak = "书架上有很多书。"
+    ),
+    Exercise(
+        id = "u170_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这本书刚刚出版。",
+        targetPinyin = "Zhèběn shū gānggāng chūbǎn.",
+        targetTranslation = "Buku ini baru saja diterbitkan.",
+        sentenceWithBlank = "____ 书 刚刚 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这本:Zhèběn", "出版。:chūbǎn.", "书:shū", "刚刚:gānggāng"),
+        correctAnswer = "这本,出版。",
+        audioToSpeak = "这本书刚刚出版。"
+    ),
+    Exercise(
         id = "u170_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab147Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u147_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "我们刚到达北京。",
+        targetPinyin = "Wǒmen gāng dàodá Běijīng.",
+        targetTranslation = "Kami baru saja tiba di Beijing.",
+        dialogueSpeakerText = "迟到一会儿不要紧。",
+        dialogueSpeakerPinyin = "Chídào yíhuìr búyàojǐn.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("我们:Wǒmen", "北京。:Běijīng.", "到达:dàodá", "刚:gāng"),
+        correctAnswer = "我们,刚,到达,北京。",
+        audioToSpeak = "我们刚到达北京。"
+    ),
+    Exercise(
+        id = "u147_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "迟到一会儿不要紧。",
+        targetPinyin = "Chídào yíhuìr búyàojǐn.",
+        targetTranslation = "Terlambat sebentar tidak masalah.",
+        dialogueSpeakerText = "我们刚到达北京。",
+        dialogueSpeakerPinyin = "Wǒmen gāng dàodá Běijīng.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("不要紧。:búyàojǐn.", "一会儿:yíhuìr", "迟到:Chídào"),
+        correctAnswer = "迟到,一会儿,不要紧。",
+        audioToSpeak = "迟到一会儿不要紧。"
+    ),
+    Exercise(
+        id = "u147_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我们刚到达北京。",
+        targetPinyin = "Wǒmen gāng dàodá Běijīng.",
+        targetTranslation = "Kami baru saja tiba di Beijing.",
+        sentenceWithBlank = "____ 刚 到达 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我们:Wǒmen", "北京。:Běijīng.", "到达:dàodá", "刚:gāng"),
+        correctAnswer = "我们,北京。",
+        audioToSpeak = "我们刚到达北京。"
+    ),
+    Exercise(
+        id = "u147_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "迟到一会儿不要紧。",
+        targetPinyin = "Chídào yíhuìr búyàojǐn.",
+        targetTranslation = "Terlambat sebentar tidak masalah.",
+        sentenceWithBlank = "____ 一会儿 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("迟到:Chídào", "不要紧。:búyàojǐn.", "一会儿:yíhuìr", "我们:Wǒmen"),
+        correctAnswer = "迟到,不要紧。",
+        audioToSpeak = "迟到一会儿不要紧。"
+    ),
+    Exercise(
         id = "u147_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

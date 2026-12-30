@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab217Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u217_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "外面开始打雷了快把窗户关好",
+        targetPinyin = "Wàimiàn kāishǐ dǎléi le kuài bǎ chuānghu guān hǎo",
+        targetTranslation = "Di luar mulai berguntur, cepat tutup jendela rapat-rapat.",
+        dialogueSpeakerText = "夜空中划过一道明亮的闪电",
+        dialogueSpeakerPinyin = "Yèkōng zhōng huáguò yí dào míngliàng de shǎndiàn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("窗户:chuānghu", "关:guān", "好:hǎo", "把:bǎ", "外面:Wàimiàn", "开始:kāishǐ", "了:le", "打雷:dǎléi", "快:kuài"),
+        correctAnswer = "外面,开始,打雷,了,快,把,窗户,关,好",
+        audioToSpeak = "外面开始打雷了快把窗户关好"
+    ),
+    Exercise(
+        id = "u217_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "夜空中划过一道明亮的闪电",
+        targetPinyin = "Yèkōng zhōng huáguò yí dào míngliàng de shǎndiàn",
+        targetTranslation = "Di langit malam melintas kilatan petir yang terang.",
+        dialogueSpeakerText = "外面开始打雷了快把窗户关好",
+        dialogueSpeakerPinyin = "Wàimiàn kāishǐ dǎléi le kuài bǎ chuānghu guān hǎo",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("的:de", "明亮:míngliàng", "划过:huáguò", "闪电:shǎndiàn", "道:dào", "一:yí", "中:zhōng", "夜空:Yèkōng"),
+        correctAnswer = "夜空,中,划过,一,道,明亮,的,闪电",
+        audioToSpeak = "夜空中划过一道明亮的闪电"
+    ),
+    Exercise(
+        id = "u217_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "外面开始打雷了快把窗户关好",
+        targetPinyin = "Wàimiàn kāishǐ dǎléi le kuài bǎ chuānghu guān hǎo",
+        targetTranslation = "Di luar mulai berguntur, cepat tutup jendela rapat-rapat.",
+        sentenceWithBlank = "____ 开始 打雷 了 快 把 窗户 关 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("外面:Wàimiàn", "好:hǎo", "窗户:chuānghu", "关:guān"),
+        correctAnswer = "外面,好",
+        audioToSpeak = "外面开始打雷了快把窗户关好"
+    ),
+    Exercise(
+        id = "u217_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "夜空中划过一道明亮的闪电",
+        targetPinyin = "Yèkōng zhōng huáguò yí dào míngliàng de shǎndiàn",
+        targetTranslation = "Di langit malam melintas kilatan petir yang terang.",
+        sentenceWithBlank = "____ 中 划过 一 道 明亮 的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("夜空:Yèkōng", "闪电:shǎndiàn", "的:de", "明亮:míngliàng"),
+        correctAnswer = "夜空,闪电",
+        audioToSpeak = "夜空中划过一道明亮的闪电"
+    ),
+    Exercise(
         id = "u217_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

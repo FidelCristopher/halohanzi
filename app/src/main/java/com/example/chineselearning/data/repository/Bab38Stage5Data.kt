@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab38Stage5Part1Exercises = listOf(
     Exercise(
+        id = "u38_s5_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "这里交通非常方便",
+        targetPinyin = "Zhèlǐ jiāotōng fēicháng fāngbiàn",
+        targetTranslation = "Transportasi di sini sangat praktis.",
+        dialogueSpeakerText = "那位司机开车很稳",
+        dialogueSpeakerPinyin = "Nàwèi sījī kāichē hěn wěn",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("方便:fāngbiàn", "交通:jiāotōng", "这里:Zhèlǐ", "非常:fēicháng"),
+        correctAnswer = "这里,交通,非常,方便",
+        audioToSpeak = "这里交通非常方便。"
+    ),
+    Exercise(
+        id = "u38_s5_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "那位司机开车很稳",
+        targetPinyin = "Nàwèi sījī kāichē hěn wěn",
+        targetTranslation = "Supir itu menyetir dengan sangat tenang.",
+        dialogueSpeakerText = "这里交通非常方便",
+        dialogueSpeakerPinyin = "Zhèlǐ jiāotōng fēicháng fāngbiàn",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("司机:sījī", "那位:Nàwèi", "开车:kāichē", "很:hěn", "稳:wěn"),
+        correctAnswer = "那位,司机,开车,很,稳",
+        audioToSpeak = "那位司机开车很稳。"
+    ),
+    Exercise(
+        id = "u38_s5_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "这里交通非常方便",
+        targetPinyin = "Zhèlǐ jiāotōng fēicháng fāngbiàn",
+        targetTranslation = "Transportasi di sini sangat praktis.",
+        sentenceWithBlank = "____ 交通 非常 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("这里:Zhèlǐ", "方便:fāngbiàn", "交通:jiāotōng", "非常:fēicháng"),
+        correctAnswer = "这里,方便",
+        audioToSpeak = "这里交通非常方便。"
+    ),
+    Exercise(
+        id = "u38_s5_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "那位司机开车很稳",
+        targetPinyin = "Nàwèi sījī kāichē hěn wěn",
+        targetTranslation = "Supir itu menyetir dengan sangat tenang.",
+        sentenceWithBlank = "____ 司机 开车 很 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("那位:Nàwèi", "稳:wěn", "司机:sījī", "开车:kāichē"),
+        correctAnswer = "那位,稳",
+        audioToSpeak = "那位司机开车很稳。"
+    ),
+    Exercise(
         id = "u38_s5_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

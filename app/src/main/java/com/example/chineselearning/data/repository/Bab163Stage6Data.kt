@@ -8,6 +8,60 @@ import com.example.chineselearning.data.model.PictureOption
 
 val bab163Stage6Part1Exercises = listOf(
     Exercise(
+        id = "u163_s6_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你自己挑一件。",
+        targetPinyin = "Nǐ zìjǐ tiāo yí jiàn.",
+        targetTranslation = "Kamu pilih sendiri satu potong.",
+        dialogueSpeakerText = "请随手关门。",
+        dialogueSpeakerPinyin = "Qǐng suíshǒu guān mén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("件。:jiàn.", "一:yí", "自己:zìjǐ", "你:Nǐ", "挑:tiāo"),
+        correctAnswer = "你,自己,挑,一,件。",
+        audioToSpeak = "你自己挑一件。"
+    ),
+    Exercise(
+        id = "u163_s6_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "请随手关门。",
+        targetPinyin = "Qǐng suíshǒu guān mén.",
+        targetTranslation = "Tolong langsung tutup pintunya.",
+        dialogueSpeakerText = "你自己挑一件。",
+        dialogueSpeakerPinyin = "Nǐ zìjǐ tiāo yí jiàn.",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("关:guān", "请:Qǐng", "随手:suíshǒu", "门。:mén."),
+        correctAnswer = "请,随手,关,门。",
+        audioToSpeak = "请随手关门。"
+    ),
+    Exercise(
+        id = "u163_s6_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你自己挑一件。",
+        targetPinyin = "Nǐ zìjǐ tiāo yí jiàn.",
+        targetTranslation = "Kamu pilih sendiri satu potong.",
+        sentenceWithBlank = "____ 自己 挑 一 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你:Nǐ", "件。:jiàn.", "一:yí", "自己:zìjǐ"),
+        correctAnswer = "你,件。",
+        audioToSpeak = "你自己挑一件。"
+    ),
+    Exercise(
+        id = "u163_s6_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "请随手关门。",
+        targetPinyin = "Qǐng suíshǒu guān mén.",
+        targetTranslation = "Tolong langsung tutup pintunya.",
+        sentenceWithBlank = "____ 随手 关 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("请:Qǐng", "门。:mén.", "关:guān", "随手:suíshǒu"),
+        correctAnswer = "请,门。",
+        audioToSpeak = "请随手关门。"
+    ),
+    Exercise(
         id = "u163_s6_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",

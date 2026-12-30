@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab49Stage7Part1Exercises = listOf(
     Exercise(
+        id = "u49_s7_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "天阴了好像要下雨",
+        targetPinyin = "Tiān yīnle hǎoxiàng yào xiàyǔ",
+        targetTranslation = "Langit mendung, tampaknya mau turun hujan.",
+        dialogueSpeakerText = "看来今天很适合郊游",
+        dialogueSpeakerPinyin = "Kànlái jīntiān hěn shìhé jiāoyóu",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("天:Tiān", "下雨:xiàyǔ", "好像:hǎoxiàng", "阴了:yīnle", "要:yào"),
+        correctAnswer = "天,阴了,好像,要,下雨",
+        audioToSpeak = "天阴了好像要下雨。"
+    ),
+    Exercise(
+        id = "u49_s7_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "看来今天很适合郊游",
+        targetPinyin = "Kànlái jīntiān hěn shìhé jiāoyóu",
+        targetTranslation = "Rupanya hari ini sangat cocok untuk piknik.",
+        dialogueSpeakerText = "天阴了好像要下雨",
+        dialogueSpeakerPinyin = "Tiān yīnle hǎoxiàng yào xiàyǔ",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("今天:jīntiān", "适合:shìhé", "很:hěn", "看来:Kànlái", "郊游:jiāoyóu"),
+        correctAnswer = "看来,今天,很,适合,郊游",
+        audioToSpeak = "看来今天很适合郊游。"
+    ),
+    Exercise(
+        id = "u49_s7_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "天阴了好像要下雨",
+        targetPinyin = "Tiān yīnle hǎoxiàng yào xiàyǔ",
+        targetTranslation = "Langit mendung, tampaknya mau turun hujan.",
+        sentenceWithBlank = "____ 阴了 好像 要 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("天:Tiān", "下雨:xiàyǔ", "好像:hǎoxiàng", "阴了:yīnle"),
+        correctAnswer = "天,下雨",
+        audioToSpeak = "天阴了好像要下雨。"
+    ),
+    Exercise(
+        id = "u49_s7_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "看来今天很适合郊游",
+        targetPinyin = "Kànlái jīntiān hěn shìhé jiāoyóu",
+        targetTranslation = "Rupanya hari ini sangat cocok untuk piknik.",
+        sentenceWithBlank = "____ 今天 很 适合 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("看来:Kànlái", "郊游:jiāoyóu", "今天:jīntiān", "适合:shìhé"),
+        correctAnswer = "看来,郊游",
+        audioToSpeak = "看来今天很适合郊游。"
+    ),
+    Exercise(
         id = "u49_s7_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
