@@ -37,6 +37,7 @@ import com.example.chineselearning.ui.components.BorderSubtle
 import com.example.chineselearning.ui.components.HaloOrange
 import com.example.chineselearning.ui.components.HaloTeal
 import com.example.chineselearning.ui.components.InkDark
+import com.example.chineselearning.ui.components.PinyinSyllableSplitter
 import com.example.chineselearning.ui.components.RedPandaFaceMascot
 import com.example.chineselearning.ui.theme.AppFontFamily
 import com.example.chineselearning.ui.theme.MutedSlate
@@ -245,6 +246,7 @@ fun DialogueCompleteExercise(
     }
 }
 
+@OptIn(ExperimentalLayoutApi::class)
 @Composable
 private fun DialogueStaticPromptBubble(
     hanzi: String,
@@ -278,23 +280,53 @@ private fun DialogueStaticPromptBubble(
                     modifier = Modifier.size(18.dp)
                 )
             }
-            Column(modifier = Modifier.weight(1f)) {
-                if (pinyin.isNotBlank()) {
+            val alignedPairs = remember(hanzi, pinyin) {
+                PinyinSyllableSplitter.alignPerCharacter(hanzi, pinyin)
+            }
+            if (alignedPairs.isNotEmpty()) {
+                FlowRow(
+                    modifier = Modifier.weight(1f),
+                    horizontalArrangement = Arrangement.spacedBy(6.dp),
+                    verticalArrangement = Arrangement.spacedBy(4.dp)
+                ) {
+                    alignedPairs.forEach { (ch, syl) ->
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            Text(
+                                text = syl.ifBlank { " " },
+                                fontFamily = AppFontFamily,
+                                fontSize = 12.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                color = Color(0xFF6B7280)
+                            )
+                            Text(
+                                text = ch,
+                                fontFamily = AppFontFamily,
+                                fontSize = 19.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = InkDark
+                            )
+                        }
+                    }
+                }
+            } else {
+                Column(modifier = Modifier.weight(1f)) {
+                    if (pinyin.isNotBlank()) {
+                        Text(
+                            text = pinyin,
+                            fontFamily = AppFontFamily,
+                            fontSize = 13.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = Color(0xFF6B7280)
+                        )
+                    }
                     Text(
-                        text = pinyin,
+                        text = hanzi,
                         fontFamily = AppFontFamily,
-                        fontSize = 13.sp,
-                        fontWeight = FontWeight.SemiBold,
-                        color = Color(0xFF6B7280)
+                        fontSize = 19.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = InkDark
                     )
                 }
-                Text(
-                    text = hanzi,
-                    fontFamily = AppFontFamily,
-                    fontSize = 19.sp,
-                    fontWeight = FontWeight.Bold,
-                    color = InkDark
-                )
             }
         }
     }

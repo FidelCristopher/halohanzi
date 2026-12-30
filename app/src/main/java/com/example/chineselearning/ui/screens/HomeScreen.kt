@@ -364,9 +364,15 @@ fun HomeScreen(
                         // Circular Stage Nodes 100% centered on the exact winding path centerline!
                         visibleNodes.forEachIndexed { nodeIdx, node ->
                             val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
+                            // stageProgress stores 1-indexed next part (1 = 0 completed, 2 = 1 completed, 3 = 2 completed)
                             val progressCount = LearningRepository.stageProgress[node.id]
-                                ?: if (node.isCompleted) maxParts else 0
-                            val isCompleted = progressCount >= maxParts
+                                ?: if (node.isCompleted) maxParts else 1
+                            val completedParts = if (node.isCompleted) {
+                                maxParts
+                            } else {
+                                (progressCount - 1).coerceIn(0, maxParts)
+                            }
+                            val isCompleted = node.isCompleted || completedParts >= maxParts
                             val isCurrentActive = nodeIdx == activeNodeIndex && !isCompleted
                             val isLocked = nodeIdx > activeNodeIndex && !isCompleted
                             val isPopupActive = activePopupNodeId == node.id
@@ -390,7 +396,7 @@ fun HomeScreen(
                                 ) {
                                     CleanActiveStartCallout(
                                         stageIndex = nodeIdx,
-                                        progressCount = progressCount,
+                                        progressCount = completedParts,
                                         maxParts = maxParts,
                                         onClick = {
                                             activePopupNodeId = if (isPopupActive) null else node.id
@@ -413,7 +419,7 @@ fun HomeScreen(
                                     isCompleted = isCompleted,
                                     isCurrentActive = isCurrentActive,
                                     isLocked = isLocked,
-                                    progressFraction = progressCount.toFloat() / maxParts.coerceAtLeast(1),
+                                    progressFraction = completedParts.toFloat() / maxParts.coerceAtLeast(1),
                                     onClick = {
                                         activePopupNodeId = if (isPopupActive) null else node.id
                                     }
