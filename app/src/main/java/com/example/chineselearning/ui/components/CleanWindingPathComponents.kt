@@ -319,50 +319,31 @@ fun CleanStickyChapterHeader(
 
             Spacer(modifier = Modifier.width(12.dp))
 
-            Row(
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp)
+            Surface(
+                shape = RoundedCornerShape(12.dp),
+                color = badgeBg
             ) {
-                Surface(
-                    shape = RoundedCornerShape(12.dp),
-                    color = badgeBg
-                ) {
-                    AnimatedContent(
-                        targetState = chapterState,
-                        transitionSpec = {
-                            val goingDown = targetState.unitNumber >= initialState.unitNumber
-                            if (goingDown) {
-                                (slideInVertically(animationSpec = tween(220)) { it } + fadeIn(tween(220))) togetherWith
-                                    (slideOutVertically(animationSpec = tween(160)) { -it } + fadeOut(tween(160)))
-                            } else {
-                                (slideInVertically(animationSpec = tween(220)) { -it } + fadeIn(tween(220))) togetherWith
-                                    (slideOutVertically(animationSpec = tween(160)) { it } + fadeOut(tween(160)))
-                            }
-                        },
-                        label = "stickyChapterProgress2Way"
-                    ) { state ->
-                        Text(
-                            text = "${state.completedCount}/${state.totalCount}",
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 12.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = contentColor,
-                            modifier = Modifier.padding(horizontal = 9.dp, vertical = 4.dp)
-                        )
-                    }
-                }
-                Box(
-                    modifier = Modifier
-                        .size(34.dp)
-                        .clip(CircleShape)
-                        .background(badgeBg),
-                    contentAlignment = Alignment.Center
-                ) {
-                    Icon(
-                        imageVector = Icons.Default.MenuBook,
-                        contentDescription = "Panduan Bab",
-                        tint = contentColor,
-                        modifier = Modifier.size(18.dp)
+                AnimatedContent(
+                    targetState = chapterState,
+                    transitionSpec = {
+                        val goingDown = targetState.unitNumber >= initialState.unitNumber
+                        if (goingDown) {
+                            (slideInVertically(animationSpec = tween(220)) { it } + fadeIn(tween(220))) togetherWith
+                                (slideOutVertically(animationSpec = tween(160)) { -it } + fadeOut(tween(160)))
+                        } else {
+                            (slideInVertically(animationSpec = tween(220)) { -it } + fadeIn(tween(220))) togetherWith
+                                (slideOutVertically(animationSpec = tween(160)) { it } + fadeOut(tween(160)))
+                        }
+                    },
+                    label = "stickyChapterProgress2Way"
+                ) { state ->
+                    Text(
+                        text = "${state.completedCount}/${state.totalCount}",
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 12.5.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = contentColor,
+                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
                     )
                 }
             }
