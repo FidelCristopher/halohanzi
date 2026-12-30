@@ -1197,7 +1197,7 @@ fun LessonExerciseScreen(
                                 .fillMaxWidth()
                                 .defaultMinSize(minWidth = 96.dp)
                                 .height(2.5.dp)
-                                .background(LeafGreen, shape = RoundedCornerShape(1.5.dp))
+                                .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(1.5.dp))
                         )
                     }
 
@@ -1553,7 +1553,7 @@ fun LessonExerciseScreen(
                                                 modifier = Modifier
                                                     .width(120.dp)
                                                     .height(2.dp)
-                                                    .background(LeafGreen, shape = RoundedCornerShape(1.dp))
+                                                    .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(1.dp))
                                             )
                                         }
                                     }
@@ -1610,7 +1610,7 @@ fun LessonExerciseScreen(
                                                 modifier = Modifier
                                                     .width(120.dp)
                                                     .height(2.5.dp)
-                                                    .background(LeafGreen, shape = RoundedCornerShape(2.dp))
+                                                    .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(2.dp))
                                             )
                                         }
                                     }
@@ -1746,7 +1746,7 @@ fun LessonExerciseScreen(
                                                 modifier = Modifier
                                                     .width(120.dp)
                                                     .height(2.5.dp)
-                                                    .background(LeafGreen, shape = RoundedCornerShape(2.dp))
+                                                    .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(2.dp))
                                             )
                                         }
                                     }
