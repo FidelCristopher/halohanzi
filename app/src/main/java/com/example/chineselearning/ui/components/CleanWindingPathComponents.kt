@@ -266,7 +266,7 @@ fun CleanStickyChapterHeader(
         modifier = modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 4.dp),
-        shape = RoundedCornerShape(26.dp),
+        shape = RoundedCornerShape(28.dp),
         color = Color.Transparent,
         shadowElevation = if (isUnlocked) 6.dp else 2.dp
     ) {
@@ -274,7 +274,7 @@ fun CleanStickyChapterHeader(
             modifier = Modifier
                 .fillMaxWidth()
                 .background(Brush.linearGradient(listOf(bgStart, bgEnd)))
-                .padding(horizontal = 20.dp, vertical = 16.dp),
+                .padding(horizontal = 22.dp, vertical = 20.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
@@ -297,18 +297,18 @@ fun CleanStickyChapterHeader(
                     Text(
                         text = "HSK ${state.hskLevel} · BAB ${state.unitNumber}",
                         fontFamily = AppFontFamily,
-                        fontSize = 11.sp,
-                        fontWeight = FontWeight.Medium,
-                        letterSpacing = 1.2.sp,
+                        fontSize = 13.sp,
+                        fontWeight = FontWeight.SemiBold,
+                        letterSpacing = 1.4.sp,
                         color = subtitleColor,
                         maxLines = 1
                     )
-                    Spacer(modifier = Modifier.height(4.dp))
+                    Spacer(modifier = Modifier.height(6.dp))
                     Text(
                         text = state.title,
                         fontFamily = NunitoFontFamily,
-                        fontSize = 22.sp,
-                        lineHeight = 26.sp,
+                        fontSize = 26.sp,
+                        lineHeight = 30.sp,
                         fontWeight = FontWeight.ExtraBold,
                         color = contentColor,
                         maxLines = 2,
@@ -320,7 +320,7 @@ fun CleanStickyChapterHeader(
             Spacer(modifier = Modifier.width(12.dp))
 
             Surface(
-                shape = RoundedCornerShape(12.dp),
+                shape = RoundedCornerShape(14.dp),
                 color = badgeBg
             ) {
                 AnimatedContent(
@@ -340,10 +340,10 @@ fun CleanStickyChapterHeader(
                     Text(
                         text = "${state.completedCount}/${state.totalCount}",
                         fontFamily = NunitoFontFamily,
-                        fontSize = 12.5.sp,
+                        fontSize = 15.sp,
                         fontWeight = FontWeight.ExtraBold,
                         color = contentColor,
-                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 5.dp)
+                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
                     )
                 }
             }
