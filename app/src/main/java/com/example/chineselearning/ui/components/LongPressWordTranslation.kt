@@ -136,7 +136,7 @@ fun WordTranslationMiniCardPopup(
                     Icon(
                         imageVector = Icons.AutoMirrored.Filled.VolumeUp,
                         contentDescription = "Dengarkan kata",
-                        tint = LeafGreenRim,
+                        tint = Color(0xFF25B5BD),
                         modifier = Modifier.size(18.dp)
                     )
                 }

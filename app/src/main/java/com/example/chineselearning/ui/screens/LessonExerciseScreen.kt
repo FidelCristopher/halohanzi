@@ -1084,7 +1084,7 @@ fun LessonExerciseScreen(
                         modifier = Modifier
                             .size(54.dp)
                             .clip(CircleShape)
-                            .background(LeafGreen)
+                            .background(Color(0xFF25B5BD))
                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                         contentAlignment = Alignment.Center
                     ) {
@@ -1379,7 +1379,7 @@ fun LessonExerciseScreen(
                                 modifier = Modifier
                                     .size(54.dp)
                                     .clip(CircleShape)
-                                    .background(LeafGreen)
+                                    .background(Color(0xFF25B5BD))
                                     .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                 contentAlignment = Alignment.Center
                             ) {
@@ -1411,7 +1411,7 @@ fun LessonExerciseScreen(
                             modifier = Modifier
                                 .size(58.dp)
                                 .clip(RoundedCornerShape(16.dp))
-                                .background(LeafGreen)
+                                .background(Color(0xFF25B5BD))
                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                             contentAlignment = Alignment.Center
                         ) {
@@ -1554,7 +1554,7 @@ fun LessonExerciseScreen(
                                     modifier = Modifier.size(36.dp)
                                 ) {
                                     Box(contentAlignment = Alignment.Center) {
-                                        Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = null, tint = LeafGreenRim, modifier = Modifier.size(20.dp))
+                                        Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = null, tint = Color(0xFF25B5BD), modifier = Modifier.size(20.dp))
                                     }
                                 }
                             }
@@ -1633,7 +1633,7 @@ fun LessonExerciseScreen(
                                             modifier = Modifier
                                                 .size(36.dp)
                                                 .clip(CircleShape)
-                                                .background(LeafGreen)
+                                                .background(Color(0xFF25B5BD))
                                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                             contentAlignment = Alignment.Center
                                         ) {
@@ -1691,7 +1691,7 @@ fun LessonExerciseScreen(
                                             modifier = Modifier
                                                 .size(36.dp)
                                                 .clip(CircleShape)
-                                                .background(LeafGreen)
+                                                .background(Color(0xFF25B5BD))
                                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                             contentAlignment = Alignment.Center
                                         ) {
@@ -1781,7 +1781,7 @@ fun LessonExerciseScreen(
                                     modifier = Modifier
                                         .size(42.dp)
                                         .clip(CircleShape)
-                                        .background(LeafGreen)
+                                        .background(Color(0xFF25B5BD))
                                         .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                                     contentAlignment = Alignment.Center
                                 ) {
@@ -1821,7 +1821,7 @@ fun LessonExerciseScreen(
                             modifier = Modifier
                                 .size(64.dp)
                                 .clip(CircleShape)
-                                .background(LeafGreen)
+                                .background(Color(0xFF25B5BD))
                                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                             contentAlignment = Alignment.Center
                         ) {
