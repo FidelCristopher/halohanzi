@@ -62,7 +62,13 @@ import com.example.chineselearning.ui.components.PathRibbonLavender
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.components.shake
 import com.example.chineselearning.ui.theme.*
+import android.content.Context
+import android.os.Build
 import android.os.SystemClock
+import android.os.VibrationEffect
+import android.os.Vibrator
+import android.os.VibratorManager
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import com.example.chineselearning.audio.SoundFxManager
@@ -456,19 +462,85 @@ fun LessonExerciseScreen(
                                 )
                             }
                             if (comboCount >= 2 || isReviewMode) {
+                                val comboShakeX = remember { Animatable(0f) }
+                                val comboShakeRot = remember { Animatable(-2f) }
+                                val comboPopScale = remember { Animatable(1f) }
+                                val haptic = LocalHapticFeedback.current
+                                val ctx = LocalContext.current
+
+                                LaunchedEffect(comboCount) {
+                                    if (comboCount >= 2 && !isReviewMode) {
+                                        // 1. Real Haptic + Strong Vibration Waveform Burst (100% safe via runCatching)
+                                        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                                        runCatching {
+                                            val vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
+                                                (ctx.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager)?.defaultVibrator
+                                            } else {
+                                                @Suppress("DEPRECATION")
+                                                ctx.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator
+                                            }
+                                            if (vibrator != null && vibrator.hasVibrator()) {
+                                                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                                                    vibrator.vibrate(
+                                                        VibrationEffect.createWaveform(
+                                                            longArrayOf(0, 45, 35, 65, 35, 85),
+                                                            intArrayOf(0, 180, 0, 220, 0, 255),
+                                                            -1
+                                                        )
+                                                    )
+                                                } else {
+                                                    @Suppress("DEPRECATION")
+                                                    vibrator.vibrate(longArrayOf(0, 45, 35, 65, 35, 85), -1)
+                                                }
+                                            }
+                                        }
+
+                                        // 2. Intense Pop-Bounce Scale in parallel with Strong Horizontal Shake + Rotation
+                                        launch {
+                                            comboPopScale.snapTo(0.6f)
+                                            comboPopScale.animateTo(1.32f, tween(90))
+                                            comboPopScale.animateTo(0.92f, tween(70))
+                                            comboPopScale.animateTo(1.12f, tween(70))
+                                            comboPopScale.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = 400f))
+                                        }
+                                        launch {
+                                            val shakeSteps = listOf(
+                                                18f to -12f,
+                                                -18f to 10f,
+                                                14f to -10f,
+                                                -14f to 8f,
+                                                10f to -7f,
+                                                -10f to 5f,
+                                                6f to -4f,
+                                                0f to -2f
+                                            )
+                                            shakeSteps.forEach { (tx, rot) ->
+                                                launch { comboShakeX.animateTo(tx, tween(42)) }
+                                                comboShakeRot.animateTo(rot, tween(42))
+                                            }
+                                        }
+                                    }
+                                }
+
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Surface(
                                     shape = RoundedCornerShape(10.dp),
                                     color = MascotYellow,
-                                    modifier = Modifier.rotate(-3f)
+                                    shadowElevation = 3.dp,
+                                    modifier = Modifier.graphicsLayer {
+                                        translationX = comboShakeX.value
+                                        rotationZ = comboShakeRot.value
+                                        scaleX = comboPopScale.value
+                                        scaleY = comboPopScale.value
+                                    }
                                 ) {
                                     Text(
                                         text = if (isReviewMode) "Perbaikan" else "$comboCount berturut-turut!",
                                         fontFamily = NunitoFontFamily,
-                                        fontSize = 10.5.sp,
+                                        fontSize = 11.sp,
                                         fontWeight = FontWeight.ExtraBold,
                                         color = InkDark,
-                                        modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 3.dp)
                                     )
                                 }
                             }
