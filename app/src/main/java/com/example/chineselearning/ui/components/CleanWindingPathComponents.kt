@@ -1422,8 +1422,8 @@ fun CleanActiveStartCallout(
 }
 
 /**
- * Awning Prompt Card for LessonExerciseScreen (1-to-1 reference.webp right screen):
- * Lavender card (#DDE2FC) with scalloped pink-white awning, PipMascot on left, white speech bubble + blue audio button on right.
+ * Clean White Prompt Card for LessonExerciseScreen (no mascot or awning strips — pure crisp text & audio):
+ * Rounded 20.dp white card with soft shadow, Teal speaker button, "Ketuk untuk mendengar", bold Hanzi & Pinyin.
  */
 @Composable
 fun CleanAwningPromptCard(
@@ -1433,114 +1433,68 @@ fun CleanAwningPromptCard(
     modifier: Modifier = Modifier
 ) {
     Surface(
-        modifier = modifier.fillMaxWidth(),
-        shape = RoundedCornerShape(24.dp),
-        color = PromptCardLavender,
-        shadowElevation = 2.dp
+        modifier = modifier
+            .fillMaxWidth()
+            .shadow(
+                elevation = 4.dp,
+                shape = RoundedCornerShape(20.dp),
+                ambientColor = Color(0x14000000),
+                spotColor = Color(0x14000000)
+            ),
+        shape = RoundedCornerShape(20.dp),
+        color = Color.White,
+        border = BorderStroke(1.dp, BorderSubtle)
     ) {
-        Column(modifier = Modifier.fillMaxWidth()) {
-            // Scalloped pink-and-white awning strip at the top
-            Canvas(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(22.dp)
-            ) {
-                val scallops = 8
-                val segW = size.width / scallops
-                for (i in 0 until scallops) {
-                    val color = if (i % 2 == 0) PastelPink else Color.White
-                    drawRect(
-                        color = color,
-                        topLeft = Offset(i * segW, 0f),
-                        size = Size(segW, size.height * 0.5f)
-                    )
-                    drawArc(
-                        color = color,
-                        startAngle = 0f,
-                        sweepAngle = 180f,
-                        useCenter = true,
-                        topLeft = Offset(i * segW, 0f),
-                        size = Size(segW, size.height)
-                    )
-                }
-            }
-
-            // Mascot + Speech Bubble row
+        Column(
+            modifier = Modifier
+                .fillMaxWidth()
+                .padding(horizontal = 18.dp, vertical = 16.dp)
+        ) {
             Row(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .padding(horizontal = 16.dp, vertical = 14.dp),
                 verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(12.dp)
+                horizontalArrangement = Arrangement.spacedBy(10.dp),
+                modifier = Modifier.clickable(onClick = onSpeakClick)
             ) {
-                RedPandaMascot(size = 80.dp)
-
-                Surface(
-                    modifier = Modifier.weight(1f),
-                    shape = RoundedCornerShape(18.dp),
-                    color = Color.White,
-                    shadowElevation = 2.dp
+                Box(
+                    modifier = Modifier
+                        .size(34.dp)
+                        .clip(CircleShape)
+                        .background(HaloTeal),
+                    contentAlignment = Alignment.Center
                 ) {
-                    Column(
-                        modifier = Modifier
-                            .fillMaxWidth()
-                            .padding(horizontal = 14.dp, vertical = 12.dp)
-                    ) {
-                        Row(
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(8.dp),
-                            modifier = Modifier.bouncyClick { onSpeakClick() }
-                        ) {
-                            Box(
-                                modifier = Modifier
-                                    .size(28.dp)
-                                    .clip(CircleShape)
-                                    .background(HaloTeal),
-                                contentAlignment = Alignment.Center
-                            ) {
-                                Icon(
-                                    imageVector = Icons.AutoMirrored.Filled.VolumeUp,
-                                    contentDescription = "Dengar audio",
-                                    tint = Color.White,
-                                    modifier = Modifier.size(16.dp)
-                                )
-                            }
-                            Text(
-                                text = "Ketuk untuk mendengar",
-                                fontFamily = AppFontFamily,
-                                fontSize = 11.5.sp,
-                                fontWeight = FontWeight.Medium,
-                                color = MutedSlate
-                            )
-                        }
-                        Spacer(modifier = Modifier.height(8.dp))
-                        Text(
-                            text = hanzi,
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 20.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = InkDark
-                        )
-                        if (pinyin.isNotBlank()) {
-                            Text(
-                                text = pinyin,
-                                fontFamily = AppFontFamily,
-                                fontSize = 13.sp,
-                                fontWeight = FontWeight.SemiBold,
-                                color = CobaltBlue
-                            )
-                        }
-                    }
+                    Icon(
+                        imageVector = Icons.AutoMirrored.Filled.VolumeUp,
+                        contentDescription = "Dengar audio",
+                        tint = Color.White,
+                        modifier = Modifier.size(18.dp)
+                    )
                 }
+                Text(
+                    text = "Ketuk untuk mendengar",
+                    fontFamily = AppFontFamily,
+                    fontSize = 13.sp,
+                    fontWeight = FontWeight.SemiBold,
+                    color = MutedSlate
+                )
             }
-
-            // Bottom Halo Orange accent bar (16.dp)
-            Box(
-                modifier = Modifier
-                    .fillMaxWidth()
-                    .height(16.dp)
-                    .background(HaloOrange)
+            Spacer(modifier = Modifier.height(10.dp))
+            Text(
+                text = hanzi,
+                fontFamily = NunitoFontFamily,
+                fontSize = 24.sp,
+                fontWeight = FontWeight.ExtraBold,
+                color = InkDark
             )
+            if (pinyin.isNotBlank()) {
+                Spacer(modifier = Modifier.height(2.dp))
+                Text(
+                    text = pinyin,
+                    fontFamily = AppFontFamily,
+                    fontSize = 14.5.sp,
+                    fontWeight = FontWeight.Bold,
+                    color = HaloTeal
+                )
+            }
         }
     }
 }

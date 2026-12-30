@@ -1151,12 +1151,13 @@ fun LessonExerciseScreen(
 
                 Spacer(modifier = Modifier.height(100.dp))
 
-                // Options Chips with fresh shuffle & dashed-border placeholder when selected
+                // Options Chips with fresh shuffle, FlowRow (0% text truncation!) & dashed-border placeholder when selected
                 val displayFillOptions = remember(exercise.id, exercise.options) {
                     if (exercise.options.size > 1) exercise.options.shuffled() else exercise.options
                 }
-                Row(
-                    horizontalArrangement = Arrangement.spacedBy(12.dp),
+                FlowRow(
+                    horizontalArrangement = Arrangement.spacedBy(10.dp, Alignment.CenterHorizontally),
+                    verticalArrangement = Arrangement.spacedBy(10.dp),
                     modifier = Modifier.fillMaxWidth()
                 ) {
                     displayFillOptions.forEach { opt ->
@@ -1165,8 +1166,8 @@ fun LessonExerciseScreen(
                             // Transparent dashed-border slot when selected (no solid gray box!)
                             Box(
                                 modifier = Modifier
-                                    .weight(1f)
-                                    .heightIn(min = 50.dp)
+                                    .wrapContentWidth()
+                                    .heightIn(min = 48.dp)
                                     .drawBehind {
                                         drawRoundRect(
                                             color = Color(0xFFCBD5E1),
@@ -1177,15 +1178,26 @@ fun LessonExerciseScreen(
                                             cornerRadius = CornerRadius(16.dp.toPx())
                                         )
                                     }
-                            )
+                                    .padding(horizontal = 18.dp, vertical = 12.dp),
+                                contentAlignment = Alignment.Center
+                            ) {
+                                Text(
+                                    text = opt,
+                                    fontFamily = AppFontFamily,
+                                    fontSize = 15.sp,
+                                    fontWeight = FontWeight.Bold,
+                                    color = Color.Transparent,
+                                    maxLines = 1
+                                )
+                            }
                         } else {
                             Surface(
                                 shape = RoundedCornerShape(16.dp),
                                 color = Color.White,
                                 border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFF0ECE6)),
                                 modifier = Modifier
-                                    .weight(1f)
-                                    .heightIn(min = 50.dp)
+                                    .wrapContentWidth()
+                                    .heightIn(min = 48.dp)
                                     .shadow(
                                         elevation = 4.dp,
                                         shape = RoundedCornerShape(16.dp),
@@ -1199,9 +1211,7 @@ fun LessonExerciseScreen(
                                     }
                             ) {
                                 Box(
-                                    modifier = Modifier
-                                        .fillMaxWidth()
-                                        .padding(horizontal = 18.dp, vertical = 12.dp),
+                                    modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp),
                                     contentAlignment = Alignment.Center
                                 ) {
                                     Text(

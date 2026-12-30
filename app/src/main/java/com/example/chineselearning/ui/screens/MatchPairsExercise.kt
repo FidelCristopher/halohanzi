@@ -1,5 +1,7 @@
 package com.example.chineselearning.ui.screens
 
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.layout.*
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
@@ -45,6 +47,16 @@ fun MatchPairsContent(
     val cardHeight = if (isFivePairs) 66.dp else 115.dp
     val pairSpacing = if (isFivePairs) 10.dp else 18.dp
 
+    // Track recently matched pairs so they show green+sparkle for ~1.1s then smoothly fade to soft gray
+    var settledMatchedIds by remember(exercise.id) { mutableStateOf(setOf<String>()) }
+    LaunchedEffect(matchedPairIds) {
+        val newlyMatched = matchedPairIds - settledMatchedIds
+        if (newlyMatched.isNotEmpty()) {
+            delay(1100L)
+            settledMatchedIds = settledMatchedIds + newlyMatched
+        }
+    }
+
     Spacer(modifier = Modifier.height(if (isFivePairs) 10.dp else 20.dp))
 
     Row(
@@ -58,28 +70,41 @@ fun MatchPairsContent(
         ) {
             exercise.matchPairs.forEach { item ->
                 val isMatched = matchedPairIds.contains(item.id)
-                val isJustMatched = (lastMatchedPairId == item.id)
+                val isSettled = settledMatchedIds.contains(item.id)
+                val isJustMatched = isMatched && !isSettled
                 val isWrong = (wrongLeftPairId == item.id)
                 val isSelected = selectedLeftPairId == item.id
 
-                Surface(
-                    shape = RoundedCornerShape(16.dp),
-                    color = when {
+                val cardBg by animateColorAsState(
+                    targetValue = when {
                         isWrong -> Color(0xFFFFEBEE)
                         isJustMatched -> Color(0xFFE8F8F4)
+                        isSettled -> Color(0xFFF3F4F6)
                         else -> Color.White
                     },
+                    animationSpec = tween(450),
+                    label = "leftCardBg"
+                )
+                val cardBorder by animateColorAsState(
+                    targetValue = when {
+                        isWrong -> Color(0xFFFF5252)
+                        isJustMatched -> Color(0xFF00C48C)
+                        isSelected -> Color(0xFF007AFF)
+                        isSettled -> Color(0xFFE5E7EB)
+                        else -> Color(0xFFE2E8F0)
+                    },
+                    animationSpec = tween(450),
+                    label = "leftCardBorder"
+                )
+
+                Surface(
+                    shape = RoundedCornerShape(16.dp),
+                    color = cardBg,
                     border = androidx.compose.foundation.BorderStroke(
                         width = if (isSelected || isJustMatched || isWrong) 2.dp else 1.dp,
-                        color = when {
-                            isWrong -> Color(0xFFFF5252)
-                            isJustMatched -> Color(0xFF00C48C)
-                            isSelected -> Color(0xFF007AFF)
-                            isMatched -> Color(0xFFE2E8F0)
-                            else -> Color(0xFFE2E8F0)
-                        }
+                        color = cardBorder
                     ),
-                    shadowElevation = if (isSelected || isJustMatched || isWrong) 2.dp else 1.dp,
+                    shadowElevation = if (isSettled) 0.dp else if (isSelected || isJustMatched || isWrong) 2.dp else 1.dp,
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(cardHeight)
@@ -123,26 +148,34 @@ fun MatchPairsContent(
                                 verticalArrangement = Arrangement.Center,
                                 modifier = Modifier.fillMaxSize()
                             ) {
-                                val pinyinTint = when {
-                                    isWrong -> Color(0xFFFF5252)
-                                    isJustMatched -> Color(0xFF00B386)
-                                    isMatched -> Color(0xFFB0BEC5)
-                                    isSelected -> Color(0xFF007AFF)
-                                    else -> SlateGray
-                                }
-                                val hanziTint = when {
-                                    isWrong -> Color(0xFFFF5252)
-                                    isJustMatched -> Color(0xFF00B386)
-                                    isMatched -> Color(0xFFB0BEC5)
-                                    isSelected -> Color(0xFF007AFF)
-                                    else -> DeepNavy
-                                }
+                                val pinyinTint by animateColorAsState(
+                                    targetValue = when {
+                                        isWrong -> Color(0xFFFF5252)
+                                        isJustMatched -> Color(0xFF00B386)
+                                        isSettled -> Color(0xFF9CA3AF)
+                                        isSelected -> Color(0xFF007AFF)
+                                        else -> SlateGray
+                                    },
+                                    animationSpec = tween(450),
+                                    label = "leftPinyinTint"
+                                )
+                                val hanziTint by animateColorAsState(
+                                    targetValue = when {
+                                        isWrong -> Color(0xFFFF5252)
+                                        isJustMatched -> Color(0xFF00B386)
+                                        isSettled -> Color(0xFF9CA3AF)
+                                        isSelected -> Color(0xFF007AFF)
+                                        else -> DeepNavy
+                                    },
+                                    animationSpec = tween(450),
+                                    label = "leftHanziTint"
+                                )
                                 PerSyllableHanziPinyinRow(
                                     hanzi = item.hanzi,
                                     pinyin = item.pinyin,
                                     hanziFontSize = if (isFivePairs) 21.sp else 26.sp,
                                     pinyinFontSize = if (isFivePairs) 13.sp else 15.sp,
-                                    hanziFontWeight = FontWeight.Normal,
+                                    hanziFontWeight = FontWeight.Bold,
                                     hanziColor = hanziTint,
                                     pinyinColor = pinyinTint,
                                     syllableSpacing = 4.dp,
@@ -181,28 +214,52 @@ fun MatchPairsContent(
         ) {
             shuffledRightPairs.forEach { item ->
                 val isMatched = matchedPairIds.contains(item.id)
-                val isJustMatched = (lastMatchedPairId == item.id)
+                val isSettled = settledMatchedIds.contains(item.id)
+                val isJustMatched = isMatched && !isSettled
                 val isWrong = (wrongRightPairId == item.id)
                 val isSelected = selectedRightPairId == item.id
 
-                Surface(
-                    shape = RoundedCornerShape(16.dp),
-                    color = when {
+                val rightCardBg by animateColorAsState(
+                    targetValue = when {
                         isWrong -> Color(0xFFFFEBEE)
                         isJustMatched -> Color(0xFFE8F8F4)
+                        isSettled -> Color(0xFFF3F4F6)
                         else -> Color.White
                     },
+                    animationSpec = tween(450),
+                    label = "rightCardBg"
+                )
+                val rightCardBorder by animateColorAsState(
+                    targetValue = when {
+                        isWrong -> Color(0xFFFF5252)
+                        isJustMatched -> Color(0xFF00C48C)
+                        isSelected -> Color(0xFF007AFF)
+                        isSettled -> Color(0xFFE5E7EB)
+                        else -> Color(0xFFE2E8F0)
+                    },
+                    animationSpec = tween(450),
+                    label = "rightCardBorder"
+                )
+                val rightTextTint by animateColorAsState(
+                    targetValue = when {
+                        isWrong -> Color(0xFFFF5252)
+                        isJustMatched -> Color(0xFF00B386)
+                        isSettled -> Color(0xFF9CA3AF)
+                        isSelected -> Color(0xFF007AFF)
+                        else -> DeepNavy
+                    },
+                    animationSpec = tween(450),
+                    label = "rightTextTint"
+                )
+
+                Surface(
+                    shape = RoundedCornerShape(16.dp),
+                    color = rightCardBg,
                     border = androidx.compose.foundation.BorderStroke(
                         width = if (isSelected || isJustMatched || isWrong) 2.dp else 1.dp,
-                        color = when {
-                            isWrong -> Color(0xFFFF5252)
-                            isJustMatched -> Color(0xFF00C48C)
-                            isSelected -> Color(0xFF007AFF)
-                            isMatched -> Color(0xFFE2E8F0)
-                            else -> Color(0xFFE2E8F0)
-                        }
+                        color = rightCardBorder
                     ),
-                    shadowElevation = if (isSelected || isJustMatched || isWrong) 2.dp else 1.dp,
+                    shadowElevation = if (isSettled) 0.dp else if (isSelected || isJustMatched || isWrong) 2.dp else 1.dp,
                     modifier = Modifier
                         .fillMaxWidth()
                         .height(cardHeight)
@@ -235,16 +292,11 @@ fun MatchPairsContent(
                         }
                         Text(
                             text = item.translation,
+                            fontFamily = AppFontFamily,
                             fontSize = transFontSize,
                             lineHeight = (transFontSize.value * 1.25f).sp,
-                            fontWeight = FontWeight.Normal,
-                            color = when {
-                                isWrong -> Color(0xFFFF5252)
-                                isJustMatched -> Color(0xFF00B386)
-                                isMatched -> Color(0xFFB0BEC5)
-                                isSelected -> Color(0xFF007AFF)
-                                else -> DeepNavy
-                            },
+                            fontWeight = FontWeight.Bold,
+                            color = rightTextTint,
                             textAlign = TextAlign.Center,
                             modifier = Modifier.padding(horizontal = 6.dp, vertical = 4.dp)
                         )
