@@ -17,8 +17,13 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.alpha
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.layout.ContentScale
 import androidx.compose.ui.res.painterResource
@@ -30,6 +35,7 @@ import com.example.chineselearning.R
 import com.example.chineselearning.audio.TtsManager
 import com.example.chineselearning.data.model.Exercise
 import com.example.chineselearning.data.model.Word
+import com.example.chineselearning.ui.components.InkDark
 import com.example.chineselearning.ui.components.TranslatableIndonesianSentence
 import com.example.chineselearning.ui.components.bouncyClick
 import com.example.chineselearning.ui.theme.*
@@ -2384,13 +2390,22 @@ private fun AdaptiveWordChipBank(
             }
 
             if (isUsed) {
+                // Transparent slot with crisp dashed border (no solid gray box!)
                 Box(
                     modifier = Modifier
                         .wrapContentWidth()
                         .widthIn(min = 64.dp)
-                        .heightIn(min = 66.dp)
-                        .clip(RoundedCornerShape(14.dp))
-                        .background(usedContainerColor),
+                        .heightIn(min = 54.dp)
+                        .drawBehind {
+                            drawRoundRect(
+                                color = Color(0xFFCBD5E1),
+                                style = Stroke(
+                                    width = 1.5.dp.toPx(),
+                                    pathEffect = PathEffect.dashPathEffect(floatArrayOf(12f, 10f), 0f)
+                                ),
+                                cornerRadius = CornerRadius(16.dp.toPx())
+                            )
+                        },
                     contentAlignment = Alignment.Center
                 ) {
                     Column(
@@ -2398,13 +2413,15 @@ private fun AdaptiveWordChipBank(
                         verticalArrangement = Arrangement.Center,
                         modifier = Modifier
                             .alpha(0f)
-                            .padding(horizontal = 12.dp, vertical = 6.dp)
+                            .padding(horizontal = 18.dp, vertical = 12.dp)
                     ) {
                         if (pinyin.isNotBlank()) {
                             Text(
                                 text = pinyin,
+                                fontFamily = AppFontFamily,
+                                fontWeight = FontWeight.Bold,
                                 fontSize = chipPinyinSize,
-                                color = DeepNavy,
+                                color = InkDark,
                                 textAlign = TextAlign.Center,
                                 maxLines = 1,
                                 softWrap = false
@@ -2412,10 +2429,10 @@ private fun AdaptiveWordChipBank(
                         }
                         Text(
                             text = hanzi,
-                            fontFamily = KaiTiFontFamily,
-                            fontSize = chipHanziSize,
-                            fontWeight = FontWeight.Normal,
-                            color = DeepNavy,
+                            fontFamily = if (pinyin.isBlank()) AppFontFamily else KaiTiFontFamily,
+                            fontSize = if (pinyin.isBlank()) 15.sp else chipHanziSize,
+                            fontWeight = FontWeight.Bold,
+                            color = InkDark,
                             textAlign = TextAlign.Center,
                             maxLines = 1,
                             softWrap = false
@@ -2424,14 +2441,19 @@ private fun AdaptiveWordChipBank(
                 }
             } else {
                 Surface(
-                    shape = RoundedCornerShape(14.dp),
+                    shape = RoundedCornerShape(16.dp),
                     color = Color.White,
-                    shadowElevation = 2.dp,
-                    border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFE2E8F0)),
+                    border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFF0ECE6)),
                     modifier = Modifier
                         .wrapContentWidth()
                         .widthIn(min = 64.dp)
-                        .heightIn(min = 66.dp)
+                        .heightIn(min = 54.dp)
+                        .shadow(
+                            elevation = 4.dp,
+                            shape = RoundedCornerShape(16.dp),
+                            ambientColor = Color(0x14000000),
+                            spotColor = Color(0x14000000)
+                        )
                         .bouncyClick {
                             if (!isSubmitted && selectedChips.size < maxSelections) {
                                 onChipAdded(chip)
@@ -2442,13 +2464,15 @@ private fun AdaptiveWordChipBank(
                     Column(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         verticalArrangement = Arrangement.Center,
-                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                        modifier = Modifier.padding(horizontal = 18.dp, vertical = 12.dp)
                     ) {
                         if (pinyin.isNotBlank()) {
                             Text(
                                 text = pinyin,
+                                fontFamily = AppFontFamily,
+                                fontWeight = FontWeight.Bold,
                                 fontSize = chipPinyinSize,
-                                color = DeepNavy,
+                                color = InkDark,
                                 textAlign = TextAlign.Center,
                                 maxLines = 1,
                                 softWrap = false
@@ -2456,10 +2480,10 @@ private fun AdaptiveWordChipBank(
                         }
                         Text(
                             text = hanzi,
-                            fontFamily = KaiTiFontFamily,
-                            fontSize = chipHanziSize,
-                            fontWeight = FontWeight.Normal,
-                            color = DeepNavy,
+                            fontFamily = if (pinyin.isBlank()) AppFontFamily else KaiTiFontFamily,
+                            fontSize = if (pinyin.isBlank()) 15.sp else chipHanziSize,
+                            fontWeight = FontWeight.Bold,
+                            color = InkDark,
                             textAlign = TextAlign.Center,
                             maxLines = 1,
                             softWrap = false

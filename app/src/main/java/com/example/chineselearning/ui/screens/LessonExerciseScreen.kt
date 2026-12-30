@@ -470,25 +470,6 @@ fun LessonExerciseScreen(
                             }
                         }
                     }
-
-                    Row(
-                        verticalAlignment = Alignment.CenterVertically,
-                        horizontalArrangement = Arrangement.spacedBy(4.dp)
-                    ) {
-                        Icon(
-                            imageVector = Icons.Default.Favorite,
-                            contentDescription = "Nyawa",
-                            tint = PastelPink,
-                            modifier = Modifier.size(20.dp)
-                        )
-                        Text(
-                            text = "${(5 - wrongExercises.size).coerceAtLeast(1)}",
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 14.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = InkDark
-                        )
-                    }
                 }
             }
         },
