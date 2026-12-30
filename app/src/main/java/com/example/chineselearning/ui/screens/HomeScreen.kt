@@ -276,8 +276,8 @@ fun HomeScreen(
                                 .zIndex(0f)
                         )
 
-                        // Large 132.dp RedPandaFaceMascot with 6 distinct expressions & poses per chapter + tilted speech bubble
-                        val isMascotOnRight = activeNodeIndex == 0 && visibleNodes.size >= 2
+                        // Large 132.dp RedPandaFaceMascot alternating RIGHT (odd chapters) & LEFT (even chapters) in guaranteed open curve space!
+                        val isMascotOnRight = chapterUnit.unitNumber % 2 == 1
                         val mascotPose = chapterUnit.unitNumber % 6
                         val mascotBubbleText = when (mascotPose) {
                             0 -> "Nǐ hǎo!"
@@ -288,13 +288,18 @@ fun HomeScreen(
                             else -> "Xué xí ba!"
                         }
                         val mascotX = if (isMascotOnRight) {
-                            (containerWidth - 206.dp).coerceAtLeast(10.dp)
+                            (containerWidth - 208.dp).coerceAtLeast(10.dp)
                         } else {
                             10.dp
                         }
-                        val mascotY = if (isMascotOnRight) {
+                        val mascotY = if (isMascotOnRight && visibleNodes.size >= 2) {
+                            // Row 1 has node on the left (0.28f), so the right side is 100% open!
                             CLEAN_NODE_ROW_HEIGHT - 2.dp
+                        } else if (!isMascotOnRight && activeNodeIndex == 0 && visibleNodes.size >= 3) {
+                            // Row 2 has node on the right (0.72f), so the left side is 100% open!
+                            CLEAN_NODE_ROW_HEIGHT * 2 - 2.dp
                         } else {
+                            // Row 0 has node on the right (0.74f), so the left side is 100% open!
                             2.dp
                         }
                         Row(
