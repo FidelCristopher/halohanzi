@@ -98,57 +98,35 @@ fun CleanCompactTopBar(
         horizontalArrangement = Arrangement.SpaceBetween,
         verticalAlignment = Alignment.CenterVertically
     ) {
-        Row(
-            verticalAlignment = Alignment.CenterVertically,
-            horizontalArrangement = Arrangement.spacedBy(8.dp)
-        ) {
-            Box(
-                modifier = Modifier
-                    .size(36.dp)
-                    .clip(CircleShape)
-                    .background(HaloSoftYellow)
-                    .border(1.5.dp, MascotYellow, CircleShape),
-                contentAlignment = Alignment.Center
+        Box {
+            Surface(
+                onClick = onHskClick,
+                shape = RoundedCornerShape(20.dp),
+                color = Color.White,
+                border = BorderStroke(1.2.dp, BorderSubtle),
+                shadowElevation = 2.dp
             ) {
-                Text(
-                    text = "H",
-                    fontFamily = NunitoFontFamily,
-                    fontSize = 15.sp,
-                    fontWeight = FontWeight.ExtraBold,
-                    color = InkDark
-                )
-            }
-
-            Box {
-                Surface(
-                    onClick = onHskClick,
-                    shape = RoundedCornerShape(20.dp),
-                    color = Color.White,
-                    border = BorderStroke(1.2.dp, BorderSubtle),
-                    shadowElevation = 2.dp
+                Row(
+                    modifier = Modifier.padding(horizontal = 13.dp, vertical = 7.dp),
+                    verticalAlignment = Alignment.CenterVertically
                 ) {
-                    Row(
-                        modifier = Modifier.padding(horizontal = 13.dp, vertical = 7.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Text(
-                            text = "HSK $selectedHskLevel",
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 13.5.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = HaloOrange
-                        )
-                        Spacer(modifier = Modifier.width(3.dp))
-                        Icon(
-                            imageVector = Icons.Default.KeyboardArrowDown,
-                            contentDescription = "Pilih HSK",
-                            tint = HaloOrange,
-                            modifier = Modifier.size(17.dp)
-                        )
-                    }
+                    Text(
+                        text = "HSK $selectedHskLevel",
+                        fontFamily = NunitoFontFamily,
+                        fontSize = 13.5.sp,
+                        fontWeight = FontWeight.ExtraBold,
+                        color = HaloOrange
+                    )
+                    Spacer(modifier = Modifier.width(3.dp))
+                    Icon(
+                        imageVector = Icons.Default.KeyboardArrowDown,
+                        contentDescription = "Pilih HSK",
+                        tint = HaloOrange,
+                        modifier = Modifier.size(17.dp)
+                    )
                 }
-                hskDropdownContent()
             }
+            hskDropdownContent()
         }
 
         Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
