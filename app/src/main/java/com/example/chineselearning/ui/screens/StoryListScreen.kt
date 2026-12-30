@@ -33,7 +33,9 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.geometry.Size
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.Path
@@ -270,81 +272,110 @@ fun StoryListScreen(
                 }
             }
 
-            // 2. Expanded Hero Header ("Cerita" + Large Red Panda on Tree Branch + Soft Foliage Canvas)
+            // 2. Expanded Hero Header ("Cerita" + Large Red Panda on Tree Branch + Bold Right Tree Trunk down to Search Bar)
             item(key = "story_hero_mascot") {
                 Spacer(modifier = Modifier.height(6.dp))
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(164.dp)
+                        .height(178.dp)
                 ) {
-                    // Soft storybook tree trunk & lush layered green foliage behind/beside the branch
+                    // Vibrant storybook tree trunk on right edge + branch + lush green foliage
                     Canvas(
-                        modifier = Modifier
-                            .fillMaxSize()
+                        modifier = Modifier.fillMaxSize()
                     ) {
                         val w = size.width
                         val h = size.height
 
-                        // Soft sunlit foliage canopy clusters on the right
+                        // Lush vibrant green foliage canopy clusters behind/above the branch
                         drawCircle(
-                            color = Color(0xFFE8F5E9),
-                            radius = 66.dp.toPx(),
-                            center = Offset(w - 58.dp.toPx(), h * 0.42f)
+                            color = Color(0xFF81C784).copy(alpha = 0.85f),
+                            radius = 56.dp.toPx(),
+                            center = Offset(w - 58.dp.toPx(), h * 0.36f)
                         )
                         drawCircle(
-                            color = Color(0xFFC8E6C9).copy(alpha = 0.72f),
-                            radius = 48.dp.toPx(),
-                            center = Offset(w - 118.dp.toPx(), h * 0.46f)
+                            color = Color(0xFF66BB6A).copy(alpha = 0.90f),
+                            radius = 44.dp.toPx(),
+                            center = Offset(w - 114.dp.toPx(), h * 0.42f)
                         )
                         drawCircle(
-                            color = Color(0xFFA5D6A7).copy(alpha = 0.55f),
-                            radius = 38.dp.toPx(),
-                            center = Offset(w - 22.dp.toPx(), h * 0.28f)
+                            color = Color(0xFF4CAF50).copy(alpha = 0.85f),
+                            radius = 36.dp.toPx(),
+                            center = Offset(w - 24.dp.toPx(), h * 0.24f)
                         )
                         drawCircle(
-                            color = Color(0xFF81C784).copy(alpha = 0.42f),
+                            color = Color(0xFF66BB6A).copy(alpha = 0.78f),
                             radius = 28.dp.toPx(),
-                            center = Offset(w - 156.dp.toPx(), h * 0.36f)
+                            center = Offset(w - 154.dp.toPx(), h * 0.34f)
+                        )
+                        drawCircle(
+                            color = Color(0xFF4CAF50).copy(alpha = 0.75f),
+                            radius = 24.dp.toPx(),
+                            center = Offset(w - 18.dp.toPx(), h * 0.50f)
                         )
 
-                        // Warm tree trunk & extending branch silhouette anchoring to right edge
+                        // Bold vertical brown tree trunk on the far right edge extending all the way down to Search Bar
+                        val trunkLeft = w - 24.dp.toPx()
+                        drawRoundRect(
+                            color = Color(0xFF8B5A2B),
+                            topLeft = Offset(trunkLeft, h * 0.22f),
+                            size = Size(28.dp.toPx(), h * 0.78f),
+                            cornerRadius = CornerRadius(12.dp.toPx(), 12.dp.toPx())
+                        )
+                        // Warm sunlit bark highlight stripe along the trunk
+                        drawRoundRect(
+                            color = Color(0xFFA67244),
+                            topLeft = Offset(trunkLeft + 4.dp.toPx(), h * 0.26f),
+                            size = Size(7.dp.toPx(), h * 0.72f),
+                            cornerRadius = CornerRadius(4.dp.toPx(), 4.dp.toPx())
+                        )
+
+                        // Bold brown branch extending left from the trunk right underneath the Red Panda
                         val branchPath = Path().apply {
-                            moveTo(w + 6.dp.toPx(), h * 0.92f)
+                            moveTo(w - 14.dp.toPx(), h * 0.68f)
                             quadraticTo(
-                                w - 26.dp.toPx(), h * 0.72f,
-                                w - 52.dp.toPx(), h * 0.66f
-                            )
-                            quadraticTo(
-                                w - 108.dp.toPx(), h * 0.58f,
-                                w - 168.dp.toPx(), h * 0.68f
+                                w - 64.dp.toPx(), h * 0.56f,
+                                w - 166.dp.toPx(), h * 0.63f
                             )
                         }
                         drawPath(
                             path = branchPath,
-                            color = Color(0xFF8D5B3C).copy(alpha = 0.32f),
-                            style = Stroke(width = 12.dp.toPx(), cap = StrokeCap.Round)
+                            color = Color(0xFF8B5A2B),
+                            style = Stroke(width = 14.dp.toPx(), cap = StrokeCap.Round)
+                        )
+                        // Subtle highlight along top edge of branch
+                        val branchHighlight = Path().apply {
+                            moveTo(w - 16.dp.toPx(), h * 0.66f)
+                            quadraticTo(
+                                w - 64.dp.toPx(), h * 0.54f,
+                                w - 162.dp.toPx(), h * 0.61f
+                            )
+                        }
+                        drawPath(
+                            path = branchHighlight,
+                            color = Color(0xFFA67244),
+                            style = Stroke(width = 4.dp.toPx(), cap = StrokeCap.Round)
                         )
                     }
 
-                    // Large Red Panda Lounging on Tree Branch (220dp x 140dp, flush right)
+                    // Large Red Panda Lounging on Tree Branch (220dp x 145dp, sitting cleanly on the branch)
                     Image(
                         painter = painterResource(id = R.drawable.mascot_red_panda_branch),
                         contentDescription = "Maskot Red Panda di Dahan Pohon",
                         contentScale = ContentScale.Fit,
                         modifier = Modifier
                             .align(Alignment.TopEnd)
-                            .offset(x = 4.dp, y = 2.dp)
+                            .offset(x = (-4).dp, y = 4.dp)
                             .width(220.dp)
-                            .height(140.dp)
+                            .height(145.dp)
                     )
 
-                    // Left Title & Subtitle positioned slightly lower for airy hierarchy
+                    // Left Title & Subtitle positioned cleanly at BottomStart
                     Column(
                         modifier = Modifier
                             .align(Alignment.BottomStart)
-                            .fillMaxWidth(0.56f)
-                            .padding(start = 22.dp, bottom = 6.dp)
+                            .fillMaxWidth(0.55f)
+                            .padding(start = 22.dp, bottom = 14.dp)
                     ) {
                         Text(
                             text = "Cerita",
@@ -366,9 +397,9 @@ fun StoryListScreen(
                 }
             }
 
-            // 3. White Pill Search Bar (Header -> Search Bar: 18.dp)
+            // 3. White Pill Search Bar (flush right below the tree trunk bottom)
             item(key = "story_search_bar") {
-                Spacer(modifier = Modifier.height(18.dp))
+                Spacer(modifier = Modifier.height(4.dp))
                 Surface(
                     shape = RoundedCornerShape(50),
                     color = Color.White,
