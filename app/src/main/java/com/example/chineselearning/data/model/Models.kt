@@ -57,7 +57,9 @@ enum class ExerciseType {
     FILL_BLANK,         // Lengkapi terjemahan (Blank underline + options chips)
     SENTENCE_CHOICE,    // Pilih terjemahan yang benar (4 cards)
     SENTENCE_BUILDER,   // Apa yang Anda dengar / Susun kata
-    PINYIN_KEYBOARD     // Masukkan kata yang hilang / Lengkapi terjemahan dengan ketik pinyin
+    PINYIN_KEYBOARD,    // Masukkan kata yang hilang / Lengkapi terjemahan dengan ketik pinyin
+    DIALOGUE_COMPLETE,  // Lengkapi percakapan 2 arah (mode pertanyaan & mode jawaban)
+    IMAGE_SENTENCE_COMPLETE // Lengkapi kalimat berdasarkan gambar adegan
 }
 
 data class PictureOption(

@@ -216,6 +216,15 @@ fun LessonExerciseScreen(
         }
         ExerciseType.MATCH_PAIRS -> matchedPairIds.size == (exercise.matchPairs.size)
         ExerciseType.PINYIN_KEYBOARD -> typedPinyin.isNotBlank()
+        ExerciseType.DIALOGUE_COMPLETE,
+        ExerciseType.IMAGE_SENTENCE_COMPLETE -> {
+            if (exercise.correctAnswer.contains(",")) {
+                val expectedCount = exercise.correctAnswer.split(",").size
+                selectedChips.size >= expectedCount
+            } else {
+                selectedChips.isNotEmpty()
+            }
+        }
         null -> false
     }
 
@@ -228,7 +237,9 @@ fun LessonExerciseScreen(
             }
             ExerciseType.FILL_BLANK -> selectedOption == exercise.correctAnswer
             ExerciseType.SENTENCE_CHOICE -> selectedOption == exercise.correctAnswer
-            ExerciseType.SENTENCE_BUILDER -> {
+            ExerciseType.SENTENCE_BUILDER,
+            ExerciseType.DIALOGUE_COMPLETE,
+            ExerciseType.IMAGE_SENTENCE_COMPLETE -> {
                 val selectedClean = selectedChips.map { it.substringBefore(":") }.joinToString(",")
                 selectedClean == exercise.correctAnswer
             }
@@ -1989,6 +2000,30 @@ fun LessonExerciseScreen(
                     isSubmitted = isSubmitted,
                     ttsManager = ttsManager,
                     preferredWords = activeChapterWords
+                )
+            }
+
+            // EXERCISE TYPE 7: LENGKAPI PERCAKAPAN 2 ARAH (DIALOGUE_COMPLETE)
+            if (exercise.type == ExerciseType.DIALOGUE_COMPLETE) {
+                DialogueCompleteExercise(
+                    exercise = exercise,
+                    selectedChips = selectedChips,
+                    onChipAdded = { chip -> selectedChips = selectedChips + chip },
+                    onChipRemovedAt = { idx -> selectedChips = selectedChips.toMutableList().also { it.removeAt(idx) } },
+                    isSubmitted = isSubmitted,
+                    ttsManager = ttsManager
+                )
+            }
+
+            // EXERCISE TYPE 8: LENGKAPI KALIMAT BERDASARKAN GAMBAR (IMAGE_SENTENCE_COMPLETE)
+            if (exercise.type == ExerciseType.IMAGE_SENTENCE_COMPLETE) {
+                ImageSentenceCompleteExercise(
+                    exercise = exercise,
+                    selectedChips = selectedChips,
+                    onChipAdded = { chip -> selectedChips = selectedChips + chip },
+                    onChipRemovedAt = { idx -> selectedChips = selectedChips.toMutableList().also { it.removeAt(idx) } },
+                    isSubmitted = isSubmitted,
+                    ttsManager = ttsManager
                 )
             }
 

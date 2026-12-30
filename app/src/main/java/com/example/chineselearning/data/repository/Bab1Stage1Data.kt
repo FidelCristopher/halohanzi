@@ -10,6 +10,60 @@ import com.example.chineselearning.data.model.*
 
 val bab1Stage1Part1Exercises = listOf(
     Exercise(
+        id = "u1_s1_p1_dlg_q1",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你是哪国人？",
+        targetPinyin = "Nǐ shì nǎguó rén?",
+        targetTranslation = "Kamu orang negara mana?",
+        dialogueSpeakerText = "我是印度尼西亚人。",
+        dialogueSpeakerPinyin = "Wǒ shì Yìndùníxīyà rén.",
+        dialogueBlankIsFirst = true,
+        wordChips = listOf("你:nǐ", "是:shì", "哪国人:nǎguó rén", "吗:ma"),
+        correctAnswer = "你,是,哪国人",
+        audioToSpeak = "你是哪国人"
+    ),
+    Exercise(
+        id = "u1_s1_p1_dlg_q2",
+        type = ExerciseType.DIALOGUE_COMPLETE,
+        title = "Lengkapi percakapan dengan semua kata",
+        targetHanzi = "你好，我是琳达。",
+        targetPinyin = "Nǐ hǎo, wǒ shì Líndá.",
+        targetTranslation = "Halo, saya Linda.",
+        dialogueSpeakerText = "你好！你叫什么名字？",
+        dialogueSpeakerPinyin = "Nǐ hǎo! Nǐ jiào shénme míngzi?",
+        dialogueBlankIsFirst = false,
+        wordChips = listOf("你好:nǐ hǎo", "我:wǒ", "是:shì", "琳达:Líndá"),
+        correctAnswer = "你好,我,是,琳达",
+        audioToSpeak = "你好，我是琳达"
+    ),
+    Exercise(
+        id = "u1_s1_p1_img_q1",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "我来自印度尼西亚。",
+        targetPinyin = "Wǒ láizì Yìndùníxīyà.",
+        targetTranslation = "Saya berasal dari Indonesia.",
+        sentenceWithBlank = "____ 来自 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("我:wǒ", "印度尼西亚:Yìndùníxīyà", "你:nǐ", "老师:lǎoshī"),
+        correctAnswer = "我,印度尼西亚",
+        audioToSpeak = "我来自印度尼西亚"
+    ),
+    Exercise(
+        id = "u1_s1_p1_img_q2",
+        type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
+        title = "Lengkapi kalimat",
+        targetHanzi = "你好，欢迎来我们的学校。",
+        targetPinyin = "Nǐ hǎo, huānyíng lái wǒmen de xuéxiào.",
+        targetTranslation = "Halo, selamat datang di sekolah kami.",
+        sentenceWithBlank = "____ ， ____ 我们的 ____ 。",
+        illustrationRes = 0,
+        wordChips = listOf("你好:nǐ hǎo", "欢迎来:huānyíng lái", "学校:xuéxiào", "学生:xuéshēng"),
+        correctAnswer = "你好,欢迎来,学校",
+        audioToSpeak = "你好，欢迎来我们的学校"
+    ),
+    Exercise(
         id = "u1_s1_p1_q1",
         type = ExerciseType.PICTURE_CHOICE,
         title = "Pilih gambar yang benar",
