@@ -1067,7 +1067,7 @@ fun LessonExerciseScreen(
                                     preferredWords = activeChapterWords,
                                     ttsManager = ttsManager,
                                     fontSize = 20.sp,
-                                    fontWeight = FontWeight.Normal,
+                                    fontWeight = FontWeight.Bold,
                                     color = DeepNavy,
                                     nextRawWord = prefixWords.getOrNull(idx + 1)
                                 )
@@ -1102,7 +1102,7 @@ fun LessonExerciseScreen(
                                     Text(
                                         text = selectedOption!!,
                                         fontSize = 19.sp,
-                                        fontWeight = FontWeight.Normal,
+                                        fontWeight = FontWeight.Bold,
                                         color = DeepNavy,
                                         modifier = Modifier.padding(horizontal = 16.dp, vertical = 8.dp)
                                     )
@@ -1140,7 +1140,7 @@ fun LessonExerciseScreen(
                                     preferredWords = activeChapterWords,
                                     ttsManager = ttsManager,
                                     fontSize = 20.sp,
-                                    fontWeight = FontWeight.Normal,
+                                    fontWeight = FontWeight.Bold,
                                     color = DeepNavy,
                                     nextRawWord = suffixWords.getOrNull(idx + 1)
                                 )
@@ -1472,7 +1472,7 @@ fun LessonExerciseScreen(
                                             val hanzi = selectedOption!!.substringAfter("\n")
                                             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                                 if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
-                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
+                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = DeepNavy, textAlign = TextAlign.Center)
                                             }
                                         } else {
                                             Box(
@@ -1529,7 +1529,7 @@ fun LessonExerciseScreen(
                                             val hanzi = selectedOption!!.substringAfter("\n")
                                             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                                 if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
-                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
+                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = DeepNavy, textAlign = TextAlign.Center)
                                             }
                                         } else {
                                             Box(
@@ -1563,7 +1563,7 @@ fun LessonExerciseScreen(
                                             if (exercise.dialogueSpeakerPinyin.isNotBlank()) {
                                                 Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
                                             }
-                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
+                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = DeepNavy, textAlign = TextAlign.Center)
                                         }
                                         Spacer(modifier = Modifier.width(10.dp))
                                         Box(
@@ -1639,7 +1639,7 @@ fun LessonExerciseScreen(
                                             if (exercise.dialogueSpeakerPinyin.isNotBlank()) {
                                                 Text(text = exercise.dialogueSpeakerPinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
                                             }
-                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
+                                            Text(text = exercise.dialogueSpeakerText, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = DeepNavy, textAlign = TextAlign.Center)
                                         }
                                     }
                                 }
@@ -1665,7 +1665,7 @@ fun LessonExerciseScreen(
                                             val hanzi = selectedOption!!.substringAfter("\n")
                                             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                                                 if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = SlateGray, textAlign = TextAlign.Center)
-                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Normal, color = DeepNavy, textAlign = TextAlign.Center)
+                                                Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = DeepNavy, textAlign = TextAlign.Center)
                                             }
                                         } else {
                                             Box(
@@ -1777,7 +1777,7 @@ fun LessonExerciseScreen(
                         ttsManager = ttsManager,
                         exerciseContext = exercise,
                         fontSize = 20.sp,
-                        fontWeight = FontWeight.Normal,
+                        fontWeight = FontWeight.Bold,
                         color = DeepNavy,
                         modifier = Modifier
                             .fillMaxWidth()
@@ -1807,7 +1807,7 @@ fun LessonExerciseScreen(
                                         shadowElevation = if (isSelected) 2.dp else 1.dp,
                                         border = androidx.compose.foundation.BorderStroke(
                                             width = if (isSelected) 2.5.dp else 1.dp,
-                                            color = if (isSelected) LeafGreen else Color(0xFFE2E8F0)
+                                            color = if (isSelected) Color(0xFFFF7A1A) else Color(0xFFE2E8F0)
                                         ),
                                         modifier = Modifier
                                             .weight(1f)
@@ -1835,8 +1835,8 @@ fun LessonExerciseScreen(
                                                     targetPinyin = pinyin,
                                                     hanziFontSize = 25.sp,
                                                     pinyinFontSize = 14.5.sp,
-                                                    hanziColor = if (isSelected) LeafGreen else HanziColor,
-                                                    pinyinColor = if (isSelected) LeafGreen else SlateGray,
+                                                    hanziColor = if (isSelected) Color(0xFFFF7A1A) else HanziColor,
+                                                    pinyinColor = if (isSelected) Color(0xFFFF7A1A) else SlateGray,
                                                     horizontalAlignment = Alignment.CenterHorizontally,
                                                     enableLongPressTranslation = false
                                                 )
@@ -1844,8 +1844,8 @@ fun LessonExerciseScreen(
                                                 Text(
                                                     text = opt,
                                                     fontSize = 19.sp,
-                                                    fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Normal,
-                                                    color = if (isSelected) LeafGreen else DeepNavy,
+                                                    fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Bold,
+                                                    color = if (isSelected) Color(0xFFFF7A1A) else DeepNavy,
                                                     textAlign = TextAlign.Center
                                                 )
                                             }
@@ -1864,7 +1864,7 @@ fun LessonExerciseScreen(
                             shadowElevation = if (isSelected) 2.dp else 1.dp,
                             border = androidx.compose.foundation.BorderStroke(
                                 width = if (isSelected) 2.dp else 1.dp,
-                                color = if (isSelected) LeafGreen else Color(0xFFE2E8F0)
+                                color = if (isSelected) Color(0xFFFF7A1A) else Color(0xFFE2E8F0)
                             ),
                             modifier = Modifier
                                 .fillMaxWidth()
@@ -1888,16 +1888,16 @@ fun LessonExerciseScreen(
                                         targetPinyin = pinyinPart,
                                         hanziFontSize = 27.sp,
                                         pinyinFontSize = 16.sp,
-                                        hanziColor = if (isSelected) LeafGreen else DeepNavy,
-                                        pinyinColor = if (isSelected) LeafGreen else SlateGray,
+                                        hanziColor = if (isSelected) Color(0xFFFF7A1A) else DeepNavy,
+                                        pinyinColor = if (isSelected) Color(0xFFFF7A1A) else SlateGray,
                                         enableLongPressTranslation = false
                                     )
                                 } else {
                                     Text(
                                         text = opt,
                                         fontSize = 19.sp,
-                                        fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Normal,
-                                        color = if (isSelected) LeafGreen else DeepNavy,
+                                        fontWeight = if (isSelected) FontWeight.Medium else FontWeight.Bold,
+                                        color = if (isSelected) Color(0xFFFF7A1A) else DeepNavy,
                                         lineHeight = 26.sp
                                     )
                                 }

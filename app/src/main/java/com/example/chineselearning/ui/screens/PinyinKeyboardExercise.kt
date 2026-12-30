@@ -77,7 +77,7 @@ fun PinyinKeyboardExercise(
                     modifier = Modifier
                         .size(62.dp)
                         .clip(RoundedCornerShape(18.dp))
-                        .background(Color(0xFF00C48C))
+                        .background(Color(0xFFFF7A1A))
                         .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                     contentAlignment = Alignment.Center
                 ) {
@@ -144,14 +144,14 @@ fun PinyinKeyboardExercise(
                             modifier = Modifier
                                 .width(60.dp)
                                 .height(2.5.dp)
-                                .background(Color(0xFF00C48C), shape = RoundedCornerShape(2.dp))
+                                .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(2.dp))
                         )
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
                             text = "你好",
                             fontFamily = KaiTiFontFamily,
                             fontSize = 24.sp,
-                            fontWeight = FontWeight.Normal,
+                            fontWeight = FontWeight.Bold,
                             color = HanziColor
                         )
                     }
@@ -273,14 +273,14 @@ fun PinyinKeyboardExercise(
                             modifier = Modifier
                                 .width(55.dp)
                                 .height(2.5.dp)
-                                .background(Color(0xFF00C48C), shape = RoundedCornerShape(2.dp))
+                                .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(2.dp))
                         )
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
                             text = "是",
                             fontFamily = KaiTiFontFamily,
                             fontSize = 25.sp,
-                            fontWeight = FontWeight.Normal,
+                            fontWeight = FontWeight.Bold,
                             color = HanziColor
                         )
                     }
@@ -354,14 +354,14 @@ fun PinyinKeyboardExercise(
                             modifier = Modifier
                                 .width(55.dp)
                                 .height(2.5.dp)
-                                .background(Color(0xFF00C48C), shape = RoundedCornerShape(2.dp))
+                                .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(2.dp))
                         )
                         Spacer(modifier = Modifier.height(4.dp))
                         Text(
                             text = "不",
                             fontFamily = KaiTiFontFamily,
                             fontSize = 25.sp,
-                            fontWeight = FontWeight.Normal,
+                            fontWeight = FontWeight.Bold,
                             color = HanziColor
                         )
                     }
@@ -424,7 +424,7 @@ fun PinyinKeyboardExercise(
                         modifier = Modifier
                             .size(52.dp)
                             .clip(CircleShape)
-                            .background(Color(0xFF00C48C))
+                            .background(Color(0xFFFF7A1A))
                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                         contentAlignment = Alignment.Center
                     ) {
@@ -500,14 +500,14 @@ fun PinyinKeyboardExercise(
                                     modifier = Modifier
                                         .width(maxOf(58.dp, (typedPinyin.length * 14).dp))
                                         .height(2.5.dp)
-                                        .background(Color(0xFF00C48C), shape = RoundedCornerShape(2.dp))
+                                        .background(Color(0xFFFF7A1A), shape = RoundedCornerShape(2.dp))
                                 )
                                 Spacer(modifier = Modifier.height(4.dp))
                                 Text(
                                     text = coreHanzi,
                                     fontFamily = KaiTiFontFamily,
                                     fontSize = 25.sp,
-                                    fontWeight = FontWeight.Normal,
+                                    fontWeight = FontWeight.Bold,
                                     color = HanziColor
                                 )
                             }
@@ -525,7 +525,7 @@ fun PinyinKeyboardExercise(
                                     text = coreHanzi,
                                     fontFamily = KaiTiFontFamily,
                                     fontSize = 25.sp,
-                                    fontWeight = FontWeight.Normal,
+                                    fontWeight = FontWeight.Bold,
                                     color = HanziColor
                                 )
                             }

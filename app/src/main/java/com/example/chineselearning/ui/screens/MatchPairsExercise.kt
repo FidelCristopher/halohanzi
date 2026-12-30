@@ -79,6 +79,7 @@ fun MatchPairsContent(
                     targetValue = when {
                         isWrong -> Color(0xFFFFEBEE)
                         isJustMatched -> Color(0xFFE8F8F4)
+                        isSelected -> Color(0xFFFFF4E6)
                         isSettled -> Color(0xFFF3F4F6)
                         else -> Color.White
                     },
@@ -89,7 +90,7 @@ fun MatchPairsContent(
                     targetValue = when {
                         isWrong -> Color(0xFFFF5252)
                         isJustMatched -> Color(0xFF00C48C)
-                        isSelected -> Color(0xFF007AFF)
+                        isSelected -> Color(0xFFFF7A1A)
                         isSettled -> Color(0xFFE5E7EB)
                         else -> Color(0xFFE2E8F0)
                     },
@@ -137,7 +138,7 @@ fun MatchPairsContent(
                                 contentDescription = "Audio",
                                 tint = when {
                                     isWrong -> Color(0xFFFF5252)
-                                    isSelected -> Color(0xFF007AFF)
+                                    isSelected -> Color(0xFFFF7A1A)
                                     else -> DeepNavy
                                 },
                                 modifier = Modifier.size(34.dp)
@@ -153,7 +154,7 @@ fun MatchPairsContent(
                                         isWrong -> Color(0xFFFF5252)
                                         isJustMatched -> Color(0xFF00B386)
                                         isSettled -> Color(0xFF9CA3AF)
-                                        isSelected -> Color(0xFF007AFF)
+                                        isSelected -> Color(0xFFFF7A1A)
                                         else -> SlateGray
                                     },
                                     animationSpec = tween(450),
@@ -164,7 +165,7 @@ fun MatchPairsContent(
                                         isWrong -> Color(0xFFFF5252)
                                         isJustMatched -> Color(0xFF00B386)
                                         isSettled -> Color(0xFF9CA3AF)
-                                        isSelected -> Color(0xFF007AFF)
+                                        isSelected -> Color(0xFFFF7A1A)
                                         else -> DeepNavy
                                     },
                                     animationSpec = tween(450),
@@ -223,6 +224,7 @@ fun MatchPairsContent(
                     targetValue = when {
                         isWrong -> Color(0xFFFFEBEE)
                         isJustMatched -> Color(0xFFE8F8F4)
+                        isSelected -> Color(0xFFFFF4E6)
                         isSettled -> Color(0xFFF3F4F6)
                         else -> Color.White
                     },
@@ -233,7 +235,7 @@ fun MatchPairsContent(
                     targetValue = when {
                         isWrong -> Color(0xFFFF5252)
                         isJustMatched -> Color(0xFF00C48C)
-                        isSelected -> Color(0xFF007AFF)
+                        isSelected -> Color(0xFFFF7A1A)
                         isSettled -> Color(0xFFE5E7EB)
                         else -> Color(0xFFE2E8F0)
                     },
@@ -245,7 +247,7 @@ fun MatchPairsContent(
                         isWrong -> Color(0xFFFF5252)
                         isJustMatched -> Color(0xFF00B386)
                         isSettled -> Color(0xFF9CA3AF)
-                        isSelected -> Color(0xFF007AFF)
+                        isSelected -> Color(0xFFFF7A1A)
                         else -> DeepNavy
                     },
                     animationSpec = tween(450),

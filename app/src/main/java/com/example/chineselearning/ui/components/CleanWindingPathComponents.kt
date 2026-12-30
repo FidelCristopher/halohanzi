@@ -1478,22 +1478,52 @@ fun CleanAwningPromptCard(
                 )
             }
             Spacer(modifier = Modifier.height(10.dp))
-            Text(
-                text = hanzi,
-                fontFamily = NunitoFontFamily,
-                fontSize = 24.sp,
-                fontWeight = FontWeight.ExtraBold,
-                color = InkDark
-            )
-            if (pinyin.isNotBlank()) {
-                Spacer(modifier = Modifier.height(2.dp))
+            // Per-character aligned Hanzi (28.sp Bold) directly above its Pinyin syllable (14.sp Bold Teal)
+            val hanziChars = hanzi.filter { !it.isWhitespace() }.toList()
+            val pinyinSyllables = pinyin.trim().split(Regex("\\s+")).filter { it.isNotBlank() }
+            if (hanziChars.isNotEmpty() && hanziChars.size == pinyinSyllables.size) {
+                Row(
+                    horizontalArrangement = Arrangement.spacedBy(10.dp),
+                    verticalAlignment = Alignment.Bottom
+                ) {
+                    hanziChars.forEachIndexed { idx, ch ->
+                        Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                            Text(
+                                text = ch.toString(),
+                                fontFamily = AppFontFamily,
+                                fontSize = 28.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = InkDark
+                            )
+                            Spacer(modifier = Modifier.height(2.dp))
+                            Text(
+                                text = pinyinSyllables[idx],
+                                fontFamily = AppFontFamily,
+                                fontSize = 14.sp,
+                                fontWeight = FontWeight.Bold,
+                                color = HaloTeal
+                            )
+                        }
+                    }
+                }
+            } else {
                 Text(
-                    text = pinyin,
+                    text = hanzi,
                     fontFamily = AppFontFamily,
-                    fontSize = 14.5.sp,
+                    fontSize = 26.sp,
                     fontWeight = FontWeight.Bold,
-                    color = HaloTeal
+                    color = InkDark
                 )
+                if (pinyin.isNotBlank()) {
+                    Spacer(modifier = Modifier.height(2.dp))
+                    Text(
+                        text = pinyin,
+                        fontFamily = AppFontFamily,
+                        fontSize = 14.5.sp,
+                        fontWeight = FontWeight.Bold,
+                        color = HaloTeal
+                    )
+                }
             }
         }
     }
