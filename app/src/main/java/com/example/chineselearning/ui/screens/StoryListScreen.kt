@@ -122,21 +122,43 @@ fun StoryListScreen(
             .fillMaxSize()
             .background(Color.White)
     ) {
-        // Pure White Canvas with ultra-clean soft top mist fading seamlessly to #FFFFFF
+        // Morning Sky-Blue Vertical Gradient + 3 Soft White Clouds fading seamlessly to Pure White #FFFFFF
         Box(
             modifier = Modifier
                 .fillMaxWidth()
-                .height(220.dp)
+                .height(300.dp)
                 .background(
                     Brush.verticalGradient(
                         colorStops = arrayOf(
-                            0.0f to Color(0xFFFFF8F0),
-                            0.45f to Color(0xFFFFFDFA),
-                            1.0f to Color.White
+                            0.0f to Color(0xFFC8E9FF),
+                            0.48f to Color(0xFFE6F5FF),
+                            0.88f to Color(0xFFFFFFFF),
+                            1.0f to Color(0xFFFFFFFF)
                         )
                     )
                 )
-        )
+        ) {
+            Canvas(modifier = Modifier.fillMaxSize()) {
+                val w = size.width
+                val h = size.height
+                val cloudColor = Color.White.copy(alpha = 0.68f)
+
+                fun drawSoftCloud(cx: Float, cy: Float, scale: Float) {
+                    val u = 16.dp.toPx() * scale
+                    drawCircle(cloudColor, radius = u * 0.95f, center = Offset(cx - u * 1.15f, cy + u * 0.20f))
+                    drawCircle(cloudColor, radius = u * 1.25f, center = Offset(cx - u * 0.15f, cy - u * 0.12f))
+                    drawCircle(cloudColor, radius = u * 1.05f, center = Offset(cx + u * 0.95f, cy + u * 0.08f))
+                    drawCircle(cloudColor, radius = u * 0.80f, center = Offset(cx + u * 1.75f, cy + u * 0.26f))
+                }
+
+                // Cloud 1: Top-left behind status bar
+                drawSoftCloud(cx = w * 0.18f, cy = h * 0.22f, scale = 1.05f)
+                // Cloud 2: Mid-right behind XP/ID pills
+                drawSoftCloud(cx = w * 0.72f, cy = h * 0.34f, scale = 1.20f)
+                // Cloud 3: Lower-left behind "Cerita" title
+                drawSoftCloud(cx = w * 0.30f, cy = h * 0.56f, scale = 0.92f)
+            }
+        }
 
         LazyColumn(
             state = lazyListState,
