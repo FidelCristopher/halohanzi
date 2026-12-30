@@ -1479,8 +1479,9 @@ fun CleanAwningPromptCard(
             }
             Spacer(modifier = Modifier.height(10.dp))
             // Per-character aligned Hanzi (28.sp Bold) directly above its Pinyin syllable (14.sp Bold Teal)
+            // Uses PinyinSyllableSplitter so joined Pinyin like "Yìndùníxīyà" or "xuéshēng" splits accurately!
             val hanziChars = hanzi.filter { !it.isWhitespace() }.toList()
-            val pinyinSyllables = pinyin.trim().split(Regex("\\s+")).filter { it.isNotBlank() }
+            val pinyinSyllables = PinyinSyllableSplitter.splitSyllables(pinyin, expectedCount = hanziChars.size)
             if (hanziChars.isNotEmpty() && hanziChars.size == pinyinSyllables.size) {
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
