@@ -265,13 +265,14 @@ fun StoryListScreen(
                 }
             }
 
-            // 2. Unified Storybook Hero Header ("Cerita" + Unified Red Panda & Tree Illustration)
+            // 2. Unified Storybook Hero Header ("Cerita" + Unified Red Panda & Tree Illustration — flush right, zero clipping)
             item(key = "story_hero_mascot") {
-                Spacer(modifier = Modifier.height(6.dp))
+                Spacer(modifier = Modifier.height(4.dp))
                 Box(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .height(166.dp)
+                        .height(195.dp)
+                        .padding(start = 22.dp, end = 0.dp)
                 ) {
                     // Unified illustration (tree trunk + branch + foliage + lounging Red Panda)
                     Image(
@@ -280,16 +281,16 @@ fun StoryListScreen(
                         contentScale = ContentScale.Fit,
                         modifier = Modifier
                             .align(Alignment.BottomEnd)
-                            .width(225.dp)
-                            .height(160.dp)
+                            .width(250.dp)
+                            .height(185.dp)
                     )
 
                     // Left Title & Subtitle positioned cleanly at BottomStart
                     Column(
                         modifier = Modifier
                             .align(Alignment.BottomStart)
-                            .fillMaxWidth(0.55f)
-                            .padding(start = 22.dp, bottom = 14.dp)
+                            .fillMaxWidth(0.54f)
+                            .padding(bottom = 14.dp)
                     ) {
                         Text(
                             text = "Cerita",
