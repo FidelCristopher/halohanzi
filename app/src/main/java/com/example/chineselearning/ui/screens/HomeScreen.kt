@@ -156,7 +156,7 @@ fun HomeScreen(
                                         Surface(
                                             modifier = Modifier.fillMaxWidth(),
                                             shape = RoundedCornerShape(14.dp),
-                                            color = if (isSelected) PathRibbonLavender else Color.Transparent
+                                            color = if (isSelected) Color(0xFFFFF4E6) else Color.Transparent
                                         ) {
                                             Row(
                                                 modifier = Modifier
@@ -168,14 +168,15 @@ fun HomeScreen(
                                                     Text(
                                                         text = info.first,
                                                         fontFamily = AppFontFamily,
-                                                        fontWeight = if (isSelected) FontWeight.Bold else FontWeight.SemiBold,
-                                                        fontSize = 13.sp,
-                                                        color = if (isSelected) CobaltBlue else InkDark
+                                                        fontWeight = if (isSelected) FontWeight.ExtraBold else FontWeight.Bold,
+                                                        fontSize = 14.sp,
+                                                        color = if (isSelected) HaloOrange else InkDark
                                                     )
                                                     Text(
                                                         text = info.second,
                                                         fontFamily = AppFontFamily,
-                                                        fontSize = 11.sp,
+                                                        fontWeight = FontWeight.SemiBold,
+                                                        fontSize = 12.sp,
                                                         color = MutedSlate
                                                     )
                                                 }
