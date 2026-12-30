@@ -24,10 +24,14 @@ import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
 import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.draw.shadow
+import androidx.compose.ui.geometry.CornerRadius
 import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontStyle
@@ -1147,9 +1151,9 @@ fun LessonExerciseScreen(
 
                 Spacer(modifier = Modifier.height(100.dp))
 
-                // Options Chips with deterministic anti-identity shuffle & placeholder behavior
+                // Options Chips with fresh shuffle & dashed-border placeholder when selected
                 val displayFillOptions = remember(exercise.id, exercise.options) {
-                    shuffleFillBlankOptions(exercise.options, exercise.id.hashCode())
+                    if (exercise.options.size > 1) exercise.options.shuffled() else exercise.options
                 }
                 Row(
                     horizontalArrangement = Arrangement.spacedBy(12.dp),
@@ -1158,23 +1162,36 @@ fun LessonExerciseScreen(
                     displayFillOptions.forEach { opt ->
                         val isSelected = selectedOption == opt
                         if (isSelected) {
-                            // Empty placeholder when selected
+                            // Transparent dashed-border slot when selected (no solid gray box!)
                             Box(
                                 modifier = Modifier
                                     .weight(1f)
-                                    .height(50.dp)
-                                    .clip(RoundedCornerShape(14.dp))
-                                    .background(Color(0xFFE2E8F0))
+                                    .heightIn(min = 50.dp)
+                                    .drawBehind {
+                                        drawRoundRect(
+                                            color = Color(0xFFCBD5E1),
+                                            style = Stroke(
+                                                width = 1.5.dp.toPx(),
+                                                pathEffect = PathEffect.dashPathEffect(floatArrayOf(12f, 10f), 0f)
+                                            ),
+                                            cornerRadius = CornerRadius(16.dp.toPx())
+                                        )
+                                    }
                             )
                         } else {
                             Surface(
-                                shape = RoundedCornerShape(14.dp),
-                                color = MaterialTheme.colorScheme.surface,
-                                shadowElevation = 2.dp,
-                                border = androidx.compose.foundation.BorderStroke(1.dp, BorderGray),
+                                shape = RoundedCornerShape(16.dp),
+                                color = Color.White,
+                                border = androidx.compose.foundation.BorderStroke(1.dp, Color(0xFFF0ECE6)),
                                 modifier = Modifier
                                     .weight(1f)
-                                    .height(50.dp)
+                                    .heightIn(min = 50.dp)
+                                    .shadow(
+                                        elevation = 4.dp,
+                                        shape = RoundedCornerShape(16.dp),
+                                        ambientColor = Color(0x14000000),
+                                        spotColor = Color(0x14000000)
+                                    )
                                     .bouncyClick {
                                         if (!isSubmitted) {
                                             selectedOption = opt
@@ -1182,14 +1199,18 @@ fun LessonExerciseScreen(
                                     }
                             ) {
                                 Box(
-                                    modifier = Modifier.fillMaxSize(),
+                                    modifier = Modifier
+                                        .fillMaxWidth()
+                                        .padding(horizontal = 18.dp, vertical = 12.dp),
                                     contentAlignment = Alignment.Center
                                 ) {
                                     Text(
                                         text = opt,
-                                        fontSize = 17.sp,
-                                        fontWeight = FontWeight.Normal,
-                                        color = DeepNavy
+                                        fontFamily = AppFontFamily,
+                                        fontSize = 15.sp,
+                                        fontWeight = FontWeight.Bold,
+                                        color = InkDark,
+                                        maxLines = 1
                                     )
                                 }
                             }
@@ -1211,7 +1232,8 @@ fun LessonExerciseScreen(
                     exercise.dialogueSpeakerText.isBlank()
                 val displaySentenceOptions = remember(exercise.id, exercise.options) {
                     if (exercise.options.size > 1) {
-                        exercise.options.shuffled(kotlin.random.Random(exercise.id.hashCode()))
+                        val sh = exercise.options.shuffled()
+                        if (sh == exercise.options) sh.drop(1) + sh.first() else sh
                     } else {
                         exercise.options
                     }
