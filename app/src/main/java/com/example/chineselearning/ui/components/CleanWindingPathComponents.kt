@@ -209,10 +209,19 @@ fun CleanCompactTopBar(
     }
 }
 
+private data class StickyChapterState(
+    val unitNumber: Int,
+    val hskLevel: Int,
+    val title: String,
+    val completedCount: Int,
+    val totalCount: Int
+)
+
 /**
- * Sticky Compact Chapter Header (~68.dp):
- * - Container stays CONSTANT (does not shrink/bounce).
- * - ONLY inner text (BAB N, title, X/Y) animates with vertical slide + fade.
+ * Sticky Chapter Header:
+ * - Container stays CONSTANT (padding 20.dp x 16.dp, 26.dp radius).
+ * - ONLY inner text animates with 2-way directional slide + fade (scroll down = slide up, scroll up = slide down).
+ * - Crisp reference.webp typographic contrast: thin uppercase "HSK X · BAB N" (no pill box!) + big bold 22.sp title.
  * - Background smoothly transitions between HaloHanzi Orange->Coral (unlocked) and Soft Gray (locked).
  */
 @Composable
@@ -235,10 +244,10 @@ fun CleanStickyChapterHeader(
         animationSpec = tween(260),
         label = "stickyBgEnd"
     )
-    val pillBg by animateColorAsState(
-        targetValue = if (isUnlocked) HaloTeal else Color(0xFF9CA3AF),
+    val subtitleColor by animateColorAsState(
+        targetValue = if (isUnlocked) Color.White.copy(alpha = 0.85f) else Color(0xFF6B7280),
         animationSpec = tween(260),
-        label = "stickyPillBg"
+        label = "stickySubtitleColor"
     )
     val contentColor by animateColorAsState(
         targetValue = if (isUnlocked) Color.White else Color(0xFF4B5563),
@@ -251,67 +260,64 @@ fun CleanStickyChapterHeader(
         label = "stickyBadgeBg"
     )
 
-    val textTransitionSpec = {
-        (slideInVertically(animationSpec = tween(200)) { it / 2 } + fadeIn(tween(200))) togetherWith
-            (slideOutVertically(animationSpec = tween(150)) { -it / 2 } + fadeOut(tween(150)))
-    }
+    val chapterState = StickyChapterState(unitNumber, hskLevel, title, completedCount, totalCount)
 
     Surface(
         modifier = modifier
             .fillMaxWidth()
             .padding(horizontal = 16.dp, vertical = 4.dp),
-        shape = RoundedCornerShape(22.dp),
+        shape = RoundedCornerShape(26.dp),
         color = Color.Transparent,
-        shadowElevation = if (isUnlocked) 5.dp else 2.dp
+        shadowElevation = if (isUnlocked) 6.dp else 2.dp
     ) {
         Row(
             modifier = Modifier
                 .fillMaxWidth()
                 .background(Brush.linearGradient(listOf(bgStart, bgEnd)))
-                .padding(horizontal = 16.dp, vertical = 11.dp),
+                .padding(horizontal = 20.dp, vertical = 16.dp),
             verticalAlignment = Alignment.CenterVertically,
             horizontalArrangement = Arrangement.SpaceBetween
         ) {
-            Column(modifier = Modifier.weight(1f)) {
-                Surface(
-                    shape = RoundedCornerShape(8.dp),
-                    color = pillBg
-                ) {
-                    AnimatedContent(
-                        targetState = "HSK $hskLevel · BAB $unitNumber",
-                        transitionSpec = { textTransitionSpec() },
-                        label = "stickyBabLabel"
-                    ) { label ->
-                        Text(
-                            text = label,
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 10.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            letterSpacing = 0.6.sp,
-                            color = Color.White,
-                            modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
-                        )
+            AnimatedContent(
+                targetState = chapterState,
+                transitionSpec = {
+                    val goingDown = targetState.unitNumber >= initialState.unitNumber
+                    if (goingDown) {
+                        (slideInVertically(animationSpec = tween(220)) { it } + fadeIn(tween(220))) togetherWith
+                            (slideOutVertically(animationSpec = tween(160)) { -it } + fadeOut(tween(160)))
+                    } else {
+                        (slideInVertically(animationSpec = tween(220)) { -it } + fadeIn(tween(220))) togetherWith
+                            (slideOutVertically(animationSpec = tween(160)) { it } + fadeOut(tween(160)))
                     }
-                }
-                Spacer(modifier = Modifier.height(4.dp))
-                AnimatedContent(
-                    targetState = title,
-                    transitionSpec = { textTransitionSpec() },
-                    label = "stickyBabTitle"
-                ) { currentTitle ->
+                },
+                modifier = Modifier.weight(1f),
+                label = "stickyChapterText2Way"
+            ) { state ->
+                Column(modifier = Modifier.fillMaxWidth()) {
                     Text(
-                        text = currentTitle,
+                        text = "HSK ${state.hskLevel} · BAB ${state.unitNumber}",
+                        fontFamily = AppFontFamily,
+                        fontSize = 11.sp,
+                        fontWeight = FontWeight.Medium,
+                        letterSpacing = 1.2.sp,
+                        color = subtitleColor,
+                        maxLines = 1
+                    )
+                    Spacer(modifier = Modifier.height(4.dp))
+                    Text(
+                        text = state.title,
                         fontFamily = NunitoFontFamily,
-                        fontSize = 15.5.sp,
+                        fontSize = 22.sp,
+                        lineHeight = 26.sp,
                         fontWeight = FontWeight.ExtraBold,
                         color = contentColor,
-                        maxLines = 1,
+                        maxLines = 2,
                         overflow = TextOverflow.Ellipsis
                     )
                 }
             }
 
-            Spacer(modifier = Modifier.width(10.dp))
+            Spacer(modifier = Modifier.width(12.dp))
 
             Row(
                 verticalAlignment = Alignment.CenterVertically,
@@ -322,12 +328,21 @@ fun CleanStickyChapterHeader(
                     color = badgeBg
                 ) {
                     AnimatedContent(
-                        targetState = "$completedCount/$totalCount",
-                        transitionSpec = { textTransitionSpec() },
-                        label = "stickyBabProgress"
-                    ) { progressText ->
+                        targetState = chapterState,
+                        transitionSpec = {
+                            val goingDown = targetState.unitNumber >= initialState.unitNumber
+                            if (goingDown) {
+                                (slideInVertically(animationSpec = tween(220)) { it } + fadeIn(tween(220))) togetherWith
+                                    (slideOutVertically(animationSpec = tween(160)) { -it } + fadeOut(tween(160)))
+                            } else {
+                                (slideInVertically(animationSpec = tween(220)) { -it } + fadeIn(tween(220))) togetherWith
+                                    (slideOutVertically(animationSpec = tween(160)) { it } + fadeOut(tween(160)))
+                            }
+                        },
+                        label = "stickyChapterProgress2Way"
+                    ) { state ->
                         Text(
-                            text = progressText,
+                            text = "${state.completedCount}/${state.totalCount}",
                             fontFamily = NunitoFontFamily,
                             fontSize = 12.sp,
                             fontWeight = FontWeight.ExtraBold,
@@ -338,7 +353,7 @@ fun CleanStickyChapterHeader(
                 }
                 Box(
                     modifier = Modifier
-                        .size(32.dp)
+                        .size(34.dp)
                         .clip(CircleShape)
                         .background(badgeBg),
                     contentAlignment = Alignment.Center
@@ -347,7 +362,7 @@ fun CleanStickyChapterHeader(
                         imageVector = Icons.Default.MenuBook,
                         contentDescription = "Panduan Bab",
                         tint = contentColor,
-                        modifier = Modifier.size(17.dp)
+                        modifier = Modifier.size(18.dp)
                     )
                 }
             }
