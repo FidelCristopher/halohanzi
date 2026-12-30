@@ -26,6 +26,7 @@ import androidx.compose.material3.*
 import androidx.compose.runtime.*
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.rotate
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.painterResource
@@ -275,39 +276,80 @@ fun HomeScreen(
                                 .zIndex(0f)
                         )
 
-                        // RedPandaMascot + compact Speech Bubble placed in guaranteed 100% open space (0% overlap!)
-                        val mascotX = if (activeNodeIndex == 0 && visibleNodes.size >= 2) {
-                            (containerWidth - 156.dp).coerceAtLeast(16.dp)
-                        } else {
-                            16.dp
+                        // Transparent 112.dp RedPandaMascot with 4 organic animated poses + slightly tilted white speech bubble
+                        val isMascotOnRight = activeNodeIndex == 0 && visibleNodes.size >= 2
+                        val mascotPose = chapterUnit.unitNumber % 4
+                        val mascotBubbleText = when (mascotPose) {
+                            0 -> "Nǐ hǎo!"
+                            1 -> "Jiā yóu! 💪"
+                            2 -> "Hěn bàng! ⭐"
+                            else -> "Tài hǎo le!"
                         }
-                        val mascotY = if (activeNodeIndex == 0 && visibleNodes.size >= 2) {
-                            CLEAN_NODE_ROW_HEIGHT + 28.dp
+                        val mascotX = if (isMascotOnRight) {
+                            (containerWidth - 188.dp).coerceAtLeast(12.dp)
                         } else {
-                            26.dp
+                            12.dp
+                        }
+                        val mascotY = if (isMascotOnRight) {
+                            CLEAN_NODE_ROW_HEIGHT + 6.dp
+                        } else {
+                            8.dp
                         }
                         Row(
                             modifier = Modifier
                                 .offset(x = mascotX, y = mascotY)
                                 .zIndex(1f),
-                            verticalAlignment = Alignment.CenterVertically,
-                            horizontalArrangement = Arrangement.spacedBy(6.dp)
+                            verticalAlignment = Alignment.Top,
+                            horizontalArrangement = Arrangement.spacedBy(2.dp)
                         ) {
-                            RedPandaMascot(size = 58.dp)
-                            Surface(
-                                shape = RoundedCornerShape(14.dp),
-                                color = Color.White,
-                                shadowElevation = 3.dp,
-                                border = BorderStroke(1.dp, PathRibbonLavender)
-                            ) {
-                                Text(
-                                    text = if (chapterIdx == 0) "Nǐ hǎo!" else "Bab ${chapterUnit.unitNumber}!",
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 11.5.sp,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    color = InkDark,
-                                    modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                            if (isMascotOnRight) {
+                                Surface(
+                                    shape = RoundedCornerShape(14.dp),
+                                    color = Color.White,
+                                    shadowElevation = 3.dp,
+                                    border = BorderStroke(1.dp, PathRibbonLavender),
+                                    modifier = Modifier
+                                        .padding(top = 6.dp)
+                                        .rotate(-2f)
+                                ) {
+                                    Text(
+                                        text = mascotBubbleText,
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 11.5.sp,
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = InkDark,
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                                    )
+                                }
+                                RedPandaMascot(
+                                    size = 112.dp,
+                                    poseIndex = mascotPose,
+                                    faceLeft = true
                                 )
+                            } else {
+                                RedPandaMascot(
+                                    size = 112.dp,
+                                    poseIndex = mascotPose,
+                                    faceLeft = false
+                                )
+                                Surface(
+                                    shape = RoundedCornerShape(14.dp),
+                                    color = Color.White,
+                                    shadowElevation = 3.dp,
+                                    border = BorderStroke(1.dp, PathRibbonLavender),
+                                    modifier = Modifier
+                                        .padding(top = 6.dp)
+                                        .rotate(-2f)
+                                ) {
+                                    Text(
+                                        text = mascotBubbleText,
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 11.5.sp,
+                                        fontWeight = FontWeight.ExtraBold,
+                                        color = InkDark,
+                                        modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
+                                    )
+                                }
                             }
                         }
 
