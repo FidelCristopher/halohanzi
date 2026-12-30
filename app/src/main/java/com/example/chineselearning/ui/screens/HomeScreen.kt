@@ -160,20 +160,9 @@ fun HomeScreen(
                                             Row(
                                                 modifier = Modifier
                                                     .fillMaxWidth()
-                                                    .padding(horizontal = 10.dp, vertical = 8.dp),
+                                                    .padding(horizontal = 12.dp, vertical = 8.dp),
                                                 verticalAlignment = Alignment.CenterVertically
                                             ) {
-                                                if (isSelected) {
-                                                    Icon(
-                                                        painter = painterResource(R.drawable.ic_story_quiz_check),
-                                                        contentDescription = null,
-                                                        tint = CobaltBlue,
-                                                        modifier = Modifier.size(16.dp)
-                                                    )
-                                                    Spacer(modifier = Modifier.width(8.dp))
-                                                } else {
-                                                    Spacer(modifier = Modifier.width(24.dp))
-                                                }
                                                 Column {
                                                     Text(
                                                         text = info.first,
