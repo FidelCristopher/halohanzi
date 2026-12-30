@@ -24,6 +24,8 @@ fun exercisePedagogicalTier(exercise: Exercise): Int {
         ExerciseType.PINYIN_KEYBOARD -> 3
         ExerciseType.SENTENCE_CHOICE -> 4
         ExerciseType.FILL_BLANK -> 5
+        ExerciseType.IMAGE_SENTENCE_COMPLETE -> 5
+        ExerciseType.DIALOGUE_COMPLETE -> 6
         ExerciseType.SENTENCE_BUILDER -> {
             val isListening = exercise.title.contains("dengar", ignoreCase = true) ||
                 exercise.title.startsWith("Dengarkan", ignoreCase = true)
