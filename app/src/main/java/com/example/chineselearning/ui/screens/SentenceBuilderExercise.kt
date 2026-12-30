@@ -134,7 +134,7 @@ fun IllustrationSentenceBuilder(
                     modifier = Modifier
                         .size(46.dp)
                         .clip(RoundedCornerShape(14.dp))
-                        .background(Color(0xFFFF7A1A))
+                        .background(Color(0xFF25B5BD))
                         .bouncyClick {
                             ttsManager?.speak(exercise.audioToSpeak)
                         },
@@ -1511,7 +1511,7 @@ fun FullTranslationSentenceBuilder(
             modifier = Modifier
                 .size(54.dp)
                 .clip(CircleShape)
-                .background(Color(0xFFFF7A1A))
+                .background(Color(0xFF25B5BD))
                 .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
             contentAlignment = Alignment.Center
         ) {
@@ -2327,7 +2327,7 @@ fun DialogueBuilderExercise(
                 Spacer(modifier = Modifier.height(4.dp))
                 Surface(
                     shape = CircleShape,
-                    color = Color(0xFFFF7A1A),
+                    color = Color(0xFF25B5BD),
                     modifier = Modifier
                         .size(32.dp)
                         .bouncyClick { ttsManager?.speak("我不是医生。") }
