@@ -46,27 +46,12 @@ fun GoldenStagePopup(
     onStartClick: () -> Unit,
     onTogglePartClick: () -> Unit = {}
 ) {
-    val isGoldenState = node.isCompleted || node.iconType == NodeIconType.CHEST
-    val accentPrimary = when {
-        isGoldenState -> Color(0xFFE59800)
-        theme != null -> theme.bannerMid
-        else -> Color(0xFF285C1B)
-    }
-    val accentDarkRim = when {
-        isGoldenState -> Color(0xFFB37000)
-        theme != null -> theme.bannerStart
-        else -> Color(0xFF1A3F11)
-    }
-    val softTintBg = when {
-        isGoldenState -> Color(0xFFFFF7DB)
-        theme != null -> theme.activeHexTint
-        else -> Color(0xFFEBF7E6)
-    }
-    val iconTint = when {
-        isGoldenState -> Color(0xFFD98200)
-        theme != null -> theme.activeHexIconTint
-        else -> Color(0xFF285C1B)
-    }
+    // 100% HaloHanzi Warm Brand Tone (no dark green or old purple!)
+    val borderWarm = Color(0xFFFFE0BD)
+    val softPeachBg = Color(0xFFFFF4E6)
+    val softYellowBg = Color(0xFFFFEFB5)
+    val orangePrimary = Color(0xFFFF7A1A)
+    val espressoInk = Color(0xFF2E140B)
 
     val (iconRes, categoryTitle) = when (node.iconType) {
         NodeIconType.CAP -> Pair(R.drawable.ic_cap, "Belajar")
@@ -102,7 +87,7 @@ fun GoldenStagePopup(
                         lineTo(baseRight, baseY)
                         close()
                     }
-                    val borderColor = accentPrimary.copy(alpha = 0.45f)
+                    val borderColor = borderWarm
                     val strokePx = 1.6.dp.toPx()
 
                     onDrawBehind {
@@ -113,64 +98,43 @@ fun GoldenStagePopup(
                 }
         )
 
-        // 2.5D Tactile Card Shell: Era-colored 3D bottom rim + crisp white elevated surface
-        Box(
+        // Clean HaloHanzi White Popover Card (24.dp, warm #FFE0BD border, soft shadow)
+        Surface(
             modifier = Modifier
                 .fillMaxWidth()
                 .shadow(
-                    elevation = 12.dp,
-                    shape = RoundedCornerShape(22.dp),
-                    spotColor = accentDarkRim.copy(alpha = 0.30f)
-                )
-                .clip(RoundedCornerShape(22.dp))
-                .background(accentDarkRim)
+                    elevation = 10.dp,
+                    shape = RoundedCornerShape(24.dp),
+                    ambientColor = Color(0x182E140B),
+                    spotColor = Color(0x182E140B)
+                ),
+            shape = RoundedCornerShape(24.dp),
+            color = Color.White,
+            border = BorderStroke(1.5.dp, borderWarm)
         ) {
             Column(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(bottom = 5.dp) // Exposes crisp 5dp 2.5D Era rim
-                    .clip(RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp, bottomStart = 18.dp, bottomEnd = 18.dp))
-                    .background(Color.White)
-                    .border(
-                        width = 1.5.dp,
-                        color = accentPrimary.copy(alpha = 0.35f),
-                        shape = RoundedCornerShape(topStart = 22.dp, topEnd = 22.dp, bottomStart = 18.dp, bottomEnd = 18.dp)
-                    )
                     .padding(horizontal = 16.dp, vertical = 16.dp)
             ) {
-                // Header Row: Hexagonal Stage Badge + Category Pill + Stage Title
+                // Header Row: Soft Yellow Circle Icon + Peach Category Pill + Stage Title
                 Row(
                     modifier = Modifier.fillMaxWidth(),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    // Mini 2.5D Hexagon Badge matching HexagonStageNode on the island map
                     Box(
                         modifier = Modifier
-                            .size(width = 44.dp, height = 48.dp)
-                            .clip(RoundedHexagonShape)
-                            .background(
-                                if (isGoldenState) {
-                                    Brush.linearGradient(listOf(Color(0xFFFFE57F), Color(0xFFFFC107), Color(0xFFE89B00)))
-                                } else {
-                                    Brush.verticalGradient(listOf(accentPrimary, accentDarkRim))
-                                }
-                            ),
+                            .size(46.dp)
+                            .clip(androidx.compose.foundation.shape.CircleShape)
+                            .background(softYellowBg),
                         contentAlignment = Alignment.Center
                     ) {
-                        Box(
-                            modifier = Modifier
-                                .size(width = 37.dp, height = 41.dp)
-                                .clip(RoundedHexagonShape)
-                                .background(softTintBg),
-                            contentAlignment = Alignment.Center
-                        ) {
-                            Icon(
-                                painter = painterResource(iconRes),
-                                contentDescription = categoryTitle,
-                                tint = iconTint,
-                                modifier = Modifier.size(20.dp)
-                            )
-                        }
+                        Icon(
+                            painter = painterResource(iconRes),
+                            contentDescription = categoryTitle,
+                            tint = orangePrimary,
+                            modifier = Modifier.size(22.dp)
+                        )
                     }
 
                     Spacer(modifier = Modifier.width(12.dp))
@@ -178,15 +142,15 @@ fun GoldenStagePopup(
                     Column(modifier = Modifier.weight(1f)) {
                         Surface(
                             shape = RoundedCornerShape(8.dp),
-                            color = softTintBg
+                            color = softPeachBg
                         ) {
                             Text(
                                 text = categoryTitle.uppercase(),
                                 fontFamily = NunitoFontFamily,
-                                fontSize = 10.sp,
+                                fontSize = 10.5.sp,
                                 fontWeight = FontWeight.ExtraBold,
                                 letterSpacing = 0.6.sp,
-                                color = accentDarkRim,
+                                color = orangePrimary,
                                 maxLines = 1,
                                 overflow = TextOverflow.Ellipsis,
                                 modifier = Modifier.padding(horizontal = 8.dp, vertical = 2.dp)
@@ -198,7 +162,7 @@ fun GoldenStagePopup(
                             fontFamily = NunitoFontFamily,
                             fontSize = 18.sp,
                             fontWeight = FontWeight.ExtraBold,
-                            color = DeepNavy,
+                            color = espressoInk,
                             maxLines = 2,
                             overflow = TextOverflow.Ellipsis
                         )
@@ -207,7 +171,7 @@ fun GoldenStagePopup(
 
                 Spacer(modifier = Modifier.height(14.dp))
 
-                // Action Row: 3D Era-Themed MULAI/ULANGI Button + Tactile Progress Pill
+                // Action Row: Halo Orange Pill MULAI/ULANGI Button + Warm Peach Progress Badge
                 val maxParts = if (node.iconType == NodeIconType.DUMBBELL) 3 else 2
                 val progressText = "$progressCount/$maxParts"
                 val buttonText = if (progressCount >= maxParts || node.isCompleted) "ULANGI" else "MULAI"
@@ -217,30 +181,16 @@ fun GoldenStagePopup(
                     horizontalArrangement = Arrangement.spacedBy(10.dp),
                     verticalAlignment = Alignment.CenterVertically
                 ) {
-                    // Primary 3D Action Button (harmonized with island Era or Bright Glossy Gold)
-                    Box(
+                    Surface(
+                        onClick = onStartClick,
+                        shape = RoundedCornerShape(50),
+                        color = orangePrimary,
+                        shadowElevation = 3.dp,
                         modifier = Modifier
                             .weight(1f)
-                            .height(50.dp)
-                            .shadow(elevation = 4.dp, shape = RoundedCornerShape(18.dp))
-                            .clip(RoundedCornerShape(18.dp))
-                            .background(accentDarkRim)
+                            .height(48.dp)
                     ) {
-                        Box(
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(46.dp)
-                                .clip(RoundedCornerShape(18.dp))
-                                .background(
-                                    if (isGoldenState) {
-                                        Brush.linearGradient(listOf(Color(0xFFFFD84D), Color(0xFFFFB81C)))
-                                    } else {
-                                        Brush.horizontalGradient(listOf(accentPrimary, theme?.bannerEnd ?: accentPrimary))
-                                    }
-                                )
-                                .bouncyClick(onClick = onStartClick),
-                            contentAlignment = Alignment.Center
-                        ) {
+                        Box(contentAlignment = Alignment.Center) {
                             Text(
                                 text = buttonText,
                                 fontFamily = NunitoFontFamily,
@@ -252,33 +202,24 @@ fun GoldenStagePopup(
                         }
                     }
 
-                    // Interactive Progress Pill (1/2 <-> 2/2)
-                    Box(
+                    Surface(
+                        onClick = onTogglePartClick,
+                        shape = RoundedCornerShape(50),
+                        color = softPeachBg,
+                        border = BorderStroke(1.2.dp, borderWarm),
                         modifier = Modifier
                             .width(74.dp)
-                            .height(50.dp)
-                            .clip(RoundedCornerShape(18.dp))
-                            .background(accentPrimary.copy(alpha = 0.25f))
+                            .height(48.dp)
                     ) {
-                        Surface(
-                            shape = RoundedCornerShape(18.dp),
-                            color = softTintBg,
-                            border = BorderStroke(1.2.dp, accentPrimary.copy(alpha = 0.35f)),
-                            modifier = Modifier
-                                .fillMaxWidth()
-                                .height(46.dp)
-                                .bouncyClick(onClick = onTogglePartClick)
-                        ) {
-                            Box(contentAlignment = Alignment.Center) {
-                                Text(
-                                    text = progressText,
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 15.5.sp,
-                                    fontWeight = FontWeight.ExtraBold,
-                                    color = accentDarkRim,
-                                    textAlign = TextAlign.Center
-                                )
-                            }
+                        Box(contentAlignment = Alignment.Center) {
+                            Text(
+                                text = progressText,
+                                fontFamily = NunitoFontFamily,
+                                fontSize = 15.5.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = espressoInk,
+                                textAlign = TextAlign.Center
+                            )
                         }
                     }
                 }

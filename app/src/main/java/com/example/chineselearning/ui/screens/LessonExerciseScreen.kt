@@ -470,8 +470,8 @@ fun LessonExerciseScreen(
 
                                 LaunchedEffect(comboCount) {
                                     if (comboCount >= 2 && !isReviewMode) {
-                                        // 1. Real Haptic + Strong Vibration Waveform Burst (100% safe via runCatching)
-                                        haptic.performHapticFeedback(HapticFeedbackType.LongPress)
+                                        // 1. Subtle crisp single-pulse haptic (35ms, amplitude 140)
+                                        haptic.performHapticFeedback(HapticFeedbackType.TextHandleMove)
                                         runCatching {
                                             val vibrator = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
                                                 (ctx.getSystemService(Context.VIBRATOR_MANAGER_SERVICE) as? VibratorManager)?.defaultVibrator
@@ -481,42 +481,30 @@ fun LessonExerciseScreen(
                                             }
                                             if (vibrator != null && vibrator.hasVibrator()) {
                                                 if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
-                                                    vibrator.vibrate(
-                                                        VibrationEffect.createWaveform(
-                                                            longArrayOf(0, 45, 35, 65, 35, 85),
-                                                            intArrayOf(0, 180, 0, 220, 0, 255),
-                                                            -1
-                                                        )
-                                                    )
+                                                    vibrator.vibrate(VibrationEffect.createOneShot(35L, 140))
                                                 } else {
                                                     @Suppress("DEPRECATION")
-                                                    vibrator.vibrate(longArrayOf(0, 45, 35, 65, 35, 85), -1)
+                                                    vibrator.vibrate(35L)
                                                 }
                                             }
                                         }
 
-                                        // 2. Intense Pop-Bounce Scale in parallel with Strong Horizontal Shake + Rotation
+                                        // 2. Crisp modern pop-scale + subtle 4-step shake
                                         launch {
-                                            comboPopScale.snapTo(0.6f)
-                                            comboPopScale.animateTo(1.32f, tween(90))
-                                            comboPopScale.animateTo(0.92f, tween(70))
-                                            comboPopScale.animateTo(1.12f, tween(70))
-                                            comboPopScale.animateTo(1f, spring(dampingRatio = 0.45f, stiffness = 400f))
+                                            comboPopScale.snapTo(0.90f)
+                                            comboPopScale.animateTo(1.12f, tween(95))
+                                            comboPopScale.animateTo(1f, spring(dampingRatio = 0.55f, stiffness = 420f))
                                         }
                                         launch {
                                             val shakeSteps = listOf(
-                                                18f to -12f,
-                                                -18f to 10f,
-                                                14f to -10f,
-                                                -14f to 8f,
-                                                10f to -7f,
-                                                -10f to 5f,
-                                                6f to -4f,
+                                                6f to -5f,
+                                                -5f to 2f,
+                                                3f to -3f,
                                                 0f to -2f
                                             )
                                             shakeSteps.forEach { (tx, rot) ->
-                                                launch { comboShakeX.animateTo(tx, tween(42)) }
-                                                comboShakeRot.animateTo(rot, tween(42))
+                                                launch { comboShakeX.animateTo(tx, tween(45)) }
+                                                comboShakeRot.animateTo(rot, tween(45))
                                             }
                                         }
                                     }
