@@ -393,6 +393,356 @@ fun CleanChapterPillHeader(
 }
 
 /**
+ * Large expressive Canvas-drawn HaloHanzi Red Panda Face Mascot (132.dp, NO circle frame!)
+ * with 6 distinct expressions & lively organic animations (poseIndex = unitNumber % 6):
+ * 0: Happy Wink & Wave   | 1: Starry-Eyed Excited | 2: Curious Thinking
+ * 3: Cool Sunglasses     | 4: Heart Eyes          | 5: Laughing Cozy
+ */
+@Composable
+fun RedPandaFaceMascot(
+    modifier: Modifier = Modifier,
+    size: Dp = 132.dp,
+    poseIndex: Int = 0,
+    faceLeft: Boolean = false
+) {
+    val pose = ((poseIndex % 6) + 6) % 6
+    val infinite = rememberInfiniteTransition(label = "redPandaFace_$pose")
+
+    val animY = when (pose) {
+        0, 5 -> infinite.animateFloat(
+            initialValue = -3f,
+            targetValue = 3f,
+            animationSpec = infiniteRepeatable(tween(1500, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "faceY"
+        ).value
+        1, 4 -> infinite.animateFloat(
+            initialValue = -7f,
+            targetValue = 1f,
+            animationSpec = infiniteRepeatable(tween(780, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "bounceY"
+        ).value
+        else -> 0f
+    }
+
+    val animRot = when (pose) {
+        0 -> infinite.animateFloat(
+            initialValue = -3.5f,
+            targetValue = 3.5f,
+            animationSpec = infiniteRepeatable(tween(1700, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "rot0"
+        ).value
+        2 -> infinite.animateFloat(
+            initialValue = -7f,
+            targetValue = 2f,
+            animationSpec = infiniteRepeatable(tween(1800, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "rot2"
+        ).value
+        3, 5 -> infinite.animateFloat(
+            initialValue = -3f,
+            targetValue = 3f,
+            animationSpec = infiniteRepeatable(tween(2000, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+            label = "rot3"
+        ).value
+        else -> 0f
+    }
+
+    val waveAngle = infinite.animateFloat(
+        initialValue = -10f,
+        targetValue = 14f,
+        animationSpec = infiniteRepeatable(tween(620, easing = FastOutSlowInEasing), RepeatMode.Reverse),
+        label = "pawWave"
+    ).value
+
+    Canvas(
+        modifier = modifier
+            .size(size)
+            .graphicsLayer {
+                translationY = animY
+                rotationZ = animRot
+                scaleX = if (faceLeft) -1f else 1f
+            }
+    ) {
+        val w = this.size.width
+        val h = this.size.height
+        val outlineStroke = Stroke(width = w * 0.032f, cap = StrokeCap.Round)
+        val cream = Color(0xFFFFFDF6)
+
+        // Soft ground shadow
+        drawOval(
+            color = Color(0x182E140B),
+            topLeft = Offset(w * 0.18f, h * 0.87f),
+            size = Size(w * 0.64f, h * 0.10f)
+        )
+
+        // Left & Right rounded ears
+        val leftEarCenter = Offset(w * 0.24f, h * 0.24f)
+        val rightEarCenter = Offset(w * 0.76f, h * 0.24f)
+        listOf(leftEarCenter, rightEarCenter).forEach { ec ->
+            drawCircle(color = InkDark, radius = w * 0.155f, center = ec)
+            drawCircle(color = HaloOrange, radius = w * 0.132f, center = ec)
+            drawCircle(color = cream, radius = w * 0.088f, center = ec)
+        }
+
+        // Main chubby round-oval head
+        val headTopLeft = Offset(w * 0.13f, h * 0.22f)
+        val headSize = Size(w * 0.74f, h * 0.64f)
+        drawOval(color = HaloOrange, topLeft = headTopLeft, size = headSize)
+        drawOval(color = InkDark, topLeft = headTopLeft, size = headSize, style = outlineStroke)
+
+        // Cream cheek patches (classic red panda markings)
+        drawOval(
+            color = cream,
+            topLeft = Offset(w * 0.16f, h * 0.48f),
+            size = Size(w * 0.26f, h * 0.24f)
+        )
+        drawOval(
+            color = cream,
+            topLeft = Offset(w * 0.58f, h * 0.48f),
+            size = Size(w * 0.26f, h * 0.24f)
+        )
+        // Cream muzzle
+        drawOval(
+            color = cream,
+            topLeft = Offset(w * 0.35f, h * 0.56f),
+            size = Size(w * 0.30f, h * 0.22f)
+        )
+
+        // Cute cream oval eyebrows
+        drawOval(
+            color = cream,
+            topLeft = Offset(w * 0.29f, h * 0.35f),
+            size = Size(w * 0.12f, h * 0.065f)
+        )
+        drawOval(
+            color = cream,
+            topLeft = Offset(w * 0.59f, h * 0.35f),
+            size = Size(w * 0.12f, h * 0.065f)
+        )
+
+        // Coral cheek tear-stripes
+        drawLine(
+            color = HaloCoral,
+            start = Offset(w * 0.27f, h * 0.57f),
+            end = Offset(w * 0.23f, h * 0.68f),
+            strokeWidth = w * 0.036f,
+            cap = StrokeCap.Round
+        )
+        drawLine(
+            color = HaloCoral,
+            start = Offset(w * 0.73f, h * 0.57f),
+            end = Offset(w * 0.77f, h * 0.68f),
+            strokeWidth = w * 0.036f,
+            cap = StrokeCap.Round
+        )
+
+        // Teal scarf under chin
+        drawRoundRect(
+            color = HaloTeal,
+            topLeft = Offset(w * 0.28f, h * 0.79f),
+            size = Size(w * 0.44f, h * 0.11f),
+            cornerRadius = CornerRadius(w * 0.055f, w * 0.055f)
+        )
+        drawRoundRect(
+            color = InkDark,
+            topLeft = Offset(w * 0.28f, h * 0.79f),
+            size = Size(w * 0.44f, h * 0.11f),
+            cornerRadius = CornerRadius(w * 0.055f, w * 0.055f),
+            style = Stroke(width = w * 0.024f)
+        )
+
+        // Small cute nose
+        drawOval(
+            color = InkDark,
+            topLeft = Offset(w * 0.46f, h * 0.58f),
+            size = Size(w * 0.08f, h * 0.055f)
+        )
+
+        val leftEye = Offset(w * 0.36f, h * 0.50f)
+        val rightEye = Offset(w * 0.64f, h * 0.50f)
+
+        // 6 DISTINCT EXPRESSIONS!
+        when (pose) {
+            0 -> { // Happy Wink & Wave
+                drawCircle(color = InkDark, radius = w * 0.056f, center = leftEye)
+                drawCircle(color = Color.White, radius = w * 0.021f, center = Offset(leftEye.x - w * 0.016f, leftEye.y - h * 0.018f))
+                // Right eye cute wink (^)
+                drawArc(
+                    color = InkDark,
+                    startAngle = 200f,
+                    sweepAngle = 140f,
+                    useCenter = false,
+                    topLeft = Offset(rightEye.x - w * 0.06f, rightEye.y - h * 0.035f),
+                    size = Size(w * 0.12f, h * 0.08f),
+                    style = Stroke(width = w * 0.032f, cap = StrokeCap.Round)
+                )
+                // Wide happy smile
+                drawArc(
+                    color = InkDark,
+                    startAngle = 15f,
+                    sweepAngle = 150f,
+                    useCenter = false,
+                    topLeft = Offset(w * 0.41f, h * 0.62f),
+                    size = Size(w * 0.18f, h * 0.11f),
+                    style = Stroke(width = w * 0.028f, cap = StrokeCap.Round)
+                )
+                // Waving paw on right
+                val pawY = h * 0.72f + waveAngle * 0.35f
+                drawOval(color = InkDark, topLeft = Offset(w * 0.79f, pawY), size = Size(w * 0.15f, h * 0.13f))
+                drawOval(color = HaloOrange, topLeft = Offset(w * 0.805f, pawY + h * 0.015f), size = Size(w * 0.12f, h * 0.10f))
+            }
+
+            1 -> { // Starry-Eyed Excited
+                listOf(leftEye, rightEye).forEach { c ->
+                    val star = Path()
+                    val pts = 5
+                    for (i in 0 until pts * 2) {
+                        val r = if (i % 2 == 0) w * 0.072f else w * 0.032f
+                        val a = (i * Math.PI / pts) - Math.PI / 2
+                        val px = c.x + (cos(a) * r).toFloat()
+                        val py = c.y + (sin(a) * r).toFloat()
+                        if (i == 0) star.moveTo(px, py) else star.lineTo(px, py)
+                    }
+                    star.close()
+                    drawPath(star, color = MascotYellow)
+                    drawPath(star, color = InkDark, style = Stroke(width = w * 0.016f))
+                }
+                // Open excited :D mouth
+                drawArc(
+                    color = HaloCoral,
+                    startAngle = 0f,
+                    sweepAngle = 180f,
+                    useCenter = true,
+                    topLeft = Offset(w * 0.41f, h * 0.63f),
+                    size = Size(w * 0.18f, h * 0.12f)
+                )
+                drawArc(
+                    color = InkDark,
+                    startAngle = 0f,
+                    sweepAngle = 180f,
+                    useCenter = true,
+                    topLeft = Offset(w * 0.41f, h * 0.63f),
+                    size = Size(w * 0.18f, h * 0.12f),
+                    style = Stroke(width = w * 0.022f)
+                )
+            }
+
+            2 -> { // Curious Thinking
+                listOf(leftEye, rightEye).forEach { c ->
+                    drawCircle(color = InkDark, radius = w * 0.052f, center = Offset(c.x + w * 0.018f, c.y - h * 0.018f))
+                    drawCircle(color = Color.White, radius = w * 0.018f, center = Offset(c.x + w * 0.03f, c.y - h * 0.03f))
+                }
+                // Small thoughtful mouth
+                drawLine(
+                    color = InkDark,
+                    start = Offset(w * 0.45f, h * 0.69f),
+                    end = Offset(w * 0.55f, h * 0.675f),
+                    strokeWidth = w * 0.028f,
+                    cap = StrokeCap.Round
+                )
+                // Small paw resting on chin
+                drawOval(color = InkDark, topLeft = Offset(w * 0.54f, h * 0.71f), size = Size(w * 0.14f, h * 0.11f))
+                drawOval(color = HaloOrange, topLeft = Offset(w * 0.555f, h * 0.725f), size = Size(w * 0.11f, h * 0.08f))
+            }
+
+            3 -> { // Cool Sunglasses
+                // Bridge
+                drawLine(
+                    color = InkDark,
+                    start = Offset(w * 0.45f, h * 0.49f),
+                    end = Offset(w * 0.55f, h * 0.49f),
+                    strokeWidth = w * 0.035f
+                )
+                // Left & Right cool dark-teal lenses
+                listOf(Offset(w * 0.24f, h * 0.43f), Offset(w * 0.54f, h * 0.43f)).forEach { tl ->
+                    drawRoundRect(
+                        color = Color(0xFF134E4A),
+                        topLeft = tl,
+                        size = Size(w * 0.22f, h * 0.13f),
+                        cornerRadius = CornerRadius(w * 0.045f, w * 0.045f)
+                    )
+                    drawRoundRect(
+                        color = InkDark,
+                        topLeft = tl,
+                        size = Size(w * 0.22f, h * 0.13f),
+                        cornerRadius = CornerRadius(w * 0.045f, w * 0.045f),
+                        style = Stroke(width = w * 0.026f)
+                    )
+                    // Lens shine
+                    drawLine(
+                        color = Color.White.copy(alpha = 0.7f),
+                        start = Offset(tl.x + w * 0.05f, tl.y + h * 0.025f),
+                        end = Offset(tl.x + w * 0.11f, tl.y + h * 0.095f),
+                        strokeWidth = w * 0.02f,
+                        cap = StrokeCap.Round
+                    )
+                }
+                // Confident smirk
+                drawArc(
+                    color = InkDark,
+                    startAngle = 20f,
+                    sweepAngle = 120f,
+                    useCenter = false,
+                    topLeft = Offset(w * 0.42f, h * 0.62f),
+                    size = Size(w * 0.18f, h * 0.10f),
+                    style = Stroke(width = w * 0.028f, cap = StrokeCap.Round)
+                )
+            }
+
+            4 -> { // Heart Eyes
+                listOf(leftEye, rightEye).forEach { c ->
+                    val r = w * 0.055f
+                    drawCircle(color = HaloCoral, radius = r * 0.62f, center = Offset(c.x - r * 0.42f, c.y - r * 0.2f))
+                    drawCircle(color = HaloCoral, radius = r * 0.62f, center = Offset(c.x + r * 0.42f, c.y - r * 0.2f))
+                    val tri = Path().apply {
+                        moveTo(c.x - r * 0.98f, c.y)
+                        lineTo(c.x + r * 0.98f, c.y)
+                        lineTo(c.x, c.y + r * 1.15f)
+                        close()
+                    }
+                    drawPath(tri, color = HaloCoral)
+                }
+                drawArc(
+                    color = InkDark,
+                    startAngle = 15f,
+                    sweepAngle = 150f,
+                    useCenter = false,
+                    topLeft = Offset(w * 0.42f, h * 0.63f),
+                    size = Size(w * 0.16f, h * 0.09f),
+                    style = Stroke(width = w * 0.028f, cap = StrokeCap.Round)
+                )
+            }
+
+            else -> { // 5: Laughing Cozy (^ ^)
+                listOf(leftEye, rightEye).forEach { c ->
+                    drawArc(
+                        color = InkDark,
+                        startAngle = 200f,
+                        sweepAngle = 140f,
+                        useCenter = false,
+                        topLeft = Offset(c.x - w * 0.06f, c.y - h * 0.035f),
+                        size = Size(w * 0.12f, h * 0.08f),
+                        style = Stroke(width = w * 0.032f, cap = StrokeCap.Round)
+                    )
+                }
+                // Rosy round cheeks
+                drawCircle(color = Color(0xFFFF8A80).copy(alpha = 0.55f), radius = w * 0.055f, center = Offset(w * 0.27f, h * 0.58f))
+                drawCircle(color = Color(0xFFFF8A80).copy(alpha = 0.55f), radius = w * 0.055f, center = Offset(w * 0.73f, h * 0.58f))
+                // Big happy laugh
+                drawArc(
+                    color = InkDark,
+                    startAngle = 10f,
+                    sweepAngle = 160f,
+                    useCenter = false,
+                    topLeft = Offset(w * 0.40f, h * 0.62f),
+                    size = Size(w * 0.20f, h * 0.11f),
+                    style = Stroke(width = w * 0.03f, cap = StrokeCap.Round)
+                )
+            }
+        }
+    }
+}
+
+/**
  * HaloHanzi Transparent Red Panda Mascot (NO white circle frame!) with 4 lively organic animated poses:
  * - Pose 0 (Cheerful Wave): gentle breathing translationY + cheerful sway -4..4 deg
  * - Pose 1 (Curious Tilt): head tilt -8..2 deg + subtle scale pulse 0.97..1.03

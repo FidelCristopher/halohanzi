@@ -276,24 +276,26 @@ fun HomeScreen(
                                 .zIndex(0f)
                         )
 
-                        // Transparent 112.dp RedPandaMascot with 4 organic animated poses + slightly tilted white speech bubble
+                        // Large 132.dp RedPandaFaceMascot with 6 distinct expressions & poses per chapter + tilted speech bubble
                         val isMascotOnRight = activeNodeIndex == 0 && visibleNodes.size >= 2
-                        val mascotPose = chapterUnit.unitNumber % 4
+                        val mascotPose = chapterUnit.unitNumber % 6
                         val mascotBubbleText = when (mascotPose) {
                             0 -> "Nǐ hǎo!"
-                            1 -> "Jiā yóu! 💪"
-                            2 -> "Hěn bàng! ⭐"
-                            else -> "Tài hǎo le!"
+                            1 -> "Jiā yóu!"
+                            2 -> "Hmm...?"
+                            3 -> "Hěn bàng!"
+                            4 -> "Tài hǎo le!"
+                            else -> "Xué xí ba!"
                         }
                         val mascotX = if (isMascotOnRight) {
-                            (containerWidth - 188.dp).coerceAtLeast(12.dp)
+                            (containerWidth - 206.dp).coerceAtLeast(10.dp)
                         } else {
-                            12.dp
+                            10.dp
                         }
                         val mascotY = if (isMascotOnRight) {
-                            CLEAN_NODE_ROW_HEIGHT + 6.dp
+                            CLEAN_NODE_ROW_HEIGHT - 2.dp
                         } else {
-                            8.dp
+                            2.dp
                         }
                         Row(
                             modifier = Modifier
@@ -309,7 +311,7 @@ fun HomeScreen(
                                     shadowElevation = 3.dp,
                                     border = BorderStroke(1.dp, PathRibbonLavender),
                                     modifier = Modifier
-                                        .padding(top = 6.dp)
+                                        .padding(top = 8.dp)
                                         .rotate(-2f)
                                 ) {
                                     Text(
@@ -321,14 +323,14 @@ fun HomeScreen(
                                         modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                     )
                                 }
-                                RedPandaMascot(
-                                    size = 112.dp,
+                                RedPandaFaceMascot(
+                                    size = 132.dp,
                                     poseIndex = mascotPose,
                                     faceLeft = true
                                 )
                             } else {
-                                RedPandaMascot(
-                                    size = 112.dp,
+                                RedPandaFaceMascot(
+                                    size = 132.dp,
                                     poseIndex = mascotPose,
                                     faceLeft = false
                                 )
@@ -338,7 +340,7 @@ fun HomeScreen(
                                     shadowElevation = 3.dp,
                                     border = BorderStroke(1.dp, PathRibbonLavender),
                                     modifier = Modifier
-                                        .padding(top = 6.dp)
+                                        .padding(top = 8.dp)
                                         .rotate(-2f)
                                 ) {
                                     Text(
