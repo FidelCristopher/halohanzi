@@ -172,7 +172,7 @@ fun StoryListScreen(
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 22.dp)
+                        .padding(horizontal = 24.dp)
                         .padding(top = 12.dp),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
@@ -301,7 +301,7 @@ fun StoryListScreen(
                         modifier = Modifier
                             .fillMaxWidth()
                             .height(195.dp)
-                            .padding(start = 22.dp, end = 0.dp)
+                            .padding(start = 24.dp, end = 0.dp)
                             .zIndex(0f)
                     ) {
                         // Curved brown branch with small forks + 2 lush green foliage clusters behind Red Panda (exact a62feea8 composition)
@@ -430,7 +430,7 @@ fun StoryListScreen(
                         shadowElevation = 4.dp,
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 22.dp)
+                            .padding(horizontal = 24.dp)
                             .height(50.dp)
                             .zIndex(2f)
                     ) {
@@ -491,15 +491,15 @@ fun StoryListScreen(
                 }
             }
 
-            // 4. Horizontal Filter Pills (Search Bar -> Filter Pills: 18.dp)
+            // 4. Horizontal Filter Pills (Search Bar -> Filter Pills: 24.dp)
             item(key = "story_hsk_filters") {
-                Spacer(modifier = Modifier.height(18.dp))
+                Spacer(modifier = Modifier.height(24.dp))
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
                         .horizontalScroll(rememberScrollState())
-                        .padding(horizontal = 22.dp),
-                    horizontalArrangement = Arrangement.spacedBy(10.dp)
+                        .padding(horizontal = 24.dp),
+                    horizontalArrangement = Arrangement.spacedBy(12.dp)
                 ) {
                     HSK_FILTER_ITEMS.forEach { item ->
                         val isSelected = selectedHskFilter.equals(item.label, ignoreCase = true)
@@ -519,9 +519,9 @@ fun StoryListScreen(
                             modifier = Modifier.clickable { onHskFilterChange(item.label) }
                         ) {
                             Row(
-                                modifier = Modifier.padding(start = 6.dp, end = 14.dp, top = 6.dp, bottom = 6.dp),
+                                modifier = Modifier.padding(horizontal = 16.dp, vertical = 10.dp),
                                 verticalAlignment = Alignment.CenterVertically,
-                                horizontalArrangement = Arrangement.spacedBy(7.dp)
+                                horizontalArrangement = Arrangement.spacedBy(8.dp)
                             ) {
                                 Box(
                                     modifier = Modifier
@@ -548,13 +548,13 @@ fun StoryListScreen(
                 }
             }
 
-            // 5. Section Header (Filter Pills -> Cerita Populer: 24.dp)
+            // 5. Section Header (Filter Pills -> Cerita Populer: 28.dp)
             item(key = "story_section_header") {
-                Spacer(modifier = Modifier.height(24.dp))
+                Spacer(modifier = Modifier.height(28.dp))
                 Row(
                     modifier = Modifier
                         .fillMaxWidth()
-                        .padding(horizontal = 22.dp),
+                        .padding(horizontal = 24.dp),
                     horizontalArrangement = Arrangement.SpaceBetween,
                     verticalAlignment = Alignment.CenterVertically
                 ) {
@@ -624,12 +624,13 @@ fun StoryListScreen(
                     items = storyRows,
                     key = { row -> row.joinToString("_") { it.id } }
                 ) { rowStories ->
+                    val isFirstRow = rowStories == storyRows.firstOrNull()
                     Row(
                         modifier = Modifier
                             .fillMaxWidth()
-                            .padding(horizontal = 22.dp)
-                            .padding(top = 18.dp, bottom = 4.dp),
-                        horizontalArrangement = Arrangement.spacedBy(16.dp)
+                            .padding(horizontal = 24.dp)
+                            .padding(top = if (isFirstRow) 18.dp else 26.dp),
+                        horizontalArrangement = Arrangement.spacedBy(18.dp)
                     ) {
                         rowStories.forEach { story ->
                             BookCoverStoryCard(
@@ -804,7 +805,7 @@ private fun BookCoverStoryCard(
             }
         }
 
-        Spacer(modifier = Modifier.height(8.dp))
+        Spacer(modifier = Modifier.height(12.dp))
 
         // Indonesian Title Below Cover (Bold, Max 2 Lines)
         Text(
