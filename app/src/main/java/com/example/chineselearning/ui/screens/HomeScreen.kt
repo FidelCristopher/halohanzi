@@ -390,6 +390,8 @@ fun HomeScreen(
                                 ) {
                                     CleanActiveStartCallout(
                                         stageIndex = nodeIdx,
+                                        progressCount = progressCount,
+                                        maxParts = maxParts,
                                         onClick = {
                                             activePopupNodeId = if (isPopupActive) null else node.id
                                         }
@@ -411,6 +413,7 @@ fun HomeScreen(
                                     isCompleted = isCompleted,
                                     isCurrentActive = isCurrentActive,
                                     isLocked = isLocked,
+                                    progressFraction = progressCount.toFloat() / maxParts.coerceAtLeast(1),
                                     onClick = {
                                         activePopupNodeId = if (isPopupActive) null else node.id
                                     }

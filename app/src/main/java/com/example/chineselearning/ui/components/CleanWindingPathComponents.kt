@@ -1268,6 +1268,7 @@ fun CleanStageNode(
     isCompleted: Boolean,
     isCurrentActive: Boolean,
     isLocked: Boolean,
+    progressFraction: Float = 0f,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
@@ -1281,15 +1282,32 @@ fun CleanStageNode(
                 contentAlignment = Alignment.Center
             ) {
                 Canvas(modifier = Modifier.fillMaxSize()) {
-                    drawCircle(color = Color.White, radius = size.minDimension * 0.48f)
+                    val ringRadius = size.minDimension * 0.46f
+                    drawCircle(color = Color.White, radius = ringRadius)
+                    // Base dashed gold ring for remaining parts
                     drawCircle(
                         color = MascotYellow,
-                        radius = size.minDimension * 0.48f,
+                        radius = ringRadius,
                         style = Stroke(
                             width = 3.5.dp.toPx(),
                             pathEffect = PathEffect.dashPathEffect(floatArrayOf(13f, 8f), 0f)
                         )
                     )
+                    // Solid Halo Orange progress arc for completed parts (e.g. 180° for 1/2!)
+                    val clamped = progressFraction.coerceIn(0f, 1f)
+                    if (clamped > 0f) {
+                        val arcInset = size.minDimension * 0.04f
+                        val arcSize = size.minDimension - arcInset * 2f
+                        drawArc(
+                            color = HaloOrange,
+                            startAngle = -90f,
+                            sweepAngle = 360f * clamped,
+                            useCenter = false,
+                            topLeft = Offset(arcInset, arcInset),
+                            size = Size(arcSize, arcSize),
+                            style = Stroke(width = 4.5.dp.toPx(), cap = StrokeCap.Round)
+                        )
+                    }
                 }
                 Box(
                     modifier = Modifier
@@ -1386,14 +1404,17 @@ fun CleanStageNode(
 }
 
 /**
- * Callout card ("MULAI / Tahap N · 5 mnt") positioned beside the active gold node without shifting its center!
+ * Callout card ("MULAI / Tahap N · 5 mnt" or "LANJUT / Tahap N · Bagian 2/2") positioned beside the active gold node!
  */
 @Composable
 fun CleanActiveStartCallout(
     stageIndex: Int,
+    progressCount: Int = 0,
+    maxParts: Int = 2,
     onClick: () -> Unit,
     modifier: Modifier = Modifier
 ) {
+    val isInProgress = progressCount > 0 && progressCount < maxParts
     Surface(
         onClick = onClick,
         shape = RoundedCornerShape(16.dp),
@@ -1404,14 +1425,18 @@ fun CleanActiveStartCallout(
     ) {
         Column(modifier = Modifier.padding(horizontal = 13.dp, vertical = 8.dp)) {
             Text(
-                text = "MULAI",
+                text = if (isInProgress) "LANJUT" else "MULAI",
                 fontFamily = NunitoFontFamily,
                 fontSize = 12.sp,
                 fontWeight = FontWeight.ExtraBold,
                 color = HaloOrange
             )
             Text(
-                text = "Tahap ${stageIndex + 1} · 5 mnt",
+                text = if (isInProgress) {
+                    "Tahap ${stageIndex + 1} · Bagian ${progressCount + 1}/$maxParts"
+                } else {
+                    "Tahap ${stageIndex + 1} · 5 mnt"
+                },
                 fontFamily = AppFontFamily,
                 fontSize = 11.5.sp,
                 fontWeight = FontWeight.Medium,

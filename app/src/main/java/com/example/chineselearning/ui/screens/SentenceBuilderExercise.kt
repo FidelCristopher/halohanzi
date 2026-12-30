@@ -214,9 +214,9 @@ fun IllustrationSentenceBuilder(
                             modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                         ) {
                             if (pinyin.isNotBlank()) {
-                                Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
+                                Text(text = pinyin, fontSize = 13.sp, color = InkDark)
                             }
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 }
@@ -245,8 +245,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 } else {
@@ -262,7 +262,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(text = "shì", fontSize = 15.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "是", fontFamily = KaiTiFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Bold, color = HanziColor)
+                Text(text = "是", fontFamily = AppFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Bold, color = HanziColor)
             }
 
             Spacer(modifier = Modifier.width(10.dp))
@@ -281,8 +281,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 } else {
@@ -298,7 +298,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(text = "rén", fontSize = 15.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "人", fontFamily = KaiTiFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Bold, color = HanziColor)
+                Text(text = "人", fontFamily = AppFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Bold, color = HanziColor)
             }
 
             Spacer(modifier = Modifier.width(10.dp))
@@ -317,8 +317,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(2) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 } else {
@@ -333,10 +333,10 @@ fun IllustrationSentenceBuilder(
             // Fixed: ？
             Text(
                 text = " ？",
-                fontFamily = KaiTiFontFamily,
+                fontFamily = AppFontFamily,
                 fontSize = 24.sp,
                 fontWeight = FontWeight.Bold,
-                color = DeepNavy,
+                color = InkDark,
                 modifier = Modifier.padding(bottom = 6.dp)
             )
         }
@@ -363,8 +363,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 } else {
@@ -390,8 +390,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 } else {
@@ -407,7 +407,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally) {
                 Text(text = "shì", fontSize = 15.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "是", fontFamily = KaiTiFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Bold, color = HanziColor)
+                Text(text = "是", fontFamily = AppFontFamily, fontSize = 25.sp, fontWeight = FontWeight.Bold, color = HanziColor)
             }
 
             Spacer(modifier = Modifier.width(10.dp))
@@ -426,8 +426,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(2) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                         }
                     }
                 } else {
@@ -442,10 +442,10 @@ fun IllustrationSentenceBuilder(
             // Fixed: 。
             Text(
                 text = " 。",
-                fontFamily = KaiTiFontFamily,
+                fontFamily = AppFontFamily,
                 fontSize = 25.sp,
                 fontWeight = FontWeight.Bold,
-                color = DeepNavy,
+                color = InkDark,
                 modifier = Modifier.padding(bottom = 6.dp)
             )
         }
@@ -463,7 +463,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = 6.dp)) {
                 Text(text = "Tā", fontSize = 14.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "她", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor)
+                Text(text = "她", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor)
             }
             Spacer(modifier = Modifier.width(8.dp))
 
@@ -481,8 +481,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -497,7 +497,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = 6.dp)) {
                 Text(text = "nǐ", fontSize = 14.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "你", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor)
+                Text(text = "你", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor)
             }
             Spacer(modifier = Modifier.width(8.dp))
 
@@ -515,8 +515,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -541,8 +541,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(2) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -557,7 +557,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = 6.dp)) {
                 Text(text = "ma", fontSize = 14.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "吗？", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor)
+                Text(text = "吗？", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor)
             }
         }
     } else if (exercise.id == "u2_s2_p3_q6") {
@@ -574,7 +574,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = 6.dp)) {
                 Text(text = "Tā", fontSize = 14.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "他", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor)
+                Text(text = "他", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor)
             }
             Spacer(modifier = Modifier.width(6.dp))
 
@@ -592,8 +592,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -618,8 +618,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -634,7 +634,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = 6.dp)) {
                 Text(text = "tā", fontSize = 14.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "她", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor)
+                Text(text = "她", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor)
             }
             Spacer(modifier = Modifier.width(6.dp))
 
@@ -652,8 +652,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(2) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -678,8 +678,8 @@ fun IllustrationSentenceBuilder(
                         modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(3) }
                     ) {
                         Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 8.dp, vertical = 6.dp)) {
-                            if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                            Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, color = DeepNavy)
+                            if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                            Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, color = InkDark)
                         }
                     }
                 } else {
@@ -694,7 +694,7 @@ fun IllustrationSentenceBuilder(
             Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(bottom = 6.dp)) {
                 Text(text = "ma", fontSize = 14.sp, color = SlateGray)
                 Spacer(modifier = Modifier.height(2.dp))
-                Text(text = "吗？", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor)
+                Text(text = "吗？", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor)
             }
         }
     } else {
@@ -799,8 +799,8 @@ fun ImmersiveSentenceBuilder(
                                     horizontalAlignment = Alignment.CenterHorizontally,
                                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 ) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -822,9 +822,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "shì", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "shì", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "是", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "是", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -848,8 +848,8 @@ fun ImmersiveSentenceBuilder(
                                     horizontalAlignment = Alignment.CenterHorizontally,
                                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 ) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -871,9 +871,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "rén", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "rén", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "人", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "人", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -897,8 +897,8 @@ fun ImmersiveSentenceBuilder(
                                     horizontalAlignment = Alignment.CenterHorizontally,
                                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 ) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -918,10 +918,10 @@ fun ImmersiveSentenceBuilder(
                     // Fixed punctuation: ？
                     Text(
                         text = " ？",
-                        fontFamily = KaiTiFontFamily,
+                        fontFamily = AppFontFamily,
                         fontSize = 24.sp,
                         fontWeight = FontWeight.Bold,
-                        color = DeepNavy,
+                        color = InkDark,
                         modifier = Modifier.padding(bottom = 6.dp)
                     )
                 }
@@ -939,9 +939,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "wǒ", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "wǒ", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "我", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "我", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -965,8 +965,8 @@ fun ImmersiveSentenceBuilder(
                                     horizontalAlignment = Alignment.CenterHorizontally,
                                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 ) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -988,9 +988,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "shì", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "shì", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "是", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "是", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -1014,8 +1014,8 @@ fun ImmersiveSentenceBuilder(
                                     horizontalAlignment = Alignment.CenterHorizontally,
                                     modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)
                                 ) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1035,10 +1035,10 @@ fun ImmersiveSentenceBuilder(
                     // Fixed punctuation: 。
                     Text(
                         text = " 。",
-                        fontFamily = KaiTiFontFamily,
+                        fontFamily = AppFontFamily,
                         fontSize = 24.sp,
                         fontWeight = FontWeight.Bold,
-                        color = DeepNavy,
+                        color = InkDark,
                         modifier = Modifier.padding(bottom = 6.dp)
                     )
                 }
@@ -1065,8 +1065,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1092,8 +1092,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1110,9 +1110,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "xuéshēng", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "xuéshēng", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "学生", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "学生", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(10.dp))
@@ -1131,8 +1131,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(2) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1147,10 +1147,10 @@ fun ImmersiveSentenceBuilder(
                     // Fixed punctuation: ？
                     Text(
                         text = " ？",
-                        fontFamily = KaiTiFontFamily,
+                        fontFamily = AppFontFamily,
                         fontSize = 24.sp,
                         fontWeight = FontWeight.Bold,
-                        color = DeepNavy,
+                        color = InkDark,
                         modifier = Modifier.padding(bottom = 6.dp)
                     )
                 }
@@ -1186,8 +1186,8 @@ fun ImmersiveSentenceBuilder(
                                     modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(slotIdx) }
                                 ) {
                                     Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 6.dp, vertical = 5.dp)) {
-                                        if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 12.sp, color = DeepNavy)
-                                        Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                        if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 12.sp, color = InkDark)
+                                        Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 19.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                     }
                                 }
                             } else {
@@ -1200,7 +1200,7 @@ fun ImmersiveSentenceBuilder(
 
                     Spacer(modifier = Modifier.width(4.dp))
 
-                    Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 22.sp, fontWeight = FontWeight.Bold, color = DeepNavy, modifier = Modifier.padding(bottom = 6.dp))
+                    Text(text = " 。", fontFamily = AppFontFamily, fontSize = 22.sp, fontWeight = FontWeight.Bold, color = InkDark, modifier = Modifier.padding(bottom = 6.dp))
                 }
             } else if (exercise.id == "u2_p1_q6") {
                 // 我 [Slot 0: 们] 是 [Slot 1: 朋友] 。
@@ -1216,9 +1216,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "wǒ", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "wǒ", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "我", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "我", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -1237,8 +1237,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1255,9 +1255,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "shì", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "shì", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "是", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "是", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -1276,8 +1276,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1289,7 +1289,7 @@ fun ImmersiveSentenceBuilder(
 
                     Spacer(modifier = Modifier.width(6.dp))
 
-                    Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy, modifier = Modifier.padding(bottom = 6.dp))
+                    Text(text = " 。", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark, modifier = Modifier.padding(bottom = 6.dp))
                 }
             } else if (exercise.id == "u2_p1_q9") {
                 // 你 [Slot 0: 们] 是 [Slot 1: 同学] 吗？
@@ -1305,9 +1305,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "nǐ", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "nǐ", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "你", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "你", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -1326,8 +1326,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(0) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1344,9 +1344,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "shì", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "shì", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "是", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "是", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
 
                     Spacer(modifier = Modifier.width(8.dp))
@@ -1365,8 +1365,8 @@ fun ImmersiveSentenceBuilder(
                                 modifier = Modifier.bouncyClick { if (!isSubmitted) onChipRemovedAt(1) }
                             ) {
                                 Column(horizontalAlignment = Alignment.CenterHorizontally, modifier = Modifier.padding(horizontal = 10.dp, vertical = 6.dp)) {
-                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontSize = 13.sp, color = DeepNavy)
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    if (pinyin.isNotBlank()) Text(text = pinyin, fontFamily = AppFontFamily, fontWeight = FontWeight.SemiBold, fontSize = 13.sp, color = Color(0xFF6B7280))
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 21.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         } else {
@@ -1383,9 +1383,9 @@ fun ImmersiveSentenceBuilder(
                         horizontalAlignment = Alignment.CenterHorizontally,
                         modifier = Modifier.padding(bottom = 6.dp)
                     ) {
-                        Text(text = "ma", fontSize = 14.sp, color = DeepNavy)
+                        Text(text = "ma", fontSize = 14.sp, color = InkDark)
                         Spacer(modifier = Modifier.height(2.dp))
-                        Text(text = "吗？", fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                        Text(text = "吗？", fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                     }
                 }
             } else {
@@ -1525,7 +1525,7 @@ fun FullTranslationSentenceBuilder(
             exerciseContext = exercise,
             fontSize = 20.sp,
             fontWeight = FontWeight.Bold,
-            color = DeepNavy,
+            color = InkDark,
             modifier = Modifier.weight(1f)
         )
     }
@@ -1578,7 +1578,7 @@ fun FullTranslationSentenceBuilder(
                             Text(
                                 text = pinyin,
                                 fontSize = slotPinyinSize,
-                                color = DeepNavy,
+                                color = InkDark,
                                 textAlign = TextAlign.Center,
                                 maxLines = 1,
                                 softWrap = false
@@ -1593,10 +1593,10 @@ fun FullTranslationSentenceBuilder(
                         }
                         Text(
                             text = hanzi,
-                            fontFamily = KaiTiFontFamily,
+                            fontFamily = AppFontFamily,
                             fontSize = slotHanziSize,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy,
+                            color = InkDark,
                             textAlign = TextAlign.Center,
                             maxLines = 1,
                             softWrap = false
@@ -1705,7 +1705,7 @@ private fun BuilderSlot(
                             Text(
                                 text = pinyin,
                                 fontSize = slotPinyinSize,
-                                color = DeepNavy,
+                                color = InkDark,
                                 textAlign = TextAlign.Center,
                                 maxLines = 1,
                                 softWrap = false
@@ -1720,10 +1720,10 @@ private fun BuilderSlot(
                         }
                         Text(
                             text = hanzi,
-                            fontFamily = KaiTiFontFamily,
+                            fontFamily = AppFontFamily,
                             fontSize = slotHanziSize,
                             fontWeight = FontWeight.Bold,
-                            color = DeepNavy,
+                            color = InkDark,
                             textAlign = TextAlign.Center,
                             maxLines = 1,
                             softWrap = false
@@ -1734,7 +1734,7 @@ private fun BuilderSlot(
                 Box(modifier = Modifier.width(width).height(BUILDER_CHIP_BOX_HEIGHT))
             }
             if (hasCommaAfter) {
-                Text(text = " ，", fontFamily = KaiTiFontFamily, fontSize = 22.sp, color = DeepNavy, modifier = Modifier.padding(bottom = 6.dp))
+                Text(text = " ，", fontFamily = AppFontFamily, fontSize = 22.sp, color = InkDark, modifier = Modifier.padding(bottom = 6.dp))
             }
         }
         Spacer(modifier = Modifier.height(4.dp))
@@ -1772,7 +1772,7 @@ private fun BuilderFixedText(
         if (leadingPunct.isNotBlank()) {
             Text(
                 text = leadingPunct,
-                fontFamily = KaiTiFontFamily,
+                fontFamily = AppFontFamily,
                 fontSize = fontSize.sp,
                 fontWeight = FontWeight.Bold,
                 color = HanziColor,
@@ -1787,7 +1787,7 @@ private fun BuilderFixedText(
                 }
                 Text(
                     text = coreHanzi,
-                    fontFamily = KaiTiFontFamily,
+                    fontFamily = AppFontFamily,
                     fontSize = fontSize.sp,
                     fontWeight = FontWeight.Bold,
                     color = HanziColor
@@ -1797,7 +1797,7 @@ private fun BuilderFixedText(
         if (trailingPunct.isNotBlank()) {
             Text(
                 text = trailingPunct,
-                fontFamily = KaiTiFontFamily,
+                fontFamily = AppFontFamily,
                 fontSize = fontSize.sp,
                 fontWeight = FontWeight.Bold,
                 color = HanziColor,
@@ -1812,11 +1812,11 @@ private fun Layout_u1_l2_p2_q4(selectedChips: List<String>, isSubmitted: Boolean
     Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
         BuilderSlot(0, selectedChips, 66.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(6.dp))
-        Text(text = " ，", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " ，", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
         Spacer(modifier = Modifier.width(6.dp))
         BuilderFixedText("你好", "nǐhǎo", 24)
         Spacer(modifier = Modifier.width(6.dp))
-        Text(text = " ，", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " ，", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
         Spacer(modifier = Modifier.width(6.dp))
         BuilderFixedText("我", "wǒ", 24)
         Spacer(modifier = Modifier.width(8.dp))
@@ -1828,7 +1828,7 @@ private fun Layout_u1_l2_p2_q4(selectedChips: List<String>, isSubmitted: Boolean
         Spacer(modifier = Modifier.width(8.dp))
         BuilderSlot(3, selectedChips, 50.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(8.dp))
-        Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 24.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " 。", fontFamily = AppFontFamily, fontSize = 24.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1841,7 +1841,7 @@ private fun Layout_u1_l3_p1_q10(selectedChips: List<String>, isSubmitted: Boolea
         Spacer(modifier = Modifier.width(12.dp))
         BuilderSlot(1, selectedChips, 50.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(8.dp))
-        Text(text = " ？", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " ？", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1873,7 +1873,7 @@ private fun Layout_u1_l4_p1_q1(selectedChips: List<String>, isSubmitted: Boolean
         Spacer(modifier = Modifier.width(10.dp))
         BuilderSlot(2, selectedChips, 50.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(8.dp))
-        Text(text = " ？", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " ？", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1884,7 +1884,7 @@ private fun Layout_u1_l4_p2_q2(selectedChips: List<String>, isSubmitted: Boolean
         Spacer(modifier = Modifier.width(12.dp))
         BuilderSlot(0, selectedChips, 62.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(8.dp))
-        Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " 。", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1899,7 +1899,7 @@ private fun Layout_u1_l5_p1_q1(selectedChips: List<String>, isSubmitted: Boolean
         Spacer(modifier = Modifier.width(8.dp))
         BuilderSlot(2, selectedChips, 48.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(6.dp))
-        Text(text = " ？", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " ？", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1914,7 +1914,7 @@ private fun Layout_u1_l5_p2_q1(selectedChips: List<String>, isSubmitted: Boolean
         Spacer(modifier = Modifier.width(8.dp))
         BuilderSlot(2, selectedChips, 48.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(6.dp))
-        Text(text = " ？", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " ？", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1934,7 +1934,7 @@ private fun Layout_u1_l5_p2_q4(selectedChips: List<String>, isSubmitted: Boolean
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
             BuilderSlot(3, selectedChips, 48.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
             Spacer(modifier = Modifier.width(8.dp))
-            Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+            Text(text = " 。", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
         }
     }
 }
@@ -1969,7 +1969,7 @@ private fun Layout_u1_l4_p2_q4(selectedChips: List<String>, isSubmitted: Boolean
         Spacer(modifier = Modifier.width(8.dp))
         BuilderFixedText("学生", "xuéshēng")
         Spacer(modifier = Modifier.width(8.dp))
-        Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = " 。", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -1997,7 +1997,7 @@ private fun Layout_u2_s3_p2_q10(selectedChips: List<String>, isSubmitted: Boolea
         Spacer(modifier = Modifier.width(10.dp))
         BuilderSlot(1, selectedChips, 54.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
         Spacer(modifier = Modifier.width(6.dp))
-        Text(text = "？", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+        Text(text = "？", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
     }
 }
 
@@ -2040,7 +2040,7 @@ private fun Layout_u2_s4_p1_q7(selectedChips: List<String>, isSubmitted: Boolean
         Row(modifier = Modifier.fillMaxWidth(), verticalAlignment = Alignment.Bottom) {
             BuilderSlot(3, selectedChips, 54.dp, isSubmitted = isSubmitted, onChipRemovedAt = onChipRemovedAt)
             Spacer(modifier = Modifier.width(8.dp))
-            Text(text = " 。", fontFamily = KaiTiFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
+            Text(text = " 。", fontFamily = AppFontFamily, fontSize = 25.sp, color = HanziColor, modifier = Modifier.padding(bottom = 6.dp))
         }
     }
 }
@@ -2152,7 +2152,7 @@ fun StandardSentenceBuilder(
         exerciseContext = exercise,
         fontSize = 20.sp,
         fontWeight = FontWeight.Bold,
-        color = DeepNavy,
+        color = InkDark,
         modifier = Modifier.fillMaxWidth().padding(top = 6.dp, bottom = 32.dp)
     )
 
@@ -2278,9 +2278,9 @@ fun DialogueBuilderExercise(
                                     modifier = Modifier.padding(horizontal = 8.dp, vertical = 4.dp)
                                 ) {
                                     if (pinyin.isNotBlank()) {
-                                        Text(text = pinyin, fontSize = 14.5.sp, color = DeepNavy)
+                                        Text(text = pinyin, fontSize = 14.5.sp, color = InkDark)
                                     }
-                                    Text(text = hanzi, fontFamily = KaiTiFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = DeepNavy)
+                                    Text(text = hanzi, fontFamily = AppFontFamily, fontSize = 24.sp, fontWeight = FontWeight.Bold, color = InkDark)
                                 }
                             }
                         }
@@ -2307,7 +2307,7 @@ fun DialogueBuilderExercise(
                 ) {
                     Column {
                         Text(text = "Wǒ bú shì yīshēng", fontSize = 14.sp, color = SlateGray)
-                        Text(text = "我不是 医生 。", fontFamily = KaiTiFontFamily, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = HanziColor)
+                        Text(text = "我不是 医生 。", fontFamily = AppFontFamily, fontSize = 20.sp, fontWeight = FontWeight.Bold, color = HanziColor)
                     }
                 }
             }
