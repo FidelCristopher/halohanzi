@@ -591,8 +591,9 @@ fun LessonExerciseScreen(
                                 Spacer(modifier = Modifier.width(6.dp))
                                 Text(
                                     text = displayedFeedback.headerTitle,
+                                    fontFamily = AppFontFamily,
                                     fontSize = 19.sp,
-                                    fontWeight = FontWeight.Bold,
+                                    fontWeight = FontWeight.ExtraBold,
                                     color = if (feedbackIsCorrect) ForestBanner else RubyCoral
                                 )
                             }
@@ -603,7 +604,7 @@ fun LessonExerciseScreen(
                             }
                             if (displayedFeedback.audioToSpeak.isNotBlank()) {
                                 IconButton(onClick = { ttsManager?.speak(displayedFeedback.audioToSpeak) }) {
-                                    Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Dengar", tint = LeafGreen)
+                                    Icon(imageVector = Icons.AutoMirrored.Filled.VolumeUp, contentDescription = "Dengar", tint = Color(0xFF25B5BD))
                                 }
                             }
                         }
@@ -672,8 +673,10 @@ fun LessonExerciseScreen(
                             Spacer(modifier = Modifier.height(6.dp))
                             Text(
                                 text = displayedFeedback.targetTranslation,
+                                fontFamily = AppFontFamily,
+                                fontWeight = FontWeight.Bold,
                                 fontSize = 16.sp,
-                                color = SlateGray,
+                                color = InkDark,
                                 modifier = Modifier.fillMaxWidth(),
                                 textAlign = TextAlign.Center
                             )

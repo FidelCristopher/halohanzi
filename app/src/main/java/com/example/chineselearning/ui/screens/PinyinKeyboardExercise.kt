@@ -72,12 +72,12 @@ fun PinyinKeyboardExercise(
                 horizontalArrangement = Arrangement.spacedBy(16.dp, Alignment.Start),
                 verticalAlignment = Alignment.CenterVertically
             ) {
-                // Large emerald speaker button
+                // Unified Teal speaker button (#25B5BD)
                 Box(
                     modifier = Modifier
                         .size(62.dp)
                         .clip(RoundedCornerShape(18.dp))
-                        .background(Color(0xFFFF7A1A))
+                        .background(Color(0xFF25B5BD))
                         .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                     contentAlignment = Alignment.Center
                 ) {
@@ -424,7 +424,7 @@ fun PinyinKeyboardExercise(
                         modifier = Modifier
                             .size(52.dp)
                             .clip(CircleShape)
-                            .background(Color(0xFFFF7A1A))
+                            .background(Color(0xFF25B5BD))
                             .bouncyClick { ttsManager?.speak(exercise.audioToSpeak) },
                         contentAlignment = Alignment.Center
                     ) {
