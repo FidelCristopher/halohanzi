@@ -43,6 +43,7 @@ import androidx.compose.ui.text.style.TextDecoration
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.compose.ui.zIndex
 import com.example.chineselearning.R
 import com.example.chineselearning.data.model.Story
 import com.example.chineselearning.data.repository.LearningRepository
@@ -265,116 +266,119 @@ fun StoryListScreen(
                 }
             }
 
-            // 2. Unified Storybook Hero Header ("Cerita" + Unified Red Panda & Tree Illustration — flush right, zero clipping)
+            // 2 & 3. Unified Hero Header + Search Bar (Tree trunk bleeds right edge & tucks cleanly behind solid white Search Bar)
             item(key = "story_hero_mascot") {
-                Spacer(modifier = Modifier.height(4.dp))
-                Box(
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .height(195.dp)
-                        .padding(start = 22.dp, end = 0.dp)
-                ) {
-                    // Unified illustration (tree trunk + branch + foliage + lounging Red Panda)
-                    Image(
-                        painter = painterResource(id = R.drawable.mascot_red_panda_branch),
-                        contentDescription = "Maskot Red Panda di Dahan Pohon",
-                        contentScale = ContentScale.Fit,
+                Column(modifier = Modifier.fillMaxWidth()) {
+                    Box(
                         modifier = Modifier
-                            .align(Alignment.BottomEnd)
-                            .width(250.dp)
-                            .height(185.dp)
-                    )
-
-                    // Left Title & Subtitle positioned cleanly at BottomStart
-                    Column(
-                        modifier = Modifier
-                            .align(Alignment.BottomStart)
-                            .fillMaxWidth(0.54f)
-                            .padding(bottom = 14.dp)
+                            .fillMaxWidth()
+                            .height(195.dp)
+                            .padding(start = 22.dp, end = 0.dp)
+                            .zIndex(0f)
                     ) {
-                        Text(
-                            text = "Cerita",
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 31.sp,
-                            fontWeight = FontWeight.ExtraBold,
-                            color = HaloEspresso
+                        // Unified illustration: hugs/bleeds right edge & tucks 16.dp behind Search Bar
+                        Image(
+                            painter = painterResource(id = R.drawable.mascot_red_panda_branch),
+                            contentDescription = "Maskot Red Panda di Dahan Pohon",
+                            contentScale = ContentScale.Fit,
+                            modifier = Modifier
+                                .align(Alignment.BottomEnd)
+                                .offset(x = 26.dp, y = 16.dp)
+                                .zIndex(0f)
+                                .width(265.dp)
+                                .height(195.dp)
                         )
-                        Spacer(modifier = Modifier.height(3.dp))
-                        Text(
-                            text = "Temukan cerita Mandarin favoritmu",
-                            fontFamily = NunitoFontFamily,
-                            fontSize = 13.5.sp,
-                            fontWeight = FontWeight.Medium,
-                            color = HaloMutedInk,
-                            lineHeight = 18.sp
-                        )
-                    }
-                }
-            }
 
-            // 3. White Pill Search Bar (flush right below the tree trunk bottom)
-            item(key = "story_search_bar") {
-                Spacer(modifier = Modifier.height(4.dp))
-                Surface(
-                    shape = RoundedCornerShape(50),
-                    color = Color.White,
-                    border = BorderStroke(1.dp, HaloBorder),
-                    shadowElevation = 3.dp,
-                    modifier = Modifier
-                        .fillMaxWidth()
-                        .padding(horizontal = 22.dp)
-                        .height(50.dp)
-                ) {
-                    Row(
-                        modifier = Modifier
-                            .fillMaxSize()
-                            .padding(horizontal = 16.dp),
-                        verticalAlignment = Alignment.CenterVertically
-                    ) {
-                        Icon(
-                            imageVector = Icons.Rounded.Search,
-                            contentDescription = "Cari",
-                            tint = HaloEspresso,
-                            modifier = Modifier.size(20.dp)
-                        )
-                        Spacer(modifier = Modifier.width(10.dp))
-                        Box(
-                            modifier = Modifier.weight(1f),
-                            contentAlignment = Alignment.CenterStart
+                        // Left Title & Subtitle positioned cleanly at BottomStart
+                        Column(
+                            modifier = Modifier
+                                .align(Alignment.BottomStart)
+                                .fillMaxWidth(0.54f)
+                                .padding(bottom = 14.dp)
+                                .zIndex(1f)
                         ) {
-                            if (searchQuery.isEmpty()) {
-                                Text(
-                                    text = "Cari judul cerita & topik...",
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 14.sp,
-                                    color = HaloMutedInk
-                                )
-                            }
-                            BasicTextField(
-                                value = searchQuery,
-                                onValueChange = onSearchQueryChange,
-                                singleLine = true,
-                                textStyle = TextStyle(
-                                    fontFamily = NunitoFontFamily,
-                                    fontSize = 14.sp,
-                                    fontWeight = FontWeight.SemiBold,
-                                    color = HaloEspresso
-                                ),
-                                cursorBrush = SolidColor(HaloOrange),
-                                modifier = Modifier.fillMaxWidth()
+                            Text(
+                                text = "Cerita",
+                                fontFamily = NunitoFontFamily,
+                                fontSize = 31.sp,
+                                fontWeight = FontWeight.ExtraBold,
+                                color = HaloEspresso
+                            )
+                            Spacer(modifier = Modifier.height(3.dp))
+                            Text(
+                                text = "Temukan cerita Mandarin favoritmu",
+                                fontFamily = NunitoFontFamily,
+                                fontSize = 13.5.sp,
+                                fontWeight = FontWeight.Medium,
+                                color = HaloMutedInk,
+                                lineHeight = 18.sp
                             )
                         }
-                        if (searchQuery.isNotEmpty()) {
-                            IconButton(
-                                onClick = { onSearchQueryChange("") },
-                                modifier = Modifier.size(28.dp)
+                    }
+
+                    // Solid White Pill Search Bar on zIndex(2f) overlapping the bottom of the tree trunk
+                    Surface(
+                        shape = RoundedCornerShape(50),
+                        color = Color.White,
+                        border = BorderStroke(1.dp, HaloBorder),
+                        shadowElevation = 4.dp,
+                        modifier = Modifier
+                            .fillMaxWidth()
+                            .padding(horizontal = 22.dp)
+                            .height(50.dp)
+                            .zIndex(2f)
+                    ) {
+                        Row(
+                            modifier = Modifier
+                                .fillMaxSize()
+                                .padding(horizontal = 16.dp),
+                            verticalAlignment = Alignment.CenterVertically
+                        ) {
+                            Icon(
+                                imageVector = Icons.Rounded.Search,
+                                contentDescription = "Cari",
+                                tint = HaloEspresso,
+                                modifier = Modifier.size(20.dp)
+                            )
+                            Spacer(modifier = Modifier.width(10.dp))
+                            Box(
+                                modifier = Modifier.weight(1f),
+                                contentAlignment = Alignment.CenterStart
                             ) {
-                                Icon(
-                                    imageVector = Icons.Rounded.Close,
-                                    contentDescription = "Hapus pencarian",
-                                    tint = HaloMutedInk,
-                                    modifier = Modifier.size(18.dp)
+                                if (searchQuery.isEmpty()) {
+                                    Text(
+                                        text = "Cari judul cerita & topik...",
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 14.sp,
+                                        color = HaloMutedInk
+                                    )
+                                }
+                                BasicTextField(
+                                    value = searchQuery,
+                                    onValueChange = onSearchQueryChange,
+                                    singleLine = true,
+                                    textStyle = TextStyle(
+                                        fontFamily = NunitoFontFamily,
+                                        fontSize = 14.sp,
+                                        fontWeight = FontWeight.SemiBold,
+                                        color = HaloEspresso
+                                    ),
+                                    cursorBrush = SolidColor(HaloOrange),
+                                    modifier = Modifier.fillMaxWidth()
                                 )
+                            }
+                            if (searchQuery.isNotEmpty()) {
+                                IconButton(
+                                    onClick = { onSearchQueryChange("") },
+                                    modifier = Modifier.size(28.dp)
+                                ) {
+                                    Icon(
+                                        imageVector = Icons.Rounded.Close,
+                                        contentDescription = "Hapus pencarian",
+                                        tint = HaloMutedInk,
+                                        modifier = Modifier.size(18.dp)
+                                    )
+                                }
                             }
                         }
                     }
