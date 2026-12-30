@@ -54,14 +54,14 @@ val bab1Stage1Part1Exercises = listOf(
         id = "u1_s1_p1_img_q2",
         type = ExerciseType.IMAGE_SENTENCE_COMPLETE,
         title = "Lengkapi kalimat",
-        targetHanzi = "你好，欢迎来我们的学校。",
-        targetPinyin = "Nǐ hǎo, huānyíng lái wǒmen de xuéxiào.",
-        targetTranslation = "Halo, selamat datang di sekolah kami.",
-        sentenceWithBlank = "____ ， ____ 我们的 ____ 。",
+        targetHanzi = "你好，我是学生。",
+        targetPinyin = "Nǐ hǎo, wǒ shì xuéshēng.",
+        targetTranslation = "Halo, saya adalah pelajar.",
+        sentenceWithBlank = "____ ， ____ 是 ____ 。",
         illustrationRes = 0,
-        wordChips = listOf("你好:nǐ hǎo", "欢迎来:huānyíng lái", "学校:xuéxiào", "学生:xuéshēng"),
-        correctAnswer = "你好,欢迎来,学校",
-        audioToSpeak = "你好，欢迎来我们的学校"
+        wordChips = listOf("你好:nǐ hǎo", "我:wǒ", "学生:xuéshēng", "老师:lǎoshī"),
+        correctAnswer = "你好,我,学生",
+        audioToSpeak = "你好，我是学生"
     ),
     Exercise(
         id = "u1_s1_p1_q1",

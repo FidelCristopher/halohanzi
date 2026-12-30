@@ -130,7 +130,7 @@ private fun HaloHanziChipWordBank(
                                 fontFamily = AppFontFamily,
                                 fontSize = 12.5.sp,
                                 fontWeight = FontWeight.SemiBold,
-                                color = HaloTeal
+                                color = Color(0xFF6B7280)
                             )
                         }
                         Text(
@@ -285,7 +285,7 @@ private fun DialogueStaticPromptBubble(
                         fontFamily = AppFontFamily,
                         fontSize = 13.sp,
                         fontWeight = FontWeight.SemiBold,
-                        color = HaloTeal
+                        color = Color(0xFF6B7280)
                     )
                 }
                 Text(
@@ -309,7 +309,7 @@ private fun DialogueUserAnswerBubble(
     modifier: Modifier = Modifier
 ) {
     Surface(
-        modifier = modifier.heightIn(min = 74.dp),
+        modifier = modifier.heightIn(min = 84.dp),
         shape = RoundedCornerShape(18.dp),
         color = Color.White,
         border = BorderStroke(1.8.dp, HaloOrange)
@@ -318,7 +318,8 @@ private fun DialogueUserAnswerBubble(
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .padding(horizontal = 14.dp, vertical = 18.dp),
+                    .heightIn(min = 84.dp)
+                    .padding(horizontal = 14.dp, vertical = 12.dp),
                 contentAlignment = Alignment.CenterStart
             ) {
                 Text(
@@ -331,7 +332,10 @@ private fun DialogueUserAnswerBubble(
             }
         } else {
             FlowRow(
-                modifier = Modifier.padding(horizontal = 12.dp, vertical = 10.dp),
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .heightIn(min = 84.dp)
+                    .padding(horizontal = 12.dp, vertical = 12.dp),
                 horizontalArrangement = Arrangement.spacedBy(8.dp),
                 verticalArrangement = Arrangement.spacedBy(8.dp)
             ) {
@@ -339,9 +343,10 @@ private fun DialogueUserAnswerBubble(
                     val hanzi = chip.substringBefore(":")
                     val pinyin = if (chip.contains(":")) chip.substringAfter(":") else ""
                     Surface(
-                        shape = RoundedCornerShape(12.dp),
-                        color = Color(0xFFFFF4E6),
-                        border = BorderStroke(1.dp, HaloOrange),
+                        shape = RoundedCornerShape(14.dp),
+                        color = Color.White,
+                        border = BorderStroke(1.dp, Color(0xFFE2E8F0)),
+                        shadowElevation = 2.dp,
                         modifier = Modifier.clickable {
                             if (!isSubmitted) onChipRemovedAt(idx)
                         }
@@ -356,7 +361,7 @@ private fun DialogueUserAnswerBubble(
                                     fontFamily = AppFontFamily,
                                     fontSize = 11.5.sp,
                                     fontWeight = FontWeight.SemiBold,
-                                    color = HaloTeal
+                                    color = Color(0xFF6B7280)
                                 )
                             }
                             Text(
@@ -437,7 +442,7 @@ fun ImageSentenceCompleteExercise(
             }
         }
 
-        // Sentence with orange-underlined blank slots ("____")
+        // Sentence with rock-solid fixed-height 64.dp slots & consistent orange underline (0% vertical shift!)
         val template = exercise.sentenceWithBlank.ifBlank { "____" }
         val parts = remember(template) { template.split("____") }
         FlowRow(
@@ -449,59 +454,67 @@ fun ImageSentenceCompleteExercise(
         ) {
             parts.forEachIndexed { idx, staticPart ->
                 if (staticPart.isNotBlank()) {
-                    Text(
-                        text = staticPart.trim(),
-                        fontFamily = AppFontFamily,
-                        fontSize = 22.sp,
-                        fontWeight = FontWeight.Bold,
-                        color = InkDark,
-                        modifier = Modifier.padding(top = 8.dp)
-                    )
+                    Box(
+                        modifier = Modifier.height(64.dp),
+                        contentAlignment = Alignment.BottomCenter
+                    ) {
+                        Text(
+                            text = staticPart.trim(),
+                            fontFamily = AppFontFamily,
+                            fontSize = 22.sp,
+                            fontWeight = FontWeight.Bold,
+                            color = InkDark,
+                            modifier = Modifier.padding(bottom = 8.dp)
+                        )
+                    }
                 }
                 if (idx < parts.lastIndex) {
                     val filledChip = selectedChips.getOrNull(idx)
                     Column(horizontalAlignment = Alignment.CenterHorizontally) {
-                        if (filledChip != null) {
-                            val hanzi = filledChip.substringBefore(":")
-                            val pinyin = if (filledChip.contains(":")) filledChip.substringAfter(":") else ""
-                            Surface(
-                                shape = RoundedCornerShape(12.dp),
-                                color = Color(0xFFFFF4E6),
-                                border = BorderStroke(1.2.dp, HaloOrange),
-                                modifier = Modifier.clickable {
-                                    if (!isSubmitted) onChipRemovedAt(idx)
-                                }
-                            ) {
-                                Column(
-                                    horizontalAlignment = Alignment.CenterHorizontally,
-                                    modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                        Box(
+                            modifier = Modifier
+                                .height(64.dp)
+                                .widthIn(min = 64.dp),
+                            contentAlignment = Alignment.BottomCenter
+                        ) {
+                            if (filledChip != null) {
+                                val hanzi = filledChip.substringBefore(":")
+                                val pinyin = if (filledChip.contains(":")) filledChip.substringAfter(":") else ""
+                                Surface(
+                                    shape = RoundedCornerShape(14.dp),
+                                    color = Color.White,
+                                    border = BorderStroke(1.dp, Color(0xFFE2E8F0)),
+                                    shadowElevation = 2.dp,
+                                    modifier = Modifier
+                                        .padding(bottom = 4.dp)
+                                        .clickable {
+                                            if (!isSubmitted) onChipRemovedAt(idx)
+                                        }
                                 ) {
-                                    if (pinyin.isNotBlank()) {
+                                    Column(
+                                        horizontalAlignment = Alignment.CenterHorizontally,
+                                        modifier = Modifier.padding(horizontal = 12.dp, vertical = 6.dp)
+                                    ) {
+                                        if (pinyin.isNotBlank()) {
+                                            Text(
+                                                text = pinyin,
+                                                fontFamily = AppFontFamily,
+                                                fontSize = 11.5.sp,
+                                                fontWeight = FontWeight.SemiBold,
+                                                color = Color(0xFF6B7280)
+                                            )
+                                        }
                                         Text(
-                                            text = pinyin,
+                                            text = hanzi,
                                             fontFamily = AppFontFamily,
-                                            fontSize = 11.5.sp,
-                                            fontWeight = FontWeight.SemiBold,
-                                            color = HaloTeal
+                                            fontSize = 18.sp,
+                                            fontWeight = FontWeight.Bold,
+                                            color = InkDark
                                         )
                                     }
-                                    Text(
-                                        text = hanzi,
-                                        fontFamily = AppFontFamily,
-                                        fontSize = 18.sp,
-                                        fontWeight = FontWeight.Bold,
-                                        color = InkDark
-                                    )
                                 }
                             }
-                        } else {
-                            Box(
-                                modifier = Modifier
-                                    .width(64.dp)
-                                    .height(38.dp)
-                            )
                         }
-                        Spacer(modifier = Modifier.height(3.dp))
                         Box(
                             modifier = Modifier
                                 .width(64.dp)
