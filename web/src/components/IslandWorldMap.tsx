@@ -38,13 +38,27 @@ const CLEAN_PATH_X_FRACTIONS = [0.74, 0.28, 0.72, 0.26, 0.70, 0.30, 0.68, 0.32];
 const CLEAN_NODE_ROW_HEIGHT = 122;
 const PATH_VIEWBOX_WIDTH = 400;
 
-function getStageMeta(stageIndex: number, totalStages: number) {
-  if (stageIndex === totalStages - 1) return { Icon: Trophy, category: 'REVIEW & CHECKPOINT BAB' };
-  if (stageIndex === 0) return { Icon: GraduationCap, category: 'BELAJAR' };
-  if (stageIndex % 4 === 1) return { Icon: Dumbbell, category: 'LATIHAN' };
-  if (stageIndex % 4 === 2) return { Icon: Shuffle, category: 'LATIHAN KOMPREHENSIF' };
-  if (stageIndex % 4 === 3) return { Icon: BookOpen, category: 'KUIS CERITA' };
-  return { Icon: Star, category: 'BELAJAR' };
+function getStageMeta(stageIndex: number, totalStages: number, stageId?: string) {
+  if (stageId === 'chapter_checkpoint' || stageIndex === totalStages - 1) {
+    return { Icon: Trophy, category: 'REVIEW & CHECKPOINT BAB' };
+  }
+  if (stageId === 'story_quiz' || stageIndex === totalStages - 2) {
+    return { Icon: BookOpen, category: 'KUIS CERITA' };
+  }
+  // Exact 6-lesson icon pattern from LearningRepository.kt: CAP, DUMBBELL, CAP, DUMBBELL, SHUFFLE, CAP
+  switch (stageIndex % 6) {
+    case 0:
+    case 2:
+    case 5:
+      return { Icon: GraduationCap, category: 'BELAJAR' };
+    case 1:
+    case 3:
+      return { Icon: Dumbbell, category: 'LATIHAN' };
+    case 4:
+      return { Icon: Shuffle, category: 'LATIHAN KOMPREHENSIF' };
+    default:
+      return { Icon: Star, category: 'BELAJAR' };
+  }
 }
 
 /**
@@ -313,7 +327,11 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
 
                 const xFrac = CLEAN_PATH_X_FRACTIONS[stageIdx % CLEAN_PATH_X_FRACTIONS.length];
                 const centerY = stageIdx * CLEAN_NODE_ROW_HEIGHT + CLEAN_NODE_ROW_HEIGHT * 0.5;
-                const { Icon: StageCategoryIcon, category: stageCategory } = getStageMeta(stageIdx, totalStages);
+                const { Icon: StageCategoryIcon, category: stageCategory } = getStageMeta(
+                  stageIdx,
+                  totalStages,
+                  stage.stageId
+                );
                 const isPopoverOpen = selectedNodeKey === key;
 
                 const isContinuing = st.completedCount > 0 && st.completedCount < st.maxParts;
