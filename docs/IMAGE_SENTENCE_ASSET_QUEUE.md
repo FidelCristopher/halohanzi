@@ -1,7 +1,6 @@
 # Antrean Aset Gambar — `IMAGE_SENTENCE_COMPLETE`
 
-> **Status Kuota Image-Gen (Nano Banana):** Saat ini sedang limit (`HTTP 429 RESOURCE_EXHAUSTED`, estimasi reset **~51 jam**).
-> Selama menunggu reset kuota, slot gambar pada soal `IMAGE_SENTENCE_COMPLETE` (`16:10`) menggunakan **placeholder abu-abu bersih** (atau reuse sementara dari 163 aset `art_*.webp` eksisting).
+> **Status Kuota Image-Gen (Nano Banana):** **AKTIF (RESET)** — Batch A (Bab 1: 12/12 scene `16:10` WebP) telah selesai di-generate!
 
 ---
 
@@ -28,7 +27,7 @@ Standar aset `IMAGE_SENTENCE_COMPLETE`:
 
 | Bab | Jumlah Stage | Slot Gambar (2/stage) | Status |
 |---:|---:|---:|---|
-| Bab 1 | 6 | 12 | Antrean Batch A (Placeholder / Reuse `art_*`) |
+| Bab 1 | 6 | 12 | **SELESAI (12/12 WebP `800×500` di `feat/assets`)** |
 | Bab 2 | 6 | 12 | Antrean Batch A |
 | Bab 3 | 8 | 16 | Antrean Batch A |
 | Bab 4 | 8 | 16 | Antrean Batch A |
