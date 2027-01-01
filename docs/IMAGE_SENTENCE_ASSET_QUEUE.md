@@ -1,6 +1,6 @@
 # Antrean Aset Gambar — `IMAGE_SENTENCE_COMPLETE`
 
-> **Status Kuota Image-Gen (Nano Banana):** **AKTIF (RESET)** — Batch A (Bab 1: 12/12 scene `16:10` WebP) telah selesai di-generate!
+> **Status Kuota Image-Gen (Nano Banana):** **COOLDOWN ~4 jam 55 menit** (`HTTP 429 RESOURCE_EXHAUSTED` setelah berhasil men-generate **12/12 scene Bab 1**). Bab 1 sudah tersedia penuh di Android (`app/src/main/res/drawable/scene_bab1_s*.webp`) dan Web (`web/public/assets/scenes/scene_bab1_s*.webp`). Bab 2 akan dilanjutkan otomatis setelah cooldown berakhir.
 
 ---
 
