@@ -220,13 +220,23 @@ export const StoryTab: React.FC = () => {
         <div className="pointer-events-none absolute bottom-10 left-1/3 w-28 h-12 rounded-full bg-white/55 blur-lg" />
 
         <div className="relative z-10 space-y-5">
-          <div>
-            <h2 className="text-[30px] font-extrabold text-[#2E140B] tracking-tight leading-tight">
-              Cerita
-            </h2>
-            <p className="text-[13.5px] font-medium text-[#7A6E67] mt-1">
-              Temukan cerita Mandarin favoritmu dengan audio native &amp; Pinyin
-            </p>
+          <div className="flex items-end justify-between gap-4">
+            <div className="max-w-[60%]">
+              <h2 className="text-[30px] font-extrabold text-[#2E140B] tracking-tight leading-tight">
+                Cerita
+              </h2>
+              <p className="text-[13.5px] font-medium text-[#7A6E67] mt-1">
+                Temukan cerita Mandarin favoritmu dengan audio native &amp; Pinyin
+              </p>
+            </div>
+            <img
+              src="/assets/drawable/mascot_red_panda_branch.png"
+              alt="Maskot Red Panda di Dahan Pohon"
+              className="w-36 sm:w-44 h-auto object-contain -mr-4 -mb-3 select-none pointer-events-none drop-shadow-sm"
+              onError={(e) => {
+                (e.currentTarget as HTMLImageElement).style.display = 'none';
+              }}
+            />
           </div>
 
           {/* Solid White Pill Search Bar (HaloBorder + HaloEspresso icon + HaloOrange focus) */}
@@ -305,7 +315,7 @@ export const StoryTab: React.FC = () => {
         <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-7 px-1">
           {Array.from({ length: 6 }).map((_, i) => (
             <div key={i} className="space-y-3">
-              <div className="aspect-[0.76] rounded-tl-[6px] rounded-bl-[6px] rounded-tr-[16px] rounded-br-[16px] bg-[#FFF5EA] border border-[#F0E4D7] animate-pulse" />
+              <div className="aspect-[3/4] rounded-tl-[6px] rounded-bl-[6px] rounded-tr-[16px] rounded-br-[16px] bg-[#FFF5EA] border border-[#F0E4D7] animate-pulse" />
               <div className="h-4 w-4/5 rounded bg-[#FFF5EA] animate-pulse" />
               <div className="h-3 w-1/2 rounded bg-[#FFF5EA] animate-pulse" />
             </div>
@@ -331,9 +341,9 @@ export const StoryTab: React.FC = () => {
                 onClick={() => openStory(story)}
                 className="group text-left flex flex-col focus:outline-none"
               >
-                {/* Vertical Book Cover with Spine Shadow + Top-Right Peach Ribbon Tag */}
+                {/* Vertical Book Cover with Spine Shadow + Top-Right Peach Ribbon Tag (aspect-[3/4]) */}
                 <div
-                  className="relative w-full aspect-[0.76] rounded-tl-[6px] rounded-bl-[6px] rounded-tr-[16px] rounded-br-[16px] overflow-hidden shadow-[0_6px_16px_rgba(46,20,11,0.16)] group-hover:shadow-[0_10px_24px_rgba(46,20,11,0.22)] group-hover:-translate-y-0.5 transition-all"
+                  className="relative w-full aspect-[3/4] rounded-tl-[6px] rounded-bl-[6px] rounded-tr-[16px] rounded-br-[16px] overflow-hidden shadow-[0_6px_16px_rgba(46,20,11,0.16)] group-hover:shadow-[0_10px_24px_rgba(46,20,11,0.22)] group-hover:-translate-y-0.5 transition-all"
                   style={{ background: getBookCoverGradient(story.level) }}
                 >
                   {coverSrc ? (
