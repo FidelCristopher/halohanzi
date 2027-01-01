@@ -2,12 +2,25 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --halo-orange: #FF7A1A;
+  --halo-orange-dark: #E06008;
+  --halo-teal: #25B5BD;
+  --halo-yellow: #FFC933;
+  --halo-soft-yellow: #FFEFB5;
+  --halo-espresso: #2E140B;
+  --halo-cream-canvas: #FFFDF6;
+  --halo-peach-path: #FFEBD6;
+}
+
 @layer base {
   html,
   body,
   #root {
     height: 100%;
     font-family: 'Nunito', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+    background-color: var(--halo-cream-canvas);
+    color: var(--halo-espresso);
   }
 
   html,

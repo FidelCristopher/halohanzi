@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowUp, BookOpen, Check, ChevronDown, Flame, Star } from 'lucide-react';
+import { ArrowUp, Check, ChevronDown, Flame, Star } from 'lucide-react';
 import { IslandWorldMap, type UnitIndexItem } from './IslandWorldMap';
 import { LessonExerciseView, type WebExercise } from './LessonExerciseView';
 
@@ -184,7 +184,7 @@ export const BelajarTab: React.FC = () => {
   return (
     <div className="relative min-h-screen w-full max-w-full">
       {/* Mobile-only top compact stats bar (hidden on lg+ where Right Sidebar shows stats) */}
-      <div className="lg:hidden flex items-center justify-between px-4 pt-3 pb-2 bg-[#FAFBF7]">
+      <div className="lg:hidden flex items-center justify-between px-4 pt-3 pb-2 bg-[#FFFDF6]">
         <span className="text-lg font-black tracking-tight text-[#FF7A1A]">HaloHanzi</span>
         <div className="inline-flex items-center gap-3 px-3 py-1 rounded-full bg-white border border-[#E5E7EB] text-[#2E140B] font-extrabold text-[13px]">
           <span className="inline-flex items-center gap-1">
@@ -198,9 +198,9 @@ export const BelajarTab: React.FC = () => {
         </div>
       </div>
 
-      {/* Sticky Compact Chapter Banner — HaloHanzi Orange #FF7A1A (100% parity with HomeScreen.kt) */}
-      <div className="sticky top-0 z-30 pt-3 md:pt-5 pb-2 px-3 md:px-0 bg-[#FAFBF7]/95 backdrop-blur-sm">
-        <div className="relative rounded-2xl bg-[#FF7A1A] text-white px-4 sm:px-5 py-3.5 shadow-[0_4px_0_#D95B00] flex items-center justify-between gap-3">
+      {/* Sticky Compact Chapter Banner — HaloHanzi Orange #FF7A1A (no H circle, no bookmark) */}
+      <div className="sticky top-0 z-30 pt-3 md:pt-5 pb-2 px-3 md:px-0 bg-[#FFFDF6]/95 backdrop-blur-sm">
+        <div className="relative rounded-2xl bg-[#FF7A1A] text-white px-4 sm:px-5 py-3.5 shadow-[0_4px_0_#E06008] flex items-center justify-between gap-3">
           <div className="min-w-0 flex-1">
             <div className="flex items-center gap-2">
               {/* HSK Level Dropdown Trigger */}
@@ -265,13 +265,6 @@ export const BelajarTab: React.FC = () => {
             <h2 className="mt-1 text-[17px] sm:text-[18px] font-extrabold leading-snug truncate">
               {activeUnit ? activeUnit.title : HSK_META[hskLevel].label}
             </h2>
-          </div>
-
-          <div className="shrink-0 flex items-center gap-2">
-            <div className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/15 border border-white/25 text-xs font-extrabold">
-              <BookOpen className="w-4 h-4" />
-              <span>Panduan</span>
-            </div>
           </div>
         </div>
       </div>

@@ -77,7 +77,7 @@ const ActiveProgressRing: React.FC<{ progressFraction: number }> = ({ progressFr
         cy={size / 2}
         r={radius}
         fill="none"
-        stroke="#F5C16C"
+        stroke="#FFC933"
         strokeWidth={strokeWidth}
         strokeDasharray="7 6"
         strokeLinecap="round"
@@ -181,9 +181,9 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
 
         return (
           <section key={unit.unitId} className="relative">
-            {/* Chapter Divider Header (for chapters after the first, or clean chapter card) */}
+            {/* Chapter Divider Header */}
             {unitIdx > 0 && (
-              <div className="mx-3 md:mx-0 mb-8 rounded-2xl bg-[#FF7A1A] text-white px-5 py-3.5 shadow-[0_4px_0_#D95B00] flex items-center justify-between gap-3">
+              <div className="mx-3 md:mx-0 mb-6 rounded-2xl bg-[#FF7A1A] text-white px-5 py-3.5 shadow-[0_4px_0_#E06008] flex items-center justify-between gap-3">
                 <div className="min-w-0">
                   <p className="text-[11px] font-extrabold uppercase tracking-wider text-white/85">
                     BAB {unit.unitNumber} · HSK {unit.hskLevel}
@@ -198,8 +198,20 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
               </div>
             )}
 
-            {/* Winding Path Column */}
+            {/* Tilted Teal UNIT N Pill (-6deg) matching Designer Spec */}
+            <div className="flex justify-center mb-4">
+              <span className="inline-block -rotate-6 px-4 py-1.5 rounded-full bg-[#25B5BD] text-white text-xs font-extrabold uppercase tracking-wider shadow-[0_3px_0_#1A8B91]">
+                UNIT {unit.unitNumber}
+              </span>
+            </div>
+
+            {/* Winding Path Column with #FFEBD6 Peach Path Backbone */}
             <div className="relative flex flex-col items-center gap-8 py-4">
+              {/* Soft Peach Winding Path Backbone (#FFEBD6) */}
+              <div
+                aria-hidden="true"
+                className="absolute inset-y-8 left-1/2 -translate-x-1/2 w-5 rounded-full bg-[#FFEBD6] pointer-events-none z-0"
+              />
               {/* Red Panda Mascot floating gracefully beside the path */}
               <div
                 className={`hidden sm:block absolute top-14 pointer-events-none select-none z-0 ${

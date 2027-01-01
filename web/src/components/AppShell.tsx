@@ -94,7 +94,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   const chapterPct = Math.min(100, Math.round((chapterCompletedInCurrent / chapterPartsTarget) * 100));
 
   return (
-    <div className="min-h-screen flex bg-[#FAFBF7] text-[#2E140B] overflow-x-hidden">
+    <div className="min-h-screen flex bg-[#FFFDF6] text-[#2E140B] overflow-x-hidden">
       {/* LEFT FIXED SIDEBAR (Desktop md/lg+, ~248px) — Duolingo Web Style */}
       <aside
         aria-label="Navigasi Utama"
@@ -106,7 +106,7 @@ export const AppShell: React.FC<AppShellProps> = ({
           onClick={() => onSelectTab('belajar')}
           className="flex items-center gap-2.5 px-3 mb-7 text-left group"
         >
-          <div className="w-10 h-10 rounded-2xl bg-[#FF7A1A] flex items-center justify-center shadow-[0_3px_0_#D95B00] shrink-0 overflow-hidden">
+          <div className="w-10 h-10 rounded-2xl bg-[#FF7A1A] flex items-center justify-center shadow-[0_3px_0_#E06008] shrink-0 overflow-hidden">
             <img
               src="/images/mascot_red_panda.png"
               alt="HaloHanzi"
@@ -132,7 +132,7 @@ export const AppShell: React.FC<AppShellProps> = ({
                 onClick={() => onSelectTab(id)}
                 className={`w-full flex items-center gap-3.5 px-4 py-3 rounded-2xl text-[15px] tracking-wide uppercase transition-all select-none ${
                   active
-                    ? 'bg-[#FFF3E8] border-2 border-[#FF7A1A] text-[#D95B00] font-extrabold shadow-[0_2px_0_rgba(255,122,26,0.18)]'
+                    ? 'bg-[#FFF4E6] border-2 border-[#FF7A1A] text-[#E06008] font-extrabold shadow-[0_2px_0_rgba(255,122,26,0.18)]'
                     : 'border-2 border-transparent text-[#4B5563] hover:bg-[#F3F4F6] hover:text-[#2E140B] font-bold'
                 }`}
               >
