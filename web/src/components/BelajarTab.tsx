@@ -1,15 +1,15 @@
 import React, { useEffect, useMemo, useState } from 'react';
-import { ArrowUp, Check, ChevronDown, Flame, Star } from 'lucide-react';
+import { ArrowUp, BookOpen, Check, ChevronDown, Flame, Star } from 'lucide-react';
 import { IslandWorldMap, type UnitIndexItem } from './IslandWorldMap';
 import { LessonExerciseView, type WebExercise } from './LessonExerciseView';
 
 const HSK_META: Record<number, { label: string; sub: string }> = {
-  1: { label: 'HSK 1: Pemula', sub: '16 Bab - 300 Kosakata' },
-  2: { label: 'HSK 2: Dasar', sub: '14 Bab - 200 Kosakata' },
-  3: { label: 'HSK 3: Menengah', sub: '25 Bab - 500 Kosakata' },
-  4: { label: 'HSK 4: Menengah Atas', sub: '50 Bab - 1000 Kosakata' },
-  5: { label: 'HSK 5: Lanjutan', sub: '80 Bab - 1600 Kosakata' },
-  6: { label: 'HSK 6: Mahir', sub: '90 Bab - 1800 Kosakata' },
+  1: { label: 'HSK 1: Pemula', sub: '16 Bab · 300 Kosakata' },
+  2: { label: 'HSK 2: Dasar', sub: '14 Bab · 200 Kosakata' },
+  3: { label: 'HSK 3: Menengah', sub: '25 Bab · 500 Kosakata' },
+  4: { label: 'HSK 4: Menengah Atas', sub: '50 Bab · 1000 Kosakata' },
+  5: { label: 'HSK 5: Lanjutan', sub: '80 Bab · 1600 Kosakata' },
+  6: { label: 'HSK 6: Mahir', sub: '90 Bab · 1800 Kosakata' },
 };
 
 interface LoadedLesson {
@@ -26,6 +26,7 @@ interface LoadedUnit {
 
 const COMPLETED_KEY = 'halohanzi_completed_parts';
 const XP_KEY = 'halohanzi_total_xp';
+const HSK_KEY = 'halohanzi_hsk_level';
 
 function loadCompletedParts(): Set<string> {
   try {
@@ -44,11 +45,20 @@ function loadXp(): number {
   }
 }
 
+function loadHskLevel(): number {
+  try {
+    const v = parseInt(localStorage.getItem(HSK_KEY) || '1', 10);
+    return v >= 1 && v <= 6 ? v : 1;
+  } catch {
+    return 1;
+  }
+}
+
 export const BelajarTab: React.FC = () => {
   const [index, setIndex] = useState<UnitIndexItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
-  const [hskLevel, setHskLevel] = useState<number>(1);
+  const [hskLevel, setHskLevel] = useState<number>(() => loadHskLevel());
   const [dropdownOpen, setDropdownOpen] = useState(false);
 
   const [completedParts, setCompletedParts] = useState<Set<string>>(() => loadCompletedParts());
@@ -99,6 +109,32 @@ export const BelajarTab: React.FC = () => {
     [index, hskLevel]
   );
 
+  // Determine the currently active unit (first unit with any incomplete part)
+  const activeUnit = useMemo(() => {
+    for (const u of filteredUnits) {
+      for (const s of u.stages) {
+        for (const pid of s.partIds) {
+          if (!completedParts.has(`${u.unitNumber}:${s.stageId}:${pid}`)) {
+            return u;
+          }
+        }
+      }
+    }
+    return filteredUnits[0] || null;
+  }, [filteredUnits, completedParts]);
+
+  const handleSelectHsk = (lvl: number) => {
+    setHskLevel(lvl);
+    setDropdownOpen(false);
+    try {
+      localStorage.setItem(HSK_KEY, String(lvl));
+      window.dispatchEvent(new Event('halohanzi:stats-updated'));
+    } catch {
+      // ignore
+    }
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
   const handleStartPart = async (unitNumber: number, stageId: string, partId: string) => {
     try {
       const res = await fetch(`/data/curriculum/bab_${unitNumber}.json`);
@@ -118,7 +154,7 @@ export const BelajarTab: React.FC = () => {
         stageId: lesson.id,
         stageTitle: lesson.title,
         partId: part.partId,
-        partLabel: `Bagian ${partIdx + 1}`,
+        partLabel: `Bagian ${partIdx + 1}/${lesson.parts.length}`,
         exercises: part.exercises,
       });
     } catch (e) {
@@ -137,6 +173,7 @@ export const BelajarTab: React.FC = () => {
       try {
         localStorage.setItem(COMPLETED_KEY, JSON.stringify(Array.from(nextSet)));
         localStorage.setItem(XP_KEY, String(nextXp));
+        window.dispatchEvent(new Event('halohanzi:stats-updated'));
       } catch {
         // ignore storage quota errors
       }
@@ -145,74 +182,96 @@ export const BelajarTab: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen w-full max-w-full overflow-x-clip">
-      {/* Top Floating Bar over Ocean: 100% Transparent over Ocean (-mb-14 = 0 flow height), zero right-edge clipping at 360-412px */}
-      <div className="sticky top-0 z-30 -mb-14 w-full px-3.5 pt-3 pointer-events-none box-border">
-        <div className="w-full max-w-[412px] mx-auto flex items-center justify-between gap-2">
-          <div className="relative pointer-events-auto">
-            <button
-              type="button"
-              onClick={() => setDropdownOpen((o) => !o)}
-              className="inline-flex items-center gap-1 px-3.5 py-2 rounded-[22px] bg-[#FAFDF8] hover:bg-white border border-[#CCE4F7] text-[#0F4C81] font-bold text-[13.5px] shadow-md transition-all"
-            >
-              <span>HSK {hskLevel}</span>
-              <ChevronDown
-                className={`w-4 h-4 text-[#0F4C81] transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
-              />
-            </button>
+    <div className="relative min-h-screen w-full max-w-full">
+      {/* Mobile-only top compact stats bar (hidden on lg+ where Right Sidebar shows stats) */}
+      <div className="lg:hidden flex items-center justify-between px-4 pt-3 pb-2 bg-[#FAFBF7]">
+        <span className="text-lg font-black tracking-tight text-[#FF7A1A]">HaloHanzi</span>
+        <div className="inline-flex items-center gap-3 px-3 py-1 rounded-full bg-white border border-[#E5E7EB] text-[#2E140B] font-extrabold text-[13px]">
+          <span className="inline-flex items-center gap-1">
+            <Flame className="w-4 h-4 text-[#FF7A1A] fill-[#FF7A1A]" />
+            <span>1</span>
+          </span>
+          <span className="inline-flex items-center gap-1">
+            <Star className="w-4 h-4 text-[#FFB800] fill-[#FFB800]" />
+            <span>{totalXp}</span>
+          </span>
+        </div>
+      </div>
 
-            {dropdownOpen && (
-              <div className="absolute left-0 mt-2 w-60 rounded-[20px] bg-[#FAFDF8] shadow-xl border border-[#CCE4F7] py-1.5 z-40">
-                <p className="px-4 py-2 text-[10.5px] font-bold tracking-wider uppercase text-slate-500 border-b border-[#CCE4F7]">
-                  PILIH TINGKAT KEMAMPUAN
-                </p>
-                <div className="p-1.5 space-y-0.5">
-                  {[1, 2, 3, 4, 5, 6].map((lvl) => {
-                    const isSelected = hskLevel === lvl;
-                    const info = HSK_META[lvl];
-                    return (
-                      <button
-                        key={lvl}
-                        type="button"
-                        onClick={() => {
-                          setHskLevel(lvl);
-                          setDropdownOpen(false);
-                          window.scrollTo({ top: 0, behavior: 'smooth' });
-                        }}
-                        className={`w-full text-left px-2.5 py-2 rounded-[14px] flex items-center gap-2 transition-colors ${
-                          isSelected ? 'bg-[#EAF5FF]' : 'hover:bg-slate-100/80'
-                        }`}
-                      >
-                        <span className="w-4 flex items-center justify-center shrink-0">
-                          {isSelected && <Check className="w-4 h-4 text-[#1E88E5] stroke-[3]" />}
-                        </span>
-                        <div>
-                          <div
-                            className={`text-[13px] leading-tight ${
-                              isSelected ? 'font-bold text-[#0F4C81]' : 'font-semibold text-[#183049]'
+      {/* Sticky Compact Chapter Banner — HaloHanzi Orange #FF7A1A (100% parity with HomeScreen.kt) */}
+      <div className="sticky top-0 z-30 pt-3 md:pt-5 pb-2 px-3 md:px-0 bg-[#FAFBF7]/95 backdrop-blur-sm">
+        <div className="relative rounded-2xl bg-[#FF7A1A] text-white px-4 sm:px-5 py-3.5 shadow-[0_4px_0_#D95B00] flex items-center justify-between gap-3">
+          <div className="min-w-0 flex-1">
+            <div className="flex items-center gap-2">
+              {/* HSK Level Dropdown Trigger */}
+              <div className="relative">
+                <button
+                  type="button"
+                  onClick={() => setDropdownOpen((o) => !o)}
+                  className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-white/20 hover:bg-white/30 text-white font-extrabold text-[11.5px] uppercase tracking-wider transition-colors"
+                >
+                  <span>HSK {hskLevel}</span>
+                  <ChevronDown
+                    className={`w-3.5 h-3.5 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
+                  />
+                </button>
+
+                {dropdownOpen && (
+                  <div className="absolute left-0 mt-2 w-60 rounded-2xl bg-white shadow-xl border border-[#E5E7EB] py-1.5 z-50 text-[#2E140B]">
+                    <p className="px-4 py-2 text-[10.5px] font-bold tracking-wider uppercase text-[#6B7280] border-b border-[#F3F4F6]">
+                      PILIH TINGKAT HSK
+                    </p>
+                    <div className="p-1.5 space-y-0.5">
+                      {[1, 2, 3, 4, 5, 6].map((lvl) => {
+                        const isSelected = hskLevel === lvl;
+                        const info = HSK_META[lvl];
+                        return (
+                          <button
+                            key={lvl}
+                            type="button"
+                            onClick={() => handleSelectHsk(lvl)}
+                            className={`w-full text-left px-2.5 py-2 rounded-xl flex items-center gap-2 transition-colors ${
+                              isSelected ? 'bg-[#FFF3E8]' : 'hover:bg-[#F3F4F6]'
                             }`}
                           >
-                            {info.label}
-                          </div>
-                          <div className="text-[11px] text-slate-500">{info.sub}</div>
-                        </div>
-                      </button>
-                    );
-                  })}
-                </div>
+                            <span className="w-4 flex items-center justify-center shrink-0">
+                              {isSelected && <Check className="w-4 h-4 text-[#FF7A1A] stroke-[3]" />}
+                            </span>
+                            <div>
+                              <div
+                                className={`text-[13px] leading-tight ${
+                                  isSelected ? 'font-extrabold text-[#D95B00]' : 'font-semibold text-[#2E140B]'
+                                }`}
+                              >
+                                {info.label}
+                              </div>
+                              <div className="text-[11px] text-[#6B7280]">{info.sub}</div>
+                            </div>
+                          </button>
+                        );
+                      })}
+                    </div>
+                  </div>
+                )}
               </div>
-            )}
+
+              {activeUnit && (
+                <span className="text-[11.5px] font-extrabold uppercase tracking-wider text-white/85">
+                  · BAB {activeUnit.unitNumber}
+                </span>
+              )}
+            </div>
+
+            <h2 className="mt-1 text-[17px] sm:text-[18px] font-extrabold leading-snug truncate">
+              {activeUnit ? activeUnit.title : HSK_META[hskLevel].label}
+            </h2>
           </div>
 
-          <div className="pointer-events-auto inline-flex items-center gap-3 px-3.5 py-1.5 rounded-[22px] bg-[#FAFDF8] border border-[#DDE7D8] text-[#183049] font-extrabold text-[13px] shadow-md">
-            <span className="inline-flex items-center gap-1">
-              <Flame className="w-4 h-4 text-[#FF6D00] fill-[#FF6D00]" />
-              <span>1</span>
-            </span>
-            <span className="inline-flex items-center gap-1">
-              <Star className="w-4 h-4 text-[#FFB800] fill-[#FFB800]" />
-              <span>{totalXp + 120}</span>
-            </span>
+          <div className="shrink-0 flex items-center gap-2">
+            <div className="hidden sm:flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-white/15 border border-white/25 text-xs font-extrabold">
+              <BookOpen className="w-4 h-4" />
+              <span>Panduan</span>
+            </div>
           </div>
         </div>
       </div>
@@ -222,23 +281,25 @@ export const BelajarTab: React.FC = () => {
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="Scroll ke Atas"
-          className="fixed right-5 bottom-24 z-30 w-11 h-11 rounded-full bg-[#1F6A3B] hover:bg-[#17552E] text-white shadow-lg flex items-center justify-center transition-transform active:scale-95"
+          className="fixed right-5 bottom-24 md:bottom-8 z-30 w-11 h-11 rounded-full bg-[#FF7A1A] hover:bg-[#D95B00] text-white shadow-lg flex items-center justify-center transition-transform active:scale-95"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
       )}
 
       {loading && (
-        <div className="min-h-[70vh] flex items-center justify-center bg-sky-50">
-          <p className="text-sm font-bold text-slate-500">Memuat 275 Bab kurikulum...</p>
+        <div className="min-h-[60vh] flex items-center justify-center">
+          <p className="text-sm font-bold text-[#6B7280]">Memuat kurikulum HaloHanzi...</p>
         </div>
       )}
 
       {error && (
-        <div className="min-h-[70vh] flex items-center justify-center p-6">
+        <div className="min-h-[60vh] flex items-center justify-center p-6">
           <div className="bg-rose-50 border border-rose-200 text-rose-800 rounded-2xl p-6 text-center max-w-md">
             <p className="font-bold">{error}</p>
-            <p className="text-xs mt-1">Pastikan <code>python3 tools/export_web_data.py</code> sudah dijalankan.</p>
+            <p className="text-xs mt-1">
+              Pastikan <code>python3 tools/export_web_data.py</code> sudah dijalankan.
+            </p>
           </div>
         </div>
       )}
