@@ -325,7 +325,7 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
                 return (
                   <div
                     key={key}
-                    className="absolute -translate-x-1/2 -translate-y-1/2 z-20"
+                    className={`absolute -translate-x-1/2 -translate-y-1/2 ${isPopoverOpen ? 'z-50' : 'z-20'}`}
                     style={{
                       left: `${xFrac * 100}%`,
                       top: `${centerY}px`,
