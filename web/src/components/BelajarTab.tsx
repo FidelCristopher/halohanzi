@@ -64,9 +64,30 @@ export const BelajarTab: React.FC = () => {
   const [completedParts, setCompletedParts] = useState<Set<string>>(() => loadCompletedParts());
   const [totalXp, setTotalXp] = useState<number>(() => loadXp());
   const [showScrollTop, setShowScrollTop] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [visibleUnitNumber, setVisibleUnitNumber] = useState<number | null>(null);
 
   useEffect(() => {
-    const onScroll = () => setShowScrollTop(window.scrollY > 360);
+    const onScroll = () => {
+      const y = window.scrollY;
+      setShowScrollTop(y > 360);
+      setIsScrolled(y > 24);
+
+      // Sync sticky chapter header with whichever chapter section is currently at the top of viewport
+      const sections = document.querySelectorAll<HTMLElement>('section[data-unit-number]');
+      let currentNum: number | null = null;
+      const stickyOffset = 180;
+      sections.forEach((el) => {
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= stickyOffset) {
+          const num = parseInt(el.dataset.unitNumber || '', 10);
+          if (!Number.isNaN(num)) currentNum = num;
+        }
+      });
+      if (currentNum !== null) {
+        setVisibleUnitNumber(currentNum);
+      }
+    };
     window.addEventListener('scroll', onScroll, { passive: true });
     return () => window.removeEventListener('scroll', onScroll);
   }, []);
@@ -109,6 +130,11 @@ export const BelajarTab: React.FC = () => {
     [index, hskLevel]
   );
 
+  // Reset visibleUnitNumber when HSK level changes
+  useEffect(() => {
+    setVisibleUnitNumber(null);
+  }, [hskLevel]);
+
   // Determine the currently active unit (first unit with any incomplete part)
   const activeUnit = useMemo(() => {
     for (const u of filteredUnits) {
@@ -123,14 +149,28 @@ export const BelajarTab: React.FC = () => {
     return filteredUnits[0] || null;
   }, [filteredUnits, completedParts]);
 
-  const activeUnitStats = useMemo(() => {
-    if (!activeUnit) return { completed: 0, total: 0 };
-    const total = activeUnit.stages.length;
-    const completed = activeUnit.stages.filter((s) =>
-      s.partIds.every((pid) => completedParts.has(`${activeUnit.unitNumber}:${s.stageId}:${pid}`))
+  // Sticky chapter displayed in CleanStickyChapterHeader: follows scroll position!
+  const stickyUnit = useMemo(() => {
+    if (visibleUnitNumber !== null) {
+      const found = filteredUnits.find((u) => u.unitNumber === visibleUnitNumber);
+      if (found) return found;
+    }
+    return filteredUnits[0] || activeUnit;
+  }, [visibleUnitNumber, filteredUnits, activeUnit]);
+
+  const stickyUnitUnlocked = useMemo(() => {
+    if (!stickyUnit || !activeUnit) return true;
+    return stickyUnit.unitNumber <= activeUnit.unitNumber;
+  }, [stickyUnit, activeUnit]);
+
+  const stickyUnitStats = useMemo(() => {
+    if (!stickyUnit) return { completed: 0, total: 0 };
+    const total = stickyUnit.stages.length;
+    const completed = stickyUnit.stages.filter((s) =>
+      s.partIds.every((pid) => completedParts.has(`${stickyUnit.unitNumber}:${s.stageId}:${pid}`))
     ).length;
     return { completed, total };
-  }, [activeUnit, completedParts]);
+  }, [stickyUnit, completedParts]);
 
   const handleSelectHsk = (lvl: number) => {
     setHskLevel(lvl);
@@ -260,25 +300,45 @@ export const BelajarTab: React.FC = () => {
           </div>
         </div>
 
-        {/* CleanStickyChapterHeader — Exact 1-to-1 APK: rounded-[28px], linear-gradient(#FF7A1A -> #F25444), 26px ExtraBold title, white/22 progress pill */}
+        {/* CleanStickyChapterHeader — Exact 1-to-1 APK: constant sticky position, smooth compact transition, auto-updates on scroll */}
         <div className="px-4 py-1">
           <div
-            className="w-full rounded-[28px] px-[22px] py-[20px] flex items-center justify-between gap-3 text-white shadow-[0_6px_18px_rgba(242,84,68,0.24)]"
+            className={`w-full rounded-[28px] px-[22px] flex items-center justify-between gap-3 transition-all duration-300 ${
+              isScrolled ? 'py-[14px]' : 'py-[20px]'
+            } ${
+              stickyUnitUnlocked
+                ? 'text-white shadow-[0_6px_18px_rgba(242,84,68,0.24)]'
+                : 'text-[#4B5563] shadow-[0_2px_8px_rgba(0,0,0,0.06)]'
+            }`}
             style={{
-              background: 'linear-gradient(135deg, #FF7A1A 0%, #F25444 100%)',
+              background: stickyUnitUnlocked
+                ? 'linear-gradient(135deg, #FF7A1A 0%, #F25444 100%)'
+                : 'linear-gradient(135deg, #E5E7EB 0%, #D1D5DB 100%)',
             }}
           >
-            <div className="min-w-0 flex-1">
-              <p className="text-[13px] font-semibold tracking-[1.4px] uppercase text-white/85 leading-none">
-                HSK {hskLevel} · BAB {activeUnit ? activeUnit.unitNumber : 1}
+            <div key={stickyUnit?.unitNumber ?? 1} className="min-w-0 flex-1 transition-all duration-200">
+              <p
+                className={`text-[13px] font-semibold tracking-[1.4px] uppercase leading-none ${
+                  stickyUnitUnlocked ? 'text-white/85' : 'text-[#6B7280]'
+                }`}
+              >
+                HSK {hskLevel} · BAB {stickyUnit ? stickyUnit.unitNumber : 1}
               </p>
-              <h2 className="mt-1.5 text-[24px] sm:text-[26px] leading-[30px] font-extrabold text-white line-clamp-2">
-                {activeUnit ? activeUnit.title : HSK_META[hskLevel].label}
+              <h2
+                className={`mt-1.5 font-extrabold line-clamp-2 transition-all duration-200 ${
+                  isScrolled ? 'text-[20px] sm:text-[22px] leading-[26px]' : 'text-[24px] sm:text-[26px] leading-[30px]'
+                } ${stickyUnitUnlocked ? 'text-white' : 'text-[#4B5563]'}`}
+              >
+                {stickyUnit ? stickyUnit.title : HSK_META[hskLevel].label}
               </h2>
             </div>
 
-            <div className="shrink-0 rounded-[14px] bg-white/22 px-3 py-1.5 text-[15px] font-extrabold text-white">
-              {activeUnitStats.completed}/{activeUnitStats.total}
+            <div
+              className={`shrink-0 rounded-[14px] px-3 py-1.5 text-[15px] font-extrabold ${
+                stickyUnitUnlocked ? 'bg-white/22 text-white' : 'bg-[#9CA3AF]/25 text-[#4B5563]'
+              }`}
+            >
+              {stickyUnitStats.completed}/{stickyUnitStats.total}
             </div>
           </div>
         </div>

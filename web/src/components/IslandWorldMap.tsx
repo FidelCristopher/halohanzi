@@ -248,9 +248,19 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
           unitIdx % 2 === 0
             ? '/images/mascot_red_panda.png'
             : '/images/mascot_red_panda_branch.png';
+        // Place mascot opposite the node's X fraction so it NEVER overlaps any node:
+        // Row 0 has xFrac=0.74 (right) -> mascot on left; Row 1 has xFrac=0.28 (left) -> mascot on right.
+        const mascotRowIdx = totalStages > 1 && unitIdx % 2 === 1 ? 1 : 0;
+        const mascotRowXFrac = CLEAN_PATH_X_FRACTIONS[mascotRowIdx % CLEAN_PATH_X_FRACTIONS.length];
+        const mascotOnLeft = mascotRowXFrac >= 0.5;
+        const mascotTopPx = mascotRowIdx * CLEAN_NODE_ROW_HEIGHT + 4;
 
         return (
-          <section key={unit.unitId} className="relative w-full">
+          <section
+            key={unit.unitId}
+            data-unit-number={unit.unitNumber}
+            className="relative w-full"
+          >
             {/* Slim CleanChapterPillHeader for Bab 2+ (exact 1-to-1 APK) */}
             {unitIdx > 0 && (
               <div className="flex items-center gap-2.5 px-5 py-2 mb-2">
@@ -274,16 +284,17 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
               {/* 1-to-1 Soft Peach Winding Ribbon + White Dashed Centerline + Sparkles */}
               <CleanWindingPathSvg nodeCount={totalStages} />
 
-              {/* Expressive Red Panda Mascot (132px, NO circle frame!) positioned opposite the curve */}
+              {/* Expressive Red Panda Mascot (120px, NO circle frame!) guaranteed opposite node X */}
               <div
                 className={`absolute pointer-events-none select-none z-10 ${
-                  unitIdx % 2 === 0 ? 'left-3 top-[10px]' : 'right-3 top-[10px]'
+                  mascotOnLeft ? 'left-[4%]' : 'right-[4%]'
                 }`}
+                style={{ top: `${mascotTopPx}px` }}
               >
                 <img
                   src={mascotSrc}
                   alt="Maskot Red Panda HaloHanzi"
-                  className="w-[116px] h-[116px] sm:w-[132px] sm:h-[132px] object-contain drop-shadow-sm"
+                  className="w-[104px] h-[104px] sm:w-[120px] sm:h-[120px] object-contain drop-shadow-sm"
                   loading="lazy"
                 />
               </div>
