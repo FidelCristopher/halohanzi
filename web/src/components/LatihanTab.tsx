@@ -210,12 +210,12 @@ export const LatihanTab: React.FC = () => {
         </div>
       </div>
 
-      {/* 4. AIRY HANZI TILE GRID (1-to-1 SavedVocabScreen.kt: 24px horizontal padding, 12x14px grid gap) */}
-      <div className="px-1 sm:px-2">
+      {/* 4. AIRY HANZI TILE GRID (Designer Spec: 24px outer, 20px card padding, 16px gap) */}
+      <div className="px-6 sm:px-0">
         {loading ? (
-          <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 gap-x-3 gap-y-3.5">
-            {Array.from({ length: 15 }).map((_, i) => (
-              <div key={i} className="h-28 rounded-2xl bg-[#FFF5EA]/60 border border-[#F0E4D7] animate-pulse" />
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
+            {Array.from({ length: 12 }).map((_, i) => (
+              <div key={i} className="h-32 rounded-2xl bg-[#FFF5EA]/60 border border-[#F0E4D7] animate-pulse" />
             ))}
           </div>
         ) : filteredList.length === 0 ? (
@@ -227,7 +227,7 @@ export const LatihanTab: React.FC = () => {
             </p>
           </div>
         ) : (
-          <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 gap-x-3 gap-y-3.5">
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
             {filteredList.map((word) => {
               const meaning = word.id_meaning || word.meaning || '';
               return (
@@ -238,7 +238,7 @@ export const LatihanTab: React.FC = () => {
                     storyAudioPlayer.speakText(word.hanzi);
                     setDetailWord(word);
                   }}
-                  className="bg-white rounded-2xl border border-[#F0E4D7] shadow-sm hover:shadow-md hover:border-[#FF7A1A] hover:bg-[#FFF5EA]/40 active:scale-95 transition-all p-3.5 flex flex-col items-center justify-center text-center min-h-[104px]"
+                  className="bg-white rounded-2xl border border-[#F0E4D7] shadow-sm hover:shadow-md hover:border-[#FF7A1A] hover:bg-[#FFF5EA]/40 active:scale-95 transition-all p-5 flex flex-col items-center justify-center text-center min-h-[116px]"
                 >
                   <span className="font-hanzi text-xl sm:text-2xl font-bold text-[#2E140B] leading-tight">
                     {word.hanzi}
@@ -306,7 +306,7 @@ export const LatihanTab: React.FC = () => {
                   setDetailWord(null);
                   setWritingWord(target);
                 }}
-                className="flex items-center justify-center gap-1.5 py-3 px-3 rounded-2xl bg-[#FF7A1A] text-white text-xs font-extrabold hover:bg-[#E06008] transition-colors shadow-sm"
+                className="flex items-center justify-center gap-1.5 py-3 px-3 rounded-2xl bg-[#FF7A1A] text-white text-xs font-extrabold hover:bg-[#E06008] shadow-[0_4px_0_#E06008] active:translate-y-[2px] active:shadow-[0_2px_0_#E06008] transition-all"
               >
                 <PenTool className="w-4 h-4" /> Latihan Tulis
               </button>
@@ -469,7 +469,7 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
               addXp(5);
               onClose();
             }}
-            className="flex-1 py-2.5 rounded-2xl bg-[#FF7A1A] hover:bg-[#E06008] text-white text-xs font-extrabold shadow-sm"
+            className="flex-1 py-2.5 rounded-2xl bg-[#FF7A1A] hover:bg-[#E06008] text-white text-xs font-extrabold shadow-[0_4px_0_#E06008] active:translate-y-[2px] active:shadow-[0_2px_0_#E06008] transition-all"
           >
             Selesai (+5 XP)
           </button>
