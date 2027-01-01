@@ -28,9 +28,15 @@ export interface WebExercise {
   pictureOptions?: WebPictureOption[];
   matchPairs?: WebMatchPair[];
   wordChips?: string[];
+  wordChipPinyins?: string[];
   options?: string[];
   pinyinHint?: string;
   explanation?: string;
+  imageRes?: string;
+  dialoguePromptHanzi?: string;
+  dialoguePromptPinyin?: string;
+  dialoguePromptTranslation?: string;
+  dialogueResponseTemplate?: string;
 }
 
 interface LessonExerciseViewProps {
@@ -82,6 +88,78 @@ function speakChinese(text: string) {
     // ignore speech synthesis errors
   }
 }
+
+const CJK_REGEX = /[\u4e00-\u9fff]/;
+
+/**
+ * Splits a Pinyin string into individual syllables matching expectedCount Hanzi characters,
+ * mirroring PinyinSyllableSplitter.alignPerCharacter in APK.
+ */
+function splitPinyinSyllables(pinyin: string): string[] {
+  const cleaned = pinyin.trim();
+  if (!cleaned) return [];
+  const rawTokens = cleaned.split(/\s+/).filter(Boolean);
+  const syllableRegex =
+    /(?:zh|ch|sh|[bpmfdtnlgkhjqxrzcsyw])?[aāáǎàeēéěèiīíǐìoōóǒòuūúǔùüǖǘǚǜ]+(?:ng|n|r)?/gi;
+
+  const out: string[] = [];
+  for (const tok of rawTokens) {
+    // Strip trailing punctuation
+    const stripped = tok.replace(/[,.?!，。？！、；：""'']+$/g, '');
+    if (!stripped) continue;
+    const matches = stripped.match(syllableRegex);
+    if (matches && matches.length > 0) {
+      out.push(...matches);
+    } else {
+      out.push(stripped);
+    }
+  }
+  return out;
+}
+
+function alignPerCharacter(
+  hanzi: string,
+  pinyin: string
+): Array<{ char: string; pinyin: string }> {
+  const chars = Array.from(hanzi);
+  const syllables = splitPinyinSyllables(pinyin);
+  let sylIdx = 0;
+
+  return chars.map((ch) => {
+    if (CJK_REGEX.test(ch)) {
+      const syl = syllables[sylIdx] ?? '';
+      sylIdx += 1;
+      return { char: ch, pinyin: syl };
+    }
+    return { char: ch, pinyin: '' };
+  });
+}
+
+/** Per-character aligned Pinyin-over-Hanzi renderer (100% parity with DialogueStaticPromptBubble in APK) */
+const AlignedPinyinHanzi: React.FC<{
+  hanzi: string;
+  pinyin?: string;
+  hanziClassName?: string;
+  pinyinClassName?: string;
+}> = ({
+  hanzi,
+  pinyin = '',
+  hanziClassName = 'text-xl sm:text-2xl font-bold text-[#2E140B] leading-tight',
+  pinyinClassName = 'text-[12px] font-semibold text-[#6B7280] leading-tight',
+}) => {
+  const pairs = useMemo(() => alignPerCharacter(hanzi, pinyin), [hanzi, pinyin]);
+
+  return (
+    <div className="flex flex-wrap items-end gap-x-1.5 gap-y-1">
+      {pairs.map((item, i) => (
+        <span key={`${item.char}-${i}`} className="inline-flex flex-col items-center">
+          <span className={`${pinyinClassName} min-h-[15px]`}>{item.pinyin || '\u00A0'}</span>
+          <span className={hanziClassName}>{item.char}</span>
+        </span>
+      ))}
+    </div>
+  );
+};
 
 export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
   unitNumber,
@@ -143,12 +221,19 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
 
   const shuffledChips = useMemo(() => {
     if (!exercise?.wordChips) return [];
-    const base = exercise.wordChips;
+    const base = exercise.wordChips.map((text, idx) => ({
+      text,
+      pinyin: exercise.wordChipPinyins?.[idx] || '',
+    }));
     if (base.length <= 1) return base;
     const normAns = exercise.correctAnswer.replace(/[\s，。？！、,.?!]/g, '').toLowerCase();
     for (let attempt = 0; attempt < 8; attempt++) {
       const cand = seededShuffle(base, `${exercise.id}_${attempt}`);
-      const joined = cand.join('').replace(/[\s，。？！、,.?!]/g, '').toLowerCase();
+      const joined = cand
+        .map((c) => c.text)
+        .join('')
+        .replace(/[\s，。？！、,.?!]/g, '')
+        .toLowerCase();
       if (joined !== normAns) return cand;
     }
     return [...base].reverse();
@@ -162,19 +247,19 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
   if (!exercise || finished) {
     const xp = 20 + correctCount * 5;
     return (
-      <div className="fixed inset-0 z-50 bg-gradient-to-b from-emerald-50 to-white flex items-center justify-center p-6">
-        <div className="bg-white rounded-3xl border border-emerald-200 shadow-2xl max-w-md w-full p-8 text-center">
-          <div className="w-20 h-20 mx-auto rounded-full bg-amber-100 flex items-center justify-center mb-4">
-            <Trophy className="w-10 h-10 text-amber-500" />
+      <div className="fixed inset-0 z-50 bg-[#FAFBF7] flex items-center justify-center p-6">
+        <div className="bg-white rounded-3xl border-2 border-[#E5E7EB] shadow-2xl max-w-md w-full p-8 text-center">
+          <div className="w-20 h-20 mx-auto rounded-full bg-[#FFF3E8] flex items-center justify-center mb-4">
+            <Trophy className="w-10 h-10 text-[#FF7A1A]" />
           </div>
-          <h2 className="text-2xl font-extrabold text-slate-900">Latihan Selesai!</h2>
-          <p className="text-sm text-slate-500 mt-1">
+          <h2 className="text-2xl font-extrabold text-[#2E140B]">Latihan Selesai!</h2>
+          <p className="text-sm text-[#6B7280] mt-1">
             Bab {unitNumber} · {stageTitle} ({partLabel})
           </p>
           <div className="mt-6 grid grid-cols-2 gap-3">
-            <div className="bg-emerald-50 rounded-2xl p-4">
-              <p className="text-xs font-bold text-emerald-700">Akurasi</p>
-              <p className="text-2xl font-extrabold text-emerald-900 mt-1">
+            <div className="bg-[#FFF3E8] rounded-2xl p-4">
+              <p className="text-xs font-bold text-[#D95B00]">Akurasi</p>
+              <p className="text-2xl font-extrabold text-[#2E140B] mt-1">
                 {exercises.length ? Math.round((correctCount / exercises.length) * 100) : 100}%
               </p>
             </div>
@@ -186,16 +271,23 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           <button
             type="button"
             onClick={() => onComplete(xp)}
-            className="mt-6 w-full py-3.5 rounded-2xl bg-emerald-600 hover:bg-emerald-700 text-white font-extrabold shadow-md"
+            className="mt-6 w-full py-3.5 rounded-2xl bg-[#FF7A1A] hover:bg-[#F06D0D] text-white font-extrabold shadow-[0_4px_0_#D95B00] active:translate-y-0.5 transition-all"
           >
-            Kembali ke Peta Pulau
+            Kembali ke Peta Belajar
           </button>
         </div>
       </div>
     );
   }
 
+  const usesChipBuilder =
+    exercise.type === 'SENTENCE_BUILDER' ||
+    ((exercise.type === 'DIALOGUE_COMPLETE' || exercise.type === 'IMAGE_SENTENCE_COMPLETE') &&
+      Boolean(exercise.wordChips && exercise.wordChips.length > 0) &&
+      !(exercise.options && exercise.options.length > 0));
+
   const canCheck = (() => {
+    if (usesChipBuilder) return builtChips.length > 0;
     switch (exercise.type) {
       case 'PICTURE_CHOICE':
         return selectedPictureId !== null;
@@ -203,8 +295,6 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
         return matchedIds.size === (exercise.matchPairs?.length || 0);
       case 'PINYIN_KEYBOARD':
         return pinyinInput.trim().length > 0;
-      case 'SENTENCE_BUILDER':
-        return builtChips.length > 0;
       default:
         return selectedOption !== null;
     }
@@ -212,31 +302,31 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
 
   const handleCheck = () => {
     let ok = false;
-    switch (exercise.type) {
-      case 'PICTURE_CHOICE': {
-        const chosen = shuffledPictures.find((p) => p.id === selectedPictureId);
-        ok = Boolean(chosen?.isCorrect);
-        break;
+    if (usesChipBuilder) {
+      const assembled = builtChips.map((i) => shuffledChips[i]?.text || '').join('');
+      const normUser = assembled.replace(/[\s，。？！、,.?!]/g, '').toLowerCase();
+      const normAns = exercise.correctAnswer.replace(/[\s，。？！、,.?!]/g, '').toLowerCase();
+      ok = normUser === normAns;
+    } else {
+      switch (exercise.type) {
+        case 'PICTURE_CHOICE': {
+          const chosen = shuffledPictures.find((p) => p.id === selectedPictureId);
+          ok = Boolean(chosen?.isCorrect);
+          break;
+        }
+        case 'MATCH_PAIRS':
+          ok = matchedIds.size === (exercise.matchPairs?.length || 0);
+          break;
+        case 'PINYIN_KEYBOARD': {
+          const normUser = normalizePinyin(pinyinInput);
+          const normTarget = normalizePinyin(exercise.correctAnswer || exercise.targetPinyin);
+          ok = normUser.length > 0 && normUser === normTarget;
+          break;
+        }
+        default:
+          ok = selectedOption === exercise.correctAnswer;
+          break;
       }
-      case 'MATCH_PAIRS':
-        ok = matchedIds.size === (exercise.matchPairs?.length || 0);
-        break;
-      case 'PINYIN_KEYBOARD': {
-        const normUser = normalizePinyin(pinyinInput);
-        const normTarget = normalizePinyin(exercise.correctAnswer || exercise.targetPinyin);
-        ok = normUser.length > 0 && normUser === normTarget;
-        break;
-      }
-      case 'SENTENCE_BUILDER': {
-        const assembled = builtChips.map((i) => shuffledChips[i]).join('');
-        const normUser = assembled.replace(/[\s，。？！、,.?!]/g, '').toLowerCase();
-        const normAns = exercise.correctAnswer.replace(/[\s，。？！、,.?!]/g, '').toLowerCase();
-        ok = normUser === normAns;
-        break;
-      }
-      default:
-        ok = selectedOption === exercise.correctAnswer;
-        break;
     }
 
     setSubmitted(true);
@@ -276,6 +366,10 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
         return 'Susun kalimat berikut';
       case 'FILL_BLANK':
         return 'Lengkapi kalimat berikut';
+      case 'DIALOGUE_COMPLETE':
+        return 'Lengkapi percakapan berikut';
+      case 'IMAGE_SENTENCE_COMPLETE':
+        return 'Lengkapi kalimat sesuai gambar';
       default:
         return 'Jawab pertanyaan berikut';
     }
@@ -287,14 +381,14 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
     exercise.type !== 'SENTENCE_CHOICE';
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-50 overflow-y-auto flex flex-col">
-      {/* Sticky Top Bar matching APK LessonExerciseScreen */}
-      <header className="sticky top-0 z-20 bg-white border-b border-slate-200 px-4 py-3">
+    <div className="fixed inset-0 z-50 bg-[#FAFBF7] overflow-y-auto flex flex-col">
+      {/* Sticky Top Bar */}
+      <header className="sticky top-0 z-20 bg-white border-b border-[#E5E7EB] px-4 py-3">
         <div className="max-w-xl mx-auto flex items-center gap-3">
           <button
             type="button"
             onClick={onClose}
-            className="p-2 rounded-xl text-slate-500 hover:bg-slate-100"
+            className="p-2 rounded-xl text-[#6B7280] hover:bg-[#F3F4F6]"
             aria-label="Tutup"
           >
             <X className="w-5 h-5" />
@@ -302,64 +396,167 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           <div className="flex-1 flex flex-col gap-1">
             {combo >= 2 && (
               <div className="flex justify-center">
-                <span className="inline-flex items-center gap-1 text-xs font-extrabold text-orange-600 bg-orange-50 border border-orange-200 px-2.5 py-0.5 rounded-full">
-                  <Flame className="w-3.5 h-3.5 fill-orange-500" />
+                <span className="inline-flex items-center gap-1 text-xs font-extrabold text-[#D95B00] bg-[#FFF3E8] border border-[#FF7A1A]/30 px-2.5 py-0.5 rounded-full">
+                  <Flame className="w-3.5 h-3.5 fill-[#FF7A1A] text-[#FF7A1A]" />
                   Combo x{combo}!
                 </span>
               </div>
             )}
-            <div className="h-3.5 bg-slate-200 rounded-full overflow-hidden">
+            <div className="h-3.5 bg-[#E5E7EB] rounded-full overflow-hidden">
               <div
-                className="h-full bg-[#58CC02] rounded-full transition-all duration-300"
+                className="h-full bg-[#FF7A1A] rounded-full transition-all duration-300"
                 style={{ width: `${progressPct}%` }}
               />
             </div>
           </div>
-          <div className="flex items-center gap-1.5 text-rose-500">
+          <div className="flex items-center gap-1.5 text-[#FF7A1A]">
             <Target className="w-5 h-5" />
-            <span className="text-xs font-extrabold text-slate-500">
+            <span className="text-xs font-extrabold text-[#6B7280]">
               {idx + 1}/{exercises.length}
             </span>
           </div>
         </div>
       </header>
 
-      {/* Main Exercise Area (single scroll container — zero double scrollbar) */}
+      {/* Main Exercise Area */}
       <main className="flex-1 px-4 py-6 max-w-xl w-full mx-auto">
-        <h2 className="text-lg sm:text-xl font-extrabold text-slate-900">
-          {friendlyTitle}
-        </h2>
+        <h2 className="text-lg sm:text-xl font-extrabold text-[#2E140B]">{friendlyTitle}</h2>
 
-        {/* Prompt Header */}
-        {(exercise.targetHanzi || shouldShowTargetTranslation) && (
-          <div className="mt-3 flex items-start gap-3 bg-white rounded-2xl border border-slate-200 p-4 shadow-xs">
-            {exercise.audioToSpeak && (
-              <button
-                type="button"
-                onClick={() => speakChinese(exercise.audioToSpeak)}
-                className="shrink-0 w-11 h-11 rounded-xl bg-[#58CC02] hover:bg-[#4DB800] text-white flex items-center justify-center shadow"
-                aria-label="Dengarkan"
-              >
-                <Volume2 className="w-5 h-5" />
-              </button>
-            )}
-            <div className="min-w-0">
-              {exercise.targetPinyin && exercise.type !== 'PINYIN_KEYBOARD' && (
-                <p className="text-sm font-semibold text-emerald-700 tracking-wide">
-                  {exercise.targetPinyin}
+        {/* DIALOGUE_COMPLETE Prompt Bubble with Per-Character Pinyin-Hanzi Alignment */}
+        {exercise.type === 'DIALOGUE_COMPLETE' && (
+          <div className="mt-4 space-y-3">
+            <div className="flex items-start gap-3">
+              <div className="w-10 h-10 rounded-full bg-[#FFF3E8] border border-[#FF7A1A]/30 flex items-center justify-center shrink-0 overflow-hidden">
+                <img
+                  src="/images/mascot_red_panda.png"
+                  alt="Pembicara"
+                  className="w-9 h-9 object-contain"
+                />
+              </div>
+              <div className="flex-1 bg-white rounded-2xl rounded-tl-sm border-2 border-[#E5E7EB] p-4 shadow-xs">
+                <div className="flex items-start gap-3">
+                  {exercise.audioToSpeak && (
+                    <button
+                      type="button"
+                      onClick={() => speakChinese(exercise.audioToSpeak)}
+                      className="shrink-0 w-10 h-10 rounded-xl bg-[#25B5BD] hover:bg-[#1E9BA2] text-white flex items-center justify-center shadow-sm transition-colors"
+                      aria-label="Dengarkan"
+                    >
+                      <Volume2 className="w-5 h-5" />
+                    </button>
+                  )}
+                  <div className="min-w-0">
+                    <AlignedPinyinHanzi
+                      hanzi={exercise.dialoguePromptHanzi || exercise.targetHanzi}
+                      pinyin={exercise.dialoguePromptPinyin || exercise.targetPinyin}
+                    />
+                    {(exercise.dialoguePromptTranslation || exercise.targetTranslation) && (
+                      <p className="text-xs font-medium text-[#6B7280] mt-1.5">
+                        {exercise.dialoguePromptTranslation || exercise.targetTranslation}
+                      </p>
+                    )}
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            {/* Speaker B response underline slot (HaloHanzi Orange #FF7A1A) */}
+            <div className="flex justify-end">
+              <div className="w-[88%] bg-white rounded-2xl rounded-tr-sm border-2 border-[#E5E7EB] p-4">
+                <p className="text-[11px] font-bold uppercase tracking-wider text-[#6B7280] mb-1.5">
+                  Jawabanmu
                 </p>
-              )}
-              {exercise.targetHanzi && (
-                <p className="text-2xl sm:text-3xl font-extrabold text-slate-900 leading-snug">
-                  {exercise.targetHanzi}
-                </p>
-              )}
-              {shouldShowTargetTranslation && (
-                <p className="text-sm text-slate-500 mt-1">{exercise.targetTranslation}</p>
-              )}
+                <div className="min-h-[34px] border-b-2 border-[#FF7A1A] pb-1 flex items-center">
+                  <span className="text-lg font-bold text-[#2E140B]">
+                    {usesChipBuilder
+                      ? builtChips.map((i) => shuffledChips[i]?.text).join(' ')
+                      : selectedOption || ''}
+                  </span>
+                </div>
+              </div>
             </div>
           </div>
         )}
+
+        {/* IMAGE_SENTENCE_COMPLETE Prompt Card */}
+        {exercise.type === 'IMAGE_SENTENCE_COMPLETE' && (
+          <div className="mt-4 bg-white rounded-2xl border-2 border-[#E5E7EB] p-4 shadow-xs space-y-3">
+            {exercise.imageRes && (
+              <div className="w-full h-40 rounded-xl bg-[#FAFBF7] flex items-center justify-center overflow-hidden p-2">
+                <img
+                  src={`/assets/drawable/${exercise.imageRes}.webp`}
+                  alt={exercise.targetTranslation || 'Gambar soal'}
+                  className="max-h-full max-w-full object-contain"
+                />
+              </div>
+            )}
+            <div className="flex items-start gap-3">
+              {exercise.audioToSpeak && (
+                <button
+                  type="button"
+                  onClick={() => speakChinese(exercise.audioToSpeak)}
+                  className="shrink-0 w-10 h-10 rounded-xl bg-[#25B5BD] hover:bg-[#1E9BA2] text-white flex items-center justify-center shadow-sm transition-colors"
+                  aria-label="Dengarkan"
+                >
+                  <Volume2 className="w-5 h-5" />
+                </button>
+              )}
+              <div className="min-w-0 flex-1">
+                {exercise.targetHanzi && (
+                  <AlignedPinyinHanzi
+                    hanzi={exercise.targetHanzi}
+                    pinyin={exercise.targetPinyin}
+                  />
+                )}
+                {exercise.targetTranslation && (
+                  <p className="text-sm text-[#6B7280] mt-1">{exercise.targetTranslation}</p>
+                )}
+                <div className="mt-2.5 min-h-[30px] border-b-2 border-[#FF7A1A] pb-1">
+                  <span className="text-base font-bold text-[#2E140B]">
+                    {usesChipBuilder
+                      ? builtChips.map((i) => shuffledChips[i]?.text).join(' ')
+                      : selectedOption || ''}
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {/* Standard Prompt Header (for non-dialogue / non-image-sentence types) */}
+        {exercise.type !== 'DIALOGUE_COMPLETE' &&
+          exercise.type !== 'IMAGE_SENTENCE_COMPLETE' &&
+          (exercise.targetHanzi || shouldShowTargetTranslation) && (
+            <div className="mt-3 flex items-start gap-3 bg-white rounded-2xl border-2 border-[#E5E7EB] p-4 shadow-xs">
+              {exercise.audioToSpeak && (
+                <button
+                  type="button"
+                  onClick={() => speakChinese(exercise.audioToSpeak)}
+                  className="shrink-0 w-11 h-11 rounded-xl bg-[#25B5BD] hover:bg-[#1E9BA2] text-white flex items-center justify-center shadow-sm transition-colors"
+                  aria-label="Dengarkan"
+                >
+                  <Volume2 className="w-5 h-5" />
+                </button>
+              )}
+              <div className="min-w-0">
+                {exercise.targetHanzi && exercise.type !== 'PINYIN_KEYBOARD' ? (
+                  <AlignedPinyinHanzi
+                    hanzi={exercise.targetHanzi}
+                    pinyin={exercise.targetPinyin}
+                  />
+                ) : (
+                  exercise.targetHanzi && (
+                    <p className="text-2xl sm:text-3xl font-bold text-[#2E140B] leading-snug">
+                      {exercise.targetHanzi}
+                    </p>
+                  )
+                )}
+                {shouldShowTargetTranslation && (
+                  <p className="text-sm text-[#6B7280] mt-1.5">{exercise.targetTranslation}</p>
+                )}
+              </div>
+            </div>
+          )}
 
         {/* Type 1: PICTURE_CHOICE */}
         {exercise.type === 'PICTURE_CHOICE' && (
@@ -371,10 +568,10 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                   ? 'border-emerald-500 bg-emerald-50'
                   : selected
                   ? 'border-rose-500 bg-rose-50'
-                  : 'border-slate-200 bg-white opacity-70'
+                  : 'border-[#E5E7EB] bg-white opacity-70'
                 : selected
-                ? 'border-emerald-500 bg-emerald-50/60 ring-2 ring-emerald-200'
-                : 'border-slate-200 bg-white hover:border-emerald-300';
+                ? 'border-[#FF7A1A] bg-[#FFF3E8] ring-2 ring-[#FF7A1A]/20'
+                : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A]/60';
 
               return (
                 <button
@@ -396,7 +593,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                       <span className="text-4xl">{opt.emoji || '🖼️'}</span>
                     )}
                   </div>
-                  <span className="mt-2 text-sm font-bold text-slate-800 text-center leading-tight">
+                  <span className="mt-2 text-sm font-bold text-[#2E140B] text-center leading-tight">
                     {opt.label}
                   </span>
                 </button>
@@ -425,12 +622,12 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                       isMatched
                         ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-60'
                         : isSel
-                        ? 'border-[#2563EB] bg-blue-50 ring-2 ring-blue-200'
-                        : 'border-slate-200 bg-white hover:border-blue-300'
+                        ? 'border-[#FF7A1A] bg-[#FFF3E8] ring-2 ring-[#FF7A1A]/20'
+                        : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A]/60'
                     }`}
                   >
-                    <p className="text-xs font-semibold text-emerald-700">{pair.pinyin}</p>
-                    <p className="text-lg font-extrabold text-slate-900">{pair.hanzi}</p>
+                    <p className="text-xs font-semibold text-[#6B7280]">{pair.pinyin}</p>
+                    <p className="text-lg font-bold text-[#2E140B]">{pair.hanzi}</p>
                   </button>
                 );
               })}
@@ -467,7 +664,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                         ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-60'
                         : wrongPairFlash
                         ? 'border-rose-400 bg-rose-50'
-                        : 'border-slate-200 bg-white hover:border-[#2563EB] text-slate-800'
+                        : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A] text-[#2E140B]'
                     }`}
                   >
                     {pair.translation}
@@ -478,7 +675,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           </div>
         )}
 
-        {/* Type 3: PINYIN_KEYBOARD */}
+        {/* Type 3: PINYIN_KEYBOARD (HaloHanzi Orange #FF7A1A underline) */}
         {exercise.type === 'PINYIN_KEYBOARD' && (
           <div className="mt-5 space-y-3">
             <input
@@ -490,59 +687,83 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                 if (e.key === 'Enter' && canCheck && !submitted) handleCheck();
               }}
               placeholder="Ketik pinyin di sini (tanpa nada juga boleh)..."
-              className="w-full rounded-2xl border-2 border-slate-300 focus:border-emerald-500 focus:outline-none px-4 py-3.5 text-lg font-bold text-slate-900 bg-white"
+              className="w-full rounded-2xl border-2 border-[#E5E7EB] border-b-4 border-b-[#FF7A1A] focus:border-[#FF7A1A] focus:outline-none px-4 py-3.5 text-lg font-bold text-[#2E140B] bg-white"
             />
             {exercise.pinyinHint && (
-              <p className="text-xs text-slate-500">Petunjuk: {exercise.pinyinHint}</p>
+              <p className="text-xs font-medium text-[#6B7280]">Petunjuk: {exercise.pinyinHint}</p>
             )}
           </div>
         )}
 
-        {/* Type 4: SENTENCE_BUILDER */}
-        {exercise.type === 'SENTENCE_BUILDER' && (
+        {/* Type 4: SENTENCE_BUILDER (and chip-based DIALOGUE_COMPLETE / IMAGE_SENTENCE_COMPLETE) */}
+        {usesChipBuilder && (
           <div className="mt-5 space-y-4">
-            <div className="min-h-[72px] rounded-2xl border-2 border-dashed border-slate-300 bg-white p-3 flex flex-wrap gap-2 items-center">
+            {/* Selected Answer Area with HaloHanzi Orange #FF7A1A underline */}
+            <div className="min-h-[76px] rounded-2xl border-b-2 border-[#FF7A1A] bg-white px-3 py-3 flex flex-wrap gap-2 items-center shadow-xs">
               {builtChips.length === 0 ? (
-                <span className="text-sm text-slate-400">Ketuk kata di bawah untuk menyusun kalimat...</span>
+                <span className="text-sm text-[#9CA3AF]">
+                  Ketuk kata di bawah untuk menyusun kalimat...
+                </span>
               ) : (
-                builtChips.map((chipIdx, pos) => (
-                  <button
-                    key={`${chipIdx}-${pos}`}
-                    type="button"
-                    disabled={submitted}
-                    onClick={() => setBuiltChips((prev) => prev.filter((_, i) => i !== pos))}
-                    className="px-3.5 py-2 rounded-xl bg-emerald-100 border border-emerald-300 text-emerald-950 font-bold text-base"
-                  >
-                    {shuffledChips[chipIdx]}
-                  </button>
-                ))
+                builtChips.map((chipIdx, pos) => {
+                  const chip = shuffledChips[chipIdx];
+                  if (!chip) return null;
+                  return (
+                    <button
+                      key={`${chipIdx}-${pos}`}
+                      type="button"
+                      disabled={submitted}
+                      onClick={() => setBuiltChips((prev) => prev.filter((_, i) => i !== pos))}
+                      className="px-3.5 py-2 rounded-xl bg-white border-2 border-[#FF7A1A] shadow-[0_2px_0_#FF7A1A] flex flex-col items-center leading-tight"
+                    >
+                      {chip.pinyin && (
+                        <span className="text-[11px] font-semibold text-[#6B7280]">
+                          {chip.pinyin}
+                        </span>
+                      )}
+                      <span className="text-base font-bold text-[#2E140B]">{chip.text}</span>
+                    </button>
+                  );
+                })
               )}
             </div>
+
+            {/* Word Bank */}
             <div className="flex flex-wrap gap-2">
               {shuffledChips.map((chip, i) => {
                 const used = builtChips.includes(i);
                 return (
                   <button
-                    key={`${chip}-${i}`}
+                    key={`${chip.text}-${i}`}
                     type="button"
                     disabled={submitted || used}
                     onClick={() => setBuiltChips((prev) => [...prev, i])}
-                    className={`px-3.5 py-2 rounded-xl border-2 font-bold text-base transition-all ${
+                    className={`px-3.5 py-2 rounded-xl border-2 border-b-4 flex flex-col items-center leading-tight transition-all ${
                       used
-                        ? 'border-slate-200 bg-slate-100 text-slate-300'
-                        : 'border-slate-200 bg-white hover:border-emerald-400 text-slate-800 shadow-xs'
+                        ? 'border-[#E5E7EB] bg-[#F3F4F6] text-transparent select-none'
+                        : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A] text-[#2E140B] active:translate-y-0.5'
                     }`}
                   >
-                    {chip}
+                    {chip.pinyin && (
+                      <span
+                        className={`text-[11px] font-semibold ${
+                          used ? 'text-transparent' : 'text-[#6B7280]'
+                        }`}
+                      >
+                        {chip.pinyin}
+                      </span>
+                    )}
+                    <span className="text-base font-bold">{chip.text}</span>
                   </button>
                 );
               })}
             </div>
+
             {builtChips.length > 0 && !submitted && (
               <button
                 type="button"
                 onClick={() => setBuiltChips([])}
-                className="inline-flex items-center gap-1.5 text-xs font-bold text-slate-500 hover:text-slate-700"
+                className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6B7280] hover:text-[#2E140B]"
               >
                 <RotateCcw className="w-3.5 h-3.5" /> Ulangi susunan
               </button>
@@ -550,11 +771,11 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           </div>
         )}
 
-        {/* Type 5 & 6: SENTENCE_CHOICE / FILL_BLANK / fallback */}
-        {exercise.type !== 'PICTURE_CHOICE' &&
+        {/* Option-based types: SENTENCE_CHOICE / FILL_BLANK / option-based DIALOGUE_COMPLETE / IMAGE_SENTENCE_COMPLETE */}
+        {!usesChipBuilder &&
+          exercise.type !== 'PICTURE_CHOICE' &&
           exercise.type !== 'MATCH_PAIRS' &&
-          exercise.type !== 'PINYIN_KEYBOARD' &&
-          exercise.type !== 'SENTENCE_BUILDER' && (
+          exercise.type !== 'PINYIN_KEYBOARD' && (
             <div className="mt-5 space-y-2.5">
               {shuffledOptions.map((opt) => {
                 const sel = selectedOption === opt;
@@ -564,17 +785,17 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                     ? 'border-emerald-500 bg-emerald-50 text-emerald-900'
                     : sel
                     ? 'border-rose-500 bg-rose-50 text-rose-900'
-                    : 'border-slate-200 bg-white text-slate-500'
+                    : 'border-[#E5E7EB] bg-white text-[#9CA3AF]'
                   : sel
-                  ? 'border-emerald-500 bg-emerald-50 text-emerald-950 ring-2 ring-emerald-200'
-                  : 'border-slate-200 bg-white hover:border-emerald-300 text-slate-800';
+                  ? 'border-[#FF7A1A] bg-[#FFF3E8] text-[#2E140B] ring-2 ring-[#FF7A1A]/20'
+                  : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A]/60 text-[#2E140B]';
                 return (
                   <button
                     key={opt}
                     type="button"
                     disabled={submitted}
                     onClick={() => setSelectedOption(opt)}
-                    className={`w-full text-left rounded-2xl border-2 px-4 py-3.5 font-bold text-base transition-all ${cls}`}
+                    className={`w-full text-left rounded-2xl border-2 border-b-4 px-4 py-3.5 font-bold text-base active:translate-y-0.5 transition-all ${cls}`}
                   >
                     {opt}
                   </button>
@@ -584,14 +805,14 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           )}
       </main>
 
-      {/* Sticky Bottom Action & Feedback Bar (Full-Width 3D Button matching APK) */}
+      {/* Sticky Bottom Action & Feedback Bar */}
       <footer
         className={`sticky bottom-0 z-20 border-t px-4 py-4 ${
           submitted
             ? isCorrect
               ? 'bg-emerald-50 border-emerald-200'
               : 'bg-rose-50 border-rose-200'
-            : 'bg-white border-slate-200'
+            : 'bg-white border-[#E5E7EB]'
         }`}
       >
         <div className="max-w-xl mx-auto flex flex-col gap-3">
@@ -629,8 +850,8 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                   ? 'bg-[#58CC02] hover:bg-[#4DB800] border-[#3E9A00]'
                   : 'bg-rose-500 hover:bg-rose-600 border-rose-700'
                 : canCheck
-                ? 'bg-[#58CC02] hover:bg-[#4DB800] border-[#3E9A00]'
-                : 'bg-slate-300 border-slate-400 cursor-not-allowed'
+                ? 'bg-[#FF7A1A] hover:bg-[#F06D0D] border-[#D95B00]'
+                : 'bg-[#D1D5DB] border-[#9CA3AF] cursor-not-allowed'
             }`}
           >
             {submitted ? (idx + 1 >= exercises.length ? 'SELESAI' : 'LANJUTKAN') : 'PERIKSA'}
