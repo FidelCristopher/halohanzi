@@ -4,12 +4,12 @@ import { IslandWorldMap, type UnitIndexItem } from './IslandWorldMap';
 import { LessonExerciseView, type WebExercise } from './LessonExerciseView';
 
 const HSK_META: Record<number, { label: string; sub: string }> = {
-  1: { label: 'HSK 1: Pemula', sub: '16 Bab · 300 Kosakata' },
-  2: { label: 'HSK 2: Dasar', sub: '14 Bab · 200 Kosakata' },
-  3: { label: 'HSK 3: Menengah', sub: '25 Bab · 500 Kosakata' },
-  4: { label: 'HSK 4: Menengah Atas', sub: '50 Bab · 1000 Kosakata' },
-  5: { label: 'HSK 5: Lanjutan', sub: '80 Bab · 1600 Kosakata' },
-  6: { label: 'HSK 6: Mahir', sub: '90 Bab · 1800 Kosakata' },
+  1: { label: 'HSK 1: Pemula', sub: '16 Bab - 300 Kosakata' },
+  2: { label: 'HSK 2: Dasar', sub: '14 Bab - 200 Kosakata' },
+  3: { label: 'HSK 3: Menengah', sub: '25 Bab - 500 Kosakata' },
+  4: { label: 'HSK 4: Menengah Atas', sub: '50 Bab - 1000 Kosakata' },
+  5: { label: 'HSK 5: Lanjutan', sub: '80 Bab - 1600 Kosakata' },
+  6: { label: 'HSK 6: Mahir', sub: '90 Bab - 1800 Kosakata' },
 };
 
 interface LoadedLesson {
@@ -123,6 +123,15 @@ export const BelajarTab: React.FC = () => {
     return filteredUnits[0] || null;
   }, [filteredUnits, completedParts]);
 
+  const activeUnitStats = useMemo(() => {
+    if (!activeUnit) return { completed: 0, total: 0 };
+    const total = activeUnit.stages.length;
+    const completed = activeUnit.stages.filter((s) =>
+      s.partIds.every((pid) => completedParts.has(`${activeUnit.unitNumber}:${s.stageId}:${pid}`))
+    ).length;
+    return { completed, total };
+  }, [activeUnit, completedParts]);
+
   const handleSelectHsk = (lvl: number) => {
     setHskLevel(lvl);
     setDropdownOpen(false);
@@ -182,89 +191,95 @@ export const BelajarTab: React.FC = () => {
   };
 
   return (
-    <div className="relative min-h-screen w-full max-w-full">
-      {/* Mobile-only top compact stats bar (hidden on lg+ where Right Sidebar shows stats) */}
-      <div className="lg:hidden flex items-center justify-between px-4 pt-3 pb-2 bg-[#FFFDF6]">
-        <span className="text-lg font-black tracking-tight text-[#FF7A1A]">HaloHanzi</span>
-        <div className="inline-flex items-center gap-3 px-3 py-1 rounded-full bg-white border border-[#E5E7EB] text-[#2E140B] font-extrabold text-[13px]">
-          <span className="inline-flex items-center gap-1">
-            <Flame className="w-4 h-4 text-[#FF7A1A] fill-[#FF7A1A]" />
-            <span>1</span>
-          </span>
-          <span className="inline-flex items-center gap-1">
-            <Star className="w-4 h-4 text-[#FFB800] fill-[#FFB800]" />
-            <span>{totalXp}</span>
-          </span>
-        </div>
-      </div>
+    <div className="relative min-h-screen w-full max-w-full bg-white">
+      {/* 1. Sticky Top Area matching HomeScreen.kt: CleanCompactTopBar + CleanStickyChapterHeader */}
+      <div className="sticky top-0 z-30 bg-white/95 backdrop-blur-sm pb-2">
+        {/* CleanCompactTopBar: Left white HSK selector pill | Right Streak & XP pills (on mobile/tablet) */}
+        <div className="flex items-center justify-between px-4 pt-3 pb-2">
+          <div className="relative">
+            <button
+              type="button"
+              onClick={() => setDropdownOpen((o) => !o)}
+              className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-[20px] bg-white border-[1.2px] border-[#F0ECE6] shadow-[0_2px_6px_rgba(46,20,11,0.06)] text-[#FF7A1A] font-extrabold text-[13.5px] hover:bg-[#FFFDF6] transition-colors"
+            >
+              <span>HSK {hskLevel}</span>
+              <ChevronDown
+                className={`w-4 h-4 text-[#FF7A1A] transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
+              />
+            </button>
 
-      {/* Sticky Compact Chapter Banner — HaloHanzi Orange #FF7A1A (no H circle, no bookmark) */}
-      <div className="sticky top-0 z-30 pt-3 md:pt-5 pb-2 px-3 md:px-0 bg-[#FFFDF6]/95 backdrop-blur-sm">
-        <div className="relative rounded-2xl bg-[#FF7A1A] text-white px-4 sm:px-5 py-3.5 shadow-[0_4px_0_#E06008] flex items-center justify-between gap-3">
-          <div className="min-w-0 flex-1">
-            <div className="flex items-center gap-2">
-              {/* HSK Level Dropdown Trigger */}
-              <div className="relative">
-                <button
-                  type="button"
-                  onClick={() => setDropdownOpen((o) => !o)}
-                  className="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-lg bg-white/20 hover:bg-white/30 text-white font-extrabold text-[11.5px] uppercase tracking-wider transition-colors"
-                >
-                  <span>HSK {hskLevel}</span>
-                  <ChevronDown
-                    className={`w-3.5 h-3.5 transition-transform ${dropdownOpen ? 'rotate-180' : ''}`}
-                  />
-                </button>
-
-                {dropdownOpen && (
-                  <div className="absolute left-0 mt-2 w-60 rounded-2xl bg-white shadow-xl border border-[#E5E7EB] py-1.5 z-50 text-[#2E140B]">
-                    <p className="px-4 py-2 text-[10.5px] font-bold tracking-wider uppercase text-[#6B7280] border-b border-[#F3F4F6]">
-                      PILIH TINGKAT HSK
-                    </p>
-                    <div className="p-1.5 space-y-0.5">
-                      {[1, 2, 3, 4, 5, 6].map((lvl) => {
-                        const isSelected = hskLevel === lvl;
-                        const info = HSK_META[lvl];
-                        return (
-                          <button
-                            key={lvl}
-                            type="button"
-                            onClick={() => handleSelectHsk(lvl)}
-                            className={`w-full text-left px-2.5 py-2 rounded-xl flex items-center gap-2 transition-colors ${
-                              isSelected ? 'bg-[#FFF3E8]' : 'hover:bg-[#F3F4F6]'
+            {dropdownOpen && (
+              <div className="absolute left-0 mt-2 w-64 rounded-[20px] bg-white shadow-xl border border-[#FFEBD6] py-1.5 z-50 text-[#2E140B]">
+                <p className="px-4 py-2 text-[10.5px] font-bold tracking-[0.8px] uppercase text-[#6B7280] border-b border-[#FFEBD6]">
+                  PILIH TINGKAT KEMAMPUAN
+                </p>
+                <div className="p-1.5 space-y-0.5">
+                  {[1, 2, 3, 4, 5, 6].map((lvl) => {
+                    const isSelected = hskLevel === lvl;
+                    const info = HSK_META[lvl];
+                    return (
+                      <button
+                        key={lvl}
+                        type="button"
+                        onClick={() => handleSelectHsk(lvl)}
+                        className={`w-full text-left px-2.5 py-2 rounded-[14px] flex items-center gap-2 transition-colors ${
+                          isSelected ? 'bg-[#FFF4E6]' : 'hover:bg-[#FFFDF6]'
+                        }`}
+                      >
+                        <span className="w-4 flex items-center justify-center shrink-0">
+                          {isSelected && <Check className="w-4 h-4 text-[#FF7A1A] stroke-[3]" />}
+                        </span>
+                        <div>
+                          <div
+                            className={`text-[13px] leading-tight ${
+                              isSelected ? 'font-extrabold text-[#FF7A1A]' : 'font-semibold text-[#2E140B]'
                             }`}
                           >
-                            <span className="w-4 flex items-center justify-center shrink-0">
-                              {isSelected && <Check className="w-4 h-4 text-[#FF7A1A] stroke-[3]" />}
-                            </span>
-                            <div>
-                              <div
-                                className={`text-[13px] leading-tight ${
-                                  isSelected ? 'font-extrabold text-[#D95B00]' : 'font-semibold text-[#2E140B]'
-                                }`}
-                              >
-                                {info.label}
-                              </div>
-                              <div className="text-[11px] text-[#6B7280]">{info.sub}</div>
-                            </div>
-                          </button>
-                        );
-                      })}
-                    </div>
-                  </div>
-                )}
+                            {info.label}
+                          </div>
+                          <div className="text-[11px] text-[#6B7280]">{info.sub}</div>
+                        </div>
+                      </button>
+                    );
+                  })}
+                </div>
               </div>
+            )}
+          </div>
 
-              {activeUnit && (
-                <span className="text-[11.5px] font-extrabold uppercase tracking-wider text-white/85">
-                  · BAB {activeUnit.unitNumber}
-                </span>
-              )}
+          {/* Mobile/tablet Streak & XP white pills (hidden on lg+ where Right Sidebar shows them) */}
+          <div className="lg:hidden flex items-center gap-2">
+            <div className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-[20px] bg-white border border-[#F0ECE6] shadow-[0_2px_6px_rgba(46,20,11,0.05)] text-[13px] font-extrabold text-[#2E140B]">
+              <Flame className="w-4 h-4 text-[#FF7A1A] fill-[#FF7A1A]" />
+              <span>1</span>
+            </div>
+            <div className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-[20px] bg-white border border-[#F0ECE6] shadow-[0_2px_6px_rgba(46,20,11,0.05)] text-[13px] font-extrabold text-[#2E140B]">
+              <Star className="w-4 h-4 text-[#FFC933] fill-[#FFC933]" />
+              <span>{totalXp + 120}</span>
+            </div>
+          </div>
+        </div>
+
+        {/* CleanStickyChapterHeader — Exact 1-to-1 APK: rounded-[28px], linear-gradient(#FF7A1A -> #F25444), 26px ExtraBold title, white/22 progress pill */}
+        <div className="px-4 py-1">
+          <div
+            className="w-full rounded-[28px] px-[22px] py-[20px] flex items-center justify-between gap-3 text-white shadow-[0_6px_18px_rgba(242,84,68,0.24)]"
+            style={{
+              background: 'linear-gradient(135deg, #FF7A1A 0%, #F25444 100%)',
+            }}
+          >
+            <div className="min-w-0 flex-1">
+              <p className="text-[13px] font-semibold tracking-[1.4px] uppercase text-white/85 leading-none">
+                HSK {hskLevel} · BAB {activeUnit ? activeUnit.unitNumber : 1}
+              </p>
+              <h2 className="mt-1.5 text-[24px] sm:text-[26px] leading-[30px] font-extrabold text-white line-clamp-2">
+                {activeUnit ? activeUnit.title : HSK_META[hskLevel].label}
+              </h2>
             </div>
 
-            <h2 className="mt-1 text-[17px] sm:text-[18px] font-extrabold leading-snug truncate">
-              {activeUnit ? activeUnit.title : HSK_META[hskLevel].label}
-            </h2>
+            <div className="shrink-0 rounded-[14px] bg-white/22 px-3 py-1.5 text-[15px] font-extrabold text-white">
+              {activeUnitStats.completed}/{activeUnitStats.total}
+            </div>
           </div>
         </div>
       </div>
@@ -274,7 +289,7 @@ export const BelajarTab: React.FC = () => {
           type="button"
           onClick={() => window.scrollTo({ top: 0, behavior: 'smooth' })}
           aria-label="Scroll ke Atas"
-          className="fixed right-5 bottom-24 md:bottom-8 z-30 w-11 h-11 rounded-full bg-[#FF7A1A] hover:bg-[#D95B00] text-white shadow-lg flex items-center justify-center transition-transform active:scale-95"
+          className="fixed right-5 bottom-24 md:bottom-8 z-30 w-11 h-11 rounded-full bg-[#FF7A1A] hover:bg-[#E06008] text-white shadow-lg flex items-center justify-center transition-transform active:scale-95"
         >
           <ArrowUp className="w-5 h-5" />
         </button>
