@@ -132,7 +132,39 @@ export const BelajarTab: React.FC = () => {
   }, []);
 
   const filteredUnits = useMemo(
-    () => index.filter((u) => u.hskLevel === hskLevel),
+    () =>
+      index
+        .filter((u) => u.hskLevel === hskLevel)
+        .map((u) => {
+          const hasStoryQuiz = u.stages.some((s) => s.stageId === 'story_quiz');
+          const hasCheckpoint = u.stages.some((s) => s.stageId === 'chapter_checkpoint');
+          const extraStages = [
+            ...(!hasStoryQuiz
+              ? [
+                  {
+                    stageId: 'story_quiz',
+                    title: `Kuis Cerita Bab ${u.unitNumber}`,
+                    subtitle: `Uji pemahaman konteks & kalimat Bab ${u.unitNumber}`,
+                    partIds: ['part_1'],
+                  },
+                ]
+              : []),
+            ...(!hasCheckpoint
+              ? [
+                  {
+                    stageId: 'chapter_checkpoint',
+                    title: `Review & Checkpoint Bab ${u.unitNumber}`,
+                    subtitle: `Evaluasi gabungan seluruh kosakata Bab ${u.unitNumber}`,
+                    partIds: ['part_1'],
+                  },
+                ]
+              : []),
+          ];
+          return {
+            ...u,
+            stages: [...u.stages, ...extraStages],
+          };
+        }),
     [index, hskLevel]
   );
 
@@ -197,6 +229,56 @@ export const BelajarTab: React.FC = () => {
       const res = await fetch(`/data/curriculum/bab_${unitNumber}.json`);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       const unit: LoadedUnit = await res.json();
+
+      // Handle the 2 APK bonus nodes: Kuis Cerita Bab N & Review & Checkpoint Bab N
+      if (stageId === 'story_quiz' || stageId === 'chapter_checkpoint') {
+        const allExercises: WebExercise[] = [];
+        for (const l of unit.lessons) {
+          for (const p of l.parts) {
+            if (p.exercises.length > 0) {
+              allExercises.push(...p.exercises);
+            }
+          }
+        }
+        if (!allExercises.length) return;
+
+        let selectedExercises: WebExercise[];
+        if (stageId === 'story_quiz') {
+          const contextTypes = new Set([
+            'DIALOGUE_COMPLETE',
+            'SENTENCE_CHOICE',
+            'FILL_BLANK',
+            'SENTENCE_BUILDER',
+          ]);
+          const preferred = allExercises.filter((e) => contextTypes.has(e.type));
+          const pool = preferred.length >= 6 ? preferred : allExercises;
+          selectedExercises = pool.slice(0, 8);
+        } else {
+          // Balanced review across all lessons in the chapter
+          const picked: WebExercise[] = [];
+          for (const l of unit.lessons) {
+            const firstEx = l.parts[0]?.exercises[0];
+            if (firstEx) picked.push(firstEx);
+            const secondEx = l.parts[1]?.exercises[0] || l.parts[0]?.exercises[1];
+            if (secondEx && picked.length < 10) picked.push(secondEx);
+          }
+          selectedExercises = picked.length > 0 ? picked.slice(0, 10) : allExercises.slice(0, 10);
+        }
+
+        setActiveSession({
+          unitNumber,
+          stageId,
+          stageTitle:
+            stageId === 'story_quiz'
+              ? `Kuis Cerita Bab ${unitNumber}`
+              : `Review & Checkpoint Bab ${unitNumber}`,
+          partId: 'part_1',
+          partLabel: 'Bagian 1/1',
+          exercises: selectedExercises,
+        });
+        return;
+      }
+
       const lesson = unit.lessons.find((l) => l.id === stageId) || unit.lessons[0];
       if (!lesson) return;
       const partIdx = Math.max(
