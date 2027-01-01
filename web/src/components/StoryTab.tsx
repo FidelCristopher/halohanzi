@@ -1,8 +1,8 @@
 import React, { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   ArrowLeft,
+  BookOpen,
   CheckCircle2,
-  Clock,
   Languages,
   Pause,
   Play,
@@ -22,7 +22,24 @@ const SPEEDS: PlaybackSpeed[] = [0.8, 1.0, 1.2, 1.4];
 type StoryIndexItem = Omit<Story, 'sentences' | 'questions'> & {
   sentences?: Sentence[];
   questions?: Story['questions'];
+  sentenceCount?: number;
 };
+
+interface HskFilterMeta {
+  label: string;
+  dotBg: string;
+  badgeEmoji: string;
+}
+
+const HSK_FILTER_ITEMS: HskFilterMeta[] = [
+  { label: 'Semua', dotBg: 'bg-[#FF7A1A]/15', badgeEmoji: '📚' },
+  { label: 'HSK 1', dotBg: 'bg-[#25B5BD]/15', badgeEmoji: '🌱' },
+  { label: 'HSK 2', dotBg: 'bg-[#FFC933]/20', badgeEmoji: '☀️' },
+  { label: 'HSK 3', dotBg: 'bg-[#F25444]/15', badgeEmoji: '🔥' },
+  { label: 'HSK 4', dotBg: 'bg-[#7E22CE]/15', badgeEmoji: '🚀' },
+  { label: 'HSK 5', dotBg: 'bg-[#0284C7]/15', badgeEmoji: '⭐' },
+  { label: 'HSK 6', dotBg: 'bg-[#15803D]/15', badgeEmoji: '👑' },
+];
 
 const isCjkChar = (ch: string): boolean => /[\u4e00-\u9fff]/.test(ch);
 
@@ -36,6 +53,19 @@ function getCoverSrc(story: { coverImage?: string; coverImageName?: string }): s
   if (story.coverImage) return story.coverImage;
   if (story.coverImageName) return `/assets/drawable/${story.coverImageName}.jpg`;
   return undefined;
+}
+
+function getBookCoverGradient(level: string): string {
+  switch (level.toUpperCase()) {
+    case 'HSK 1':
+      return 'linear-gradient(180deg, #25B5BD 0%, #0E7C86 100%)';
+    case 'HSK 2':
+      return 'linear-gradient(180deg, #FF7A1A 0%, #E05310 100%)';
+    case 'HSK 3':
+      return 'linear-gradient(180deg, #F25444 0%, #B91C1C 100%)';
+    default:
+      return 'linear-gradient(180deg, #7E22CE 0%, #4C1D95 100%)';
+  }
 }
 
 function buildRubyCells(sentence: Sentence): RubyCell[] {
@@ -73,7 +103,6 @@ export const StoryTab: React.FC = () => {
   const [stories, setStories] = useState<StoryIndexItem[]>([]);
   const [loading, setLoading] = useState(true);
   const [selectedLevel, setSelectedLevel] = useState('Semua');
-  const [selectedCategory, setSelectedCategory] = useState('Semua Topik');
   const [query, setQuery] = useState('');
   const [activeStory, setActiveStory] = useState<Story | null>(null);
   const [loadingStory, setLoadingStory] = useState(false);
@@ -130,7 +159,6 @@ export const StoryTab: React.FC = () => {
     }
   };
 
-  // Level counts matching APK StoryListScreen.kt
   const levelCounts = useMemo(() => {
     const counts: Record<string, number> = { Semua: stories.length };
     for (const s of stories) {
@@ -139,28 +167,16 @@ export const StoryTab: React.FC = () => {
     return counts;
   }, [stories]);
 
-  const hskLevels = useMemo(() => {
-    const base = ['Semua', 'HSK 1', 'HSK 2', 'HSK 3'];
-    for (const lvl of ['HSK 4', 'HSK 5', 'HSK 6']) {
-      if ((levelCounts[lvl] ?? 0) > 0) base.push(lvl);
-    }
-    return base;
+  const visibleHskFilters = useMemo(() => {
+    return HSK_FILTER_ITEMS.filter(
+      (item) => item.label === 'Semua' || (levelCounts[item.label] ?? 0) > 0,
+    );
   }, [levelCounts]);
-
-  const categories = useMemo(() => {
-    const list = ['Semua Topik'];
-    for (const s of stories) {
-      const primary = (s.category.split('&')[0] ?? s.category).trim();
-      if (primary && !list.includes(primary)) list.push(primary);
-    }
-    return list;
-  }, [stories]);
 
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     return stories.filter((s) => {
-      if (selectedLevel !== 'Semua' && s.level.toLowerCase() !== selectedLevel.toLowerCase()) return false;
-      if (selectedCategory !== 'Semua Topik' && !s.category.toLowerCase().includes(selectedCategory.toLowerCase())) {
+      if (selectedLevel !== 'Semua' && s.level.toLowerCase() !== selectedLevel.toLowerCase()) {
         return false;
       }
       if (!q) return true;
@@ -168,14 +184,15 @@ export const StoryTab: React.FC = () => {
         s.titleHanzi.toLowerCase().includes(q) ||
         s.titlePinyin.toLowerCase().includes(q) ||
         s.titleTranslation.toLowerCase().includes(q) ||
-        s.description.toLowerCase().includes(q)
+        s.description.toLowerCase().includes(q) ||
+        s.category.toLowerCase().includes(q)
       );
     });
-  }, [stories, selectedLevel, selectedCategory, query]);
+  }, [stories, selectedLevel, query]);
 
   if (loadingStory) {
     return (
-      <div className="max-w-3xl mx-auto py-16 text-center text-slate-500 font-medium">
+      <div className="max-w-3xl mx-auto py-16 text-center text-[#7A6E67] font-bold">
         Memuat cerita...
       </div>
     );
@@ -194,148 +211,193 @@ export const StoryTab: React.FC = () => {
   }
 
   return (
-    <div className="space-y-6">
-      {/* Header Pustaka Cerita Mandarin — Sky-Blue Gradient to Cream-White + Soft Clouds (1-to-1 APK) */}
-      <div className="relative overflow-hidden rounded-[24px] bg-gradient-to-b from-[#BAE6FD] via-[#E0F2FE] to-[#F8FBF5] border border-[#CCE7F5] px-5 sm:px-8 pt-7 pb-6 shadow-sm">
+    <div className="space-y-6 pb-10">
+      {/* Header Cerita — Morning Sky Gradient fading seamlessly to Pure White + Soft Clouds (1-to-1 StoryListScreen.kt) */}
+      <div className="relative overflow-hidden rounded-[26px] bg-gradient-to-b from-[#C8E9FF] via-[#E6F5FF] to-white border border-[#F0E4D7] px-6 pt-7 pb-6 shadow-sm">
         {/* Soft Decorative Clouds */}
-        <div className="pointer-events-none absolute -top-6 right-8 w-36 h-16 rounded-full bg-white/60 blur-xl" />
-        <div className="pointer-events-none absolute top-10 left-12 w-28 h-12 rounded-full bg-white/50 blur-lg" />
+        <div className="pointer-events-none absolute -top-5 left-10 w-32 h-14 rounded-full bg-white/70 blur-lg" />
+        <div className="pointer-events-none absolute top-4 right-10 w-40 h-16 rounded-full bg-white/65 blur-xl" />
+        <div className="pointer-events-none absolute bottom-10 left-1/3 w-28 h-12 rounded-full bg-white/55 blur-lg" />
 
-        <div className="relative z-10 space-y-4">
+        <div className="relative z-10 space-y-5">
           <div>
-            <h2 className="text-2xl sm:text-3xl font-extrabold text-[#0C4A6E] tracking-tight">
-              Pustaka Cerita Mandarin
+            <h2 className="text-[30px] font-extrabold text-[#2E140B] tracking-tight leading-tight">
+              Cerita
             </h2>
-            <p className="text-sm text-slate-600 mt-1">
-              Baca cerita seru dengan audio native, Pinyin penuh, dan kuis pemahaman.
+            <p className="text-[13.5px] font-medium text-[#7A6E67] mt-1">
+              Temukan cerita Mandarin favoritmu dengan audio native &amp; Pinyin
             </p>
           </div>
 
-          {/* White Pill Search Bar */}
-          <div className="relative max-w-xl">
-            <Search className="w-4 h-4 text-slate-400 absolute left-4 top-1/2 -translate-y-1/2" />
+          {/* Solid White Pill Search Bar (HaloBorder + HaloEspresso icon + HaloOrange focus) */}
+          <div className="relative">
+            <Search className="w-5 h-5 text-[#2E140B] absolute left-4 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
-              placeholder="Cari judul cerita, Hanzi, atau Pinyin..."
-              className="w-full pl-11 pr-10 py-3 rounded-full bg-white border border-sky-100 shadow-sm text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-300"
+              placeholder="Cari judul cerita & topik..."
+              className="w-full pl-12 pr-10 py-3 rounded-full bg-white border border-[#F0E4D7] shadow-sm text-sm font-semibold text-[#2E140B] placeholder:text-[#7A6E67] placeholder:font-normal focus:outline-none focus:ring-2 focus:ring-[#FF7A1A]/35 focus:border-[#FF7A1A]"
             />
             {query && (
               <button
                 type="button"
                 onClick={() => setQuery('')}
-                className="absolute right-3.5 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#7A6E67] hover:text-[#2E140B]"
                 aria-label="Hapus pencarian"
               >
                 <X className="w-4 h-4" />
               </button>
             )}
           </div>
-
-          {/* HSK Level Filter Pills with Count Badges */}
-          <div className="flex items-center gap-2 overflow-x-auto pb-1">
-            {hskLevels.map((lvl) => {
-              const active = selectedLevel === lvl;
-              const count = levelCounts[lvl] ?? 0;
-              return (
-                <button
-                  key={lvl}
-                  type="button"
-                  onClick={() => setSelectedLevel(lvl)}
-                  className={`px-4 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition-all border ${
-                    active
-                      ? 'bg-[#0284C7] text-white border-[#0284C7] shadow-sm'
-                      : 'bg-white/90 text-slate-700 border-sky-100 hover:bg-white'
-                  }`}
-                >
-                  {lvl} ({count})
-                </button>
-              );
-            })}
-          </div>
-
-          {/* Topic Chips with Rose-Pink Active Pill (1-to-1 APK) */}
-          <div className="flex items-center gap-2 overflow-x-auto pb-1">
-            {categories.map((cat) => {
-              const active = selectedCategory === cat;
-              return (
-                <button
-                  key={cat}
-                  type="button"
-                  onClick={() => setSelectedCategory(cat)}
-                  className={`px-3.5 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition-all border ${
-                    active
-                      ? 'bg-[#FCE7F3] text-[#BE185D] border-[#F9A8D4] shadow-sm'
-                      : 'bg-white/80 text-slate-600 border-slate-200/80 hover:bg-white'
-                  }`}
-                >
-                  {cat}
-                </button>
-              );
-            })}
-          </div>
         </div>
       </div>
 
-      {/* ModernStoryCard Grid (1 col Mobile / 2 col Tablet / 3 col Laptop) */}
+      {/* Horizontal HSK Level Filter Pills — Exact StoryListScreen.kt (HaloSoftYellow + HaloOrange active) */}
+      <div className="flex items-center gap-3 overflow-x-auto no-scrollbar pb-1 px-1">
+        {visibleHskFilters.map((item) => {
+          const isSelected = selectedLevel.toLowerCase() === item.label.toLowerCase();
+          return (
+            <button
+              key={item.label}
+              type="button"
+              onClick={() => setSelectedLevel(item.label)}
+              className={`inline-flex items-center gap-2 px-4 py-2 rounded-full text-[13px] whitespace-nowrap transition-all border ${
+                isSelected
+                  ? 'bg-[#FFEFB5] text-[#2E140B] border-[#FF7A1A] border-[1.5px] font-extrabold shadow-sm'
+                  : 'bg-white text-[#2E140B] border-[#F0E4D7] font-bold hover:bg-[#FFF5EA]'
+              }`}
+            >
+              <span
+                className={`w-6 h-6 rounded-full flex items-center justify-center text-[13px] ${item.dotBg}`}
+              >
+                {item.badgeEmoji}
+              </span>
+              <span>{item.label}</span>
+            </button>
+          );
+        })}
+      </div>
+
+      {/* Section Header */}
+      <div className="flex items-center justify-between px-1">
+        <h3 className="text-[18px] font-extrabold text-[#2E140B]">
+          {selectedLevel === 'Semua'
+            ? `Cerita Populer (${filtered.length})`
+            : `Cerita ${selectedLevel} (${filtered.length})`}
+        </h3>
+        {(selectedLevel !== 'Semua' || query.trim() !== '') && (
+          <button
+            type="button"
+            onClick={() => {
+              setSelectedLevel('Semua');
+              setQuery('');
+            }}
+            className="text-[13px] font-bold text-[#E06008] underline underline-offset-2 hover:text-[#FF7A1A]"
+          >
+            Lihat semua
+          </button>
+        )}
+      </div>
+
+      {/* Book Cover Library Grid (2 cols Mobile / 3 cols Tablet+ — 1-to-1 BookCoverStoryCard) */}
       {loading ? (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-7 px-1">
           {Array.from({ length: 6 }).map((_, i) => (
-            <div key={i} className="h-64 rounded-3xl bg-white border border-slate-200/70 animate-pulse" />
+            <div key={i} className="space-y-3">
+              <div className="aspect-[0.76] rounded-tl-[6px] rounded-bl-[6px] rounded-tr-[16px] rounded-br-[16px] bg-[#FFF5EA] border border-[#F0E4D7] animate-pulse" />
+              <div className="h-4 w-4/5 rounded bg-[#FFF5EA] animate-pulse" />
+              <div className="h-3 w-1/2 rounded bg-[#FFF5EA] animate-pulse" />
+            </div>
           ))}
         </div>
       ) : filtered.length === 0 ? (
-        <div className="bg-white rounded-3xl border border-slate-200/80 p-10 text-center">
-          <p className="text-4xl mb-3">📚</p>
-          <p className="font-bold text-slate-800">Belum ada cerita yang cocok</p>
-          <p className="text-sm text-slate-500 mt-1">
-            Coba ubah filter level HSK, topik, atau kata kunci pencarian.
+        <div className="bg-white rounded-[22px] border border-[#F0E4D7] p-10 text-center shadow-sm">
+          <p className="text-4xl mb-2">📚</p>
+          <p className="font-extrabold text-[#2E140B]">Belum ada cerita di filter ini</p>
+          <p className="text-sm text-[#7A6E67] mt-1">
+            Coba pilih level HSK lain atau hapus kata pencarian.
           </p>
         </div>
       ) : (
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-2 sm:grid-cols-3 gap-x-5 gap-y-7 px-1">
           {filtered.map((story) => {
             const coverSrc = getCoverSrc(story);
+            const sentenceTotal = story.sentences?.length ?? story.sentenceCount ?? 0;
             return (
               <button
                 key={story.id}
                 type="button"
                 onClick={() => openStory(story)}
-                className="group text-left bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm hover:shadow-md hover:border-sky-200 transition-all flex flex-col"
+                className="group text-left flex flex-col focus:outline-none"
               >
-                <div className="h-40 w-full bg-gradient-to-br from-sky-50 to-slate-100 relative overflow-hidden flex items-center justify-center">
+                {/* Vertical Book Cover with Spine Shadow + Top-Right Peach Ribbon Tag */}
+                <div
+                  className="relative w-full aspect-[0.76] rounded-tl-[6px] rounded-bl-[6px] rounded-tr-[16px] rounded-br-[16px] overflow-hidden shadow-[0_6px_16px_rgba(46,20,11,0.16)] group-hover:shadow-[0_10px_24px_rgba(46,20,11,0.22)] group-hover:-translate-y-0.5 transition-all"
+                  style={{ background: getBookCoverGradient(story.level) }}
+                >
                   {coverSrc ? (
-                    <img
-                      src={coverSrc}
-                      alt={story.titleTranslation}
-                      loading="lazy"
-                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                      onError={(e) => {
-                        (e.currentTarget as HTMLImageElement).style.display = 'none';
-                      }}
-                    />
+                    <>
+                      <img
+                        src={coverSrc}
+                        alt={story.titleTranslation}
+                        loading="lazy"
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                        onError={(e) => {
+                          (e.currentTarget as HTMLImageElement).style.display = 'none';
+                        }}
+                      />
+                      {/* Bottom scrim so Hanzi title is always crisp */}
+                      <div
+                        className="absolute inset-x-0 bottom-0 h-[48%]"
+                        style={{
+                          background:
+                            'linear-gradient(180deg, rgba(30,16,8,0) 0%, rgba(30,16,8,0.82) 100%)',
+                        }}
+                      />
+                    </>
                   ) : (
-                    <span className="text-5xl">{story.coverEmoji || '📖'}</span>
+                    <div className="w-full h-full flex items-center justify-center -translate-y-3">
+                      <span className="text-5xl">{story.coverEmoji || '📖'}</span>
+                    </div>
                   )}
-                  <span className="absolute top-3 left-3 px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-white/95 text-[#0284C7] shadow-sm">
+
+                  {/* Left Book Spine 3D Shadow Strip */}
+                  <div
+                    className="pointer-events-none absolute inset-y-0 left-0 w-3"
+                    style={{
+                      background:
+                        'linear-gradient(90deg, rgba(0,0,0,0.24) 0%, rgba(255,255,255,0.16) 40%, rgba(0,0,0,0.10) 70%, rgba(0,0,0,0) 100%)',
+                    }}
+                  />
+
+                  {/* Top-Right Peach Ribbon Tag (HSK Level) */}
+                  <span className="absolute top-3 right-0 px-2.5 py-1 rounded-l-[8px] bg-[#FDE6C4] text-[#2E140B] text-[10.5px] font-extrabold shadow-sm">
                     {story.level}
                   </span>
-                  <span className="absolute top-3 right-3 px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-slate-900/75 text-white flex items-center gap-1">
-                    <Clock className="w-3 h-3" /> {story.estimatedReadMinutes} mnt
-                  </span>
+
+                  {/* Large Hanzi Title on Book Cover Bottom */}
+                  <div className="absolute inset-x-0 bottom-0 pl-3.5 pr-2.5 pb-2.5">
+                    <p className="font-hanzi text-[16px] font-extrabold text-white leading-snug line-clamp-2 drop-shadow-sm">
+                      {story.titleHanzi}
+                    </p>
+                  </div>
                 </div>
-                <div className="p-4 flex-1 flex flex-col">
-                  <p className="font-hanzi font-bold text-lg text-slate-900 line-clamp-1">
-                    {story.titleHanzi}
-                  </p>
-                  <p className="text-xs font-medium text-[#0284C7] mt-0.5 line-clamp-1">
-                    {story.titlePinyin}
-                  </p>
-                  <p className="text-sm font-semibold text-slate-700 mt-1 line-clamp-1">
-                    {story.titleTranslation}
-                  </p>
-                  <p className="text-xs text-slate-500 mt-2 line-clamp-2 flex-1">{story.description}</p>
+
+                {/* Indonesian Title Below Cover */}
+                <p className="mt-3 text-[13.5px] font-extrabold text-[#2E140B] leading-snug line-clamp-2 group-hover:text-[#E06008] transition-colors">
+                  {story.titleTranslation}
+                </p>
+
+                {/* Small Icon + Duration / Sentences Subtitle */}
+                <div className="mt-1.5 flex items-center gap-1.5">
+                  <span className="w-[18px] h-[18px] rounded-full bg-[#FFEFB5] flex items-center justify-center shrink-0">
+                    <BookOpen className="w-2.5 h-2.5 text-[#FF7A1A]" />
+                  </span>
+                  <span className="text-[11.5px] font-semibold text-[#7A6E67] truncate">
+                    {story.estimatedReadMinutes} mnt
+                    {sentenceTotal > 0 ? ` · ${sentenceTotal} kalimat` : ''}
+                  </span>
                 </div>
               </button>
             );
@@ -446,11 +508,11 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
   return (
     <div className="max-w-3xl mx-auto space-y-5 pb-36">
       {/* Sticky Reader Header — Exact APK Parity (Back + 拼 Pinyin + Translate icon) */}
-      <div className="sticky top-0 z-30 bg-[#F8FBF5]/95 backdrop-blur-md py-3 -mx-2 px-2 flex items-center justify-between gap-2 border-b border-[#CCE7F5]">
+      <div className="sticky top-0 z-30 bg-white/95 backdrop-blur-md py-3 -mx-2 px-2 flex items-center justify-between gap-2 border-b border-[#F0E4D7]">
         <button
           type="button"
           onClick={onBack}
-          className="inline-flex items-center gap-1.5 px-3 py-2 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-bold text-slate-700 hover:bg-slate-50 shadow-sm"
+          className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full bg-white border border-[#F0E4D7] text-xs sm:text-sm font-extrabold text-[#2E140B] hover:bg-[#FFF5EA] shadow-sm transition-colors"
         >
           <ArrowLeft className="w-4 h-4" /> Kembali
         </button>
@@ -459,10 +521,10 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
           <button
             type="button"
             onClick={() => setShowPinyin((v) => !v)}
-            className={`px-3.5 py-1.5 rounded-full text-xs font-bold border transition-all ${
+            className={`px-3.5 py-1.5 rounded-full text-xs font-extrabold border transition-all ${
               showPinyin
-                ? 'bg-[#E0F2FE] text-[#0284C7] border-sky-200'
-                : 'bg-white text-slate-500 border-slate-200'
+                ? 'bg-[#FFEFB5] text-[#2E140B] border-[#FF7A1A]'
+                : 'bg-white text-[#7A6E67] border-[#F0E4D7]'
             }`}
           >
             拼 Pinyin
@@ -473,8 +535,8 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
             aria-label="Toggle Terjemahan"
             className={`w-9 h-9 rounded-full flex items-center justify-center border transition-all ${
               showTranslation
-                ? 'bg-[#E0F2FE] text-[#0284C7] border-sky-200'
-                : 'bg-white text-slate-500 border-slate-200'
+                ? 'bg-[#25B5BD]/15 text-[#0E7C86] border-[#25B5BD]'
+                : 'bg-white text-[#7A6E67] border-[#F0E4D7]'
             }`}
           >
             <Languages className="w-4 h-4" />
@@ -483,9 +545,9 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
       </div>
 
       {/* Cover Banner + Story Title Card */}
-      <div className="bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-sm">
+      <div className="bg-white rounded-3xl border border-[#F0E4D7] overflow-hidden shadow-sm">
         {coverSrc && (
-          <div className="h-44 sm:h-52 w-full bg-slate-100 overflow-hidden">
+          <div className="h-44 sm:h-52 w-full bg-[#FFF5EA] overflow-hidden">
             <img
               src={coverSrc}
               alt={story.titleTranslation}
@@ -497,16 +559,18 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
           </div>
         )}
         <div className="p-5 sm:p-6">
-          <div className="flex items-center gap-2 text-xs font-bold text-[#0284C7]">
-            <span className="px-2.5 py-0.5 rounded-full bg-[#E0F2FE]">{story.level}</span>
-            <span className="text-slate-300">•</span>
-            <span className="text-slate-500">{story.category}</span>
+          <div className="flex items-center gap-2 text-xs font-extrabold">
+            <span className="px-2.5 py-0.5 rounded-full bg-[#FFEFB5] text-[#2E140B]">
+              {story.level}
+            </span>
+            <span className="text-[#F0E4D7]">•</span>
+            <span className="text-[#7A6E67]">{story.category}</span>
           </div>
-          <h2 className="font-hanzi text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
+          <h2 className="font-hanzi text-2xl sm:text-3xl font-extrabold text-[#2E140B] mt-2">
             {story.titleHanzi}
           </h2>
-          <p className="text-sm font-medium text-[#0284C7] mt-1">{story.titlePinyin}</p>
-          <p className="text-base font-semibold text-slate-700 mt-1">{story.titleTranslation}</p>
+          <p className="text-sm font-bold text-[#25B5BD] mt-1">{story.titlePinyin}</p>
+          <p className="text-base font-bold text-[#2E140B]/80 mt-1">{story.titleTranslation}</p>
         </div>
       </div>
 
@@ -520,8 +584,8 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
               key={sent.id}
               className={`bg-white rounded-3xl border p-5 transition-all ${
                 isPlaying
-                  ? 'border-sky-400 ring-2 ring-sky-100 shadow-md bg-sky-50/20'
-                  : 'border-slate-200/80 shadow-sm'
+                  ? 'border-[#25B5BD] ring-2 ring-[#25B5BD]/20 shadow-md bg-[#25B5BD]/[0.04]'
+                  : 'border-[#F0E4D7] shadow-sm'
               }`}
             >
               <div className="flex items-start justify-between gap-3">
@@ -529,7 +593,9 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
                   <div className="flex items-center gap-2">
                     <span
                       className={`w-6 h-6 rounded-full text-xs font-extrabold flex items-center justify-center ${
-                        isPlaying ? 'bg-[#0284C7] text-white' : 'bg-slate-100 text-slate-500'
+                        isPlaying
+                          ? 'bg-[#25B5BD] text-white'
+                          : 'bg-[#FFF5EA] text-[#7A6E67] border border-[#F0E4D7]'
                       }`}
                     >
                       {idx + 1}
@@ -552,18 +618,18 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
                               : undefined
                           }
                           className={`inline-flex flex-col items-center px-0.5 rounded-lg transition-colors ${
-                            clickable ? 'cursor-pointer hover:bg-sky-100/70' : ''
-                          } ${isPlaying ? 'text-[#0284C7]' : 'text-slate-900'}`}
+                            clickable ? 'cursor-pointer hover:bg-[#FFEFB5]/70' : ''
+                          } ${isPlaying ? 'text-[#0E7C86]' : 'text-[#2E140B]'}`}
                         >
                           {showPinyin && (
-                            <span className="text-[11px] font-medium text-[#0284C7]/90 h-3.5 leading-none mb-1">
+                            <span className="text-[11px] font-bold text-[#25B5BD] h-3.5 leading-none mb-1">
                               {cell.pinyin}
                             </span>
                           )}
                           <span
                             className={`font-hanzi text-xl sm:text-2xl ${
                               clickable
-                                ? 'underline decoration-sky-300 decoration-dotted underline-offset-4'
+                                ? 'underline decoration-[#FF7A1A]/50 decoration-dotted underline-offset-4'
                                 : ''
                             }`}
                           >
@@ -575,21 +641,21 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
                   </div>
 
                   {showTranslation && (
-                    <p className="text-sm text-slate-600 leading-relaxed pt-2 border-t border-slate-100">
+                    <p className="text-sm text-[#7A6E67] font-medium leading-relaxed pt-2 border-t border-[#F0E4D7]/70">
                       {sent.translation}
                     </p>
                   )}
                 </div>
 
-                {/* Per-Sentence Speaker Button */}
+                {/* Per-Sentence Teal #25B5BD Speaker Button */}
                 <button
                   type="button"
                   onClick={() => (isPlaying ? stopAll() : playAtIndex(idx, false))}
                   aria-label={isPlaying ? 'Hentikan audio' : 'Putar audio kalimat'}
                   className={`w-10 h-10 rounded-full shrink-0 flex items-center justify-center transition-all ${
                     isPlaying
-                      ? 'bg-[#22C55E] text-white shadow-sm'
-                      : 'bg-sky-50 text-[#0284C7] hover:bg-sky-100'
+                      ? 'bg-[#25B5BD] text-white shadow-md shadow-[#25B5BD]/30'
+                      : 'bg-[#25B5BD]/15 text-[#0E7C86] hover:bg-[#25B5BD]/25'
                   }`}
                 >
                   <Volume2 className="w-4 h-4" />
@@ -602,17 +668,17 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
 
       {/* Selected Vocab Popup */}
       {selectedToken && (
-        <div className="fixed bottom-44 md:bottom-28 right-4 left-4 md:left-auto md:w-96 z-50 bg-slate-900 text-white rounded-3xl p-4 shadow-xl flex items-center justify-between gap-3">
+        <div className="fixed bottom-44 md:bottom-28 right-4 left-4 md:left-auto md:w-96 z-50 bg-[#2E140B] text-white rounded-3xl p-4 shadow-xl flex items-center justify-between gap-3">
           <div>
             <p className="font-hanzi text-xl font-bold">{selectedToken.hanzi}</p>
-            <p className="text-xs text-amber-300 font-medium">{selectedToken.pinyin}</p>
-            <p className="text-sm text-slate-200 mt-0.5">{selectedToken.translation}</p>
+            <p className="text-xs text-[#FFC933] font-bold">{selectedToken.pinyin}</p>
+            <p className="text-sm text-[#FFF5EA] mt-0.5">{selectedToken.translation}</p>
           </div>
           <div className="flex items-center gap-2">
             <button
               type="button"
               onClick={() => storyAudioPlayer.speakText(selectedToken.hanzi, speed)}
-              className="w-9 h-9 rounded-xl bg-white/15 hover:bg-white/25 flex items-center justify-center"
+              className="w-9 h-9 rounded-xl bg-[#25B5BD] hover:bg-[#0E7C86] text-white flex items-center justify-center"
               aria-label="Ucapkan kata"
             >
               <Volume2 className="w-4 h-4" />
@@ -620,7 +686,7 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
             <button
               type="button"
               onClick={() => setSelectedToken(null)}
-              className="px-3 py-1.5 rounded-xl bg-white/10 hover:bg-white/20 text-xs font-bold"
+              className="px-3 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold"
             >
               Tutup
             </button>
@@ -630,13 +696,13 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
 
       {/* Comprehension Questions */}
       {story.questions.length > 0 && (
-        <section className="bg-white rounded-3xl border border-slate-200/80 p-6 space-y-5 shadow-sm">
+        <section className="bg-white rounded-3xl border border-[#F0E4D7] p-6 space-y-5 shadow-sm">
           <div className="flex items-center justify-between">
-            <h3 className="font-extrabold text-lg text-slate-900 flex items-center gap-2">
-              <CheckCircle2 className="w-5 h-5 text-jade-600" /> Kuis Pemahaman
+            <h3 className="font-extrabold text-lg text-[#2E140B] flex items-center gap-2">
+              <CheckCircle2 className="w-5 h-5 text-[#25B5BD]" /> Kuis Pemahaman
             </h3>
             {completedBanner && (
-              <span className="text-xs font-bold text-jade-600 bg-jade-50 px-3 py-1 rounded-full">
+              <span className="text-xs font-extrabold text-[#0E7C86] bg-[#25B5BD]/15 px-3 py-1 rounded-full">
                 +25 XP Selesai!
               </span>
             )}
@@ -645,17 +711,22 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
             const chosen = answers[q.id];
             return (
               <div key={q.id} className="space-y-2.5">
-                <p className="font-semibold text-sm text-slate-800">
+                <p className="font-bold text-sm text-[#2E140B]">
                   {qi + 1}. {q.questionText}
                 </p>
                 <div className="grid grid-cols-1 gap-2">
                   {q.options.map((opt, oi) => {
                     const isSelected = chosen === oi;
                     const isCorrect = oi === q.correctAnswerIndex;
-                    let cls = 'bg-slate-50 border-slate-200 text-slate-700 hover:bg-slate-100';
+                    let cls =
+                      'bg-[#FFF5EA]/50 border-[#F0E4D7] text-[#2E140B] hover:bg-[#FFF5EA]';
                     if (chosen !== undefined) {
-                      if (isCorrect) cls = 'bg-jade-50 border-jade-500 text-jade-700 font-semibold';
-                      else if (isSelected) cls = 'bg-[#FFE4E6] border-[#F43F5E] text-[#BE123C]';
+                      if (isCorrect)
+                        cls =
+                          'bg-[#25B5BD]/15 border-[#25B5BD] text-[#0E7C86] font-bold';
+                      else if (isSelected)
+                        cls =
+                          'bg-[#FFE4E6] border-[#F25444] text-[#BE123C] font-semibold';
                     }
                     return (
                       <button
@@ -670,7 +741,7 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
                   })}
                 </div>
                 {chosen !== undefined && q.explanation && (
-                  <p className="text-xs text-slate-500 bg-slate-50 px-3.5 py-2 rounded-xl">
+                  <p className="text-xs text-[#7A6E67] bg-[#FFF5EA] px-3.5 py-2 rounded-xl border border-[#F0E4D7]">
                     {q.explanation}
                   </p>
                 )}
@@ -680,30 +751,32 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
         </section>
       )}
 
-      {/* Fixed Bottom Audio Player Bar — Exact APK Parity (Centered Full-Width) */}
-      <div className="fixed bottom-20 inset-x-0 z-30 px-3 sm:px-6 pointer-events-none">
-        <div className="pointer-events-auto max-w-2xl mx-auto bg-white/95 backdrop-blur-md border border-[#CCE7F5] shadow-[0_8px_24px_rgba(12,74,110,0.14)] rounded-[24px] px-4 sm:px-6 py-3 space-y-2.5">
-          {/* Light-Blue Progress Bar */}
+      {/* Fixed Bottom Audio Player Bar — Teal #25B5BD Play Button + Warm HaloHanzi Styling */}
+      <div className="fixed bottom-20 lg:bottom-6 inset-x-0 z-30 px-3 sm:px-6 pointer-events-none">
+        <div className="pointer-events-auto max-w-2xl mx-auto bg-white/95 backdrop-blur-md border border-[#F0E4D7] shadow-[0_8px_24px_rgba(46,20,11,0.14)] rounded-[24px] px-4 sm:px-6 py-3 space-y-2.5">
+          {/* Teal Progress Bar */}
           <div className="flex items-center gap-3">
-            <span className="text-[11px] font-bold text-slate-400 w-9 text-right">
+            <span className="text-[11px] font-bold text-[#7A6E67] w-9 text-right">
               {playingIdx !== null ? playingIdx + 1 : 0}/{story.sentences.length}
             </span>
-            <div className="flex-1 h-2 bg-sky-100 rounded-full overflow-hidden">
+            <div className="flex-1 h-2 bg-[#FFF5EA] rounded-full overflow-hidden">
               <div
-                className="h-full bg-[#38BDF8] rounded-full transition-all duration-300"
+                className="h-full bg-[#25B5BD] rounded-full transition-all duration-300"
                 style={{ width: `${progressRatio}%` }}
               />
             </div>
           </div>
 
-          {/* Controls: Repeat | Prev | Large Green Play/Pause | Next | Cream-Yellow Speed Pill */}
+          {/* Controls: Repeat | Prev | Large Teal #25B5BD Play/Pause | Next | Soft Yellow Speed Pill */}
           <div className="flex items-center justify-between">
             <button
               type="button"
               onClick={() => setIsLooping((v) => !v)}
               aria-label="Ulangi cerita"
               className={`w-9 h-9 rounded-full flex items-center justify-center transition-all ${
-                isLooping ? 'bg-[#E0F2FE] text-[#0284C7]' : 'text-slate-400 hover:bg-slate-100'
+                isLooping
+                  ? 'bg-[#25B5BD]/15 text-[#25B5BD]'
+                  : 'text-[#7A6E67] hover:bg-[#FFF5EA]'
               }`}
             >
               <Repeat className="w-4 h-4" />
@@ -714,16 +787,18 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
                 type="button"
                 onClick={() => playAtIndex(Math.max(0, (playingIdx ?? 0) - 1), isPlayingAll)}
                 aria-label="Kalimat sebelumnya"
-                className="w-9 h-9 rounded-full text-slate-600 hover:bg-slate-100 flex items-center justify-center"
+                className="w-9 h-9 rounded-full text-[#2E140B] hover:bg-[#FFF5EA] flex items-center justify-center"
               >
                 <SkipBack className="w-5 h-5" />
               </button>
 
               <button
                 type="button"
-                onClick={() => (isPlayingAll || playingIdx !== null ? stopAll() : playAtIndex(0, true))}
+                onClick={() =>
+                  isPlayingAll || playingIdx !== null ? stopAll() : playAtIndex(0, true)
+                }
                 aria-label={isPlayingAll || playingIdx !== null ? 'Jeda' : 'Putar semua'}
-                className="w-12 h-12 rounded-full bg-[#22C55E] hover:bg-[#16A34A] text-white shadow-md shadow-emerald-500/30 flex items-center justify-center transition-transform active:scale-95"
+                className="w-12 h-12 rounded-full bg-[#25B5BD] hover:bg-[#0E7C86] text-white shadow-md shadow-[#25B5BD]/35 flex items-center justify-center transition-transform active:scale-95"
               >
                 {isPlayingAll || playingIdx !== null ? (
                   <Pause className="w-5 h-5" />
@@ -735,10 +810,13 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
               <button
                 type="button"
                 onClick={() =>
-                  playAtIndex(Math.min(story.sentences.length - 1, (playingIdx ?? -1) + 1), isPlayingAll)
+                  playAtIndex(
+                    Math.min(story.sentences.length - 1, (playingIdx ?? -1) + 1),
+                    isPlayingAll,
+                  )
                 }
                 aria-label="Kalimat berikutnya"
-                className="w-9 h-9 rounded-full text-slate-600 hover:bg-slate-100 flex items-center justify-center"
+                className="w-9 h-9 rounded-full text-[#2E140B] hover:bg-[#FFF5EA] flex items-center justify-center"
               >
                 <SkipForward className="w-5 h-5" />
               </button>
@@ -747,7 +825,7 @@ const StoryReaderView: React.FC<StoryReaderViewProps> = ({ story, onBack }) => {
             <button
               type="button"
               onClick={cycleSpeed}
-              className="px-3 py-1.5 rounded-full bg-[#FEF3C7] text-[#B45309] border border-[#FDE68A] text-xs font-extrabold hover:bg-amber-200/70 transition-colors"
+              className="px-3 py-1.5 rounded-full bg-[#FFEFB5] text-[#2E140B] border border-[#FFD88A] text-xs font-extrabold hover:bg-[#FFE48A] transition-colors"
             >
               {speed.toFixed(1)}X
             </button>

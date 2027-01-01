@@ -2,12 +2,31 @@
 @tailwind components;
 @tailwind utilities;
 
+:root {
+  --halo-orange: #FF7A1A;
+  --halo-orange-dark: #E06008;
+  --halo-coral: #F25444;
+  --halo-sunny: #FFC933;
+  --halo-soft-yellow: #FFEFB5;
+  --halo-teal: #25B5BD;
+  --halo-teal-dark: #0E7C86;
+  --halo-espresso: #2E140B;
+  --halo-muted: #7A6E67;
+  --halo-peach: #FFEBD6;
+  --halo-peach-light: #FFF5EA;
+  --halo-border: #F0E4D7;
+  --halo-canvas: #FFFFFF;
+}
+
 @layer base {
   html,
   body,
   #root {
     height: 100%;
     font-family: 'Nunito', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
+    background-color: var(--halo-canvas);
+    color: var(--halo-espresso);
+    -webkit-font-smoothing: antialiased;
   }
 
   html,
@@ -15,6 +34,19 @@
     overflow-x: hidden;
     max-width: 100vw;
   }
+}
+
+.font-hanzi {
+  font-family: 'Noto Sans SC', 'Nunito', 'PingFang SC', 'Microsoft YaHei', sans-serif;
+}
+
+/* Subtle horizontal pill scrollbar hiding */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
 
 /* Safe area padding for iOS bottom bar */
