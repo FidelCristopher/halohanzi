@@ -7,7 +7,6 @@ import {
   Shuffle,
   Star,
   Trophy,
-  X,
 } from 'lucide-react';
 
 export interface StageSummary {
@@ -39,13 +38,13 @@ const CLEAN_PATH_X_FRACTIONS = [0.74, 0.28, 0.72, 0.26, 0.70, 0.30, 0.68, 0.32];
 const CLEAN_NODE_ROW_HEIGHT = 122;
 const PATH_VIEWBOX_WIDTH = 400;
 
-function getLockedStageIcon(stageIndex: number, totalStages: number) {
-  if (stageIndex === totalStages - 1) return Trophy;
-  if (stageIndex === 0) return GraduationCap;
-  if (stageIndex % 4 === 1) return Dumbbell;
-  if (stageIndex % 4 === 2) return Shuffle;
-  if (stageIndex % 4 === 3) return BookOpen;
-  return Star;
+function getStageMeta(stageIndex: number, totalStages: number) {
+  if (stageIndex === totalStages - 1) return { Icon: Trophy, category: 'REVIEW & CHECKPOINT BAB' };
+  if (stageIndex === 0) return { Icon: GraduationCap, category: 'BELAJAR' };
+  if (stageIndex % 4 === 1) return { Icon: Dumbbell, category: 'LATIHAN' };
+  if (stageIndex % 4 === 2) return { Icon: Shuffle, category: 'LATIHAN KOMPREHENSIF' };
+  if (stageIndex % 4 === 3) return { Icon: BookOpen, category: 'KUIS CERITA' };
+  return { Icon: Star, category: 'BELAJAR' };
 }
 
 /**
@@ -314,12 +313,14 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
 
                 const xFrac = CLEAN_PATH_X_FRACTIONS[stageIdx % CLEAN_PATH_X_FRACTIONS.length];
                 const centerY = stageIdx * CLEAN_NODE_ROW_HEIGHT + CLEAN_NODE_ROW_HEIGHT * 0.5;
-                const LockedIcon = getLockedStageIcon(stageIdx, totalStages);
+                const { Icon: StageCategoryIcon, category: stageCategory } = getStageMeta(stageIdx, totalStages);
                 const isPopoverOpen = selectedNodeKey === key;
 
                 const isContinuing = st.completedCount > 0 && st.completedCount < st.maxParts;
                 const currentPartDisplay = Math.min(st.completedCount + 1, st.maxParts);
                 const calloutOnLeft = xFrac > 0.5;
+                const popupButtonText = st.isCompleted ? 'ULANGI' : 'MULAI';
+                const popupProgressText = `${st.isCompleted ? st.maxParts : currentPartDisplay}/${st.maxParts}`;
 
                 return (
                   <div
@@ -385,56 +386,90 @@ export const IslandWorldMap: React.FC<IslandWorldMapProps> = ({
                         className="relative w-[74px] h-[74px] rounded-full bg-[#D1D5DB] shadow-[0_3px_6px_rgba(0,0,0,0.08)] flex items-start justify-center cursor-not-allowed"
                       >
                         <div className="w-full h-[70px] rounded-full bg-[#E5E7EB] flex items-center justify-center">
-                          <LockedIcon className="w-[30px] h-[30px] text-[#9CA3AF] stroke-[2]" />
+                          <StageCategoryIcon className="w-[30px] h-[30px] text-[#9CA3AF] stroke-[2]" />
                         </div>
                       </button>
                     )}
 
-                    {/* Stage Popover Card */}
+                    {/* 1-to-1 GoldenStagePopup from GoldenStagePopup.kt */}
                     {isPopoverOpen && !st.isLocked && (
-                      <div className="absolute top-[98px] left-1/2 -translate-x-1/2 z-40 w-[264px] bg-white border-[1.5px] border-[#FFEBD6] rounded-[22px] p-4 shadow-[0_12px_28px_rgba(46,20,11,0.16)] text-left">
-                        <div className="flex items-start justify-between gap-2">
-                          <div>
-                            <p className="text-[11px] font-extrabold uppercase tracking-wider text-[#FF7A1A]">
-                              Tahap {stageIdx + 1} ·{' '}
-                              {st.isCompleted
-                                ? 'Selesai'
-                                : `Bagian ${currentPartDisplay}/${st.maxParts}`}
-                            </p>
-                            <h4 className="text-[15.5px] font-extrabold text-[#2E140B] leading-snug mt-0.5">
-                              {stage.title}
-                            </h4>
-                            {stage.subtitle && (
-                              <p className="text-[12px] text-[#6B7280] mt-0.5">
-                                {stage.subtitle}
-                              </p>
-                            )}
-                          </div>
-                          <button
-                            type="button"
-                            onClick={() => setSelectedNodeKey(null)}
-                            className="p-1 rounded-lg text-[#9CA3AF] hover:bg-[#FFF4E6] hover:text-[#2E140B]"
-                            aria-label="Tutup"
-                          >
-                            <X className="w-4 h-4" />
-                          </button>
-                        </div>
-
-                        <button
-                          type="button"
-                          onClick={() => {
-                            setSelectedNodeKey(null);
-                            onStartPart(unit.unitNumber, stage.stageId, st.nextPartId);
+                      <>
+                        {/* Click-outside backdrop */}
+                        <div
+                          className="fixed inset-0 z-30"
+                          onClick={() => setSelectedNodeKey(null)}
+                          aria-hidden="true"
+                        />
+                        <div
+                          className="absolute top-[90px] z-40 w-[332px] max-w-[calc(100vw-32px)]"
+                          style={{
+                            left: xFrac >= 0.5 ? 'auto' : '-28px',
+                            right: xFrac >= 0.5 ? '-28px' : 'auto',
                           }}
-                          className="mt-3.5 w-full py-2.5 rounded-[14px] bg-gradient-to-r from-[#FF7A1A] to-[#F25444] hover:brightness-105 text-white font-extrabold text-sm uppercase tracking-wide shadow-[0_4px_0_#E06008] active:translate-y-0.5 transition-all"
                         >
-                          {st.isCompleted
-                            ? 'ULANGI LATIHAN'
-                            : isContinuing
-                            ? `LANJUT BAGIAN ${currentPartDisplay}/${st.maxParts}`
-                            : 'MULAI +20 XP'}
-                        </button>
-                      </div>
+                          {/* Crisp upward triangle pointer notch aligned to the tapped node */}
+                          <div
+                            className="relative h-[10px] w-full"
+                            aria-hidden="true"
+                          >
+                            <svg
+                              width="22"
+                              height="11"
+                              viewBox="0 0 22 11"
+                              className="absolute top-0"
+                              style={{
+                                left: xFrac >= 0.5 ? 'auto' : '60px',
+                                right: xFrac >= 0.5 ? '60px' : 'auto',
+                              }}
+                            >
+                              <path d="M11 0 L0 11 L22 11 Z" fill="#FFFFFF" />
+                              <path
+                                d="M0 11 L11 0 L22 11"
+                                fill="none"
+                                stroke="#FFE0BD"
+                                strokeWidth="1.6"
+                              />
+                            </svg>
+                          </div>
+
+                          {/* Clean HaloHanzi White Popover Card (rounded-[24px], #FFE0BD border) */}
+                          <div className="w-full rounded-[24px] bg-white border-[1.5px] border-[#FFE0BD] p-4 shadow-[0_10px_24px_rgba(46,20,11,0.12)] text-left">
+                            {/* Header Row: 46px Soft Yellow Circle Icon + Peach Category Pill + Stage Title */}
+                            <div className="flex items-center gap-3">
+                              <div className="w-[46px] h-[46px] rounded-full bg-[#FFEFB5] flex items-center justify-center shrink-0">
+                                <StageCategoryIcon className="w-[22px] h-[22px] text-[#FF7A1A] stroke-[2.2]" />
+                              </div>
+
+                              <div className="min-w-0 flex-1">
+                                <span className="inline-block rounded-[8px] bg-[#FFF4E6] px-2 py-0.5 text-[10.5px] font-extrabold tracking-[0.6px] uppercase text-[#FF7A1A]">
+                                  {stageCategory}
+                                </span>
+                                <h4 className="mt-1 text-[18px] font-extrabold text-[#2E140B] leading-snug line-clamp-2">
+                                  {stage.title}
+                                </h4>
+                              </div>
+                            </div>
+
+                            {/* Action Row: Halo Orange Pill MULAI/ULANGI Button + Warm Peach Progress Badge */}
+                            <div className="mt-3.5 flex items-center gap-2.5">
+                              <button
+                                type="button"
+                                onClick={() => {
+                                  setSelectedNodeKey(null);
+                                  onStartPart(unit.unitNumber, stage.stageId, st.nextPartId);
+                                }}
+                                className="flex-1 h-[48px] rounded-full bg-[#FF7A1A] hover:bg-[#F06D0D] text-white font-extrabold text-[15.5px] tracking-[0.7px] uppercase shadow-[0_3px_8px_rgba(255,122,26,0.28)] active:scale-[0.98] transition-all"
+                              >
+                                {popupButtonText}
+                              </button>
+
+                              <div className="w-[74px] h-[48px] rounded-full bg-[#FFF4E6] border-[1.2px] border-[#FFE0BD] flex items-center justify-center text-[15.5px] font-extrabold text-[#2E140B] shrink-0">
+                                {popupProgressText}
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </>
                     )}
                   </div>
                 );
