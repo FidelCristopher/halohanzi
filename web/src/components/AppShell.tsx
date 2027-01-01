@@ -103,7 +103,7 @@ export const AppShell: React.FC<AppShellProps> = ({
   const chapterPct = Math.min(100, Math.round((chapterCompletedInCurrent / chapterPartsTarget) * 100));
 
   return (
-    <div className="min-h-screen flex bg-[#FFFFFF] text-[#2E140B] overflow-x-hidden">
+    <div className="min-h-screen flex bg-[#FFFFFF] text-[#2E140B] overflow-x-clip">
       {/* LEFT FIXED SIDEBAR (Desktop md+, 248px) — HaloHanzi APK Visual Language */}
       <aside
         aria-label="Navigasi Utama"
