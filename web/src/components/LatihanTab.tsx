@@ -99,16 +99,16 @@ export const LatihanTab: React.FC = () => {
   }, [words, selectedCategory, searchQuery]);
 
   return (
-    <div className="space-y-4">
-      {/* BotanicalSkyBackdrop Header + Controls — 1-to-1 SavedVocabScreen.kt */}
-      <div className="relative overflow-visible rounded-[24px] bg-gradient-to-b from-[#BAE6FD] via-[#E0F2FE] to-[#F8FBF5] border border-[#CCE7F5] px-4 sm:px-6 pt-5 pb-4 shadow-sm space-y-3">
+    <div className="space-y-6 pb-8">
+      {/* HaloHanzi Warm Header + Airy Controls — 1-to-1 SavedVocabScreen.kt */}
+      <div className="relative overflow-visible rounded-[26px] bg-gradient-to-b from-[#FFEBD6] via-[#FFF5EA] to-white border border-[#F0E4D7] px-6 pt-6 pb-5 shadow-sm space-y-5">
         {/* 1. TOP HEADER WITH HSK LEVEL DROPDOWN SELECTOR */}
         <div className="flex items-center justify-between gap-3">
           <div>
-            <h2 className="text-xl sm:text-2xl font-extrabold text-[#1E293B] tracking-tight">
+            <h2 className="text-2xl font-extrabold text-[#2E140B] tracking-tight">
               Kosakata New HSK
             </h2>
-            <p className="text-xs text-slate-500 mt-0.5 font-medium">
+            <p className="text-[13px] text-[#7A6E67] mt-0.5 font-medium">
               Standar Baru HSK 3.0 (5.400 Kata)
             </p>
           </div>
@@ -118,10 +118,10 @@ export const LatihanTab: React.FC = () => {
             <button
               type="button"
               onClick={() => setShowDropdown((v) => !v)}
-              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-2xl bg-white border border-[#0284C7]/40 shadow-sm text-xs sm:text-sm font-bold text-[#0284C7] hover:bg-sky-50/50 transition-all"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-2xl bg-white border border-[#FF7A1A]/40 shadow-sm text-xs sm:text-sm font-extrabold text-[#E06008] hover:bg-[#FFF5EA] transition-all"
             >
               <span>HSK {selectedHskLevel}</span>
-              <ChevronDown className="w-4 h-4" />
+              <ChevronDown className="w-4 h-4 text-[#FF7A1A]" />
             </button>
 
             {showDropdown && (
@@ -130,7 +130,7 @@ export const LatihanTab: React.FC = () => {
                   className="fixed inset-0 z-40"
                   onClick={() => setShowDropdown(false)}
                 />
-                <div className="absolute right-0 mt-2 w-56 bg-white rounded-2xl border border-slate-200 shadow-xl py-1.5 z-50">
+                <div className="absolute right-0 mt-2 w-60 bg-white rounded-2xl border border-[#F0E4D7] shadow-xl py-1.5 z-50">
                   {LEVEL_OPTIONS.map((opt) => {
                     const isCurrent = opt.level === selectedHskLevel;
                     return (
@@ -143,14 +143,14 @@ export const LatihanTab: React.FC = () => {
                           setSearchQuery('');
                           setShowDropdown(false);
                         }}
-                        className={`w-full px-4 py-2.5 text-left text-xs sm:text-sm flex items-center justify-between hover:bg-sky-50/70 transition-colors ${
-                          isCurrent ? 'font-bold text-[#0284C7] bg-sky-50/50' : 'text-slate-700'
+                        className={`w-full px-4 py-2.5 text-left text-xs sm:text-sm flex items-center justify-between hover:bg-[#FFF5EA] transition-colors ${
+                          isCurrent ? 'font-extrabold text-[#E06008] bg-[#FFF5EA]/80' : 'text-[#2E140B] font-semibold'
                         }`}
                       >
                         <span>
                           {opt.label} ({opt.count} Kata)
                         </span>
-                        {isCurrent && <Check className="w-4 h-4 text-[#0284C7]" />}
+                        {isCurrent && <Check className="w-4 h-4 text-[#FF7A1A]" />}
                       </button>
                     );
                   })}
@@ -161,21 +161,21 @@ export const LatihanTab: React.FC = () => {
         </div>
 
         {/* 2. SEARCH BAR & RESULT COUNTER PILL */}
-        <div className="flex items-center gap-2.5">
+        <div className="flex items-center gap-3">
           <div className="relative flex-1">
-            <Search className="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2" />
+            <Search className="w-4 h-4 text-[#2E140B] absolute left-4 top-1/2 -translate-y-1/2" />
             <input
               type="text"
               value={searchQuery}
               onChange={(e) => setSearchQuery(e.target.value)}
               placeholder={`Cari di HSK ${selectedHskLevel}...`}
-              className="w-full pl-10 pr-9 py-2.5 rounded-2xl bg-white border border-slate-200 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:ring-2 focus:ring-sky-300 focus:border-[#0284C7]"
+              className="w-full pl-11 pr-10 py-3 rounded-full bg-white border border-[#F0E4D7] shadow-sm text-sm font-semibold text-[#2E140B] placeholder:text-[#7A6E67] placeholder:font-normal focus:outline-none focus:ring-2 focus:ring-[#FF7A1A]/35 focus:border-[#FF7A1A]"
             />
             {searchQuery && (
               <button
                 type="button"
                 onClick={() => setSearchQuery('')}
-                className="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-slate-600"
+                className="absolute right-3.5 top-1/2 -translate-y-1/2 text-[#7A6E67] hover:text-[#2E140B]"
                 aria-label="Hapus pencarian"
               >
                 <X className="w-4 h-4" />
@@ -183,13 +183,13 @@ export const LatihanTab: React.FC = () => {
             )}
           </div>
 
-          <div className="shrink-0 px-3 py-2.5 rounded-xl bg-[#E0F2FE] border border-[#0284C7]/25 text-xs font-bold text-[#0284C7]">
+          <div className="shrink-0 px-3.5 py-2.5 rounded-2xl bg-[#FFEFB5] border border-[#FFD88A] text-xs font-extrabold text-[#2E140B]">
             {filteredList.length} Kata
           </div>
         </div>
 
-        {/* 3. CATEGORY FILTER CHIPS */}
-        <div className="flex items-center gap-2 overflow-x-auto pb-1">
+        {/* 3. CATEGORY FILTER CHIPS (Airy 14x8 padding, 10px spacing) */}
+        <div className="flex items-center gap-2.5 overflow-x-auto no-scrollbar pb-1">
           {categories.map((cat) => {
             const isSelected = selectedCategory === cat;
             return (
@@ -197,10 +197,10 @@ export const LatihanTab: React.FC = () => {
                 key={cat}
                 type="button"
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-3.5 py-1.5 rounded-full text-xs whitespace-nowrap border transition-all ${
+                className={`px-4 py-2 rounded-full text-xs whitespace-nowrap border transition-all ${
                   isSelected
-                    ? 'bg-[#0284C7] text-white border-[#0284C7] font-bold shadow-sm'
-                    : 'bg-white text-slate-700 border-slate-200 font-medium hover:bg-slate-50'
+                    ? 'bg-[#FF7A1A] text-white border-[#FF7A1A] font-extrabold shadow-sm'
+                    : 'bg-white text-[#2E140B] border-[#F0E4D7] font-bold hover:bg-[#FFF5EA]'
                 }`}
               >
                 {cat}
@@ -210,89 +210,92 @@ export const LatihanTab: React.FC = () => {
         </div>
       </div>
 
-      {/* 4. KOTAK-KOTAK KECIL GRID (3 cols Mobile / 4 cols Tablet / 6 cols Laptop — exact APK HskWordSmallTile) */}
-      {loading ? (
-        <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-2.5">
-          {Array.from({ length: 18 }).map((_, i) => (
-            <div key={i} className="h-24 rounded-2xl bg-white border border-slate-200/70 animate-pulse" />
-          ))}
-        </div>
-      ) : filteredList.length === 0 ? (
-        <div className="bg-white rounded-3xl border border-slate-200/80 p-10 text-center">
-          <p className="font-bold text-slate-800">Kata tidak ditemukan di HSK {selectedHskLevel}</p>
-          <p className="text-xs text-slate-500 mt-1">
-            Coba gunakan kata kunci lain atau pilih level HSK yang berbeda.
-          </p>
-        </div>
-      ) : (
-        <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-6 gap-2.5">
-          {filteredList.map((word) => {
-            const meaning = word.id_meaning || word.meaning || '';
-            return (
-              <button
-                key={`${selectedHskLevel}_${word.id}`}
-                type="button"
-                onClick={() => {
-                  storyAudioPlayer.speakText(word.hanzi);
-                  setDetailWord(word);
-                }}
-                className="bg-white rounded-2xl border border-slate-200/90 shadow-sm hover:shadow-md hover:border-sky-300 active:scale-95 transition-all p-3 flex flex-col items-center justify-center text-center min-h-[96px]"
-              >
-                <span className="font-hanzi text-xl sm:text-2xl font-bold text-[#1E293B] leading-tight">
-                  {word.hanzi}
-                </span>
-                <span className="text-[11px] font-semibold text-[#0284C7] mt-1 line-clamp-1">
-                  {word.pinyin}
-                </span>
-                <span className="text-[11px] text-slate-500 mt-0.5 line-clamp-1">
-                  {meaning}
-                </span>
-              </button>
-            );
-          })}
-        </div>
-      )}
+      {/* 4. AIRY HANZI TILE GRID (1-to-1 SavedVocabScreen.kt: 24px horizontal padding, 12x14px grid gap) */}
+      <div className="px-1 sm:px-2">
+        {loading ? (
+          <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 gap-x-3 gap-y-3.5">
+            {Array.from({ length: 15 }).map((_, i) => (
+              <div key={i} className="h-28 rounded-2xl bg-[#FFF5EA]/60 border border-[#F0E4D7] animate-pulse" />
+            ))}
+          </div>
+        ) : filteredList.length === 0 ? (
+          <div className="bg-white rounded-3xl border border-[#F0E4D7] p-10 text-center shadow-sm">
+            <p className="text-3xl mb-2">🔍</p>
+            <p className="font-extrabold text-[#2E140B]">Kata tidak ditemukan di HSK {selectedHskLevel}</p>
+            <p className="text-xs text-[#7A6E67] mt-1">
+              Coba gunakan kata kunci lain atau pilih level HSK yang berbeda.
+            </p>
+          </div>
+        ) : (
+          <div className="grid grid-cols-3 sm:grid-cols-4 lg:grid-cols-5 gap-x-3 gap-y-3.5">
+            {filteredList.map((word) => {
+              const meaning = word.id_meaning || word.meaning || '';
+              return (
+                <button
+                  key={`${selectedHskLevel}_${word.id}`}
+                  type="button"
+                  onClick={() => {
+                    storyAudioPlayer.speakText(word.hanzi);
+                    setDetailWord(word);
+                  }}
+                  className="bg-white rounded-2xl border border-[#F0E4D7] shadow-sm hover:shadow-md hover:border-[#FF7A1A] hover:bg-[#FFF5EA]/40 active:scale-95 transition-all p-3.5 flex flex-col items-center justify-center text-center min-h-[104px]"
+                >
+                  <span className="font-hanzi text-xl sm:text-2xl font-bold text-[#2E140B] leading-tight">
+                    {word.hanzi}
+                  </span>
+                  <span className="text-[11.5px] font-bold text-[#25B5BD] mt-1.5 line-clamp-1">
+                    {word.pinyin}
+                  </span>
+                  <span className="text-[11px] font-medium text-[#7A6E67] mt-0.5 line-clamp-1">
+                    {meaning}
+                  </span>
+                </button>
+              );
+            })}
+          </div>
+        )}
+      </div>
 
       {/* 5. DETAIL POPUP DIALOG (HskWordDetailDialog) */}
       {detailWord && (
-        <div className="fixed inset-0 z-50 bg-slate-900/50 backdrop-blur-sm flex items-center justify-center p-4">
-          <div className="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4 relative">
+        <div className="fixed inset-0 z-50 bg-[#2E140B]/45 backdrop-blur-sm flex items-center justify-center p-4">
+          <div className="bg-white rounded-3xl border border-[#F0E4D7] max-w-sm w-full p-6 shadow-2xl space-y-4 relative">
             <button
               type="button"
               onClick={() => setDetailWord(null)}
-              className="absolute top-4 right-4 w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"
+              className="absolute top-4 right-4 w-8 h-8 rounded-full bg-[#FFF5EA] hover:bg-[#FFEBD6] flex items-center justify-center text-[#7A6E67]"
               aria-label="Tutup"
             >
               <X className="w-4 h-4" />
             </button>
 
             <div className="flex items-center gap-2">
-              <span className="px-2.5 py-0.5 rounded-full bg-[#E0F2FE] text-[#0284C7] text-xs font-bold">
+              <span className="px-3 py-1 rounded-full bg-[#FFEFB5] text-[#2E140B] text-xs font-extrabold">
                 HSK {selectedHskLevel}
               </span>
               {detailWord.category && (
-                <span className="px-2.5 py-0.5 rounded-full bg-slate-100 text-slate-600 text-xs font-medium">
+                <span className="px-3 py-1 rounded-full bg-[#FFF5EA] text-[#7A6E67] border border-[#F0E4D7] text-xs font-semibold">
                   {detailWord.category}
                 </span>
               )}
             </div>
 
             <div className="text-center py-3">
-              <p className="font-hanzi text-5xl font-bold text-[#1E293B]">{detailWord.hanzi}</p>
-              <p className="text-base font-bold text-[#0284C7] mt-2">{detailWord.pinyin}</p>
-              <p className="text-base font-semibold text-slate-800 mt-1">
+              <p className="font-hanzi text-5xl font-bold text-[#2E140B]">{detailWord.hanzi}</p>
+              <p className="text-base font-extrabold text-[#25B5BD] mt-2.5">{detailWord.pinyin}</p>
+              <p className="text-base font-bold text-[#2E140B] mt-1">
                 {detailWord.id_meaning || detailWord.meaning}
               </p>
               {detailWord.en && (
-                <p className="text-xs text-slate-400 mt-1">EN: {detailWord.en}</p>
+                <p className="text-xs text-[#7A6E67] mt-1">EN: {detailWord.en}</p>
               )}
             </div>
 
-            <div className="grid grid-cols-2 gap-2.5 pt-2">
+            <div className="grid grid-cols-2 gap-3 pt-2">
               <button
                 type="button"
                 onClick={() => storyAudioPlayer.speakText(detailWord.hanzi)}
-                className="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-2xl bg-[#E0F2FE] text-[#0284C7] text-xs font-bold hover:bg-sky-200/70 transition-colors"
+                className="flex items-center justify-center gap-1.5 py-3 px-3 rounded-2xl bg-[#25B5BD]/15 text-[#0E7C86] border border-[#25B5BD]/30 text-xs font-extrabold hover:bg-[#25B5BD]/25 transition-colors"
               >
                 <Volume2 className="w-4 h-4" /> Dengarkan
               </button>
@@ -303,7 +306,7 @@ export const LatihanTab: React.FC = () => {
                   setDetailWord(null);
                   setWritingWord(target);
                 }}
-                className="flex items-center justify-center gap-1.5 py-2.5 px-3 rounded-2xl bg-[#0284C7] text-white text-xs font-bold hover:bg-sky-700 transition-colors shadow-sm"
+                className="flex items-center justify-center gap-1.5 py-3 px-3 rounded-2xl bg-[#FF7A1A] text-white text-xs font-extrabold hover:bg-[#E06008] transition-colors shadow-sm"
               >
                 <PenTool className="w-4 h-4" /> Latihan Tulis
               </button>
@@ -363,7 +366,7 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
     const ctx = canvas.getContext('2d');
     if (!ctx) return;
     const { x, y } = getPos(e);
-    ctx.strokeStyle = '#0F172A';
+    ctx.strokeStyle = '#2E140B';
     ctx.lineWidth = 10;
     ctx.lineCap = 'round';
     ctx.lineJoin = 'round';
@@ -385,19 +388,19 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
   };
 
   return (
-    <div className="fixed inset-0 z-50 bg-slate-900/60 backdrop-blur-sm flex items-center justify-center p-4">
-      <div className="bg-white rounded-3xl max-w-sm w-full p-6 shadow-2xl space-y-4">
+    <div className="fixed inset-0 z-50 bg-[#2E140B]/55 backdrop-blur-sm flex items-center justify-center p-4">
+      <div className="bg-white rounded-3xl border border-[#F0E4D7] max-w-sm w-full p-6 shadow-2xl space-y-4">
         <div className="flex items-center justify-between">
           <div>
-            <h3 className="font-extrabold text-base text-[#0C4A6E]">Latihan Menulis Hanzi</h3>
-            <p className="text-xs text-[#0284C7] font-semibold">
+            <h3 className="font-extrabold text-base text-[#2E140B]">Latihan Menulis Hanzi</h3>
+            <p className="text-xs text-[#25B5BD] font-bold">
               {word.hanzi} ({word.pinyin}) — {word.id_meaning || word.meaning}
             </p>
           </div>
           <button
             type="button"
             onClick={onClose}
-            className="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-slate-600"
+            className="w-8 h-8 rounded-full bg-[#FFF5EA] hover:bg-[#FFEBD6] flex items-center justify-center text-[#7A6E67]"
             aria-label="Tutup"
           >
             <X className="w-4 h-4" />
@@ -413,8 +416,8 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
                 onClick={() => setCharIdx(idx)}
                 className={`w-10 h-10 rounded-xl font-hanzi text-xl font-bold border transition-all ${
                   idx === charIdx
-                    ? 'bg-[#0284C7] text-white border-[#0284C7]'
-                    : 'bg-slate-50 text-slate-700 border-slate-200'
+                    ? 'bg-[#FF7A1A] text-white border-[#FF7A1A] shadow-sm'
+                    : 'bg-[#FFF5EA] text-[#2E140B] border-[#F0E4D7]'
                 }`}
               >
                 {ch}
@@ -424,12 +427,12 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
         )}
 
         {/* Tianzige (田字格) Writing Pad */}
-        <div className="relative w-64 h-64 mx-auto rounded-2xl border-2 border-[#7DD3FC] bg-[#F8FBF5] overflow-hidden select-none touch-none">
+        <div className="relative w-64 h-64 mx-auto rounded-2xl border-2 border-[#FF7A1A]/50 bg-[#FFF5EA]/40 overflow-hidden select-none touch-none">
           {/* Dashed Cross Guide */}
           <div className="pointer-events-none absolute inset-0">
-            <div className="absolute top-1/2 inset-x-0 border-t border-dashed border-sky-200" />
-            <div className="absolute left-1/2 inset-y-0 border-l border-dashed border-sky-200" />
-            <span className="absolute inset-0 flex items-center justify-center font-hanzi text-[150px] text-slate-200/80 leading-none">
+            <div className="absolute top-1/2 inset-x-0 border-t border-dashed border-[#FF7A1A]/35" />
+            <div className="absolute left-1/2 inset-y-0 border-l border-dashed border-[#FF7A1A]/35" />
+            <span className="absolute inset-0 flex items-center justify-center font-hanzi text-[150px] text-[#2E140B]/10 leading-none">
               {activeChar}
             </span>
           </div>
@@ -449,14 +452,14 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
           <button
             type="button"
             onClick={clearCanvas}
-            className="flex-1 py-2.5 rounded-2xl bg-slate-100 hover:bg-slate-200 text-slate-700 text-xs font-bold inline-flex items-center justify-center gap-1.5"
+            className="flex-1 py-2.5 rounded-2xl bg-[#FFF5EA] hover:bg-[#FFEBD6] text-[#2E140B] border border-[#F0E4D7] text-xs font-extrabold inline-flex items-center justify-center gap-1.5"
           >
             <Eraser className="w-4 h-4" /> Hapus
           </button>
           <button
             type="button"
             onClick={() => storyAudioPlayer.speakText(word.hanzi)}
-            className="py-2.5 px-4 rounded-2xl bg-[#E0F2FE] hover:bg-sky-200/70 text-[#0284C7] text-xs font-bold inline-flex items-center justify-center gap-1.5"
+            className="py-2.5 px-4 rounded-2xl bg-[#25B5BD]/15 hover:bg-[#25B5BD]/25 text-[#0E7C86] text-xs font-extrabold inline-flex items-center justify-center gap-1.5"
           >
             <Volume2 className="w-4 h-4" /> Audio
           </button>
@@ -466,7 +469,7 @@ const HanziWritingModal: React.FC<HanziWritingModalProps> = ({ word, onClose }) 
               addXp(5);
               onClose();
             }}
-            className="flex-1 py-2.5 rounded-2xl bg-[#22C55E] hover:bg-[#16A34A] text-white text-xs font-bold"
+            className="flex-1 py-2.5 rounded-2xl bg-[#FF7A1A] hover:bg-[#E06008] text-white text-xs font-extrabold shadow-sm"
           >
             Selesai (+5 XP)
           </button>
