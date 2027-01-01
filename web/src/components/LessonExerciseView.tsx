@@ -478,15 +478,15 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
           </div>
         )}
 
-        {/* IMAGE_SENTENCE_COMPLETE Prompt Card */}
+        {/* IMAGE_SENTENCE_COMPLETE Prompt Card (16:10 scene card) */}
         {exercise.type === 'IMAGE_SENTENCE_COMPLETE' && (
           <div className="mt-4 bg-white rounded-2xl border-2 border-[#E5E7EB] p-4 shadow-xs space-y-3">
             {exercise.imageRes && (
-              <div className="w-full h-40 rounded-xl bg-[#FAFBF7] flex items-center justify-center overflow-hidden p-2">
+              <div className="w-full aspect-[16/10] rounded-xl bg-[#FFFDF6] border border-[#FFEBD6] flex items-center justify-center overflow-hidden">
                 <img
                   src={`/assets/drawable/${exercise.imageRes}.webp`}
                   alt={exercise.targetTranslation || 'Gambar soal'}
-                  className="max-h-full max-w-full object-contain"
+                  className="w-full h-full object-cover"
                 />
               </div>
             )}
@@ -570,7 +570,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                   ? 'border-rose-500 bg-rose-50'
                   : 'border-[#E5E7EB] bg-white opacity-70'
                 : selected
-                ? 'border-[#FF7A1A] bg-[#FFF3E8] ring-2 ring-[#FF7A1A]/20'
+                ? 'border-[#FF7A1A] bg-[#FFF4E6] ring-2 ring-[#FF7A1A]/20'
                 : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A]/60';
 
               return (
@@ -622,7 +622,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                       isMatched
                         ? 'border-emerald-300 bg-emerald-50 text-emerald-700 opacity-60'
                         : isSel
-                        ? 'border-[#FF7A1A] bg-[#FFF3E8] ring-2 ring-[#FF7A1A]/20'
+                        ? 'border-[#FF7A1A] bg-[#FFF4E6] ring-2 ring-[#FF7A1A]/20'
                         : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A]/60'
                     }`}
                   >
@@ -787,7 +787,7 @@ export const LessonExerciseView: React.FC<LessonExerciseViewProps> = ({
                     ? 'border-rose-500 bg-rose-50 text-rose-900'
                     : 'border-[#E5E7EB] bg-white text-[#9CA3AF]'
                   : sel
-                  ? 'border-[#FF7A1A] bg-[#FFF3E8] text-[#2E140B] ring-2 ring-[#FF7A1A]/20'
+                  ? 'border-[#FF7A1A] bg-[#FFF4E6] text-[#2E140B] ring-2 ring-[#FF7A1A]/20'
                   : 'border-[#E5E7EB] bg-white hover:border-[#FF7A1A]/60 text-[#2E140B]';
                 return (
                   <button

@@ -7,15 +7,18 @@
   --halo-orange-dark: #E06008;
   --halo-coral: #F25444;
   --halo-sunny: #FFC933;
+  --halo-yellow: #FFC933;
   --halo-soft-yellow: #FFEFB5;
   --halo-teal: #25B5BD;
   --halo-teal-dark: #0E7C86;
   --halo-espresso: #2E140B;
   --halo-muted: #7A6E67;
   --halo-peach: #FFEBD6;
+  --halo-peach-path: #FFEBD6;
   --halo-peach-light: #FFF5EA;
   --halo-border: #F0E4D7;
   --halo-canvas: #FFFFFF;
+  --halo-cream-canvas: #FFFDF6;
 }
 
 @layer base {
@@ -24,7 +27,7 @@
   #root {
     height: 100%;
     font-family: 'Nunito', 'Noto Sans SC', system-ui, -apple-system, sans-serif;
-    background-color: var(--halo-canvas);
+    background-color: var(--halo-cream-canvas);
     color: var(--halo-espresso);
     -webkit-font-smoothing: antialiased;
   }
