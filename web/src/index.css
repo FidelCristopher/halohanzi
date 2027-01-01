@@ -56,3 +56,34 @@
 .pb-safe {
   padding-bottom: max(0.75rem, env(safe-area-inset-bottom));
 }
+
+/* 2-way directional slide + fade for CleanStickyChapterHeader (1-to-1 APK AnimatedContent) */
+@keyframes chapterSlideFromBottom {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes chapterSlideFromTop {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-chapter-from-bottom {
+  animation: chapterSlideFromBottom 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-chapter-from-top {
+  animation: chapterSlideFromTop 240ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}

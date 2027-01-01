@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { ArrowUp, Check, ChevronDown, Flame, Star } from 'lucide-react';
 import { IslandWorldMap, type UnitIndexItem } from './IslandWorldMap';
 import { LessonExerciseView, type WebExercise } from './LessonExerciseView';
@@ -66,6 +66,8 @@ export const BelajarTab: React.FC = () => {
   const [showScrollTop, setShowScrollTop] = useState(false);
   const [isScrolled, setIsScrolled] = useState(false);
   const [visibleUnitNumber, setVisibleUnitNumber] = useState<number | null>(null);
+  const [slideDirection, setSlideDirection] = useState<'down' | 'up'>('down');
+  const prevUnitNumberRef = useRef<number | null>(null);
 
   useEffect(() => {
     const onScroll = () => {
@@ -84,7 +86,11 @@ export const BelajarTab: React.FC = () => {
           if (!Number.isNaN(num)) currentNum = num;
         }
       });
-      if (currentNum !== null) {
+      if (currentNum !== null && currentNum !== prevUnitNumberRef.current) {
+        if (prevUnitNumberRef.current !== null) {
+          setSlideDirection(currentNum > prevUnitNumberRef.current ? 'down' : 'up');
+        }
+        prevUnitNumberRef.current = currentNum;
         setVisibleUnitNumber(currentNum);
       }
     };
@@ -132,7 +138,9 @@ export const BelajarTab: React.FC = () => {
 
   // Reset visibleUnitNumber when HSK level changes
   useEffect(() => {
+    prevUnitNumberRef.current = null;
     setVisibleUnitNumber(null);
+    setSlideDirection('down');
   }, [hskLevel]);
 
   // Determine the currently active unit (first unit with any incomplete part)
@@ -316,29 +324,47 @@ export const BelajarTab: React.FC = () => {
                 : 'linear-gradient(135deg, #E5E7EB 0%, #D1D5DB 100%)',
             }}
           >
-            <div key={stickyUnit?.unitNumber ?? 1} className="min-w-0 flex-1 transition-all duration-200">
-              <p
-                className={`text-[13px] font-semibold tracking-[1.4px] uppercase leading-none ${
-                  stickyUnitUnlocked ? 'text-white/85' : 'text-[#6B7280]'
-                }`}
+            <div className="min-w-0 flex-1 overflow-hidden">
+              <div
+                key={`text-${stickyUnit?.unitNumber ?? 1}`}
+                className={
+                  slideDirection === 'down'
+                    ? 'animate-chapter-from-bottom'
+                    : 'animate-chapter-from-top'
+                }
               >
-                HSK {hskLevel} · BAB {stickyUnit ? stickyUnit.unitNumber : 1}
-              </p>
-              <h2
-                className={`mt-1.5 font-extrabold line-clamp-2 transition-all duration-200 ${
-                  isScrolled ? 'text-[20px] sm:text-[22px] leading-[26px]' : 'text-[24px] sm:text-[26px] leading-[30px]'
-                } ${stickyUnitUnlocked ? 'text-white' : 'text-[#4B5563]'}`}
-              >
-                {stickyUnit ? stickyUnit.title : HSK_META[hskLevel].label}
-              </h2>
+                <p
+                  className={`text-[13px] font-semibold tracking-[1.4px] uppercase leading-none ${
+                    stickyUnitUnlocked ? 'text-white/85' : 'text-[#6B7280]'
+                  }`}
+                >
+                  HSK {hskLevel} · BAB {stickyUnit ? stickyUnit.unitNumber : 1}
+                </p>
+                <h2
+                  className={`mt-1.5 font-extrabold line-clamp-2 transition-all duration-200 ${
+                    isScrolled ? 'text-[20px] sm:text-[22px] leading-[26px]' : 'text-[24px] sm:text-[26px] leading-[30px]'
+                  } ${stickyUnitUnlocked ? 'text-white' : 'text-[#4B5563]'}`}
+                >
+                  {stickyUnit ? stickyUnit.title : HSK_META[hskLevel].label}
+                </h2>
+              </div>
             </div>
 
             <div
-              className={`shrink-0 rounded-[14px] px-3 py-1.5 text-[15px] font-extrabold ${
+              className={`shrink-0 rounded-[14px] px-3 py-1.5 text-[15px] font-extrabold overflow-hidden ${
                 stickyUnitUnlocked ? 'bg-white/22 text-white' : 'bg-[#9CA3AF]/25 text-[#4B5563]'
               }`}
             >
-              {stickyUnitStats.completed}/{stickyUnitStats.total}
+              <span
+                key={`prog-${stickyUnit?.unitNumber ?? 1}`}
+                className={`block ${
+                  slideDirection === 'down'
+                    ? 'animate-chapter-from-bottom'
+                    : 'animate-chapter-from-top'
+                }`}
+              >
+                {stickyUnitStats.completed}/{stickyUnitStats.total}
+              </span>
             </div>
           </div>
         </div>
